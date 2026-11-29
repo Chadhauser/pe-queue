@@ -343,3 +343,4 @@
 2026-11-29T07:20 BREAK: motor_sport silent 6 hours on ip_tape; rugby_union silent 6 hours on ip_tape; bot process not running;
 2026-11-29T08:20 BREAK: motor_sport silent 6 hours on ip_tape; rugby_union silent 6 hours on ip_tape; bot process not running;
 2026-11-29T09:20 BREAK: motor_sport silent 6 hours on ip_tape; rugby_union silent 6 hours on ip_tape; bot process not running;
+2026-11-29T10:20 BREAK: motor_sport silent 6 hours on ip_tape; rugby_union silent 6 hours on ip_tape; snooker silent 6 hours on ip_tape; bot process not running;
