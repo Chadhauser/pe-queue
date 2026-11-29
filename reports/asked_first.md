@@ -1,5 +1,5 @@
-BROKEN NOW: only 0.3 GB memory available
-As of 29 Nov 15:26 UK. The asker checks 58 things every 5 min, plus 17 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+BROKEN NOW: only 0.5 GB memory available
+As of 29 Nov 15:46 UK. The asker checks 58 things every 5 min, plus 17 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 
 FIXED WITHOUT YOU (last 24 h)
 - Matchbook price tape: broke 28 Nov 17:25, noticed 28 Nov 17:25, fixed 29 Nov 13:25 by a repair session. Lost: nothing recorded lost.
@@ -10,12 +10,12 @@ FIXED WITHOUT YOU (last 24 h)
 - Tennis live scores: broke 29 Nov 06:00, noticed 28 Nov 16:55, fixed 29 Nov 07:40 by a repair session. Lost: nothing recorded lost.
 - Tennis prices on all three exchanges before the start: broke 28 Nov 17:25, noticed 28 Nov 17:25, fixed 28 Nov 17:35 by a repair session. Lost: nothing recorded lost.
 - Matchbook traded volume recorder: broke 28 Nov 17:20, noticed 28 Nov 17:29, fixed 28 Nov 17:30 by a restart. Lost: no output from 28 Nov 17:20 to 28 Nov 17:30.
-- 81 short alarms cleared by themselves without action (not listed).
+- 82 short alarms cleared by themselves without action (not listed).
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 
 COULD NOT FIX
 - loader_adv_py: no output found (table public.bf_hist_adv_files not found); process not running (since 28 Nov 23:16). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
-- fairprice_v0_py: last output 14 h 36 min ago (limit 120 min while events are on); process not running (since 29 Nov 00:50). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
+- fairprice_v0_py: last output 14 h 56 min ago (limit 120 min while events are on); process not running (since 29 Nov 00:50). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - send_push_py: process not running (since 29 Nov 02:55). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - integrity_suite_py: process not running (since 29 Nov 06:05). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - v3_settle_py: process not running (since 29 Nov 06:15). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
@@ -25,13 +25,12 @@ COULD NOT FIX
 - Paused on purpose and silent (not acted on): player
 
 NEXT 3 HOURS
-- football: 52 events start (first 15:30). Recorded now, of those inside each feed's window: fast stream 43/43; order book 49/49; extra market types 24/24
-- racing: 2 events start (first 15:30). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 2/2
-- tennis: 16 events start (first 15:28). Recorded now, of those inside each feed's window: tennis prices 16/16
-- In play now (football match odds): fast stream 43/43; order book 43/43
-- For information (they do not list every match): Smarkets 0/52; Matchbook 19/52; live facts 35/35
-- Kick-offs in the last 3 h: 85 of 85 football matches had a stream price at the off (81 with a tick in the last 30 s).
+- football: 47 events start (first 16:00). Recorded now, of those inside each feed's window: fast stream 38/38; order book 47/47; extra market types 27/27
+- tennis: 19 events start (first 15:50). Recorded now, of those inside each feed's window: tennis prices 19/19
+- In play now (football match odds): fast stream 30/30; order book 30/30
+- For information (they do not list every match): Smarkets 0/47; Matchbook 17/47; live facts 34/34
+- Kick-offs in the last 3 h: 82 of 82 football matches had a stream price at the off (79 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
-Checks: database 38/100 connections, up since 27 Nov 05:47; disk 769 GB free; memory 0.3 GB free; clock synced yes (+0.9 s v Betfair); Betfair login 13:26.
+Checks: database 38/100 connections, up since 27 Nov 05:47; disk 770 GB free; memory 0.5 GB free; clock synced yes (+0.9 s v Betfair); Betfair login 13:26.
 Watchman/breaks lines read this pass: 6; ack; ack; ack; ack; ack; ack
