@@ -345,3 +345,4 @@
 2026-11-29T09:20 BREAK: motor_sport silent 6 hours on ip_tape; rugby_union silent 6 hours on ip_tape; bot process not running;
 2026-11-29T10:20 BREAK: motor_sport silent 6 hours on ip_tape; rugby_union silent 6 hours on ip_tape; snooker silent 6 hours on ip_tape; bot process not running;
 2026-11-29T11:20 BREAK: no bot bets in 6 hours while football is on (112 match-odds markets on the tape); racing silent 6 hours on stream_ticks; motor_sport silent 6 hours on ip_tape; rugby_union silent 6 hours on ip_tape; snooker silent 6 hours on ip_tape; bot process not running;
+2026-11-29T12:20 BREAK: no bot bets in 6 hours while football is on (148 match-odds markets on the tape); rugby_union silent 6 hours on ip_tape; snooker silent 6 hours on ip_tape; bot process not running;
