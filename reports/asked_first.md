@@ -1,5 +1,5 @@
-ALL RECORDING, nothing needs you
-As of 29 Nov 12:46 UK. The asker checks 58 things every 5 min, plus 17 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+BROKEN NOW: only 0.2 GB memory available
+As of 29 Nov 12:56 UK. The asker checks 58 things every 5 min, plus 17 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 
 FIXED WITHOUT YOU (last 24 h)
 - Goal brain live stats collector: broke 29 Nov 06:20, noticed 29 Nov 06:30, fixed 29 Nov 11:25 by a repair session. Lost: nothing recorded lost.
@@ -15,7 +15,7 @@ FIXED WITHOUT YOU (last 24 h)
 
 COULD NOT FIX
 - loader_adv_py: no output found (table public.bf_hist_adv_files not found); process not running (since 28 Nov 23:16). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
-- fairprice_v0_py: last output 11 h 56 min ago (limit 120 min while events are on); process not running (since 29 Nov 00:50). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
+- fairprice_v0_py: last output 12 h 6 min ago (limit 120 min while events are on); process not running (since 29 Nov 00:50). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - send_push_py: process not running (since 29 Nov 02:55). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - integrity_suite_py: process not running (since 29 Nov 06:05). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - v3_settle_py: process not running (since 29 Nov 06:15). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
@@ -25,14 +25,14 @@ COULD NOT FIX
 - Paused on purpose and silent (not acted on): player
 
 NEXT 3 HOURS
-- football: 83 events start (first 13:00). Recorded now, of those inside each feed's window: fast stream 60/60; order book 81/81; extra market types 31/31
-- racing: 3 events start (first 12:50). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 3/3
-- tennis: 20 events start (first 12:50). Recorded now, of those inside each feed's window: tennis prices 20/20
+- football: 83 events start (first 13:00). Recorded now, of those inside each feed's window: fast stream 61/61; order book 81/81; extra market types 32/32
+- racing: 3 events start (first 13:00). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 3/3
+- tennis: 21 events start (first 13:05). Recorded now, of those inside each feed's window: tennis prices 21/21
 - cricket: 1 events start (first 14:30). Recorded now, of those inside each feed's window: cricket prices 1/1
 - In play now (football match odds): fast stream 29/29; order book 29/29
-- For information (they do not list every match): Smarkets 0/83; Matchbook 35/83; live facts 53/53
+- For information (they do not list every match): Smarkets 0/83; Matchbook 35/83; live facts 57/57
 - Kick-offs in the last 3 h: 55 of 55 football matches had a stream price at the off (49 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
-Checks: database 39/100 connections, up since 27 Nov 05:47; disk 773 GB free; memory 8.2 GB free; clock synced yes (+1.0 s v Betfair); Betfair login 10:26.
+Checks: database 38/100 connections, up since 27 Nov 05:47; disk 773 GB free; memory 0.2 GB free; clock synced yes (+1.0 s v Betfair); Betfair login 10:26.
 Watchman/breaks lines read this pass: 10; ack; open; ack; ack; ack; ack; ack; ack; ack; ack
