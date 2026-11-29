@@ -1,5 +1,5 @@
 ALL RECORDING, nothing needs you
-As of 29 Nov 18:16 UK. The asker checks 58 things every 5 min, plus 17 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 29 Nov 18:36 UK. The asker checks 58 things every 5 min, plus 17 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 
 FIXED WITHOUT YOU (last 24 h)
 - Matchbook price tape: broke 28 Nov 17:25, noticed 28 Nov 17:25, fixed 29 Nov 13:25 by a repair session. Lost: nothing recorded lost.
@@ -8,12 +8,12 @@ FIXED WITHOUT YOU (last 24 h)
 - Cricket prices: broke 28 Nov 17:25, noticed 28 Nov 17:25, fixed 29 Nov 10:36 by a repair session. Lost: nothing recorded lost.
 - v3 forward paper recorder: broke 29 Nov 00:30, noticed 29 Nov 00:40, fixed 29 Nov 10:00 by a repair session. Lost: nothing recorded lost.
 - Tennis live scores: broke 29 Nov 06:00, noticed 28 Nov 16:55, fixed 29 Nov 07:40 by a repair session. Lost: nothing recorded lost.
-- 86 short alarms cleared by themselves without action (not listed).
+- 87 short alarms cleared by themselves without action (not listed).
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 
 COULD NOT FIX
 - loader_adv_py: no output found (table public.bf_hist_adv_files not found); process not running (since 28 Nov 23:16). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
-- fairprice_v0_py: last output 17 h 26 min ago (limit 120 min while events are on); process not running (since 29 Nov 00:50). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
+- fairprice_v0_py: last output 17 h 46 min ago (limit 120 min while events are on); process not running (since 29 Nov 00:50). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - send_push_py: process not running (since 29 Nov 02:55). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - integrity_suite_py: process not running (since 29 Nov 06:05). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - v3_settle_py: process not running (since 29 Nov 06:15). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
@@ -23,12 +23,13 @@ COULD NOT FIX
 - Paused on purpose and silent (not acted on): player
 
 NEXT 3 HOURS
-- football: 31 events start (first 18:30). Recorded now, of those inside each feed's window: fast stream 24/24; order book 30/30; extra market types 10/10
-- tennis: 6 events start (first 18:20). Recorded now, of those inside each feed's window: tennis prices 6/6
-- In play now (football match odds): fast stream 16/16; order book 16/16
-- For information (they do not list every match): Smarkets 0/31; Matchbook 11/31; live facts 12/12
+- football: 31 events start (first 19:00). Recorded now, of those inside each feed's window: fast stream 23/23; order book 28/28; extra market types 9/9
+- tennis: 5 events start (first 18:40). Recorded now, of those inside each feed's window: tennis prices 5/5
+- cricket: 2 events start (first 21:30). Recorded now, of those inside each feed's window: cricket prices 2/2
+- In play now (football match odds): fast stream 19/19; order book 19/19
+- For information (they do not list every match): Smarkets 0/31; Matchbook 11/31; live facts 11/11
 - Kick-offs in the last 3 h: 49 of 49 football matches had a stream price at the off (48 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
-Checks: database 39/100 connections, up since 27 Nov 05:47; disk 768 GB free; memory 14.6 GB free; clock synced yes (+0.4 s v Betfair); Betfair login 16:26.
+Checks: database 37/100 connections, up since 27 Nov 05:47; disk 768 GB free; memory 14.7 GB free; clock synced yes (+0.4 s v Betfair); Betfair login 16:26.
 Watchman/breaks lines read this pass: 6; ack; ack; ack; ack; ack; ack
