@@ -335,3 +335,5 @@
 2026-11-29T00:20 BREAK: esports silent 6 hours on ip_tape; bot process not running;
 2026-11-29T01:20 BREAK: esports silent 6 hours on ip_tape; bot process not running;
 2026-11-29T02:20 BREAK: bot process not running;
+2026-11-29T02:58 BREAK: placer (dry) stopped for the UK day 2026-11-29: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+2026-11-29T03:20 BREAK: bot process not running;
