@@ -355,3 +355,4 @@
 2026-11-29T19:20 BREAK: no bot bets in 6 hours while football is on (184 match-odds markets on the tape); bot process not running;
 2026-11-29T20:20 BREAK: no bot bets in 6 hours while football is on (166 match-odds markets on the tape); esports silent 6 hours on ip_tape; bot process not running;
 2026-11-29T21:20 BREAK: no bot bets in 6 hours while football is on (151 match-odds markets on the tape); esports silent 6 hours on ip_tape; bot process not running;
+2026-11-29T22:20 BREAK: no bot bets in 6 hours while football is on (118 match-odds markets on the tape); esports silent 6 hours on ip_tape; golf silent 6 hours on ip_tape; bot process not running;
