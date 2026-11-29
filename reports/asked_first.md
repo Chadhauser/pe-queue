@@ -1,5 +1,5 @@
-BROKEN NOW: only 0.5 GB memory available
-As of 29 Nov 00:16 UK. The asker checks 58 things every 5 min, plus 14 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+BROKEN NOW: v3_recorder (last output 4 h 6 min ago (limit 240 min while events are on)); only 0.3 GB memory available
+As of 29 Nov 00:36 UK. The asker checks 58 things every 5 min, plus 14 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 
 FIXED WITHOUT YOU (last 24 h)
 - Tennis prices on all three exchanges before the start: broke 28 Nov 17:25, noticed 28 Nov 17:25, fixed 28 Nov 17:35 by a repair session. Lost: nothing recorded lost.
@@ -7,7 +7,7 @@ FIXED WITHOUT YOU (last 24 h)
 - Tennis live scores: broke 28 Nov 16:45, noticed 28 Nov 16:55, fixed 28 Nov 16:58 by a restart. Lost: no output from 28 Nov 16:45 to 28 Nov 16:58.
 - breaks.md 2026-11-28T16:20: basketball silent 6 hours on xx_tape: broke 28 Nov 16:30, noticed 28 Nov 16:30, fixed 28 Nov 16:47 by a repair session. Lost: nothing recorded lost.
 - breaks.md 2026-11-28T16:10: ONE-PLACER CHECK FAILED - order-sending ca: broke 28 Nov 16:20, noticed 28 Nov 16:20, fixed 28 Nov 16:47 by a repair session. Lost: nothing recorded lost.
-- 11 short alarms cleared by themselves without action (not listed).
+- 12 short alarms cleared by themselves without action (not listed).
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 
 COULD NOT FIX
@@ -20,13 +20,13 @@ COULD NOT FIX
 - Paused on purpose and silent (not acted on): player
 
 NEXT 3 HOURS
-- football: 19 events start (first 00:30). Recorded now, of those inside each feed's window: fast stream 16/16; order book 18/18; extra market types 13/13
-- tennis: 3 events start (first 00:30). Recorded now, of those inside each feed's window: tennis prices 3/3
+- football: 19 events start (first 01:00). Recorded now, of those inside each feed's window: fast stream 15/15; order book 18/18; extra market types 15/15
+- tennis: 2 events start (first 02:30). Recorded now, of those inside each feed's window: tennis prices 2/2
 - cricket: 2 events start (first 01:00). Recorded now, of those inside each feed's window: cricket prices 2/2
-- In play now (football match odds): fast stream 8/8; order book 8/8
-- For information (they do not list every match): Smarkets 0/19; Matchbook 7/19; live facts 16/16
-- Kick-offs in the last 3 h: 13 of 13 football matches had a stream price at the off (13 with a tick in the last 30 s).
+- In play now (football match odds): fast stream 9/9; order book 9/9
+- For information (they do not list every match): Smarkets 0/19; Matchbook 7/19; live facts 15/15
+- Kick-offs in the last 3 h: 10 of 10 football matches had a stream price at the off (10 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
-Checks: database 43/100 connections, up since 27 Nov 05:47; disk 778 GB free; memory 0.5 GB free; clock synced yes (+0.2 s v Betfair); Betfair login 22:16.
+Checks: database 41/100 connections, up since 27 Nov 05:47; disk 778 GB free; memory 0.3 GB free; clock synced yes (+0.2 s v Betfair); Betfair login 22:16.
 Watchman/breaks lines read this pass: 4; ack; ack; ack; ack
