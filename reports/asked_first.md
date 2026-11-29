@@ -1,5 +1,5 @@
 ALL RECORDING, nothing needs you
-As of 29 Nov 22:06 UK. The asker checks 58 things every 5 min, plus 17 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 29 Nov 22:26 UK. The asker checks 58 things every 5 min, plus 17 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 
 FIXED WITHOUT YOU (last 24 h)
 - Matchbook price tape: broke 28 Nov 17:25, noticed 28 Nov 17:25, fixed 29 Nov 13:25 by a repair session. Lost: nothing recorded lost.
@@ -13,19 +13,20 @@ FIXED WITHOUT YOU (last 24 h)
 
 COULD NOT FIX
 - loader_adv_py: no output found (table public.bf_hist_adv_files not found); process not running (since 28 Nov 23:16). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
-- fairprice_v0_py: last output 21 h 16 min ago (limit 120 min while events are on); process not running (since 29 Nov 00:50). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
+- fairprice_v0_py: last output 21 h 36 min ago (limit 120 min while events are on); process not running (since 29 Nov 00:50). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - send_push_py: process not running (since 29 Nov 02:55). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - integrity_suite_py: process not running (since 29 Nov 06:05). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - v3_settle_py: process not running (since 29 Nov 06:15). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - bsp_daily_py: process not running (since 29 Nov 08:45). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
+- Warnings, output still flowing (a repair session starts after 2 h): xx_matchbook, xx_smarkets repeat "quotes chunk error RuntimeError('smarkets mar"
 - Paused on purpose and silent (not acted on): player
 
 NEXT 3 HOURS
-- football: 14 events start (first 22:30). Recorded now, of those inside each feed's window: fast stream 13/13; order book 14/14; extra market types 5/5
-- In play now (football match odds): fast stream 11/11; order book 11/11
-- For information (they do not list every match): Smarkets 0/14; Matchbook 4/14; live facts 6/6
-- Kick-offs in the last 3 h: 25 of 25 football matches had a stream price at the off (24 with a tick in the last 30 s).
+- football: 15 events start (first 22:30). Recorded now, of those inside each feed's window: fast stream 13/13; order book 15/15; extra market types 6/6
+- In play now (football match odds): fast stream 9/9; order book 9/9
+- For information (they do not list every match): Smarkets 0/15; Matchbook 4/15; live facts 13/13
+- Kick-offs in the last 3 h: 24 of 24 football matches had a stream price at the off (23 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
-Checks: database 39/100 connections, up since 27 Nov 05:47; disk 767 GB free; memory 8.3 GB free; clock synced yes (+0.2 s v Betfair); Betfair login 19:36.
-Watchman/breaks lines read this pass: 6; ack; ack; ack; ack; ack; ack
+Checks: database 39/100 connections, up since 27 Nov 05:47; disk 767 GB free; memory 7.9 GB free; clock synced yes (+0.2 s v Betfair); Betfair login 19:36.
+Watchman/breaks lines read this pass: 7; ack; ack; ack; ack; ack; ack; ack
