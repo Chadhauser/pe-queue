@@ -368,3 +368,5 @@
 2026-11-30T07:20 BREAK: tennis silent 6 hours on stream_ticks; ice_hockey silent 6 hours on ip_tape; rugby_union silent 6 hours on ip_tape; tennis silent 6 hours on ip_tape; bot process not running;
 2026-11-30T08:20 BREAK: tennis silent 6 hours on stream_ticks; ice_hockey silent 6 hours on ip_tape; rugby_union silent 6 hours on ip_tape; tennis silent 6 hours on ip_tape; bot process not running;
 2026-11-30T09:20 BREAK: rugby_union silent 6 hours on ip_tape; bot process not running;
+2026-11-30T09:58 BREAK: placer (dry) stopped for the UK day 2026-11-30: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+2026-11-30T10:20 BREAK: rugby_union silent 6 hours on ip_tape; snooker silent 6 hours on ip_tape; bot process not running;
