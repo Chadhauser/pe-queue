@@ -33,7 +33,11 @@ TIER ONE (trading). Money: £0 (a £2 test at 1000, built not to match). Peter's
 **Betfair's record (read-only)**
 - Before the window: 0 orders today.
 - After the window: 1 order (453607524739, EXECUTABLE, £2 at 1000, matched 0).
-- After the off: PENDING (read after 14:42 UK, added below).
+- **After the off (read 14:48 UTC): LAPSED at 14:43:47.** £2.00 lapsed, matched £0.00, no profit or loss. **Cost £0.00.**
+- The available balance was the same before and after. It was checked privately; the figure is not printed here.
+- Real orders on the account today, by Betfair's record: **1**. There are no current orders, and none settled, cancelled or voided.
+- Usaylah won the race. The order had already lapsed at the off, unmatched, as designed.
+- The 14:05 guard saw the open order. It wrote "current (unsettled) real orders: 1" and the expected BREAK naming market 1.266178668, with the switch OFF.
 
 **Speed against the estimate**
 - A real order took **169 ms**, about 4 times the 41-43 ms we measured with read-only calls.
