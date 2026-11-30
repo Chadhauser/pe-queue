@@ -377,3 +377,4 @@
 2026-11-30T14:20 BREAK: no bot bets in 6 hours while football is on (75 match-odds markets on the tape); golf silent 6 hours on ip_tape; rugby_union silent 6 hours on ip_tape; bot process not running;
 2026-11-30T15:20 BREAK: no bot bets in 6 hours while football is on (83 match-odds markets on the tape); golf silent 6 hours on ip_tape; rugby_union silent 6 hours on ip_tape; bot process not running;
 2026-11-30T16:20 BREAK: no bot bets in 6 hours while football is on (90 match-odds markets on the tape); golf silent 6 hours on ip_tape; rugby_union silent 6 hours on ip_tape; bot process not running;
+2026-11-30T17:20 BREAK: no bot bets in 6 hours while football is on (93 match-odds markets on the tape); golf silent 6 hours on ip_tape; bot process not running;
