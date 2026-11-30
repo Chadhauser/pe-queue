@@ -1,8 +1,7 @@
 #!/bin/bash
 # 733 (Mon 30 Nov 2026 06:42-06:46, Peter: "So how do you fix it?", "the placer needs to be as quick as anyone else in the market
-# if possible", "what can make it faster?"). Dry run only: NO real order. Starts after the closing check of the 2-day dry run
+# if possible", "what can make it faster?"). Dry run only: NO real order. Starts at once (Peter 06:49: "Start the build now")
 # (07:00 UTC) has had an hour. A real test bet is NOT part of this job: it needs Peter's explicit yes in the chat.
-[ "$(date -u +%s)" -ge "$(date -u -d '2026-11-30 08:05:00' +%s)" ] || exit 75
 B=/root/pe-builder
 cat > $B/BRIEF_placer_fast.md <<'EOF'
 You are a Builder on Peter Edwards' trading server. Read /root/pe-builder/BRIEF_league.md, then /root/pe-builder/BRIEF_safe_path.md: its ABSOLUTE LIMITS A to E bind you exactly - no order, cancel, replace or update call to any exchange, ever, not as a test; do not touch /root/REAL_MONEY_OFF; no ON file; no gate row; nothing deleted, archive copy before any edit; no secrets written anywhere. Then read /root/pe-queue/reports/safe_path_727.md and dry_run_t1.md (the 2-day dry run ended 30 Nov 06:58 UTC at about 227 of 298 matched). DRY RUN ONLY.
