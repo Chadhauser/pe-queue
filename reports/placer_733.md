@@ -173,3 +173,20 @@ Tests added: 4, all pass (catch-up boundaries; read-ahead = full read on a known
 6. **Stream settings: 0 ms left.** Conflation is already 0, so nothing is batched. The heartbeat (5 s) only detects a dead link. One price level instead of three saves well under 1 ms.
 7. **Order options: not measurable here.** LIMIT and LAPSE as now. Betfair's async flag returns before matching. Its saving can only be measured by sending an order, which this job may not do.
 8. **Keep the order connection warmer: possibly 10-20 ms.** A warm call 60 s apart took 50-76 ms (30 calls). Calls 40 s apart took a median 43 ms (520 calls). The evidence is thin. Next test: warm every 20 s.
+
+## AFTER THE FOUR
+- **Dry run restarted from zero:** 30 Nov 13:40:59 UTC (dry_started 1796046059). The old start (28 Nov, order 729) is in dry_started.history with the reason. **It ends Wed 2 Dec 13:40 UTC.**
+- First live block on the new code: today 07:58 UTC, on time (+4.0 s), decided in 0.61 s.
+- **One test changed, flagged:**
+  - t2_production_state_is_off used to fail on any row whose mode was not exactly "dry".
+  - Today's 3 race-test rows are mode dry_oneshot: not sent, not would-send, £2.00 at 1000, 0 orders.
+  - It now accepts the placer's dry modes only. A real row, a sent row or a would-send row still fails it.
+- **Not done:**
+  - the mechanic backstop was not stopped on purpose;
+  - racing speed was not probed (the recorder's market list had none at midday);
+  - published London and Dublin figures could not be read here;
+  - T1's own decisions still read the database.
+- **Last lines:**
+  - Tests: `RESULT: 65 passed, 0 failed; network calls attempted in tests: 0; real sender network calls: 0`
+  - One-file search: `2026-11-30T13:43Z one-placer check: files with an order-sending call: 1 (/root/pe-real/placer.py); problems: 0`
+
