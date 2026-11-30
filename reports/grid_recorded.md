@@ -1,11 +1,11 @@
-# The full grid, stage 2: recorded prices - 2026-11-29 19:56 UTC
+# The full grid, stage 2: recorded prices - 2026-11-30 02:25 UTC
 
 Real prices on offer: back at the best back, lay at the best lay, only with £2+ on offer; stake = money on offer up to £50; a lay risks at most £50. 2% commission on winnings. Prices must be fresh (last quote inside a window just before the point). In-and-out with no fresh exit price is held to the result. Offering the price: rest one tick inside the spread, filled only if a later trade goes THROUGH the price. Depth from the market's matched £ at the point: thin under £2,000, deep £20,000+. Halves by date. £ a month = real-stake £ over all days the source has data x 30.4. A bet needs at least £1 of stake (Betfair minimum), so lays above about 51 are not placed. Paper only, UNVERIFIED until it passes the proof gate.
 
 ## Coverage
 
 - recorded:betfair: 29 days (2026-10-31 to 2026-11-28), 75,397 markets recorded, 3,832 unsettled or void and left out, 216,742 runners priced.
-- recorded:matchbook: 26 days (2026-11-03 to 2026-11-28), 3,399 markets recorded, 1,937 unsettled or void and left out, 4,369 runners priced.
+- recorded:matchbook: 26 days (2026-11-03 to 2026-11-28), 3,399 markets recorded, 1,936 unsettled or void and left out, 4,372 runners priced.
 - recorded:smarkets: 26 days (2026-11-03 to 2026-11-28), 151,899 markets recorded, 58,997 unsettled or void and left out, 30,708 runners priced.
 
 Slices tested: 88,398. With 300+ bets: 3,848. Profitable in both halves: 315. Never lost a bet (flagged, not ranked): 3.
