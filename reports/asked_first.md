@@ -1,7 +1,9 @@
-BROKEN NOW: brain_stats (last output 96 min ago (limit 30 min while events are on)); tennisscore (last output 2 h 0 min ago (limit 30 min while events are on))
-As of 30 Nov 00:06 UK. The asker checks 58 things every 5 min, plus 17 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+BROKEN NOW: brain_stats (last output 116 min ago (limit 30 min while events are on))
+As of 30 Nov 00:26 UK. The asker checks 58 things every 5 min, plus 17 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 
 FIXED WITHOUT YOU (last 24 h)
+- Tennis live scores: broke 29 Nov 22:36, noticed 29 Nov 06:10, fixed 30 Nov 00:20 by a repair session. Lost: nothing recorded lost.
+- Smarkets price tape: broke 28 Nov 17:30, noticed 29 Nov 10:00, fixed 30 Nov 00:10 by a repair session. Lost: no output from 28 Nov 17:30 to 30 Nov 00:10.
 - Matchbook price tape: broke 28 Nov 17:25, noticed 28 Nov 17:25, fixed 29 Nov 13:25 by a repair session. Lost: nothing recorded lost.
 - Goal brain live stats collector: broke 29 Nov 06:20, noticed 29 Nov 06:30, fixed 29 Nov 11:25 by a repair session. Lost: nothing recorded lost.
 - Tennis prices on all three exchanges before the start: broke 28 Nov 17:25, noticed 28 Nov 17:25, fixed 29 Nov 11:05 by a repair session. Lost: nothing recorded lost.
@@ -13,23 +15,21 @@ FIXED WITHOUT YOU (last 24 h)
 
 COULD NOT FIX
 - loader_adv_py: no output found (table public.bf_hist_adv_files not found); process not running (since 28 Nov 23:16). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
-- fairprice_v0_py: last output 23 h 16 min ago (limit 120 min while events are on); process not running (since 29 Nov 00:50). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
+- fairprice_v0_py: last output 23 h 36 min ago (limit 120 min while events are on); process not running (since 29 Nov 00:50). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - send_push_py: process not running (since 29 Nov 02:55). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - integrity_suite_py: process not running (since 29 Nov 06:05). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - v3_settle_py: process not running (since 29 Nov 06:15). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - bsp_daily_py: process not running (since 29 Nov 08:45). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
-- tennisscore: last output 2 h 0 min ago (limit 30 min while events are on) (since 29 Nov 22:40). Tried: fix_tried: stopped its python process [3973554] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 20 min after: stopped its python process [3973554] so its own wr / session_started: repair session started (pid 1009718, 60 min, brief /root/pe-asker/sessions/20261 / session_ended: repair session ended and the output is still not fresh: last output 2 h 5 min ag. Needs: two attempts today failed: needs a person.
-- brain_stats: last output 96 min ago (limit 30 min while events are on) (since 29 Nov 23:05). Tried: fix_tried: stopped its python process [1600386] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 20 min after: stopped its python process [1600386] so its own wr / session_started: repair session started (pid 1095851, 60 min, brief /root/pe-asker/sessions/20261 / session_ended: repair session ended and the output is still not fresh: last output 114 min ago . Needs: two attempts today failed: needs a person.
-- Warnings, output still flowing (a repair session starts after 2 h): xx_matchbook, xx_smarkets repeat "quotes chunk error RuntimeError('smarkets mar"
+- brain_stats: last output 116 min ago (limit 30 min while events are on) (since 29 Nov 23:05). Tried: fix_tried: stopped its python process [1600386] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 20 min after: stopped its python process [1600386] so its own wr / session_started: repair session started (pid 1095851, 60 min, brief /root/pe-asker/sessions/20261 / session_ended: repair session ended and the output is still not fresh: last output 114 min ago . Needs: two attempts today failed: needs a person.
 - Paused on purpose and silent (not acted on): player
 
 NEXT 3 HOURS
-- football: 3 events start (first 00:30). Recorded now, of those inside each feed's window: fast stream 2/2; order book 2/2; extra market types 1/1
+- football: 3 events start (first 00:30). Recorded now, of those inside each feed's window: fast stream 2/2; order book 3/3; extra market types 2/2
 - cricket: 1 events start (first 03:00). Recorded now, of those inside each feed's window: cricket prices 1/1
-- In play now (football match odds): fast stream 13/13; order book 13/13
+- In play now (football match odds): fast stream 11/11; order book 11/11
 - For information (they do not list every match): Smarkets 0/3; Matchbook 1/3; live facts 2/2
-- Kick-offs in the last 3 h: 18 of 18 football matches had a stream price at the off (18 with a tick in the last 30 s).
+- Kick-offs in the last 3 h: 17 of 17 football matches had a stream price at the off (17 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
-Checks: database 39/100 connections, up since 27 Nov 05:47; disk 767 GB free; memory 9.0 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 22:36.
-Watchman/breaks lines read this pass: 7; ack; ack; ack; ack; ack; ack; ack
+Checks: database 40/100 connections, up since 27 Nov 05:47; disk 767 GB free; memory 8.0 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 22:36.
+Watchman/breaks lines read this pass: 6; ack; ack; ack; ack; ack; ack
