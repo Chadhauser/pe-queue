@@ -7,3 +7,4 @@ lane 1 (readiness, racing, golf): 1 | lane 2 (tennis, cricket): 1 | loader fixer
 729 started 05:12 UTC 28 Nov: dry run must match (recorder, schedule, same moment as the trial). Running: 1 | REAL_MONEY_OFF present: yes | ON file: no | free memory 12 GB
 733 check 06:52 UTC 30 Nov: build session running: 1 | its log: /root/pe-builder/runs/2026-11-30_0650_placer_fast.log 211 bytes | REAL_MONEY_OFF present: yes | ON file: no | free memory 8 GB
 736 started 08:32 UTC 30 Nov: trial books made honest. Running: 1 | free memory 7 GB
+739 started 13:44 UTC 30 Nov: one real £2 test bet session running: 1 | REAL_MONEY_OFF present: yes | ON file: no
