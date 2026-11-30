@@ -20,6 +20,7 @@
 | 2026-11-30 | LCID | buy | 957 | 2.6 | 2.72 | banked | 114.84 | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-11-30 | XOM | buy | 15 | 163.02 | 162.09 | stop | -13.95 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-11-30 | CAT | buy | 4 | 578.6175 | 572.69 | stop | -23.71 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-11-30 | NFLX | buy | 41 | 60.94122 | 61.81 | banked | 35.62 | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-11-30 | WYNN | buy | 28 | 87.528214 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | PYPL | buy | 42 | 58.502857 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | GS | buy | 3 | 830.183333 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
@@ -50,7 +51,6 @@
 | 2026-11-30 | COST | sell | 2 | 1087.31 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-11-30 | PFE | sell | 87 | 28.41 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-11-30 | V | sell | 5 | 426.688 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-11-30 | NFLX | buy | 41 | 60.94122 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-11-30 | MS | buy | 14 | 173.79 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-11-30 | SBUX | sell | 22 | 109.589091 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-11-30 | TGT | sell | 14 | 172.132143 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
