@@ -77,3 +77,4 @@ Tests:
 - 133 orders have no Betfair result yet. Late-under ones settle by closing price after 24 h, as their program does.
 - T2's exits come from a load taken 31 minutes after entry.
 - Today's 50/50 sample re-decides rows made by the same code, so it is a consistency check, not independent proof. It does catch bad rows: it found 3 in the old book.
+- **Risk seen, not changed:** each trial cycle still loads yesterday's whole day just to settle and close orders. That peaks at 14.4 GB of the machine's 18 GB, as it did before this job (14.5 GB at 08:35). Settling now comes from the results table, so a schedule built from SQL could replace that load. That is a design change, not made here.
