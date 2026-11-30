@@ -7,7 +7,7 @@
 | 2026-11-30 | CVX | buy | 11 | 215.08 | 214.068182 | stop | -11.13 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-11-30 | MRNA | buy | 10 | 240.705 | 235.848 | stop | -48.57 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | GLD | buy | 7 | 331.338571 | 334.498572 | banked | 22.12 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-11-30 | LUV | buy | 53 | 47.102264 | open | stop |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-11-30 | LUV | buy | 53 | 47.102264 | 46.619245 | stop | -25.6 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | DAL | buy | 29 | 84.468966 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | WYNN | buy | 28 | 87.528214 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | WFC | buy | 30 | 82.109 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
