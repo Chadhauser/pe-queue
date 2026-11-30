@@ -1,26 +1,46 @@
-# Memory runaway 30 Nov (order 741)
+The trial loop (trial.py) loaded a whole day of prices in one go (14 GB on the 28-29 Nov days), and today other research jobs were running too, so the server ran out of memory; the 16:17 kill was the 6-hourly grid (grid_recorded.py) doing the same with 29 Nov (16 GB).
 
-CAUSE: the trial loop (trial.py, kept running by run_trial.sh) loads the whole of YESTERDAY's prices in one go to settle it - 6.8 million quotes, about 14 GB - and today that collided with other research work; the 16:17 kill was the 6-hourly grid (grid_recorded.py) doing the same with the whole of 29 Nov (16 GB).
+# Memory runaway 30 Nov (order 741) - money £0 (paper/trial only); this protects the recorders
 
-## 1. Named (proof)
-Seven kills today, not five (box clock; the kernel log is box time, trial.log is UTC):
-- 12:04, 12:15, 12:27 - trial.py itself, 10.5-12.7 GB. trial.log has no "file:" line from 10:50 to 11:49 UTC.
-- 12:55, 13:05, 13:14 - trial.py's child "--day 2026-11-29" (oom_score_adj 1000, added by the asker at 11:40 UTC). trial.log at 11:55:34, 12:05:02, 12:14:49 UTC: "2026-11-29: own process ended with code -9".
-- 16:17 - grid_recorded.py, 16.1 GB. grid_recorded.lock written 16:14; settle.py (next line of run_grid_recorded.sh) started 16:17:47, 25 s after the kill.
-Launch: neither is a crontab line of its own. run_trial.sh is restarted by /root/pe-mechanic/check.sh (cron */5) and loops every 10 min; run_grid_recorded.sh loops every 6 h. Both sit in cron.service's memory group, which is why the kernel names cron.
-Why it grows: trial.py -> papertrader.load -> cache.load_betfair reads every quote of the day (stream_ticks + ip_tape + book_snap, all columns) into pandas, then sorts and copies it. Peak follows the day's size: 23-25 Nov 10.9 GB, 29 Nov (loading Sat 28 Nov) 14.2 GB every cycle, all day. So "3.4 GB before today" is not what trial.log shows: it has been 10-14 GB since 23 Nov. Order 736 did not make the load bigger; what changed today is that the honest-books and profit-honest sessions ran their own heavy loads at the same time, and there was no room.
-Lost: trial_today.md stale 10:50-11:49 UTC (3 cycles); today's trial decisions in those cycles were deferred, not lost (the next cycle catches up 24 h back); closing and settling 29 Nov was delayed until 12:32 UTC; the grid did not get 29 Nov (Betfair, Smarkets, Matchbook) and will try again at about 22:14 box and die again unless fixed. Server stalls at each kill (prices 1.5 s late for 25 s at 11:36 UTC).
-Next danger: tonight after midnight trial.py starts loading all of 30 Nov (14 GB again).
+## What happened (proof)
+- 7 out-of-memory kills, not 5 (box time, UTC+1): 12:04, 12:15, 12:27 trial.py itself; 12:55, 13:05, 13:14 trial.py's child for 29 Nov (trial.log: "2026-11-29: own process ended with code -9"); 16:17 grid_recorded.py (16.1 GB; its lock was written 16:14, and settle.py, the next line of its loop, started 25 s after the kill).
+- Neither has a crontab line of its own. run_trial.sh loops every 10 min (the mechanic restarts it from cron every 5 min). run_grid_recorded.sh loops every 6 h. Both sat in cron's memory group, which is why the kernel named cron.
+- It was not "3.4 GB before today": trial.log shows 10.9 GB since 23 Nov and 14.2 GB all day 29 Nov. Order 736 did not make the load bigger. Today the honest-books and profit-honest sessions ran heavy jobs at the same time, and there was no room.
 
-## 2. Contained (16:48 box, live now)
-- New: research.slice (cap 10 GB for all research together, 1 GB swap). Inside it, one box per job: trial 6 GB, grid/cache/league 6 GB, honest (forward_737, lean_cache) 5 GB, AI sessions 6 GB, paper trader + settling 3 GB, scorecards/sport dailies/reports 3 GB.
-- /root/pe-mem/memguard.py runs every 30 s (systemd memguard.timer, not crontab): moves every research loop and anything it starts into its box, sets them oom_score_adj 800 (killed first); postgres, every recorder and keep-alive, the asker, the mechanic and the queue runner get -800 (killed last). 31 processes moved, 124 marked. No loop was restarted. /root/pe-real (placer, real checks) was left alone as ordered: they stay at 0, still far behind research.
-- PROOF (16:53 box): a test process in research.slice asked for 8 GB. Kernel: "Memory cgroup out of memory: Killed process 4101856 (python3) anon-rss 6,277,248 kB, oom_score_adj 800, oom_memcg=/research.slice/research-test8g-2.scope". Nothing else killed. Price recorder (stream_ticks) latency every 5 s before, during and after: average 9 ms throughout, worst 22 ms; newest tick never older than 1 s. Free memory dipped 13.2 -> 7.0 GB and was back to 14.2 GB within 5 s. Recorders, postgres, ip/liq recorders all still running.
+## Contained (live since 16:48 box)
+- research.slice: all research together capped at 10 GB. One box per job: trial 6 GB, grid/league 6 GB, honest 5 GB, AI sessions 6 GB, paper and settling 3 GB, scorecards and sport dailies 3 GB.
+- /root/pe-mem/memguard.py runs every 30 s from a systemd timer, not crontab. It moves every research loop into its box and sets it to be killed first (oom 800). It sets postgres, every recorder and keep-alive, the asker, the mechanic and the runner to be killed last (-800). Nothing was restarted. I left /root/pe-real alone, as ordered.
+- PROOF: a test asked for 8 GB inside research. The kernel said "Memory cgroup out of memory: Killed process ... anon-rss 6,277,248 kB ... research-test8g-2.scope". Nothing else was killed. The price recorder's delay averaged 9 ms before, during and after (worst 22 ms). The newest tick was never more than 1 s old.
 
-## 3. Fixed (trial loop, live since 16:23 UTC)
-- trial.py now reads a day one kick-off block at a time (about 1.2M database rows a block; markets listed and counted in the database first, only the trial rules' sports and market types, one block in memory at a time). Original archived in /root/pe-mem/archive/.
-- Peak on the busiest day we hold, Sat 28 Nov: 14,247 MB before -> 1,890 MB now (14 blocks, 6.7M quotes, 427 s, about the same time as before).
-- Same results to the penny, 23 Nov loaded both ways: 2,303,743 quotes both, 310 orders identical in every column, totals identical (stakes £7,124.85, profit £745.67), 1,049 decision moments identical; peak 5,355 MB whole vs 860 MB in blocks.
-- First live cycle (16:23 UTC): "1,083,055 quotes in 3 kick-off blocks ... peak 1,558 MB"; the cycle before was 2,543 MB. File written, 2 new trial orders.
-- Tests: test_trial_blocks.py added (blocks, filters, fake loader; plus the known-day and busiest-day checks); test_trial.py 52/52, test_known.py ALL PASS.
-- Side fix in cache.py (archived first): a block with no pre-off stream rows crashed on an empty kick-off map; whole-day loads never hit it.
+## Fixed (trial, live since 16:23 UTC)
+- The trial now reads one kick-off block at a time, about 1.2M rows each. Markets are listed and counted in the database first, and only the trial rules' sports and market types are read.
+- Busiest day, Sat 28 Nov: peak 14,247 MB before, 1,890 MB now. 427 s, about the same time as before.
+- Same to the penny on 23 Nov, loaded both ways: 2,303,743 quotes, 310 orders identical in every column, stakes £7,124.85, profit £745.67, 1,049 decision moments identical.
+- First live cycle: 3 blocks, peak 1,558 MB (the cycle before was 2,543 MB). File written.
+- Tests: test_trial_blocks.py added. test_trial 52/52, test_known ALL PASS.
+- cache.py got a one-line guard for a block with no pre-off quotes. Originals are in /root/pe-mem/archive.
+
+## Lost today
+- trial_today.md was stale 10:50-11:49 UTC (3 cycles). Decisions were deferred, not lost: the next cycle catches up 24 h back.
+- Settling 29 Nov was delayed until 12:32 UTC.
+- The grid has no 29 Nov (any exchange). It will die again in its box at about 22:14 box: contained, no stall.
+- The server stalled at each kill (prices 1.5 s late for 25 s at 11:36 UTC).
+
+## Not fixed, needs your yes
+- GRID: it is ready in blocks (/root/pe-mem/work/grid_recorded.py, test_grid_blocks.py) but NOT installed. The grid has an old bug: when two feeds quote at the same instant, which one it picks depends on row order. Proof on 700 markets of 27 Nov: same rows, shuffled, profit -£49,100 vs -£45,690; in blocks -£47,650. So it cannot match "to the penny" until that tie is fixed, and fixing it changes past grid numbers. Reply "grid yes" to fix the tie and install the blocks.
+- PAPER TRADER: it uses the same whole-day load. It is idle now (no rule on paper). It would hit its 3 GB box on a Saturday evening once a rule is on paper. Same fix, next session.
+
+## Tidy (done)
+- Swappiness 60 -> 10 (set now, and kept after a reboot).
+- Swap (1.5 GB) is emptied at 04:30 UTC tomorrow (one-off timer), only if RAM has 4 GB to spare.
+- Database, reload only (no restart; postgres has been up since 27 Nov): checkpoints every 5 -> 15 min (fewer write bursts while the recorders write); work_mem 64 -> 32 MB (halves what one research query can grab).
+- For a quiet hour after the test session (restart needed): shared_buffers 1.9 -> 3 GB (keeps the recorders' hot tables in memory); huge pages for it (about 1,600 x 2 MB pages; saves about 100 MB of page tables); max_connections 100 -> 60 (31 in use).
+- asked_first.md now carries a MEMORY line (lowest free, biggest process, kills). memguard writes a BREAK to breaks.md if any process passes 5 GB or free memory drops under 2 GB, at most once an hour.
+
+## Advice: 18 GB is enough once the paper trader and grid are fixed
+- Busiest-day peak now: database and recorders about 5.4 GB, plus the trial 1.9 GB, plus the grid in blocks about 1-2.5 GB. That is about 9-10 GB of 17.6, leaving about 7 GB for two AI research sessions and the cache.
+- Two sessions each running a ~5 GB job together would exceed the 6 GB AI box, so one is killed alone. That is the only case more RAM would help.
+- The next plan up would buy room for two heavy sessions at once, plus a bigger database cache. Contabo's site blocks automated reads, so I could not read the price: UNVERIFIED.
+- My advice: buy nothing now. Re-check after Sat 5 Dec using the MEMORY line.
+
+What I need from you: "grid yes" or "grid no" (above). Nothing else.
