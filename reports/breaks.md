@@ -371,3 +371,4 @@
 2026-11-30T09:58 BREAK: placer (dry) stopped for the UK day 2026-11-30: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
 2026-11-30T10:20 BREAK: rugby_union silent 6 hours on ip_tape; snooker silent 6 hours on ip_tape; bot process not running;
 2026-11-30T11:20 BREAK: no bot bets in 6 hours while football is on (47 match-odds markets on the tape); rugby_union silent 6 hours on ip_tape; snooker silent 6 hours on ip_tape; bot process not running;
+2026-11-30T12:20 BREAK: no bot bets in 6 hours while football is on (55 match-odds markets on the tape); racing silent 6 hours on stream_ticks; rugby_union silent 6 hours on ip_tape; snooker silent 6 hours on ip_tape; bot process not running;
