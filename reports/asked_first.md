@@ -1,5 +1,5 @@
 ALL RECORDING, nothing needs you
-As of 30 Nov 06:46 UK. The asker checks 58 things every 5 min, plus 17 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 30 Nov 06:58 UK. The asker checks 58 things every 5 min, plus 17 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 
 FIXED WITHOUT YOU (last 24 h)
 - Betfair fast price stream: broke 30 Nov 05:10, noticed 30 Nov 05:05, fixed 30 Nov 06:05 by a restart. Lost: nothing recorded lost.
@@ -28,5 +28,8 @@ NEXT 3 HOURS
 - For information (they do not list every match): Smarkets 0/8; Matchbook 0/8; live facts 1/1
 - Next 3 hours all covered on our feeds: yes
 
-Checks: database 38/100 connections, up since 27 Nov 05:47; disk 766 GB free; memory 7.7 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 04:36.
+DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
+- no markets decided yet under the 733 rule
+
+Checks: database 39/100 connections, up since 27 Nov 05:47; disk 766 GB free; memory 15.0 GB free; clock synced yes (+0.1 s v Betfair); Betfair login 06:58.
 Watchman/breaks lines read this pass: 8; ack; ack; ack; ack; ack; ack; ack; ack
