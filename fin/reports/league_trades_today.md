@@ -8,14 +8,14 @@
 | 2026-11-30 | MRNA | buy | 10 | 240.705 | 235.848 | stop | -48.57 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | GLD | buy | 7 | 331.338571 | 334.498572 | banked | 22.12 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-11-30 | LUV | buy | 53 | 47.102264 | 46.619245 | stop | -25.6 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-11-30 | DAL | buy | 29 | 84.468966 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-11-30 | DAL | buy | 29 | 84.468966 | 83.8 | stop | -19.4 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-11-30 | AVGO | buy | 7 | 327.62 | 323.23 | stop | -30.73 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | WYNN | buy | 28 | 87.528214 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | WFC | buy | 30 | 82.109 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | PYPL | buy | 42 | 58.502857 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | JPM | buy | 7 | 325.8 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | DE | buy | 3 | 658.643333 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | MS | buy | 14 | 174.0 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-11-30 | AVGO | buy | 7 | 327.62 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | XOM | buy | 15 | 163.02 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-11-30 | CAT | buy | 4 | 578.6175 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-11-30 | GS | buy | 3 | 830.183333 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
