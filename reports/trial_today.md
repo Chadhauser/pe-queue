@@ -29,6 +29,7 @@ DROPPED: C+S in loss (-5.87) after 453 settled orders; no new trial orders.
 | 02:50 | Guadalajara v Pachuca | Under 4.5 Goals | back | 1.71 | £39.84 | lost | -£39.84 | A+P |
 | 04:31 | Cruz Azul v Leon | Under 2.5 Goals | back | 1.37 | £50.00 | lost | -£50.00 | M4 |
 | 04:37 | Cruz Azul v Leon | Under 3.5 Goals | back | 1.24 | £50.00 | lost | -£50.00 | C |
+| 07:58 | Persinga Ngawi v Bojonegoro FC | Bojonegoro FC | back | 2.26 | £24.37 | open | - | T1 |
 
 Counting: an order is one trial order the one test filled; a market is one market however many orders it holds. The entry bar counts settled markets (at least 300 on 10 separate days); the drop at 300 counts settled orders; 'the bank took' counts bets after the bank's limits and stops.
 - T1 (BET): In football match result markets with under £5,000 matched two minutes before the start, back the favourite two minutes before the start and hold it to the result. 581 orders settled since 22 Nov (580 markets): +£3,509.83 on £19,306.10 staked at the market's stake, +18.2 per £100. The bank took 309 of these: +£1,572.53 on £8,756.74 staked, +18.0 per £100. To clear the entry bar: about 0 more markets and 2 more days (chance of a fluke 0.0000 against the bar 0.00089).
