@@ -1,0 +1,19 @@
+#!/bin/bash
+# 735 (Mon 30 Nov 2026 06:54, Peter: "any bots or agents that could pick this up to ensure we don't have breakdowns? Almost a
+# maintenance bot"). The asker built on 28 Nov is that bot. Its own page shows it was too slow on some: Smarkets price tape broke
+# 28 Nov 17:30, noticed 29 Nov 10:00, fixed 30 Nov 00:10 (30 hours lost). This tightens it. Places nothing. Nothing deleted.
+B=/root/pe-builder
+cat > $B/BRIEF_asker_faster.md <<'EOF'
+You are a Builder on Peter Edwards' trading server. Read /root/pe-builder/BRIEF_league.md, /root/pe-queue/reports/asker_732.md and asked_first.md, and the asker's code in /root/pe-asker. Never an order call; do not touch /root/REAL_MONEY_OFF, /root/pe-real (another session is working on the placer today - leave it and the dry runner entirely alone); nothing deleted; archive copy before any edit; no secrets written; no emails or push messages. Memory under 2 GB. Do not restart a recorder that is writing during a busy block.
+Peter asked on 30 Nov for a maintenance bot so there are no breakdowns. The asker is that bot, and it has fixed 8 things alone since Saturday, but its own page shows it is too slow: Smarkets price tape broke 28 Nov 17:30, was noticed 29 Nov 10:00 and fixed 30 Nov 00:10 (30 h of tape lost); Matchbook tape broke 28 Nov 17:25 and was fixed 29 Nov 13:25; live events and the stats collector waited hours for a repair session; the Betfair stream broke twice this morning.
+DO: (1) For each of those, the exact reason for the delay between broke, noticed and fixed (limits of 1 session at a time, 2 tries a day, 8 a day, a hold rule, a wrong freshness limit, a fix that did not hold) and remove it. (2) Set and enforce targets by importance: the price recorders on all three exchanges, the order book, live facts, the trial loop and settling are CRITICAL when events are on - noticed inside 5 minutes, first fix tried inside 10, and if two tries fail a repair session starts at once and jumps the queue; everything else inside 30 and 60. Critical things do not share the daily limits with minor ones. (3) Fix causes, not symptoms: for every thing that has broken more than once since 28 Nov (list them with counts), find why it keeps breaking and fix that; the Smarkets request limit shared by five programs needs one shared budget - build it. (4) A daily line on asked_first.md: breakdowns in the last 24 h, minutes of data lost per feed, slowest fix, and anything that missed its target, so slowness is visible the same day. (5) Once a week, on Monday 05:00 UK, a fire drill: break three things on purpose away from busy blocks and record noticed and fixed times on the page. (6) When the placer session finishes today it will ask for the dry runner to be watched: make sure that works and that the asker still can never start, stop or change anything that could send an order.
+REPORT /root/pe-queue/reports/maintenance_735.md, one screen, plain English: what was slow and why; the targets; what repeated and the cause fixed; proof (a break made on purpose, with noticed and fixed times against target); what it still cannot fix alone. Commit and push: cd /root/pe-queue && git add reports/maintenance_735.md reports/asked_first.md && git commit -qm "maintenance bot: targets, causes fixed, daily breakdown line, weekly fire drill" && git pull -q --no-rebase --no-edit && env -u GITHUB_TOKEN git push -q. Then end the session.
+EOF
+cat > $B/run_asker_faster.sh <<'SH'
+#!/bin/bash
+CL=$(cat /root/pe-watchman/claude_path); ts=$(date -u +%F_%H%M)
+cd /root/pe-asker && timeout -k 60 21600 "$CL" -p "$(cat /root/pe-builder/BRIEF_asker_faster.md)" --allowedTools "Bash,Read,Write,Edit,Glob,Grep" --max-turns 500 --output-format text > /root/pe-builder/runs/${ts}_asker_faster.log 2>&1
+echo "asker faster session ended $(date -u '+%F %H:%M') exit $?" >> /root/pe-builder/sessions.log
+SH
+chmod +x $B/run_asker_faster.sh
+nohup setsid $B/run_asker_faster.sh > /dev/null 2>&1 < /dev/null &
