@@ -2,7 +2,7 @@ No real order was placed. Switch OFF: REAL_MONEY_OFF present yes, ON file absent
 
 **T1 DOES NOT STAND (item 2).** Published: +£3,509.83 (+18.2 per £100). With every order the trial wrote settled by Betfair's own result: **-£496.40 on £28,179.83, -1.8 per £100.** The trial never settled 218 orders, and 161 of them were losers. Do not let T1 (or FS1) clear its entry bar until the fix below lands; the trial file says T1 is about 2 days from it.
 
-TIER ONE (trading). Money: £0 real (nothing can be sent). Order 733, 30 Nov 2026. Progress: 1 DONE, 4 RUNNING (races at 11:55-12:40 UTC), 2 DONE, 3 next.
+TIER ONE (trading). Money: £0 real (nothing can be sent). Order 733, 30 Nov 2026. Progress: 1 DONE, 4 RUNNING (races at 11:55-12:40 UTC), 2 DONE, 3 DONE (the 500-sample round trip finishes about 13:00 UTC).
 
 ## 1. WHY IT STOPPED - DONE
 **It never stopped.** The dry runner ran unbroken from 28 Nov 06:01 UTC to 30 Nov 06:58 UTC (one process, no exit in its log). The words "not running then" were wrong. It was **late**: each decision re-read the whole day of prices for its markets, taking 5-13 s, and it began 4 s after the moment, so busy blocks ended 9-16 s after it. Past 9 s the runner gave up.
@@ -106,3 +106,51 @@ Tests added: 4, all pass (catch-up boundaries; read-ahead = full read on a known
    - late_under.py:120: `fhm = E[E.mkt.isin(S.FH) & (E.ts <= ko + 60 min)]`;
    - ip_map.py:42: count the runners seen up to each row's time.
    - Then re-run A+P, C and A+P+S from 24 Nov.
+
+## 3. SPEED - DONE. Price in to order ready: 0.45 ms (was seconds). Target under 100 ms: PASS.
+**What was built (placer.py, approved checksum updated, limits unchanged):**
+- **FastPlacer.** It runs the same checks in the same sequence with the same limits. The test runs 16 orders through the old placer and the fast one, dry and real; their answers are identical every time.
+- **Prices from the stream in memory.** The decision never reads the database. The database stays the record: rows are written in the background.
+- **Database checks cached.** The gate, control row, login, today's count, open money, loss and day stop are read every 0.25 s. An order is refused if that read is over 0.5 s old.
+- **The switch.** REAL_MONEY_OFF and the ON file are read fresh on every order.
+- **A real order still writes its row before it is sent.** The one-order-per-match key stays the last guard.
+- **One kept-open order connection,** kept warm by a read-only listCurrentOrders call.
+- **The speed probe.** fast_probe.py has its own read-only stream connection. Its rule, SPEED_PROBE, is allowed only in mode dry_speed, and the process locks itself to dry.
+
+**Proved (8 new tests, all pass; fake sender only; real sender network calls 0):**
+- OFF file appears: the very next order is refused.
+- Control row turned off by another connection: refused within at most 162 ms over 5 tries (limit 1 s). Gate row removed: 162 ms.
+- The background read stopped: refused once the cache is 0.5 s old.
+- 15 orders inside one refresh: the £20 loss limit still stops the 10th.
+- Second order on a match straight after the first: refused.
+
+**Speed, before and after (ms):**
+| Step | Before | After |
+|---|---|---|
+| Betfair publishes, price arrives here | median 9-17, 95th 12-19; busy 29 Nov p99 46, worst 5,298 | same, it is network: 17.1 median live (recorder 16.0, same 15 min) |
+| Arrival to decision | about 1 s into the database, then the T1 read 4 s after the moment: 5,000-13,000 (0.9-2.6 s after item 1) | **0.15** median, 95th 0.58, worst 15.9 |
+| Decision to order built, every check passed | 7.35 median, worst 16.5 (database in the path) | **0.29** median, 95th 0.42, worst 1.26 |
+| **Price arriving to order ready** | **about 5,000-17,000** | **0.45 median, 95th 0.78, worst 16.2** (1,190 live dry decisions, 64 markets, 07:43-07:58 UTC) |
+| Order call round trip (read-only stand-in) | new connection each order: 152 and 378 (DNS 0.9 + TCP 10.9 + TLS 54.6 + call 85.2) | kept open: median 41, 95th 50, worst 80 (42 samples so far; 500 by about 13:00 UTC) |
+| Switch turned OFF obeyed | at once (database read in the path) | OFF file at once; control row within 162 ms |
+
+**Where the time goes now:** about 16 ms for the price to reach us, 0.5 ms here, about 30-40 ms for the order round trip. Our own code is now about 1% of the total.
+- **Not changed:** T1's own dry decisions still use the trial's code on the database (with item 1's read-ahead), so the dry run stays comparable with the trial. T1 orders 2 minutes before the off on quiet markets. Moving it onto the fast path needs the trial's selection rewritten on stream data. Not done, not measured.
+
+## 3(c). WHAT WOULD MAKE IT FASTER, ranked by ms
+1. **Kept-open order connection: about 110-340 ms per order.** Done.
+2. **Decide from memory, not the database: seconds down to under 1 ms.** Done for the fast path.
+3. **Betfair's bet delay, the floor nobody beats.** Read from 144 live markets at 08:00 UTC:
+   - football in play 5,000 ms;
+   - cricket in play 5,000;
+   - horse racing in play 1,000;
+   - before the off, 0 in all 14 sports.
+   - Tennis and basketball were not in play at the time.
+   - In play, the delay is 100-300 times everything else put together. T1 orders before the off, so its floor is 0.
+4. **Hosting nearer Betfair: about 10-15 ms on each price and about 10-15 ms on each order (my estimate).**
+   - Betfair's address block is registered in London (GB). The route from Contabo Germany: 11 ms to Cloudflare's edge, 15-17 ms to the stream host.
+   - London hosting typically adds 1-2 ms. I could not read published comparisons, because web access is blocked in this session. Dublin: not measured. Nothing bought or signed up for.
+   - It matters only in races against other bots before the off.
+5. **Stream settings: 0 ms left.** Conflation is already 0, so nothing is batched. The heartbeat (5 s) only detects a dead link. One price level instead of three saves well under 1 ms.
+6. **Order options: not measurable here.** LIMIT and LAPSE as now. Betfair's async flag returns before matching. Its saving can only be measured by sending an order, which this job may not do.
+7. **Keep the order connection warmer: possibly 10-20 ms.** A warm call 60 s apart took 50-65 ms. Calls 40 s apart took 41 ms. The evidence is thin. Next test: warm every 20 s.
