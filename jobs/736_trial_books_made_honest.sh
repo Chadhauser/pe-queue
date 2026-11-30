@@ -1,0 +1,26 @@
+#!/bin/bash
+# 736 (Mon 30 Nov 2026 08:35): report placer_733.md section 2 proved the trial's books were wrong - 218 T1 orders never settled
+# (161 losers); settled honestly T1 is -£496.40 (-1.8 per £100), not +£3,509.83. FS1 the same. This applies the four fixes it
+# wrote, re-settles every trial order since 22 Nov, and re-tests everything that used the same money figure. No orders. Nothing deleted.
+B=/root/pe-builder
+cat > $B/BRIEF_honest_books.md <<'EOF'
+You are a Builder on Peter Edwards' trading server. Read /root/pe-builder/BRIEF_league.md first (all hard rules, STANDING RULE 708). Never an order call; do not touch /root/REAL_MONEY_OFF or anything in /root/pe-real (another session is working there); nothing deleted - archive copy of every file before editing (/root/pe-archive/honest_books_30nov/ with checksums) and copy every table you rewrite into schema archive_30nov first; no secrets written. Memory under 5 GB, one day at a time. You MAY edit /root/pe-sports/grid and /root/pe-sports/inplay for this job: that is the job.
+READ /root/pe-queue/reports/placer_733.md section 2 in full. It proves: (a) the money-matched figure adds in other runners' later money (cache.py:64, grid_recorded.py:79); (b) trial orders are settled only if the selection picks them again after the match, so orders on matches that got busy were never settled - 218 of T1's, 161 of them losers; T1 published +£3,509.83, honest -£496.40 to -£601.23; FS1 published +16.3 per £100, honest -7.6; (c) the trial decides from a day-wide load, not at each kick-off's own moment; (d) three small leaks in the late-under program. It gives the exact changes, numbered 1 to 4.
+DO, in order, pushing the report after each:
+1. Apply changes 1 to 4 exactly as written there, each with a known-answer test that fails on the old code and passes on the new (add them to test_known.py); run the whole test file.
+2. Re-settle from Betfair's own results every trial and paper order ever written (22 Nov to now), and re-decide each rule honestly at each market's own moment. For every rule on the trial list, on the dropped list and in the paper book: published result against honest result (orders, markets, £, per £100, each half, days), in one table. Rewrite trial_today.md, the trial bank walk and the league pages from the honest numbers, with one line at the top saying the figures before 30 Nov were overstated and why. A rule that is in loss after 300 honest settled orders is dropped by the existing rule; say which.
+3. EVERYTHING ELSE THAT USED THE SAME FIGURE OR THE SAME SETTLING: the league table of 8,663 tested rules and its top 10; grid_recorded.md and its "surviving slices" (the top rows show +40 to +68 per £100, which is not believable - check them first: are they this fault, a settling fault, or a stale-price fault on the other exchanges); the map and its 744 gaps; the late-under results; backtest_book; and the pages written by the sport sessions since 27 Nov (sport_racing, sport_tennis, sport_golf, sport_cricket, small_markets_football, form_football and any rules they put on trial). For each: affected or not, how you know, and the corrected headline. Re-run what is affected.
+4. A STANDING CHECK so this cannot recur, run nightly and by the asker: for every rule with open orders, the count of orders written, settled, open for a known reason, and open with a result available (must be 0); and for a sample of 50 orders a day, the pick re-decided from prices stamped before its moment (must match). Any failure is a BREAK and the rule's page shows UNVERIFIED until it clears.
+REPORT /root/pe-queue/reports/honest_books.md, plain English, phone length: line 1 the honest money - trial bank as published against as corrected; line 2 what, if anything, is still in profit after the fix, with its count of orders and days (say plainly if nothing is); then the table of rules; then what else was affected; then what was not checked. No softening. Commit and push after each step: cd /root/pe-queue && git add reports/honest_books.md reports/trial_today.md reports/league_top10.md 2>/dev/null; git commit -qm "trial books made honest: progress"; git pull -q --no-rebase --no-edit; env -u GITHUB_TOKEN git push -q. Then end the session.
+EOF
+cat > $B/run_honest_books.sh <<'SH'
+#!/bin/bash
+CL=$(cat /root/pe-watchman/claude_path); ts=$(date -u +%F_%H%M); mkdir -p /root/pe-sports/honest
+cd /root/pe-sports/honest && timeout -k 60 36000 "$CL" -p "$(cat /root/pe-builder/BRIEF_honest_books.md)" --allowedTools "Bash,Read,Write,Edit,Glob,Grep" --max-turns 900 --output-format text > /root/pe-builder/runs/${ts}_honest_books.log 2>&1
+echo "honest books session ended $(date -u '+%F %H:%M') exit $?" >> /root/pe-builder/sessions.log
+SH
+chmod +x $B/run_honest_books.sh
+nohup setsid $B/run_honest_books.sh > /dev/null 2>&1 < /dev/null &
+sleep 12
+echo "736 started $(date -u +%H:%M) UTC 30 Nov: trial books made honest. Running: $(pgrep -fc '^/bin/bash /root/pe-builder/run_honest_books.sh') | free memory $(free -g | awk '/Mem/{print $7}') GB" >> /root/pe-queue/reports/running_now.md
+cd /root/pe-queue && git add reports/running_now.md && git commit -qm "running now: 736" -q && git pull -q --no-rebase --no-edit && env -u GITHUB_TOKEN git push -q
