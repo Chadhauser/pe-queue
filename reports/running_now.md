@@ -14,3 +14,4 @@ honest books session ended 2026-11-30 10:46 exit 0
 placer fast session ended 2026-11-30 13:44 exit 0
 profit honest session ended 2026-11-30 14:44 exit 0
 one real bet session ended 2026-11-30 14:48 exit 0
+745 done 18:54 UTC 30 Nov: standing rule 745 in the brief: 1
