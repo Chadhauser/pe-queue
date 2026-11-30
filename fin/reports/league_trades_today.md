@@ -25,14 +25,14 @@
 | 2026-11-30 | UAL | buy | 23 | 107.18 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-11-30 | ARKK | buy | 35 | 70.82 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-11-30 | MCD | sell | 8 | 279.05 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-11-30 | AMC | sell | 809 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-11-30 | ARM | sell | 14 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-11-30 | GME | sell | 97 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-11-30 | TLT | sell | 30 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-11-30 | AMC | sell | 809 | 3.08 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-11-30 | ARM | sell | 14 | 174.052857 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-11-30 | GME | sell | 97 | 25.83 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-11-30 | TLT | sell | 30 | 81.25 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-11-30 | AMGN | sell | 5 | 471.09 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-11-30 | PEP | sell | 17 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-11-30 | PDD | sell | 28 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-11-30 | GM | sell | 29 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-11-30 | TSLA | sell | 6 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-11-30 | JD | sell | 94 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
-| 2026-11-30 | QCOM | sell | 14 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
+| 2026-11-30 | PEP | sell | 17 | 142.491176 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-11-30 | PDD | sell | 28 | 87.26 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-11-30 | GM | sell | 29 | 83.78 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-11-30 | TSLA | sell | 6 | 409.145 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-11-30 | JD | sell | 94 | 26.465426 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
+| 2026-11-30 | QCOM | sell | 14 | 176.0 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
