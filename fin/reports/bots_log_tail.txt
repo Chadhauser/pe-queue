@@ -1,8 +1,3 @@
-2026-11-27 12:55:16 GET /positions/KC -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-11-27 12:55:16 GET /positions/ARIS -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-11-27 12:55:22 GET /positions/MEI -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-11-27 12:55:22 GET /positions/MUX -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-11-27 12:55:22 GET /positions/SKE -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-11-27 12:55:23 GET /positions/NEXA -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-11-27 12:55:23 GET /positions/LTBR -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-11-27 12:55:24 GET /positions/PDFS -> 404 {'code': 40410000, 'message': 'position does not exist'}
@@ -58,3 +53,8 @@
 2026-11-30 15:52:58 K7 new ['ATEN', 'GRDN']
 2026-11-30 15:55:13 GET /positions/CBIO -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-11-30 15:55:18 GET /positions/LIND -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-11-30 15:58:02 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-11-30 15:58:03 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-11-30 15:58:22 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-11-30 15:58:23 E1S {'note': 'no FOMC next (2026-12-01)'}
+2026-11-30 15:59:00 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
