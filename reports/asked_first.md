@@ -1,5 +1,5 @@
 ALL RECORDING, nothing needs you
-As of 30 Nov 06:58 UK. The asker checks 58 things every 5 min, plus 17 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 30 Nov 07:08 UK. The asker checks 58 things every 5 min, plus 17 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 
 FIXED WITHOUT YOU (last 24 h)
 - Betfair fast price stream: broke 30 Nov 05:10, noticed 30 Nov 05:05, fixed 30 Nov 06:05 by a restart. Lost: nothing recorded lost.
@@ -22,14 +22,14 @@ COULD NOT FIX
 - send_push_py: process not running (since 30 Nov 06:16). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 
 NEXT 3 HOURS
-- football: 8 events start (first 08:00). Recorded now, of those inside each feed's window: fast stream 7/7; order book 8/8
-- tennis: 15 events start (first 08:00). Recorded now, of those inside each feed's window: tennis prices 15/15
-- cricket: 3 events start (first 07:00). Recorded now, of those inside each feed's window: cricket prices 3/3
-- For information (they do not list every match): Smarkets 0/8; Matchbook 0/8; live facts 1/1
+- football: 11 events start (first 08:00). Recorded now, of those inside each feed's window: fast stream 8/8; order book 8/8; extra market types 1/1
+- tennis: 19 events start (first 08:00). Recorded now, of those inside each feed's window: tennis prices 19/19
+- cricket: 2 events start (first 07:30). Recorded now, of those inside each feed's window: cricket prices 2/2
+- For information (they do not list every match): Smarkets 0/11; Matchbook 0/11; live facts 1/1
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
 - no markets decided yet under the 733 rule
 
-Checks: database 39/100 connections, up since 27 Nov 05:47; disk 766 GB free; memory 15.0 GB free; clock synced yes (+0.1 s v Betfair); Betfair login 06:58.
+Checks: database 39/100 connections, up since 27 Nov 05:47; disk 766 GB free; memory 7.9 GB free; clock synced yes (+0.1 s v Betfair); Betfair login 06:58.
 Watchman/breaks lines read this pass: 8; ack; ack; ack; ack; ack; ack; ack; ack

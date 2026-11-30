@@ -33,3 +33,22 @@ Every late block (UTC, decision moment = kick-off minus 2 min):
 - The mechanic backstop was not stopped on purpose this session.
 
 Tests added: 4, all pass (catch-up boundaries; read-ahead = full read on a known table; same 7 picks on the 29 Nov 13:00 block, read at the moment under 3 s; supervisor rules).
+
+## 4. ONE-SHOT RACING TEST, DRY ONLY - RUNNING (built and tested; the 3 dry races run 11:55, 12:25, 12:40 UTC)
+- **What it is:** /root/pe-real/oneshot.py. It places one £2 back on one named runner in one UK race, at 1000 so it does not match, lapsing at the off. It goes through placer.py with every check. It writes the exact request it would send (POST to Betfair's order URL, the order itself) and the time of each step.
+- **What it takes:** only an instruction file in /root/pe-real/oneshot, owned by root, with five lines: header, date, market, runner, mode. It refuses:
+  - a stake, a price, a side or a second market in the file;
+  - another day, or a race that is not GB horse racing or not a win market;
+  - a runner whose name doesn't match Betfair, or less than 60 s before the off;
+  - real mode (this build is dry only: a code change you would approve).
+- **Stake and price are fixed:** £2.00 and 1000 are literals in placer.py. The placer refuses a race test at anything else, and the sender re-checks both itself.
+- **Once only:** each file is claimed in real.oneshot_runs, unique on the file and on market + day + mode. A second run is refused. The file is kept, renamed .used.
+- **The switch:** it is read before and after (OFF file, ON file, real.gate, real.control), never written, and both readings are stored and compared.
+- **Tests:** 5 new, all pass:
+  - a dry run writes BACK LIMIT £2.00 at 1000 LAPSE, nothing sent, switch unchanged;
+  - runs once only;
+  - 13 ways of pointing it elsewhere, all refused;
+  - with every switch condition on in a test world: £3 and 1.5 refused, £2 at 1000 = exactly one send to the fake sender;
+  - the real sender refuses a wrong race-test body before the network.
+- **Today's 3 dry races** (instruction files written for this proof): Ayr 12:00 Stay Hopeful (1.266178717), Ayr 12:30 Brecharnon (1.266178724), Plumpton 12:45 Onewayortother (1.266178622). The rows go here when they have run.
+- **Your rule on approval:** placer.py changed. The 07:10 hourly check flagged it as a BREAK, correctly. Its approved checksum is now updated under this order, with the old one kept in placer.approved. Limits unchanged.
