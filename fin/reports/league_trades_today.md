@@ -51,3 +51,4 @@
 | 2026-11-30 | V | sell | 5 | 426.688 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-11-30 | LCID | buy | 957 | 2.6 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-11-30 | NFLX | buy | 41 | 60.94122 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-11-30 | MS | buy | 14 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
