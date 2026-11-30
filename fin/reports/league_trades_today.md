@@ -52,3 +52,12 @@
 | 2026-11-30 | V | sell | 5 | 426.688 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-11-30 | NFLX | buy | 41 | 60.94122 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-11-30 | MS | buy | 14 | 173.79 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-11-30 | SBUX | sell | 22 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-11-30 | TGT | sell | 14 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-11-30 | XOM | sell | 15 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-11-30 | DIS | sell | 19 | 128.4 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-11-30 | CVX | sell | 11 | 213.55 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-11-30 | T | sell | 107 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-11-30 | JNJ | sell | 9 | 273.84 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-11-30 | MA | sell | 3 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-11-30 | ABBV | sell | 8 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
