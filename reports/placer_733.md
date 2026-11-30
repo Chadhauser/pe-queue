@@ -56,7 +56,7 @@ Tests added: 4, all pass (catch-up boundaries; read-ahead = full read on a known
 - **Your rule on approval:** placer.py changed. The 07:10 hourly check flagged it as a BREAK, correctly. Its approved checksum is now updated under this order, with the old one kept in placer.approved. Limits unchanged.
 
 ## 2. THE TRIAL'S OWN RECORD - DONE. T1 does not stand.
-**How I tested it.** Every T1 trial order since 22 Nov, 802 of them, was decided again with the trial's own loader and selection code, on prices stamped up to its own moment (kick-off minus 2 min) and nothing later. Then I replayed T1 honestly on every football match-result market, 22-29 Nov: 2,027 markets, each decided at its own moment, like the dry runner.
+**How I tested it.** Every T1 trial order since 22 Nov, 802 of them, was decided again with the trial's own loader and selection code, on prices stamped up to its own moment (kick-off minus 2 min) and nothing later. Then I replayed T1 honestly on every football match-result market, 22-29 Nov: 1,559 markets (244+107+158+125+94+160+374+297 by day), each decided at its own moment, like the dry runner.
 
 **Look-ahead in the picks themselves: small.**
 - 800 of 802 reproduce exactly (same runner, price and moment). The 2 that don't: a match the trial ordered twice at one moment (Mlada Boleslav 2.72, then Sigma Olomouc 2.70, written 20 min apart), and Ind Medellin.
