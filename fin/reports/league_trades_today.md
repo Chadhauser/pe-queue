@@ -14,16 +14,16 @@
 | 2026-11-30 | WFC | buy | 30 | 82.109 | 81.57 | stop | -16.17 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | JPM | buy | 7 | 325.8 | 323.81 | stop | -13.93 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | UAL | buy | 23 | 107.18 | 106.06 | stop | -25.76 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-11-30 | ARKK | buy | 35 | 70.82 | 70.147714 | stop | -23.53 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-11-30 | DE | buy | 3 | 658.643333 | 652.71 | stop | -17.8 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-11-30 | MS | buy | 14 | 174.0 | 172.72 | stop | -17.92 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | WYNN | buy | 28 | 87.528214 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | PYPL | buy | 42 | 58.502857 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-11-30 | DE | buy | 3 | 658.643333 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-11-30 | MS | buy | 14 | 174.0 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-11-30 | XOM | buy | 15 | 163.02 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-11-30 | CAT | buy | 4 | 578.6175 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-11-30 | GS | buy | 3 | 830.183333 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-11-30 | GE | buy | 7 | 327.785714 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-11-30 | MU | buy | 3 | 688.34 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-11-30 | ARKK | buy | 35 | 70.82 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-11-30 | MCD | sell | 8 | 279.05 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-11-30 | AMC | sell | 809 | 3.08 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-11-30 | ARM | sell | 14 | 174.052857 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
@@ -49,5 +49,5 @@
 | 2026-11-30 | COST | sell | 2 | 1087.31 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-11-30 | PFE | sell | 87 | 28.41 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-11-30 | V | sell | 5 | 426.688 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-11-30 | LCID | buy | 957 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
-| 2026-11-30 | NFLX | buy | 41 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-11-30 | LCID | buy | 957 | 2.6 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-11-30 | NFLX | buy | 41 | 60.94122 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
