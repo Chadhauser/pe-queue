@@ -364,3 +364,5 @@
 2026-11-30T04:20 BREAK: tennis silent 6 hours on stream_ticks; rugby_union silent 6 hours on ip_tape; tennis silent 6 hours on ip_tape; bot process not running;
 2026-11-30T05:20 BREAK: tennis silent 6 hours on stream_ticks; rugby_union silent 6 hours on ip_tape; tennis silent 6 hours on ip_tape; bot process not running;
 2026-11-30T06:20 BREAK: tennis silent 6 hours on stream_ticks; rugby_union silent 6 hours on ip_tape; tennis silent 6 hours on ip_tape; bot process not running;
+2026-11-30T07:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 2be811a3feaf vs 1a4b5dc7f90a)
+2026-11-30T07:20 BREAK: tennis silent 6 hours on stream_ticks; ice_hockey silent 6 hours on ip_tape; rugby_union silent 6 hours on ip_tape; tennis silent 6 hours on ip_tape; bot process not running;
