@@ -384,3 +384,4 @@
 2026-11-30T21:20 BREAK: no bot bets in 6 hours while football is on (65 match-odds markets on the tape); golf silent 6 hours on ip_tape; bot process not running;
 2026-11-30T21:37 BREAK: memory: grid_recorded.py (pid 453608) holds 5.4 GB, over the 5 GB line (order 741 memory guard)
 2026-11-30T22:20 BREAK: no bot bets in 6 hours while football is on (59 match-odds markets on the tape); esports silent 6 hours on ip_tape; golf silent 6 hours on ip_tape; bot process not running;
+2026-11-30T23:20 BREAK: esports silent 6 hours on ip_tape; golf silent 6 hours on ip_tape; bot process not running;
