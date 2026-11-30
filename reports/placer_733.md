@@ -1,6 +1,8 @@
 No real order was placed. Switch OFF: REAL_MONEY_OFF present yes, ON file absent yes, real.gate rows 0, T1 control row disabled, real-mode rows 0, order calls to the exchange by this job: 0.
 
-TIER ONE (trading). Money: £0 real (nothing can be sent). Order 733, 30 Nov 2026. Progress: 1 DONE; 4, 2, 3 next.
+**T1 DOES NOT STAND (item 2).** Published: +£3,509.83 (+18.2 per £100). With every order the trial wrote settled by Betfair's own result: **-£496.40 on £28,179.83, -1.8 per £100.** The trial never settled 218 orders, and 161 of them were losers. Do not let T1 (or FS1) clear its entry bar until the fix below lands; the trial file says T1 is about 2 days from it.
+
+TIER ONE (trading). Money: £0 real (nothing can be sent). Order 733, 30 Nov 2026. Progress: 1 DONE, 4 RUNNING (races at 11:55-12:40 UTC), 2 DONE, 3 next.
 
 ## 1. WHY IT STOPPED - DONE
 **It never stopped.** The dry runner ran unbroken from 28 Nov 06:01 UTC to 30 Nov 06:58 UTC (one process, no exit in its log). The words "not running then" were wrong. It was **late**: each decision re-read the whole day of prices for its markets, taking 5-13 s, and it began 4 s after the moment, so busy blocks ended 9-16 s after it. Past 9 s the runner gave up.
@@ -52,3 +54,55 @@ Tests added: 4, all pass (catch-up boundaries; read-ahead = full read on a known
   - the real sender refuses a wrong race-test body before the network.
 - **Today's 3 dry races** (instruction files written for this proof): Ayr 12:00 Stay Hopeful (1.266178717), Ayr 12:30 Brecharnon (1.266178724), Plumpton 12:45 Onewayortother (1.266178622). The rows go here when they have run.
 - **Your rule on approval:** placer.py changed. The 07:10 hourly check flagged it as a BREAK, correctly. Its approved checksum is now updated under this order, with the old one kept in placer.approved. Limits unchanged.
+
+## 2. THE TRIAL'S OWN RECORD - DONE. T1 does not stand.
+**How I tested it.** Every T1 trial order since 22 Nov, 802 of them, was decided again with the trial's own loader and selection code, on prices stamped up to its own moment (kick-off minus 2 min) and nothing later. Then I replayed T1 honestly on every football match-result market, 22-29 Nov: 2,027 markets, each decided at its own moment, like the dry runner.
+
+**Look-ahead in the picks themselves: small.**
+- 800 of 802 reproduce exactly (same runner, price and moment). The 2 that don't: a match the trial ordered twice at one moment (Mlada Boleslav 2.72, then Sigma Olomouc 2.70, written 20 min apart), and Ind Medellin.
+- The comparer's 6 (9 by now) "findings":
+  - 3 were the comparer looking too early: the trial writes orders up to 28 min late;
+  - 4 are matches an honest trial orders and the trial never did;
+  - 2 are the two above.
+
+**The real fault: the money-matched figure includes money matched later.**
+- cache.py sorts by market, runner, time (line 59), then adds up matched money in that order (line 64). So a runner's "£ matched so far" includes other runners' money from later on.
+- Known answer: runner 2 at 10:01 shows £4,000 instead of £1,000, because £3,000 matched on runner 1 at 10:05 is added in.
+- T1's "under £5,000" filter uses this figure, with two effects:
+  - at writing time, 31 matches near the line were wrongly left out and 3 wrongly put in;
+  - **at settling time, much worse.** An order is settled only if the selection code picks it again at a later cut (papertrader.py:138). After the match, the figure is far over £5,000, so the order is never picked again and never settled.
+- Shown on 3 open losers. Picked at their moment, then 3 h later "not picked": £5,720, £11,898 and £18,689 matched. Busy matches, often upsets, drop out.
+
+**T1, 22-29 Nov (8 days; halves 22-25 / 26-29 Nov; 2% commission on net winnings; my settlement matches the trial's own on all 581 it settled, £0.00 apart):**
+| | orders | markets | £ | per £100 | 22-25 Nov | 26-29 Nov |
+|---|---|---|---|---|---|---|
+| Published | 581 | 580 | +3,509.83 | +18.2 | +28.9 | +10.7 |
+| Published minus the 2 not reproducible | 580 | 580 | +3,495.72 | +18.1 | +28.9 | +10.6 |
+| Every order it wrote, settled by Betfair | 799 | 797 | **-496.40** | **-1.8** | +4.3 | -6.0 |
+| Honest: each market decided at its moment | 817 | 817 | **-601.23** | **-2.1** | +3.3 | -6.1 |
+- Plainly: T1 does not stand. It loses after commission overall and in the second half. The dry run that matched it (227 of 298) matched a rule whose published result was wrong.
+
+**Every other rule, the same tests:**
+- **Same moment:** FS1 229/229, FS2 5/5, T2 318/318, T3 542/542, M4 34/34, M5 15/15, M6 103/103, M7 45/45 all reproduce. I8 has no orders.
+- **Hidden open orders:**
+  - FS1: published +16.3 per £100 → -7.6 with all 229 settled (107 left open lost £1,107.82). It does not stand either.
+  - T3 (already dropped): -0.8 → -2.4.
+  - T2 (dropped): 18 left open, -£189.63 on result alone.
+  - M4-M7, FS2, A+P and C: none hidden. M5 +33.0 and M7 +6.1 per £100 are on 15 and 45 orders.
+- **The late-under rules** (A, A+P, A+P+S, B, C, C+S) are a separate program. Reading its code: price, score and goal predictor are each read up to the order's own moment. Three small leaks, not yet sized:
+  - late_under.py:94-95 (kick-off taken from the last pre-off tick before the cut);
+  - late_under.py:120 (half-time from any first-half sweep up to the cut);
+  - ip_map.py:42 (runner count over the whole window).
+- Not done: the late-under rules were not re-run order by order, and trade exits were not re-priced.
+
+**The builder order (not applied: /root/pe-sports/grid was not edited). Every one of these changes results, deliberately:**
+1. **cache.py:64.** Add up matched money in time order. Before the frame, add `o = s.sort_values(['market_id', 'ts_recv'], kind='stable').index; volt = inc.loc[o].groupby(s.market_id.loc[o], observed=True).cumsum().reindex(s.index)`, then use `vol=volt.values`. Why: line 59 sorts by runner, so the sum takes in other runners' later money.
+   - The same fix goes in grid_recorded.py:79 (the league's one test). Every row there with a money filter is affected.
+2. **papertrader.py:138.** Settle from the table, not from the re-run. Every open trial_trades row of day D whose market has a WINNER in book_result settles: our runner WINNER = won, REMOVED = void, otherwise lost (profit_of). Why: re-running the selection after the event drops exactly the orders whose figures moved.
+3. **trial.py:74-75.** Decide each kick-off at its own moment: `CA.load_betfair(cut=<the moment>)` on that kick-off's markets, as t1_live.decide does with its read-ahead. The day-wide load at now - 60 s stays for settling only. Why: the start time (cache.py:57-58), the market facts and the money figure must not see rows from after the moment.
+   - Also papertrader.py:33: make the key (way_id, mid, side, placed_at), without sel, so one match can't get a second pick at the same moment.
+4. **The late-under fixes:**
+   - late_under.py:94-95: take `pre` only from ticks before the first in-play tick;
+   - late_under.py:120: `fhm = E[E.mkt.isin(S.FH) & (E.ts <= ko + 60 min)]`;
+   - ip_map.py:42: count the runners seen up to each row's time.
+   - Then re-run A+P, C and A+P+S from 24 Nov.
