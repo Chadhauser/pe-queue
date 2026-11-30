@@ -1,6 +1,6 @@
-# The full grid, stage 2: recorded prices - 2026-11-30 21:48 UTC
+# The full grid, stage 2: recorded prices - 2026-11-30 22:29 UTC
 
-**RESTATED 30 Nov 2026 (order 741): grid figures published before 30 Nov could move with the order the database returned rows in.** When two feeds quoted one runner at the same instant, which one the grid used was left to row order; on 27 Nov the same Betfair rows gave __RANGE27__. Now the rule is fixed: earliest received, then the fixed feed order (live stream, then in-play tape, then book snapshot), and handicap-line markets (one runner id, several lines, no line recorded) are left out and counted. Every day below was re-run under it; 27 Nov is now __NEW27__ (__WAS27__ before). Betfair days are read one kick-off block at a time (28 Nov peak 1.8 GB, was 16 GB).
+**RESTATED 30 Nov 2026 (order 741): grid figures published before 30 Nov could move with the order the database returned rows in; on 27 Nov the same Betfair rows gave -£180,824.72, -£183,376.63 or -£182,768.12 over all slices depending on that order (a £2,551.91 spread; published: -£180,518.01).** Now fixed: earliest received, then a fixed feed order (live stream, in-play tape, book snapshot); 27 Nov is -£185,058.90 whatever the order. Handicap-line markets (one runner id, several lines, no line recorded, so they cannot be priced or settled) are left out and counted: on Betfair 15-28 Nov they had shown +£837,540, which was not real. Every day below was re-run under the rule. The 124 league ways on handicap markets rest on the same quotes (next job).
 
 **NOT BELIEVABLE, 30 Nov 2026 (order 736): every in-play row below.** The grid places its in-play moments (first, middle, last third) as a share of each market's in-play time up to its LAST quote, which it could not know then; a market that closes at an event (over/under 0.5 at the first goal, first-half markets at a goal or half time) puts 'the last third' just before that event. It also takes an in-play price up to 1/12 of that time old (about 8 minutes; Smarkets and Matchbook are polled about once a minute). Re-run through the league's one test (fixed moments, price under 15 s old): over/under 0.5 lay-then-back +61.88 -> -82.60 per £100, first-half 0.5 +37.53 -> -1.88. The Smarkets in-play rows still show a profit there but rest on once-a-minute quotes and are UNVERIFIED (no fill can be tested without an order). Pre-start rows on Betfair: the 'depth' band used a money figure that added other runners' later money before 30 Nov (fixed in grid_recorded.py; every day was re-run with the fix on 30 Nov, order 741).
 
@@ -8,11 +8,11 @@ Real prices on offer: back at the best back, lay at the best lay, only with £2+
 
 ## Coverage
 
-- recorded:betfair: 31 days (2026-10-31 to 2026-11-30), 86,265 markets recorded, 4,599 unsettled or void and left out, 243,255 runners priced.
+- recorded:betfair: 31 days (2026-10-31 to 2026-11-30), 86,265 markets recorded, 4,596 unsettled or void and left out, 243,030 runners priced.
 - recorded:matchbook: 28 days (2026-11-03 to 2026-11-30), 3,858 markets recorded, 2,195 unsettled or void and left out, 4,970 runners priced.
 - recorded:smarkets: 28 days (2026-11-03 to 2026-11-30), 161,631 markets recorded, 60,074 unsettled or void and left out, 34,428 runners priced.
 
-Slices tested: 83,788. With 300+ bets: 4,634. Profitable in both halves: 342. Never lost a bet (flagged, not ranked): 4.
+Slices tested: 82,593. With 300+ bets: 4,634. Profitable in both halves: 344. Never lost a bet (flagged, not ranked): 4.
 
 ## Top 25 surviving slices by £ a month at the real stake
 
@@ -80,14 +80,14 @@ Slices tested: 83,788. With 300+ bets: 4,634. Profitable in both halves: 342. Ne
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | betfair | football | FIRST_HALF_GOALS_05 | in-play, middle third | 60-70% | offer back | price rising | thin | 333 | +45.18 | +44.83 | +45.48 | 16 | £7,376 |
 | 2 | betfair | football | FIRST_HALF_GOALS_05 | in-play, middle third | 30-40% | offer lay | price falling | thin | 308 | +46.28 | +47.55 | +45.24 | 16 | £6,989 |
-| 3 | betfair | horse_racing | WIN | in-play, first third | 0-10% | offer back | price falling | deep | 438 | +14.27 | +1.32 | +26.42 | 27 | £3,065 |
-| 4 | betfair | football | OVER_UNDER_25 | 1 hour before | 50-60% | offer back | no earlier price | thin | 534 | +8.61 | +8.25 | +8.91 | 18 | £2,255 |
-| 5 | betfair | football | OVER_UNDER_15 | in-play, first third | 70-80% | offer back | price rising | thin | 321 | +6.11 | +5.83 | +6.37 | 14 | £962 |
-| 6 | betfair | football | OVER_UNDER_15 | in-play, first third | 20-30% | offer lay | price falling | thin | 331 | +4.61 | +5.08 | +4.19 | 14 | £748 |
-| 7 | betfair | football | FIRST_HALF_GOALS_05 | in-play, middle third | 50-60% | offer back | price rising | thin | 358 | +3.61 | +7.17 | +0.25 | 13 | £634 |
-| 8 | betfair | football | FIRST_HALF_GOALS_05 | 1 hour before | 70-80% | offer back | no earlier price | thin | 428 | +1.94 | +3.97 | +0.84 | 20 | £407 |
-| 9 | betfair | football | OVER_UNDER_45 | 1 hour before | 80-90% | offer back | no earlier price | thin | 315 | +2.51 | +5.16 | +0.70 | 21 | £388 |
-| 10 | betfair | horse_racing | WIN | 2 minutes before | 0-10% | offer lay | price falling | deep | 469 | +1.21 | +0.74 | +1.64 | 28 | £278 |
+| 3 | betfair | horse_racing | WIN | in-play, first third | 0-10% | offer back | price falling | deep | 445 | +14.79 | +2.79 | +26.42 | 27 | £3,227 |
+| 4 | betfair | football | MATCH_ODDS | 1 hour before | 20-30% | offer back | no earlier price | medium | 401 | +13.00 | +1.85 | +22.46 | 27 | £2,557 |
+| 5 | betfair | football | OVER_UNDER_25 | 1 hour before | 50-60% | offer back | no earlier price | thin | 534 | +8.61 | +8.25 | +8.91 | 18 | £2,255 |
+| 6 | betfair | football | OVER_UNDER_15 | in-play, first third | 70-80% | offer back | price rising | thin | 321 | +6.11 | +5.83 | +6.37 | 14 | £962 |
+| 7 | betfair | football | OVER_UNDER_15 | in-play, first third | 20-30% | offer lay | price falling | thin | 331 | +4.61 | +5.08 | +4.19 | 14 | £748 |
+| 8 | betfair | football | FIRST_HALF_GOALS_05 | in-play, middle third | 50-60% | offer back | price rising | thin | 358 | +3.61 | +7.17 | +0.25 | 13 | £634 |
+| 9 | betfair | football | FIRST_HALF_GOALS_05 | 1 hour before | 70-80% | offer back | no earlier price | thin | 428 | +1.94 | +3.97 | +0.84 | 20 | £407 |
+| 10 | betfair | football | OVER_UNDER_45 | 1 hour before | 80-90% | offer back | no earlier price | thin | 315 | +2.51 | +5.16 | +0.70 | 21 | £388 |
 
 Note: slices overlap (the same bet sits in many slices), so £ a month does NOT add up across rows.
 
@@ -98,6 +98,6 @@ Note: slices overlap (the same bet sits in many slices), so £ a month does NOT 
 | betfair | 1 hour before | 139,726 | 35,284 (25%) | 139,726 | 40,842 (29%) |
 | betfair | 10 minutes before | 140,849 | 20,506 (15%) | 140,849 | 27,968 (20%) |
 | betfair | 2 minutes before | 65,730 | 20,828 (32%) | 65,730 | 24,652 (38%) |
-| betfair | in-play, first third | 125,167 | 54,576 (44%) | 125,167 | 58,450 (47%) |
-| betfair | in-play, last third | 74,787 | 34,962 (47%) | 74,787 | 39,696 (53%) |
-| betfair | in-play, middle third | 110,929 | 54,914 (50%) | 110,929 | 58,383 (53%) |
+| betfair | in-play, first third | 125,036 | 54,476 (44%) | 125,036 | 58,357 (47%) |
+| betfair | in-play, last third | 74,714 | 34,903 (47%) | 74,714 | 39,647 (53%) |
+| betfair | in-play, middle third | 110,798 | 54,803 (49%) | 110,798 | 58,291 (53%) |
