@@ -1,10 +1,10 @@
-BROKEN NOW: coherence_paper (last output 8 h 40 min ago (limit 360 min while events are on))
-As of 01 Dec 07:41 UK. The asker checks 59 things every 5 min, plus 21 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+BROKEN NOW: coherence_paper (last output 9 h 0 min ago (limit 360 min while events are on))
+As of 01 Dec 08:01 UK. The asker checks 59 things every 5 min, plus 21 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 10.3 GB at 04:14Z; biggest process 2.6 GB (grid_recorded.py) at 04:12Z; kills: 0 server-wide, 0 inside a capped box; swap 0.0 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 13 breakdowns (1 critical, 12 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 5, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 75, live events 0, ESPN facts 0. Slowest fix: tennisscore 6 h 53 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)); tennisscore (noticed after 403.2 min (target 30); fixed after 413.2 min (target 60)); coherence_paper (still broken, 185 min). Fire drill: 1 freezes on purpose (0 missed a target); their minutes are inside the lost counts.
+LAST 24 H: 13 breakdowns (1 critical, 12 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 5, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 70, live events 0, ESPN facts 0. Slowest fix: tennisscore 6 h 53 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)); tennisscore (noticed after 403.2 min (target 30); fixed after 413.2 min (target 60)); coherence_paper (still broken, 205 min).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, gs2b, v3_recorder, xgstats.
 Daily (the last line of each day; today updates every pass):
-- Tue 01 Dec: 13 breakdowns (1 critical, 12 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 5, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 75, live events 0, ESPN facts 0. Slowest fix: tennisscore 6 h 53 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)); tennisscore (noticed after 403.2 min (target 30); fixed after 413.2 min (target 60)); coherence_paper (still broken, 185 min). Fire drill: 1 freezes on purpose (0 missed a target); their minutes are inside the lost counts.
+- Tue 01 Dec: 13 breakdowns (1 critical, 12 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 5, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 70, live events 0, ESPN facts 0. Slowest fix: tennisscore 6 h 53 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)); tennisscore (noticed after 403.2 min (target 30); fixed after 413.2 min (target 60)); coherence_paper (still broken, 205 min).
 - Mon 30 Nov: 10 breakdowns (1 critical, 9 minor; 3 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 0, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 5, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); xgstats (still broken, 86 min). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
 
 FIXED WITHOUT YOU (last 24 h)
@@ -16,19 +16,19 @@ FIXED WITHOUT YOU (last 24 h)
 - Financial trading bots tick [minor]: broke 14:44, noticed 15:10, first fix -, fixed 15:25 by a repair session. On target.
 - Live match facts from API-Football [minor]: broke 13:40, noticed 14:05, first fix -, fixed 14:25 by came back by itself. On target.
 - Financial trading bots tick [minor]: broke 18:15, noticed 14:00, first fix -, fixed 14:18 by a repair session. MISSED: noticed after 4065.0 min (target 30); fixed after 4083.3 min (target 60).
-- 5 alarms were a recorder with nothing to record (idle), closed with no action and no data lost (not listed).
+- 4 alarms were a recorder with nothing to record (idle), closed with no action and no data lost (not listed).
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 
 COULD NOT FIX
-- coherence_paper: last output 8 h 40 min ago (limit 360 min while events are on) (since 01 Dec 06:00). Tried: fix_tried: stopped its python process [3662515] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 20 min after: stopped its python process [3662515] so its own wr / session_started: minor repair session started (pid 3518714, 60 min, brief /root/pe-asker/sessions / session_ended: repair session ended and the output is still not fresh: last output 6 h 55 min a / fix_tried: stopped its python process [3483758] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 20 min after: stopped its python process [3483758] so its own wr / session_started: minor repair session started (pid 1255631, 60 min, brief /root/pe-asker/sessions / session_ended: repair session ended and the output is still not fresh: last output 7 h 33 min a. Needs: two attempts today failed: needs a person.
+- coherence_paper: last output 9 h 0 min ago (limit 360 min while events are on) (since 01 Dec 06:00). Tried: fix_tried: stopped its python process [3662515] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 20 min after: stopped its python process [3662515] so its own wr / session_started: minor repair session started (pid 3518714, 60 min, brief /root/pe-asker/sessions / session_ended: repair session ended and the output is still not fresh: last output 6 h 55 min a / fix_tried: stopped its python process [3483758] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 20 min after: stopped its python process [3483758] so its own wr / session_started: minor repair session started (pid 1255631, 60 min, brief /root/pe-asker/sessions / session_ended: repair session ended and the output is still not fresh: last output 7 h 33 min a. Needs: two attempts today failed: needs a person.
 - Paused on purpose and silent (not acted on): player
 
 NEXT 3 HOURS
-- football: 20 events start (first 08:30). Recorded now, of those inside each feed's window: fast stream 8/8; order book 13/13; extra market types 6/6
-- tennis: 40 events start (first 08:00). Recorded now, of those inside each feed's window: tennis prices 40/40
-- cricket: 2 events start (first 08:00). Recorded now, of those inside each feed's window: cricket prices 2/2
+- football: 28 events start (first 08:30). Recorded now, of those inside each feed's window: fast stream 8/8; order book 20/20; extra market types 6/6
+- tennis: 42 events start (first 08:25). Recorded now, of those inside each feed's window: tennis prices 42/42
+- cricket: 1 events start (first 08:10). Recorded now, of those inside each feed's window: cricket prices 1/1
 - In play now (football match odds): fast stream 1/1; order book 1/1
-- For information (they do not list every match): Smarkets 0/20; Matchbook 4/20; live facts 6/6
+- For information (they do not list every match): Smarkets 0/28; Matchbook 4/28; live facts 7/7
 - Kick-offs in the last 3 h: 1 of 1 football matches had a stream price at the off (1 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
@@ -43,5 +43,5 @@ FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5
 - mbvol (minor): frozen 07:20:55, noticed +19.1 min, first fix +24.2 min, fixed +29.1 min: PASS
 - iptape (critical, re-test): frozen 07:51:03, noticed +3.0 min, first fix +4.1 min, fixed +6.0 min: PASS
 
-Checks: database 37/100 connections, up since 27 Nov 05:47; disk 751 GB free; memory 13.7 GB free; clock synced yes (+0.3 s v Betfair); Betfair login 07:31.
+Checks: database 37/100 connections, up since 27 Nov 05:47; disk 751 GB free; memory 13.6 GB free; clock synced yes (+0.3 s v Betfair); Betfair login 07:31.
 Watchman/breaks lines read this pass: 3; ack; ack; ack
