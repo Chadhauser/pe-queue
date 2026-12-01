@@ -1,13 +1,22 @@
 # Exchange crosses, dry taker (British and Irish racing, win and place)
 
-**DRY: 0 crosses the taker would have taken today, £0.00 locked after 2% commission** (none yet). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £0.00; on its Select tier (3%) £0.00. Nothing was sent: no account exists.
+**DRY: 9 crosses the taker would have taken today, £2.12 locked after 2% commission** (smarkets 9 for £2.12). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £1.01; on its Select tier (3%) £-1.36. Nothing was sent: no account exists.
 
-*01 Dec 2026 11:21 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 11:21:11 UTC) and the Betfair racing stream from 60 minutes before the off (alive 11:21:10 UTC, 15 markets held, 1455 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
+*01 Dec 2026 11:51 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 11:51:11 UTC) and the Betfair racing stream from 60 minutes before the off (alive 11:50:58 UTC, 27 markets held, 9413 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
 
 **Before any account: Smarkets' API terms forbid "latency arbitrage", which is what this is. Matchbook needs express permission. See the measurement below.**
 
 | Time (UK) | Exchange | Market | Course | Runner | Their order | Betfair order | Bank theirs / Betfair | Locked | Result |
 |---|---|---|---|---|---|---|---|---|---|
+| 11:35:41 | smarkets | PLACE | Clonmel | Attaho | lay 2.78 £4.82 | back 2.92 £4.62 | £9 / £5 | £0.11 | open |
+| 11:40:11 | smarkets | WIN | Clonmel | The Stags | lay 4.60 £5.83 | back 4.80 £5.65 | £21 / £6 | £0.06 | open |
+| 11:45:11 | smarkets | WIN | Clonmel | Nells Princess | back 4.70 £13.84 | lay 4.50 £14.29 | £14 / £50 | £0.16 | open |
+| 11:48:11 | smarkets | WIN | Clonmel | The Stags | back 4.60 £2.84 | lay 4.30 £3.00 | £3 / £10 | £0.10 | open |
+| 11:48:11 | smarkets | PLACE | Clonmel | Tribal Thunder | lay 2.20 £9.39 | back 2.28 £9.08 | £11 / £9 | £0.12 | open |
+| 11:48:41 | smarkets | WIN | Clonmel | Nells Princess | back 4.40 £15.19 | lay 4.10 £16.13 | £15 / £50 | £0.61 | open |
+| 11:49:11 | smarkets | PLACE | Clonmel | Marine Tycoon | back 2.80 £4.85 | lay 2.70 £5.00 | £5 / £8 | £0.05 | open |
+| 11:49:41 | smarkets | PLACE | Clonmel | Felix Unger | lay 2.82 £16.28 | back 3.05 £15.15 | £30 / £15 | £0.81 | open |
+| 11:49:41 | smarkets | PLACE | Clonmel | Felix Unger | lay 2.12 £3.09 | back 2.24 £2.93 | £3 / £3 | £0.10 | open |
 
 ## The measurement behind it (order 747, item 2)
 
