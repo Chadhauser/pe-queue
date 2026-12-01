@@ -1,8 +1,8 @@
 ALL RECORDING, nothing needs you
-As of 01 Dec 03:01 UK. The asker checks 59 things every 5 min, plus 21 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 01 Dec 03:21 UK. The asker checks 59 things every 5 min, plus 21 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 12.0 GB at 00:03Z; biggest process 1.8 GB (ignore) at 01:03Z; kills: 0 server-wide, 0 inside a capped box; swap 1.6 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 11 breakdowns (1 critical, 10 minor; 2 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 1, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 5, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
-TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): bookrec, brain_stats, espn, v3_recorder, xgstats.
+TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60.
 Daily (the last line of each day; today updates every pass):
 - Tue 01 Dec: 11 breakdowns (1 critical, 10 minor; 2 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 1, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 5, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
 - Mon 30 Nov: 10 breakdowns (1 critical, 9 minor; 3 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 0, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 5, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); xgstats (still broken, 86 min). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
@@ -21,7 +21,6 @@ FIXED WITHOUT YOU (last 24 h)
 
 COULD NOT FIX
 - none
-- Paused on purpose and silent (not acted on): player
 
 NEXT 3 HOURS
 - Kick-offs in the last 3 h: 2 of 2 football matches had a stream price at the off (2 with a tick in the last 30 s).
@@ -39,4 +38,4 @@ FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5
 - iptape (critical, re-test): frozen 07:51:03, noticed +3.0 min, first fix +4.1 min, fixed +6.0 min: PASS
 
 Checks: database 37/100 connections, up since 27 Nov 05:47; disk 752 GB free; memory 14.9 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 01:21.
-Watchman/breaks lines read this pass: 5; ack; ack; ack; ack; ack
+Watchman/breaks lines read this pass: 4; ack; ack; ack; ack
