@@ -1,7 +1,3 @@
-2026-11-30 15:50:10 K4 exit NAKA
-2026-11-30 15:50:11 K4 exit ALMU
-2026-11-30 15:50:12 K4 exit PRE
-2026-11-30 15:50:13 K4 exit FCUV
 2026-11-30 15:50:14 K4 exit OMEX
 2026-11-30 15:50:15 K4 exit FWDI
 2026-11-30 15:50:16 K4 exit BUUU
@@ -58,3 +54,7 @@
 2026-12-01 15:52:40 K7 exit BHC
 2026-12-01 15:52:41 K7 exit ENR
 2026-12-01 15:52:43 K7 exit AZTA
+2026-12-01 15:55:20 GET /positions/PRGS -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-01 15:55:20 GET /positions/BRUN -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-01 15:55:24 GET /positions/MLTX -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-01 15:55:24 GET /positions/LINC -> 404 {'code': 40410000, 'message': 'position does not exist'}
