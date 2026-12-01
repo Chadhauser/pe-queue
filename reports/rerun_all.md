@@ -1,0 +1,31 @@
+**Nothing is confirmed alive yet: page 1 of the rerun, find third only.** Best single way and best combination: not known until the check and confirm thirds finish (running now; next page by 04:30 UTC). No row may be called alive on one third.
+
+*Page 1, 1 Dec 2026 23:25 UTC. Tier one. Money: £0 real; paper only, no order call made. Data health: all four recorders live (stream, in-play tape, book snapshots, Smarkets/Matchbook tape: last write 23:20 UTC 1 Dec); every day 31 Oct-30 Nov now has a day file (20-30 Nov were built tonight in kick-off blocks, peak 1.2 GB).*
+
+**What changed in the engine (all re-tested by hand first, 16 of 16 known answers pass):**
+- Our order now lands 200 ms after the decision, plus Betfair's own in-play delay (racing 1 s, tennis 3 s, football and the rest 5 s). A take only fills if the price is still there when it lands.
+- An offer waits behind the money already queued at its price.
+- The recorder counts each trade twice (both sides), so traded money is now halved. The old league used the doubled figure, so offers filled about twice as easily as they should have.
+- Ties between feeds at the same instant no longer depend on row order.
+- No lay at 5.0 or longer.
+
+**Find third (31 Oct-9 Nov, 10 days; 10 Nov finishing now), all 8,764 rows:**
+- 2,658 rows had 30+ orders. 42 passed the find gate (profit, and strong enough that luck would do it 1 time in 20), but luck alone would pass about 133. **On the find days, the league as a whole shows less than luck.**
+- Orders: 743,632 now against 1,075,058 for the old engine on the same days (fewer fills at real speed). Loss: −£1.69m against −£2.21m at the market's full stake (the no-lay-at-5.0 rule removes the worst lays).
+- **Sign changes against the old league, same days, rows with 30+ orders in both: 268 of 2,655.** 121 went from profit to loss, 147 from loss to profit.
+- Of the old league's 114 "passing" rows, 52 are still in profit on the find days and 3 pass the find gate.
+
+**The old top 10 at real speed (find days):**
+- Racing weight-of-money fades (old 2-4): still +12 per £100 on 639 orders, but with long-priced horses it is lumpy. On 195 races it is not yet beyond luck.
+- Old number 1 (offer to back 0-10% horses a tick inside): +11.6 on 275 orders, down from 522 orders. The queue and the halved traded money cut its fills by half. Not beyond luck.
+- Following a £500 big trade (old 5, 6, 8): **now loses, −7 to −17 per £100.** At 200 ms the trade has gone, as the speed session found.
+- Lay the favourite in thin lower leagues (old 7): +18.2 on 343 orders. Strongest of the ten (beyond luck about 1 time in 25), but short of the bar.
+
+**Strongest on the find days (beyond luck, 30+ orders), before any check:** in-play racing, lay a horse whose price has just shortened 40% in a minute (+17.6 per £100, 197 orders). Tennis, back the 50-60% player mid-match (+29.7, 90 orders). Football, back the 90-100% side in the first third of play (+4.6, 57 orders). These are candidates only.
+
+**Running now:**
+- Check third (11-20 Nov) and confirm third (21-30 Nov), on the 2,668 rows that can still pass. That is 997 in profit on find, 1,587 that only trade after 10 Nov, 99 two-market rows, and 3 new match-odds against correct-score hedges.
+- Then: the combinations (pairs of the top 200, signal and exit variants, hedged structures, the basket), and the 0 ms / 500 ms columns on the confirm third.
+- The old league is copied to archive_1dec (league, earn_ways, way_day) before anything was touched. Nothing deleted.
+
+What I need from you: nothing.
