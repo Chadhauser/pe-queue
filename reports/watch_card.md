@@ -1,4 +1,4 @@
-# Watch card — Mon 30 Nov 2026 (built 16:30 UK)
+# Watch card — Tue 01 Dec 2026 (built 09:30 UK)
 
 Paper only, no trade instructions. Biggest games by money matched on Betfair (we hold no TV listings). The machine answers every question itself at its moment from our live figures; Peter's answer is logged beside it: `record_eye.py answer <team> <Q> yes|no`.
 
@@ -8,35 +8,35 @@ Paper only, no trade instructions. Biggest games by money matched on Betfair (we
 - **QHT_00** at half-time, if 0-0: has it been open, real chances at both ends? Yes: over 1.5 landed 52% v 44% priced, +22.7.
 *Comes back* = avoided defeat after conceding first; *folds* = failed to win after scoring first; *late* = share of goals after 75 min.
 
-## Espanyol v Getafe — 20:00 UK, Spanish La Liga, £232,849
-- **Form v price:** Espanyol 52% v 47%, draw 27% v 31%, Getafe 22% v 23% (form v price). Price rates Espanyol 5 pts below form.
-- **In play (2 seasons):** Espanyol comes back 26%, folds 45%, late goals 24% for / 30% against. Getafe comes back 17%, folds 23%, late goals 20% for / 28% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Espanyol on top at 25 min? · QHT_LEVEL if level at half-time, has Espanyol made clearly the better chances? · QHT_00 if 0-0, open game?
+## Coventry v Ipswich — 20:00 UK, English Premier League, £78,065
+- **Form v price:** Coventry 47% v 40%, draw 28% v 27%, Ipswich 25% v 33% (form v price). Price rates Ipswich 7 pts above form.
+- **In play (2 seasons):** Coventry comes back 33%, folds 24%, late goals 21% for / 22% against. Ipswich comes back 35%, folds 32%, late goals 28% for / 16% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Coventry on top at 25 min? · QHT_LEVEL if level at half-time, has Coventry made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Lecce v Atalanta — 17:30 UK, Italian Serie A, £165,789
-- **Form v price:** Lecce 24% v 22%, draw 25% v 24%, Atalanta 51% v 54% (form v price). Price rates Atalanta 2 pts above form.
-- **In play (2 seasons):** Lecce comes back 12%, folds 35%, late goals 22% for / 19% against. Atalanta comes back 43%, folds 26%, late goals 25% for / 17% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Atalanta on top at 25 min? · QHT_LEVEL if level at half-time, has Atalanta made clearly the better chances? · QHT_00 if 0-0, open game?
+## Bayern Munich v Hertha Berlin — 19:45 UK, German Cup, £53,903
+- **Form v price:** Bayern Munich 90% v 75%, draw 8% v 15%, Hertha Berlin 2% v 10% (form v price). Price rates Bayern Munich 15 pts below form.
+- **In play (2 seasons):** Bayern Munich comes back 86%, folds 13%, late goals 24% for / 30% against. Hertha Berlin comes back 33%, folds 24%, late goals 24% for / 21% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Bayern Munich on top at 25 min? · QHT_LEVEL if level at half-time, has Bayern Munich made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Cagliari v AC Milan — 19:45 UK, Italian Serie A, £131,146
-- **Form v price:** Cagliari 23% v 20%, draw 24% v 26%, AC Milan 53% v 54% (form v price). Price rates Cagliari 3 pts below form.
-- **In play (2 seasons):** Cagliari comes back 29%, folds 41%, late goals 20% for / 23% against. AC Milan comes back 44%, folds 26%, late goals 22% for / 21% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is AC Milan on top at 25 min? · QHT_LEVEL if level at half-time, has AC Milan made clearly the better chances? · QHT_00 if 0-0, open game?
+## Oldham v Bristol Rovers — 19:45 UK, English Sky Bet League 2, £26,915
+- **Form v price:** Oldham 44% v 39%, draw 28% v 27%, Bristol Rovers 27% v 34% (form v price). Price rates Bristol Rovers 7 pts above form.
+- **In play (2 seasons):** Oldham comes back 34%, folds 22%, late goals 22% for / 21% against. Bristol Rovers comes back 17%, folds 30%, late goals 22% for / 31% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Oldham on top at 25 min? · QHT_LEVEL if level at half-time, has Oldham made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Benfica v Famalicao — 20:15 UK, Portuguese Primeira Liga, £49,818
-- **Form v price:** Benfica 67% v 84%, draw 21% v 11%, Famalicao 12% v 5% (form v price). Price rates Benfica 18 pts above form — the kind of gap where the priced side has beaten even its price.
-- **In play (2 seasons):** Benfica comes back 48%, folds 20%, late goals 21% for / 26% against. Famalicao comes back 32%, folds 31%, late goals 24% for / 29% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Benfica on top at 25 min? · QHT_LEVEL if level at half-time, has Benfica made clearly the better chances? · QHT_00 if 0-0, open game?
+## Stuttgart v Dynamo Dresden — 17:00 UK, German Cup, £9,584
+- **Form v price:** Stuttgart 87% v 78%, draw 9% v 13%, Dynamo Dresden 3% v 9% (form v price). Price rates Stuttgart 9 pts below form.
+- **In play (2 seasons):** Stuttgart comes back 37%, folds 30%, late goals 25% for / 29% against. Dynamo Dresden comes back 26%, folds 52%, late goals 16% for / 26% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Stuttgart on top at 25 min? · QHT_LEVEL if level at half-time, has Stuttgart made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Besiktas v Galatasaray — 18:00 UK, Turkish Super League, £43,560
-- **Form v price:** Besiktas 34% v 40%, draw 29% v 26%, Galatasaray 37% v 34% (form v price). Price rates Besiktas 6 pts above form.
-- **In play (2 seasons):** Besiktas comes back 42%, folds 29%, late goals 21% for / 22% against. Galatasaray comes back 52%, folds 13%, late goals 21% for / 14% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Besiktas on top at 25 min? · QHT_LEVEL if level at half-time, has Besiktas made clearly the better chances? · QHT_00 if 0-0, open game?
+## Inter v Genoa — 20:00 UK, Italian Coppa Italia, £9,224
+- **Form v price:** Inter 77% v 79%, draw 15% v 14%, Genoa 7% v 6% (form v price). Price rates Inter 2 pts above form.
+- **In play (2 seasons):** Inter comes back 38%, folds 17%, late goals 24% for / 28% against. Genoa comes back 26%, folds 35%, late goals 25% for / 17% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Inter on top at 25 min? · QHT_LEVEL if level at half-time, has Inter made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Casa Pia v Braga — 20:15 UK, Portuguese Primeira Liga, £11,464
-- **Form v price:** Casa Pia 18% v 13%, draw 22% v 22%, Braga 60% v 65% (form v price). Price rates Braga 5 pts above form.
-- **In play (2 seasons):** Casa Pia comes back 32%, folds 48%, late goals 21% for / 17% against. Braga comes back 58%, folds 28%, late goals 23% for / 17% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Braga on top at 25 min? · QHT_LEVEL if level at half-time, has Braga made clearly the better chances? · QHT_00 if 0-0, open game?
+## Holstein Kiel v FC Koln — 17:00 UK, German Cup, £8,176
+- **Form v price:** Holstein Kiel 16% v 21%, draw 21% v 24%, FC Koln 63% v 56% (form v price). Price rates FC Koln 7 pts below form.
+- **In play (2 seasons):** Holstein Kiel comes back 26%, folds 43%, late goals 26% for / 19% against. FC Koln comes back 40%, folds 48%, late goals 35% for / 20% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is FC Koln on top at 25 min? · QHT_LEVEL if level at half-time, has FC Koln made clearly the better chances? · QHT_00 if 0-0, open game?
 
 
 *Value per question is a first estimate from 1,634 top-five-league matches (Aug 2024 - May 2026, shot-by-shot expected goals, Betfair last traded prices at that minute): ideas, not money. The score sheet (football_form.eye_calls) measures it on real prices from today.*
