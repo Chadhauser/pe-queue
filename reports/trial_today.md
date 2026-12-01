@@ -9,6 +9,7 @@ DROPPED: C+S in loss (-5.87) after 453 settled orders; no new trial orders.
 
 | Time (UK) | Event | Selection | Back or lay | Price | Stake | Result | Profit or loss | Rule |
 |---|---|---|---|---|---|---|---|---|
+| 00:58 | Arnett Gardens FC v Chapelton | Arnett Gardens FC | back | 1.66 | £25.65 | open | - | FS1 |
 
 Counting: an order is one trial order the one test filled; a market is one market however many orders it holds. The entry bar counts settled markets (at least 300 on 10 separate days); the drop at 300 counts settled orders; 'the bank took' counts bets after the bank's limits and stops.
 - T1 (BET, dropped): In football match result markets with under £5,000 matched two minutes before the start, back the favourite two minutes before the start and hold it to the result. 785 orders settled since 22 Nov (785 markets): -£588.71 on £27,513.88 staked at the market's stake, -2.1 per £100. The bank took 192 of these: +£270.03 on £4,445.79 staked, +6.1 per £100. To clear the entry bar: never at the current rate (not in profit so far). Bets skipped by this rule's 3% daily stop: 0 today, 165 since 22 Nov (a stopped day is not the rule's full day).
