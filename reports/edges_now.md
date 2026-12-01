@@ -1,18 +1,19 @@
-# What is still alive (01 Dec 2026 21:33 UTC)
+# What is still alive (01 Dec 2026 22:53 UTC)
 
 Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+ orders first, at the stake the market really offered (capped £50). "Forward" = days after the rule was frozen; "as measured" = no forward record yet. Days to go = days left to 300 orders on 10 days.
 
 | Edge | Orders | Days | £ per £100 | Halves | £ a day | Days to go | Source |
 |---|---|---|---|---|---|---|---|
-| Late under C: back the under, minutes 65-90, line two goals away, rated 80-97% (trial) | 1,114 | 8 | +1.7 | +3.6 / +0.6 | £99 | 2 | forward |
+| Late under C: back the under, minutes 65-90, line two goals away, rated 80-97% (trial) | 1,146 | 8 | +1.6 | +3.6 / +0.5 | £97 | 2 | forward |
 | Line-up news: when either team's usual scorer is not starting, back under 3.5 goals when the line-up reaches us, hold (three doors, forward replay; unproven) | 206 | 8 | +6.7 | +8.2 / +5.9 | £69 | 4 | as measured: 24 Nov-1 Dec, door1a.md (t about 0.7) |
 | Exchange crosses: Smarkets racing stale against Betfair, take both sides when they cross after commission (DRY: no account; Smarkets' API terms ban latency arbitrage; on the Pro tier it would be paid about a quarter of this) | 313 | 1 | +1.7 | +1.7 / - | £52 | 9 | forward |
 | Correct score, markets under £2k: offer both sides 10 min before, clear at 1 min (forward replay) | 73 | 1 | +2.1 | +2.1 / - | £40 | 9 | forward |
 | Fair price widened: the three cells that passed all three thirds of 20 Nov-1 Dec (back 3-0, back under 3.5, back home win and not both to score), forward from 2 Dec | 240 | 4 | +32.8 | - / - | £39 | 6 | as measured: third 3 of the back-test, 28 Nov-1 Dec; 3 of 54 cells passed, about 14 expected by luck (fair_price_goal.md) |
-| Fair price (frozen paper since 17 Nov): thin football markets priced from match odds and over/under 2.5, bet 2-5 min before on the real book, £2; per £100 at risk (a lay risks its liability) | 684 | 14 | +0.6 | +0.2 / +1.0 | £33 | 0 | forward |
+| Fair price (frozen paper since 17 Nov): thin football markets priced from match odds and over/under 2.5, bet 2-5 min before on the real book, £2; per £100 at risk (a lay risks its liability) | 716 | 14 | +0.5 | +0.2 / +0.8 | £32 | 0 | forward |
 | Both teams to score: lay the side rated 40-50% ten minutes before, back it again mid-match (forward replay) | 76 | 1 | +1.3 | +1.3 / - | £28 | 9 | forward |
 | Starting-price lead: racing, back a non-favourite under 5.0 when backers' waiting money is 4x the layers', out at the starting price (speed replay) | 420 | 17 | +5.5 | - / - | £28 | 0 | as measured: 14-30 Nov, speed_opens.md (1 of 785 cells) |
-| Fair price, Peter's rule (no lay at 5.0 or longer): the same paper without its long-priced lays (374 of 1,000 outsider backs; at 30 a day the gate is about 23 Dec) | 438 | 14 | +43.1 | +9.0 / +74.0 | £28 | 0 | forward |
+| Quoting everywhere: offer to lay at fair price minus 10 ticks (under 5.0, £5) in every football, racing and tennis market, 10 to 1 min before the off (three doors, forward replay; lead) | 289 | 9 | +14.0 | +16.2 / +10.3 | £25 | 1 | as measured: 20-30 Nov less 27/28, door3.md; worth only +1.6 against fair 1 min later |
+| Fair price, Peter's rule (no lay at 5.0 or longer): the same paper without its long-priced lays (374 of 1,000 outsider backs; at 30 a day the gate is about 23 Dec) | 461 | 14 | +36.5 | +9.0 / +59.2 | £25 | 0 | forward |
 | Correct score: offer both sides when the gap is up to 10 ticks, 10 min before (forward replay) | 113 | 1 | +0.6 | +0.6 / - | £21 | 9 | forward |
 | Over/under 2.5 at 80 min, back what is rated 80-85% (trial) | 51 | 9 | +7.0 | +0.3 / +13.7 | £16 | 44 | forward |
 | Correct score: offer both sides when the gap is up to 3 ticks, 10 min before (forward replay) | 75 | 1 | +0.2 | +0.2 / - | £5 | 9 | forward |
@@ -33,6 +34,7 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 - FP: FP: thin correct-score backers and layers; audit 1 Dec: the profit is mostly a few long-priced winners (fair_price_goal.md).
 - 1920: pre-match backers of the popular side who do not re-price after a quiet first half.
 - SPLEAD: late layers on the exchange who are wrong about the market's own money; weak: 1 cell of 785.
+- D3L: backers who take a price below fair in thin side markets just before the off; mostly luck of results so far.
 - FPP: FPP: as FP; its winners came in as often as the market itself expected (20 v 20.4), so the profit is luck until 1,000 outsider backs.
 - 11191: as 243.
 - M7: late in-play over backers.
@@ -44,7 +46,7 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 - TEN1: in-play backers who over-rate the underdog's comeback after losing set one.
 
 **Dropped today (negative on its record), and the next door (rule 745):**
-- Over/under 2.5: follow a £2,000+ back trade, out 2 min later (trial): 23 orders on 2 days, -4.2 per £100. Next door: OU1 on match odds.
+- Over/under 2.5: follow a £2,000+ back trade, out 2 min later (trial): 31 orders on 2 days, -6.1 per £100. Next door: OU1 on match odds.
 - Match odds: lay when the money waiting to lay is 3x, 2 min before, out 10 min later (forward replay): 52 orders on 1 days, -7.6 per £100. Next door: the same signal 10 min before (11416).
 - Racing: follow a £500+ back trade, out 30 s later, at 200 ms (forward replay; the 0 ms figure is not takeable): 72 orders on 1 days, -19.8 per £100. Next door: the same trigger out at 60 s, and a £1,000+ trade.
 
