@@ -1,10 +1,10 @@
-# What is still alive (01 Dec 2026 21:32 UTC)
+# What is still alive (01 Dec 2026 21:33 UTC)
 
 Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+ orders first, at the stake the market really offered (capped £50). "Forward" = days after the rule was frozen; "as measured" = no forward record yet. Days to go = days left to 300 orders on 10 days.
 
 | Edge | Orders | Days | £ per £100 | Halves | £ a day | Days to go | Source |
 |---|---|---|---|---|---|---|---|
-| Late under C: back the under, minutes 65-90, line two goals away, rated 80-97% (trial) | 1,110 | 8 | +1.7 | +3.6 / +0.7 | £102 | 2 | forward |
+| Late under C: back the under, minutes 65-90, line two goals away, rated 80-97% (trial) | 1,114 | 8 | +1.7 | +3.6 / +0.6 | £99 | 2 | forward |
 | Line-up news: when either team's usual scorer is not starting, back under 3.5 goals when the line-up reaches us, hold (three doors, forward replay; unproven) | 206 | 8 | +6.7 | +8.2 / +5.9 | £69 | 4 | as measured: 24 Nov-1 Dec, door1a.md (t about 0.7) |
 | Exchange crosses: Smarkets racing stale against Betfair, take both sides when they cross after commission (DRY: no account; Smarkets' API terms ban latency arbitrage; on the Pro tier it would be paid about a quarter of this) | 313 | 1 | +1.7 | +1.7 / - | £52 | 9 | forward |
 | Correct score, markets under £2k: offer both sides 10 min before, clear at 1 min (forward replay) | 73 | 1 | +2.1 | +2.1 / - | £40 | 9 | forward |
