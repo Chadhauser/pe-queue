@@ -392,3 +392,4 @@
 2026-12-01T03:40 BREAK: memory: research loop over 3 GB on 2026-11-30: rerun741.sh 5.6 GB at 21:54Z (grid_recorded.py); extract_ip.py 4.0 GB at 23:19Z (extract_ip.py); AI session: test_paper_blocks.py 3.2 GB at 18:59Z (test_paper_blocks.py); AI session: python 3.1 GB at 23:24Z (python) (order 741 nightly check)
 2026-12-01T04:20 BREAK: in-play tape stopped; australian_rules silent 6 hours on ip_tape; bot process not running;
 2026-12-01T05:20 BREAK: australian_rules silent 6 hours on ip_tape; bot process not running;
+2026-12-01T06:20 BREAK: australian_rules silent 6 hours on ip_tape; bot process not running;
