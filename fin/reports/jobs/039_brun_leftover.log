@@ -1,0 +1,8 @@
+2026-11-16T14:31:16 buy 104 filled 104 @ 4.91 filled 4ed7f576-0e4d-4688-a8f1-679107cf6671
+2026-11-16T14:38:09 sell 104 filled 104 @ 4.95 filled 2293e31f-8010-46b6-9721-e60e0af09625
+2026-11-18T20:50:53 buy 110 filled 110 @ 4.54 filled k4-20261118-BRUN
+2026-11-25T20:50:17 sell 110 filled 110 @ 3.71 filled k4x-20261125-BRUN
+2026-12-01T14:31:20 sell 109 filled 109 @ 4.57 filled k2-20261201-BRUN
+k4 BRUN: [('2026-11-18', '2026-11-25', 110, -91.3)] | k7 BRUN: []
+positions 94 | books expect 90 | mismatches (held, expected), ignoring today's intraday names: {}
+exit=0 secs=1
