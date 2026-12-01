@@ -396,3 +396,5 @@
 2026-12-01T07:20 BREAK: bot process not running;
 2026-12-01T08:20 BREAK: bot process not running;
 2026-12-01T09:20 BREAK: bot process not running;
+2026-12-01T09:58 BREAK: placer (dry) stopped for the UK day 2026-12-01: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+2026-12-01T10:20 BREAK: snooker silent 6 hours on ip_tape; bot process not running;
