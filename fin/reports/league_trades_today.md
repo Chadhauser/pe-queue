@@ -55,3 +55,5 @@
 | 2026-12-01 | HD | sell | 7 | 353.607143 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-01 | META | buy | 3 | 646.78 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-01 | PYPL | buy | 42 | 59.52 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-01 | AMGN | buy | 5 |  | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-01 | CRM | buy | 12 |  | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
