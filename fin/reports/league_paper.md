@@ -1,6 +1,6 @@
 # League rules on the practice account (paper only)
 
-updated 2026-12-01 14:10 New York
+updated 2026-12-01 14:15 New York
 
 | rule | in one sentence | settled trades | of 100 | profit $ | open now |
 |---|---|---|---|---|---|
@@ -14,7 +14,7 @@ updated 2026-12-01 14:10 New York
 | L89e8e1 | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's range is "near the high" and volume so far is "quiet"; hold to the close. | 0 | 0% | +0.00 | 0 |
 | Lb48e43 | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is "big up day" and place in today's range is "near the low"; hold to the close, bank at half a normal day's range. | 3 | 3% | +99.15 | 2 |
 | L23a968 | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold to the close. | 1 | 1% | -18.62 | 0 |
-| Lbff817 | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold to the close, stop at a quarter of a normal day's range. | 0 | 0% | +0.00 | 1 |
+| Lbff817 | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold to the close, stop at a quarter of a normal day's range. | 1 | 1% | -16.05 | 1 |
 | L416401 | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold two hours. | 0 | 0% | +0.00 | 0 |
 
-League rules total: -77.17
+League rules total: -93.22
