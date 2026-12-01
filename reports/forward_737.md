@@ -1,6 +1,9 @@
 # Forward replay of the order-737 survivors (not on trial.py: lays, racing, tennis)
 
-*01 Dec 2026 09:57 UTC. Forward from 2026-11-30, one new day at a time; frozen as measured in profit_honest.md; lays at 5.0+ left out; settled from Betfair. Entry rule to paper: 300 settled markets on 10 days, profit overall and in both halves. Paper only.*
+*01 Dec 2026 10:05 UTC. Forward from 2026-11-30, one new day at a time; frozen as measured in profit_honest.md; lays at 5.0+ left out; settled from Betfair. Entry rule to paper: 300 settled markets on 10 days, profit overall and in both halves. Paper only.*
+
+**11698 on its own unseen days 20-29 Nov, re-run with a delay (the +4.7 was 0 ms):** 0 ms: 857 orders, +4.7 per £100 (halves +2.9 / +6.3), £+1,735; 25 ms: 850 orders, +3.9 per £100 (halves +2.5 / +5.2), £+1,404; 200 ms: 846 orders, +7.5 per £100 (halves +6.6 / +8.4), £+2,580.
+**Read with care:** at 0 / 25 / 200 ms, 134 / 127 / 115 orders returned more than their stake (the 30-second close filled only in part and the rest rode to the result) and made £16.7k / 15.8k / 15.4k; all the others lost 48 / 47 / 44 per £100. The profit is a few held winners, not the 30-second trade, so it is not a speed edge; t = 1.4 at 200 ms (under 2 is within chance).
 
 - **GOAL1 lead**: 27 orders on 1 of 10 days, +18.9 per £100 (halves need 2 days), £+43, worst day £+43, 27 markets of 300. Lay the team that has just scored, 60 s after the first goal, under 5.0, risking up to £10 (a lead: it failed 20-29 Nov).
 - **way 11190**: 75 orders on 1 of 10 days, +0.2 per £100 (halves need 2 days), £+5, worst day £+5, 36 markets of 300. In football correct score markets, ten minutes before the start, offer to back and to lay the same selection when the gap is up to 3 ticks, and clear what is left one minute before the start.
