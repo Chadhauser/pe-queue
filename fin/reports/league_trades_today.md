@@ -21,6 +21,7 @@
 | 2026-12-01 | SLB | buy | 49 | 50.26 | 49.63 | stop | -30.87 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-01 | C | buy | 20 | 119.29 | 120.84 | banked | 31.0 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-01 | NIO | sell | 939 | 2.64 | 2.58 | banked | 56.34 | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
+| 2026-12-01 | AMGN | buy | 5 | 471.14 | open | stop |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-01 | CAT | buy | 4 | 585.71 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-01 | MSTR | buy | 29 | 85.337931 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-01 | ARKK | buy | 34 | 73.36 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
@@ -55,5 +56,4 @@
 | 2026-12-01 | HD | sell | 7 | 353.607143 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-01 | META | buy | 3 | 646.78 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-01 | PYPL | buy | 42 | 59.52 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
-| 2026-12-01 | AMGN | buy | 5 | 471.14 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-01 | CRM | buy | 12 | 193.751667 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
