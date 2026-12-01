@@ -1,10 +1,10 @@
-BROKEN NOW: xgstats (last output 2 h 21 min ago (limit 30 min while events are on))
-As of 01 Dec 00:41 UK. The asker checks 59 things every 5 min, plus 21 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+BROKEN NOW: xgstats (last output 2 h 41 min ago (limit 30 min while events are on))
+As of 01 Dec 01:01 UK. The asker checks 59 things every 5 min, plus 21 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 12.0 GB at 00:03Z; biggest process 1.6 GB (ignore) at 00:03Z; kills: 0 server-wide, 0 inside a capped box; swap 1.6 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 12 breakdowns (1 critical, 11 minor; 3 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 0, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 5, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)); xgstats (still broken, 136 min). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
+LAST 24 H: 12 breakdowns (1 critical, 11 minor; 3 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 0, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 5, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)); xgstats (still broken, 157 min). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, v3_recorder.
 Daily (the last line of each day; today updates every pass):
-- Tue 01 Dec: 12 breakdowns (1 critical, 11 minor; 3 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 0, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 5, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)); xgstats (still broken, 136 min). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
+- Tue 01 Dec: 12 breakdowns (1 critical, 11 minor; 3 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 0, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 5, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)); xgstats (still broken, 157 min). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
 - Mon 30 Nov: 10 breakdowns (1 critical, 9 minor; 3 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 0, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 5, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); xgstats (still broken, 86 min). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
 
 FIXED WITHOUT YOU (last 24 h)
@@ -20,19 +20,16 @@ FIXED WITHOUT YOU (last 24 h)
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 
 COULD NOT FIX
-- xgstats: last output 2 h 21 min ago (limit 30 min while events are on) (since 30 Nov 22:51). Tried: fix_tried: stopped its python process [1510284] so its own wrapper starts it fresh (new dat / fix_tried: stopped its python process [3330299] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 20 min after: stopped its python process [3330299] so its own wr. Needs: two attempts today failed: needs a person.
+- xgstats: last output 2 h 41 min ago (limit 30 min while events are on) (since 30 Nov 22:51). Tried: fix_tried: stopped its python process [1510284] so its own wrapper starts it fresh (new dat / fix_tried: stopped its python process [3330299] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 20 min after: stopped its python process [3330299] so its own wr. Needs: two attempts today failed: needs a person.
 - Paused on purpose and silent (not acted on): player
 
 NEXT 3 HOURS
-- football: 1 events start (first 01:00). Recorded now, of those inside each feed's window: fast stream 1/1; order book 1/1; extra market types 1/1
-- In play now (football match odds): fast stream 3/4; order book 4/4
-- For information (they do not list every match): Smarkets 0/1; Matchbook 0/1; live facts 1/1
 - Kick-offs in the last 3 h: 5 of 5 football matches had a stream price at the off (5 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
 - 30 Nov: 116 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 8
-- 01 Dec: 1 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 01 Dec: 2 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - The asker may restart the dry runner only while it is proved dry: yes (switch off, supervisor runs only t1_live.py, which locks itself to dry; every placer call in it is dry).
 
 FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5, first fix 10 min; minor: noticed 30, fixed 60)
@@ -41,5 +38,5 @@ FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5
 - mbvol (minor): frozen 07:20:55, noticed +19.1 min, first fix +24.2 min, fixed +29.1 min: PASS
 - iptape (critical, re-test): frozen 07:51:03, noticed +3.0 min, first fix +4.1 min, fixed +6.0 min: PASS
 
-Checks: database 38/100 connections, up since 27 Nov 05:47; disk 752 GB free; memory 14.8 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 22:21.
+Checks: database 38/100 connections, up since 27 Nov 05:47; disk 752 GB free; memory 14.5 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 22:21.
 Watchman/breaks lines read this pass: 6; ack; ack; ack; ack; ack; ack
