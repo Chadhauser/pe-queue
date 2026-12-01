@@ -53,5 +53,5 @@
 | 2026-12-01 | JD | sell | 96 | 25.94 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-01 | AXP | sell | 7 | 315.4 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-01 | HD | sell | 7 | 353.607143 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-01 | META | buy | 3 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
-| 2026-12-01 | PYPL | buy | 42 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-01 | META | buy | 3 | 646.78 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-01 | PYPL | buy | 42 | 59.52 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
