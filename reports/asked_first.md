@@ -1,8 +1,8 @@
 ALL RECORDING, nothing needs you
-As of 01 Dec 04:21 UK. The asker checks 59 things every 5 min, plus 21 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 10.3 GB at 04:14Z; biggest process 2.6 GB (grid_recorded.py) at 04:12Z; kills: 0 server-wide, 0 inside a capped box; swap 1.6 GB. Research is capped at 10 GB (order 741).
+As of 01 Dec 04:41 UK. The asker checks 59 things every 5 min, plus 21 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 10.3 GB at 04:14Z; biggest process 2.6 GB (grid_recorded.py) at 04:12Z; kills: 0 server-wide, 0 inside a capped box; swap 0.0 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 11 breakdowns (1 critical, 10 minor; 2 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 4, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 45, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
-TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60.
+TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): espn.
 Daily (the last line of each day; today updates every pass):
 - Tue 01 Dec: 11 breakdowns (1 critical, 10 minor; 2 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 4, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 45, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
 - Mon 30 Nov: 10 breakdowns (1 critical, 9 minor; 3 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 0, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 5, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); xgstats (still broken, 86 min). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
@@ -21,11 +21,12 @@ FIXED WITHOUT YOU (last 24 h)
 
 COULD NOT FIX
 - input:d0f07c2eec: breaks.md 2026-12-01T03:40: AI session: python 3.1 GB at 23:24Z (python) (order 741 nightly check) (since 01 Dec 03:41). Tried: session_started: minor repair session started (pid 1030422, 60 min, brief /root/pe-asker/sessions / session_ended: repair session ended NOT FIXED; its changes were put back from changed.txt / session_started: minor repair session started (pid 1044937, 60 min, brief /root/pe-asker/sessions / session_ended: repair session ended NOT FIXED; its changes were put back from changed.txt. Needs: two attempts today failed: needs a person.
-- input:c36f47536e: breaks.md 2026-12-01T04:20: in-play tape stopped (since 01 Dec 04:21). Tried: session_started: minor repair session started (pid 1061463, 60 min, brief /root/pe-asker/sessions. Needs: a repair session is on it now.
+- input:c36f47536e: breaks.md 2026-12-01T04:20: in-play tape stopped (since 01 Dec 04:21). Tried: session_started: minor repair session started (pid 1061463, 60 min, brief /root/pe-asker/sessions / session_ended: repair session ended NOT FIXED; its changes were put back from changed.txt / session_started: minor repair session started (pid 1076654, 60 min, brief /root/pe-asker/sessions / session_ended: repair session ended NOT FIXED; its changes were put back from changed.txt. Needs: two attempts today failed: needs a person.
+- input:c36f47536e: a repair session could not fix it: its changes were put back from changed.txt
 - input:d0f07c2eec: a repair session could not fix it: its changes were put back from changed.txt
 
 NEXT 3 HOURS
-- football: 1 events start (first 06:30). Recorded now, of those inside each feed's window: order book 1/1
+- football: 1 events start (first 06:30). Recorded now, of those inside each feed's window: fast stream 1/1; order book 1/1
 - For information (they do not list every match): Smarkets 0/1; Matchbook 0/1
 - Next 3 hours all covered on our feeds: yes
 
@@ -40,5 +41,5 @@ FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5
 - mbvol (minor): frozen 07:20:55, noticed +19.1 min, first fix +24.2 min, fixed +29.1 min: PASS
 - iptape (critical, re-test): frozen 07:51:03, noticed +3.0 min, first fix +4.1 min, fixed +6.0 min: PASS
 
-Checks: database 39/100 connections, up since 27 Nov 05:47; disk 752 GB free; memory 14.5 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 01:21.
+Checks: database 38/100 connections, up since 27 Nov 05:47; disk 752 GB free; memory 13.4 GB free; clock synced yes (+0.9 s v Betfair); Betfair login 04:31.
 Watchman/breaks lines read this pass: 9; ack; ack; ack; checked; ack; open; open; ack; ack
