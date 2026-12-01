@@ -1,20 +1,13 @@
 # Exchange crosses, dry taker (British and Irish racing, win and place)
 
-**DRY: 306 crosses the taker would have taken today, £50.87 locked after 2% commission** (smarkets 306 for £50.87). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £10.51; on its Select tier (3%) £-71.61. Nothing was sent: no account exists.
+**DRY: 313 crosses the taker would have taken today, £52.14 locked after 2% commission** (smarkets 313 for £52.14). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £10.89; on its Select tier (3%) £-73.09. Nothing was sent: no account exists.
 
-*01 Dec 2026 19:18 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 19:17:42 UTC) and the Betfair racing stream from 60 minutes before the off (alive 19:17:58 UTC, 14 markets held, 1278 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
+*01 Dec 2026 20:18 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 20:18:12 UTC) and the Betfair racing stream from 60 minutes before the off (alive 20:17:57 UTC, 4 markets held, 2868 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
 
 **Before any account: Smarkets' API terms forbid "latency arbitrage", which is what this is. Matchbook needs express permission. See the measurement below.**
 
 | Time (UK) | Exchange | Market | Course | Runner | Their order | Betfair order | Bank theirs / Betfair | Locked | Result |
 |---|---|---|---|---|---|---|---|---|---|
-| 16:58:12 | smarkets | WIN | Kempton | Kimbara | lay 3.80 £17.86 | back 4.20 £16.32 | £50 / £16 | £1.18 | open |
-| 16:58:12 | smarkets | PLACE | Kempton | Kimbara | lay 2.06 £7.39 | back 2.14 £7.12 | £8 / £7 | £0.12 | open |
-| 16:58:12 | smarkets | PLACE | Kempton | Kimbara | lay 1.51 £7.66 | back 1.58 £7.27 | £4 / £7 | £0.23 | open |
-| 16:58:12 | smarkets | PLACE | Kempton | Rorys Royale | back 2.32 £5.16 | lay 2.20 £5.43 | £5 / £7 | £0.16 | open |
-| 16:58:12 | smarkets | PLACE | Kempton | Lerwick | back 4.70 £9.91 | lay 4.50 £10.23 | £10 / £36 | £0.12 | open |
-| 16:58:12 | smarkets | PLACE | Kempton | Rorys Royale | back 1.71 £25.00 | lay 1.68 £25.54 | £25 / £17 | £0.03 | open |
-| 16:58:42 | smarkets | PLACE | Kempton | Because We Can | lay 2.78 £2.43 | back 2.86 £2.38 | £4 / £2 | £0.01 | open |
 | 16:58:42 | smarkets | PLACE | Kempton | Because We Can | lay 1.97 £3.04 | back 2.02 £2.96 | £3 / £3 | £0.01 | open |
 | 16:59:12 | smarkets | PLACE | Kempton | Rorys Royale | lay 2.18 £5.97 | back 2.26 £5.77 | £7 / £6 | £0.08 | open |
 | 16:59:12 | smarkets | PLACE | Kempton | Dion Baker | lay 3.95 £8.47 | back 4.10 £8.24 | £25 / £8 | £0.06 | open |
@@ -68,7 +61,14 @@
 | 18:43:12 | smarkets | PLACE | Wolverhampton | Mister Sky Blue | back 1.73 £5.20 | lay 1.69 £5.34 | £5 / £4 | £0.03 | open |
 | 18:43:42 | smarkets | PLACE | Wolverhampton | Mister Sky Blue | back 3.10 £7.21 | lay 2.98 £7.45 | £7 / £15 | £0.09 | open |
 | 19:13:12 | smarkets | PLACE | Wolverhampton | Dragon Leader | back 2.54 £4.61 | lay 2.46 £4.74 | £5 / £7 | £0.04 | open |
-| ... | 246 earlier rows in xxdry.crosses | | | | | | | | |
+| 19:21:42 | smarkets | PLACE | Wolverhampton | The Anthony Gover | lay 1.64 £2.46 | back 1.69 £2.38 | £2 / £2 | £0.03 | open |
+| 19:41:12 | smarkets | WIN | Wolverhampton | Sea Founder | back 5.00 £7.82 | lay 4.80 £8.05 | £8 / £31 | £0.07 | open |
+| 19:59:12 | smarkets | PLACE | Wolverhampton | Appier | lay 3.05 £6.10 | back 3.30 £5.68 | £12 / £6 | £0.30 | open |
+| 20:12:12 | smarkets | PLACE | Wolverhampton | Appier | back 2.96 £10.05 | lay 2.86 £10.33 | £10 / £19 | £0.08 | open |
+| 20:13:12 | smarkets | WIN | Wolverhampton | Moment Of Light | back 3.30 £7.70 | lay 3.15 £8.00 | £8 / £17 | £0.14 | open |
+| 20:14:42 | smarkets | WIN | Wolverhampton | Moment Of Light | back 3.10 £24.61 | lay 2.94 £25.77 | £25 / £50 | £0.65 | open |
+| 20:14:42 | smarkets | PLACE | Wolverhampton | Moment Of Light | back 1.50 £25.00 | lay 1.48 £25.51 | £25 / £12 | £0.00 | open |
+| ... | 253 earlier rows in xxdry.crosses | | | | | | | | |
 
 ## The measurement behind it (order 747, item 2)
 
