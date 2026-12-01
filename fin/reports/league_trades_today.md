@@ -57,7 +57,7 @@
 | 2026-12-01 | META | buy | 3 | 646.78 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-01 | PYPL | buy | 42 | 59.52 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-01 | CRM | buy | 12 | 193.751667 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-01 | UNH | sell | 7 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-01 | ADBE | sell | 11 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-01 | NFLX | sell | 40 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-01 | COST | sell | 2 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-01 | UNH | sell | 7 | 351.03 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-01 | ADBE | sell | 11 | 222.436364 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-01 | NFLX | sell | 40 | 61.0395 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-01 | COST | sell | 2 | 1076.36 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
