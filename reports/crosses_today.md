@@ -1,49 +1,13 @@
 # Exchange crosses, dry taker (British and Irish racing, win and place)
 
-**DRY: 189 crosses the taker would have taken today, £30.39 locked after 2% commission** (smarkets 189 for £30.39). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £4.96; on its Select tier (3%) £-46.39. Nothing was sent: no account exists.
+**DRY: 225 crosses the taker would have taken today, £36.34 locked after 2% commission** (smarkets 225 for £36.34). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £6.18; on its Select tier (3%) £-54.75. Nothing was sent: no account exists.
 
-*01 Dec 2026 15:17 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 15:16:42 UTC) and the Betfair racing stream from 60 minutes before the off (alive 15:16:42 UTC, 24 markets held, 5173 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
+*01 Dec 2026 16:17 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 16:17:12 UTC) and the Betfair racing stream from 60 minutes before the off (alive 16:16:59 UTC, 23 markets held, 12239 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
 
 **Before any account: Smarkets' API terms forbid "latency arbitrage", which is what this is. Matchbook needs express permission. See the measurement below.**
 
 | Time (UK) | Exchange | Market | Course | Runner | Their order | Betfair order | Bank theirs / Betfair | Locked | Result |
 |---|---|---|---|---|---|---|---|---|---|
-| 14:22:42 | smarkets | PLACE | Clonmel | Dark Lieutenant | back 2.16 £7.95 | lay 2.08 £8.25 | £8 / £9 | £0.13 | open |
-| 14:23:12 | smarkets | PLACE | Clonmel | Spellacys Cross | back 3.75 £2.88 | lay 3.55 £3.01 | £3 / £8 | £0.07 | open |
-| 14:23:42 | smarkets | PLACE | Clonmel | Opposite Ends | back 2.98 £6.16 | lay 2.70 £6.76 | £6 / £11 | £0.46 | open |
-| 14:24:42 | smarkets | PLACE | Clonmel | Opposite Ends | back 1.84 £5.63 | lay 1.77 £5.87 | £6 / £5 | £0.12 | open |
-| 14:25:12 | smarkets | PLACE | Sedgefield | Expert Analysis | lay 1.75 £6.13 | back 1.79 £5.97 | £5 / £6 | £0.03 | open |
-| 14:25:42 | smarkets | WIN | Sedgefield | Clean Getaway | lay 4.90 £12.82 | back 5.10 £12.47 | £50 / £12 | £0.10 | open |
-| 14:32:42 | smarkets | PLACE | Sedgefield | Natural Ability | lay 2.60 £3.95 | back 2.68 £3.85 | £6 / £4 | £0.02 | open |
-| 14:34:12 | smarkets | PLACE | Sedgefield | Lights Go Down | lay 4.90 £12.82 | back 5.10 £12.47 | £50 / £12 | £0.10 | open |
-| 14:34:12 | smarkets | PLACE | Sedgefield | Natural Ability | back 3.75 £7.25 | lay 3.45 £7.81 | £7 / £19 | £0.40 | open |
-| 14:34:12 | smarkets | PLACE | Sedgefield | Natural Ability | back 2.50 £12.95 | lay 2.34 £13.79 | £13 / £18 | £0.56 | open |
-| 14:38:12 | smarkets | PLACE | Kempton | Desert Phantom | lay 1.79 £7.54 | back 1.84 £7.32 | £6 / £7 | £0.07 | open |
-| 14:39:12 | smarkets | PLACE | Kempton | Saxon Crest | lay 2.38 £4.60 | back 2.48 £4.43 | £6 / £4 | £0.08 | open |
-| 14:39:12 | smarkets | PLACE | Kempton | Saxon Crest | lay 1.71 £6.31 | back 1.74 £6.18 | £4 / £6 | £0.00 | open |
-| 14:40:42 | smarkets | PLACE | Southwell | I Spy A Diva | lay 3.30 £4.03 | back 3.40 £3.94 | £9 / £4 | £0.01 | open |
-| 14:41:42 | smarkets | WIN | Kempton | Saxon Crest | back 5.10 £7.07 | lay 4.80 £7.42 | £7 / £28 | £0.20 | open |
-| 14:41:42 | smarkets | WIN | Kempton | Spirit Of Glory | lay 4.20 £12.56 | back 4.40 £12.12 | £40 / £12 | £0.19 | open |
-| 14:41:42 | smarkets | PLACE | Kempton | Storm Eclipse | lay 3.75 £3.09 | back 3.90 £3.00 | £8 / £3 | £0.03 | open |
-| 14:41:42 | smarkets | PLACE | Kempton | Saxon Crest | back 1.36 £17.76 | lay 1.34 £18.20 | £18 / £6 | £0.08 | open |
-| 14:41:42 | smarkets | PLACE | Kempton | Scribble | back 2.98 £7.07 | lay 2.82 £7.42 | £7 / £14 | £0.21 | open |
-| 14:42:12 | smarkets | PLACE | Kempton | Saxon Crest | back 2.30 £12.28 | lay 2.22 £12.70 | £12 / £15 | £0.16 | open |
-| 14:42:12 | smarkets | PLACE | Kempton | Saxon Crest | back 1.67 £10.70 | lay 1.62 £11.08 | £11 / £7 | £0.16 | open |
-| 14:42:12 | smarkets | PLACE | Kempton | Storm Eclipse | lay 2.70 £6.09 | back 2.84 £5.82 | £10 / £6 | £0.15 | open |
-| 14:42:42 | smarkets | PLACE | Kempton | Tribe | lay 3.30 £10.77 | back 3.40 £10.54 | £25 / £11 | £0.02 | open |
-| 14:42:42 | smarkets | PLACE | Kempton | Tribe | lay 1.64 £10.14 | back 1.68 £9.86 | £6 / £10 | £0.08 | open |
-| 14:43:42 | smarkets | PLACE | Kempton | Tribe | lay 3.55 £7.47 | back 3.70 £7.23 | £19 / £7 | £0.09 | open |
-| 14:43:42 | smarkets | PLACE | Kempton | Storm Eclipse | back 2.92 £11.39 | lay 2.82 £11.72 | £11 / £21 | £0.10 | open |
-| 14:45:12 | smarkets | PLACE | Clonmel | Moylussa | back 2.70 £5.24 | lay 2.60 £5.41 | £5 / £9 | £0.07 | open |
-| 14:45:42 | smarkets | PLACE | Southwell | Delta Blues Belle | lay 1.40 £2.97 | back 1.43 £2.88 | £1 / £3 | £0.03 | open |
-| 14:48:42 | smarkets | WIN | Southwell | Delta Blues Belle | lay 2.20 £26.53 | back 2.34 £25.00 | £32 / £25 | £1.00 | open |
-| 14:48:42 | smarkets | PLACE | Southwell | Jaytee | back 2.94 £2.41 | lay 2.82 £2.50 | £2 / £5 | £0.04 | open |
-| 14:48:42 | smarkets | PLACE | Southwell | Jaytee | back 2.04 £9.29 | lay 1.98 £9.57 | £9 / £9 | £0.09 | open |
-| 14:48:42 | smarkets | PLACE | Southwell | Mr Mackay | lay 1.58 £2.56 | back 1.61 £2.50 | £1 / £2 | £0.01 | open |
-| 14:49:42 | smarkets | WIN | Sedgefield | Matteo Nonantais | lay 3.45 £16.56 | back 3.55 £16.23 | £41 / £16 | £0.00 | open |
-| 14:55:12 | smarkets | PLACE | Clonmel | Courtbrack Boy | lay 2.76 £8.35 | back 2.88 £8.05 | £15 / £8 | £0.13 | open |
-| 14:58:12 | smarkets | WIN | Sedgefield | Matteo Nonantais | back 3.30 £11.51 | lay 3.15 £11.97 | £12 / £26 | £0.22 | open |
-| 14:58:42 | smarkets | WIN | Clonmel | Potters Pal | lay 4.60 £13.89 | back 4.80 £13.47 | £50 / £13 | £0.15 | open |
 | 14:59:42 | smarkets | WIN | Sedgefield | Matteo Nonantais | back 2.72 £2.04 | lay 2.60 £2.12 | £2 / £3 | £0.04 | open |
 | 14:59:42 | smarkets | PLACE | Sedgefield | Matteo Nonantais | back 1.68 £3.47 | lay 1.64 £3.57 | £3 / £2 | £0.03 | open |
 | 14:59:42 | smarkets | PLACE | Sedgefield | Matteo Nonantais | back 1.30 £9.42 | lay 1.28 £9.67 | £9 / £3 | £0.06 | open |
@@ -68,7 +32,43 @@
 | 15:15:42 | smarkets | WIN | Kempton | Crown Of Ivy | back 1.69 £14.11 | lay 1.62 £14.78 | £14 / £9 | £0.38 | open |
 | 15:15:42 | smarkets | WIN | Kempton | Old Compton | lay 3.65 £13.52 | back 4.00 £12.46 | £36 / £12 | £0.79 | open |
 | 15:15:42 | smarkets | PLACE | Kempton | Old Compton | lay 1.21 £25.54 | back 1.22 £25.00 | £5 / £25 | £0.03 | open |
-| ... | 129 earlier rows in xxdry.crosses | | | | | | | | |
+| 15:17:12 | smarkets | WIN | Kempton | Crown Of Ivy | back 1.60 £4.45 | lay 1.56 £4.59 | £4 / £3 | £0.05 | open |
+| 15:17:12 | smarkets | WIN | Kempton | Old Compton | lay 4.10 £2.08 | back 4.30 £2.00 | £6 / £2 | £0.03 | open |
+| 15:19:12 | smarkets | WIN | Southwell | Mags Ocean | lay 3.10 £15.95 | back 3.25 £15.33 | £34 / £15 | £0.30 | open |
+| 15:19:12 | smarkets | PLACE | Southwell | Mags Ocean | lay 1.60 £4.08 | back 1.63 £3.99 | £2 / £4 | £0.01 | open |
+| 15:19:42 | smarkets | WIN | Southwell | Mags Ocean | back 3.30 £22.37 | lay 3.15 £23.26 | £22 / £50 | £0.42 | open |
+| 15:20:42 | smarkets | WIN | Southwell | Mags Ocean | lay 3.25 £22.22 | back 3.40 £21.41 | £50 / £21 | £0.36 | open |
+| 15:20:42 | smarkets | WIN | Southwell | Pippins Legend | back 3.95 £3.65 | lay 3.80 £3.76 | £4 / £11 | £0.03 | open |
+| 15:20:42 | smarkets | PLACE | Southwell | Bluey Bay | back 1.98 £3.79 | lay 1.93 £3.89 | £4 / £4 | £0.02 | open |
+| 15:20:42 | smarkets | PLACE | Southwell | Mags Ocean | lay 1.38 £4.17 | back 1.41 £4.05 | £2 / £4 | £0.04 | open |
+| 15:22:12 | smarkets | WIN | Southwell | Mags Ocean | back 3.20 £23.24 | lay 3.10 £23.81 | £23 / £50 | £0.10 | open |
+| 15:23:12 | smarkets | WIN | Southwell | Mags Ocean | lay 3.15 £6.70 | back 3.25 £6.54 | £14 / £7 | £0.02 | open |
+| 15:23:12 | smarkets | PLACE | Southwell | Bluey Bay | lay 1.47 £17.51 | back 1.49 £17.15 | £8 / £17 | £0.01 | open |
+| 15:23:42 | smarkets | PLACE | Southwell | Jukebox Joker | back 3.95 £3.54 | lay 3.75 £3.69 | £4 / £10 | £0.08 | open |
+| 15:23:42 | smarkets | PLACE | Southwell | Pippins Legend | lay 1.54 £20.88 | back 1.59 £20.11 | £11 / £20 | £0.35 | open |
+| 15:23:42 | smarkets | PLACE | Southwell | Jukebox Joker | back 2.66 £8.94 | lay 2.48 £9.55 | £9 / £14 | £0.42 | open |
+| 15:23:42 | smarkets | PLACE | Southwell | Pippins Legend | lay 1.31 £22.98 | back 1.34 £22.24 | £7 / £22 | £0.29 | open |
+| 15:24:12 | smarkets | PLACE | Southwell | Jukebox Joker | lay 3.65 £4.31 | back 3.80 £4.18 | £11 / £4 | £0.05 | open |
+| 15:24:12 | smarkets | PLACE | Southwell | Jukebox Joker | lay 2.48 £5.35 | back 2.58 £5.16 | £8 / £5 | £0.08 | open |
+| 15:25:42 | smarkets | WIN | Clonmel | The Store Boy | lay 4.90 £3.92 | back 5.10 £3.81 | £15 / £4 | £0.03 | open |
+| 15:33:42 | smarkets | PLACE | Clonmel | The Store Boy | back 2.26 £6.62 | lay 2.20 £6.79 | £7 / £8 | £0.03 | open |
+| 15:34:42 | smarkets | WIN | Clonmel | Straight John | lay 4.80 £12.75 | back 5.10 £12.15 | £48 / £12 | £0.35 | open |
+| 15:34:42 | smarkets | PLACE | Clonmel | Straight John | lay 1.98 £2.10 | back 2.08 £2.00 | £2 / £2 | £0.06 | open |
+| 15:46:12 | smarkets | PLACE | Wolverhampton | Typeface | back 2.16 £2.07 | lay 2.10 £2.13 | £2 / £2 | £0.01 | open |
+| 15:47:12 | smarkets | WIN | Kempton | Raise And Shine | lay 4.30 £15.16 | back 4.60 £14.32 | £50 / £14 | £0.53 | open |
+| 15:50:42 | smarkets | WIN | Kempton | Raise And Shine | lay 4.30 £15.16 | back 4.50 £14.64 | £50 / £15 | £0.21 | open |
+| 15:52:12 | smarkets | WIN | Kempton | Raise And Shine | lay 4.70 £4.59 | back 5.10 £4.28 | £17 / £4 | £0.22 | open |
+| 15:52:12 | smarkets | PLACE | Kempton | Raise And Shine | lay 1.86 £4.35 | back 1.94 £4.17 | £4 / £4 | £0.10 | open |
+| 15:52:12 | smarkets | PLACE | Kempton | Sheephavenbay | back 4.80 £4.95 | lay 4.30 £5.46 | £5 / £18 | £0.41 | open |
+| 15:52:12 | smarkets | PLACE | Kempton | Sheephavenbay | back 2.34 £4.59 | lay 2.20 £4.87 | £5 / £6 | £0.18 | open |
+| 15:52:12 | smarkets | PLACE | Kempton | Raise And Shine | lay 1.13 £13.24 | back 1.18 £12.49 | £2 / £12 | £0.48 | open |
+| 15:52:12 | smarkets | PLACE | Kempton | Sheephavenbay | back 1.57 £5.70 | lay 1.48 £6.08 | £6 / £3 | £0.26 | open |
+| 15:53:12 | smarkets | PLACE | Kempton | Sheephavenbay | lay 2.14 £13.75 | back 2.20 £13.40 | £16 / £13 | £0.08 | open |
+| 16:02:42 | smarkets | PLACE | Wolverhampton | Captain Parma | lay 2.30 £6.37 | back 2.36 £6.23 | £8 / £6 | £0.02 | open |
+| 16:13:12 | smarkets | PLACE | Wolverhampton | Captain Parma | lay 2.26 £2.72 | back 2.36 £2.61 | £3 / £3 | £0.05 | open |
+| 16:13:42 | smarkets | PLACE | Wolverhampton | Port Erin | back 2.94 £2.65 | lay 2.86 £2.71 | £3 / £5 | £0.00 | open |
+| 16:14:12 | smarkets | PLACE | Wolverhampton | Captain Parma | back 2.54 £5.25 | lay 2.36 £5.63 | £5 / £8 | £0.27 | open |
+| ... | 165 earlier rows in xxdry.crosses | | | | | | | | |
 
 ## The measurement behind it (order 747, item 2)
 
