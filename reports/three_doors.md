@@ -29,6 +29,6 @@ Empty books (no rival offer within 5 ticks of fair) are common only in four smal
 - **Golf overnight leader:** stays on the golf paper trial.
 - **Correct-score quoting (243 / 11191 / 11190):** these stay in the forward replay unchanged, but they are not valid under your rule until its filter is fixed.
 
-Next page about 01:10 UTC.
+This session ends here, as ordered. No later page is written by this session. Door 3's nine extra days finish overnight in /root/pe-sports/doors3/out/door3_rest.log (one file per day) for the next session to read; the line-up lead's first forward day appears in edges_now.md after 06:00 UTC on 3 Dec.
 
 What I need from you: nothing.
