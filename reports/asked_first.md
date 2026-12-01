@@ -1,10 +1,10 @@
 ALL RECORDING, nothing needs you
-As of 01 Dec 04:41 UK. The asker checks 59 things every 5 min, plus 21 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 01 Dec 05:01 UK. The asker checks 59 things every 5 min, plus 21 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 10.3 GB at 04:14Z; biggest process 2.6 GB (grid_recorded.py) at 04:12Z; kills: 0 server-wide, 0 inside a capped box; swap 0.0 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 11 breakdowns (1 critical, 10 minor; 2 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 4, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 45, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
+LAST 24 H: 11 breakdowns (1 critical, 10 minor; 1 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 5, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 69, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): espn.
 Daily (the last line of each day; today updates every pass):
-- Tue 01 Dec: 11 breakdowns (1 critical, 10 minor; 2 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 4, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 45, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
+- Tue 01 Dec: 11 breakdowns (1 critical, 10 minor; 1 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 5, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 69, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); tennisscore (noticed after 30.0 min (target 30)). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
 - Mon 30 Nov: 10 breakdowns (1 critical, 9 minor; 3 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 0, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 5, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); xgstats (still broken, 86 min). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
 
 FIXED WITHOUT YOU (last 24 h)
@@ -27,6 +27,8 @@ COULD NOT FIX
 
 NEXT 3 HOURS
 - football: 1 events start (first 06:30). Recorded now, of those inside each feed's window: fast stream 1/1; order book 1/1
+- tennis: 6 events start (first 08:00). Recorded now, of those inside each feed's window: tennis prices 6/6
+- cricket: 2 events start (first 08:00). Recorded now, of those inside each feed's window: cricket prices 2/2
 - For information (they do not list every match): Smarkets 0/1; Matchbook 0/1
 - Next 3 hours all covered on our feeds: yes
 
