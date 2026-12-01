@@ -22,12 +22,12 @@
 | 2026-12-01 | C | buy | 20 | 119.29 | 120.84 | banked | 31.0 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-01 | NIO | sell | 939 | 2.64 | 2.58 | banked | 56.34 | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
 | 2026-12-01 | AMGN | buy | 5 | 471.14 | 467.93 | stop | -16.05 | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-01 | COIN | buy | 22 | 111.744091 | 109.93 | stop | -39.91 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-01 | CAT | buy | 4 | 585.71 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-01 | MSTR | buy | 29 | 85.337931 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-01 | ARKK | buy | 34 | 73.36 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-01 | HOOD | buy | 34 | 73.377353 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-01 | NVDA | buy | 15 | 157.022 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-01 | COIN | buy | 22 | 111.744091 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-01 | F | sell | 205 | 12.159951 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-01 | WYNN | sell | 29 | 84.59 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-01 | CVX | sell | 11 | 215.417273 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
