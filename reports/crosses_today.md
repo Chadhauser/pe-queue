@@ -1,8 +1,8 @@
 # Exchange crosses, dry taker (British and Irish racing, win and place)
 
-**DRY: 9 crosses the taker would have taken today, £2.12 locked after 2% commission** (smarkets 9 for £2.12). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £1.01; on its Select tier (3%) £-1.36. Nothing was sent: no account exists.
+**DRY: 24 crosses the taker would have taken today, £6.78 locked after 2% commission** (smarkets 24 for £6.78). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £3.39; on its Select tier (3%) £-3.48. Nothing was sent: no account exists.
 
-*01 Dec 2026 11:51 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 11:51:11 UTC) and the Betfair racing stream from 60 minutes before the off (alive 11:50:58 UTC, 27 markets held, 9413 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
+*01 Dec 2026 12:16 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 12:16:11 UTC) and the Betfair racing stream from 60 minutes before the off (alive 12:16:17 UTC, 23 markets held, 6320 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
 
 **Before any account: Smarkets' API terms forbid "latency arbitrage", which is what this is. Matchbook needs express permission. See the measurement below.**
 
@@ -17,6 +17,21 @@
 | 11:49:11 | smarkets | PLACE | Clonmel | Marine Tycoon | back 2.80 £4.85 | lay 2.70 £5.00 | £5 / £8 | £0.05 | open |
 | 11:49:41 | smarkets | PLACE | Clonmel | Felix Unger | lay 2.82 £16.28 | back 3.05 £15.15 | £30 / £15 | £0.81 | open |
 | 11:49:41 | smarkets | PLACE | Clonmel | Felix Unger | lay 2.12 £3.09 | back 2.24 £2.93 | £3 / £3 | £0.10 | open |
+| 12:05:41 | smarkets | WIN | Southwell | Ballymackie | lay 2.22 £2.05 | back 2.28 £2.00 | £2 / £2 | £0.01 | open |
+| 12:05:41 | smarkets | PLACE | Southwell | Buckna | back 3.25 £10.96 | lay 3.15 £11.22 | £11 / £24 | £0.04 | open |
+| 12:08:11 | smarkets | PLACE | Southwell | Nice One Eric | back 3.50 £7.47 | lay 3.35 £7.74 | £7 / £18 | £0.11 | open |
+| 12:08:11 | smarkets | PLACE | Southwell | Guchen | back 1.89 £9.34 | lay 1.83 £9.66 | £9 / £8 | £0.13 | open |
+| 12:08:11 | smarkets | PLACE | Southwell | Nice One Eric | back 1.84 £4.33 | lay 1.78 £4.49 | £4 / £4 | £0.07 | open |
+| 12:08:41 | smarkets | PLACE | Southwell | Irandando Has | lay 2.36 £4.64 | back 2.42 £4.54 | £6 / £5 | £0.01 | open |
+| 12:08:41 | smarkets | PLACE | Southwell | Irandando Has | lay 1.76 £15.45 | back 1.80 £15.07 | £12 / £15 | £0.07 | open |
+| 12:09:11 | smarkets | WIN | Southwell | Ballymackie | back 2.34 £11.44 | lay 2.26 £11.81 | £11 / £15 | £0.14 | open |
+| 12:09:11 | smarkets | PLACE | Southwell | Ballymackie | back 1.64 £13.80 | lay 1.61 £14.12 | £14 / £9 | £0.04 | open |
+| 12:09:41 | smarkets | PLACE | Southwell | Buckna | lay 3.45 £20.42 | back 3.65 £19.46 | £50 / £19 | £0.55 | open |
+| 12:09:41 | smarkets | PLACE | Southwell | Buckna | lay 2.26 £26.47 | back 2.40 £25.00 | £33 / £25 | £0.94 | open |
+| 12:11:11 | smarkets | PLACE | Clonmel | Out Molls Gap | back 2.82 £4.38 | lay 2.74 £4.48 | £4 / £8 | £0.01 | open |
+| 12:11:41 | smarkets | PLACE | Clonmel | Out Molls Gap | back 3.50 £10.70 | lay 3.35 £11.09 | £11 / £26 | £0.16 | open |
+| 12:15:11 | smarkets | PLACE | Clonmel | Out Molls Gap | back 3.25 £15.38 | lay 2.76 £17.99 | £15 / £32 | £2.25 | open |
+| 12:15:11 | smarkets | PLACE | Clonmel | Brackens Jet | lay 2.90 £17.99 | back 3.00 £17.50 | £34 / £18 | £0.13 | open |
 
 ## The measurement behind it (order 747, item 2)
 
