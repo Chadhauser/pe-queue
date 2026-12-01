@@ -1,27 +1,27 @@
 T1 DRY RUN, no real money (£0 real; the switch is off, nothing can be sent). If the dry orders had been real £2 bets: +£0.00 on 0 settled (2% commission; the paper trial's own £ is in trial_today.md).
-Started 30 Nov 13:40 UK, running 9.5 h of 48 h. Compared up to 22:50 UK (the trial writes its orders up to 10 minutes late).
+Started 30 Nov 13:40 UK, running 10.5 h of 48 h. Compared up to 23:50 UK (the trial writes its orders up to 10 minutes late).
 
-**Matched 0 of 42** (same market, same team, back, price within one tick, same moment). Trial order with no dry order: 0. Dry order with no trial order: 42. Both, but different: 0.
+**Matched 0 of 45** (same market, same team, back, price within one tick, same moment). Trial order with no dry order: 0. Dry order with no trial order: 45. Both, but different: 0.
 
 Why the others differ (count, cause):
-- 42 x FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (start - 120 s); it used information recorded later
+- 45 x FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (start - 120 s); it used information recorded later
 
 | Decision (UK) | Market | Trial picked | Dry runner picked | Cause |
 |---|---|---|---|---|
-| 30 Nov 18:58 | 1.266241081 | - | Newcastle U21 2.50 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 30 Nov 18:58 | 1.266241298 | - | Arsenal U21 1.98 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 30 Nov 18:58 | 1.266241190 | - | Everton U21 2.20 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 30 Nov 19:13 | 1.266267561 | - | Kecskemeti 1.57 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 30 Nov 19:28 | 1.266125632 | - | US Latina Calcio 1.77 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 30 Nov 19:43 | 1.266225310 | - | Carshalton Athletic FC 2.28 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 30 Nov 19:43 | 1.266125510 | - | Reggiana 1.76 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 30 Nov 19:43 | 1.266225310 | - | Carshalton Athletic FC 2.28 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 30 Nov 19:58 | 1.266264423 | - | IRT Tanger 2.80 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 30 Nov 20:28 | 1.265966179 | - | Mushuc Runa 2.52 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 30 Nov 20:58 | 1.266268028 | - | Lobos UPNFM (Res) 1.17 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 30 Nov 20:58 | 1.266268118 | - | Motagua (Res) 2.06 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 30 Nov 20:58 | 1.266267938 | - | Genesis FC (Res) 2.02 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 30 Nov 20:58 | 1.266268028 | - | Lobos UPNFM (Res) 1.17 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 30 Nov 22:58 | 1.266309577 | - | Uruguay (W) 1.03 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 30 Nov 22:58 | 1.266268824 | - | Palmeiras U20 1.39 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 30 Nov 23:28 | 1.266264928 | - | Juventud De Las Piedras 2.30 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 
-The placer's own limits (with the switch imagined on): 0 of 42 dry orders passed every limit; 42 were stopped by a limit: 42 x stopped for #: daily loss limit # reached at row #.
+The placer's own limits (with the switch imagined on): 0 of 45 dry orders passed every limit; 45 were stopped by a limit: 45 x stopped for #: daily loss limit # reached at row #.
 Would send with the switch as it is: 0 (it must be 0: REAL_MONEY_OFF is present, there is no ON file, the gate is empty, the control row is off).
 
-Written 30 Nov 23:10 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
+Written 01 Dec 00:10 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
