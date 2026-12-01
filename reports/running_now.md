@@ -16,3 +16,4 @@ profit honest session ended 2026-11-30 14:44 exit 0
 one real bet session ended 2026-11-30 14:48 exit 0
 745 done 18:54 UTC 30 Nov: standing rule 745 in the brief: 1
 749 check 20:30 UTC 1 Dec: three-doors session running: 1 | next-doors session running: 0 | free memory 13 GB
+752 done 20:40 UTC 1 Dec: standing rule 752 in the brief: 1 | daily improver timer line: 1 (first run 05:10 UTC 2 Dec)
