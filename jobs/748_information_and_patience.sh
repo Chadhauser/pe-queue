@@ -2,8 +2,7 @@
 # 748 (Tue 1 Dec 2026 20:26, Peter: "Why can't we figure an edge, this is terrible"). Everything tested so far used what every
 # other trader also has at the same moment: the price, the clock, public stats. Three doors not yet opened, each resting on
 # something the crowd does not have or will not do: knowing first, waiting longest, quoting where nobody else does.
-# Paper and dry only. No orders. Nothing deleted. Nothing in /root/pe-real. Waits for the next-doors session (747) to end.
-grep -q 'next doors session ended' /root/pe-builder/sessions.log 2>/dev/null || exit 75
+# Paper and dry only. No orders. Nothing deleted. Nothing in /root/pe-real. Starts at once (Peter 20:27: "This isn't good enough"); the research memory fence allows two sessions.
 B=/root/pe-builder
 cat > $B/BRIEF_info_patience.md <<'EOF'
 You are a Builder on Peter Edwards' trading server, 1 Dec 2026. Read /root/pe-builder/BRIEF_league.md (hard rules, STANDING RULES 708 and 745), then reports/edges_now.md, speed_opens.md and profit_honest.md. Paper, trial and dry only: never an order call on any exchange; nothing in /root/pe-real; do not touch /root/REAL_MONEY_OFF; nothing deleted; exchanges only; no lay at 5.0 or longer; inside the research memory cap, under 4 GB. No purchases or sign-ups: use feeds this server already has and public pages whose terms allow reading.
