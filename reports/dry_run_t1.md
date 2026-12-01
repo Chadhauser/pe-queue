@@ -1,5 +1,5 @@
 T1 DRY RUN, no real money (£0 real; the switch is off, nothing can be sent). If the dry orders had been real £2 bets: +£1.29 on 1 settled (2% commission; the paper trial's own £ is in trial_today.md).
-Started 30 Nov 13:40 UK, running 17.5 h of 48 h. Compared up to 06:50 UK (the trial writes its orders up to 10 minutes late).
+Started 30 Nov 13:40 UK, running 18.5 h of 48 h. Compared up to 07:50 UK (the trial writes its orders up to 10 minutes late).
 
 **Matched 0 of 47** (same market, same team, back, price within one tick, same moment). Trial order with no dry order: 0. Dry order with no trial order: 47. Both, but different: 0.
 
@@ -13,8 +13,8 @@ Why the others differ (count, cause):
 | 30 Nov 19:58 | 1.266264423 | - | IRT Tanger 2.80 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 30 Nov 20:28 | 1.265966179 | - | Mushuc Runa 2.52 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 30 Nov 20:58 | 1.266268118 | - | Motagua (Res) 2.06 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 30 Nov 20:58 | 1.266268028 | - | Lobos UPNFM (Res) 1.17 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 30 Nov 20:58 | 1.266267938 | - | Genesis FC (Res) 2.02 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 30 Nov 20:58 | 1.266268028 | - | Lobos UPNFM (Res) 1.17 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 30 Nov 22:58 | 1.266309577 | - | Uruguay (W) 1.03 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 30 Nov 22:58 | 1.266268824 | - | Palmeiras U20 1.39 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 30 Nov 23:28 | 1.266264928 | - | Juventud De Las Piedras 2.30 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
@@ -24,4 +24,4 @@ Why the others differ (count, cause):
 The placer's own limits (with the switch imagined on): 2 of 47 dry orders passed every limit; 45 were stopped by a limit: 45 x stopped for #: daily loss limit # reached at row #.
 Would send with the switch as it is: 0 (it must be 0: REAL_MONEY_OFF is present, there is no ON file, the gate is empty, the control row is off).
 
-Written 01 Dec 07:10 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
+Written 01 Dec 08:10 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
