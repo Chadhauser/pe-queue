@@ -398,3 +398,5 @@
 2026-12-01T09:20 BREAK: bot process not running;
 2026-12-01T09:58 BREAK: placer (dry) stopped for the UK day 2026-12-01: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
 2026-12-01T10:20 BREAK: snooker silent 6 hours on ip_tape; bot process not running;
+2026-12-01T11:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 72: Smarkets orders endpoint)
+2026-12-01T11:20 BREAK: no bot bets in 6 hours while football is on (58 match-odds markets on the tape); snooker silent 6 hours on ip_tape; bot process not running;
