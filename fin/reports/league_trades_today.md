@@ -39,17 +39,17 @@
 | 2026-12-01 | XOM | sell | 15 | 163.754667 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
 | 2026-12-01 | NIO | sell | 939 | 2.64 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
 | 2026-12-01 | COP | sell | 17 | 141.354118 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
-| 2026-12-01 | ABBV | sell | 8 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
-| 2026-12-01 | TLT | sell | 31 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
-| 2026-12-01 | SLB | sell | 50 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
-| 2026-12-01 | VZ | sell | 53 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
-| 2026-12-01 | JNJ | sell | 9 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-01 | V | sell | 5 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-01 | MA | sell | 3 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-01 | KO | sell | 26 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-01 | PG | sell | 14 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-01 | JPM | sell | 7 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-01 | PFE | sell | 87 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-01 | JD | sell | 96 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-01 | AXP | sell | 7 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-01 | HD | sell | 7 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-01 | ABBV | sell | 8 | 288.64 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-01 | TLT | sell | 31 | 80.37 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-01 | SLB | sell | 50 | 49.54 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-01 | VZ | sell | 53 | 46.340377 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-01 | JNJ | sell | 9 | 271.144444 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-01 | V | sell | 5 | 426.95 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-01 | MA | sell | 3 | 662.93 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-01 | KO | sell | 26 | 94.95 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-01 | PG | sell | 14 | 171.934999 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-01 | JPM | sell | 7 | 324.42 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-01 | PFE | sell | 87 | 28.648736 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-01 | JD | sell | 96 | 25.94 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-01 | AXP | sell | 7 | 315.4 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-01 | HD | sell | 7 | 353.607143 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
