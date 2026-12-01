@@ -1,10 +1,10 @@
 BROKEN NOW: racing60day (no output found (/root/pe-queue/reports/racing60_day.md missing))
-As of 01 Dec 14:41 UK. The asker checks 68 things every 5 min, plus 31 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 01 Dec 15:01 UK. The asker checks 68 things every 5 min, plus 31 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 8.4 GB at 10:42Z; biggest process 2.6 GB (grid_recorded.py) at 10:40Z; kills: 0 server-wide, 0 inside a capped box; swap 1.0 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 16 breakdowns (0 critical, 16 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 5, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 70, live events 0, ESPN facts 0. Slowest fix: coherence_paper 8 h 23 min. Missed target: tennisscore (noticed after 30.0 min (target 30)); tennisscore (noticed after 403.2 min (target 30); fixed after 413.2 min (target 60)); coherence_paper (noticed after 83.2 min (target 30); fixed after 503.2 min (target 60)); copy_small_py (still broken, 281 min); copy_range_py (still broken, 266 min); racing60day (still broken, 251 min); ip_tape_one_py (still broken, 231 min); railway_last_bf_raci.
+LAST 24 H: 15 breakdowns (0 critical, 15 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 5, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 70, live events 0, ESPN facts 0. Slowest fix: coherence_paper 8 h 23 min. Missed target: tennisscore (noticed after 30.0 min (target 30)); tennisscore (noticed after 403.2 min (target 30); fixed after 413.2 min (target 60)); coherence_paper (noticed after 83.2 min (target 30); fixed after 503.2 min (target 60)); copy_small_py (still broken, 302 min); copy_range_py (still broken, 287 min); racing60day (still broken, 272 min); ip_tape_one_py (still broken, 252 min); railway_last_bf_raci.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn.
 Daily (the last line of each day; today updates every pass):
-- Tue 01 Dec: 16 breakdowns (0 critical, 16 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 5, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 70, live events 0, ESPN facts 0. Slowest fix: coherence_paper 8 h 23 min. Missed target: tennisscore (noticed after 30.0 min (target 30)); tennisscore (noticed after 403.2 min (target 30); fixed after 413.2 min (target 60)); coherence_paper (noticed after 83.2 min (target 30); fixed after 503.2 min (target 60)); copy_small_py (still broken, 281 min); copy_range_py (still broken, 266 min); racing60day (still broken, 251 min); ip_tape_one_py (still broken, 231 min); railway_last_bf_raci.
+- Tue 01 Dec: 15 breakdowns (0 critical, 15 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 5, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 70, live events 0, ESPN facts 0. Slowest fix: coherence_paper 8 h 23 min. Missed target: tennisscore (noticed after 30.0 min (target 30)); tennisscore (noticed after 403.2 min (target 30); fixed after 413.2 min (target 60)); coherence_paper (noticed after 83.2 min (target 30); fixed after 503.2 min (target 60)); copy_small_py (still broken, 302 min); copy_range_py (still broken, 287 min); racing60day (still broken, 272 min); ip_tape_one_py (still broken, 252 min); railway_last_bf_raci.
 - Mon 30 Nov: 10 breakdowns (1 critical, 9 minor; 3 false alarms closed as idle). Minutes of data lost (counted from 07:18 UK, when idle tracking began): Betfair stream 0, Betfair in-play tape 10, Smarkets 2, Matchbook 2, order book 5, live events 0, ESPN facts 0. Slowest fix: xgstats 3 h 5 min. Missed target: xgstats (fixed after 185.0 min (target 60)); coherence_paper (fixed after 103.3 min (target 60)); trial (first fix after 28.9 min (target 10)); xgstats (still broken, 86 min). Fire drill: 4 freezes on purpose (1 missed a target); their minutes are inside the lost counts.
 
 FIXED WITHOUT YOU (last 24 h)
@@ -24,24 +24,24 @@ COULD NOT FIX
 - copy_range_py: no output found (table public.part not found) (since 01 Dec 10:10). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - racing60day: no output found (/root/pe-queue/reports/racing60_day.md missing) (since 01 Dec 10:25). Tried: fix_tried: ran its restart command: nohup setsid /root/pe-sports/racing60/run_racing60_dail / fix_failed: still not fresh 20 min after: ran its restart command: nohup setsid /root/pe-spo. Needs: waiting for a repair session slot.
 - ip_tape_one_py: no output found (table public.FAIL not found) (since 01 Dec 10:41). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
-- railway_last_bf_racing_log: last output 4 h 46 min ago (limit 120 min while events are on) (since 01 Dec 12:00). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
-- sets_py: last output 4 h 16 min ago (limit 120 min while events are on) (since 01 Dec 12:30). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
-- railway_last_stream_ticks: last output 4 h 1 min ago (limit 120 min while events are on) (since 01 Dec 12:41). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
-- railway_last_ip_tape: last output 4 h 0 min ago (limit 120 min while events are on) (since 01 Dec 12:41). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
+- railway_last_bf_racing_log: last output 5 h 6 min ago (limit 120 min while events are on) (since 01 Dec 12:00). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
+- sets_py: last output 4 h 36 min ago (limit 120 min while events are on) (since 01 Dec 12:30). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
+- railway_last_stream_ticks: last output 4 h 21 min ago (limit 120 min while events are on) (since 01 Dec 12:41). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
+- railway_last_ip_tape: last output 4 h 20 min ago (limit 120 min while events are on) (since 01 Dec 12:41). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
 - Paused on purpose and silent (not acted on): player
 
 NEXT 3 HOURS
-- football: 34 events start (first 15:00). Recorded now, of those inside each feed's window: fast stream 21/21; order book 32/32; extra market types 9/9
-- racing: 5 events start (first 14:44). Recorded now, of those inside each feed's window: fast stream 2/2; racing recorder 3/3
-- tennis: 38 events start (first 14:50). Recorded now, of those inside each feed's window: tennis prices 38/38
-- In play now (football match odds): fast stream 18/18; order book 18/18
-- For information (they do not list every match): Smarkets 0/34; Matchbook 12/34; live facts 9/9
-- Kick-offs in the last 3 h: 34 of 34 football matches had a stream price at the off (30 with a tick in the last 30 s).
+- football: 37 events start (first 16:00). Recorded now, of those inside each feed's window: fast stream 12/12; order book 28/28
+- racing: 5 events start (first 15:10). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 3/3
+- tennis: 35 events start (first 15:05). Recorded now, of those inside each feed's window: tennis prices 35/35
+- In play now (football match odds): fast stream 16/16; order book 16/16
+- For information (they do not list every match): Smarkets 0/37; Matchbook 12/37; live facts 6/6
+- Kick-offs in the last 3 h: 27 of 27 football matches had a stream price at the off (23 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
 - 30 Nov: 116 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 8
-- 01 Dec: 67 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 01 Dec: 76 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - The asker may restart the dry runner only while it is proved dry: yes (switch off, supervisor runs only t1_live.py, which locks itself to dry; every placer call in it is dry).
 
 FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5, first fix 10 min; minor: noticed 30, fixed 60)
