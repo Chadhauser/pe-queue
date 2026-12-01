@@ -4,25 +4,25 @@
 
 | time | share | side | shares | in | out | why | result $ | rule |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11-30 | VZ | sell | 53 | 46.795849 | open | time |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
-| 2026-11-30 | WMT | sell | 19 | 129.51 | open | time |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-11-30 | VZ | sell | 53 | 46.795849 | 46.944905 | time | -7.9 | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-11-30 | WMT | sell | 19 | 129.51 | 128.989474 | time | 9.89 | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
 | 2026-11-30 | KO | sell | 25 | 96.3356 | 95.33 | time | 25.14 | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
 | 2026-11-30 | SBUX | sell | 22 | 109.589091 | 109.02 | time | 12.52 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-11-30 | TGT | sell | 14 | 172.132143 | open | time |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-11-30 | XOM | sell | 15 | 162.642 | open | time |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-11-30 | DIS | sell | 19 | 128.4 | open | time |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-11-30 | CVX | sell | 11 | 213.55 | open | time |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-11-30 | T | sell | 107 | 23.148037 | open | time |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-11-30 | JNJ | sell | 9 | 273.84 | open | time |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-11-30 | TGT | sell | 14 | 172.132143 | 170.146429 | time | 27.8 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-11-30 | XOM | sell | 15 | 162.642 | 165.868667 | time | -48.4 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-11-30 | DIS | sell | 19 | 128.4 | 128.482632 | time | -1.57 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-11-30 | CVX | sell | 11 | 213.55 | 217.097273 | time | -39.02 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-11-30 | T | sell | 107 | 23.148037 | 22.981308 | time | 17.84 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-11-30 | JNJ | sell | 9 | 273.84 | 271.956667 | time | 16.95 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-11-30 | MA | sell | 3 | 666.4 | 665.14 | time | 3.78 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-11-30 | ABBV | sell | 8 | 292.045 | 289.74 | time | 18.44 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-01 | CAT | buy | 4 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-01 | MSTR | buy | 29 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-01 | ARKK | buy | 34 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-01 | HOOD | buy | 34 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-01 | NVDA | buy | 15 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-01 | SLB | buy | 49 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-01 | COIN | buy | 22 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-01 | COP | buy | 17 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-01 | OXY | buy | 44 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-01 | C | buy | 20 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-01 | CAT | buy | 4 | 585.71 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-01 | MSTR | buy | 29 | 85.337931 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-01 | ARKK | buy | 34 | 73.36 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-01 | HOOD | buy | 34 | 73.377353 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-01 | NVDA | buy | 15 | 157.022 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-01 | SLB | buy | 49 | 50.26 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-01 | COIN | buy | 22 | 111.744091 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-01 | COP | buy | 17 | 141.987059 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-01 | OXY | buy | 44 | 56.677273 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-01 | C | buy | 20 | 119.29 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
