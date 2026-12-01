@@ -1,0 +1,60 @@
+# Archive read-back 2026-12-01
+- ip_tape/2026-10-31.csv.zst MISMATCH log  file 9502563
+- ip_tape/2026-11-01.csv.zst MISMATCH log  file 6588941
+- ip_tape/2026-11-02.csv.zst MISMATCH log  file 1420993
+- ip_tape/2026-11-03.csv.zst MISMATCH log  file 3693847
+- ip_tape/2026-11-04.csv.zst MISMATCH log  file 2847875
+- ip_tape/2026-11-05.csv.zst ok (2044524 rows)
+- ip_tape/2026-11-06.csv.zst MISMATCH log 2807701 file 77409
+- ip_tape/2026-11-07.csv.zst ok (8706348 rows)
+- ip_tape/2026-11-08.csv.zst ok (7814748 rows)
+- ip_tape/2026-11-09.csv.zst ok (3262218 rows)
+- ip_tape/2026-11-10.csv.zst ok (3541996 rows)
+- ip_tape/2026-11-11.csv.zst ok (6487962 rows)
+- ip_tape/2026-11-12.csv.zst ok (3885268 rows)
+- ip_tape/2026-11-13.csv.zst ok (2953845 rows)
+- liq_sample/2026-10-31.csv.zst MISMATCH log  file 2828974
+- liq_sample/2026-11-01.csv.zst MISMATCH log  file 2844626
+- liq_sample/2026-11-02.csv.zst MISMATCH log  file 1510521
+- liq_sample/2026-11-03.csv.zst MISMATCH log  file 1542936
+- liq_sample/2026-11-04.csv.zst MISMATCH log  file 1171493
+- liq_sample/2026-11-05.csv.zst ok (2735590 rows)
+- liq_sample/2026-11-06.csv.zst MISMATCH log 4331894 file 108409
+- liq_sample/2026-11-07.csv.zst ok (5956065 rows)
+- liq_sample/2026-11-08.csv.zst ok (11277293 rows)
+- liq_sample/2026-11-09.csv.zst ok (2121512 rows)
+- liq_sample/2026-11-10.csv.zst ok (2108027 rows)
+- liq_sample/2026-11-11.csv.zst ok (2996255 rows)
+- liq_sample/2026-11-12.csv.zst ok (2542498 rows)
+- liq_sample/2026-11-13.csv.zst ok (2849417 rows)
+- paper_to_21nov/paper_bank_to_21nov.csv.zst MISMATCH log  file 22357
+- paper_to_21nov/paper_end_to_21nov.csv.zst MISMATCH log  file 201
+- paper_to_21nov/paper_failed_to_21nov.csv.zst MISMATCH log  file 83
+- paper_to_21nov/paper_forward_to_21nov.csv.zst MISMATCH log  file 0
+- paper_to_21nov/paper_mkt_to_21nov.csv.zst MISMATCH log  file 2600
+- paper_to_21nov/paper_start_to_21nov.csv.zst MISMATCH log  file 214
+- paper_to_21nov/paper_trades_to_21nov.csv.zst MISMATCH log  file 29487
+- stream_ticks/2026-11-02.csv.zst MISMATCH log  file 5944804
+- stream_ticks/2026-11-03.csv.zst MISMATCH log  file 8311420
+- stream_ticks/2026-11-04.csv.zst MISMATCH log  file 7796536
+- stream_ticks/2026-11-05.csv.zst ok (8269890 rows)
+- stream_ticks/2026-11-06.csv.zst MISMATCH log 8441633 file 89490
+- stream_ticks/2026-11-07.csv.zst ok (10838875 rows)
+- stream_ticks/2026-11-08.csv.zst ok (17745707 rows)
+- stream_ticks/2026-11-09.csv.zst ok (9422378 rows)
+- stream_ticks/2026-11-10.csv.zst ok (9652638 rows)
+- stream_ticks/2026-11-11.csv.zst ok (11181994 rows)
+- stream_ticks/2026-11-12.csv.zst ok (7603569 rows)
+- stream_ticks/2026-11-13.csv.zst ok (6304765 rows)
+- xx_tape/2026-11-03.csv.zst ok (3026040 rows)
+- xx_tape/2026-11-04.csv.zst ok (2724957 rows)
+- xx_tape/2026-11-05.csv.zst ok (2678195 rows)
+- xx_tape/2026-11-06.csv.zst ok (2290802 rows)
+- xx_tape/2026-11-07.csv.zst ok (2437980 rows)
+- xx_tape/2026-11-08.csv.zst ok (2315889 rows)
+- xx_tape/2026-11-09.csv.zst ok (2236423 rows)
+- xx_tape/2026-11-10.csv.zst ok (2237588 rows)
+- xx_tape/2026-11-11.csv.zst ok (2593940 rows)
+- xx_tape/2026-11-12.csv.zst ok (3131378 rows)
+- xx_tape/2026-11-13.csv.zst ok (3297024 rows)
+mismatches: 23
