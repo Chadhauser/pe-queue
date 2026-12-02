@@ -1,6 +1,6 @@
 **Still nothing confirmed alive: page 2, after the check third.** No single row passed find and then check. 33 rows were tested on check, and luck alone would have passed about 1.6, so the "beats luck" test has nothing left to confirm. The basket and combinations are next (running now); page 3 by 07:30 UTC.
 
-*Page 2, 2 Dec 2026 02:50 UTC. Tier one. Money: £0 real; paper only, no order call made. Data health: recorders live (last write 23:20 UTC 1 Dec, checked).*
+*Page 2, 2 Dec 2026 02:30 UTC. Tier one. Money: £0 real; paper only, no order call made. Data health: recorders live (last write 23:20 UTC 1 Dec, checked).*
 
 **Check third (11-20 Nov), on the rows that could still pass:**
 - 39 rows passed the find gate (luck alone would have passed about 140). 33 of them had 20+ orders on the check days. **0 passed check** (luck would give about 1.6).
