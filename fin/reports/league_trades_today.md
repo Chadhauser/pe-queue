@@ -39,7 +39,7 @@
 | 2026-12-02 | AMC | buy | 810 | 3.09 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-02 | XOM | buy | 15 | 164.68 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-02 | LOW | buy | 10 | 238.874 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
-| 2026-12-02 | PG | buy | 14 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-02 | PG | buy | 14 | 173.15 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-02 | UNH | buy | 6 | 357.408333 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-02 | VZ | buy | 52 | 47.43 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-02 | V | buy | 5 | 431.9 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
