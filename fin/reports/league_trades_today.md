@@ -45,3 +45,7 @@
 | 2026-12-02 | V | buy | 5 | 431.9 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-02 | PFE | buy | 86 | 28.83 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-02 | NKE | buy | 69 | 35.74 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-02 | MSFT | sell | 5 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-02 | MRNA | sell | 9 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-02 | PLTR | sell | 13 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-02 | ADBE | sell | 11 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
