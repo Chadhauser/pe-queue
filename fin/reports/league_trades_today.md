@@ -35,3 +35,7 @@
 | 2026-12-02 | UBER | sell | 37 | 66.36 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-02 | AMZN | sell | 9 | 264.14 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-02 | JD | sell | 97 | 25.75 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-02 | TSLA | buy | 5 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-02 | AMC | buy | 810 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-02 | XOM | buy | 15 | 164.68 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-02 | LOW | buy | 10 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
