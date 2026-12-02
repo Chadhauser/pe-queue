@@ -1,3 +1,28 @@
+**Still nothing confirmed alive: page 4, hedges and top-up rows in.** No hedged structure and no top-up row passes. The hedges lose because at real speed most of them miss a leg. On orders where every leg filled they made money.
+
+*Page 4, 2 Dec 2026 09:15 UTC. Tier one. Money: £0 real; paper only, no order call made.*
+
+**Hedged structures (102 rows, all 31 days):** 38 of them placed orders, 11,731 in all: **−£1,521.**
+- Every leg filled (1,986 orders): **+£2,572.** A leg missed (9,745 orders): **−£4,093.** The leg that filled is then left riding on the result.
+- Each leg waits for its own exchange's delay (Betfair football in play is 5 s). By then the other price has usually gone.
+- Best: tennis, Betfair against Smarkets, back on one and lay on the other. 687 orders, +£449 in all: +3.2 per £100 on check, then −2.3 on confirm. Worst: football, Betfair against Smarkets, 3,429 orders, −£3,036, almost all of it from missed legs.
+- New on match ids (17 Nov on): match odds against correct scores, +9.3 per £100 on 122 confirm orders. Not yet beyond luck (t 1.06), and there are too few days to judge.
+- **What the data supports:** the locked part pays. What loses is the open leg. **Next door (running from page 5):** close a missed leg straight away at the next price instead of holding it to the result. The placer would then have to: send both legs together, each fill-or-kill; if one fills and the other doesn't, take the best price on the filled leg's other side within 1 s.
+
+**Top-up rows (578, profitable on find once 10 Nov was in):** 75 had 30+ find orders and 2 passed find (luck alone: 3.8). Neither passed check.
+
+**The Smarkets settlement fault (page 3):** fixed day files are built for 14-30 Nov. 31 Oct-13 Nov are building now; Smarkets combined markets hardly existed before 11 Nov. Two more faults were found and fixed on the way:
+- 13 Nov had every archived quote 3 times (the archive read ignored the sport filter); rebuilt.
+- A day with no results at all crashed the fix; 7 known-answer tests now pass.
+
+The 82 affected rows re-run as soon as those days are in.
+
+**Still running:** the combinations (2,270 signal and exit variants) on the confirm days, 3 of 10 days done. Then pairs, exits against holding, the basket again, and the 0 ms / 500 ms columns. Page 5 by 13:30 UTC.
+
+What I need from you: nothing.
+
+---
+
 **Still nothing confirmed alive: page 3, all three thirds in for the main rows.** No single row passed find, then check, then confirm. On the confirm days (21-30 Nov), 1,571 rows had 20+ orders (leaving out 78 rows hit by a Smarkets settlement fault, below). 43 of them cleared the bar, and luck alone would clear about 79. The basket of small winners made **+£10 a day** on the confirm days, and a basket that good comes from luck about half the time (p 0.50).
 
 *Page 3, 2 Dec 2026 05:20 UTC, corrected 05:40. Tier one. Money: £0 real; paper only, no order call made. Data health: Smarkets/Matchbook tape last write 05:15 UTC; book snapshots last write 03:30 UTC (1 h 45 m old, flagged, not mine to touch).*
