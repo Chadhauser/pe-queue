@@ -435,3 +435,5 @@
 2026-12-02T03:40 BREAK: memory: research loop over 3 GB on 2026-12-01: AI session: m.py 3.2 GB at 20:41Z (m.py); run_grid_recorded.sh 3.0 GB at 17:22Z (grid_recorded.py) (order 741 nightly check)
 2026-12-02T04:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 73: Smarkets orders endpoint)
 2026-12-02T04:20 BREAK: stream tape stopped; in-play tape stopped; american_football silent 6 hours on ip_tape; bot process not running;
+2026-12-02T05:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 73: Smarkets orders endpoint)
+2026-12-02T05:20 BREAK: stream tape stopped; in-play tape stopped; american_football silent 6 hours on ip_tape; bot process not running;
