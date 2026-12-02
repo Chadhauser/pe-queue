@@ -1,5 +1,5 @@
 T1 DRY RUN, no real money (£0 real; the switch is off, nothing can be sent). If the dry orders had been real £2 bets: +£3.57 on 11 settled (2% commission; the paper trial's own £ is in trial_today.md).
-Started 30 Nov 13:40 UK, running 36.5 h of 48 h. Compared up to 01:50 UK (the trial writes its orders up to 10 minutes late).
+Started 30 Nov 13:40 UK, running 37.5 h of 48 h. Compared up to 02:50 UK (the trial writes its orders up to 10 minutes late).
 
 **Matched 0 of 153** (same market, same team, back, price within one tick, same moment). Trial order with no dry order: 0. Dry order with no trial order: 153. Both, but different: 0.
 
@@ -9,13 +9,13 @@ Why the others differ (count, cause):
 
 | Decision (UK) | Market | Trial picked | Dry runner picked | Cause |
 |---|---|---|---|---|
-| 01 Dec 18:58 | 1.266252339 | - | Ponferradina 2.84 | prices recorded late: some prices stamped before the live moment (start - 120 s) were not yet in the database  |
+| 01 Dec 18:58 | 1.266274661 | - | NAC Breda 1.14 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 01 Dec 19:23 | 1.266251431 | - | Sweden (W) 1.54 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 01 Dec 19:28 | 1.266266650 | - | Zeljeznicar 2.28 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 01 Dec 19:43 | 1.266255196 | - | Marine FC 1.90 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 01 Dec 19:43 | 1.265992226 | - | Dunfermline 1.35 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 01 Dec 19:43 | 1.266243543 | - | Harborough Town 1.76 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 01 Dec 19:43 | 1.266222742 | - | Gillingham 2.20 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 01 Dec 19:43 | 1.266255196 | - | Marine FC 1.90 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 01 Dec 19:43 | 1.266243543 | - | Harborough Town 1.76 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 01 Dec 19:58 | 1.266273232 | - | Go Ahead Eagles 1.25 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 01 Dec 21:58 | 1.266309400 | - | Canada (W) 1.57 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 01 Dec 23:28 | 1.266276119 | - | Real Potosi 1.41 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
@@ -25,4 +25,4 @@ Why the others differ (count, cause):
 The placer's own limits (with the switch imagined on): 12 of 153 dry orders passed every limit; 141 were stopped by a limit: 140 x stopped for #: daily loss limit # reached at row #; 1 x settled loss # # open orders # # this # = # (limit #).
 Would send with the switch as it is: 0 (it must be 0: REAL_MONEY_OFF is present, there is no ON file, the gate is empty, the control row is off).
 
-Written 02 Dec 02:10 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
+Written 02 Dec 03:10 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
