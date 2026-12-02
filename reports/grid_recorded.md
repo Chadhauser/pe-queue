@@ -1,4 +1,4 @@
-# The full grid, stage 2: recorded prices - 2026-12-01 23:56 UTC
+# The full grid, stage 2: recorded prices - 2026-12-02 06:23 UTC
 
 **RESTATED 30 Nov 2026 (order 741): grid figures published before 30 Nov could move with the order the database returned rows in; on 27 Nov the same Betfair rows gave -£180,824.72, -£183,376.63 or -£182,768.12 over all slices depending on that order (a £2,551.91 spread; published: -£180,518.01).** Now fixed: earliest received, then a fixed feed order (live stream, in-play tape, book snapshot); 27 Nov is -£185,058.90 whatever the order. Handicap-line markets (one runner id, several lines, no line recorded, so they cannot be priced or settled) are left out and counted: on Betfair 15-28 Nov they had shown +£837,540, which was not real. Every day below was re-run under the rule. The 124 league ways on handicap markets rest on the same quotes (next job).
 
@@ -10,7 +10,7 @@ Real prices on offer: back at the best back, lay at the best lay, only with £2+
 
 - recorded:betfair: 31 days (2026-10-31 to 2026-11-30), 86,442 markets recorded, 3,997 unsettled or void and left out, 245,782 runners priced.
 - recorded:matchbook: 28 days (2026-11-03 to 2026-11-30), 3,859 markets recorded, 2,163 unsettled or void and left out, 5,069 runners priced.
-- recorded:smarkets: 28 days (2026-11-03 to 2026-11-30), 162,546 markets recorded, 59,093 unsettled or void and left out, 34,981 runners priced.
+- recorded:smarkets: 28 days (2026-11-03 to 2026-11-30), 162,546 markets recorded, 59,003 unsettled or void and left out, 34,981 runners priced.
 
 Slices tested: 83,002. With 300+ bets: 4,692. Profitable in both halves: 356. Never lost a bet (flagged, not ranked): 4.
 
