@@ -1,3 +1,34 @@
+**Still nothing confirmed alive: page 5, combinations in.** No signal or exit variant of the top 200 survives. Exit rules and agreeing signals both cut the losses, but none of them turns a row to profit. Closing a missed hedge leg straight away makes things worse.
+
+*Page 5, 2 Dec 2026 11:55 UTC. Tier one. Money: £0 real; paper only, no order call made.*
+
+**Signals agreeing (part 2a, signal variants of the top 200; found on check, confirmed on confirm):** 480 variants had 30+ orders on check. 5 passed (luck alone: 24). Of the 4 tested on confirm, none survived.
+- What the data supports: a filter keeps the right orders. Per £100, on check + confirm:
+  - "Only in medium markets": −1.1 against −5.1 for the same rows alone, keeping 28% of the orders.
+  - "Only when the price has moved its way since two minutes before": −1.25 against −3.9, keeping 27%.
+- The losses shrink by about three-quarters, but they don't turn to profit. Next door: stack the two best filters on the same rows (medium market + moved its way).
+
+**Exit rules against holding (part 2c, 196 entries):** every exit is within a point of holding.
+- Out at half time: −4.8 per £100, against −5.6 held. Out a minute after a goal: −5.1. Greening up at 10/20/30% ahead: −5.6 to −5.7, the same as holding. A 20% stop either way is worst: −6.9.
+- 1,150 exit variants had 30+ orders on check; 14 passed (luck alone: 57.5); 0 survived confirm.
+- One check failed and I flag it: the exit engine's own "held to the result" comes out at −6.91 per £100, against −7.24 for the base rows on the same 93 entries. It should match exactly; I'm tracing it before the final page.
+
+**Hedges, next door tried (page 4):** closing a missed leg straight away, on the same 9 days and 6,604 orders, gives **−£4,446, against −£1,015 holding.** Each close costs about 9 per £100 (crossing the spread after the delay). Holding is the better of the two.
+- Split by structure:
+  - Betfair against Smarkets or Matchbook: all legs filled only 12% of the time, −£3,125.
+  - Two Betfair markets on the same match: 60% filled, +£1,025 on 666 orders over 13 days (+7.3 per £100).
+- What the data supports: one exchange, one match. Next door: run those 22 rows forward.
+
+**Fault found in my own rerun and fixed: "lay/back every runner in one market" (10 rows).** That path still filled every runner at the price seen at the decision. It had no delay or arrival check, and it allowed lays at 5.0 or longer, which the brief forbids. Its +£579 does not count. Fixed and checked against 6 hand-worked answers; the 10 rows are re-running on all 31 days.
+
+**Smarkets fix (page 3):** fixed files for 9-13 Nov are being rebuilt. The first try ran out of room, and the 82 rows were run on the old files for those days. Those five days are being redone, then 21-30 Nov.
+
+**Next:** the final tables (pairs, the basket again, the 0 ms / 500 ms columns) once the Smarkets and one-market reruns are in. Page 6 by 15:30 UTC.
+
+What I need from you: nothing.
+
+---
+
 **Still nothing confirmed alive: page 4, hedges and top-up rows in.** No hedged structure and no top-up row passes. The hedges lose because at real speed most of them miss a leg. On orders where every leg filled they made money.
 
 *Page 4, 2 Dec 2026 09:15 UTC. Tier one. Money: £0 real; paper only, no order call made.*
