@@ -27,11 +27,11 @@
 | 2026-12-02 | META | sell | 3 | 647.01 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-02 | INTC | sell | 41 | 59.84 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-02 | CSCO | sell | 24 | 100.884583 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
-| 2026-12-02 | NFLX | sell | 41 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
-| 2026-12-02 | NIO | sell | 982 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
-| 2026-12-02 | F | sell | 205 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
-| 2026-12-02 | CRM | sell | 12 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-02 | AVGO | sell | 7 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-02 | UBER | sell | 37 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-02 | AMZN | sell | 9 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-02 | JD | sell | 97 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-02 | NFLX | sell | 41 | 60.18 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-02 | NIO | sell | 982 | 2.54 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-02 | F | sell | 205 | 12.13 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-02 | CRM | sell | 12 | 194.230001 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-02 | AVGO | sell | 7 | 337.082857 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-02 | UBER | sell | 37 | 66.36 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-02 | AMZN | sell | 9 | 264.14 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-02 | JD | sell | 97 | 25.75 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
