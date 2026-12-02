@@ -1,6 +1,6 @@
 **Still nothing confirmed alive: page 5, combinations in.** No signal or exit variant of the top 200 survives. Exit rules and agreeing signals both cut the losses, but none of them turns a row to profit. Closing a missed hedge leg straight away makes things worse.
 
-*Page 5, 2 Dec 2026 11:55 UTC, corrected 12:10. Tier one. Money: £0 real; paper only, no order call made.*
+*Page 5, 2 Dec 2026 11:30 UTC, corrected 11:35. Tier one. Money: £0 real; paper only, no order call made.*
 
 **Signals agreeing (part 2a, signal variants of the top 200; found on check, confirmed on confirm):** 480 variants had 30+ orders on check. 5 passed (luck alone: 24). Of the 4 tested on confirm, none survived.
 - What the data supports: a filter keeps the right orders. Per £100, on check + confirm:
