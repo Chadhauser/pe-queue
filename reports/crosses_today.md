@@ -1,13 +1,22 @@
 # Exchange crosses, dry taker (British and Irish racing, win and place)
 
-**DRY: 0 crosses the taker would have taken today, £0.00 locked after 2% commission** (none yet). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £0.00; on its Select tier (3%) £0.00. Nothing was sent: no account exists.
+**DRY: 9 crosses the taker would have taken today, £1.40 locked after 2% commission** (smarkets 9 for £1.40). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £-0.29; on its Select tier (3%) £-3.60. Nothing was sent: no account exists.
 
-*02 Dec 2026 11:21 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 11:21:43 UTC) and the Betfair racing stream from 60 minutes before the off (alive 11:21:33 UTC, 8 markets held, 155 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
+*02 Dec 2026 12:21 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 12:21:43 UTC) and the Betfair racing stream from 60 minutes before the off (alive 12:21:32 UTC, 21 markets held, 4370 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
 
 **Before any account: Smarkets' API terms forbid "latency arbitrage", which is what this is. Matchbook needs express permission. See the measurement below.**
 
 | Time (UK) | Exchange | Market | Course | Runner | Their order | Betfair order | Bank theirs / Betfair | Locked | Result |
 |---|---|---|---|---|---|---|---|---|---|
+| 11:57:13 | smarkets | WIN | Haydock | The Final Word | lay 3.65 £4.40 | back 3.80 £4.27 | £12 / £4 | £0.05 | open |
+| 12:09:43 | smarkets | WIN | Catterick | East Eagle | lay 3.55 £9.14 | back 3.70 £8.85 | £23 / £9 | £0.11 | open |
+| 12:11:13 | smarkets | WIN | Haydock | Gatineau Park | back 2.40 £2.37 | lay 2.30 £2.47 | £2 / £3 | £0.05 | open |
+| 12:11:43 | smarkets | PLACE | Catterick | Rebel Intentions | back 4.80 £4.09 | lay 4.60 £4.22 | £4 / £15 | £0.05 | open |
+| 12:13:43 | smarkets | WIN | Haydock | Doujadou | lay 4.90 £6.20 | back 5.10 £6.03 | £24 / £6 | £0.05 | open |
+| 12:15:13 | smarkets | WIN | Catterick | Monsieur Le Fuzz | lay 2.64 £26.37 | back 2.80 £25.00 | £43 / £25 | £0.85 | open |
+| 12:15:13 | smarkets | PLACE | Catterick | Monsieur Le Fuzz | lay 1.38 £25.59 | back 1.40 £25.00 | £10 / £25 | £0.08 | open |
+| 12:17:43 | smarkets | WIN | Catterick | Monsieur Le Fuzz | back 2.94 £9.39 | lay 2.82 £9.73 | £9 / £18 | £0.14 | open |
+| 12:18:43 | smarkets | WIN | Catterick | Monsieur Le Fuzz | lay 2.86 £19.85 | back 2.94 £19.43 | £37 / £19 | £0.02 | open |
 
 ## The measurement behind it (order 747, item 2)
 
