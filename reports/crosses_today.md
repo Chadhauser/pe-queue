@@ -1,37 +1,13 @@
 # Exchange crosses, dry taker (British and Irish racing, win and place)
 
-**DRY: 244 crosses the taker would have taken today, £38.97 locked after 2% commission** (smarkets 244 for £38.97). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £5.44; on its Select tier (3%) £-62.93. Nothing was sent: no account exists.
+**DRY: 268 crosses the taker would have taken today, £42.45 locked after 2% commission** (smarkets 268 for £42.45). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £5.50; on its Select tier (3%) £-69.79. Nothing was sent: no account exists.
 
-*02 Dec 2026 17:23 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 17:22:43 UTC) and the Betfair racing stream from 60 minutes before the off (alive 17:22:48 UTC, 29 markets held, 10112 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
+*02 Dec 2026 18:18 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 18:18:13 UTC) and the Betfair racing stream from 60 minutes before the off (alive 18:18:02 UTC, 15 markets held, 5884 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
 
 **Before any account: Smarkets' API terms forbid "latency arbitrage", which is what this is. Matchbook needs express permission. See the measurement below.**
 
 | Time (UK) | Exchange | Market | Course | Runner | Their order | Betfair order | Bank theirs / Betfair | Locked | Result |
 |---|---|---|---|---|---|---|---|---|---|
-| 16:15:13 | smarkets | WIN | Newcastle | Keble Forever | back 1.83 £25.00 | lay 1.79 £25.61 | £25 / £20 | £0.10 | open |
-| 16:15:13 | smarkets | WIN | Southwell | Mehmar | back 2.70 £24.38 | lay 2.62 £25.00 | £24 / £40 | £0.12 | open |
-| 16:18:13 | smarkets | PLACE | Newcastle | Battlefield Boy | lay 2.80 £5.34 | back 2.92 £5.15 | £10 / £5 | £0.08 | WINNER £0.08 |
-| 16:18:13 | smarkets | PLACE | Newcastle | Ruthless Ambition | back 2.70 £7.68 | lay 2.62 £7.88 | £8 / £13 | £0.04 | LOSER £0.04 |
-| 16:18:43 | smarkets | PLACE | Newcastle | National History | back 2.26 £13.67 | lay 2.20 £14.01 | £14 / £17 | £0.06 | WINNER £0.07 |
-| 16:18:43 | smarkets | WIN | Southwell | Little Roy | back 2.88 £11.31 | lay 2.80 £11.56 | £11 / £21 | £0.02 | open |
-| 16:18:43 | smarkets | PLACE | Newcastle | Provencal | lay 4.60 £8.08 | back 4.80 £7.83 | £29 / £8 | £0.08 | LOSER £0.09 |
-| 16:19:13 | smarkets | WIN | Dundalk | Barrow Boy | lay 3.10 £4.14 | back 3.30 £3.92 | £9 / £4 | £0.14 | open |
-| 16:19:13 | smarkets | PLACE | Southwell | Keskon | back 3.55 £2.23 | lay 3.40 £2.31 | £2 / £6 | £0.03 | open |
-| 16:19:13 | smarkets | WIN | Dundalk | Avalon Queen | back 3.05 £5.90 | lay 2.84 £6.30 | £6 / £12 | £0.27 | open |
-| 16:19:43 | smarkets | WIN | Dundalk | The Pipeman | lay 3.95 £16.95 | back 4.20 £16.11 | £50 / £16 | £0.51 | open |
-| 16:21:13 | smarkets | WIN | Dundalk | The Pipeman | lay 4.40 £14.71 | back 4.60 £14.23 | £50 / £14 | £0.19 | open |
-| 16:21:43 | smarkets | WIN | Dundalk | The Pipeman | back 4.60 £2.90 | lay 4.10 £3.22 | £3 / £10 | £0.25 | open |
-| 16:22:43 | smarkets | WIN | Dundalk | Barrow Boy | back 3.35 £2.66 | lay 3.20 £2.76 | £3 / £6 | £0.05 | open |
-| 16:22:43 | smarkets | WIN | Dundalk | The Pipeman | lay 4.10 £16.13 | back 4.30 £15.54 | £50 / £16 | £0.26 | open |
-| 16:25:43 | smarkets | PLACE | Southwell | Keskon | lay 3.40 £2.38 | back 3.55 £2.30 | £6 / £2 | £0.03 | open |
-| 16:27:13 | smarkets | WIN | Southwell | Little Roy | back 2.66 £4.43 | lay 2.56 £4.58 | £4 / £7 | £0.06 | open |
-| 16:27:13 | smarkets | WIN | Southwell | Mehmar | lay 2.74 £16.12 | back 2.84 £15.64 | £28 / £16 | £0.16 | open |
-| 16:27:43 | smarkets | PLACE | Southwell | Keskon | lay 3.80 £6.85 | back 3.95 £6.65 | £19 / £7 | £0.06 | open |
-| 16:28:13 | smarkets | WIN | Southwell | Mehmar | back 2.78 £6.45 | lay 2.66 £6.71 | £6 / £11 | £0.12 | open |
-| 16:28:13 | smarkets | WIN | Southwell | Little Roy | lay 2.54 £3.68 | back 2.62 £3.58 | £6 / £4 | £0.02 | open |
-| 16:29:43 | smarkets | WIN | Southwell | Mehmar | back 2.64 £3.08 | lay 2.56 £3.16 | £3 / £5 | £0.02 | open |
-| 16:30:13 | smarkets | WIN | Dundalk | Barrow Boy | lay 3.30 £13.76 | back 3.50 £13.08 | £32 / £13 | £0.40 | open |
-| 16:30:43 | smarkets | WIN | Dundalk | The Pipeman | back 4.30 £15.74 | lay 3.95 £16.95 | £16 / £50 | £0.87 | open |
 | 16:35:13 | smarkets | WIN | Dundalk | Avalon Queen | back 2.80 £2.74 | lay 2.72 £2.80 | £3 / £5 | £0.01 | open |
 | 16:38:13 | smarkets | WIN | Dundalk | The Pipeman | lay 3.35 £2.07 | back 3.50 £2.00 | £5 / £2 | £0.03 | open |
 | 16:38:13 | smarkets | PLACE | Dundalk | Avalon Queen | back 1.67 £25.00 | lay 1.64 £25.56 | £25 / £16 | £0.05 | open |
@@ -42,9 +18,9 @@
 | 16:48:13 | smarkets | WIN | Newcastle | Frankies Dream | back 4.80 £13.55 | lay 4.50 £14.29 | £14 / £50 | £0.45 | open |
 | 16:55:13 | smarkets | WIN | Southwell | Public Affection | lay 2.14 £16.78 | back 2.22 £16.20 | £19 / £16 | £0.24 | open |
 | 16:57:13 | smarkets | WIN | Southwell | Red Caberneigh | back 4.50 £14.64 | lay 4.30 £15.15 | £15 / £50 | £0.21 | open |
+| 16:58:13 | smarkets | PLACE | Southwell | Red Caberneigh | back 1.43 £17.50 | lay 1.38 £18.29 | £18 / £7 | £0.42 | open |
 | 16:58:13 | smarkets | WIN | Southwell | Red Caberneigh | back 4.10 £4.74 | lay 3.85 £5.00 | £5 / £14 | £0.16 | open |
 | 16:58:13 | smarkets | PLACE | Southwell | Red Caberneigh | back 1.96 £2.06 | lay 1.86 £2.17 | £2 / £2 | £0.07 | open |
-| 16:58:13 | smarkets | PLACE | Southwell | Red Caberneigh | back 1.43 £17.50 | lay 1.38 £18.29 | £18 / £7 | £0.42 | open |
 | 16:58:13 | smarkets | PLACE | Southwell | Backstage Pass | back 1.81 £2.89 | lay 1.75 £3.00 | £3 / £2 | £0.05 | open |
 | 16:59:13 | smarkets | PLACE | Southwell | Thai Ginger | back 4.30 £15.55 | lay 4.10 £16.13 | £16 / £50 | £0.26 | open |
 | 16:59:13 | smarkets | PLACE | Southwell | Backstage Pass | lay 2.60 £9.34 | back 2.68 £9.11 | £15 / £9 | £0.05 | open |
@@ -59,8 +35,8 @@
 | 17:08:13 | smarkets | PLACE | Dundalk | Cash Me | back 3.40 £8.10 | lay 3.30 £8.28 | £8 / £19 | £0.01 | open |
 | 17:08:43 | smarkets | PLACE | Dundalk | Moyassr | back 2.70 £2.01 | lay 2.62 £2.06 | £2 / £3 | £0.01 | open |
 | 17:08:43 | smarkets | PLACE | Dundalk | Moyassr | back 2.16 £3.61 | lay 2.06 £3.78 | £4 / £4 | £0.10 | open |
-| 17:09:13 | smarkets | WIN | Dundalk | Go Out | back 4.00 £9.72 | lay 3.85 £10.00 | £10 / £28 | £0.08 | open |
 | 17:09:13 | smarkets | PLACE | Dundalk | Go Out | back 1.78 £15.61 | lay 1.72 £16.20 | £16 / £12 | £0.27 | open |
+| 17:09:13 | smarkets | WIN | Dundalk | Go Out | back 4.00 £9.72 | lay 3.85 £10.00 | £10 / £28 | £0.08 | open |
 | 17:09:13 | smarkets | PLACE | Dundalk | Go Out | back 1.53 £25.00 | lay 1.50 £25.67 | £25 / £13 | £0.15 | open |
 | 17:15:43 | smarkets | PLACE | Newcastle | Blue Hill | lay 1.87 £3.28 | back 1.95 £3.14 | £3 / £3 | £0.07 | open |
 | 17:16:13 | smarkets | PLACE | Newcastle | Blue Hill | back 1.96 £11.82 | lay 1.90 £12.21 | £12 / £11 | £0.14 | open |
@@ -68,7 +44,31 @@
 | 17:18:13 | smarkets | PLACE | Newcastle | Mali Star | back 4.70 £5.28 | lay 4.20 £5.84 | £5 / £19 | £0.45 | open |
 | 17:18:13 | smarkets | PLACE | Newcastle | Viviana | lay 2.54 £4.15 | back 2.78 £3.81 | £6 / £4 | £0.26 | open |
 | 17:18:43 | smarkets | PLACE | Newcastle | Henry Halflight | back 2.90 £7.79 | lay 2.76 £8.14 | £8 / £14 | £0.18 | open |
-| ... | 184 earlier rows in xxdry.crosses | | | | | | | | |
+| 17:27:13 | smarkets | PLACE | Southwell | Hammer The Hammer | back 1.65 £8.48 | lay 1.62 £8.68 | £8 / £5 | £0.02 | open |
+| 17:27:13 | smarkets | PLACE | Southwell | Sword | lay 1.70 £5.03 | back 1.73 £4.93 | £4 / £5 | £0.00 | open |
+| 17:28:13 | smarkets | PLACE | Southwell | Betsen | back 4.40 £9.06 | lay 4.20 £9.39 | £9 / £30 | £0.14 | open |
+| 17:28:13 | smarkets | PLACE | Southwell | Fivethousandtoone | lay 3.70 £7.80 | back 3.85 £7.57 | £21 / £8 | £0.08 | open |
+| 17:29:13 | smarkets | WIN | Southwell | Hammer The Hammer | back 4.00 £15.75 | lay 3.75 £16.64 | £16 / £46 | £0.55 | open |
+| 17:29:13 | smarkets | WIN | Southwell | So Darn Hot | lay 4.30 £15.16 | back 4.70 £14.02 | £50 / £14 | £0.83 | open |
+| 17:29:13 | smarkets | PLACE | Southwell | Hammer The Hammer | back 1.61 £15.89 | lay 1.58 £16.28 | £16 / £9 | £0.06 | open |
+| 17:38:13 | smarkets | PLACE | Dundalk | The Cosy Corner | back 1.80 £6.88 | lay 1.75 £7.09 | £7 / £5 | £0.07 | open |
+| 17:45:13 | smarkets | WIN | Newcastle | Victory Sound | back 2.92 £8.50 | lay 2.84 £8.69 | £8 / £16 | £0.01 | open |
+| 17:46:43 | smarkets | WIN | Newcastle | Victory Sound | lay 2.90 £26.12 | back 3.05 £25.00 | £50 / £25 | £0.60 | open |
+| 17:48:13 | smarkets | WIN | Newcastle | Moonstone Boy | lay 4.90 £7.66 | back 5.20 £7.31 | £30 / £7 | £0.20 | open |
+| 17:48:13 | smarkets | PLACE | Newcastle | flowstate | lay 2.76 £6.77 | back 2.84 £6.62 | £12 / £7 | £0.02 | open |
+| 17:48:13 | smarkets | PLACE | Newcastle | Moonstone Boy | lay 1.96 £15.44 | back 2.02 £14.98 | £15 / £15 | £0.15 | open |
+| 17:48:13 | smarkets | PLACE | Newcastle | flowstate | lay 1.99 £9.95 | back 2.06 £9.61 | £10 / £10 | £0.14 | open |
+| 17:48:13 | smarkets | PLACE | Newcastle | Moonstone Boy | lay 1.61 £11.98 | back 1.67 £11.50 | £7 / £12 | £0.24 | open |
+| 17:48:43 | smarkets | PLACE | Newcastle | Moonstone Boy | lay 2.90 £14.37 | back 2.98 £14.07 | £27 / £14 | £0.01 | open |
+| 17:55:13 | smarkets | PLACE | Dundalk | Elzante | lay 3.45 £8.44 | back 3.55 £8.27 | £21 / £8 | £0.00 | open |
+| 17:57:43 | smarkets | PLACE | Dundalk | Yellow Sky | lay 1.13 £5.65 | back 1.14 £5.51 | £1 / £6 | £0.02 | open |
+| 18:05:13 | smarkets | PLACE | Dundalk | Yellow Sky | lay 1.14 £5.64 | back 1.15 £5.51 | £1 / £6 | £0.02 | open |
+| 18:08:13 | smarkets | PLACE | Dundalk | Mutamarid Lsk | back 3.75 £3.16 | lay 3.55 £3.31 | £3 / £8 | £0.08 | open |
+| 18:08:13 | smarkets | PLACE | Dundalk | Maxims Of Equity | lay 2.68 £4.45 | back 2.82 £4.25 | £7 / £4 | £0.11 | open |
+| 18:08:13 | smarkets | PLACE | Dundalk | Mutamarid Lsk | back 2.34 £3.02 | lay 2.26 £3.12 | £3 / £4 | £0.04 | open |
+| 18:08:13 | smarkets | PLACE | Dundalk | Mutamarid Lsk | back 1.67 £9.00 | lay 1.63 £9.26 | £9 / £6 | £0.08 | open |
+| 18:16:43 | smarkets | WIN | Dundalk | Drummond Hill | back 2.42 £6.78 | lay 2.36 £6.93 | £7 / £9 | £0.01 | open |
+| ... | 208 earlier rows in xxdry.crosses | | | | | | | | |
 
 ## The measurement behind it (order 747, item 2)
 
