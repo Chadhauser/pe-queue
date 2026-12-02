@@ -428,3 +428,5 @@
 2026-12-02T00:20 BREAK: american_football silent 6 hours on ip_tape; beach_volleyball silent 6 hours on ip_tape; esports silent 6 hours on ip_tape; volleyball silent 6 hours on ip_tape; bot process not running;
 2026-12-02T01:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 73: Smarkets orders endpoint)
 2026-12-02T01:20 BREAK: american_football silent 6 hours on ip_tape; beach_volleyball silent 6 hours on ip_tape; cricket silent 6 hours on ip_tape; volleyball silent 6 hours on ip_tape; bot process not running;
+2026-12-02T02:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 73: Smarkets orders endpoint)
+2026-12-02T02:20 BREAK: racing silent 6 hours on stream_ticks; american_football silent 6 hours on ip_tape; cricket silent 6 hours on ip_tape; bot process not running;
