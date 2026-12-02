@@ -1,5 +1,5 @@
 ALL RECORDING, nothing needs you
-As of 02 Dec 06:01 UK. The asker checks 68 things every 5 min, plus 31 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 02 Dec 06:21 UK. The asker checks 68 things every 5 min, plus 31 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 8.5 GB at 05:20Z; biggest process 4.1 GB (python3, killed) at 05:24Z; kills: 0 server-wide, 2 inside a capped box (last 05:24Z python3 4.1 GB in its box); swap 1.9 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 11 breakdowns (0 critical, 11 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 61, live events 0, ESPN facts 0. Slowest fix: copy_small_py 18 h 29 min. Missed target: copy_small_py (fixed after 1110.0 min (target 60)); copy_range_py (fixed after 1095.0 min (target 60)); racing60day (fixed after 815.0 min (target 60)); ip_tape_one_py (fixed after 1060.0 min (target 60)); railway_last_bf_racing_log (fixed after 1020.0 min (target 60)); sets_py (fixed after 990.0 min (target 60)); railway_last_stream_ticks (fixed after 975.0 min (target 60)); railway_last_ip_tape .
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): stream.
@@ -25,7 +25,7 @@ COULD NOT FIX
 
 NEXT 3 HOURS
 - football: 1 events start (first 08:35). Recorded now, of those inside each feed's window: order book 1/1
-- tennis: 16 events start (first 08:00). Recorded now, of those inside each feed's window: tennis prices 16/16
+- tennis: 19 events start (first 08:00). Recorded now, of those inside each feed's window: tennis prices 19/19
 - cricket: 3 events start (first 07:00). Recorded now, of those inside each feed's window: cricket prices 3/3
 - For information (they do not list every match): Smarkets 0/1; Matchbook 0/1
 - Next 3 hours all covered on our feeds: yes
@@ -42,5 +42,5 @@ FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5
 - mbvol (minor): frozen 07:20:55, noticed +19.1 min, first fix +24.2 min, fixed +29.1 min: PASS
 - iptape (critical, re-test): frozen 07:51:03, noticed +3.0 min, first fix +4.1 min, fixed +6.0 min: PASS
 
-Checks: database 40/100 connections, up since 02 Dec 05:58; disk 738 GB free; memory 12.6 GB free; clock synced yes (+0.0 s v Betfair); Betfair login 05:01.
+Checks: database 39/100 connections, up since 02 Dec 05:58; disk 738 GB free; memory 12.4 GB free; clock synced yes (+0.0 s v Betfair); Betfair login 05:01.
 Watchman/breaks lines read this pass: 12; checked; checked; checked; open; ack; ack; checked; checked; checked; open; ack; ack
