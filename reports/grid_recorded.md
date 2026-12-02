@@ -1,4 +1,4 @@
-# The full grid, stage 2: recorded prices - 2026-12-02 06:23 UTC
+# The full grid, stage 2: recorded prices - 2026-12-02 12:59 UTC
 
 **RESTATED 30 Nov 2026 (order 741): grid figures published before 30 Nov could move with the order the database returned rows in; on 27 Nov the same Betfair rows gave -£180,824.72, -£183,376.63 or -£182,768.12 over all slices depending on that order (a £2,551.91 spread; published: -£180,518.01).** Now fixed: earliest received, then a fixed feed order (live stream, in-play tape, book snapshot); 27 Nov is -£185,058.90 whatever the order. Handicap-line markets (one runner id, several lines, no line recorded, so they cannot be priced or settled) are left out and counted: on Betfair 15-28 Nov they had shown +£837,540, which was not real. Every day below was re-run under the rule. The 124 league ways on handicap markets rest on the same quotes (next job).
 
@@ -8,86 +8,86 @@ Real prices on offer: back at the best back, lay at the best lay, only with £2+
 
 ## Coverage
 
-- recorded:betfair: 31 days (2026-10-31 to 2026-11-30), 86,442 markets recorded, 3,997 unsettled or void and left out, 245,782 runners priced.
-- recorded:matchbook: 28 days (2026-11-03 to 2026-11-30), 3,859 markets recorded, 2,163 unsettled or void and left out, 5,069 runners priced.
-- recorded:smarkets: 28 days (2026-11-03 to 2026-11-30), 162,546 markets recorded, 59,003 unsettled or void and left out, 34,981 runners priced.
+- recorded:betfair: 32 days (2026-10-31 to 2026-12-01), 90,541 markets recorded, 4,221 unsettled or void and left out, 258,505 runners priced.
+- recorded:matchbook: 29 days (2026-11-03 to 2026-12-01), 4,098 markets recorded, 2,308 unsettled or void and left out, 5,350 runners priced.
+- recorded:smarkets: 29 days (2026-11-03 to 2026-12-01), 167,799 markets recorded, 59,243 unsettled or void and left out, 36,703 runners priced.
 
-Slices tested: 83,002. With 300+ bets: 4,692. Profitable in both halves: 356. Never lost a bet (flagged, not ranked): 4.
+Slices tested: 83,988. With 300+ bets: 4,985. Profitable in both halves: 368. Never lost a bet (flagged, not ranked): 4.
 
 ## Top 25 surviving slices by £ a month at the real stake
 
 | # | source | sport | market | when | chance | side | move | depth | bets | £ per £100 | 1st half | 2nd half | days | £ a month |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | smarkets | football | Winner and over/under 2.5 | in-play, first third | 10-20% | back | no earlier price | no volume data | 1,845 | +52.04 | +53.91 | +50.48 | 21 | £60,271 |
-| 2 | smarkets | football | Winner and over/under 2.5 | in-play, first third | 20-30% | back | no earlier price | no volume data | 1,413 | +42.75 | +38.76 | +46.18 | 19 | £36,388 |
-| 3 | smarkets | football | Winner and both teams to score | in-play, first third | 0-10% | back | no earlier price | no volume data | 1,052 | +52.38 | +47.98 | +56.27 | 19 | £33,387 |
-| 4 | smarkets | football | Winner and both teams to score | in-play, first third | 10-20% | back | no earlier price | no volume data | 3,086 | +13.75 | +15.19 | +12.52 | 21 | £26,026 |
-| 5 | smarkets | football | Winner and over/under 2.5 | in in-play, first third, out in-play, last third | 10-20% | back then lay | no earlier price | no volume data | 1,845 | +19.55 | +24.55 | +15.40 | 21 | £23,176 |
-| 6 | smarkets | football | Winner and over/under 2.5 | in-play, middle third | 20-30% | back | price falling | no volume data | 524 | +60.88 | +48.95 | +70.72 | 19 | £19,920 |
-| 7 | smarkets | football | Winner and over/under 2.5 | in-play, middle third | 30-40% | back | price falling | no volume data | 663 | +47.31 | +49.40 | +45.30 | 20 | £19,634 |
-| 8 | smarkets | football | Winner and over/under 2.5 | in-play, middle third | 10-20% | back | price falling | no volume data | 345 | +80.12 | +72.97 | +86.09 | 21 | £17,456 |
-| 9 | smarkets | football | Winner and both teams to score | in-play, first third | 20-30% | back | no earlier price | no volume data | 1,534 | +16.72 | +14.74 | +18.32 | 21 | £15,751 |
-| 10 | smarkets | football | Winner and both teams to score | in-play, middle third | 20-30% | back | price falling | no volume data | 880 | +28.80 | +19.37 | +36.27 | 20 | £15,651 |
-| 11 | betfair | football | OVER_UNDER_05 | in 10 minutes before, out in-play, last third | 90-100% | lay then back | price flat | thin | 1,661 | +65.81 | +52.79 | +77.38 | 14 | £15,344 |
-| 12 | smarkets | football | Winner and both teams to score | in in-play, first third, out in-play, last third | 0-10% | back then lay | no earlier price | no volume data | 1,052 | +22.17 | +23.27 | +21.19 | 19 | £14,288 |
-| 13 | smarkets | football | Winner and over/under 2.5 | in in-play, first third, out in-play, last third | 20-30% | back then lay | no earlier price | no volume data | 1,413 | +15.75 | +13.31 | +17.85 | 19 | £14,000 |
-| 14 | betfair | football | OVER_UNDER_05 | in 1 hour before, out in-play, last third | 90-100% | lay then back | no earlier price | thin | 1,792 | +67.10 | +61.54 | +72.21 | 14 | £13,594 |
-| 15 | betfair | football | FIRST_HALF_GOALS_05 | in in-play, first third, out in-play, last third | 60-70% | lay then back | price rising | thin | 649 | +65.70 | +65.18 | +66.19 | 18 | £13,425 |
-| 16 | smarkets | football | Winner and both teams to score | in-play, first third | 30-40% | back | no earlier price | no volume data | 706 | +30.73 | +29.31 | +31.90 | 20 | £13,370 |
-| 17 | smarkets | football | Winner and both teams to score | in-play, middle third | 10-20% | back | price falling | no volume data | 498 | +33.33 | +16.46 | +46.56 | 19 | £10,501 |
-| 18 | betfair | football | FIRST_HALF_GOALS_05 | in 1 hour before, out in-play, last third | 70-80% | lay then back | no earlier price | thin | 1,625 | +34.25 | +13.64 | +52.72 | 21 | £10,039 |
-| 19 | betfair | football | FIRST_HALF_GOALS_05 | in 10 minutes before, out in-play, last third | 70-80% | lay then back | price flat | thin | 1,391 | +33.63 | +13.63 | +50.33 | 21 | £9,811 |
-| 20 | smarkets | football | Winner and both teams to score | in-play, middle third | 40-50% | back | price falling | no volume data | 401 | +38.90 | +35.83 | +41.18 | 21 | £9,668 |
-| 21 | betfair | football | FIRST_HALF_GOALS_05 | in in-play, first third, out in-play, last third | 30-40% | back then lay | price falling | thin | 687 | +49.11 | +47.39 | +50.71 | 18 | £9,316 |
-| 22 | smarkets | football | Winner and both teams to score | in-play, middle third | 30-40% | back | price falling | no volume data | 553 | +24.75 | +34.01 | +17.27 | 20 | £9,173 |
-| 23 | smarkets | football | Winner and over/under 2.5 | in-play, first third | 0-10% | back | no earlier price | no volume data | 1,052 | +13.52 | +9.77 | +17.10 | 20 | £9,129 |
-| 24 | smarkets | football | Winner and both teams to score | in-play, first third | 40-50% | back | no earlier price | no volume data | 345 | +38.22 | +38.41 | +38.07 | 19 | £8,160 |
-| 25 | betfair | football | FIRST_HALF_GOALS_05 | in 1 hour before, out in-play, last third | 20-30% | back then lay | no earlier price | thin | 1,578 | +26.98 | +8.50 | +43.25 | 21 | £7,473 |
+| 1 | smarkets | football | Winner and over/under 2.5 | in-play, first third | 10-20% | back | no earlier price | no volume data | 1,940 | +52.17 | +53.91 | +50.86 | 22 | £61,144 |
+| 2 | smarkets | football | Winner and over/under 2.5 | in-play, first third | 20-30% | back | no earlier price | no volume data | 1,476 | +43.56 | +38.76 | +47.37 | 20 | £37,333 |
+| 3 | smarkets | football | Winner and both teams to score | in-play, first third | 0-10% | back | no earlier price | no volume data | 1,107 | +50.13 | +47.98 | +51.86 | 20 | £32,393 |
+| 4 | smarkets | football | Winner and both teams to score | in-play, first third | 10-20% | back | no earlier price | no volume data | 3,251 | +13.94 | +15.19 | +12.96 | 22 | £26,782 |
+| 5 | smarkets | football | Winner and over/under 2.5 | in in-play, first third, out in-play, last third | 10-20% | back then lay | no earlier price | no volume data | 1,940 | +20.33 | +24.55 | +17.13 | 22 | £24,397 |
+| 6 | smarkets | football | Winner and over/under 2.5 | in-play, middle third | 30-40% | back | price falling | no volume data | 699 | +48.50 | +49.40 | +47.72 | 21 | £20,350 |
+| 7 | smarkets | football | Winner and over/under 2.5 | in-play, middle third | 20-30% | back | price falling | no volume data | 547 | +61.79 | +48.95 | +71.61 | 20 | £20,268 |
+| 8 | smarkets | football | Winner and over/under 2.5 | in-play, middle third | 10-20% | back | price falling | no volume data | 361 | +77.31 | +72.97 | +80.65 | 22 | £16,790 |
+| 9 | smarkets | football | Winner and both teams to score | in-play, first third | 20-30% | back | no earlier price | no volume data | 1,607 | +17.01 | +14.74 | +18.70 | 22 | £16,129 |
+| 10 | betfair | football | CORRECT_SCORE | 1 hour before | 0-10% | offer back | no earlier price | medium | 869 | +38.64 | +27.86 | +49.10 | 21 | £15,948 |
+| 11 | betfair | football | OVER_UNDER_05 | in 10 minutes before, out in-play, last third | 90-100% | lay then back | price flat | thin | 1,798 | +62.95 | +52.79 | +70.77 | 15 | £15,598 |
+| 12 | smarkets | football | Winner and both teams to score | in-play, middle third | 20-30% | back | price falling | no volume data | 928 | +27.87 | +19.37 | +34.01 | 21 | £15,434 |
+| 13 | betfair | football | FIRST_HALF_GOALS_05 | in in-play, first third, out in-play, last third | 60-70% | lay then back | price rising | thin | 690 | +64.96 | +65.18 | +64.78 | 19 | £13,703 |
+| 14 | smarkets | football | Winner and over/under 2.5 | in in-play, first third, out in-play, last third | 20-30% | back then lay | no earlier price | no volume data | 1,476 | +15.23 | +13.31 | +16.75 | 20 | £13,605 |
+| 15 | smarkets | football | Winner and both teams to score | in in-play, first third, out in-play, last third | 0-10% | back then lay | no earlier price | no volume data | 1,107 | +20.74 | +23.27 | +18.71 | 20 | £13,605 |
+| 16 | betfair | football | OVER_UNDER_05 | in 1 hour before, out in-play, last third | 90-100% | lay then back | no earlier price | thin | 1,935 | +64.22 | +61.54 | +66.36 | 15 | £13,246 |
+| 17 | smarkets | football | Winner and both teams to score | in-play, first third | 30-40% | back | no earlier price | no volume data | 737 | +29.45 | +29.31 | +29.57 | 21 | £12,846 |
+| 18 | betfair | football | FIRST_HALF_GOALS_05 | in 1 hour before, out in-play, last third | 70-80% | lay then back | no earlier price | thin | 1,710 | +34.94 | +13.64 | +52.31 | 22 | £10,405 |
+| 19 | smarkets | football | Winner and both teams to score | in-play, middle third | 10-20% | back | price falling | no volume data | 510 | +33.70 | +16.46 | +46.67 | 20 | £10,309 |
+| 20 | betfair | football | FIRST_HALF_GOALS_05 | in 10 minutes before, out in-play, last third | 70-80% | lay then back | price flat | thin | 1,466 | +33.82 | +13.63 | +49.17 | 22 | £10,068 |
+| 21 | smarkets | football | Winner and both teams to score | in-play, middle third | 40-50% | back | price falling | no volume data | 424 | +39.36 | +38.62 | +40.10 | 22 | £9,970 |
+| 22 | smarkets | football | Winner and both teams to score | in-play, middle third | 30-40% | back | price falling | no volume data | 576 | +26.50 | +34.01 | +20.86 | 21 | £9,753 |
+| 23 | betfair | football | FIRST_HALF_GOALS_05 | in in-play, first third, out in-play, last third | 30-40% | back then lay | price falling | thin | 731 | +49.48 | +47.39 | +51.21 | 19 | £9,551 |
+| 24 | smarkets | football | Winner and over/under 2.5 | in-play, first third | 0-10% | back | no earlier price | no volume data | 1,133 | +12.51 | +9.77 | +14.79 | 21 | £8,771 |
+| 25 | smarkets | football | Winner and both teams to score | in-play, first third | 40-50% | back | no earlier price | no volume data | 370 | +38.77 | +35.97 | +41.58 | 20 | £8,518 |
 
 ## Top 10, hold to the result
 
 | # | source | sport | market | when | chance | side | move | depth | bets | £ per £100 | 1st half | 2nd half | days | £ a month |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | smarkets | football | Winner and over/under 2.5 | in-play, first third | 10-20% | back | no earlier price | no volume data | 1,845 | +52.04 | +53.91 | +50.48 | 21 | £60,271 |
-| 2 | smarkets | football | Winner and over/under 2.5 | in-play, first third | 20-30% | back | no earlier price | no volume data | 1,413 | +42.75 | +38.76 | +46.18 | 19 | £36,388 |
-| 3 | smarkets | football | Winner and both teams to score | in-play, first third | 0-10% | back | no earlier price | no volume data | 1,052 | +52.38 | +47.98 | +56.27 | 19 | £33,387 |
-| 4 | smarkets | football | Winner and both teams to score | in-play, first third | 10-20% | back | no earlier price | no volume data | 3,086 | +13.75 | +15.19 | +12.52 | 21 | £26,026 |
-| 5 | smarkets | football | Winner and over/under 2.5 | in-play, middle third | 20-30% | back | price falling | no volume data | 524 | +60.88 | +48.95 | +70.72 | 19 | £19,920 |
-| 6 | smarkets | football | Winner and over/under 2.5 | in-play, middle third | 30-40% | back | price falling | no volume data | 663 | +47.31 | +49.40 | +45.30 | 20 | £19,634 |
-| 7 | smarkets | football | Winner and over/under 2.5 | in-play, middle third | 10-20% | back | price falling | no volume data | 345 | +80.12 | +72.97 | +86.09 | 21 | £17,456 |
-| 8 | smarkets | football | Winner and both teams to score | in-play, first third | 20-30% | back | no earlier price | no volume data | 1,534 | +16.72 | +14.74 | +18.32 | 21 | £15,751 |
-| 9 | smarkets | football | Winner and both teams to score | in-play, middle third | 20-30% | back | price falling | no volume data | 880 | +28.80 | +19.37 | +36.27 | 20 | £15,651 |
-| 10 | smarkets | football | Winner and both teams to score | in-play, first third | 30-40% | back | no earlier price | no volume data | 706 | +30.73 | +29.31 | +31.90 | 20 | £13,370 |
+| 1 | smarkets | football | Winner and over/under 2.5 | in-play, first third | 10-20% | back | no earlier price | no volume data | 1,940 | +52.17 | +53.91 | +50.86 | 22 | £61,144 |
+| 2 | smarkets | football | Winner and over/under 2.5 | in-play, first third | 20-30% | back | no earlier price | no volume data | 1,476 | +43.56 | +38.76 | +47.37 | 20 | £37,333 |
+| 3 | smarkets | football | Winner and both teams to score | in-play, first third | 0-10% | back | no earlier price | no volume data | 1,107 | +50.13 | +47.98 | +51.86 | 20 | £32,393 |
+| 4 | smarkets | football | Winner and both teams to score | in-play, first third | 10-20% | back | no earlier price | no volume data | 3,251 | +13.94 | +15.19 | +12.96 | 22 | £26,782 |
+| 5 | smarkets | football | Winner and over/under 2.5 | in-play, middle third | 30-40% | back | price falling | no volume data | 699 | +48.50 | +49.40 | +47.72 | 21 | £20,350 |
+| 6 | smarkets | football | Winner and over/under 2.5 | in-play, middle third | 20-30% | back | price falling | no volume data | 547 | +61.79 | +48.95 | +71.61 | 20 | £20,268 |
+| 7 | smarkets | football | Winner and over/under 2.5 | in-play, middle third | 10-20% | back | price falling | no volume data | 361 | +77.31 | +72.97 | +80.65 | 22 | £16,790 |
+| 8 | smarkets | football | Winner and both teams to score | in-play, first third | 20-30% | back | no earlier price | no volume data | 1,607 | +17.01 | +14.74 | +18.70 | 22 | £16,129 |
+| 9 | smarkets | football | Winner and both teams to score | in-play, middle third | 20-30% | back | price falling | no volume data | 928 | +27.87 | +19.37 | +34.01 | 21 | £15,434 |
+| 10 | smarkets | football | Winner and both teams to score | in-play, first third | 30-40% | back | no earlier price | no volume data | 737 | +29.45 | +29.31 | +29.57 | 21 | £12,846 |
 
 ## Top 10, in and out
 
 | # | source | sport | market | when | chance | side | move | depth | bets | £ per £100 | 1st half | 2nd half | days | £ a month |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | smarkets | football | Winner and over/under 2.5 | in in-play, first third, out in-play, last third | 10-20% | back then lay | no earlier price | no volume data | 1,845 | +19.55 | +24.55 | +15.40 | 21 | £23,176 |
-| 2 | betfair | football | OVER_UNDER_05 | in 10 minutes before, out in-play, last third | 90-100% | lay then back | price flat | thin | 1,661 | +65.81 | +52.79 | +77.38 | 14 | £15,344 |
-| 3 | smarkets | football | Winner and both teams to score | in in-play, first third, out in-play, last third | 0-10% | back then lay | no earlier price | no volume data | 1,052 | +22.17 | +23.27 | +21.19 | 19 | £14,288 |
-| 4 | smarkets | football | Winner and over/under 2.5 | in in-play, first third, out in-play, last third | 20-30% | back then lay | no earlier price | no volume data | 1,413 | +15.75 | +13.31 | +17.85 | 19 | £14,000 |
-| 5 | betfair | football | OVER_UNDER_05 | in 1 hour before, out in-play, last third | 90-100% | lay then back | no earlier price | thin | 1,792 | +67.10 | +61.54 | +72.21 | 14 | £13,594 |
-| 6 | betfair | football | FIRST_HALF_GOALS_05 | in in-play, first third, out in-play, last third | 60-70% | lay then back | price rising | thin | 649 | +65.70 | +65.18 | +66.19 | 18 | £13,425 |
-| 7 | betfair | football | FIRST_HALF_GOALS_05 | in 1 hour before, out in-play, last third | 70-80% | lay then back | no earlier price | thin | 1,625 | +34.25 | +13.64 | +52.72 | 21 | £10,039 |
-| 8 | betfair | football | FIRST_HALF_GOALS_05 | in 10 minutes before, out in-play, last third | 70-80% | lay then back | price flat | thin | 1,391 | +33.63 | +13.63 | +50.33 | 21 | £9,811 |
-| 9 | betfair | football | FIRST_HALF_GOALS_05 | in in-play, first third, out in-play, last third | 30-40% | back then lay | price falling | thin | 687 | +49.11 | +47.39 | +50.71 | 18 | £9,316 |
-| 10 | betfair | football | FIRST_HALF_GOALS_05 | in 1 hour before, out in-play, last third | 20-30% | back then lay | no earlier price | thin | 1,578 | +26.98 | +8.50 | +43.25 | 21 | £7,473 |
+| 1 | smarkets | football | Winner and over/under 2.5 | in in-play, first third, out in-play, last third | 10-20% | back then lay | no earlier price | no volume data | 1,940 | +20.33 | +24.55 | +17.13 | 22 | £24,397 |
+| 2 | betfair | football | OVER_UNDER_05 | in 10 minutes before, out in-play, last third | 90-100% | lay then back | price flat | thin | 1,798 | +62.95 | +52.79 | +70.77 | 15 | £15,598 |
+| 3 | betfair | football | FIRST_HALF_GOALS_05 | in in-play, first third, out in-play, last third | 60-70% | lay then back | price rising | thin | 690 | +64.96 | +65.18 | +64.78 | 19 | £13,703 |
+| 4 | smarkets | football | Winner and over/under 2.5 | in in-play, first third, out in-play, last third | 20-30% | back then lay | no earlier price | no volume data | 1,476 | +15.23 | +13.31 | +16.75 | 20 | £13,605 |
+| 5 | smarkets | football | Winner and both teams to score | in in-play, first third, out in-play, last third | 0-10% | back then lay | no earlier price | no volume data | 1,107 | +20.74 | +23.27 | +18.71 | 20 | £13,605 |
+| 6 | betfair | football | OVER_UNDER_05 | in 1 hour before, out in-play, last third | 90-100% | lay then back | no earlier price | thin | 1,935 | +64.22 | +61.54 | +66.36 | 15 | £13,246 |
+| 7 | betfair | football | FIRST_HALF_GOALS_05 | in 1 hour before, out in-play, last third | 70-80% | lay then back | no earlier price | thin | 1,710 | +34.94 | +13.64 | +52.31 | 22 | £10,405 |
+| 8 | betfair | football | FIRST_HALF_GOALS_05 | in 10 minutes before, out in-play, last third | 70-80% | lay then back | price flat | thin | 1,466 | +33.82 | +13.63 | +49.17 | 22 | £10,068 |
+| 9 | betfair | football | FIRST_HALF_GOALS_05 | in in-play, first third, out in-play, last third | 30-40% | back then lay | price falling | thin | 731 | +49.48 | +47.39 | +51.21 | 19 | £9,551 |
+| 10 | betfair | football | FIRST_HALF_GOALS_05 | in 1 hour before, out in-play, last third | 20-30% | back then lay | no earlier price | thin | 1,663 | +28.16 | +8.50 | +43.88 | 22 | £7,778 |
 
 ## Top 10, offering the price
 
 | # | source | sport | market | when | chance | side | move | depth | bets | £ per £100 | 1st half | 2nd half | days | £ a month |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | betfair | football | FIRST_HALF_GOALS_05 | in-play, middle third | 60-70% | offer back | price rising | thin | 336 | +45.22 | +44.83 | +45.56 | 16 | £7,450 |
-| 2 | betfair | football | FIRST_HALF_GOALS_05 | in-play, middle third | 30-40% | offer lay | price falling | thin | 311 | +46.32 | +47.55 | +45.33 | 16 | £7,063 |
-| 3 | betfair | horse_racing | WIN | in-play, first third | 0-10% | offer back | price falling | deep | 450 | +13.52 | +2.79 | +23.69 | 27 | £2,982 |
-| 4 | betfair | football | MATCH_ODDS | 1 hour before | 20-30% | offer back | no earlier price | medium | 412 | +12.71 | +2.09 | +23.34 | 27 | £2,568 |
-| 5 | betfair | football | OVER_UNDER_25 | 1 hour before | 50-60% | offer back | no earlier price | thin | 544 | +8.27 | +8.25 | +8.28 | 18 | £2,206 |
-| 6 | betfair | football | OVER_UNDER_15 | in-play, first third | 70-80% | offer back | price rising | thin | 324 | +6.34 | +5.83 | +6.79 | 14 | £1,007 |
-| 7 | betfair | football | OVER_UNDER_15 | in-play, first third | 20-30% | offer lay | price falling | thin | 335 | +4.52 | +5.08 | +4.05 | 14 | £743 |
-| 8 | betfair | football | FIRST_HALF_GOALS_05 | in-play, middle third | 50-60% | offer back | price rising | thin | 362 | +4.00 | +7.17 | +1.06 | 13 | £709 |
-| 9 | betfair | football | FIRST_HALF_GOALS_05 | in-play, middle third | 40-50% | offer lay | price falling | thin | 360 | +3.80 | +7.86 | +0.04 | 14 | £671 |
-| 10 | betfair | football | HALF_TIME | 1 hour before | 30-40% | offer back | no earlier price | thin | 337 | +3.00 | +4.64 | +1.42 | 21 | £495 |
+| 1 | betfair | football | CORRECT_SCORE | 1 hour before | 0-10% | offer back | no earlier price | medium | 869 | +38.64 | +27.86 | +49.10 | 21 | £15,948 |
+| 2 | betfair | football | FIRST_HALF_GOALS_05 | in-play, middle third | 60-70% | offer back | price rising | thin | 365 | +45.67 | +45.96 | +45.41 | 17 | £7,918 |
+| 3 | betfair | football | FIRST_HALF_GOALS_05 | in-play, middle third | 30-40% | offer lay | price falling | thin | 341 | +46.67 | +48.57 | +45.00 | 17 | £7,559 |
+| 4 | betfair | football | MATCH_ODDS | 1 hour before | 20-30% | offer back | no earlier price | medium | 429 | +13.55 | +2.09 | +24.14 | 28 | £2,762 |
+| 5 | betfair | football | CORRECT_SCORE | in-play, last third | 10-20% | offer back | price falling | medium | 364 | +11.81 | +23.61 | +2.35 | 14 | £2,042 |
+| 6 | betfair | football | OVER_UNDER_25 | 1 hour before | 50-60% | offer back | no earlier price | thin | 579 | +6.92 | +8.25 | +5.99 | 19 | £1,904 |
+| 7 | betfair | football | OVER_UNDER_15 | in-play, first third | 70-80% | offer back | price rising | thin | 352 | +6.61 | +3.87 | +9.00 | 15 | £1,105 |
+| 8 | betfair | football | FIRST_HALF_GOALS_05 | in-play, middle third | 50-60% | offer back | price rising | thin | 387 | +4.98 | +6.10 | +3.91 | 14 | £916 |
+| 9 | betfair | football | OVER_UNDER_05 | 1 hour before | 90-100% | offer lay | no earlier price | thin | 301 | +6.16 | +11.38 | +3.19 | 13 | £881 |
+| 10 | betfair | football | FIRST_HALF_GOALS_05 | in-play, middle third | 40-50% | offer lay | price falling | thin | 385 | +4.81 | +5.87 | +3.79 | 15 | £879 |
 
 Note: slices overlap (the same bet sits in many slices), so £ a month does NOT add up across rows.
 
@@ -95,9 +95,9 @@ Note: slices overlap (the same bet sits in many slices), so £ a month does NOT 
 
 | source | when | back offers | filled | lay offers | filled |
 |---|---|---|---|---|---|
-| betfair | 1 hour before | 141,518 | 35,784 (25%) | 141,518 | 41,500 (29%) |
-| betfair | 10 minutes before | 142,644 | 20,785 (15%) | 142,644 | 28,336 (20%) |
-| betfair | 2 minutes before | 67,283 | 21,310 (32%) | 67,283 | 25,184 (37%) |
-| betfair | in-play, first third | 126,846 | 55,197 (44%) | 126,846 | 59,169 (47%) |
-| betfair | in-play, last third | 75,687 | 35,343 (47%) | 75,687 | 40,148 (53%) |
-| betfair | in-play, middle third | 112,268 | 55,572 (49%) | 112,268 | 59,020 (53%) |
+| betfair | 1 hour before | 150,028 | 38,125 (25%) | 150,028 | 44,275 (30%) |
+| betfair | 10 minutes before | 151,015 | 21,885 (14%) | 151,015 | 29,890 (20%) |
+| betfair | 2 minutes before | 70,711 | 22,582 (32%) | 70,711 | 26,700 (38%) |
+| betfair | in-play, first third | 135,299 | 58,672 (43%) | 135,299 | 62,924 (47%) |
+| betfair | in-play, last third | 80,293 | 37,465 (47%) | 80,293 | 42,609 (53%) |
+| betfair | in-play, middle third | 119,284 | 59,017 (49%) | 119,284 | 62,648 (53%) |
