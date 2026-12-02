@@ -1,6 +1,6 @@
-**Still nothing confirmed alive: page 3, all three thirds in for the main rows.** No single row passed find, then check, then confirm. On the confirm days (21-30 Nov), 1,649 rows had 20+ orders. 70 of them cleared the bar, and luck alone would clear about 82. The basket of small winners made **+£10 a day** on the confirm days, and a basket that good comes from luck about half the time (p 0.50).
+**Still nothing confirmed alive: page 3, all three thirds in for the main rows.** No single row passed find, then check, then confirm. On the confirm days (21-30 Nov), 1,571 rows had 20+ orders (leaving out 78 rows hit by a Smarkets settlement fault, below). 43 of them cleared the bar, and luck alone would clear about 79. The basket of small winners made **+£10 a day** on the confirm days, and a basket that good comes from luck about half the time (p 0.50).
 
-*Page 3, 2 Dec 2026 05:20 UTC. Tier one. Money: £0 real; paper only, no order call made. Data health: Smarkets/Matchbook tape last write 05:15 UTC; book snapshots last write 03:30 UTC (1 h 45 m old, flagged, not mine to touch).*
+*Page 3, 2 Dec 2026 05:20 UTC, corrected 05:40. Tier one. Money: £0 real; paper only, no order call made. Data health: Smarkets/Matchbook tape last write 05:15 UTC; book snapshots last write 03:30 UTC (1 h 45 m old, flagged, not mine to touch).*
 
 **The basket (chosen on find + check, judged only on the untouched confirm days):**
 - 222 rows were in profit on both find and check. After dropping near-copies, 122 were left (how alike they are: mean correlation 0.04, so they are genuinely different bets).
@@ -13,7 +13,15 @@
 - The old number 1 (offer to back 0-10% horses a tick inside, 10 min before): +8.8 / +12.7 / +21.6 per £100 across the three thirds, 1,035 orders. It keeps its sign but is small against how much long prices swing.
 - Racing, back the 30-40% horse 10 minutes before and hold it: +6.9 / +4.2 / +29.1 per £100, 282 orders. Its four "lay it back later" twins say the same.
 
-**Not counted: Smarkets in-play combined markets** ("winner and over/under 2.5", "winner and both teams to score"). They show up to +76 per £100 on the confirm days, and settlement is right: Smarkets' own results, exactly one winner per market. But Smarkets is polled only every ~25-65 s, so we cannot see when the market is suspended for a goal. The crosses report already found that these in-play prices are left over from before goals, and that Smarkets' in-play delay is built to refuse them. Even counting only fills whose price was still there at the next poll, it stays +67 per £100. That is still an upper bound: a goal in the gap would not show. There is also no Smarkets account, and their API terms ban latency trading. **Next door:** line each order up against Betfair's match odds for the same game and drop any fill within a minute of a Betfair price jump (a goal). Whatever is left is the honest figure.
+**Found and being fixed: a settlement fault that inflated every Smarkets combined-market row** ("winner and over/under", "winner and both teams to score"). Smarkets' results service often lists only some of a market's contracts. The day files (the old league's and mine) kept only contracts that had a result, so contracts missing from the results, which are always losers, vanished along with every bet on them. On 22 Nov, 1,785 of 2,943 settled combined markets had runners missing. No other Smarkets market type and nothing on Matchbook or Betfair was affected.
+
+How it was found (rule 708, every other explanation tried first):
+- Their prices agree with Betfair's to within 1-2 points.
+- The edge was not near goals.
+- There was real money at the price (median £618 against our £50).
+- The winner Smarkets records matches Betfair's result in 591 of 593 games.
+
+Only the missing losers were left. **82 rows are affected, including 27 of the 70 that cleared the bar on confirm.** Without them, 43 of 1,571 rows clear it, where luck alone would give about 79. None of the 82 had passed the find gate. Fix: fixed day files count a missing contract as a loser (only where the market's winner is on the tape; 6 hand-worked tests pass). 25 Nov rebuilt: 672 runners in place of 465, the same 112 winners. All 31 days and the 82 rows are re-running now.
 
 **Still running:** the top-up rows (578) and combinations (2,270 signal and exit variants) on check and confirm, then the hedged rows on all 31 days. After that: pairs, exits against holding, hedged structures, and the 0 ms / 500 ms columns. Page 4 by 09:30 UTC.
 
