@@ -1,4 +1,15 @@
-**Nothing is confirmed alive yet: page 1 of the rerun, find third only.** Best single way and best combination: not known until the check and confirm thirds finish (running now; next page by 04:30 UTC). No row may be called alive on one third.
+**Still nothing confirmed alive: page 2, after the check third.** No single row passed find and then check. 33 rows were tested on check, and luck alone would have passed about 1.6, so the "beats luck" test has nothing left to confirm. The basket and combinations are next (running now); page 3 by 07:30 UTC.
+
+*Page 2, 2 Dec 2026 02:50 UTC. Tier one. Money: £0 real; paper only, no order call made. Data health: recorders live (last write 23:20 UTC 1 Dec, checked).*
+
+**Check third (11-20 Nov), on the rows that could still pass:**
+- 39 rows passed the find gate (luck alone would have passed about 140). 33 of them had 20+ orders on the check days. **0 passed check** (luck would give about 1.6).
+- So the rows that "won" on the find days are what luck produces with this many tries. That holds even at real speed and with the queue.
+- **What the data does support:** 449 rows are in profit on BOTH find and check (30+ orders), out of 1,386 with orders in both. Each is too small to stand alone. They are the crumbs for the basket, which is tested only on the untouched confirm third (21-30 Nov).
+
+**Found and fixed tonight (a fault in my own rerun, not the old league):** the 99 two-market rows (Betfair against Smarkets/Matchbook, match odds against correct score and half-time/full-time, and so on) were silently skipped in the main run by a type check. They are being re-run on all 31 days now, with the 3 new match-odds against correct-score rows. Run alone on 14 Nov they place orders again. At real speed most in-play crosses now miss a leg, because each leg waits Betfair's 5 s delay. On 14 Nov the in-play Betfair against Matchbook row lost on its 400 missed-leg orders (-£95) and made +£9 on its 14 complete ones.
+
+---
 
 *Page 1, 1 Dec 2026 23:25 UTC. Tier one. Money: £0 real; paper only, no order call made. Data health: all four recorders live (stream, in-play tape, book snapshots, Smarkets/Matchbook tape: last write 23:20 UTC 1 Dec); every day 31 Oct-30 Nov now has a day file (20-30 Nov were built tonight in kick-off blocks, peak 1.2 GB).*
 
