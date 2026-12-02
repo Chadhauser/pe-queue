@@ -1,3 +1,10 @@
+**Rerun at real speed, 2 Dec 2026 (reports/rerun_all.md): the list below is the OLD league (before 1 Dec).** On the corrected engine (200 ms + in-play delay, queue, halved traded money, no lay at 5.0+), none of these ten passes find, then check, then confirm.
+- Old 1 (racing, offer to back 0-10% a tick inside, 10 min before): +15.4 per £100 on 1,035 orders over 28 days, but up on only 9 days. Without its best 3 days it is −£11,061.
+- Following a £500 trade (old 3 and 8): now loses −7 to −17 per £100.
+- Old 4 (lay the favourite, thin lower leagues): +14.8 per £100 on 376 find orders (t 1.50, just short of the bar) and +5.7 on 525 check orders. Not through.
+- The rerun's own best: the racing exit (63513), +17.6 per £100 on 974 orders. Not yet beyond luck; on the forward replay.
+- This file is rewritten by the next league run, and that run still has the Smarkets settlement fault for the combined markets.
+
 Figures before 30 Nov 2026 were overstated for every rule that reads the money matched in a market (338 with a money limit, 72 with a depth band): the figure added in other runners' LATER money, so a market looked busier than it was at the moment of the decision. Fixed 30 Nov (order 736); those rules were re-tested on every cached day and this table is from the corrected figures.
 
 Rules tested: 8,761
