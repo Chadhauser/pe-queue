@@ -1,3 +1,68 @@
+**Best single: NOT YET. Racing exit, about £255 a day over the 31 days (974 orders, on 28 of them). Best combination: NOT YET. The agreeing pair, about £26 a day over the 20 check and confirm days (54 orders). Nothing passes all three thirds.** Both are on the nightly forward replay; neither is proven.
+
+*Final page, 2 Dec 2026 14:45 UTC. Tier one. Money: £0 real; paper only, no order call made anywhere. Data health: Betfair stream, in-play tape, book snapshots and the Smarkets/Matchbook tape all wrote at 14:42 UTC.*
+
+**The two leads (200 ms + in-play delay, queue, 2% commission, Betfair's results, at the stake the market offered, capped at £50):**
+- **Racing exit (row 63513):** two minutes before the off, rest a back 5 ticks above the lay price on runners under 30, for backers who must get out; close at 10% up or down, or 30 s before the off.
+  - +17.6 per £100. Up on 19 of 28 days, still +£2,722 after removing its best 3 days.
+  - Find +5.3, check +4.7, confirm +34.9 per £100 (confirm beyond luck about 1 in 80, but find and check are not).
+  - Forward, 1 Dec: +£63 on 41 orders.
+- **The agreeing pair (rows 1397 + 9408):** back the football favourite priced 1.01-1.5 at 75 minutes, only when row 9408 already backed the same selection.
+  - +18.1 per £100 on check (t 7.6), +25.7 on confirm (24 orders, t 2.9). Forward, 1 Dec: +£66 on 9.
+  - Of 896 same-bet pairs tested on check, only 5 passed, where luck alone would pass about 45. Of those 5, this one survived confirm (luck: 0.25). Counted over all three levels it is 2 against 1.9, so it is not yet beyond luck.
+  - The placer sends **one order**: a back on that runner, a limit at the price seen, sent only if row 9408's back on the same runner is already matched.
+- 0 / 200 / 500 ms on 4 confirm days (21-24 Nov), for these and 44 other leading rows: +14.7 / +15.3 / +15.7 per £100. The pair is identical at all three. These rows rest or take before the off, so half a second does not change them.
+
+**The basket (part 2d): NOT YET.** Chosen on find + check (180 rows from 358 in profit on both, near-copies dropped, the same bet counted once), judged on the 10 untouched confirm days.
+- **−£1,172 a day** at full stake. Worst day −£5,733, worst week −£7,708, 3 of 10 days up.
+- Inside a £2,000 bank, stakes scale to 2.3% (£86,674 would be at risk at once): −£27 a day, worst day −£132, worst week −£178.
+- How alike the rows are: mean correlation 0.03 (genuinely different bets). Chance a basket this good is luck: 0.69.
+- What the data supports: the rows that won on find and check stopped winning together. Next door: rebuild the basket only from rows that earn it on the forward replay (from 12 Dec, after 10 forward days).
+
+**Rows back to life:** of the old league's 7,747 dead rows, **none passes all three**. 22 now pass find (luck alone: about 141 of all rows), none passes check, and 51 are positive in all three thirds without being beyond luck. They are listed in out/dead_to_alive.csv and are on the forward replay.
+- **Rows that changed sign** against the old league, on the same days, with 30+ orders under both engines: **671 of 4,084.** 481 went from profit to loss, 190 from loss to profit.
+
+**Counts tested, and expected by chance (1 in 20 at each stage):**
+| Stage | Tested | Passed | By chance |
+|---|---|---|---|
+| Single rows, find (31 Oct-10 Nov) | 2,811 | 40 | 141 |
+| Single rows, check (11-20 Nov) | 33 | 0 | 1.6 |
+| Single rows, confirm (21-30 Nov) | 0 | 0 | 0 |
+| Signal and exit variants, check / confirm | 1,630 / 18 | 19 / 0 | 82 / 0.9 |
+| Pairs of the top 200, check / confirm | 3,923 / 38 | 65 / 2 (one pair, two levels) | 196 / 1.9 |
+A survivor has to beat the chance count on the untouched third. Nothing does.
+
+**Family by family (rule 745: what it supports, and the next door):**
+- **Taking and offering before the off:** racing exits and 30-40% backs are positive in all three thirds. Next: forward replay; a row goes on the alive table after 30 forward orders still in profit.
+- **Signals agreeing (2a):**
+  - The best two filters cut losses by about three-quarters per £100: "medium markets" −1.1 against −5.1 alone, "price moved its way since 2 min before" −1.25 against −3.9.
+  - None turns a row to profit. Next: stack the two on the same rows.
+- **Hedged structures (2b):**
+  - Betfair against Smarkets or Matchbook: all legs filled only 12% of the time, −£3,125.
+  - Two Betfair markets on the same match: 60% filled, +7.3 per £100 on 666 orders.
+  - Closing a missed leg at once is worse than holding it: −4.8 against −1.1 per £100, on the same 6,604 orders.
+  - Next: the 22 same-match Betfair rows forward. Placer: both legs sent together, one placeOrders per market, each a limit at the seen price, fill-or-kill for the full stake; a filled leg whose partner missed is held, not chased.
+  - Not built yet: win against place, set betting against match odds, over/under against both teams to score. The recorded markets don't pair up for those.
+- **Whole-market books:** 10 rows, +6.8 per £100 on 186 orders over 31 days, after fixing the path that skipped the delay and allowed lays at 5.0+. Next: forward. Placer: one placeOrders with every runner, each fill-or-kill.
+- **Exit rules (2c):** half time is best: −4.8 per £100 against −5.5 held. Greening up is level with holding, and a 20% stop is worst (−6.9). Next: half-time exits only on the rows that are positive when held.
+- **Smarkets combined markets:** after the settlement fix (below), −11.5 per £100 across 82 rows. Next door: none on these rows until they are re-tested on the fixed files over new days.
+
+**Faults found and fixed during the rerun (each with known-answer tests, 6 test files, all pass):**
+- **Smarkets combined markets lost their losers.** Contracts missing from Smarkets' results vanished with every bet on them, which inflated 82 rows. On the confirm days they went from +£38,298 to −£157,825. My day files are fixed; the league's own (grid/cache.py) are not, so its next run is still inflated for those rows.
+- The same-match and two-exchange hedges were skipped by a type check in the first run; re-run on all 31 days.
+- The whole-market book path skipped the delay and allowed lays at 5.0+; fixed and re-run.
+
+**On the forward replay** (paper, nightly, reports/rerun_forward.md, on the mechanic's watch list as 'rerunfwd'): 135 rows. They are the 101 positive in all three thirds, the pair, 10 whole-market books and 22 same-match hedges. 1 Dec: −£9,693 for all rows added together, almost all of it one row (4041: football correct-score offers, −£6,219). That row's +£13,886 over 31 days came from 3 days; without them it is −£95.
+
+**Memory:** every job ran in day blocks, under a guard of at most 2.5 GB once guards were in. Twice my total went over 4 GB:
+- a one-off test of mine reached 4.2 GB and was killed twice;
+- an unguarded rebuild at 1.96 GB ran beside about 2.1 GB of workers for a few minutes.
+No recorder or other job was hit.
+
+What I need from you: nothing.
+
+---
+
 **Still nothing confirmed alive: page 5, combinations in.** No signal or exit variant of the top 200 survives. Exit rules and agreeing signals both cut the losses, but none of them turns a row to profit. Closing a missed hedge leg straight away makes things worse.
 
 *Page 5, 2 Dec 2026 11:30 UTC, corrected 11:35. Tier one. Money: £0 real; paper only, no order call made.*
