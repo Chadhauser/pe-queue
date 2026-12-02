@@ -1,6 +1,6 @@
 **Still nothing confirmed alive: page 5, combinations in.** No signal or exit variant of the top 200 survives. Exit rules and agreeing signals both cut the losses, but none of them turns a row to profit. Closing a missed hedge leg straight away makes things worse.
 
-*Page 5, 2 Dec 2026 11:55 UTC. Tier one. Money: £0 real; paper only, no order call made.*
+*Page 5, 2 Dec 2026 11:55 UTC, corrected 12:10. Tier one. Money: £0 real; paper only, no order call made.*
 
 **Signals agreeing (part 2a, signal variants of the top 200; found on check, confirmed on confirm):** 480 variants had 30+ orders on check. 5 passed (luck alone: 24). Of the 4 tested on confirm, none survived.
 - What the data supports: a filter keeps the right orders. Per £100, on check + confirm:
@@ -8,10 +8,10 @@
   - "Only when the price has moved its way since two minutes before": −1.25 against −3.9, keeping 27%.
 - The losses shrink by about three-quarters, but they don't turn to profit. Next door: stack the two best filters on the same rows (medium market + moved its way).
 
-**Exit rules against holding (part 2c, 196 entries):** every exit is within a point of holding.
-- Out at half time: −4.8 per £100, against −5.6 held. Out a minute after a goal: −5.1. Greening up at 10/20/30% ahead: −5.6 to −5.7, the same as holding. A 20% stop either way is worst: −6.9.
+**Exit rules against holding (part 2c, 196 entries):** every exit is within about a point of holding to the result (−5.5 per £100).
+- Out at half time: −4.8. Out a minute after a goal: −5.1. Greening up at 10/20/30% ahead: −5.6 to −5.7. A 20% stop either way is worst: −6.9.
 - 1,150 exit variants had 30+ orders on check; 14 passed (luck alone: 57.5); 0 survived confirm.
-- One check failed and I flag it: the exit engine's own "held to the result" comes out at −6.91 per £100, against −7.24 for the base rows on the same 93 entries. It should match exactly; I'm tracing it before the final page.
+- Checked: the "held to the result" variant places exactly the same 93 bets as its base rows (same runner, price, stake and time). The £ differs only because those base rows already close early, so holding is measured against the held variant, not the base row.
 
 **Hedges, next door tried (page 4):** closing a missed leg straight away, on the same 9 days and 6,604 orders, gives **−£4,446, against −£1,015 holding.** Each close costs about 9 per £100 (crossing the spread after the delay). Holding is the better of the two.
 - Split by structure:
