@@ -1,20 +1,3 @@
-2026-12-01 09:30:07 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-01 09:31:00 K2 entry started
-2026-12-01 09:31:06 K2 gap source: official open; 20 first-pass names, 4 qualify
-2026-12-01 09:31:08 K2 scanned 1627 legs [('PRGS', 'buy'), ('BRUN', 'sell'), ('MLTX', 'sell'), ('LINC', 'sell')]
-2026-12-01 09:35:05 ORB sell 51 QQQ ~660.49 stop 662.45 target 640.94 -> 200
-2026-12-01 09:35:06 ORB_SPY sell 74 SPY ~735.26 stop 736.60 target 721.86 -> 200
-2026-12-01 09:35:06 ORB_IWM sell 109 IWM ~274 stop 274.91 target 264.9 -> 200
-2026-12-01 09:35:08 POST /orders -> 403 {'available': '0', 'code': 40310000, 'existing_qty': '4', 'held_for_orders': '4', 'message': 'insufficient qty available for order (requested: 15, available: 0)
-2026-12-01 09:35:09 POST /orders -> 403 {'available': '0', 'code': 40310000, 'existing_qty': '10', 'held_for_orders': '10', 'message': 'insufficient qty available for order (requested: 11, available: 
-2026-12-01 09:36:17 ORB_SPY PROTECT fill 734.96 risk 1.22x planned, kept 60 of 74 shares, stop/target order -> 200
-2026-12-01 09:36:22 ORB PROTECT fill 660.519804 risk 0.99x planned, kept 51 of 51 shares, stop/target order -> 200
-2026-12-01 09:37:02 ORB_IWM PROTECT fill 273.972294 risk 1.03x planned, kept 106 of 109 shares, stop/target order -> 200
-2026-12-01 15:00:05 M7B no signal +1.25%
-2026-12-01 15:50:05 K4 exit SUPX
-2026-12-01 15:50:06 K4 exit ALIT
-2026-12-01 15:50:08 K4 exit DMRC
-2026-12-01 15:50:09 K4 exit UNIT
 2026-12-01 15:50:11 K4 exit ANGI
 2026-12-01 15:50:12 K4 exit FUBO
 2026-12-01 15:50:14 K4 exit LQDT
@@ -58,3 +41,20 @@
 2026-12-02 09:35:31 ORB PROTECT fill 665.04 already beyond stop 665.5: closed
 2026-12-02 09:35:32 ORB_IWM PROTECT fill 275.089091 risk 1.35x planned, kept 146 of 198 shares, stop/target order -> 200
 2026-12-02 15:00:05 M7B no signal +0.46%
+2026-12-02 15:50:03 K4 exit SA
+2026-12-02 15:50:04 K4 exit DC
+2026-12-02 15:50:05 K4 exit AIRO
+2026-12-02 15:50:06 K4 exit USAU
+2026-12-02 15:50:07 K4 exit AUNA
+2026-12-02 15:50:08 K4 exit RUM
+2026-12-02 15:50:09 K4 exit MNRO
+2026-12-02 15:50:10 K4 exit CNL
+2026-12-02 15:50:11 K4 exit ARQQ
+2026-12-02 15:50:12 K4 exit CHA
+2026-12-02 15:51:07 K4 new ['DBI', 'GOSS']
+2026-12-02 15:52:00 GET /positions/ULCC -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-02 15:52:00 K7 exit ULCC
+2026-12-02 15:52:01 GET /positions/XERS -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-02 15:52:01 K7 exit XERS
+2026-12-02 15:52:01 GET /positions/UPBD -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-02 15:52:01 K7 exit UPBD
