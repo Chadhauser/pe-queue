@@ -15,7 +15,7 @@
 | 2026-12-02 | AMGN | buy | 5 | 482.82 | 478.81 | stop | -20.05 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-02 | PEP | buy | 17 | 143.11 | 142.3 | stop | -13.77 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-02 | XOM | buy | 15 | 164.27 | 163.33 | stop | -14.1 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-02 | CVX | buy | 11 | 216.297273 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-02 | CVX | buy | 11 | 216.297273 | 215.086364 | stop | -13.32 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-02 | GLD | buy | 7 | 334.37 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-02 | GOOGL | sell | 8 | 295.21 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-02 | DIS | sell | 19 | 129.54 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
