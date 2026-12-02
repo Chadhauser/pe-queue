@@ -1,6 +1,6 @@
-# v3 forward paper (Pinnacle fair, Betfair price) — 2026-12-01 06:10 UTC
+# v3 forward paper (Pinnacle fair, Betfair price) — 2026-12-02 06:10 UTC
 
-Betfair markets recorded 1-3 min before the off: 739 (2026-11-17 19:00:00+00:00 to 2026-11-30 20:15:00+00:00). football-data rows refreshed: 2692; Pinnacle closing available up to 2026-01-14.
+Betfair markets recorded 1-3 min before the off: 811 (2026-11-17 19:00:00+00:00 to 2026-12-01 20:00:00+00:00). football-data rows refreshed: 2701; Pinnacle closing available up to 2026-01-14.
 Matched to a Pinnacle closing price this run: 0; new paper bets: 0.
 
 | rule | settled | won | £ at £2 | per £100 | first half £ | second half £ | towards 100 |
