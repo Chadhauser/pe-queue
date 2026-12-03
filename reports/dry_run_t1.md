@@ -1,5 +1,5 @@
 T1 DRY RUN, no real money (£0 real; the switch is off, nothing can be sent). If the dry orders had been real £2 bets: -£12.43 on 20 settled (2% commission; the paper trial's own £ is in trial_today.md).
-Started 30 Nov 13:40 UK, running 60.5 h of 48 h - 2 DAYS DONE. Compared up to 01:50 UK (the trial writes its orders up to 10 minutes late).
+Started 30 Nov 13:40 UK, running 61.5 h of 48 h - 2 DAYS DONE. Compared up to 02:50 UK (the trial writes its orders up to 10 minutes late).
 
 **Matched 0 of 238** (same market, same team, back, price within one tick, same moment). Trial order with no dry order: 0. Dry order with no trial order: 238. Both, but different: 0.
 
@@ -19,10 +19,10 @@ Why the others differ (count, cause):
 | 02 Dec 22:58 | 1.266331002 | - | Colon 1.90 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 02 Dec 23:18 | 1.266238153 | - | Once Caldas 2.22 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 03 Dec 00:58 | 1.266364040 | - | LD Alajuelense 3.90 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 03 Dec 01:28 | 1.266311523 | - | Atletico Nacional Medellin 1.52 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 03 Dec 01:28 | 1.266228601 | - | Los Angeles FC 2.64 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 03 Dec 01:28 | 1.266311523 | - | Atletico Nacional Medellin 1.52 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 
 The placer's own limits (with the switch imagined on): 23 of 238 dry orders passed every limit; 215 were stopped by a limit: 213 x stopped for #: daily loss limit # reached at row #; 2 x settled loss # # open orders # # this # = # (limit #).
 Would send with the switch as it is: 0 (it must be 0: REAL_MONEY_OFF is present, there is no ON file, the gate is empty, the control row is off).
 
-Written 03 Dec 02:10 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
+Written 03 Dec 03:10 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
