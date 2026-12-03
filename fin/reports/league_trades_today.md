@@ -11,6 +11,19 @@
 | 2026-12-02 | MRNA | sell | 9 | 253.351111 | 244.126667 | time | 83.02 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-02 | PLTR | sell | 13 | 183.715385 | 182.417692 | time | 16.87 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-02 | ADBE | sell | 11 | 224.81 | 214.907273 | time | 108.93 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-03 | SNOW | buy | 8 | 292.12 | 288.48125 | stop | -29.11 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-03 | CSCO | buy | 23 | 106.2 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-03 | GLD | buy | 7 | 344.212857 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-03 | SNOW | buy | 8 | 292.12 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-03 | PG | sell | 14 | 173.42 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-03 | LLY | sell | 1 | 1396.81 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-03 | MA | sell | 3 | 658.22 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-03 | UBER | sell | 38 | 64.25 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-03 | F | sell | 222 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-03 | WYNN | sell | 31 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-03 | CVNA | sell | 35 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-03 | AAPL | sell | 7 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-03 | JNJ | sell | 9 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-03 | MARA | sell | 439 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-03 | AXP | sell | 7 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
+| 2026-12-03 | MRNA | sell | 10 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
+| 2026-12-03 | V | sell | 5 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
