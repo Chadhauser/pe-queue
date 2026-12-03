@@ -27,3 +27,9 @@
 | 2026-12-03 | AXP | sell | 7 | 314.095714 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
 | 2026-12-03 | MRNA | sell | 10 | 240.3 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
 | 2026-12-03 | V | sell | 5 | 425.28 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
+| 2026-12-03 | AFRM | sell | 39 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-03 | SNOW | sell | 8 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-03 | AVGO | sell | 7 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-03 | AMGN | sell | 5 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-03 | NFLX | sell | 42 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-03 | MRK | sell | 17 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
