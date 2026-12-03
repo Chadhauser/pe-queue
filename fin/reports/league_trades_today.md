@@ -50,12 +50,12 @@
 | 2026-12-03 | MS | buy | 14 | 173.44 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-03 | KO | buy | 26 | 94.853077 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-03 | RCL | buy | 7 | 332.43 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
-| 2026-12-03 | UPST | buy | 147 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-03 | UPST | buy | 147 | 16.89 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-03 | DKNG | buy | 143 | 17.45 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-03 | NVDA | buy | 16 | 150.99 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-03 | INTC | buy | 39 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-03 | COIN | buy | 24 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-03 | INTC | buy | 39 | 62.920769 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-03 | COIN | buy | 24 | 100.49875 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-03 | MU | buy | 3 | 760.56 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-03 | TQQQ | buy | 46 | 53.39 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-03 | DAL | buy | 29 | 83.61 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-03 | CRM | buy | 14 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-03 | CRM | buy | 14 | 174.293572 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
