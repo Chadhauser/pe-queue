@@ -11,6 +11,6 @@
 | 2026-12-02 | MRNA | sell | 9 | 253.351111 | 244.126667 | time | 83.02 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-02 | PLTR | sell | 13 | 183.715385 | 182.417692 | time | 16.87 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-02 | ADBE | sell | 11 | 224.81 | 214.907273 | time | 108.93 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-03 | CSCO | buy | 23 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-03 | GLD | buy | 7 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-03 | SNOW | buy | 8 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-03 | CSCO | buy | 23 | 106.2 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-03 | GLD | buy | 7 | 344.212857 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-03 | SNOW | buy | 8 | 292.12 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
