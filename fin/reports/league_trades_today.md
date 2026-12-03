@@ -59,3 +59,4 @@
 | 2026-12-03 | TQQQ | buy | 46 | 53.39 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-03 | DAL | buy | 29 | 83.61 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-03 | CRM | buy | 14 | 174.293572 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-03 | ORCL | buy | 23 |  | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
