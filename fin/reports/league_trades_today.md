@@ -60,8 +60,8 @@
 | 2026-12-03 | DAL | buy | 29 | 83.61 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-03 | CRM | buy | 14 | 174.293572 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-03 | ORCL | buy | 23 | 107.41 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-03 | MGM | sell | 74 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-03 | RIVN | sell | 205 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-03 | QCOM | sell | 14 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-03 | GM | sell | 30 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-03 | AMD | sell | 5 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-03 | MGM | sell | 74 | 33.37 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-03 | RIVN | sell | 205 | 12.21 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-03 | QCOM | sell | 14 | 167.57 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-03 | GM | sell | 30 | 81.5 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-03 | AMD | sell | 5 | 490.41 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
