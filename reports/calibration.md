@@ -1,4 +1,4 @@
-# Calibration table (rule 755, deliverable 2), 03 Dec 2026 20:18 UTC
+# Calibration table (rule 755, deliverable 2), 03 Dec 2026 20:34 UTC
 
 Paper only; no order call. Each row: our fair price (or signal) against the market's own price AT THE SAME MOMENT, on settled runners from events the model was not fitted on, settled from Betfair's own results. Log loss and Brier: lower is closer to the truth. Difference = ours minus market (negative = we are closer), with a 95% range from resampling whole events. **BEATS** = the whole range below zero; **WORSE** = the whole range above zero; **LEVEL** = it crosses zero; **TOO FEW** = under 30 events. 480 rows are tested, so about 12 false BEATS are expected by chance alone: a single BEATS row with no neighbours is treated as chance until it repeats on new days.
 
@@ -520,7 +520,7 @@ Notes: tennis game-by-game markets had no two-sided quote before the off in any 
 ## Next, already started
 
 1. Goal signal v3: break tests (shuffled outcomes, price read 30/60 s after and 30 s before the call, live calls only, each week alone, best five matches removed, the other half) are in the table above or running now (bin/break_goal.py).
-2. Step 5 on the BEATS splits is running: v3 on the over/under 2.5 market, taking and offering (bin/step5_goal.py); racing and greyhound BEATS rows tested the same way. Results go to reports/trades_755.md.
+2. Step 5 ran on every BEATS split (reports/trades_755.md): none passes both halves at real fills. The break tests show why for v3: the market catches up within 30-60 s. Running now: GV3-OU25-BACK forward on new days from 3 Dec (bin/fwd_goal755.py), and the over/under 0.5-4.5 lines recorded in play at 1 second from 3 Dec 20:18 UTC so v3 can be judged on the line just above the score.
 3. New recorders from 3 Dec 19:21 UTC: greyhounds, basketball and the small sports on the 1-second stream, and Betfair results for every market with no results table, so these rows grow every day. The daily improver re-runs every row each morning (BRIEF_improver.md, rule 755 order).
 4. Tennis: next model change is serve strength that updates in play from the points seen (the fixed model is worse on set betting); game-by-game judged in play.
 
