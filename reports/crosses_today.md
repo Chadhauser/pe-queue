@@ -1,13 +1,35 @@
 # Exchange crosses, dry taker (British and Irish racing, win and place)
 
-**DRY: 0 crosses the taker would have taken today, £0.00 locked after 2% commission** (none yet). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £0.00; on its Select tier (3%) £0.00. Nothing was sent: no account exists.
+**DRY: 22 crosses the taker would have taken today, £5.12 locked after 2% commission** (smarkets 22 for £5.12). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £2.03; on its Select tier (3%) £-4.27. Nothing was sent: no account exists.
 
-*03 Dec 2026 11:22 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 11:22:44 UTC) and the Betfair racing stream from 60 minutes before the off (alive 11:22:44 UTC, 20 markets held, 3577 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
+*03 Dec 2026 12:23 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 12:22:44 UTC) and the Betfair racing stream from 60 minutes before the off (alive 12:22:58 UTC, 25 markets held, 9099 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
 
 **Before any account: Smarkets' API terms forbid "latency arbitrage", which is what this is. Matchbook needs express permission. See the measurement below.**
 
 | Time (UK) | Exchange | Market | Course | Runner | Their order | Betfair order | Bank theirs / Betfair | Locked | Result |
 |---|---|---|---|---|---|---|---|---|---|
+| 11:23:44 | smarkets | WIN | Thurles | Le Divin Enfant | back 3.80 £2.18 | lay 3.65 £2.25 | £2 / £6 | £0.02 | open |
+| 11:25:44 | smarkets | PLACE | Thurles | Parnell Street | back 3.40 £7.91 | lay 3.25 £8.21 | £8 / £18 | £0.13 | open |
+| 11:29:44 | smarkets | WIN | Thurles | Poniros | back 1.94 £4.34 | lay 1.88 £4.48 | £4 / £4 | £0.05 | open |
+| 11:53:14 | smarkets | WIN | Thurles | Onefortheditch | lay 3.75 £3.89 | back 3.90 £3.78 | £11 / £4 | £0.04 | open |
+| 11:53:14 | smarkets | PLACE | Thurles | Orlando Spirit | back 4.00 £3.28 | lay 3.85 £3.37 | £3 / £10 | £0.03 | open |
+| 11:53:44 | smarkets | WIN | Thurles | Onefortheditch | back 3.90 £6.83 | lay 3.75 £7.03 | £7 / £19 | £0.06 | open |
+| 11:55:44 | smarkets | PLACE | Thurles | Orlando Spirit | back 3.15 £4.36 | lay 2.98 £4.58 | £4 / £9 | £0.13 | open |
+| 11:58:14 | smarkets | PLACE | Thurles | Orlando Spirit | back 3.25 £15.23 | lay 2.88 £17.07 | £15 / £32 | £1.50 | open |
+| 12:01:44 | smarkets | WIN | Market Rasen | Changing Lanes | lay 4.10 £12.57 | back 4.30 £12.11 | £39 / £12 | £0.21 | open |
+| 12:01:44 | smarkets | WIN | Market Rasen | Mature | back 2.84 £11.33 | lay 2.68 £11.94 | £11 / £20 | £0.37 | open |
+| 12:03:14 | smarkets | PLACE | Thurles | Orlando Spirit | lay 4.40 £3.12 | back 4.70 £2.95 | £11 / £3 | £0.10 | open |
+| 12:03:14 | smarkets | PLACE | Thurles | Depalma | lay 2.88 £7.18 | back 3.00 £6.94 | £14 / £7 | £0.10 | open |
+| 12:03:14 | smarkets | PLACE | Thurles | Futurum Regem | back 4.80 £3.84 | lay 4.40 £4.14 | £4 / £14 | £0.22 | open |
+| 12:04:14 | smarkets | PLACE | Thurles | Laska Du Breuil | back 4.40 £5.25 | lay 4.20 £5.44 | £5 / £17 | £0.08 | open |
+| 12:04:44 | smarkets | PLACE | Thurles | Depalma | lay 4.70 £5.37 | back 4.90 £5.21 | £20 / £5 | £0.05 | open |
+| 12:04:44 | smarkets | PLACE | Thurles | Mister Loolah | back 2.98 £5.48 | lay 2.90 £5.60 | £5 / £11 | £0.00 | open |
+| 12:11:14 | smarkets | WIN | Market Rasen | Changing Lanes | lay 4.70 £13.52 | back 4.90 £13.12 | £50 / £13 | £0.13 | open |
+| 12:12:44 | smarkets | WIN | Market Rasen | Mature | lay 2.40 £8.24 | back 2.46 £8.07 | £12 / £8 | £0.01 | open |
+| 12:19:44 | smarkets | WIN | Market Rasen | Mature | lay 2.30 £26.22 | back 2.42 £25.00 | £34 / £25 | £0.70 | open |
+| 12:21:14 | smarkets | WIN | Market Rasen | Changing Lanes | back 4.50 £14.74 | lay 4.20 £15.63 | £15 / £50 | £0.57 | open |
+| 12:21:14 | smarkets | PLACE | Market Rasen | Changing Lanes | back 1.64 £9.43 | lay 1.61 £9.65 | £9 / £6 | £0.03 | open |
+| 12:21:44 | smarkets | WIN | Market Rasen | Mature | back 2.58 £25.00 | lay 2.46 £26.11 | £25 / £38 | £0.59 | open |
 
 ## The measurement behind it (order 747, item 2)
 
