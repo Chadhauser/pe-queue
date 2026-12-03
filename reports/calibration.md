@@ -1,4 +1,4 @@
-# Calibration table (rule 755, deliverable 2), 03 Dec 2026 19:53 UTC
+# Calibration table (rule 755, deliverable 2), 03 Dec 2026 20:18 UTC
 
 Paper only; no order call. Each row: our fair price (or signal) against the market's own price AT THE SAME MOMENT, on settled runners from events the model was not fitted on, settled from Betfair's own results. Log loss and Brier: lower is closer to the truth. Difference = ours minus market (negative = we are closer), with a 95% range from resampling whole events. **BEATS** = the whole range below zero; **WORSE** = the whole range above zero; **LEVEL** = it crosses zero; **TOO FEW** = under 30 events. 480 rows are tested, so about 12 false BEATS are expected by chance alone: a single BEATS row with no neighbours is treated as chance until it repeats on new days.
 
@@ -15,7 +15,19 @@ Paper only; no order call. Each row: our fair price (or signal) against the mark
 
 ## How the one BEATS family was attacked (goal signal v3 against the calibrated one-second price)
 
-Break tests still running (bin/break_goal.py); results will be added here.
+| sport | split | value | events | runners | our log loss | market log loss | difference (95% range) | our Brier | market Brier | verdict |
+|---|---|---|---|---|---|---|---|---|---|---|
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | baseline: fitted before 2026-11-27, judged 2026-11-27 on | 744 | 47,255 | 0.5513 | 0.5586 | -0.0073 (-0.0100 to -0.0044) | 0.1835 | 0.1860 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | shuffled outcomes (one of 20; mean diff of the 20 = +0.0159, best +0.0136) | 744 | 47,255 | 0.5686 | 0.5524 | +0.0161 (+0.0142 to +0.0180) | 0.1873 | 0.1830 | **WORSE** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | live calls only (83,465 of 95,335) | 742 | 47,107 | 0.5516 | 0.5588 | -0.0071 (-0.0099 to -0.0043) | 0.1837 | 0.1861 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week 1 (21-27 Nov) (price model fitted on the other week) | 746 | 48,380 | 0.5405 | 0.5449 | -0.0043 (-0.0070 to -0.0018) | 0.1788 | 0.1800 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week 2 (28 Nov-2 Dec) (price model fitted on the other week) | 740 | 46,955 | 0.5513 | 0.5586 | -0.0073 (-0.0102 to -0.0045) | 0.1835 | 0.1860 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | best five matches removed | 739 | 47,052 | 0.5508 | 0.5574 | -0.0066 (-0.0092 to -0.0039) | 0.1832 | 0.1854 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | other half: price model fitted 2026-11-27 on, judged before 2026-11-27 | 742 | 48,080 | 0.5405 | 0.5448 | -0.0043 (-0.0070 to -0.0014) | 0.1788 | 0.1799 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 30 s AFTER the call | 744 | 46,251 | 0.5476 | 0.5527 | -0.0051 (-0.0077 to -0.0025) | 0.1819 | 0.1835 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 60 s AFTER the call | 744 | 45,659 | 0.5455 | 0.5466 | -0.0011 (-0.0038 to +0.0017) | 0.1810 | 0.1810 | **LEVEL** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 30 s BEFORE the call | 744 | 46,385 | 0.5518 | 0.5592 | -0.0074 (-0.0101 to -0.0047) | 0.1838 | 0.1862 | **BEATS** |
+
 
 ## Every row
 
