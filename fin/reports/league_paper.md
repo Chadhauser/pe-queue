@@ -1,6 +1,6 @@
 # League rules on the practice account (paper only)
 
-updated 2026-12-03 10:00 New York
+updated 2026-12-03 10:30 New York
 
 | rule | in one sentence | settled trades | of 100 | profit $ | open now |
 |---|---|---|---|---|---|
@@ -10,8 +10,8 @@ updated 2026-12-03 10:00 New York
 | L7c25a1 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "big gap up"; hold to the close, stop at a quarter and bank at half a normal day's range. | 16 | 16% | -153.05 | 1 |
 | La3080c | At 10:00 New York time, sell short any of the 105 big shares and funds where place in today's range is "near the low"; hold to the close. | 25 | 25% | +83.43 | 4 |
 | Ld71dd6 | At 09:45 New York time, sell short any of the 105 big shares and funds where place in today's range is "near the low" and against the market is "weaker"; hold to the close. | 29 | 29% | -131.96 | 10 |
-| L0a965d | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's range is "near the high" and volume so far is "quiet"; hold to the close, bank at half a normal day's range. | 8 | 8% | +20.37 | 0 |
-| L89e8e1 | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's range is "near the high" and volume so far is "quiet"; hold to the close. | 0 | 0% | +0.00 | 0 |
+| L0a965d | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's range is "near the high" and volume so far is "quiet"; hold to the close, bank at half a normal day's range. | 8 | 8% | +20.37 | 10 |
+| L89e8e1 | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's range is "near the high" and volume so far is "quiet"; hold to the close. | 0 | 0% | +0.00 | 7 |
 | Lb48e43 | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is "big up day" and place in today's range is "near the low"; hold to the close, bank at half a normal day's range. | 6 | 6% | +130.34 | 3 |
 | L23a968 | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold to the close. | 6 | 6% | +11.08 | 0 |
 | Lbff817 | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold to the close, stop at a quarter of a normal day's range. | 3 | 3% | -24.41 | 0 |
