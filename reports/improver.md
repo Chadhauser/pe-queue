@@ -1,5 +1,41 @@
 # Daily improver: fair price and goal signal (newest first, 14 days kept)
 
+## 3 Dec 2026 - day 2
+Tier one. £0 real; paper and scorecard only; no order call made. Data health: fair-price set built to 2 Dec (2,490 settled thin runners, 63 matches; 7 known-answer checks pass); goal scorecard to 2 Dec (1,630 matches, 146,445 calls); improver loop alive (last run 04:23 UTC, exit 0).
+
+**Getting better? No. Both are flat against yesterday and against day 1.** Nothing was kept today.
+
+| Yardstick | 1 Dec (day 1) | 2 Dec | Record, day 1 | Record, today |
+|---|---|---|---|---|
+| Fair price log loss v market (lower is better) | 0.3622 v 0.3614 | 0.3470 v 0.3462 | 0.37804 v 0.37804 | 0.37630 v 0.37625 (range either way) |
+| Gaps traded at real prices | -£137, 317 bets, -20.8/£100 | -£99, 273, -17.3 (range -54 to +32) | +£319, 4,304, +3.5 | +£220, 4,577, +2.3 (-10.2 to +14.9) |
+| Goal v3 LOW, points below normal | 11.2 | 7.6 (3.4-11.2) | 8.2 | 8.3 (7.4-9.1) |
+| Goal v3 HIGH, points above | 7.7 | 4.2 (0.2-8.6) | 4.3 | 4.3 (3.3-5.4) |
+| Goal v3 late HIGH | 13.3 | 16.3 (6.1-27.2) | 9.1 | 9.2 (6.8-11.5) |
+
+How much of the goal signal is already in the price (record): LOW 6.7, HIGH 4.0 and late HIGH 8.7 points beyond a price-only model, so most of it is not. **v3.1's first unseen day (2 Dec):** log loss 0.51511 against v3's 0.51491, so slightly worse. Its LOW and HIGH calls matched v3's.
+
+**Weakest points, from the errors:** fair price: backing overs at 3.5 and above (record: it expected 388 winners and 331 came in; 302 backs, -£283) and correct-score backs on 2 Dec (-£64 on 121). Goal signal: first half when level, and 45-75 minutes with one goal in it, where v3 beats plain normal by only 0.004 log loss.
+
+**Tried today (8; 20 in total, so about one false pass by luck is expected). Each was fitted on older days and judged on days it had not seen. None kept:**
+1. Total-goals shape (fewer high totals): fitted best on 17-25 Nov, but on 26 Nov-2 Dec overs 3.5 came in 97 times against 94 expected, so the older days' pattern reversed. Log loss -0.0002. Not kept.
+2. Line-up news (usual scorer or keeper out moves the goal rates): on 24-28 Nov the best adjustment was none. By 2-5 minutes before the off the market already holds the news; a fixed -10% was no better. Not kept.
+3. Staleness (deep match odds moved in the last 2 minutes, from the 1-second stream): "fresh" gaps -14.2 per £100 on 87 bets; gaps with no move -9.9 on 2,031. Not kept.
+4-6. Goal signal: v3.1 plus the fair price's pre-match goal rates (-0.0002); plus levels per score state (-0.0018, worse); refitted on 21-29 Nov (+0.0001, range crosses zero). Not kept.
+7. C at double stake on v3.1 LOW: +6.4 per £100 against CG31's +5.6 on 24 Nov-1 Dec, but that is in-sample. On 2 Dec, C's LOW orders lost £92 on 12. Not kept.
+8. Fair price as a filter on D1A's idea (under 3.5 when a scorer is out, 2-5 minutes before): +3.2 per £100 where it sees value against +1.8 where it does not. Both ranges cross zero, so it adds nothing yet.
+
+**Found after the fact, watch only (rule 745):** the fair price's 2%+ gaps in matches the 1-second stream does not carry (smaller leagues: Serie C, Segunda, Ekstraklasa): **+£745 on 561 bets, +63.1 per £100.** Before 26 Nov +85.5 (range -15.5 to +187); from 26 Nov +42.5 (-21.9 to +121.5). Gaps in streamed matches made -5.9. It is mostly backs at 10-100; without the best 5 winners it is about +£200. It runs forward on paper from 3 Dec as **FP-OFF** (improver_nightly.py, line on edges_now.md). It is a watch line, not a kept version.
+
+**Used with the live candidates:** CG31 (C, skipping v3.1 HIGH and matches with no call), first unseen day 2 Dec: -£173 on 48 orders (-7.8 per £100). C itself lost £387 on 121 (-7.3). The HIGH orders it skipped lost £153. One day proves nothing either way.
+
+**Worth on paper:** fair price £0 a day kept (FP-OFF measured about £47 a day, unproven). Goal signal via CG31: £214 less lost than C on 2 Dec. The in-sample estimate stays about +£34 a day.
+
+**Next three, tomorrow (4 Dec):**
+1. FP-OFF fill check: off-stream thin prices have no 1-second record, so check whether each price was still on offer at the next 2-minute book. Then try the opposite side, and the same matches on Smarkets and Matchbook (rule 708).
+2. Fair price at the moment the line-up arrives (D1A's timing, 3-90 minutes before) instead of 2-5 minutes before, where the market had already absorbed it.
+3. v3.1 as C's exit: close when HIGH appears, priced on the stream's in-play over/under 2.5 (C's 2.5-line orders only). Plus read CG31 and v3.1 against v3 on 3 Dec.
+
 ## 2 Dec 2026 - day 1, the baseline
 Tier one. £0 real; paper and scorecard only; no order call made. Data health: books recorded to 1 Dec (fair-price set: 992 matches, 17 Nov-1 Dec); goal scorecard built to 1 Dec (1,538 matches, 21 Nov-1 Dec); frozen fair-price paper heartbeat 20 s old; v3 live.
 
