@@ -1,8 +1,3 @@
-2026-12-02 15:52:03 K7 exit VCEL
-2026-12-02 15:52:04 GET /positions/LBTYA -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-02 15:52:04 K7 exit LBTYA
-2026-12-02 15:52:04 GET /positions/BHC -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-02 15:52:04 K7 exit BHC
 2026-12-02 15:52:05 GET /positions/ENR -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-02 15:52:05 K7 exit ENR
 2026-12-02 15:52:06 GET /positions/AZTA -> 404 {'code': 40410000, 'message': 'position does not exist'}
@@ -58,3 +53,8 @@
 2026-12-03 15:55:35 GET /positions/AYA -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-03 15:55:36 GET /positions/FWDI -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-03 15:55:38 GET /positions/JCAP -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-03 15:58:07 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-03 15:58:12 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-03 15:58:13 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-03 15:58:14 E1S {'note': 'no FOMC next (2026-12-04)'}
+2026-12-03 15:59:00 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
