@@ -1,8 +1,8 @@
 # Exchange crosses, dry taker (British and Irish racing, win and place)
 
-**DRY: 22 crosses the taker would have taken today, £5.12 locked after 2% commission** (smarkets 22 for £5.12). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £2.03; on its Select tier (3%) £-4.27. Nothing was sent: no account exists.
+**DRY: 46 crosses the taker would have taken today, £7.49 locked after 2% commission** (smarkets 46 for £7.49). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £1.28; on its Select tier (3%) £-11.34. Nothing was sent: no account exists.
 
-*03 Dec 2026 12:23 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 12:22:44 UTC) and the Betfair racing stream from 60 minutes before the off (alive 12:22:58 UTC, 25 markets held, 9099 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
+*03 Dec 2026 13:23 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 13:23:14 UTC) and the Betfair racing stream from 60 minutes before the off (alive 13:23:16 UTC, 26 markets held, 3979 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
 
 **Before any account: Smarkets' API terms forbid "latency arbitrage", which is what this is. Matchbook needs express permission. See the measurement below.**
 
@@ -30,6 +30,30 @@
 | 12:21:14 | smarkets | WIN | Market Rasen | Changing Lanes | back 4.50 £14.74 | lay 4.20 £15.63 | £15 / £50 | £0.57 | open |
 | 12:21:14 | smarkets | PLACE | Market Rasen | Changing Lanes | back 1.64 £9.43 | lay 1.61 £9.65 | £9 / £6 | £0.03 | open |
 | 12:21:44 | smarkets | WIN | Market Rasen | Mature | back 2.58 £25.00 | lay 2.46 £26.11 | £25 / £38 | £0.59 | open |
+| 12:30:44 | smarkets | PLACE | Wincanton | Another Classic | back 1.74 £4.29 | lay 1.70 £4.41 | £4 / £3 | £0.03 | open |
+| 12:31:14 | smarkets | WIN | Wincanton | Roxy Russet | lay 3.95 £16.95 | back 4.10 £16.50 | £50 / £16 | £0.12 | open |
+| 12:36:44 | smarkets | PLACE | Market Rasen | Mild Magic | back 1.84 £16.40 | lay 1.77 £17.08 | £16 / £13 | £0.34 | open |
+| 12:38:44 | smarkets | WIN | Thurles | Green Heritage | lay 4.80 £13.15 | back 5.00 £12.78 | £50 / £13 | £0.11 | open |
+| 12:39:14 | smarkets | PLACE | Thurles | Quatre Saison | back 2.34 £6.96 | lay 2.28 £7.12 | £7 / £9 | £0.02 | open |
+| 12:39:44 | smarkets | WIN | Thurles | Lakeshore | lay 1.86 £25.70 | back 1.91 £25.00 | £22 / £25 | £0.19 | open |
+| 12:39:44 | smarkets | PLACE | Thurles | Lakeshore | lay 1.33 £25.63 | back 1.35 £25.00 | £8 / £25 | £0.12 | open |
+| 12:47:14 | smarkets | WIN | Leicester | Kaydence | back 1.20 £25.00 | lay 1.18 £25.78 | £25 / £5 | £0.26 | open |
+| 12:49:14 | smarkets | PLACE | Market Rasen | Mild Magic | back 3.55 £13.28 | lay 3.35 £13.95 | £13 / £33 | £0.39 | open |
+| 12:53:44 | smarkets | PLACE | Market Rasen | Warrioress | back 4.00 £5.39 | lay 3.85 £5.54 | £5 / £16 | £0.04 | open |
+| 12:56:14 | smarkets | PLACE | Market Rasen | Fireball Frenzy | back 2.40 £3.04 | lay 2.32 £3.14 | £3 / £4 | £0.03 | open |
+| 12:56:14 | smarkets | PLACE | Market Rasen | Fireball Frenzy | back 1.88 £2.55 | lay 1.84 £2.61 | £3 / £2 | £0.01 | open |
+| 12:56:14 | smarkets | PLACE | Market Rasen | Tantivy Vavoom | lay 3.25 £3.52 | back 3.35 £3.44 | £8 / £3 | £0.01 | open |
+| 12:56:44 | smarkets | PLACE | Market Rasen | Mild Magic | back 2.46 £19.59 | lay 2.40 £20.01 | £20 / £28 | £0.02 | open |
+| 12:57:14 | smarkets | PLACE | Market Rasen | Mild Magic | back 1.91 £5.87 | lay 1.87 £6.00 | £6 / £5 | £0.01 | open |
+| 12:59:14 | smarkets | WIN | Wincanton | Snatch A Glance | back 3.70 £6.94 | lay 3.55 £7.17 | £7 / £18 | £0.08 | open |
+| 13:00:14 | smarkets | WIN | Wincanton | Ellerton | back 2.80 £7.48 | lay 2.70 £7.71 | £7 / £13 | £0.08 | open |
+| 13:11:44 | smarkets | WIN | Thurles | Whisky Lads | lay 1.23 £21.44 | back 1.24 £21.00 | £5 / £21 | £0.01 | open |
+| 13:11:44 | smarkets | PLACE | Thurles | Mister Adam | back 2.90 £3.91 | lay 2.82 £4.00 | £4 / £7 | £0.01 | open |
+| 13:13:14 | smarkets | WIN | Thurles | Whisky Lads | lay 1.26 £5.10 | back 1.29 £4.92 | £1 / £5 | £0.07 | open |
+| 13:13:14 | smarkets | PLACE | Thurles | Khormor Syd | lay 2.50 £7.92 | back 2.62 £7.59 | £12 / £8 | £0.17 | open |
+| 13:13:14 | smarkets | PLACE | Thurles | Alfalfa | back 3.20 £23.24 | lay 3.10 £23.81 | £23 / £50 | £0.10 | open |
+| 13:14:44 | smarkets | WIN | Thurles | Whisky Lads | lay 1.31 £25.65 | back 1.33 £25.00 | £8 / £25 | £0.13 | open |
+| 13:17:14 | smarkets | PLACE | Wincanton | Our Wee Horse | lay 1.59 £5.46 | back 1.62 £5.33 | £3 / £5 | £0.02 | open |
 
 ## The measurement behind it (order 747, item 2)
 
