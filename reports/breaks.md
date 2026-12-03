@@ -487,3 +487,5 @@
 2026-12-03T04:20 BREAK: bot process not running;
 2026-12-03T05:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 73: Smarkets orders endpoint)
 2026-12-03T05:20 BREAK: american_football silent 6 hours on ip_tape; bot process not running;
+2026-12-03T06:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 73: Smarkets orders endpoint)
+2026-12-03T06:20 BREAK: in-play tape stopped; american_football silent 6 hours on ip_tape; bot process not running;
