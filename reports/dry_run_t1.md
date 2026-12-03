@@ -1,5 +1,5 @@
 T1 DRY RUN, no real money (£0 real; the switch is off, nothing can be sent). If the dry orders had been real £2 bets: -£12.43 on 20 settled (2% commission; the paper trial's own £ is in trial_today.md).
-Started 30 Nov 13:40 UK, running 58.5 h of 48 h - 2 DAYS DONE. Compared up to 23:50 UK (the trial writes its orders up to 10 minutes late).
+Started 30 Nov 13:40 UK, running 59.5 h of 48 h - 2 DAYS DONE. Compared up to 00:50 UK (the trial writes its orders up to 10 minutes late).
 
 **Matched 0 of 235** (same market, same team, back, price within one tick, same moment). Trial order with no dry order: 0. Dry order with no trial order: 235. Both, but different: 0.
 
@@ -9,8 +9,8 @@ Why the others differ (count, cause):
 
 | Decision (UK) | Market | Trial picked | Dry runner picked | Cause |
 |---|---|---|---|---|
-| 02 Dec 19:28 | 1.266303307 | - | Zrinjski 2.72 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 02 Dec 19:28 | 1.266353353 | - | Young Boys 1.53 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 02 Dec 19:28 | 1.266303307 | - | Zrinjski 2.72 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 02 Dec 19:43 | 1.266070751 | - | Hibernian 2.48 | prices recorded late: some prices stamped before the live moment (start - 120 s) were not yet in the database  |
 | 02 Dec 19:58 | 1.266257283 | - | Celta Vigo 1.25 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 02 Dec 19:58 | 1.266258069 | - | Villarreal 1.27 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
@@ -25,4 +25,4 @@ Why the others differ (count, cause):
 The placer's own limits (with the switch imagined on): 20 of 235 dry orders passed every limit; 215 were stopped by a limit: 213 x stopped for #: daily loss limit # reached at row #; 2 x settled loss # # open orders # # this # = # (limit #).
 Would send with the switch as it is: 0 (it must be 0: REAL_MONEY_OFF is present, there is no ON file, the gate is empty, the control row is off).
 
-Written 03 Dec 00:10 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
+Written 03 Dec 01:10 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
