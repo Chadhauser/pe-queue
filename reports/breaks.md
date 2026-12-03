@@ -480,3 +480,5 @@
 2026-12-03T01:20 BREAK: bot process not running;
 2026-12-03T02:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 73: Smarkets orders endpoint)
 2026-12-03T02:20 BREAK: racing silent 6 hours on stream_ticks; bot process not running;
+2026-12-03T03:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 73: Smarkets orders endpoint)
+2026-12-03T03:20 BREAK: bot process not running;
