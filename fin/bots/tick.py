@@ -461,7 +461,7 @@ def tick():
         run('K7_run', at(day, 15, 52), at(day, 15, 57), lambda: k7_run(st, day, entries_allowed()), needs_entry=False)
     if C.get('K2'):  run('K2_flat', cl - dt.timedelta(minutes=5), cl, lambda: flatten_many([l['sym'] for l in st.get('K2', {}).get('legs', []) if l.get('status', 999) < 300]), needs_entry=False)
     for sym, key in (('QQQ', 'ORB'), ('SPY', 'ORB_SPY'), ('IWM', 'ORB_IWM')):
-        if C.get(key): run(f'{key}_flat', cl - dt.timedelta(minutes=2), cl, lambda s_=sym: flatten(s_), needs_entry=False)
+        run(f'{key}_flat', cl - dt.timedelta(minutes=2), cl, lambda s_=sym: flatten(s_), needs_entry=False)   # always: a rule switched off mid-day must still be closed (3 Dec)
     if C.get('E1S'): run('E1S_run', cl - dt.timedelta(minutes=2), cl, lambda: e1_run(st, day), needs_entry=False)
     if C.get('M7B'): run('M7B_flat', cl - dt.timedelta(minutes=1), cl, lambda: flatten('QQQM'), needs_entry=False)
     run('settle', cl + dt.timedelta(minutes=10), cl + dt.timedelta(hours=6), lambda: settle(st, day, op), needs_entry=False)

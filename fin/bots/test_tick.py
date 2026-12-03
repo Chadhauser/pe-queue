@@ -4,6 +4,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 TMP = tempfile.mkdtemp(); os.environ['FINQ_STATE'] = TMP
 import tick as T
 import pandas as pd
+T.CFG_PATH = os.path.join(TMP, 'config.json')   # tests use the built-in defaults (every rule on), not the live switches
 NY = T.NY
 RES = []
 def check(name, ok, got=''): RES.append((name, ok, got)); print(('PASS ' if ok else 'FAIL ') + name + (f'  [{got}]' if got != '' else ''))
@@ -215,4 +216,8 @@ f.oco = []; f.entry_px = {'QQQ': 499.0}; dp3 = dt.date(2026, 12, 24); run_day(f,
 check('P3 fill already beyond the stop: closed at once, no stop+target order left, nothing held', 'closed' in str(sp3['ORB'].get('protected')) and not [o for o in f.oco if o['symbol'] == 'QQQ'] and 'QQQ' not in f.pos, (sp3['ORB'], f.pos.get('QQQ')))
 f.oco_refuse = True; dp4 = dt.date(2026, 12, 28); run_day(f, dp4); f.oco_refuse = False; sp4 = json.load(open(os.path.join(TMP, 'bots', f'day_{dp4}.json'))); sq = [o for o in f.stops if o['symbol'] == 'QQQ']
 check('P4 broker refuses the stop+target pair: a plain stop for 66 at 499.5 goes on within two tries, flat at the close', 'plain stop' in str(sp4['ORB'].get('protected')) and len(sq) == 1 and sq[0]['qty'] == '66' and sq[0]['stop_price'] == '499.5' and 'QQQ' not in f.pos, (sp4['ORB'], sq, f.pos.get('QQQ')))
+# ---- Q: rules switched off in the config place no new trades, but anything already open is still closed
+json.dump({'ORB': True, 'ORB_SPY': False, 'ORB_IWM': False, 'M7B': True, 'K2': True, 'K4': True, 'E1S': True}, open(T.CFG_PATH, 'w'))
+dq1 = dt.date(2026, 12, 29); f.pos['SPY'] = 5; run_day(f, dq1); sq = json.load(open(os.path.join(TMP, 'bots', f'day_{dq1}.json'))); os.remove(T.CFG_PATH)
+check('Q1 S&P and small-company opening break switched off: only the Nasdaq fund trades (+132.00); a leftover S&P holding is still closed', sq.get('ORB', {}).get('qty') == 66 and 'ORB_SPY' not in sq and 'ORB_IWM' not in sq and sq['settle']['ORB']['pnl_usd'] == 132.0 and 'SPY' not in f.pos and 'IWM' not in f.pos, (sq.get('ORB_SPY'), sq.get('ORB_IWM'), f.pos.get('SPY'), sq['settle'].get('ORB')))
 print(f"\n{sum(1 for r in RES if r[1])}/{len(RES)} PASS"); shutil.rmtree(TMP); sys.exit(0 if all(r[1] for r in RES) else 1)

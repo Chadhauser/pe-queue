@@ -1,1 +1,9 @@
-{"ORB": true, "ORB_SPY": true, "ORB_IWM": true, "M7B": true, "K2": true, "K4": true, "E1S": true}
+{
+ "ORB": true,
+ "ORB_SPY": false,
+ "ORB_IWM": false,
+ "M7B": true,
+ "K2": true,
+ "K4": true,
+ "E1S": true
+}
