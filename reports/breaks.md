@@ -507,3 +507,5 @@
 2026-12-03T14:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 73: Smarkets orders endpoint)
 2026-12-03T14:20 BREAK: no bot bets in 6 hours while football is on (60 match-odds markets on the tape); bot process not running;
 2026-12-03T14:50 FIN DECISION: opening break switched OFF on the S&P 500 fund and the small-company fund from 4 Dec (history with a 1-minute-late entry: +0.045 and +0.109 of risk a trade, nothing in the recent half, negative in 2026; live 18 trades -1,399); Nasdaq 100 fund version stays on; closes now run whatever the switches say; 42/42 PASS;
+2026-12-03T15:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 73: Smarkets orders endpoint)
+2026-12-03T15:20 BREAK: no bot bets in 6 hours while football is on (66 match-odds markets on the tape); bot process not running;
