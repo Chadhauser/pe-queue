@@ -1,14 +1,15 @@
 ALL RECORDING, nothing needs you
-As of 03 Dec 05:01 UK. The asker checks 68 things every 5 min, plus 31 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 03 Dec 05:21 UK. The asker checks 68 things every 5 min, plus 31 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 11.2 GB at 00:13Z; biggest process 2.0 GB (grid_recorded.py) at 01:48Z; kills: 0 server-wide, 0 inside a capped box; swap 1.5 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 9 breakdowns (0 critical, 9 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 43, live events 0, ESPN facts 0. Slowest fix: tennisscore 93 min. Missed target: tennisscore (fixed after 93.2 min (target 60)); racing_bsp_paper_py (still broken, 1077 min).
-TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): espn, v3_recorder, xgstats.
+LAST 24 H: 9 breakdowns (0 critical, 9 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 43, live events 0, ESPN facts 0. Slowest fix: racing_bsp_paper_py 18 h 4 min. Missed target: racing_bsp_paper_py (fixed after 1085.0 min (target 60)); tennisscore (fixed after 93.2 min (target 60)).
+TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60.
 Daily (the last line of each day; today updates every pass):
-- Thu 03 Dec: 9 breakdowns (0 critical, 9 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 43, live events 0, ESPN facts 0. Slowest fix: tennisscore 93 min. Missed target: tennisscore (fixed after 93.2 min (target 60)); racing_bsp_paper_py (still broken, 1077 min).
+- Thu 03 Dec: 9 breakdowns (0 critical, 9 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 43, live events 0, ESPN facts 0. Slowest fix: racing_bsp_paper_py 18 h 4 min. Missed target: racing_bsp_paper_py (fixed after 1085.0 min (target 60)); tennisscore (fixed after 93.2 min (target 60)).
 - Wed 02 Dec: 6 breakdowns (0 critical, 6 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 1, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 92, live events 174, ESPN facts 0. Slowest fix: golflb 56 min. Missed target: racing_bsp_paper_py (still broken, 766 min).
 - Tue 01 Dec: 13 breakdowns (0 critical, 13 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 5, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 70, live events 0, ESPN facts 0. Slowest fix: coherence_paper 8 h 23 min. Missed target: tennisscore (noticed after 403.2 min (target 30); fixed after 413.2 min (target 60)); coherence_paper (noticed after 83.2 min (target 30); fixed after 503.2 min (target 60)); copy_small_py (still broken, 831 min); copy_range_py (still broken, 816 min); racing60day (still broken, 801 min); ip_tape_one_py (still broken, 781 min); railway_last_bf_racing_log (still broken, 741 min); sets_py (still bro.
 
 FIXED WITHOUT YOU (last 24 h)
+- (found by the asker 01 Dec 09:30, needs a plain description) [minor]: broke 11:05, noticed 11:31, first fix -, fixed 05:10 by came back by itself. MISSED: fixed after 1085.0 min (target 60).
 - Tennis live scores [minor]: broke 01:16, noticed 01:41, first fix -, fixed 02:50 by came back by itself. MISSED: fixed after 93.2 min (target 60).
 - Tennis live scores [minor]: broke 00:36, noticed 01:01, first fix 01:10, fixed 01:11 by a restart. On target.
 - Tennis live scores [minor]: broke 23:56, noticed 00:21, first fix 00:30, fixed 00:31 by a restart. On target.
@@ -16,15 +17,14 @@ FIXED WITHOUT YOU (last 24 h)
 - Tennis live scores [minor]: broke 23:15, noticed 23:41, first fix 23:50, fixed 23:51 by a restart. On target.
 - Tennis live scores [minor]: broke 22:35, noticed 23:00, first fix 23:05, fixed 23:10 by a restart. On target.
 - Golf leaderboards [minor]: broke 18:18, noticed 18:45, first fix 18:50, fixed 19:15 by a repair session. On target.
-- v3 forward paper recorder [minor]: broke 09:40, noticed 09:41, first fix 09:50, fixed 10:00 by a restart. On target.
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 
 COULD NOT FIX
-- racing_bsp_paper_py: last output 19 h 31 min ago (limit 120 min while events are on) (since 02 Dec 11:31). Tried: nothing yet. Needs: watch only (not ours to touch): needs Peter or its own session.
-- Paused on purpose and silent (not acted on): player
+- none
 
 NEXT 3 HOURS
 - tennis: 7 events start (first 08:00). Recorded now, of those inside each feed's window: tennis prices 7/7
+- cricket: 1 events start (first 08:10). Recorded now, of those inside each feed's window: cricket prices 1/1
 - Kick-offs in the last 3 h: 1 of 1 football matches had a stream price at the off (1 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
@@ -41,5 +41,5 @@ FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5
 - mbvol (minor): frozen 07:20:55, noticed +19.1 min, first fix +24.2 min, fixed +29.1 min: PASS
 - iptape (critical, re-test): frozen 07:51:03, noticed +3.0 min, first fix +4.1 min, fixed +6.0 min: PASS
 
-Checks: database 38/100 connections, up since 02 Dec 05:58; disk 728 GB free; memory 14.2 GB free; clock synced yes (+0.9 s v Betfair); Betfair login 02:21.
-Watchman/breaks lines read this pass: 7; checked; checked; ack; ack; checked; checked; ack
+Checks: database 38/100 connections, up since 02 Dec 05:58; disk 728 GB free; memory 14.3 GB free; clock synced yes (+0.9 s v Betfair); Betfair login 02:21.
+Watchman/breaks lines read this pass: 8; ack; checked; checked; ack; checked; checked; ack; ack
