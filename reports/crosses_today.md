@@ -1,18 +1,13 @@
 # Exchange crosses, dry taker (British and Irish racing, win and place)
 
-**DRY: 280 crosses the taker would have taken today, £48.27 locked after 2% commission** (smarkets 273 for £46.10, matchbook 7 for £2.17). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £8.91; on its Select tier (3%) £-72.26. Nothing was sent: no account exists.
+**DRY: 285 crosses the taker would have taken today, £49.02 locked after 2% commission** (smarkets 278 for £46.85, matchbook 7 for £2.17). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £9.23; on its Select tier (3%) £-72.83. Nothing was sent: no account exists.
 
-*03 Dec 2026 19:24 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 19:24:14 UTC) and the Betfair racing stream from 60 minutes before the off (alive 19:24:16 UTC, 16 markets held, 2259 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
+*03 Dec 2026 19:46 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 19:45:44 UTC) and the Betfair racing stream from 60 minutes before the off (alive 19:46:00 UTC, 17 markets held, 5302 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
 
 **Before any account: Smarkets' API terms forbid "latency arbitrage", which is what this is. Matchbook needs express permission. See the measurement below.**
 
 | Time (UK) | Exchange | Market | Course | Runner | Their order | Betfair order | Bank theirs / Betfair | Locked | Result |
 |---|---|---|---|---|---|---|---|---|---|
-| 17:41:44 | smarkets | PLACE | Chelmsford City | Pirates Paradise | back 3.25 £5.87 | lay 3.15 £6.01 | £6 / £13 | £0.02 | open |
-| 17:42:44 | smarkets | PLACE | Chelmsford City | Pirates Paradise | back 4.10 £15.57 | lay 3.95 £16.00 | £16 / £47 | £0.11 | open |
-| 17:42:44 | smarkets | PLACE | Chelmsford City | Solar Mission | back 2.66 £5.83 | lay 2.56 £6.03 | £6 / £9 | £0.08 | open |
-| 17:43:14 | smarkets | WIN | Chelmsford City | Casablanca Dream | back 4.90 £2.98 | lay 4.60 £3.14 | £3 / £11 | £0.09 | open |
-| 17:43:14 | smarkets | PLACE | Chelmsford City | Invincible Isaac | back 2.66 £11.10 | lay 2.54 £11.57 | £11 / £18 | £0.24 | open |
 | 17:43:14 | smarkets | PLACE | Chelmsford City | Pirates Paradise | lay 4.00 £8.33 | back 4.30 £7.83 | £25 / £8 | £0.33 | open |
 | 17:43:14 | smarkets | PLACE | Chelmsford City | Invincible Isaac | back 1.99 £22.36 | lay 1.91 £23.31 | £22 / £21 | £0.48 | open |
 | 17:49:14 | smarkets | WIN | Southwell | Jaweell | back 4.10 £16.57 | lay 3.90 £17.24 | £17 / £50 | £0.33 | open |
@@ -68,7 +63,12 @@
 | 19:13:14 | smarkets | PLACE | Chelmsford City | Port Road | back 2.38 £7.69 | lay 2.30 £7.93 | £8 / £10 | £0.09 | open |
 | 19:13:14 | smarkets | PLACE | Chelmsford City | Tinas Indian | back 1.91 £9.41 | lay 1.87 £9.62 | £9 / £8 | £0.02 | open |
 | 19:14:14 | smarkets | PLACE | Southwell | El Presidente | lay 1.24 £11.84 | back 1.25 £11.60 | £3 / £12 | £0.00 | open |
-| ... | 220 earlier rows in xxdry.crosses | | | | | | | | |
+| 19:25:44 | smarkets | PLACE | Southwell | El Presidente | lay 1.23 £10.00 | back 1.25 £9.72 | £2 / £10 | £0.08 | open |
+| 19:43:14 | smarkets | WIN | Chelmsford City | Bear Right | lay 2.10 £2.32 | back 2.20 £2.22 | £3 / £2 | £0.06 | open |
+| 19:43:14 | smarkets | PLACE | Chelmsford City | Raider | lay 4.80 £3.15 | back 5.00 £3.06 | £12 / £3 | £0.03 | open |
+| 19:43:14 | smarkets | PLACE | Chelmsford City | Liberate | back 3.05 £8.65 | lay 2.88 £9.10 | £9 / £17 | £0.27 | open |
+| 19:43:14 | smarkets | PLACE | Chelmsford City | Raider | lay 2.54 £11.26 | back 2.68 £10.72 | £17 / £11 | £0.31 | open |
+| ... | 225 earlier rows in xxdry.crosses | | | | | | | | |
 
 ## The measurement behind it (order 747, item 2)
 
