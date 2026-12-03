@@ -1,17 +1,13 @@
 # Exchange crosses, dry taker (British and Irish racing, win and place)
 
-**DRY: 165 crosses the taker would have taken today, £29.41 locked after 2% commission** (smarkets 158 for £27.24, matchbook 7 for £2.17). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £6.87; on its Select tier (3%) £-39.62. Nothing was sent: no account exists.
+**DRY: 169 crosses the taker would have taken today, £29.79 locked after 2% commission** (smarkets 162 for £27.62, matchbook 7 for £2.17). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £7.11; on its Select tier (3%) £-39.67. Nothing was sent: no account exists.
 
-*03 Dec 2026 15:23 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 15:23:44 UTC) and the Betfair racing stream from 60 minutes before the off (alive 15:23:41 UTC, 9 markets held, 7679 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
+*03 Dec 2026 15:53 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 15:53:44 UTC) and the Betfair racing stream from 60 minutes before the off (alive 15:53:56 UTC, 9 markets held, 568 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
 
 **Before any account: Smarkets' API terms forbid "latency arbitrage", which is what this is. Matchbook needs express permission. See the measurement below.**
 
 | Time (UK) | Exchange | Market | Course | Runner | Their order | Betfair order | Bank theirs / Betfair | Locked | Result |
 |---|---|---|---|---|---|---|---|---|---|
-| 14:29:44 | smarkets | WIN | Leicester | Burning Embers | lay 3.65 £8.89 | back 3.90 £8.40 | £24 / £8 | £0.31 | open |
-| 14:29:44 | matchbook | WIN | Market Rasen | Ostrava Du Berlais | back 5.00 £2.00 | lay 4.40 £2.25 | £2 / £8 | £0.20 | open |
-| 14:31:14 | smarkets | WIN | Leicester | Viva Vincente | lay 3.20 £3.31 | back 3.30 £3.23 | £7 / £3 | £0.01 | open |
-| 14:31:44 | matchbook | WIN | Market Rasen | Ostrava Du Berlais | back 5.00 £2.00 | lay 4.50 £2.20 | £2 / £8 | £0.15 | open |
 | 14:32:14 | smarkets | PLACE | Leicester | Wispit Twob | lay 3.40 £19.55 | back 3.55 £18.89 | £47 / £19 | £0.27 | open |
 | 14:32:44 | smarkets | PLACE | Leicester | Charles Morin | back 3.30 £8.59 | lay 3.20 £8.79 | £9 / £19 | £0.02 | open |
 | 14:33:14 | matchbook | WIN | Market Rasen | Ostrava Du Berlais | back 5.00 £2.00 | lay 4.50 £2.20 | £2 / £8 | £0.15 | open |
@@ -68,7 +64,11 @@
 | 15:19:14 | smarkets | WIN | Wincanton | Of Corse I Can | lay 3.15 £23.26 | back 3.30 £22.37 | £50 / £22 | £0.42 | open |
 | 15:20:14 | smarkets | WIN | Wincanton | Black Dakota | lay 3.45 £8.37 | back 3.55 £8.20 | £20 / £8 | £0.00 | open |
 | 15:20:44 | smarkets | WIN | Wincanton | Of Corse I Can | lay 3.40 £7.49 | back 3.55 £7.24 | £18 / £7 | £0.11 | open |
-| ... | 105 earlier rows in xxdry.crosses | | | | | | | | |
+| 15:31:14 | smarkets | PLACE | Thurles | Tudorista | back 3.10 £2.98 | lay 3.00 £3.06 | £3 / £6 | £0.02 | open |
+| 15:31:14 | smarkets | PLACE | Thurles | Good Bye Milan | back 4.20 £3.41 | lay 3.90 £3.63 | £3 / £11 | £0.15 | open |
+| 15:32:14 | smarkets | PLACE | Thurles | Mount Shenshan | lay 2.40 £3.37 | back 2.56 £3.17 | £5 / £3 | £0.13 | open |
+| 15:32:14 | smarkets | PLACE | Thurles | Mount Shenshan | lay 1.93 £3.08 | back 2.02 £2.94 | £3 / £3 | £0.08 | open |
+| ... | 109 earlier rows in xxdry.crosses | | | | | | | | |
 
 ## The measurement behind it (order 747, item 2)
 

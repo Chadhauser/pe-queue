@@ -94,6 +94,7 @@ DROPPED: FS1 in loss (-58.48) after 300 settled orders; no new trial orders.
 | 14:32 | Al-Ansar v Jwaya SC | Under 2.5 Goals | back | 1.09 | - | skipped: book stopped for the day (down 6%) | - | C |
 | 14:38 | Dhufar v Al Shabab | Under 2.5 Goals | back | 1.13 | - | skipped: book stopped for the day (down 6%) | - | C |
 | 14:42 | AL Shamal v AL Arabi (Qat) | Under 2.5 Goals | back | 1.03 | - | skipped: book stopped for the day (down 6%) | - | C |
+| 15:40 | Al Jazira v Al Ain | Over 2.5 Goals | back | 1.38 | - | skipped: book stopped for the day (down 6%) | - | OU1 |
 
 Counting: an order is one trial order the one test filled; a market is one market however many orders it holds. The entry bar counts settled markets (at least 300 on 10 separate days); the drop at 300 counts settled orders; 'the bank took' counts bets after the bank's limits and stops.
 - T1 (BET, dropped): In football match result markets with under £5,000 matched two minutes before the start, back the favourite two minutes before the start and hold it to the result. 785 orders settled since 22 Nov (785 markets): -£588.71 on £27,513.88 staked at the market's stake, -2.1 per £100. The bank took 192 of these: +£270.03 on £4,445.79 staked, +6.1 per £100. To clear the entry bar: never at the current rate (not in profit so far). Bets skipped by this rule's 3% daily stop: 0 today, 165 since 22 Nov (a stopped day is not the rule's full day).

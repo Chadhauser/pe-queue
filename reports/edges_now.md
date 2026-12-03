@@ -1,4 +1,4 @@
-# What is still alive (03 Dec 2026 06:16 UTC)
+# What is still alive (03 Dec 2026 06:25 UTC)
 
 Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+ orders first, at the stake the market really offered (capped £50). "Forward" = days after the rule was frozen; "as measured" = no forward record yet. Days to go = days left to 300 orders on 10 days.
 
@@ -8,16 +8,16 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 | Both teams to score: lay the side rated 40-50% ten minutes before, back it again mid-match (forward replay) | 275 | 3 | +3.8 | +2.3 / +6.2 | £118 | 7 | forward |
 | Correct score: SR4, then at 70 min lay the covered scores under 5.0 when goal signal v3 says HIGH (trade out; forward replay) | 2,055 | 16 | +1.4 | +2.2 / +0.5 | £113 | 0 | as measured: recorded in-play books 17 Nov-2 Dec, score_range.md; +£319 over holding on the same matches |
 | Correct score: back the 4 commonest scorelines as a dutch 5-15 min before, hold (Peter's range; forward replay) | 2,055 | 16 | +1.1 | +2.1 / +0.1 | £93 | 0 | as measured: recorded books 17 Nov-2 Dec, score_range.md; 8 years of history -1.7 per £100 on 50,342 |
-| Line-up news: when either team's usual scorer is not starting, back under 3.5 goals when the line-up reaches us, hold (three doors, forward replay; unproven) | 206 | 8 | +6.7 | +8.2 / +5.9 | £69 | 4 | as measured: 24 Nov-1 Dec, door1a.md (t about 0.7) |
 | Exchange crosses: Smarkets racing stale against Betfair, take both sides when they cross after commission (DRY: no account; Smarkets' API terms ban latency arbitrage; on the Pro tier it would be paid about a quarter of this) | 603 | 2 | +1.7 | +1.7 / +1.6 | £50 | 8 | forward |
 | Late under C: back the under, minutes 65-90, line two goals away, rated 80-97% (trial) | 1,289 | 10 | +0.7 | +2.7 / -1.4 | £37 | 0 | forward |
 | Fair price (frozen paper since 17 Nov): thin football markets priced from match odds and over/under 2.5, bet 2-5 min before on the real book, £2; per £100 at risk (a lay risks its liability) | 791 | 16 | +0.5 | +0.7 / +0.4 | £30 | 0 | forward |
-| Quoting everywhere: offer to lay at fair price minus 10 ticks (under 5.0, £5) in every football, racing and tennis market, 10 to 1 min before the off (three doors, forward replay; lead) | 289 | 9 | +14.0 | +16.2 / +10.3 | £25 | 1 | as measured: 20-30 Nov less 27/28, door3.md; worth only +1.6 against fair 1 min later |
+| Quoting everywhere: offer to lay at fair price minus 10 ticks (under 5.0, £5) in every football, racing and tennis market, 10 to 1 min before the off (three doors, forward replay; lead) | 46 | 1 | +10.5 | +10.5 / - | £22 | 9 | forward |
 | Fair price, Peter's rule (no lay at 5.0 or longer): the same paper without its long-priced lays (428 of 1,000 outsider backs; at 35 a day the gate is about 19 Dec) | 519 | 16 | +33.4 | +52.8 / +17.3 | £22 | 0 | forward |
 | Over/under 2.5 at 80 min, back what is rated 80-85% (trial) | 57 | 11 | +6.5 | +5.8 / +7.5 | £13 | 47 | forward |
 | Thin both-teams-to-score: lay Yes two minutes before, £1-5k matched (forward replay) | 51 | 3 | +0.3 | -4.5 / +9.5 | £2 | 15 | forward |
 | Golf overnight leader: back the leader before rounds 3 and 4, hold (golf paper trial) **(too few to judge: under 30 orders)** | 3 | 2 | +149.6 | +245.0 / +101.9 | £90 | 198 | forward |
 | Over/under 2.5 at 90 min after the start, back what is rated 65-70% after a 7-20% drift (trial) **(too few to judge: under 30 orders)** | 18 | 8 | +35.4 | +45.6 / +31.5 | £28 | 126 | forward |
+| Line-up news: when either team's usual scorer is not starting, back under 3.5 goals when the line-up reaches us, hold (three doors, forward replay; unproven) **(too few to judge: under 30 orders)** | 27 | 1 | +1.4 | +1.4 / - | £15 | 11 | forward |
 
 - **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 12 scored days, after a LOW call goals came 6.9 points less often than normal (24,431 calls), after a HIGH +4.4 points (51,274), after a HIGH from minute 75 +11.3 points (7,473). A scorecard, not money: it earns only through the rules that read it.
 
@@ -30,7 +30,6 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 - 1920: pre-match backers of the popular side who do not re-price after a quiet first half.
 - SRT: late goal-chasers; the goal signal picks the minutes to get out.
 - SR4: nobody yet: 8 years of history price these exactly right; the recorded +1.1 is within luck.
-- D1A: pre-match over backers who do not re-price a missing scorer; weak: about what chance gives across ~90 combinations.
 - XX: Smarkets layers and backers whose offers are left behind when Betfair moves (median 2 s stale).
 - C: late goal-chasers backing overs; 8 years of history price these unders at 82% and they came in 85.6%.
 - FP: FP: thin correct-score backers and layers; audit 1 Dec: the profit is mostly a few long-priced winners (fair_price_goal.md).
@@ -40,6 +39,7 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 - BTTS1: accumulator backers of the popular Yes in thin markets that nobody corrects.
 - G2: outright layers who price the leader's 36- or 54-hole lead too short.
 - M5: late in-play over backers.
+- D1A: pre-match over backers who do not re-price a missing scorer; weak: about what chance gives across ~90 combinations.
 
 **Dropped today (negative on its record), and the next door (rule 745):**
 - Tennis TEN1: back the starting favourite who won set one, when the set end is known (forward from 30 Nov, nightly): 63 orders on 3 days, -2.1 per £100. Next door: TEN1 at set 2 and on Smarkets/Matchbook match winner.
