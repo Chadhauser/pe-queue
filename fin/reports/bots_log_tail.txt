@@ -1,9 +1,3 @@
-2026-12-02 09:35:06 POST /orders -> 403 {'buying_power': '172574.84', 'code': 40310000, 'cost_basis': '213221.32', 'message': 'insufficient buying power'}
-2026-12-02 09:35:06 ORB_SPY buy 289 SPY ~738.265 stop 737.92 target 741.72 -> 403
-2026-12-02 09:35:07 ORB_IWM sell 198 IWM ~275.27 stop 275.77 target 270.22 -> 200
-2026-12-02 09:35:31 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-02 09:35:31 ORB PROTECT fill 665.04 already beyond stop 665.5: closed
-2026-12-02 09:35:32 ORB_IWM PROTECT fill 275.089091 risk 1.35x planned, kept 146 of 198 shares, stop/target order -> 200
 2026-12-02 15:00:05 M7B no signal +0.46%
 2026-12-02 15:50:03 K4 exit SA
 2026-12-02 15:50:04 K4 exit DC
@@ -58,3 +52,9 @@
 2026-12-03 09:31:00 K2 entry started
 2026-12-03 09:31:08 K2 gap source: official open; 31 first-pass names, 10 qualify
 2026-12-03 09:31:11 K2 scanned 1627 legs [('BLBD', 'buy'), ('TMS', 'buy'), ('SILC', 'sell'), ('AOUT', 'sell'), ('CBIO', 'buy'), ('ABTC', 'buy'), ('WW', 'buy'), ('JCAP', 'buy'), ('AYA', 'sell'), ('FWDI', 'buy')]
+2026-12-03 09:35:05 ORB buy 51 QQQ ~665.39 stop 663.46 target 684.74 -> 200
+2026-12-03 09:35:06 ORB_SPY buy 136 SPY ~733.73 stop 733.00 target 741.03 -> 200
+2026-12-03 09:35:07 ORB_IWM sell 121 IWM ~274.395 stop 275.22 target 266.14 -> 200
+2026-12-03 09:35:43 ORB_SPY PROTECT fill 734.09875 risk 1.51x planned, kept 91 of 136 shares, stop/target order -> 200
+2026-12-03 09:36:02 ORB PROTECT fill 665.880979 risk 1.25x planned, kept 41 of 51 shares, stop/target order -> 200
+2026-12-03 09:36:03 ORB_IWM PROTECT fill 274.287439 risk 1.13x planned, kept 107 of 121 shares, stop/target order -> 200
