@@ -482,3 +482,6 @@
 2026-12-03T02:20 BREAK: racing silent 6 hours on stream_ticks; bot process not running;
 2026-12-03T03:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 73: Smarkets orders endpoint)
 2026-12-03T03:20 BREAK: bot process not running;
+2026-12-03T03:40 BREAK: memory: research loop over 3 GB on 2026-12-02: AI session: test_smk_goal.py 3.8 GB at 05:20Z (test_smk_goal.py) (order 741 nightly check)
+2026-12-03T04:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 73: Smarkets orders endpoint)
+2026-12-03T04:20 BREAK: bot process not running;
