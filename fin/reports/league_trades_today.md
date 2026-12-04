@@ -11,6 +11,7 @@
 | 2026-12-03 | QCOM | sell | 14 | 167.57 | 163.075 | time | 62.93 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-03 | GM | sell | 30 | 81.5 | 83.256667 | time | -52.7 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-03 | AMD | sell | 5 | 490.41 | 456.992 | time | 167.09 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-04 | VZ | buy | 51 | 48.325686 | 48.788235 | banked | 23.59 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-04 | MCD | buy | 8 | 284.7475 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-04 | SQQQ | buy | 58 | 43.198103 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-04 | JNJ | buy | 9 | 268.272222 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
@@ -23,8 +24,16 @@
 | 2026-12-04 | HD | buy | 6 | 359.438333 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-04 | KO | buy | 26 | 95.08 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-04 | LLY | buy | 1 | 1423.32 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-04 | VZ | buy | 51 | 48.325686 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-04 | WMT | buy | 19 | 127.48 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-04 | LOW | buy | 10 | 242.26 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-04 | F | buy | 215 | 11.61 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-04 | PG | buy | 14 | 177.397857 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-04 | MSTR | sell | 36 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-04 | RCL | sell | 7 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-04 | ARKK | sell | 34 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-04 | HOOD | sell | 35 | 71.29 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-04 | WYNN | sell | 30 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-04 | GS | sell | 3 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-04 | AXP | sell | 7 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-04 | AVGO | sell | 7 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-04 | AMD | sell | 5 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
