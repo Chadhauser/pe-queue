@@ -546,3 +546,6 @@
 2026-12-04T08:20 BREAK: tennis silent 6 hours on stream_ticks; tennis silent 6 hours on ip_tape; bot process not running;
 2026-12-04T09:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 74: Smarkets orders endpoint)
 2026-12-04T09:20 BREAK: bot process not running;
+2026-12-04T09:58 BREAK: placer (dry) stopped for the UK day 2026-12-04: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+2026-12-04T10:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 74: Smarkets orders endpoint)
+2026-12-04T10:20 BREAK: american_football silent 6 hours on ip_tape; bot process not running;
