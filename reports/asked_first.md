@@ -1,8 +1,8 @@
 ALL RECORDING, nothing needs you
-As of 04 Dec 01:45 UK. The asker checks 75 things every 5 min, plus 30 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 04 Dec 02:05 UK. The asker checks 75 things every 5 min, plus 30 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 12.7 GB at 00:02Z; biggest process 0.4 GB (sc_report.py) at 00:01Z; kills: 0 server-wide, 0 inside a capped box; swap 1.4 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 4 breakdowns (1 critical, 3 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 58, live events 95, ESPN facts 0. Slowest fix: public_fairgoal_forward 7 h 39 min. Missed target: public_fairgoal_forward (fixed after 459.9 min (target 60)).
-TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, tennisscore, v3_recorder.
+TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, v3_recorder.
 Daily (the last line of each day; today updates every pass):
 - Fri 04 Dec: 4 breakdowns (1 critical, 3 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 58, live events 95, ESPN facts 0. Slowest fix: public_fairgoal_forward 7 h 39 min. Missed target: public_fairgoal_forward (fixed after 459.9 min (target 60)).
 - Thu 03 Dec: 9 breakdowns (1 critical, 8 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 58, live events 95, ESPN facts 0. Slowest fix: public_fairgoal_forward 7 h 39 min. Missed target: tennisscore (fixed after 93.2 min (target 60)); tennisscore (noticed after 373.2 min (target 30); fixed after 405.0 min (target 60)); public_fairgoal_forward (fixed after 459.9 min (target 60)).
@@ -23,11 +23,11 @@ COULD NOT FIX
 - Paused on purpose and silent (not acted on): player
 
 NEXT 3 HOURS
-- football: 2 events start (first 03:00). Recorded now, of those inside each feed's window: fast stream 1/1; order book 2/2
+- football: 2 events start (first 03:00). Recorded now, of those inside each feed's window: fast stream 2/2; order book 2/2; extra market types 1/1
 - cricket: 3 events start (first 03:15). Recorded now, of those inside each feed's window: cricket prices 3/3
 - In play now (football match odds): fast stream 1/1; order book 1/1
 - For information (they do not list every match): Smarkets 0/2; Matchbook 1/2; live facts 1/1
-- Kick-offs in the last 3 h: 4 of 5 football matches had a stream price at the off (4 with a tick in the last 30 s). Not priced, e.g.: Tanzania (W) v Kenya Women
+- Kick-offs in the last 3 h: 3 of 4 football matches had a stream price at the off (3 with a tick in the last 30 s). Not priced, e.g.: Tanzania (W) v Kenya Women
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
