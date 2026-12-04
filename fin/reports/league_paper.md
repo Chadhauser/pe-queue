@@ -1,11 +1,11 @@
 # League rules on the practice account (paper only)
 
-updated 2026-12-04 15:00 New York
+updated 2026-12-04 15:30 New York
 
 | rule | in one sentence | settled trades | of 100 | profit $ | open now |
 |---|---|---|---|---|---|
 | L19bbef | At 10:00 New York time, sell short any of the 105 big shares and funds where against the market is "much weaker than the market"; hold overnight to the next open. | 12 | 12% | +114.39 | 1 |
-| Ldf1ad9 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far is "normal" and last 30 minutes is "rose"; hold overnight to the next open. | 22 | 22% | +340.69 | 0 |
+| Ldf1ad9 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far is "normal" and last 30 minutes is "rose"; hold overnight to the next open. | 22 | 22% | +340.69 | 4 |
 | Lfe5b4f | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is "flat" and overnight gap is "big gap up"; hold to the close, stop at a quarter of a normal day's range. | 28 | 28% | -223.25 | 3 |
 | L7c25a1 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "big gap up"; hold to the close, stop at a quarter and bank at half a normal day's range. | 24 | 24% | -143.56 | 0 |
 | La3080c | At 10:00 New York time, sell short any of the 105 big shares and funds where place in today's range is "near the low"; hold to the close. | 29 | 29% | +42.45 | 10 |
