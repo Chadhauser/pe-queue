@@ -559,3 +559,5 @@
 2026-12-04T14:20 BREAK: no bot bets in 6 hours while football is on (104 match-odds markets on the tape); bot process not running;
 2026-12-04T15:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 74: Smarkets orders endpoint)
 2026-12-04T15:20 BREAK: no bot bets in 6 hours while football is on (110 match-odds markets on the tape); bot process not running;
+2026-12-04T16:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 74: Smarkets orders endpoint)
+2026-12-04T16:20 BREAK: no bot bets in 6 hours while football is on (122 match-odds markets on the tape); ice_hockey silent 6 hours on ip_tape; bot process not running;
