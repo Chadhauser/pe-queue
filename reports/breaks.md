@@ -536,3 +536,5 @@
 2026-12-04T03:40 BREAK: memory: research loop over 3 GB on 2026-12-03: AI session: build_hist.py 3.2 GB at 05:27Z (build_hist.py) (order 741 nightly check)
 2026-12-04T04:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 74: Smarkets orders endpoint)
 2026-12-04T04:20 BREAK: bot process not running;
+2026-12-04T05:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 74: Smarkets orders endpoint)
+2026-12-04T05:20 BREAK: bot process not running;
