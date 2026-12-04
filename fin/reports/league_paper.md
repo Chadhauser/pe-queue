@@ -1,6 +1,6 @@
 # League rules on the practice account (paper only)
 
-updated 2026-12-04 10:25 New York
+updated 2026-12-04 10:30 New York
 
 | rule | in one sentence | settled trades | of 100 | profit $ | open now |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@ updated 2026-12-04 10:25 New York
 | L7c25a1 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "big gap up"; hold to the close, stop at a quarter and bank at half a normal day's range. | 20 | 20% | -133.40 | 4 |
 | La3080c | At 10:00 New York time, sell short any of the 105 big shares and funds where place in today's range is "near the low"; hold to the close. | 29 | 29% | +42.45 | 10 |
 | Ld71dd6 | At 09:45 New York time, sell short any of the 105 big shares and funds where place in today's range is "near the low" and against the market is "weaker"; hold to the close. | 39 | 39% | -346.52 | 9 |
-| L0a965d | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's range is "near the high" and volume so far is "quiet"; hold to the close, bank at half a normal day's range. | 18 | 18% | -82.79 | 0 |
+| L0a965d | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's range is "near the high" and volume so far is "quiet"; hold to the close, bank at half a normal day's range. | 18 | 18% | -82.79 | 4 |
 | L89e8e1 | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's range is "near the high" and volume so far is "quiet"; hold to the close. | 7 | 7% | -15.45 | 0 |
 | Lb48e43 | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is "big up day" and place in today's range is "near the low"; hold to the close, bank at half a normal day's range. | 9 | 9% | +61.56 | 0 |
 | L23a968 | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold to the close. | 15 | 15% | +114.20 | 0 |
