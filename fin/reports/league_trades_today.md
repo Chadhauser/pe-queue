@@ -58,7 +58,7 @@
 | 2026-12-04 | SHOP | buy | 17 | 141.468235 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-04 | JD | buy | 98 | 25.292347 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-04 | LLY | buy | 1 | 1421.53 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-04 | LUV | sell | 53 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-04 | VZ | sell | 51 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-04 | ABBV | sell | 8 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-04 | F | sell | 210 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-04 | LUV | sell | 53 | 47.001887 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-04 | VZ | sell | 51 | 48.61 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-04 | ABBV | sell | 8 | 289.22 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-04 | F | sell | 210 | 11.87 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
