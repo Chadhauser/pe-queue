@@ -1,10 +1,10 @@
-BROKEN NOW: desk (last output 20 h 20 min ago (limit 720 min while events are on))
-As of 04 Dec 16:05 UK. The asker checks 75 things every 5 min, plus 31 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+BROKEN NOW: desk (last output 20 h 40 min ago (limit 720 min while events are on))
+As of 04 Dec 16:25 UK. The asker checks 75 things every 5 min, plus 31 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 9.7 GB at 04:18Z; biggest process 2.6 GB (ignore) at 09:42Z; kills: 0 server-wide, 0 inside a capped box; swap 1.3 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 5 breakdowns (1 critical, 4 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 5, ESPN facts 0. Slowest fix: s755fbou 56 min. Missed target: desk (still broken, 525 min).
+LAST 24 H: 5 breakdowns (1 critical, 4 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 5, ESPN facts 0. Slowest fix: s755fbou 56 min. Missed target: desk (still broken, 545 min).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, v3_recorder.
 Daily (the last line of each day; today updates every pass):
-- Fri 04 Dec: 5 breakdowns (1 critical, 4 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 5, ESPN facts 0. Slowest fix: s755fbou 56 min. Missed target: desk (still broken, 525 min).
+- Fri 04 Dec: 5 breakdowns (1 critical, 4 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 5, ESPN facts 0. Slowest fix: s755fbou 56 min. Missed target: desk (still broken, 545 min).
 - Thu 03 Dec: 9 breakdowns (1 critical, 8 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 58, live events 95, ESPN facts 0. Slowest fix: public_fairgoal_forward 7 h 39 min. Missed target: tennisscore (fixed after 93.2 min (target 60)); tennisscore (noticed after 373.2 min (target 30); fixed after 405.0 min (target 60)); public_fairgoal_forward (fixed after 459.9 min (target 60)).
 - Wed 02 Dec: 6 breakdowns (0 critical, 6 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 1, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 92, live events 174, ESPN facts 0. Slowest fix: golflb 56 min. Missed target: racing_bsp_paper_py (still broken, 766 min).
 
@@ -18,16 +18,16 @@ FIXED WITHOUT YOU (last 24 h)
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 
 COULD NOT FIX
-- desk: last output 20 h 20 min ago (limit 720 min while events are on) (since 04 Dec 07:45). Tried: fix_tried: stopped its python process [3056237] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 20 min after: stopped its python process [3056237] so its own wr / session_started: minor repair session started (pid 36494, 60 min, brief /root/pe-asker/sessions/2 / session_ended: repair session ended and the output is still not fresh: last output 12 h 34 min . Needs: two attempts today failed: needs a person.
+- desk: last output 20 h 40 min ago (limit 720 min while events are on) (since 04 Dec 07:45). Tried: fix_tried: stopped its python process [3056237] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 20 min after: stopped its python process [3056237] so its own wr / session_started: minor repair session started (pid 36494, 60 min, brief /root/pe-asker/sessions/2 / session_ended: repair session ended and the output is still not fresh: last output 12 h 34 min . Needs: two attempts today failed: needs a person.
 - Paused on purpose and silent (not acted on): player
 
 NEXT 3 HOURS
-- football: 42 events start (first 16:35). Recorded now, of those inside each feed's window: fast stream 20/20; order book 21/21; extra market types 7/7
-- racing: 2 events start (first 16:15). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 1/1
-- tennis: 12 events start (first 16:08). Recorded now, of those inside each feed's window: tennis prices 12/12
-- In play now (football match odds): fast stream 21/21; order book 21/21
-- For information (they do not list every match): Smarkets 0/42; Matchbook 15/42; live facts 7/7
-- Kick-offs in the last 3 h: 36 of 36 football matches had a stream price at the off (33 with a tick in the last 30 s).
+- football: 43 events start (first 16:35). Recorded now, of those inside each feed's window: fast stream 20/20; order book 42/42; extra market types 7/7
+- racing: 2 events start (first 16:45). Recorded now, of those inside each feed's window: racing recorder 1/1
+- tennis: 14 events start (first 16:29). Recorded now, of those inside each feed's window: tennis prices 14/14
+- In play now (football match odds): fast stream 20/20; order book 20/20
+- For information (they do not list every match): Smarkets 0/43; Matchbook 16/43; live facts 14/14
+- Kick-offs in the last 3 h: 34 of 34 football matches had a stream price at the off (31 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
@@ -43,5 +43,5 @@ FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5
 - mbvol (minor): frozen 07:20:55, noticed +19.1 min, first fix +24.2 min, fixed +29.1 min: PASS
 - iptape (critical, re-test): frozen 07:51:03, noticed +3.0 min, first fix +4.1 min, fixed +6.0 min: PASS
 
-Checks: database 41/100 connections, up since 03 Dec 05:29; disk 714 GB free; memory 13.9 GB free; clock synced yes (+0.7 s v Betfair); Betfair login 13:25.
-Watchman/breaks lines read this pass: 8; checked; checked; ack; ack; checked; checked; ack; ack
+Checks: database 41/100 connections, up since 03 Dec 05:29; disk 714 GB free; memory 14.0 GB free; clock synced yes (+0.3 s v Betfair); Betfair login 16:25.
+Watchman/breaks lines read this pass: 9; checked; checked; ack; ack; checked; checked; ack; ack; ack
