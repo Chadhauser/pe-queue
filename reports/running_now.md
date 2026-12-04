@@ -19,3 +19,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 752 done 20:40 UTC 1 Dec: standing rule 752 in the brief: 1 | daily improver timer line: 1 (first run 05:10 UTC 2 Dec)
 755 started 19:12 UTC 03 Dec: new standing brief in BRIEF_league: 1 | sports table session then the full session
 756 done 19:18 UTC 03 Dec: order 756 in brief: 1 | tennis second in session brief: 1 | old session left: 0 | new session running: 1
+757 done 15:10 UTC 04 Dec: addition 757 in brief: 1
