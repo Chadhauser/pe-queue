@@ -1,14 +1,15 @@
-BROKEN NOW: afevents (last output 6 min ago (limit 3 min while events are on)); honest_check (last output 9834 days ago (limit 1560 min))
-As of 04 Dec 03:05 UK. The asker checks 75 things every 5 min, plus 30 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+BROKEN NOW: honest_check (last output 9834 days ago (limit 1560 min))
+As of 04 Dec 03:25 UK. The asker checks 75 things every 5 min, plus 31 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 12.7 GB at 00:02Z; biggest process 0.5 GB (ignore) at 02:37Z; kills: 0 server-wide, 0 inside a capped box; swap 1.4 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 5 breakdowns (2 critical, 3 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 58, live events 95, ESPN facts 0. Slowest fix: public_fairgoal_forward 7 h 39 min. Missed target: public_fairgoal_forward (fixed after 459.9 min (target 60)).
-TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, v3_recorder, xgstats.
+TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, v3_recorder.
 Daily (the last line of each day; today updates every pass):
 - Fri 04 Dec: 5 breakdowns (2 critical, 3 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 58, live events 95, ESPN facts 0. Slowest fix: public_fairgoal_forward 7 h 39 min. Missed target: public_fairgoal_forward (fixed after 459.9 min (target 60)).
 - Thu 03 Dec: 9 breakdowns (1 critical, 8 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 58, live events 95, ESPN facts 0. Slowest fix: public_fairgoal_forward 7 h 39 min. Missed target: tennisscore (fixed after 93.2 min (target 60)); tennisscore (noticed after 373.2 min (target 30); fixed after 405.0 min (target 60)); public_fairgoal_forward (fixed after 459.9 min (target 60)).
 - Wed 02 Dec: 6 breakdowns (0 critical, 6 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 1, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 92, live events 174, ESPN facts 0. Slowest fix: golflb 56 min. Missed target: racing_bsp_paper_py (still broken, 766 min).
 
 FIXED WITHOUT YOU (last 24 h)
+- API-Football live events [critical]: broke 03:02, noticed 03:03, first fix 03:04, fixed 03:06 by a restart. On target.
 - The mechanic [minor]: broke 15:55, noticed 16:15, first fix 16:25, fixed 16:50 by a repair session. On target.
 - Public fair-price forward record [minor]: broke 08:15, noticed 08:40, first fix -, fixed 15:54 by came back by itself. MISSED: fixed after 459.9 min (target 60).
 - v3 forward paper recorder [minor]: broke 09:40, noticed 09:41, first fix 09:50, fixed 10:00 by a restart. On target.
@@ -18,12 +19,12 @@ FIXED WITHOUT YOU (last 24 h)
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 
 COULD NOT FIX
-- afevents: last output 6 min ago (limit 3 min while events are on) (since 04 Dec 03:03). Tried: fix_tried: stopped its python process [3320814] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 4 min after: stopped its python process [3320814] so its own wra / fix_tried: try 2: stopped its python process [1986807] so its own wrapper starts it fresh ( / fix_failed: still not fresh 4 min after: stopped its python process [1986807] so its own wra / session_started: critical repair session started (pid 2001229, 60 min, brief /root/pe-asker/sessi / fix_tried: stopped its python process [1995358] so its own wrapper starts it fresh (new dat. Needs: restarted, checking it came back.
+- honest_check: last output 9834 days ago (limit 1560 min) (since 04 Dec 03:05). Tried: fix_tried: ran its restart command: cd /root/pe-sports/grid && nohup nice -n 10 python3 -W . Needs: restarted, checking it came back.
 - Paused on purpose and silent (not acted on): player
 
 NEXT 3 HOURS
 - football: 1 events start (first 04:00). Recorded now, of those inside each feed's window: fast stream 1/1; order book 1/1; extra market types 1/1
-- cricket: 6 events start (first 03:15). Recorded now, of those inside each feed's window: cricket prices 6/6
+- cricket: 4 events start (first 03:30). Recorded now, of those inside each feed's window: cricket prices 4/4
 - In play now (football match odds): fast stream 1/1; order book 1/1
 - For information (they do not list every match): Smarkets 0/1; Matchbook 0/1; live facts 1/1
 - Kick-offs in the last 3 h: 2 of 2 football matches had a stream price at the off (2 with a tick in the last 30 s).
