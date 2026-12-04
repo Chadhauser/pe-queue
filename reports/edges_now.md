@@ -1,4 +1,4 @@
-# What is still alive (03 Dec 2026 23:18 UTC)
+# What is still alive (04 Dec 2026 04:59 UTC)
 
 Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+ orders first, at the stake the market really offered (capped £50). "Forward" = days after the rule was frozen; "as measured" = no forward record yet. Days to go = days left to 300 orders on 10 days.
 
@@ -13,18 +13,18 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 | Fair price (frozen paper since 17 Nov): thin football markets priced from match odds and over/under 2.5, bet 2-5 min before on the real book, £2; per £100 at risk (a lay risks its liability) | 814 | 16 | +0.5 | +0.7 / +0.3 | £31 | 0 | forward |
 | Late under C: back the under, minutes 65-90, line two goals away, rated 80-97% (trial) | 1,359 | 10 | +0.4 | +2.7 / -1.7 | £25 | 0 | forward |
 | Quoting everywhere: offer to lay at fair price minus 10 ticks (under 5.0, £5) in every football, racing and tennis market, 10 to 1 min before the off (three doors, forward replay; lead) | 46 | 1 | +10.5 | +10.5 / - | £22 | 9 | forward |
-| Fair price, Peter's rule (no lay at 5.0 or longer): the same paper without its long-priced lays (436 of 1,000 outsider backs; at 34 a day the gate is about 20 Dec) | 532 | 16 | +31.3 | +52.8 / +14.3 | £21 | 0 | forward |
-| Over/under 2.5 at 80 min, back what is rated 80-85% (trial) | 60 | 11 | +4.5 | +5.8 / +2.8 | £10 | 44 | forward |
+| Fair price, Peter's rule (no lay at 5.0 or longer): the same paper without its long-priced lays (436 of 1,000 outsider backs; at 33 a day the gate is about 21 Dec) | 532 | 16 | +31.3 | +52.8 / +14.3 | £21 | 0 | forward |
+| Over/under 2.5 at 80 min, back what is rated 80-85% (trial) | 61 | 11 | +4.9 | +5.8 / +3.6 | £11 | 44 | forward |
 | Thin both-teams-to-score: lay Yes two minutes before, £1-5k matched (forward replay) | 51 | 3 | +0.3 | -4.5 / +9.5 | £2 | 15 | forward |
 | Golf overnight leader: back the leader before rounds 3 and 4, hold (golf paper trial) **(too few to judge: under 30 orders)** | 3 | 2 | +149.6 | +245.0 / +101.9 | £90 | 198 | forward |
 | Over/under 2.5 at 90 min after the start, back what is rated 65-70% after a 7-20% drift (trial) **(too few to judge: under 30 orders)** | 21 | 8 | +21.8 | +45.6 / +13.9 | £19 | 107 | forward |
 | Line-up news: when either team's usual scorer is not starting, back under 3.5 goals when the line-up reaches us, hold (three doors, forward replay; unproven) **(too few to judge: under 30 orders)** | 27 | 1 | +1.4 | +1.4 / - | £15 | 11 | forward |
 
-- **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 12 scored days, after a LOW call goals came 6.9 points less often than normal (24,431 calls), after a HIGH +4.4 points (51,274), after a HIGH from minute 75 +11.3 points (7,473). A scorecard, not money: it earns only through the rules that read it.
+- **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 13 scored days, after a LOW call goals came 7.1 points less often than normal (25,635 calls), after a HIGH +4.4 points (53,356), after a HIGH from minute 75 +11.2 points (7,780). A scorecard, not money: it earns only through the rules that read it.
 
-- **Improver, 3 Dec (day 2; rule 752). Getting better: no, flat on both.** Fair price, 2 Dec: log loss 0.3470 against the market's 0.3462 (slightly worse; 1 Dec was the same); its 2%+ gaps lost £99 on 273 bets (-17.3 per £100; 1 Dec -20.8). Whole record (17 Nov-2 Dec, 40,226 runners): still exactly as accurate as the market (0.37630 v 0.37625, range either way); gaps +£220 on 4,577 bets, +2.3 per £100 (day 1: +3.5). Goal signal v3, record 12 days: LOW 8.3 points below normal (7.4-9.1), HIGH +4.3 (3.3-5.4), late HIGH +9.2 (6.8-11.5); day 1 8.2 / 4.3 / 9.1. v3.1's first unseen day (2 Dec): log loss 0.51511 against v3's 0.51491, so not better yet. 8 more changes tried today (20 in total), none kept: line-up news, staleness of thin quotes, total-goals shape, and three goal-signal refits. A watch line was found after the fact and is not kept: the fair price's gaps in matches the 1-second stream does not carry made +63.1 per £100 on 561 bets, but both halves' ranges cross zero. It runs forward from 3 Dec as FP-OFF (improver.md).
-- **Goal signal v3.1 forward from 2 Dec (1 days, 8,477 calls; points against v3's fixed normal):** v3.1 LOW +12.3 (1,544), HIGH +8.4 (3,827), late HIGH +15.5 (460); v3 on the same calls LOW +12.3 (1,528), HIGH +8.4 (3,360), late HIGH +15.1 (418).
-- **Fair price, off-stream watch (FP-OFF, forward from 3 Dec; not a kept version, found after the fact):** 0 bets on 0 days, no settled day yet; measured 17 Nov-2 Dec +63.1 per £100 on 561 (range crosses zero; mostly backs at 10-100).
+- **Improver, 4 Dec (rule 755, day 2 of the new order). Getting better: tennis yes on one split, football fair price no.** Calibration re-run on every sport (calibration.md): goal signal v3 BEATS the one-second over/under price on 34 of 42 rows (3 Dec: 31), 814 matches, and passes every break test except a price read 60 s late; v3.1 BEATS on its first 2 unseen days (159 matches, -0.0100). Football fair price: level before the off (1,094 matches), now slightly worse in play (+0.0012). Tennis (the first sport with no beating fair price): 5 changes tried, 1 kept: set betting v2 (60/40 with the market, weight fitted on older days) beats v1 on unseen days (-0.015, range -0.034 to -0.003) and moves set betting from WORSE to LEVEL; total games now priced (27 matches, too few). Forward paper GV3-OU25-BACK, first day 3 Dec: taken +£3.99 on 50, offered -£35.60 on 10.
+- **Goal signal v3.1 forward from 2 Dec (2 days, 14,858 calls; points against v3's fixed normal):** v3.1 LOW +14.7 (2,901), HIGH +8.9 (6,227), late HIGH +14.3 (781); v3 on the same calls LOW +15.1 (2,856), HIGH +8.8 (5,446), late HIGH +12.2 (725).
+- **Fair price, off-stream watch (FP-OFF; STOPPED by rule 755 on 3 Dec 19:47, no BEATS split, takes no new paper orders; record kept):** 0 bets on 0 days, no settled day yet; measured 17 Nov-2 Dec +63.1 per £100 on 561 (range crosses zero; mostly backs at 10-100).
 
 **Who is on the other side:**
 - SRM: backers of the usual scorelines who leave the less obvious score in that match shape too long; mostly long-ish prices, so luck-heavy.
@@ -49,11 +49,11 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 - Correct score: offer both sides when the gap is up to 10 ticks, 10 min before (forward replay): 580 orders on 3 days, -1.0 per £100. Next door: the same offers 30 min before.
 - Correct score: offer both sides when the gap is up to 3 ticks, 10 min before (forward replay): 452 orders on 3 days, -0.3 per £100. Next door: the same offers 30 min before.
 - Lay the team that has just scored, 60 s after the first goal, under 5.0, £10 risk (lead, forward replay): 73 orders on 3 days, -3.0 per £100. Next door: the scorer lay at 120 s and on over/under after the goal.
-- Over/under 2.5: follow a £2,000+ back trade, out 2 min later (trial): 68 orders on 4 days, -6.3 per £100. Next door: OU1 on match odds.
+- Over/under 2.5: follow a £2,000+ back trade, out 2 min later (trial): 70 orders on 4 days, -6.0 per £100. Next door: OU1 on match odds.
 - Match odds: lay when the money waiting to lay is 3x, 2 min before, out 10 min later (forward replay): 181 orders on 3 days, -1.5 per £100. Next door: the same signal 10 min before (11416).
 - Racing: follow a £500+ back trade, out 30 s later, at 200 ms (forward replay; the 0 ms figure is not takeable): 281 orders on 3 days, -12.8 per £100. Next door: the same trigger out at 60 s, and a £1,000+ trade.
 - Fair price widened: the three cells that passed all three thirds of 20 Nov-1 Dec (back 3-0, back under 3.5, back home win and not both to score), forward from 2 Dec: 52 orders on 1 days, -70.9 per £100. Next door: to be named.
-- FILTER ON C, NOT EXTRA MONEY: C's own orders kept only when goal signal v3.1 has a call for the match and it is not HIGH (forward from 2 Dec): 47 orders on 1 days, -5.7 per £100. Next door: C kept only on v3.1 LOW (+10.8 per £100 on 82 orders, 24 Nov-1 Dec).
+- FILTER ON C, NOT EXTRA MONEY: C's own orders kept only when goal signal v3.1 has a call for the match and it is not HIGH (forward from 2 Dec): 83 orders on 2 days, -2.9 per £100. Next door: C kept only on v3.1 LOW (+10.8 per £100 on 82 orders, 24 Nov-1 Dec).
 - Correct score: SR4 only in 10 leagues chosen on 2019-22 history (English League 1 and 2, Greek, Italian A and B, Portuguese, Scottish Premiership, Spanish 1 and 2, Turkish) (forward replay): 140 orders on 10 days, -12.8 per £100. Next door: the same leagues with 3 scores.
 
 **What changed today (1 Dec):**

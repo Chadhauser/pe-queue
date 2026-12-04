@@ -1,5 +1,46 @@
 # Daily improver: fair price and goal signal (newest first, 14 days kept)
 
+## 4 Dec 2026 - day 3 (first day under rule 755's order)
+**Money: real £0. Paper £-31.61 forward (GV3-OU25-BACK, 3 Dec: taken +£3.99 on 50 orders, offered -£35.60 on 10; trades_755.md).** Tier one; paper only; no order call.
+
+**Recording gaps: none in the seven sports.** At 04:10 UTC: s755 stream 53 markets (38 greyhound, 9 cricket, basketball, ice hockey), over/under stream live, results reader 249 asked/5 min; football, racing, tennis, cricket, golf books all under a minute old; results fresh for every sport (tennis 00:52, golf 03:28, s755 04:09; cricket 3 Dec 18:58, matches still in play). Still not added (from 3 Dec): greyhounds and small sports on Smarkets/Matchbook; a basketball score feed.
+
+**Calibration, every sport re-run on all days (BEATS / LEVEL / WORSE; 3 Dec = rule 755 day 1):**
+| sport | 4 Dec | 3 Dec | change |
+|---|---|---|---|
+| football fair price | 0 / 49 / 10 | 0 / 51 / 7 | in play now slightly worse (+0.0012, 1,275 matches) |
+| football goal signal | 34 / 8 / 0 | 31 / 11 / 0 | better; v3.1 BEATS on its 2 unseen days |
+| tennis | 1 / 51 / 6 | 0 / 51 / 6 | set betting v2 added (level); 1 lone BEATS = chance |
+| horse racing | 2 / 66 / 34 | 1 / 66 / 33 | in-play place BEATS repeated (39 and 84 races) |
+| cricket | 0 / 3 / 19 | 0 / 3 / 19 | unchanged: form rebuild was broken, see below |
+| golf | 0 / 4 / 12 | 0 / 4 / 12 | unchanged; 10 new groups only |
+| greyhounds | 2 / 36 / 31 | 2 / 35 / 32 | no new Romford races |
+| basketball | 0 / 31 / 2 | 0 / 29 / 2 | flat |
+
+**Tried today: tennis, the first sport in order with no beating fair price (6 tries; 26 in total since 2 Dec). Fitted on days before 1 Dec, judged on 1-3 Dec only:**
+1. Set momentum (last set's winner serves better next set): best fit on older days was none (0). Not kept.
+2. Rating shrinkage 100 games instead of 30 (picked on 29-30 Nov): match odds -0.012 better, range -0.026 to +0.002, crosses zero. Not kept; closest miss.
+3. **Set betting blended 60/40 with the market (weight fitted on older days): KEPT.** Beats v1 by -0.015 (range -0.034 to -0.003); set betting moves from WORSE (+0.027) to LEVEL (+0.012) against the market. New row; v1 kept beside it.
+4. Total games blend: older days chose 0% ours, so nothing to add. Not kept.
+5. Base serve level per competition (ITF, Challenger, WTA): no change (+0.0001). Not kept.
+6. Wider cover: total games and game handicap priced for the first time: 27 and 4 matches settled, TOO FEW (+0.03, worse so far).
+Break check on the keep: one pass in 6 tries happens by luck about 1 time in 7, so it is re-judged daily.
+
+**Signals (one-second prices):** v3 still BEATS on 814 matches (-0.0073). Break tests all hold (shuffled outcomes WORSE as they should; each week, best five removed, other half, live calls only, price 30 s late or early all BEATS) except price read 60 s late: LEVEL. So the edge lasts 30-60 s. v3.1, first 2 unseen days: -0.0100 (range -0.0143 to -0.0054), BEATS for LOW, NORMAL and HIGH. Tennis break point: LEVEL.
+
+**Trades (step 5):** GV3-OU25-BACK forward day 1 above. Racing in-play place re-run 30 Nov-3 Dec: offered -£297 on 111 (both halves down), taken +£1 on 12. Tennis set 2 winner 2-3: 1 order at the 3% margin (+£17.84); offers cannot be tested (no trade record for set markets). No lay at 5.0+.
+
+**Rules:** none stopped, none restarted. GV3-OU25-BACK's split is still BEATS, so it runs. Racing in play BEATS but loses at real fills: no rule.
+
+**Fixed/found:** cricket's form rebuild had crashed every day since 28 Nov (blank competition); fixed 3 Dec 20:55, rebuilds 06:30 UTC today. Yesterday's next three: FP-OFF and C's exit dropped (both stopped under rule 755); line-up timing moved behind tennis per order 756.
+
+**Next three, 5 Dec:**
+1. Tennis in play: serve strength updated from the points seen, aimed at the in-play 2-3 price band (WORSE).
+2. Add horse racing in-play place markets to the 1-second recorder, so the repeated BEATS split can be filled at 1 s, not 75 s.
+3. Goal v3 on the over/under line just above the score (1-second record from 3 Dec 20:18; first full day 4 Dec).
+
+**Running now:** cricket re-judge waits for the 06:30 UTC form rebuild, then reruns cal_cricket.py and pushes calibration.md (log improver/cricket_rejudge_d4.log). GV3-OU25-BACK replays each new day after 07:00 UTC (brief755/logs/fwd755.log).
+
 ## 3 Dec 2026 - day 2
 Tier one. £0 real; paper and scorecard only; no order call made. Data health: fair-price set built to 2 Dec (2,490 settled thin runners, 63 matches; 7 known-answer checks pass); goal scorecard to 2 Dec (1,630 matches, 146,445 calls); improver loop alive (last run 04:23 UTC, exit 0).
 

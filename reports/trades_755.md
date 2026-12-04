@@ -1,13 +1,25 @@
-# Trades on the BEATS splits (rule 755, deliverable 3), 03 Dec 2026 20:34 UTC
+# Trades on the BEATS splits (rule 755, deliverable 3), 04 Dec 2026 04:59 UTC
 
 Paper only, historical replay on recorded prices, no order call. Decisions use only the 1-second book at the moment. Results are Betfair's own. 2% commission on winnings. Stake £10 back, or £10 liability on a lay; no lay at 5.0 or longer. TAKEN = the best price on offer, only if the money shown covers the stake. OFFERED = rest our price just inside fair value for 120 s. It fills only if a later recorded trade goes THROUGH our price and the traded money since posting covers the queue ahead plus our stake (bin/fill755.py, 7 hand-worked checks pass). Declared margin M = 0.03 (fair x price at least 1+M to back, at most 1-M to lay). 0.02 and 0.05 are shown beside it, not chosen after the fact.
 
 ## Summary
 
-Halves split at V1 (flawed: raw market view): 2026-11-27; goal signal v3, over/under 2.5, offers rest 120 s: 2026-11-27; grey_romford: 2026-11-30; racing_ip2: 2026-12-02.
+Halves split at ALT: goal signal v3, offers rest 30 s: 2026-11-27; V1 (flawed: raw market view): 2026-11-27; goal signal v3, over/under 2.5, offers rest 120 s: 2026-11-27; grey_romford: 2026-11-30; racing_ip2: 2026-12-02.
 
 | sport | split | margin | taken or offered | back or lay | orders | profit £ | per £100 | first half £ | second half £ | both halves up? |
 |---|---|---|---|---|---|---|---|---|---|---|
+| football | ALT: goal signal v3, offers rest 30 s | 0.02 | offered | back | 414 | +269.92 | +6.5 | -191.32 | +461.24 | no |
+| football | ALT: goal signal v3, offers rest 30 s | 0.02 | offered | lay | 336 | -434.19 | -12.9 | -185.51 | -248.68 | no |
+| football | ALT: goal signal v3, offers rest 30 s | 0.02 | taken | back | 2,046 | -152.90 | -0.7 | -1,150.92 | +998.02 | no |
+| football | ALT: goal signal v3, offers rest 30 s | 0.02 | taken | lay | 2,525 | -1,991.45 | -7.9 | -1,174.04 | -817.41 | no |
+| football | ALT: goal signal v3, offers rest 30 s | 0.03 | offered | back | 300 | +284.28 | +9.5 | -169.95 | +454.23 | no |
+| football | ALT: goal signal v3, offers rest 30 s | 0.03 | offered | lay | 271 | -238.08 | -8.8 | -96.56 | -141.52 | no |
+| football | ALT: goal signal v3, offers rest 30 s | 0.03 | taken | back | 1,549 | +401.81 | +2.6 | -824.84 | +1,226.65 | no |
+| football | ALT: goal signal v3, offers rest 30 s | 0.03 | taken | lay | 2,068 | -1,011.06 | -4.9 | -641.68 | -369.38 | no |
+| football | ALT: goal signal v3, offers rest 30 s | 0.05 | offered | back | 190 | +343.79 | +18.1 | -86.44 | +430.23 | no |
+| football | ALT: goal signal v3, offers rest 30 s | 0.05 | offered | lay | 178 | -47.77 | -2.7 | +3.20 | -50.97 | no |
+| football | ALT: goal signal v3, offers rest 30 s | 0.05 | taken | back | 941 | -534.08 | -5.7 | -693.60 | +159.52 | no |
+| football | ALT: goal signal v3, offers rest 30 s | 0.05 | taken | lay | 1,433 | -703.40 | -4.9 | -578.61 | -124.79 | no |
 | football | V1 (flawed: raw market view) | 0.02 | offered | back | 811 | -67.89 | -0.8 | -861.58 | +793.69 | no |
 | football | V1 (flawed: raw market view) | 0.02 | offered | lay | 964 | -1,426.91 | -14.8 | -643.78 | -783.13 | no |
 | football | V1 (flawed: raw market view) | 0.02 | taken | back | 507 | -1,014.44 | -20.0 | -922.19 | -92.25 | no |
@@ -44,16 +56,16 @@ Halves split at V1 (flawed: raw market view): 2026-11-27; goal signal v3, over/u
 | greyhounds | grey_romford | 0.05 | offered | lay | 93 | +110.44 | +11.9 | -1.71 | +112.15 | no |
 | greyhounds | grey_romford | 0.05 | taken | back | 64 | +114.50 | +17.9 | +12.60 | +101.90 | yes |
 | greyhounds | grey_romford | 0.05 | taken | lay | 78 | +143.06 | +18.3 | +24.88 | +118.18 | yes |
-| horse racing | racing_ip2 | 0.02 | offered | back | 34 | -151.99 | -44.7 | -67.36 | -84.63 | no |
-| horse racing | racing_ip2 | 0.02 | offered | lay | 75 | -130.11 | -17.3 | -33.94 | -96.17 | no |
+| horse racing | racing_ip2 | 0.02 | offered | back | 36 | -151.60 | -42.1 | -67.36 | -84.24 | no |
+| horse racing | racing_ip2 | 0.02 | offered | lay | 76 | -140.11 | -18.4 | -33.94 | -106.17 | no |
 | horse racing | racing_ip2 | 0.02 | taken | back | 6 | -6.67 | -11.1 | +0.00 | -6.67 | no |
 | horse racing | racing_ip2 | 0.02 | taken | lay | 10 | +7.02 | +7.0 | +9.73 | -2.71 | no |
-| horse racing | racing_ip2 | 0.03 | offered | back | 34 | -147.38 | -43.3 | -64.12 | -83.26 | no |
-| horse racing | racing_ip2 | 0.03 | offered | lay | 74 | -140.31 | -19.0 | -34.93 | -105.38 | no |
+| horse racing | racing_ip2 | 0.03 | offered | back | 36 | -146.80 | -40.8 | -64.12 | -82.68 | no |
+| horse racing | racing_ip2 | 0.03 | offered | lay | 75 | -150.31 | -20.0 | -34.93 | -115.38 | no |
 | horse racing | racing_ip2 | 0.03 | taken | back | 3 | -2.36 | -7.9 | +0.00 | -2.36 | no |
 | horse racing | racing_ip2 | 0.03 | taken | lay | 9 | +3.52 | +3.9 | +6.23 | -2.71 | no |
-| horse racing | racing_ip2 | 0.05 | offered | back | 30 | -115.42 | -38.5 | -54.91 | -60.51 | no |
-| horse racing | racing_ip2 | 0.05 | offered | lay | 71 | -99.58 | -14.0 | -46.78 | -52.80 | no |
+| horse racing | racing_ip2 | 0.05 | offered | back | 32 | -114.44 | -35.8 | -54.91 | -59.53 | no |
+| horse racing | racing_ip2 | 0.05 | offered | lay | 72 | -109.58 | -15.2 | -46.78 | -62.80 | no |
 | horse racing | racing_ip2 | 0.05 | taken | back | 1 | +6.86 | +68.6 | +0.00 | +6.86 | no |
 | horse racing | racing_ip2 | 0.05 | taken | lay | 5 | +24.10 | +48.2 | +6.81 | +17.29 | yes |
 
@@ -157,8 +169,8 @@ Halves split at V1 (flawed: raw market view): 2026-11-27; goal signal v3, over/u
 | horse racing | 2026-12-03 | Market Rasen 2026-12-03 15:16 | Lalpagueur | lay | offered | 1.83 | 12.05 | WON | +11.81 |
 | horse racing | 2026-12-03 | Southwell 2026-12-03 19:30 | Noozhaa | lay | offered | 1.05 | 200.00 | LOST | -10.00 |
 | horse racing | 2026-12-03 | Southwell 2026-12-03 19:30 | El Presidente | lay | offered | 1.15 | 66.67 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Thurles 2026-12-03 12:40 | Green Heritage | lay | offered | 2.42 | 7.04 | WON | +6.90 |
 | horse racing | 2026-12-03 | Thurles 2026-12-03 12:40 | Quatre Saison | lay | offered | 2.12 | 8.93 | LOST | -10.00 |
+| horse racing | 2026-12-03 | Thurles 2026-12-03 12:40 | Green Heritage | lay | offered | 2.42 | 7.04 | WON | +6.90 |
 | horse racing | 2026-12-03 | Thurles 2026-12-03 12:40 | Lakeshore | back | offered | 1.51 | 10.00 | WON | +5.00 |
 | horse racing | 2026-12-03 | Wincanton 2026-12-03 12:32 | Roxy Russet | lay | taken | 2.40 | 7.14 | LOST | -10.00 |
 | horse racing | 2026-12-03 | Wincanton 2026-12-03 12:32 | Another Classic | lay | offered | 1.32 | 31.25 | LOST | -10.00 |
@@ -186,4 +198,7 @@ Halves split at V1 (flawed: raw market view): 2026-11-27; goal signal v3, over/u
 
 GV3-OU25-BACK: football in play, 0-2 goals in, back Over 2.5 at the best price on offer when goal signal v3 makes it 3% better than fair (£10, money shown at least £10). Frozen 3 Dec 21:00 UTC (bin/fwd_goal755.py); nothing is fitted on these days. The offered twin (30 s, fill755 rule) is shown beside it. Gate: 100 settled orders, profit overall and in each half, then Peter.
 
-No forward day finished yet: 3 Dec is replayed after its results are in (from 07:00 UTC on 4 Dec), then every day.
+| method | days | settled orders (of 100) | profit £ | per £100 | first half £ | second half £ |
+|---|---|---|---|---|---|---|
+| offered | 1 | 10 | -35.60 | -35.6 | +0.00 | -35.60 |
+| taken | 1 | 50 | +3.99 | +0.8 | +0.00 | +3.99 |
