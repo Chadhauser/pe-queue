@@ -23,9 +23,9 @@
 | 2026-12-04 | LOW | buy | 10 | 242.26 | 240.1 | stop | -21.6 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-04 | WMT | buy | 19 | 127.48 | 126.77 | stop | -13.49 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-04 | JNJ | buy | 9 | 268.272222 | 266.81 | stop | -13.16 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-04 | COST | buy | 2 | 1108.54 | open | stop |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-04 | MCD | buy | 8 | 284.7475 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-04 | SQQQ | buy | 58 | 43.198103 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-04 | COST | buy | 2 | 1108.54 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-04 | TLT | buy | 31 | 80.31 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-04 | HD | buy | 6 | 359.438333 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-04 | MSTR | sell | 36 | 68.113333 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
