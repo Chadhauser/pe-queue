@@ -1,9 +1,9 @@
-# Goal signal against real games (2026-12-02) - tier one, money £0 (scorecard only, no bets, no paper)
+# Goal signal against real games (2026-12-03) - tier one, money £0 (scorecard only, no bets, no paper)
 
-**On 1501 matches over 12 days, when the signal said HIGH a goal followed within 10 minutes 24% of the time, against 22% normally for those same minutes and scores; when it said LOW, 15% (normally 19%).**
+**On 1572 matches over 13 days, when the signal said HIGH a goal followed within 10 minutes 24% of the time, against 22% normally for those same minutes and scores; when it said LOW, 14% (normally 19%).**
 Is that enough to trust? Not yet. Resampling whole matches, HIGH could plausibly be anywhere from 23% to 25% and LOW from 14% to 15%. HIGH beats normal even at the bottom of its range. LOW is below normal even at the top of its range. Each extra day narrows it; a week of nights (the table below fills itself) should roughly halve the range.
 
-_Data: 143 matches kicked off and finished on the stream; 94 had a score feed; 89 could be scored (89 live by v2, 0 replayed on the recorded ticks; the scorecard uses the in-play minutes of these). v2 has run live since 21 Nov 17:18 UTC: every match that kicked off before then is replayed, every later one is its live record (list: goaltrade/cache/sc_match_*.parquet, column live); replay and live agree to a median 0.3 points where both exist. Goals in those matches: 254 on the score feeds; 232 (91%) matched to a Betfair suspension, the feeds a median 1.1 min behind it; 22 did not match (timed from the feed less 1.5 min). The other way round, 125 suspensions with a 10% price move had no goal on any feed: penalties awarded, red cards, VAR, goals ruled out, or a price measured on a thin outsider - so they are counted, not used._
+_Data: 112 matches kicked off and finished on the stream; 66 had a score feed; 65 could be scored (65 live by v2, 0 replayed on the recorded ticks; the scorecard uses the in-play minutes of these). v2 has run live since 21 Nov 17:18 UTC: every match that kicked off before then is replayed, every later one is its live record (list: goaltrade/cache/sc_match_*.parquet, column live); replay and live agree to a median 0.3 points where both exist. Goals in those matches: 175 on the score feeds; 166 (95%) matched to a Betfair suspension, the feeds a median 1.2 min behind it; 9 did not match (timed from the feed less 1.5 min). The other way round, 128 suspensions with a 10% price move had no goal on any feed: penalties awarded, red cards, VAR, goals ruled out, or a price measured on a thin outsider - so they are counted, not used._
 
 ## Scorecard: every call
 
@@ -11,30 +11,30 @@ Each call is one minute of one match. "Normal" = the average for the same minute
 
 | signal says | calls | matches | goal within 10 min | normal | share of playing time |
 |---|---|---|---|---|---|
-| v2 HIGH | 2,493 | 88 | **25%** (21%-30%) | 22% | 28% |
-| v2 NORMAL | 4,170 | 89 | **24%** (21%-27%) | 23% | 47% |
-| v2 LOW | 2,131 | 89 | **14%** (11%-18%) | 20% | 24% |
-| old HIGH | 20 | 9 | **30%** (14%-50%) | 25% | 0% |
-| old NORMAL | 6,437 | 81 | **25%** (22%-28%) | 23% | 100% |
+| v2 HIGH | 1,683 | 59 | **21%** (16%-26%) | 21% | 28% |
+| v2 NORMAL | 2,848 | 65 | **27%** (23%-32%) | 23% | 47% |
+| v2 LOW | 1,574 | 63 | **11%** (7%-14%) | 18% | 26% |
+| old HIGH | 0 | 0 | - | - | - |
+| old NORMAL | 3,403 | 45 | **26%** (21%-31%) | 24% | 100% |
 | old LOW | 0 | 0 | - | - | - |
 
-v2's actual alerts (chance 29% or more, nothing gated, one per match per 10 min): 137 on 54 matches, a goal followed within 10 min 26% against 23% normally.
-The old signal gave a number on 81 of 89 matches; it said exactly 38% (its fixed default) on 81% of those minutes. Its only alerts were 9 half-time bets on the final total (e.g. "back Under 3.5"), not goal-timing calls; 9 could be linked to a scored match and 5 of them (56%) were right.
+v2's actual alerts (chance 29% or more, nothing gated, one per match per 10 min): 89 on 37 matches, a goal followed within 10 min 27% against 19% normally.
+The old signal gave a number on 45 of 65 matches; it said exactly 38% (its fixed default) on 93% of those minutes. Its only alerts were 5 half-time bets on the final total (e.g. "back Under 3.5"), not goal-timing calls; 2 could be linked to a scored match and 2 of them (100%) were right.
 
-- **Goals and what v2 was saying just before:** of 236 goals it was watching, 69 (29%) came while it said HIGH, 121 (51%) NORMAL, 46 (19%) LOW; it spent 28% / 47% / 24% of playing time in each. (30 more goals came with no v2 call in the 3 min before: no feed, half time or gated.)
-- **Warning:** 128 goals had a HIGH in the 10 minutes before; the HIGH had been on for 11.5 min on average (median 5.9).
-- **HIGH with no goal:** 326 of 470 HIGH spells (69%) passed with no goal in the 10 minutes after.
+- **Goals and what v2 was saying just before:** of 163 goals it was watching, 47 (29%) came while it said HIGH, 89 (55%) NORMAL, 27 (17%) LOW; it spent 28% / 47% / 26% of playing time in each. (13 more goals came with no v2 call in the 3 min before: no feed, half time or gated.)
+- **Warning:** 89 goals had a HIGH in the 10 minutes before; the HIGH had been on for 7.2 min on average (median 5.1).
+- **HIGH with no goal:** 242 of 348 HIGH spells (70%) passed with no goal in the 10 minutes after.
 
 **By half, score and late on (v2): goal within 10 min when it said HIGH / NORMAL / LOW, with the plain average for those minutes)**
 
 | | HIGH | NORMAL | LOW |
 |---|---|---|---|
-| first half | 21% of 1,374 (avg 21%) | 22% of 2,167 (avg 21%) | 18% of 434 (avg 20%) |
-| second half | 30% of 1,119 (avg 23%) | 26% of 2,003 (avg 25%) | 13% of 1,697 (avg 20%) |
-| level | 22% of 1,553 (avg 21%) | 22% of 2,053 (avg 22%) | 15% of 594 (avg 19%) |
-| one-goal game | 35% of 485 (avg 26%) | 26% of 1,700 (avg 25%) | 14% of 638 (avg 23%) |
-| two or more apart | 25% of 455 (avg 22%) | 26% of 417 (avg 20%) | 14% of 899 (avg 18%) |
-| last 15 min (75+) | 37% of 301 (avg 21%) | 22% of 544 (avg 17%) | 11% of 1,188 (avg 17%) |
+| first half | 22% of 975 (avg 20%) | 27% of 1,413 (avg 27%) | 22% of 316 (avg 27%) |
+| second half | 20% of 708 (avg 22%) | 27% of 1,435 (avg 20%) | 8% of 1,258 (avg 15%) |
+| level | 19% of 1,076 (avg 19%) | 21% of 1,367 (avg 19%) | 7% of 438 (avg 13%) |
+| one-goal game | 25% of 249 (avg 29%) | 35% of 1,027 (avg 31%) | 19% of 350 (avg 27%) |
+| two or more apart | 23% of 358 (avg 21%) | 29% of 454 (avg 19%) | 9% of 786 (avg 16%) |
+| last 15 min (75+) | 20% of 172 (avg 21%) | 30% of 416 (avg 13%) | 5% of 853 (avg 14%) |
 
 ## What would make it sharper (from 21-22 Nov; written once by session 22, not rewritten nightly)
 
@@ -46,7 +46,7 @@ Looked at the 661 goals v2 called NORMAL or LOW just before, and the 5,882 HIGH 
 
 ## Day by day (rewritten 23:30 UK each night)
 
-**SECOND VERSION BEATS THE CURRENT ONE over 12 days on late HIGH (within chance). LOW (points below normal): current +2.5 (31,102 calls), second +2.2 (31,288), difference -0.3 (range -0.6 to -0.1); late HIGH (points above normal): current +12.0 (4,219 calls), second +12.2 (4,233), difference +0.2 (range -0.5 to +0.9).**
+**SECOND VERSION BEATS THE CURRENT ONE over 13 days on late HIGH (within chance). LOW (points below normal): current +2.7 (32,509 calls), second +2.3 (32,682), difference -0.3 (range -0.6 to -0.1); late HIGH (points above normal): current +11.5 (4,407 calls), second +11.7 (4,421), difference +0.2 (range -0.5 to +0.9).**
 
 Second version = fitted on days before 21 Nov; no HIGH before the second half (so its HIGH is second half only); the over price not drifting measured over 5, 10 and 15 minutes, weighted more late on. Scored from the recorded ticks on the same calls; late HIGH = HIGH from minute 75, goal within 10 (calls).
 
@@ -63,32 +63,34 @@ Second version = fitted on days before 21 Nov; no HIGH before the second half (s
 | 2026-11-29 | 203 | 19,514 | 25% (4,554) | 25% | 13% (5,149) | 28% (583) | 29% (2,245) | 24% | 17% (4,270) | 28% (589) | 22% |
 | 2026-11-30 | 61 | 5,992 | 25% (1,232) | 23% | 19% (1,715) | 23% (201) | 24% (622) | 23% | 23% (1,451) | 26% (193) | 22% |
 | 2026-12-01 | 113 | 10,821 | 25% (2,733) | 25% | 13% (2,693) | 36% (282) | 30% (1,249) | 24% | 18% (2,176) | 37% (301) | 22% |
-| 2026-12-02 | 89 | 8,794 | 25% (2,493) | 24% | 14% (2,131) | 37% (301) | 29% (1,103) | 23% | 19% (1,734) | 37% (302) | 22% |
+| 2026-12-02 | 95 | 9,386 | 26% (2,644) | 24% | 15% (2,285) | 36% (317) | 30% (1,181) | 24% | 19% (1,863) | 37% (317) | 22% |
+| 2026-12-03 | 65 | 6,105 | 21% (1,683) | 27% | 11% (1,574) | 20% (172) | 20% (706) | 26% | 13% (1,265) | 20% (173) | 21% |
 
 
 **Every version beside the others, on the same calls** (points, calls in brackets: LOW = how far BELOW normal the goals were, HIGH and late HIGH (from minute 75) = how far ABOVE; bigger is better; normal = same minutes and scores; version 3 is always scored by a model fitted before that day)
 
 | date | calls | old: LOW / HIGH / late HIGH | 2: LOW / HIGH / late HIGH | 2b: LOW / HIGH / late HIGH | 3: LOW / HIGH / late HIGH | best LOW | best late HIGH |
 |---|---|---|---|---|---|---|---|
-| 2026-11-21 | 22,091 | - / +5.1 (90) / -2.0 (8) | +3.4 (5,046) / +1.4 (5,517) / +15.3 (696) | +3.4 (5,076) / +3.3 (2,551) / +14.5 (703) | +7.0 (4,508) / +2.7 (7,468) / +10.8 (1,173) | 3 | 2 |
-| 2026-11-22 | 15,579 | - / -5.4 (27) / +1.1 (5) | +2.7 (3,664) / +2.8 (3,763) / +14.1 (479) | +2.1 (3,677) / +5.7 (1,826) / +14.8 (465) | +5.6 (3,077) / +3.2 (5,741) / +13.7 (866) | 3 | 2b |
-| 2026-11-23 | 5,674 | - / -24.3 (4) / - | +6.8 (1,132) / -6.7 (1,547) / +2.6 (214) | +6.6 (1,148) / -5.4 (776) / +2.5 (209) | +8.7 (1,242) / -0.4 (1,952) / +9.2 (354) | 3 | 3 |
-| 2026-11-24 | 10,203 | - / +2.4 (7) / -26.3 (1) | +0.8 (2,189) / +1.8 (2,817) / +1.1 (355) | +1.1 (2,207) / +2.4 (1,380) / -0.7 (327) | +7.9 (1,771) / +5.5 (4,795) / +9.1 (666) | 3 | 3 |
-| 2026-11-25 | 7,260 | - / -6.0 (11) / -13.6 (1) | +1.5 (1,486) / +0.5 (1,835) / +8.0 (255) | +1.1 (1,507) / +4.8 (904) / +9.3 (259) | +6.7 (1,429) / +4.8 (2,683) / +9.7 (389) | 3 | 3 |
-| 2026-11-26 | 5,293 | +0.1 (112) / +9.1 (35) / +52.7 (6) | +6.0 (1,036) / +3.4 (1,787) / +12.0 (207) | +5.9 (1,095) / +3.1 (862) / +15.6 (204) | +1.4 (782) / +2.9 (2,292) / +3.2 (329) | 2 | 2b |
-| 2026-11-27 | 383 | - / - / - | +4.4 (72) / -5.2 (98) / -15.6 (12) | +4.3 (77) / -2.2 (87) / -15.6 (12) | +1.8 (83) / -4.6 (145) / -14.0 (37) | 2 | 3 |
-| 2026-11-28 | 22,903 | - / +15.6 (64) / +5.2 (15) | +1.5 (5,461) / +1.9 (5,579) / +10.0 (591) | +1.4 (5,346) / +4.9 (2,589) / +8.1 (618) | +5.5 (4,264) / +4.8 (9,081) / +10.5 (1,331) | 3 | 3 |
-| 2026-11-29 | 18,269 | - / -6.6 (32) / -14.8 (1) | +2.5 (3,972) / +3.1 (4,550) / +12.1 (583) | +1.7 (4,068) / +5.5 (2,241) / +12.3 (587) | +7.3 (3,395) / +4.9 (6,953) / +11.5 (1,030) | 3 | 2b |
-| 2026-11-30 | 5,623 | - / -22.0 (4) / -14.8 (1) | -3.3 (1,382) / +2.8 (1,225) / +7.3 (194) | -3.0 (1,408) / +0.1 (614) / +10.2 (185) | +12.5 (912) / +7.7 (2,481) / +14.4 (378) | 3 | 3 |
-| 2026-12-01 | 10,158 | - / -5.4 (11) / -13.6 (1) | +2.9 (2,077) / +3.1 (2,732) / +20.6 (281) | +1.5 (2,088) / +6.2 (1,248) / +21.5 (300) | +9.9 (1,627) / +7.5 (4,327) / +15.0 (502) | 3 | 2b |
-| 2026-12-02 | 8,269 | - / +7.0 (20) / +85.2 (3) | +2.6 (1,636) / +2.8 (2,491) / +21.8 (300) | +1.3 (1,664) / +5.8 (1,102) / +22.4 (301) | +5.8 (1,341) / +4.2 (3,356) / +18.1 (418) | 3 | 2b |
-| **all days** | 131,705 | +0.1 (112) / +4.1 (305) / +13.3 (42) | +2.4 (29,153) / +1.9 (33,941) / +11.8 (4,167) | +2.0 (29,361) / +4.0 (16,180) / +12.0 (4,170) | +6.9 (24,431) / +4.4 (51,274) / +11.3 (7,473) | 3 | 2b |
+| 2026-11-21 | 22,091 | - / +5.1 (90) / -2.1 (8) | +3.4 (5,046) / +1.4 (5,517) / +15.1 (696) | +3.4 (5,076) / +3.3 (2,551) / +14.3 (703) | +7.0 (4,508) / +2.6 (7,468) / +10.6 (1,173) | 3 | 2 |
+| 2026-11-22 | 15,579 | - / -5.5 (27) / +1.1 (5) | +2.8 (3,664) / +2.8 (3,763) / +13.9 (479) | +2.1 (3,677) / +5.8 (1,826) / +14.7 (465) | +5.5 (3,077) / +3.2 (5,741) / +13.6 (866) | 3 | 2b |
+| 2026-11-23 | 5,674 | - / -24.4 (4) / - | +6.9 (1,132) / -6.7 (1,547) / +2.5 (214) | +6.6 (1,148) / -5.4 (776) / +2.3 (209) | +8.6 (1,242) / -0.4 (1,952) / +9.1 (354) | 3 | 3 |
+| 2026-11-24 | 10,203 | - / +2.5 (7) / -26.4 (1) | +0.8 (2,189) / +1.8 (2,817) / +0.9 (355) | +1.2 (2,207) / +2.4 (1,380) / -0.8 (327) | +7.9 (1,771) / +5.4 (4,795) / +9.0 (666) | 3 | 3 |
+| 2026-11-25 | 7,260 | - / -6.2 (11) / -13.3 (1) | +1.5 (1,486) / +0.5 (1,835) / +7.9 (255) | +1.1 (1,507) / +4.8 (904) / +9.1 (259) | +6.6 (1,429) / +4.7 (2,683) / +9.6 (389) | 3 | 3 |
+| 2026-11-26 | 5,293 | +0.2 (112) / +9.1 (35) / +52.7 (6) | +6.0 (1,036) / +3.4 (1,787) / +11.9 (207) | +5.9 (1,095) / +3.2 (862) / +15.5 (204) | +1.3 (782) / +2.8 (2,292) / +3.1 (329) | 2 | 2b |
+| 2026-11-27 | 383 | - / - / - | +4.5 (72) / -5.2 (98) / -15.7 (12) | +4.5 (77) / -2.1 (87) / -15.7 (12) | +1.7 (83) / -4.6 (145) / -14.1 (37) | 2 | 3 |
+| 2026-11-28 | 22,903 | - / +15.6 (64) / +5.3 (15) | +1.5 (5,461) / +2.0 (5,579) / +9.8 (591) | +1.4 (5,346) / +5.0 (2,589) / +8.0 (618) | +5.4 (4,264) / +4.7 (9,081) / +10.4 (1,331) | 3 | 3 |
+| 2026-11-29 | 18,269 | - / -6.7 (32) / -15.0 (1) | +2.5 (3,972) / +3.1 (4,550) / +11.9 (583) | +1.8 (4,068) / +5.5 (2,241) / +12.1 (587) | +7.3 (3,395) / +4.8 (6,953) / +11.4 (1,030) | 3 | 2b |
+| 2026-11-30 | 5,623 | - / -22.4 (4) / -15.0 (1) | -3.3 (1,382) / +2.8 (1,225) / +7.2 (194) | -3.0 (1,408) / +0.1 (614) / +10.1 (185) | +12.5 (912) / +7.7 (2,481) / +14.3 (378) | 3 | 3 |
+| 2026-12-01 | 10,158 | - / -5.6 (11) / -13.3 (1) | +2.9 (2,077) / +3.1 (2,732) / +20.4 (281) | +1.5 (2,088) / +6.2 (1,248) / +21.3 (300) | +9.8 (1,627) / +7.5 (4,327) / +14.9 (502) | 3 | 2b |
+| 2026-12-02 | 8,812 | - / +6.9 (20) / +85.0 (3) | +1.9 (1,750) / +3.7 (2,640) / +20.4 (316) | +0.9 (1,782) / +6.6 (1,179) / +21.5 (316) | +6.0 (1,451) / +4.7 (3,478) / +18.3 (423) | 3 | 2b |
+| 2026-12-03 | 5,699 | - / - / - | +7.0 (1,223) / -1.1 (1,679) / +4.5 (172) | +6.9 (1,210) / -4.1 (706) / +3.8 (173) | +13.1 (1,094) / +4.6 (1,960) / +10.0 (302) | 3 | 3 |
+| **all days** | 137,947 | +0.2 (112) / +4.1 (305) / +13.3 (42) | +2.5 (30,490) / +1.8 (35,769) / +11.3 (4,355) | +2.2 (30,689) / +3.7 (16,963) / +11.5 (4,358) | +7.1 (25,635) / +4.4 (53,356) / +11.2 (7,780) | 3 | 2b |
 
 **The trial rules read version 3 (since 2026-11-29).** They switch when a newer version beats it for a full week (7 scored days) on LOW and on late HIGH: no newer version beat version 3 on both LOW and late HIGH over the last 7 scored days.
 
-Live version 3 against its replay on 2026-12-02: 8,213 moments, correlation 0.93, typical gap 0.6 points. (Under 0.80 the trial may not switch to version 3.)
+Live version 3 against its replay on 2026-12-03: 5,646 moments, correlation 0.88, typical gap 0.8 points. (Under 0.80 the trial may not switch to version 3.)
 
-Live events collector, last 24 hours: 152 Betfair matches, 124 found on the feed, live stats for 51; goals arrive a median 45 s after the Betfair suspension (302 goals matched); calls used 79 of its 30,000.
+Live events collector, last 24 hours: 116 Betfair matches, 91 found on the feed, live stats for 45; goals arrive a median 44 s after the Betfair suspension (251 goals matched); calls used 25 of its 30,000.
 
 ## Version 3 (session 25, 24 Nov)
 
@@ -352,83 +354,66 @@ Plainly: **the price-only version is not weaker per call, it just speaks less of
 
 v2 = version 2's chance of a goal in the next 10 minutes; usual rate = how often a goal followed in the same minute band and score on 2-19 Nov (what HIGH / LOW is measured against); old signal = the old model's chance and its band against its own usual level. RIGHT/WRONG marks only HIGH and LOW.
 
-### Most money matched on 2026-12-02 with full data (£2,285,143 on match odds): Liverpool v Sunderland (live)
-Goals (Betfair suspension times): 10' 1-0, 34' 1-1, 90' 2-1. On these lines: 3 right, 8 wrong.
+### Most money matched on 2026-12-03 with full data (£5,116,079 on match odds): Tottenham v Fulham (live)
+Goals (Betfair suspension times): 22' 0-1, 30' 1-1. On these lines: 3 right, 4 wrong.
 
 | min | score | v2: goal in next 10 min | usual rate | old signal | next 10 min | call |
 |---|---|---|---|---|---|---|
-| 1 | 0-0 | 22% **NORMAL** | 20% | 42% NORMAL | GOAL 10' (1-0) |  |
-| 6 | 0-0 | 27% **HIGH** | 20% | 42% NORMAL | GOAL 10' (1-0) | RIGHT |
-| 10 | 1-0 | 26% **NORMAL** | 21% | 42% NORMAL | no goal |  |
-| 15 | 1-0 | 27% **HIGH** | 21% | 42% NORMAL | no goal | WRONG |
-| 21 | 1-0 | 26% **NORMAL** | 25% | 42% NORMAL | no goal |  |
-| 25 | 1-0 | 27% **NORMAL** | 25% | 42% NORMAL | GOAL 34' (1-1) |  |
-| 31 | 1-0 | 28% **NORMAL** | 24% | 42% NORMAL | GOAL 34' (1-1) |  |
-| 35 | 1-1 | 31% **HIGH** | 15% | 42% NORMAL | no goal | WRONG |
-| 40 | 1-1 | 28% **HIGH** | 15% | 42% NORMAL | no goal | WRONG |
+| 1 | 0-0 | 20% **NORMAL** | 20% | none | no goal |  |
+| 5 | 0-0 | 25% **HIGH** | 20% | 42% NORMAL | no goal | WRONG |
+| 10 | 0-0 | 26% **HIGH** | 20% | 42% NORMAL | GOAL 22' (0-1) | RIGHT |
+| 15 | 0-0 | 26% **HIGH** | 20% | 42% NORMAL | GOAL 22' (0-1) | RIGHT |
+| 20 | 0-0 | 26% **HIGH** | 18% | 42% NORMAL | GOAL 22' (0-1), GOAL 30' (1-1) | RIGHT |
+| 26 | 0-1 | 25% **NORMAL** | 25% | 43% NORMAL | GOAL 30' (1-1) |  |
+| 30 | 1-1 | 25% **HIGH** | 18% | 42% NORMAL | no goal | WRONG |
+| 36 | 0-1 | 26% **NORMAL** | 24% | 42% NORMAL | no goal |  |
+| 40 | 0-1 | 27% **NORMAL** | 24% | 42% NORMAL | no goal |  |
 | HT | | | | | | |
-| 47 | 1-1 | 30% **HIGH** | 21% | 42% NORMAL | no goal | WRONG |
-| 51 | 1-1 | 31% **HIGH** | 21% | 41% NORMAL | no goal | WRONG |
-| 56 | 1-1 | 33% **HIGH** | 21% | 42% NORMAL | no goal | WRONG |
-| 60 | 1-1 | 32% **HIGH** | 21% | 42% NORMAL | no goal | WRONG |
+| 47 | 0-1 | 29% **NORMAL** | 24% | 41% NORMAL | no goal |  |
+| 51 | 0-1 | 29% **NORMAL** | 24% | 42% NORMAL | no goal |  |
+| 55 | 0-1 | 30% **HIGH** | 24% | 42% NORMAL | no goal | WRONG |
+| 61 | 1-1 | 37% **HIGH** | 29% | 42% NORMAL | no goal | WRONG |
 | 65 | 1-1 | 33% **NORMAL** | 29% | 42% NORMAL | no goal |  |
-| 71 | 1-1 | 35% **NORMAL** | 29% | 42% NORMAL | no goal |  |
-| 75 | 1-1 | 34% **NORMAL** | 29% | 42% NORMAL | no goal |  |
-| 80 | 1-1 | 38% **HIGH** | 29% | 42% NORMAL | no goal | WRONG |
-| 86 | 1-1 | 38% **HIGH** | 29% | 45% NORMAL | GOAL 90' (2-1) | RIGHT |
-| 90 | 1-1 | 41% **HIGH** | 29% | none | GOAL 90' (2-1) | RIGHT |
+| 71 | 1-1 | 31% **NORMAL** | 29% | 42% NORMAL | no goal |  |
+| 75 | 1-1 | 31% **NORMAL** | 29% | 42% NORMAL | no goal |  |
+| 82 | 1-1 | 34% **NORMAL** | 29% | 42% NORMAL | no goal |  |
+| 85 | 1-1 | 31% **NORMAL** | 29% | 45% NORMAL | no goal |  |
+| 90 | 1-1 | 29% **NORMAL** | 29% | none | no goal |  |
 
-### Best called on 2026-12-02 (97% of 30 HIGH/LOW calls right): Sporting Lagos FC v Rivers United FC (live)
-Goals (Betfair suspension times): 40' 0-1. On these lines: 5 right, 0 wrong.
-
-| min | score | v2: goal in next 10 min | usual rate | old signal | next 10 min | call |
-|---|---|---|---|---|---|---|
-| 1 | 0-0 | 22% **NORMAL** | 20% | 38% NORMAL | no goal |  |
-| 5 | 0-0 | 18% **NORMAL** | 20% | 38% NORMAL | no goal |  |
-| 10 | 0-0 | 19% **NORMAL** | 20% | 38% NORMAL | no goal |  |
-| 15 | 0-0 | 19% **NORMAL** | 20% | 38% NORMAL | no goal |  |
-| 20 | 0-0 | 19% **NORMAL** | 18% | 38% NORMAL | no goal |  |
-| 25 | 0-0 | 20% **NORMAL** | 18% | 38% NORMAL | no goal |  |
-| 31 | 0-0 | 21% **HIGH** | 15% | 38% NORMAL | GOAL 40' (0-1) | RIGHT |
-| 35 | 0-0 | 21% **HIGH** | 15% | 38% NORMAL | GOAL 40' (0-1) | RIGHT |
-| 40 | 0-1 | 18% **LOW** | 24% | 38% NORMAL | no goal | RIGHT |
-| 45 | 0-1 | 19% **LOW** | 24% | 38% NORMAL | no goal | RIGHT |
-| HT | | | | | | |
-| 46 | 0-1 | 23% **NORMAL** | 24% | 38% NORMAL | no goal |  |
-| 50 | 0-1 | 21% **NORMAL** | 24% | 38% NORMAL | no goal |  |
-| 55 | 0-1 | 23% **NORMAL** | 24% | 38% NORMAL | no goal |  |
-| 61 | 0-1 | 24% **NORMAL** | 22% | 38% NORMAL | no goal |  |
-| 65 | 0-1 | 25% **NORMAL** | 22% | 38% NORMAL | no goal |  |
-| 70 | 0-1 | 25% **NORMAL** | 22% | 38% NORMAL | no goal |  |
-| 75 | 0-1 | 18% **NORMAL** | 22% | 38% NORMAL | no goal |  |
-| 80 | 0-1 | 19% **NORMAL** | 20% | 38% NORMAL | no goal |  |
-| 85 | 0-1 | 20% **NORMAL** | 20% | 38% NORMAL | no goal |  |
-| 90 | 0-1 | 12% **LOW** | 20% | none | no goal | RIGHT |
-
-### Worst called on 2026-12-02 (17% of 92 HIGH/LOW calls right): Chelsea v Crystal Palace (live)
-Goals (Betfair suspension times): 49' 0-1, 90' 1-1, 90' 2-1. On these lines: 2 right, 14 wrong.
+### Best called on 2026-12-03 (93% of 58 HIGH/LOW calls right): Bitlis Ozguzelderespor v Kasimpasa (live)
+Goals (Betfair suspension times): 9' 0-1, 40' 0-2, 45' 0-3. On these lines: 9 right, 1 wrong.
 
 | min | score | v2: goal in next 10 min | usual rate | old signal | next 10 min | call |
 |---|---|---|---|---|---|---|
-| 1 | 0-0 | 20% **NORMAL** | 20% | 42% NORMAL | no goal |  |
-| 6 | 0-0 | 25% **HIGH** | 20% | 42% NORMAL | no goal | WRONG |
-| 10 | 0-0 | 25% **HIGH** | 20% | 42% NORMAL | no goal | WRONG |
-| 15 | 0-0 | 25% **HIGH** | 20% | 42% NORMAL | no goal | WRONG |
-| 21 | 0-0 | 25% **HIGH** | 18% | 42% NORMAL | no goal | WRONG |
-| 25 | 0-0 | 27% **HIGH** | 18% | 42% NORMAL | no goal | WRONG |
-| 31 | 0-0 | 26% **HIGH** | 15% | 42% NORMAL | no goal | WRONG |
-| 35 | 0-0 | 28% **HIGH** | 15% | 42% NORMAL | no goal | WRONG |
-| 40 | 0-0 | 26% **HIGH** | 15% | 42% NORMAL | no goal | WRONG |
+| 1 | 0-0 | 22% **NORMAL** | 20% | 38% NORMAL | GOAL 9' (0-1) |  |
+| 5 | 0-0 | 10% **LOW** | 20% | 38% NORMAL | GOAL 9' (0-1) | WRONG |
+| 10 | 0-1 | 21% **NORMAL** | 21% | 38% NORMAL | no goal |  |
+| 15 | 0-1 | 21% **NORMAL** | 21% | 38% NORMAL | no goal |  |
+| 20 | 0-1 | 16% **LOW** | 25% | 38% NORMAL | no goal | RIGHT |
+| 25 | 0-1 | 21% **NORMAL** | 25% | 38% NORMAL | no goal |  |
+| 30 | 0-1 | 22% **NORMAL** | 25% | 38% NORMAL | GOAL 40' (0-2) |  |
+| 35 | 0-1 | 23% **NORMAL** | 24% | 38% NORMAL | GOAL 40' (0-2), GOAL 45' (0-3) |  |
+| 40 | 0-2 | 15% **NORMAL** | 18% | 38% NORMAL | GOAL 45' (0-3) |  |
+| 45 | 0-2 | 17% **NORMAL** | 18% | none | no goal |  |
 | HT | | | | | | |
-| 47 | 0-0 | 30% **HIGH** | 21% | 43% NORMAL | GOAL 49' (0-1) | RIGHT |
-| 51 | 0-1 | 26% **NORMAL** | 24% | 42% NORMAL | no goal |  |
-| 55 | 0-1 | 31% **HIGH** | 24% | 42% NORMAL | no goal | WRONG |
-| 60 | 0-1 | 32% **HIGH** | 24% | 42% NORMAL | no goal | WRONG |
-| 67 | 0-1 | 29% **HIGH** | 22% | 42% NORMAL | no goal | WRONG |
-| 71 | 0-1 | 32% **HIGH** | 22% | 42% NORMAL | no goal | WRONG |
-| 75 | 0-1 | 30% **HIGH** | 22% | 42% NORMAL | no goal | WRONG |
-| 80 | 0-1 | 34% **HIGH** | 20% | 42% NORMAL | no goal | WRONG |
-| 86 | 0-1 | 28% **HIGH** | 20% | 45% NORMAL | GOAL 90' (1-1), GOAL 90' (2-1) | RIGHT |
-| 90 | 0-1 | 25% **NORMAL** | 20% | none | GOAL 90' (1-1), GOAL 90' (2-1) |  |
+| 46 | 0-3 | 19% **NORMAL** | 20% | none | no goal |  |
+| 50 | 0-3 | 22% **NORMAL** | 20% | none | no goal |  |
+| 55 | 0-3 | 12% **LOW** | 20% | 38% NORMAL | no goal | RIGHT |
+| 60 | 0-3 | 13% **LOW** | 20% | 38% NORMAL | no goal | RIGHT |
+| 65 | 0-3 | 11% **LOW** | 19% | 38% NORMAL | no goal | RIGHT |
+| 70 | 0-3 | 12% **LOW** | 19% | 38% NORMAL | no goal | RIGHT |
+| 75 | 0-3 | 11% **LOW** | 19% | 38% NORMAL | no goal | RIGHT |
+| 80 | 0-3 | 11% **LOW** | 16% | none | no goal | RIGHT |
+| 85 | 0-3 | 10% **LOW** | 16% | none | no goal | RIGHT |
+| 90 | 0-3 | 7% **LOW** | 16% | none | no goal | RIGHT |
 
-_Built 2026-12-03 00:15 UTC by /root/pe-sports/goaltrade/sc_build.py + sc_report.py (session 22). Scorecard only._
+### Worst called on 2026-12-03 (0% of 33 HIGH/LOW calls right): Santos v Botafogo FR (live)
+Goals (Betfair suspension times): 19' 2-0, 19' 2-0. On these lines: 0 right, 2 wrong.
+
+| min | score | v2: goal in next 10 min | usual rate | old signal | next 10 min | call |
+|---|---|---|---|---|---|---|
+| 21 | 2-0 | 25% **HIGH** | 12% | none | no goal | WRONG |
+| 25 | 2-0 | 22% **HIGH** | 12% | none | no goal | WRONG |
+| HT | | | | | | |
+
+_Built 2026-12-04 00:04 UTC by /root/pe-sports/goaltrade/sc_build.py + sc_report.py (session 22). Scorecard only._
