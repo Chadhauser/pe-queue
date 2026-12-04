@@ -52,3 +52,9 @@
 | 2026-12-04 | UBER | buy | 37 | 66.111622 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-04 | DE | buy | 3 | 677.28 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-04 | TGT | buy | 13 | 180.19 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-04 | XOM | buy | 15 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-04 | UPST | buy | 146 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-04 | CVNA | buy | 34 | 71.72 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-04 | SHOP | buy | 17 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-04 | JD | buy | 98 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-04 | LLY | buy | 1 | 1421.53 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
