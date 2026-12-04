@@ -1,5 +1,5 @@
 ALL RECORDING, nothing needs you
-As of 04 Dec 05:05 UK. The asker checks 75 things every 5 min, plus 31 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 04 Dec 05:25 UK. The asker checks 75 things every 5 min, plus 31 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 9.7 GB at 04:18Z; biggest process 2.5 GB (ignore) at 04:17Z; kills: 0 server-wide, 0 inside a capped box; swap 1.4 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 5 breakdowns (2 critical, 3 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 58, live events 98, ESPN facts 0. Slowest fix: public_fairgoal_forward 7 h 39 min. Missed target: public_fairgoal_forward (fixed after 459.9 min (target 60)).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, v3_recorder.
@@ -16,7 +16,6 @@ FIXED WITHOUT YOU (last 24 h)
 - v3 forward paper recorder [minor]: broke 09:40, noticed 09:41, first fix 09:50, fixed 10:00 by a restart. On target.
 - API-Football live events [critical]: broke 08:32, noticed 08:33, first fix 08:34, fixed 09:00 by a repair session. On target.
 - Tennis live scores [minor]: broke 01:16, noticed 07:30, first fix -, fixed 08:01 by came back by itself. MISSED: noticed after 373.2 min (target 30); fixed after 405.0 min (target 60).
-- Racing BSP paper book [minor]: broke 11:05, noticed 11:31, first fix -, fixed 05:10 by came back by itself. MISSED: fixed after 1085.0 min (target 60).
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 
 COULD NOT FIX
@@ -24,7 +23,7 @@ COULD NOT FIX
 - Paused on purpose and silent (not acted on): player
 
 NEXT 3 HOURS
-- football: 2 events start (first 07:00). Recorded now, of those inside each feed's window: fast stream 1/1; order book 1/1
+- football: 2 events start (first 07:00). Recorded now, of those inside each feed's window: fast stream 1/1; order book 2/2
 - tennis: 4 events start (first 07:30). Recorded now, of those inside each feed's window: tennis prices 4/4
 - cricket: 6 events start (first 05:30). Recorded now, of those inside each feed's window: cricket prices 6/6
 - In play now (football match odds): fast stream 1/1; order book 1/1
@@ -45,5 +44,5 @@ FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5
 - mbvol (minor): frozen 07:20:55, noticed +19.1 min, first fix +24.2 min, fixed +29.1 min: PASS
 - iptape (critical, re-test): frozen 07:51:03, noticed +3.0 min, first fix +4.1 min, fixed +6.0 min: PASS
 
-Checks: database 40/100 connections, up since 03 Dec 05:29; disk 719 GB free; memory 13.9 GB free; clock synced yes (+0.6 s v Betfair); Betfair login 04:15.
-Watchman/breaks lines read this pass: 7; checked; checked; ack; ack; checked; checked; ack
+Checks: database 40/100 connections, up since 03 Dec 05:29; disk 719 GB free; memory 14.3 GB free; clock synced yes (+0.6 s v Betfair); Betfair login 04:15.
+Watchman/breaks lines read this pass: 7; ack; checked; checked; ack; checked; checked; ack
