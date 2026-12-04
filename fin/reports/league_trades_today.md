@@ -48,3 +48,7 @@
 | 2026-12-04 | NIO | sell | 1002 | 2.49 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-04 | C | sell | 21 | 115.79 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-04 | RIOT | sell | 131 | 18.89 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-04 | PEP | buy | 17 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-04 | UBER | buy | 37 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-04 | DE | buy | 3 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-04 | TGT | buy | 13 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
