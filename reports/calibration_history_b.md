@@ -1,5 +1,30 @@
 # History back-test, lane two (759): goal signal, racing, greyhounds. Tier one, money £0 (paper only, no orders)
 
+_Sections run newest first. A later section replaces anything an earlier one said was "started" or "not yet believed". Method notes for the late under:_
+- _Kick-off is the first in-running print of any goal line, which on quiet one-minute files can be a minute or two late, so "minute 80" means about minute 78-82. This does not depend on the result._
+- _The place-market rows of the limit-on-close test rest on only 766 judged races (few place markets have a morning price): too few to read._
+
+## Update 10:35 UTC, late under by OFFERING on our recorded one-second books, bottom line first
+
+**Offering is worse than taking, by a lot. Closer to real money: no.** This closes the late-under family on both ways of trading.
+
+- Rule (fixed before any number; `history759/bin/fwd_offer_under.py`): at kick-off + 75 / 85 / 95 minutes, rest a back on the Under of the next recorded line 1 tick above the best back price.
+- It counts as filled only if a later trade goes **through** our price within 10 minutes.
+- Control: TAKE at the best back price on offer at the same moment (£2+ shown). Both held to Betfair's own result (`book_result`), 2% commission. Recorded days 19 Nov-4 Dec: 4,831 moments, 1,902 matches.
+
+| way | bets | £ per £100 | 1st / 2nd half | under won / price said |
+|---|---|---|---|---|
+| TAKE at best back | 4,671 | **-3.81** | -1.93 / -5.60 | 65.6% / 66.9% |
+| OFFER 1 tick better (filled 33%) | 1,591 | **-13.89** | -11.10 / -16.60 | 56.9% / 66.8% |
+| OFFER at minute 75 / 85 / 95 | 554 / 564 / 473 | -18.8 / -11.7 / -10.7 | all halves negative | |
+
+- **Why offering loses:** our resting back is filled only when the under drifts because a goal is threatening. The under won **56.9% when our offer filled against 69.4% when it did not**. The people who take our price know something we do not, which is the cost of quoting in play.
+- Only Over/Under 2.5 is in these results. The recorder has no 0.5 or 1.5 lines, and 3.5 / 4.5 never qualified as the next line with a two-sided book.
+- The shuffle line printed by the script mixes prices across moments, so it is not a fair luck line. It is not used; the verdict does not depend on it.
+- Memory: the first run was killed at 6.1 GB on 21 Nov (over my 3 GB limit). Rewritten in 3-hour slices, peak 0.45 GB.
+
+**What this changes:** the late over/under market is right within about a point both ways (history 2019-2026 and recorded days), and both taking and offering lose. From this lane, **football over/under late in matches is closed** unless a new input appears that the price does not already hold. Live-only inputs (v3's money per minute, live stats) are the only candidates, and they cannot be judged on history.
+
 ## Update 09:20 UTC, football late under, bottom line first
 
 **The late under does not survive an honest rebuild. Closer to real money: no.** Football has no candidate from this lane; nothing is frozen or handed to the forward replay.
@@ -19,7 +44,7 @@
 
 **Next ways forward (rule 745), each dated:**
 1. **Offers, not takes** (6 Dec onward, recorded days only): every football loss here is about the gap we pay. Resting a back on the under 1-2 ticks inside the price late in matches is the untested half, and Basic files cannot judge it (no queue, no money shown). It needs the recorded one-second books, with fills counted only when a later trade goes through our price.
-2. **Greyhounds on two years** (when the download finishes, about 6-8 hours): BSP and results for Sep 2024-May 2026, re-running the calibration (today's 5,269-race test said WORSE) plus a limit-on-close test decided on prices 5-10 minutes before the off.
+2. **Greyhounds on two years** (download running since 09:15 UTC, about 2-3 hours): BSP and results for Sep 2024-May 2026, re-running the calibration (today's 5,269-race test said WORSE) plus a limit-on-close test decided on prices 5-10 minutes before the off.
 
 ## Update 09:05 UTC, racing, bottom line first
 
