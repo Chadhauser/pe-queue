@@ -25,3 +25,30 @@ For each family: count of every version tried (models x splits), and the shuffle
 ## Results
 
 (filled in family by family below; each table states when it was run)
+
+## Tennis, match odds: 0 BEATS that survive; the market is the best price we have (run 06:44 UTC, 5 Dec)
+
+Fitted on 25,576 matches scheduled before 1 Jul 2025; judged on 24,796 matches from 1 Jul 2025 to 31 Mar 2026 the fit never saw (one-minute last traded price, both players priced in the same minute, Betfair's result). Splits: 12 moments (3 h, 1 h, 15 min and 1 min before the scheduled start; in play at minutes 5, 15, 30, 45, 60, 90, 120, 150 after the first in-play trade), competition (ATP, WTA, Challenger, doubles, others), favourite's price band, surface, both halves of the judged months. **476 versions tried. Luck line: 3.62 standard errors** below zero.
+
+| fair price | rows | BEATS | LEVEL | WORSE | TOO FEW | in one line |
+|---|---|---|---|---|---|---|
+| market price recalibrated (favourite and outsider bias) | 130 | 1 | 107 | 17 | 5 | The bias seen in the older months does not carry into the newer ones: worse 15 min and 1 min before (+0.0009, +0.0010). |
+| results rating (surface Elo) blended with the market | 118 | 1 | 112 | 1 | 4 | Adds nothing the market has not already priced: level almost everywhere. |
+| results rating alone | 118 | 0 | 1 | 113 | 4 | Far worse than the market (about +0.03 an hour before). |
+| price move since the previous moment | 110 | 0 | 91 | 13 | 6 | Neither "it carries on" nor "it comes back": level. |
+
+**Breaking the 3 rows that crossed the luck line** (out/tennis_break.py):
+
+| row | difference | break test | result | verdict after breaking |
+|---|---|---|---|---|
+| doubles, in play minute 60, market recalibrated | -0.0043 (luck line -0.0038) | fit on the newer months, judge the older | +0.0030 (the other way) | **chance**: the leaders in doubles at minute 60 won more than priced in Jul 2025-Mar 2026 (priced 0.60, won 0.64; priced 0.78, won 0.85) but not in Sep 2024-Jun 2025 |
+| | | both halves of the judged months; best five matches removed | -0.0034 / -0.0022; -0.0028 | holds inside the judged months |
+| | | neighbouring minutes 30, 45, 90 | -0.0006, -0.0003, +0.0009 (all level) | no neighbours |
+| doubles, in play minute 60, price move | -0.0042 | same matches as above | same effect | chance (same reason) |
+| favourite 1.01-1.25, 15 min before, Elo blend | -0.0024 (luck line -0.0023) | neighbours 1 h before and 1 min before | -0.0002, -0.0002 (level) | **chance**: market says 0.867, blend 0.866, won 0.861 |
+
+**What the data does support.** Tennis match odds on Betfair are priced to within about 0.001 log loss of the truth before the off and in play; on 24,796 unseen matches nothing built from results, ranking-style ratings or price moves improves on it. The one pattern with any size (doubles leaders under-priced late in the match) held for nine months and then was absent in the nine before, so it is not used.
+
+**Not tested, and why:** in play by set and game: the Basic files carry no score. Set results are being rebuilt from the set-winner markets (85,668 files, downloading now, judged months first); the in-play by-set split runs as soon as they land. Set betting, handicaps and totals against match odds (coherence) need the same download. Offered prices: cannot be judged on Basic files (no queue, no money shown).
+
+**Next way forward (rule 745), started:** (1) set-winner download running; by-set calibration and "back the set 1 winner" on 24,796 matches as soon as it lands; (2) the same method on cricket (extraction running), golf and other sports.
