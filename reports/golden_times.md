@@ -33,7 +33,21 @@ Who is paying (written before stage 2's numbers): in-play over/under prices are 
 chance left evenly over the minutes left, plus over backers. If goals bunch after half time and fade in added time, those sellers
 under-price the first ten minutes after the break and over-price the dead minutes. They keep doing it because the clock wins most minutes.
 
-## 2-4. Against the price, per-match forecast, join to v3: running (pushed as each lands)
+## 2. Against the price (history: found on 2019-2023, confirmed on 2024-2026 never used to pick; last traded prices, so ideas, not money)
+Measure: back the next-goal over at the minute's price, out w minutes later or held if the goal comes. 2,421 minute x score x shape
+cells x windows (5/10/15) tried; luck line (best of 200 no-edge shuffles, 95th pct) |z| 4.13. Passing = beats it on 2019-23, both
+neighbouring minute bands agree, same side on 2024-26 at z 2+, and at least 2p per £1 on both periods (about a two-tick spread).
+- **The half-time peak is already in the price:** 46-55, next 10: goal 27.1% v the price path's 25.6% (2024-26: 27.2 v 26.1), +0.3-0.6p per £1. Not golden.
+- **Opening 5 minutes at 0-0:** 22.2% v 21.3%, +0.3p. The trough is priced too.
+- **DEAD, minutes 86-90 and added time, every score (42 windows pass):** the price says 24.5% (2024-26: 27.1%) chance of another goal in 86-90
+  and it came 21.0% (24.5%); in added time it says 15.2% (16.3%) and it came 11.4% (13.4%). Backing that goal lost 15p per £1 (8p on 2024-26).
+  The trade is BACK THE UNDER (a lay of the over there is at 4-7, past our 5.0 limit). About +3.5p per £1 before the spread.
+- **GOLDEN, minutes 61-90 with a two-goal margin (65 windows):** goal 28.1% v the price path's 25.8% (2024-26: 28.6 v 26.0), +6p and +9p per £1.
+  Same minutes in one-goal games: 26.6 v 26.2, +1.6p: nothing. So decided matches stay more open than the price thinks.
+- **Dropped before any recorded test:** 42 early one-goal windows that passed only in matches with no pre-match trade (thin markets, where the
+  real chance was not even above the price path but last-traded profit was: a price artifact). 108 windows frozen 15:30 UTC (out/golden_frozen.json).
+
+## 2b-4. One-second test of the frozen windows, per-match forecast, join to v3: running (pushed as each lands)
 
 What was checked: 17 hand-worked checks of the window labels, added time, red and substitution timing and the trade-out arithmetic
 (test_panel.py, all pass). A flaw found and fixed before any price result: just after a goal, the history file can still carry the next
