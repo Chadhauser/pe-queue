@@ -1,0 +1,22 @@
+K7 open 11 closed 16 priced 6
+  ULCC 2026-11-23 -> 2026-12-02 sold 58 @ 8.6 | bought back 0.0 @ 0.0 None | booked None | real None | NO EXIT ORDER ID IN BOOK
+  XERS 2026-11-23 -> 2026-12-02 sold 28 @ 17.42 | bought back 0.0 @ 0.0 None | booked None | real None | NO EXIT ORDER ID IN BOOK
+  UPBD 2026-11-23 -> 2026-12-02 sold 18 @ 26.55 | bought back 0.0 @ 0.0 None | booked None | real None | NO EXIT ORDER ID IN BOOK
+  PEPG 2026-11-23 -> 2026-12-02 sold 132 @ 3.76 | bought back 0.0 @ 0.0 None | booked None | real None | NO EXIT ORDER ID IN BOOK
+  PRG 2026-11-23 -> 2026-12-02 sold 12 @ 40.35 | bought back 0.0 @ 0.0 None | booked None | real None | NO EXIT ORDER ID IN BOOK
+  VCEL 2026-11-23 -> 2026-12-02 sold 8 @ 58.91 | bought back 0.0 @ 0.0 None | booked None | real None | NO EXIT ORDER ID IN BOOK
+  LBTYA 2026-11-23 -> 2026-12-02 sold 50 @ 9.96 | bought back 0.0 @ 0.0 None | booked None | real None | NO EXIT ORDER ID IN BOOK
+  BHC 2026-11-23 -> 2026-12-02 sold 60 @ 8.28 | bought back 0.0 @ 0.0 None | booked None | real None | NO EXIT ORDER ID IN BOOK
+  ENR 2026-11-23 -> 2026-12-02 sold 17 @ 29.02 | bought back 0.0 @ 0.0 None | booked None | real None | NO EXIT ORDER ID IN BOOK
+  AZTA 2026-11-23 -> 2026-12-02 sold 10 @ 47.59 | bought back 0.0 @ 0.0 None | booked None | real None | NO EXIT ORDER ID IN BOOK
+  ENOV 2026-11-24 -> 2026-12-02 sold 17 @ 28.21 | bought back 17.0 @ 27.35 filled | booked 14.62 | real 14.62 
+  WWW 2026-11-24 -> 2026-12-02 sold 19 @ 25.72 | bought back 19.0 @ 25.63 filled | booked 1.71 | real 1.71 
+  VIA 2026-11-24 -> 2026-12-02 sold 10 @ 46.56 | bought back 10.0 @ 47.694 filled | booked -11.34 | real -11.34 
+  XNCR 2026-11-24 -> 2026-12-02 sold 13 @ 38.124615 | bought back 13.0 @ 42.92 filled | booked -62.34 | real -62.34 
+  OSW 2026-11-24 -> 2026-12-02 sold 15 @ 31.46 | bought back 15.0 @ 32.468 filled | booked -15.12 | real -15.12 
+  PRCH 2026-11-24 -> 2026-12-02 sold 22 @ 22.09 | bought back 22.0 @ 22.26 filled | booked -3.74 | real -3.74 
+K7 real total on 6 closed trades: -76.21
+positions 41 | books expect 41 | mismatches (held, expected): {}
+K4 closed 79 priced 79 unpriced []
+equity 100459.59
+exit=0 secs=13
