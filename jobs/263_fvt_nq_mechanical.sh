@@ -1,4 +1,6 @@
 #!/bin/bash
+# stood down 770, financial line paused (Peter paused the financial line 16 Nov). Exits 0 so it stops cycling; the original body is kept below, unreached.
+echo "stood down 770, financial line paused"; exit 0
 # 263: JJ SIMON "FAIR VALUE THEORY" on the NQ proxy, coded as published with the two discretionary parts made mechanical:
 #  windows 09:30-11:00 and 14:00-15:00 ET on 1-min bars; fair value = window open price
 #  phase A (first 15 min): CONTINUATION — enter in the direction price has moved from fair value when a displacement bar closes

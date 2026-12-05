@@ -1,4 +1,6 @@
 #!/bin/bash
+# stood down 770, financial line paused (Peter paused the financial line 16 Nov). Exits 0 so it stops cycling; the original body is kept below, unreached.
+echo "stood down 770, financial line paused"; exit 0
 # 271 (fixes 268: proper control = re-simulate with random side). PRELIMINARY ORB run at >=250 trading days (~12 months) so a first number exists today; the full 380-day run (261/263) follows automatically.
 # Every number from this job is labelled PRELIMINARY / UNVERIFIED — half-sample IS/OOS of ~6 months each.
 # 261 (repush of 231, which ran before 240 wrote duka_load.py): FINANCIAL — Zarattini-Aziz 5-minute OPENING RANGE BREAKOUT on the Nasdaq-100 CFD (NQ proxy), coded exactly as published:

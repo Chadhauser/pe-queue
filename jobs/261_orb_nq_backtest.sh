@@ -1,4 +1,6 @@
 #!/bin/bash
+# stood down 770, financial line paused (Peter paused the financial line 16 Nov). Exits 0 so it stops cycling; the original body is kept below, unreached.
+echo "stood down 770, financial line paused"; exit 0
 # 261 (repush of 231, which ran before 240 wrote duka_load.py): FINANCIAL — Zarattini-Aziz 5-minute OPENING RANGE BREAKOUT on the Nasdaq-100 CFD (NQ proxy), coded exactly as published:
 #   first 5-min bar 09:30-09:35 ET sets direction (skip doji: |close-open| < 5% of bar range); enter at 09:35 open in that direction;
 #   stop = first bar's low (long) / high (short); target = 10R; else flat at 16:00 ET close; one trade per day; risk 1% of equity.

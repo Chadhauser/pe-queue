@@ -1,4 +1,6 @@
 #!/bin/bash
+# stood down 770, financial line paused (Peter paused the financial line 16 Nov). Exits 0 so it stops cycling; the original body is kept below, unreached.
+echo "stood down 770, financial line paused"; exit 0
 # 272 (fixes 269: reserved word window -> win_start; proper random-side control). PRELIMINARY FVT run at >=250 trading days (~12 months) so a first number exists today; the full 380-day run (261/263) follows automatically.
 # Every number from this job is labelled PRELIMINARY / UNVERIFIED — half-sample IS/OOS of ~6 months each.
 # 263: JJ SIMON "FAIR VALUE THEORY" on the NQ proxy, coded as published with the two discretionary parts made mechanical:
