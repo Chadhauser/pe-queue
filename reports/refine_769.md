@@ -3,8 +3,9 @@
 **Bottom line.** No offer pattern survives yet: 839 hills on the find years, 0 clear of the luck line, 0 held on the confirm year after the fill haircut and 2% commission. No new paper rule from this; the map keeps refining nightly.
 Fair value in use (in play, football; learns only corrections to the price): on unseen Jul 2025-Jun 2026 history it BEATS the price: +0.32 thousandths of log loss (range +0.13 to +0.48). Inputs kept: subs, league; dropped: ltp_bias, clock, shape, reds, momentum, cross. Where it does not beat the price, the offer map uses the price itself.
 (Version 1, which re-learned the price from scratch, was worse than the price: -0.26, kept as a record.)
-On forward paper from 769: nothing yet (nothing confirmed). Paper gate distance unchanged by this work.
-Since last run: fv_gain: -0.263 -> 0.321; kept: ['subs'] -> ['subs', 'league'].
+Closer to real money? Not directly: it closes a route. Resting offers in play at the last price lose about 10 to 11 per GBP 100 on the confirm year, in every fair-value band; the takers who fill us are the ones who know the price is about to move. Search moves to pre-play offers (least picking-off), running now.
+On forward paper from 769: nothing yet (nothing confirmed). Nearest candidate to the gate is unchanged by this work.
+Since last run: no change.
 
 ## 1. Fill test on history, calibrated on our recorded one-second days
 History files (incl. the football "tick" files) hold one last traded price a minute, no money traded. Fill test = a later minute prints through our price. Checked order by order on 21 recorded days against the real queue-aware fill. Full table: out/fill_calibration.csv.
