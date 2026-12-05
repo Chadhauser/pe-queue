@@ -1,5 +1,26 @@
 # History back-test, lane two (759): goal signal, racing, greyhounds. Tier one, money £0 (paper only, no orders)
 
+## Update 09:20 UTC, football late under, bottom line first
+
+**The late under does not survive an honest rebuild. Closer to real money: no.** Football has no candidate from this lane; nothing is frozen or handed to the forward replay.
+
+| clean late under (no match dropped; Betfair's own result; prices fresh within 60 s; book check) | bets | market said / happened | calibration | 1 tick | **2 ticks** | 1st / 2nd half | 4 ticks |
+|---|---|---|---|---|---|---|---|
+| Jan 2019-Feb 2024 (never looked at for this rule), every minute and line | 202,057 | 46.4% / 46.6% | LEVEL (+0.18; -0.09 to +0.47) | -1.81 | **-2.68** | -2.35 / -3.02 | -4.36 |
+| Mar 2024-Sep 2026 (where the idea came from) | 90,951 | 44.4% / 44.5% | LEVEL | -1.82 | **-2.74** | -1.74 / -3.74 | -4.49 |
+| best cell, never-looked-at period: minute 80, under 3.5 | 14,492 | 55.8% / 56.9% | BEATS (+1.03; +0.22 to +1.80) | +0.08 | -0.58 | +0.26 / -1.42 | -1.88 |
+
+- **Luck line:** 279 versions tried in this family. The best zero-edge cell typically shows +3.43 per £100 at 2 ticks. Nothing is near it.
+- **What broke it:** the old build lost 1,070 late-goal matches (every one a losing under bet). The same period rebuilt cleanly drops from about +2 to -2.7, so that bias was worth about 4-5 points.
+- **The data supports one thing:** the market's own over/under price is right late in matches to within half a point, across 108,000 matches and seven years. Taking it after a 2-tick gap loses about what the gap costs.
+- Full table: `history759/out/lu_eval.csv`. Rule and who-is-paying line: `history759/PLAN_football_goal_signal.md`.
+
+**Recording gap found (for the recorder's owner; recorders are protected, I changed nothing):** the one-second football recorder keeps over/under 2.5, 3.5 and 4.5 but **not 0.5 or 1.5**. So any next-goal or "no more goals" idea on those lines cannot be confirmed at real best prices on recorded days.
+
+**Next ways forward (rule 745), each dated:**
+1. **Offers, not takes** (6 Dec onward, recorded days only): every football loss here is about the gap we pay. Resting a back on the under 1-2 ticks inside the price late in matches is the untested half, and Basic files cannot judge it (no queue, no money shown). It needs the recorded one-second books, with fills counted only when a later trade goes through our price.
+2. **Greyhounds on two years** (when the download finishes, about 6-8 hours): BSP and results for Sep 2024-May 2026, re-running the calibration (today's 5,269-race test said WORSE) plus a limit-on-close test decided on prices 5-10 minutes before the off.
+
 ## Update 09:05 UTC, racing, bottom line first
 
 **Closer to real money? No.** Three racing doors tried, none passes. Racing has no candidate for paper.
