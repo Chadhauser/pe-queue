@@ -1,13 +1,13 @@
-# 766 Golden times: when a goal is most likely, and when more likely than the price says (5 Dec 2026; stages 1, 2, 4 in; 3 running)
+# 766 Golden times: when a goal is most likely, and when more likely than the price says (5 Dec 2026; stages 1-4 in)
 
 **Bottom line.** Not closer to money yet. The goal clock is real (likeliest in the ten minutes after half time, least in the opening five
-and in second-half added time) but the in-play price already holds it. History (188,468 matches, 2019-2026) found two families that
-beat the price and held on 2024-26: dead time from minute 86 (back the Under) and two-goal-margin games from minute 61 (back the Over).
-On our one-second recordings (21 Nov-4 Dec, never used to pick) both LOSE at real prices: Under taken -4.9 per £100 (363 orders),
-Over taken -4.3 (497). History's edge there was the last-traded-price bias, not a real gap. v3 HIGH is worth LESS inside a golden window,
-not more. Nothing goes on forward paper as a rule; the windows are logged nightly from tonight as a measurement, and the card shows them
-marked unconfirmed. Nearest candidate: the dead-time Under OFFERED (rested at the lay price): +£12.10 on 71 replay orders (halves
--£7.28 / +£19.38), 0 of 100 forward; at about 5 a day the earliest it can reach 100 is about 25 Dec.
+and in second-half added time) but the in-play price already holds it. History (188,468 matches) found two families that beat the price
+on 2019-23 and 2024-26: dead time from minute 86 (back the Under) and two-goal-margin games from minute 61 (back the Over). At real
+one-second prices (21 Nov-4 Dec, never used to pick) both LOSE: Under taken -4.9 per £100 (363), Over taken -4.3 (497); the history
+edge was last-traded-price bias. The per-match forecast only draws with the calibrated price and v3 beats it; v3 HIGH is worth less
+inside a window, not more. So no paper rule and no candidate from this work; the windows are measured nightly from tonight (forward
+log) and the card marks them unconfirmed. Next way forward (6 Dec; our history files hold last traded prices only, no book): measure on the
+recorded days how far the minute's last trade sits from the real back price by minute and price band, correct history with it, search again.
 
 ## 1. The clock (goal in the next 10 play-minutes, half-time break skipped; 5 and 15 in golden766/out/clock_tables.md)
 | minute | 0-0 | level 1-1+ | one goal in it | two+ | all, next 5 / 10 / 15 |
@@ -20,17 +20,15 @@ marked unconfirmed. Nearest candidate: the dead-time Under OFFERED (rested at th
 | 90+ added | 10.2% | 12.4% | 11.4% | 14.3% | falls each added minute: 15.1% (1st) to 9.3% (6th) |
 - Seasons: each season's curve v the rest correlates 0.63-0.90; peak band 46-55 at 0-0 in 7 of 9 seasons; trough 90+ in all 9.
 - Shape: favourite under 1.50 29.3% v 22.2% at 2.60+; over 2.5 under 1.65 30.2% v 20.7% at 2.20+. Level games: next goal home 13.0% v away 10.6%.
-- Since the last goal: within 0.2 points of the same minute and score at every gap. Substitutions: nothing (within half a point).
-- Red card: away side down +1.5 points; home side down +0.1; first 10 minutes after any red +2.0 v none (45,248 linked matches).
+- Since the last goal: nothing (within 0.2 points at every gap). Substitutions: nothing. Red card: away side down +1.5 points, home +0.1.
 - League (minute and score removed): Norway +5.2, Bundesliga +3.3, Eredivisie +2.7; Segunda -3.6, Spain -2.8, Championship -1.8, La Liga -1.7.
 
 ## 2. Against the price (history: found 2019-23, confirmed 2024-26; last traded prices, ideas only)
-2,421 minute x score x shape x window cells tried; luck line (best of 200 no-edge shuffles, 95th pct) |z| 4.13; also neighbours agree,
+Who pays: golden766/PLAN.md (written first). 2,421 minute x score x shape x window cells tried; luck line (best of 200 no-edge shuffles, 95th pct) |z| 4.13; also neighbours agree,
 2024-26 same side z 2+, and 2p per £1 on both periods. 108 windows frozen 15:30 UTC (out/golden_frozen.json); 42 thin-market windows dropped first.
 - Half-time peak 46-55: goal 27.1% v price path 25.6% (2024-26 27.2 v 26.1): priced. Opening 5 at 0-0: 22.2 v 21.3: priced.
 - DEAD 86-90 and added time (57 windows): last-traded price said 24.5% / 15.2%, goal came 21.0% / 11.4% (2024-26: 27.1/16.3 v 24.5/13.4).
 - GOLDEN two-goal margin 61-90 (50 windows): 28.1% v path 25.8% (2024-26 28.6 v 26.0); one-goal games same minutes 26.6 v 26.2.
-Who pays (written before the one-second test, PLAN.md): late-goal backers overpaying in added time; clock-sellers in decided games.
 
 ## 2b. The frozen windows at real one-second prices (14 recorded days, £10, 2% commission, offers fill only on trades through the price)
 | window | trade | how | orders | won | avg price | £ held | per £100 | halves £ | traded out £ |
@@ -43,7 +41,11 @@ Who pays (written before the one-second test, PLAN.md): late-goal backers overpa
 | control: minutes 76-85 | back Under | taken | 447 | | 1.79 | -321.38 | -7.2 | both down | |
 Lines 2.5/3.5/4.5 only (the recorder streams no 0.5/1.5), so 0-1 goal games are not in this test. Control rows were not picked and are not edges.
 
-## 3. Per-match forecast v the one-second price: running (model fitted on 2019-23 history only, judged on the 14 recorded days)
+## 3. Per-match forecast (next 10 min; fitted on 2019-23 only: minute, score, shape, since goal, the price) v the truth, log loss (lower = closer)
+- History 2024-26 (723,872 minutes, 60,786 matches): forecast 0.5517 v calibrated price 0.5529: BEATS by 0.0012 (range 0.0009-0.0015). Small.
+- Recorded one-second days (107,257 calls, 1,669 matches): forecast 0.5498 v raw one-second price 0.5566: BEATS (-0.0069); v the calibrated
+  one-second price, newer days 28 Nov-4 Dec: -0.0005 (range -0.0030 to +0.0023): LEVEL. v3 (0.5449) beats it by 0.0068: v3 stays the signal.
+- Live inputs (shots on target, corners, red cards, fitted 21-27 Nov) add nothing on 28 Nov-4 Dec (+0.0001). Not used to trade (rule 755).
 
 ## 4. Join to v3 (same recorded orders, v3's call at the order moment)
 - v3 HIGH, back the next-goal Over: inside a golden window taken -2.7 per £100 (357), offered -4.4 (206); outside -0.7 (116), +0.7 (53). Worse inside.

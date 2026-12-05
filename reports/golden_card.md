@@ -1,8 +1,10 @@
-## Golden times (766, frozen 2026-12-05 15:30 UTC; built 15:43 UTC; paper only)
+## Golden times (766, frozen 2026-12-05 15:30 UTC; built 16:10 UTC; paper only)
 
 Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick), beyond the luck line of 4.13; history chances are from Betfair last traded prices, so they are ideas until the recorded days pay. Entry = the price at which the window pays with 5% to spare after 2% commission; exit = trade out at the end of the window or hold if the goal comes.
 
-**Man Utd v Coventry** 17:00 UTC, English Premier League (favourite 59%, over 2.5 64%)
+**UNCONFIRMED: at real one-second prices (21 Nov-4 Dec) these windows lost: dead-time Under -4.9 per £100 on 363, golden Over -4.3 on 497. Watch only, no paper rule; measured nightly in reports/golden_forward.md.**
+
+**Man Utd v Coventry** 16:35 UTC, English Premier League (favourite 60%, over 2.5 63%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
@@ -18,7 +20,7 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
-**Barcelona v Celta Vigo** 20:00 UTC, Spanish La Liga (favourite 83%, over 2.5 72%)
+**Barcelona v Celta Vigo** 20:00 UTC, Spanish La Liga (favourite 83%, over 2.5 71%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
@@ -35,7 +37,23 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
-**Villarreal v Real Sociedad** 17:30 UTC, Spanish La Liga (favourite 48%, over 2.5 68%)
+**Frosinone v Inter** 17:00 UTC, Italian Serie A (favourite 66%, over 2.5 76%)
+| window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
+|---|---|---|---|---|---|---|
+| 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
+| 66-70 min, next 15 | two+ | GOLDEN | 47% | 46% | back next-goal Over at 1.55 or more | £3.96 per £10 if no goal (traded out); £10 if held to full time |
+| 71-75 min, next 15 | two+ | GOLDEN | 47% | 45% | back next-goal Over at 1.71 or more | £5.37 per £10 if no goal (traded out); £10 if held to full time |
+| 76-80 min, next 10 | two+ | GOLDEN | 35% | 33% | back next-goal Over at 2.00 or more | £4.61 per £10 if no goal (traded out); £10 if held to full time |
+| 81-85 min, next 5 | two+ | GOLDEN | 19% | 18% | back next-goal Over at 2.65 or more | £3.28 per £10 if no goal (traded out); £10 if held to full time |
+| 86-90 min, next 15 | 0-0 | DEAD | 18% | 25% | back next-goal Under at 1.29 or more, hold to the end | £10 if a goal comes (history: 18% of the time) |
+| 86-90 min, next 15 | level | DEAD | 24% | 25% | back next-goal Under at 1.38 or more, hold to the end | £10 if a goal comes (history: 24% of the time) |
+| 86-90 min, next 15 | one goal | DEAD | 25% | 25% | back next-goal Under at 1.39 or more, hold to the end | £10 if a goal comes (history: 25% of the time) |
+| added time after 90 min, next 15 | 0-0 | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
+| added time after 90 min, next 15 | level | DEAD | 12% | 16% | back next-goal Under at 1.19 or more, hold to the end | £10 if a goal comes (history: 12% of the time) |
+| added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
+| added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
+
+**Villarreal v Real Sociedad** 17:30 UTC, Spanish La Liga (favourite 47%, over 2.5 68%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
@@ -51,7 +69,7 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 
-**Lille v Auxerre** 16:15 UTC, French Ligue 1 (favourite 71%, over 2.5 55%)
+**Lille v Auxerre** 16:15 UTC, French Ligue 1 (favourite 70%, over 2.5 55%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
@@ -84,22 +102,6 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 
-**Frosinone v Inter** 17:00 UTC, Italian Serie A (favourite 65%, over 2.5 77%)
-| window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
-|---|---|---|---|---|---|---|
-| 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
-| 66-70 min, next 15 | two+ | GOLDEN | 47% | 46% | back next-goal Over at 1.55 or more | £3.96 per £10 if no goal (traded out); £10 if held to full time |
-| 71-75 min, next 15 | two+ | GOLDEN | 47% | 45% | back next-goal Over at 1.71 or more | £5.37 per £10 if no goal (traded out); £10 if held to full time |
-| 76-80 min, next 10 | two+ | GOLDEN | 35% | 33% | back next-goal Over at 2.00 or more | £4.61 per £10 if no goal (traded out); £10 if held to full time |
-| 81-85 min, next 5 | two+ | GOLDEN | 19% | 18% | back next-goal Over at 2.65 or more | £3.28 per £10 if no goal (traded out); £10 if held to full time |
-| 86-90 min, next 15 | 0-0 | DEAD | 18% | 25% | back next-goal Under at 1.29 or more, hold to the end | £10 if a goal comes (history: 18% of the time) |
-| 86-90 min, next 15 | level | DEAD | 24% | 25% | back next-goal Under at 1.38 or more, hold to the end | £10 if a goal comes (history: 24% of the time) |
-| 86-90 min, next 15 | one goal | DEAD | 25% | 25% | back next-goal Under at 1.39 or more, hold to the end | £10 if a goal comes (history: 25% of the time) |
-| added time after 90 min, next 15 | 0-0 | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
-| added time after 90 min, next 15 | level | DEAD | 12% | 16% | back next-goal Under at 1.19 or more, hold to the end | £10 if a goal comes (history: 12% of the time) |
-| added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
-| added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
-
 **Napoli v Lecce** 19:45 UTC, Italian Serie A (favourite 73%, over 2.5 66%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
@@ -117,7 +119,7 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
-**Nottm Forest v Brighton** 17:30 UTC, English Premier League (favourite 42%, over 2.5 48%)
+**Nottm Forest v Brighton** 17:30 UTC, English Premier League (favourite 42%, over 2.5 47%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
@@ -149,7 +151,7 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 
-**Manta FC v Mushuc Runa** 19:00 UTC, Ecuadorian Serie A (favourite 40%, over 2.5 67%)
+**Manta FC v Mushuc Runa** 19:00 UTC, Ecuadorian Serie A (favourite 42%, over 2.5 67%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
@@ -181,7 +183,7 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 
-**Basaksehir v Fenerbahce** 16:00 UTC, Turkish Super League (favourite 58%, over 2.5 65%)
+**CDT Real Oruro v Real Tomayapo** 19:30 UTC, Bolivian Liga de Futbol Profesional (favourite 57%, over 2.5 69%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
