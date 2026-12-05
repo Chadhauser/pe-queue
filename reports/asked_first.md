@@ -1,6 +1,6 @@
 ALL RECORDING, nothing needs you
-As of 05 Dec 12:05 UK. The asker checks 75 things every 5 min, plus 34 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 7.8 GB at 04:18Z; biggest process 5.9 GB (python3, killed) at 09:22Z; kills: 0 server-wide, 3 inside a capped box (last 11:47Z python3 3.1 GB in its box); swap 1.8 GB. Research is capped at 10 GB (order 741).
+As of 05 Dec 12:25 UK. The asker checks 75 things every 5 min, plus 34 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 7.8 GB at 04:18Z; biggest process 5.9 GB (python3, killed) at 09:22Z; kills: 0 server-wide, 3 inside a capped box (last 11:47Z python3 3.1 GB in its box); swap 1.9 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 4 breakdowns (0 critical, 4 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 6, ESPN facts 0. Slowest fix: s755fbou 41 min. Missed target: none.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): espn.
 Daily (the last line of each day; today updates every pass):
@@ -26,20 +26,20 @@ COULD NOT FIX
 - Paused on purpose and silent (not acted on): desk, player
 
 NEXT 3 HOURS
-- football: 153 events start (first 12:15). Recorded now, of those inside each feed's window: fast stream 59/59; order book 75/75; extra market types 35/35
-- racing: 5 events start (first 12:06). Recorded now, of those inside each feed's window: fast stream 2/2; racing recorder 4/4
-- tennis: 4 events start (first 12:30). Recorded now, of those inside each feed's window: tennis prices 4/4
+- football: 158 events start (first 12:30). Recorded now, of those inside each feed's window: fast stream 59/59; order book 154/154; extra market types 34/34
+- racing: 6 events start (first 12:35). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 4/4
+- tennis: 5 events start (first 12:30). Recorded now, of those inside each feed's window: tennis prices 5/5
 - cricket: 2 events start (first 12:30). Recorded now, of those inside each feed's window: cricket prices 2/2
-- In play now (football match odds): fast stream 40/40; order book 40/40
-- For information (they do not list every match): Smarkets 0/153; Matchbook 52/153; live facts 35/35
-- Kick-offs in the last 3 h: 47 of 48 football matches had a stream price at the off (42 with a tick in the last 30 s). Not priced, e.g.: KCB v Mara Sugar FC
+- In play now (football match odds): fast stream 34/34; order book 34/34
+- For information (they do not list every match): Smarkets 0/158; Matchbook 56/158; live facts 44/44
+- Kick-offs in the last 3 h: 48 of 49 football matches had a stream price at the off (43 with a tick in the last 30 s). Not priced, e.g.: KCB v Mara Sugar FC
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
-- 02 Dec: 111 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 02 Dec: 110 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 03 Dec: 115 on time, 0 late, 1 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 04 Dec: 177 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
-- 05 Dec: 90 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 05 Dec: 91 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - The asker may restart the dry runner only while it is proved dry: yes (switch off, supervisor runs only t1_live.py, which locks itself to dry; every placer call in it is dry).
 
 FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5, first fix 10 min; minor: noticed 30, fixed 60)
@@ -48,5 +48,5 @@ FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5
 - mbvol (minor): frozen 07:20:55, noticed +19.1 min, first fix +24.2 min, fixed +29.1 min: PASS
 - iptape (critical, re-test): frozen 07:51:03, noticed +3.0 min, first fix +4.1 min, fixed +6.0 min: PASS
 
-Checks: database 47/100 connections, up since 03 Dec 05:29; disk 698 GB free; memory 10.3 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 12:05.
-Watchman/breaks lines read this pass: 7; checked; checked; ack; checked; checked; ack; ack
+Checks: database 47/100 connections, up since 03 Dec 05:29; disk 695 GB free; memory 11.6 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 12:05.
+Watchman/breaks lines read this pass: 8; checked; checked; ack; ack; checked; checked; ack; ack
