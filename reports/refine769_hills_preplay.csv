@@ -1,0 +1,272 @@
+selection,when,price,side,ticks_inside,rest_min,exit,find_fills,find_per100,find_h1,find_h2,t,luck_line_per100,clear_of_luck,conf_fills,conf_per100,conf_h1,conf_h2,confirmed
+MO draw,60-31 before,2-2.99,lay,1,3,hold,268.0,23.82,26.42,21.31,3.75,29.24,False,102.0,1.0,-20.68,14.99,False
+MO draw,60-31 before,2-2.99,lay,2,10,hold,257.0,21.96,20.64,23.06,3.27,30.93,False,134.0,10.65,-0.55,18.46,False
+MO draw,60-31 before,2-2.99,lay,1,2,hold,209.0,22.13,25.31,18.93,3.02,33.78,False,86.0,5.48,-15.54,19.22,False
+MO draw,60-31 before,2-2.99,lay,1,10,hold,507.0,15.21,17.49,13.0,3.0,23.34,False,243.0,6.82,-7.11,16.72,False
+MO draw,60-31 before,2-2.99,lay,0,3,hold,533.0,14.05,20.18,8.08,2.85,22.71,False,253.0,4.87,1.82,7.03,False
+MO draw,60-31 before,2-2.99,lay,1,5,hold,358.0,16.64,20.23,13.14,2.79,27.43,False,150.0,5.55,-17.8,19.86,False
+MO draw,60-31 before,2-2.99,lay,0,10,hold,901.3,9.78,16.84,2.63,2.49,18.09,False,434.2,5.02,0.51,8.39,False
+MO draw,60-31 before,2-2.99,lay,2,5,hold,160.0,20.98,19.26,22.55,2.44,39.62,False,67.0,8.55,-7.63,17.0,False
+MO draw,60-31 before,2-2.99,lay,0,5,hold,672.0,10.88,18.2,3.52,2.41,20.79,False,326.0,7.03,1.11,11.31,False
+MO draw,30-11 before,2-2.99,lay,0,10,hold,991.1,8.42,5.08,12.31,2.21,17.56,False,614.8,-1.13,-4.0,1.16,False
+MO draw,30-11 before,2-2.99,lay,1,3,hold,284.0,15.14,8.86,21.17,2.19,31.79,False,164.0,2.44,-2.34,6.46,False
+MO draw,30-11 before,2-2.99,lay,1,10,hold,615.0,10.54,5.54,15.84,2.18,22.25,False,371.0,2.71,-0.76,5.47,False
+OU25 over,10-2 before,1.01-1.49,lay,1,10,hold,901.9,21.6,20.13,23.9,2.09,47.64,False,936.6,-2.29,0.61,-4.68,False
+MO draw,30-11 before,2-2.99,lay,1,5,hold,385.0,12.45,6.74,18.13,2.06,27.83,False,236.0,0.75,-2.77,3.72,False
+MO draw,60-31 before,2-2.99,lay,0,2,hold,415.0,11.68,17.88,5.85,2.05,26.25,False,202.0,3.25,-0.2,5.52,False
+MO draw,30-11 before,2-2.99,lay,1,2,hold,216.0,15.83,8.48,23.6,2.01,36.32,False,122.0,7.63,1.89,12.66,False
+MO draw,30-11 before,2-2.99,lay,0,5,hold,734.0,8.85,5.68,12.32,2.0,20.36,False,456.0,-1.77,-2.77,-0.87,False
+OU25 over,10-2 before,1.01-1.49,lay,2,10,hold,409.2,31.31,35.5,25.42,1.95,73.8,False,442.1,-2.2,-0.48,-3.66,False
+OU25 over,10-2 before,1.01-1.49,lay,1,5,hold,716.6,22.69,19.24,28.21,1.94,53.86,False,739.6,-0.31,3.71,-3.6,False
+MO draw,30-11 before,2-2.99,lay,2,10,hold,343.0,12.41,4.71,20.62,1.92,29.77,False,201.0,4.16,-2.45,8.81,False
+FHG05 under,30-11 before,3-4.99,lay,1,10,hold,1939.8,4.22,3.45,5.57,1.82,10.66,False,1761.1,-0.87,-1.01,-0.7,False
+MO draw,30-11 before,2-2.99,lay,2,5,hold,183.0,15.26,11.32,19.24,1.76,40.0,False,111.0,8.57,-1.27,16.06,False
+MO draw,60-31 before,2-2.99,lay,0,1,hold,234.0,12.91,18.3,7.42,1.72,34.56,False,111.0,-1.73,-8.41,3.0,False
+MO draw,30-11 before,2-2.99,lay,3,10,hold,209.0,14.31,6.0,21.51,1.72,38.21,False,109.0,15.01,8.69,19.98,False
+MO draw,10-2 before,3-4.99,lay,1,1,hold,3792.0,2.83,2.6,3.13,1.7,7.69,False,3733.0,0.81,2.44,-0.75,False
+MO draw,10-2 before,3-4.99,lay,1,3,hold,8100.0,1.94,1.74,2.19,1.69,5.3,False,7919.0,-0.52,1.11,-2.04,False
+OU25 over,10-2 before,1.01-1.49,lay,0,10,hold,1468.3,13.39,12.42,14.97,1.69,36.46,False,1514.0,-5.8,-3.33,-7.83,False
+MO draw,30-11 before,2-2.99,lay,0,3,hold,581.0,8.33,5.41,11.47,1.67,22.97,False,350.0,0.34,0.73,-0.01,False
+OU25 under,60-31 before,3-4.99,back,2,10,hold,309.0,28.75,26.73,32.22,1.67,79.12,False,308.0,6.19,15.53,-4.3,False
+OU35 over,10-2 before,3-4.99,lay,2,2,hold,677.0,6.39,7.57,5.27,1.63,18.0,False,810.0,-0.21,2.81,-3.5,False
+OU35 under,60-31 before,1.01-1.49,back,1,2,hold,825.9,5.67,1.85,9.6,1.63,15.99,False,702.8,4.72,9.87,0.27,False
+OU25 over,10-2 before,1.01-1.49,lay,0,5,hold,1275.9,13.74,10.46,19.2,1.62,39.05,False,1315.5,-4.23,-1.16,-6.76,False
+OU25 over,10-2 before,1.01-1.49,lay,1,1,hold,304.6,28.55,27.43,30.31,1.6,82.13,False,284.2,4.48,7.11,2.49,False
+OU25 over,10-2 before,1.01-1.49,lay,1,2,hold,445.9,23.68,22.81,24.99,1.6,67.99,False,445.9,0.74,10.77,-6.85,False
+MO draw,30-11 before,2-2.99,lay,0,1,hold,252.0,11.72,1.82,22.62,1.58,34.15,False,168.0,-0.41,2.06,-2.5,False
+OU25 over,10-2 before,1.01-1.49,lay,2,5,hold,327.9,27.99,31.15,23.45,1.58,81.64,False,363.4,-2.54,3.69,-7.61,False
+OU25 over,10-2 before,1.01-1.49,lay,1,3,hold,580.3,19.81,18.44,21.91,1.55,58.9,False,581.2,-1.25,3.68,-5.0,False
+MO draw,30-11 before,2-2.99,lay,0,2,hold,449.0,8.56,3.56,14.14,1.51,26.1,False,273.0,-1.37,-0.75,-1.93,False
+MO dog,60-31 before,5-9.99,back,0,1,"offer 1 tick(s) back, else take at the off",3582.0,10.42,11.29,9.3,1.5,31.86,False,2564.0,-1.77,-6.35,2.66,False
+MO draw,10-2 before,3-4.99,lay,2,10,hold,4426.7,2.26,1.43,3.29,1.45,7.19,False,4282.8,-1.34,-1.71,-0.99,False
+OU35 over,10-2 before,3-4.99,lay,2,3,hold,954.0,4.86,4.91,4.81,1.45,15.41,False,1095.0,-0.02,3.13,-3.62,False
+BTTS yes,10-2 before,2-2.99,back,0,2,hold,854.1,9.26,8.86,9.84,1.43,29.83,False,968.4,-0.55,11.11,-10.7,False
+MO dog,60-31 before,5-9.99,back,0,1,take at the off,3582.0,9.88,10.73,8.8,1.42,31.93,False,2564.0,-1.39,-5.51,2.59,False
+FHG05 under,30-11 before,3-4.99,lay,0,10,hold,2939.5,2.65,3.02,1.96,1.4,8.68,False,2654.4,-1.75,-2.03,-1.43,False
+OU25 under,60-31 before,3-4.99,back,1,10,hold,670.0,15.41,16.72,13.29,1.38,51.24,False,596.0,0.59,8.28,-6.79,False
+MO dog,60-31 before,5-9.99,back,0,1,hold,3582.0,9.59,9.12,10.19,1.37,32.25,False,2564.0,-2.02,-5.88,1.71,False
+OU25 over,30-11 before,1.01-1.49,lay,1,10,hold,1208.8,11.74,5.94,21.72,1.37,39.43,False,1270.7,0.62,7.26,-5.9,False
+MO draw,10-2 before,2-2.99,lay,2,10,hold,306.0,9.31,2.2,16.7,1.35,31.66,False,147.0,4.29,-0.29,5.83,False
+OU25 under,30-11 before,3-4.99,back,2,10,hold,474.0,17.7,5.33,40.46,1.32,61.7,False,518.0,-16.0,-11.51,-20.28,False
+MO dog,30-11 before,5-9.99,back,2,10,hold,2949.0,10.19,0.2,23.01,1.31,35.82,False,2848.0,1.27,1.03,1.52,False
+OU25 over,60-31 before,1.01-1.49,lay,0,10,hold,1794.9,9.02,12.14,2.92,1.31,31.78,False,1533.0,1.02,1.8,0.32,False
+MO draw,10-2 before,2-2.99,lay,2,5,hold,246.0,9.85,7.1,12.73,1.29,35.22,False,107.0,-0.85,-4.29,0.43,False
+MO draw,10-2 before,3-4.99,lay,2,5,hold,3610.5,2.23,1.28,3.37,1.29,7.96,False,3416.1,-1.85,-1.63,-2.06,False
+MO draw,10-2 before,2-2.99,lay,0,3,hold,578.0,6.38,4.04,8.72,1.27,23.16,False,297.0,6.94,-1.33,10.83,False
+MO draw,10-2 before,2-2.99,lay,1,5,hold,449.0,7.24,0.7,14.05,1.27,26.32,False,199.0,5.44,-4.83,9.98,False
+OU25 under,60-31 before,3-4.99,back,0,10,hold,1104.0,10.52,8.29,14.49,1.25,38.82,False,917.0,-2.08,6.05,-9.16,False
+OU25 over,10-2 before,1.01-1.49,lay,2,3,hold,218.6,26.04,27.06,24.62,1.22,98.45,False,227.1,-3.22,7.51,-11.83,False
+BTTS yes,10-2 before,2-2.99,back,0,10,hold,1677.8,5.59,3.63,8.29,1.21,21.2,False,1893.7,0.22,8.05,-6.88,False
+MO draw,10-2 before,2-2.99,lay,1,3,hold,339.0,7.9,2.49,12.96,1.2,30.23,False,149.0,6.56,4.0,7.63,False
+MO dog,60-31 before,5-9.99,back,3,10,hold,1767.0,12.33,14.7,9.39,1.2,47.36,False,1235.0,-0.51,-5.99,5.82,False
+BTTS yes,10-2 before,2-2.99,back,0,3,hold,1143.4,6.72,4.74,9.56,1.2,25.72,False,1270.6,0.63,12.64,-10.3,False
+FHG05 under,30-11 before,3-4.99,lay,1,5,hold,1166.8,3.58,3.09,4.5,1.2,13.77,False,1049.9,-1.89,-1.65,-2.17,False
+MO dog,60-31 before,5-9.99,back,3,10,"offer 1 tick(s) back, else take at the off",1767.0,12.06,15.12,8.27,1.19,46.81,False,1235.0,0.13,-5.67,6.82,False
+MO dog,60-31 before,5-9.99,back,3,10,"offer 2 tick(s) back, else take at the off",1767.0,12.06,15.12,8.27,1.19,46.81,False,1235.0,0.13,-5.67,6.82,False
+MO dog,60-31 before,5-9.99,back,3,10,"offer 3 tick(s) back, else take at the off",1767.0,12.06,15.12,8.27,1.19,46.81,False,1235.0,0.13,-5.67,6.82,False
+MO dog,60-31 before,5-9.99,back,3,10,take at the off,1767.0,12.06,15.12,8.27,1.19,46.81,False,1235.0,0.13,-5.67,6.82,False
+OU15 over,30-11 before,1.5-1.99,lay,0,5,hold,1031.2,8.36,2.89,16.5,1.19,32.37,False,959.6,-10.25,-6.6,-13.52,False
+OU25 over,10-2 before,1.01-1.49,lay,3,10,hold,180.7,29.42,43.34,10.52,1.19,113.88,False,168.6,-0.82,5.27,-7.09,False
+FHG05 under,60-31 before,2-2.99,lay,0,3,hold,247.4,9.66,5.31,15.01,1.18,37.68,False,104.9,6.69,-2.71,16.1,False
+MO draw,60-31 before,3-4.99,lay,3,2,hold,427.5,5.61,7.27,3.6,1.17,22.16,False,347.7,-0.99,8.48,-9.79,False
+MO draw,60-31 before,3-4.99,lay,2,1,hold,770.9,4.16,5.77,2.22,1.15,16.66,False,688.1,-4.44,2.13,-10.54,False
+OU35 over,10-2 before,3-4.99,lay,2,5,hold,1207.8,3.41,3.12,3.69,1.13,13.91,False,1400.5,0.28,2.81,-2.63,False
+MO fav,60-31 before,1.5-1.99,lay,3,1,hold,882.8,7.67,5.82,10.66,1.12,31.47,False,687.0,9.12,5.39,14.15,False
+MO draw,10-2 before,2-2.99,lay,0,5,hold,712.0,5.13,1.49,9.09,1.12,21.01,False,378.0,5.31,-0.32,8.23,False
+OU15 over,30-11 before,1.5-1.99,lay,1,5,hold,660.2,9.92,0.76,22.1,1.12,40.93,False,633.7,-6.48,-6.22,-6.71,False
+OU25 under,30-11 before,3-4.99,back,1,10,hold,1011.0,10.07,1.97,25.71,1.12,41.42,False,997.0,-8.12,-0.53,-15.85,False
+BTTS yes,10-2 before,2-2.99,back,0,1,hold,486.0,9.6,6.28,14.82,1.12,39.58,False,589.0,2.28,16.7,-10.35,False
+BTTS yes,10-2 before,2-2.99,back,1,10,hold,1120.4,6.41,5.06,8.43,1.12,26.37,False,1292.9,2.68,10.88,-4.43,False
+FHG05 under,60-31 before,2-2.99,lay,1,3,hold,196.0,10.34,6.71,15.19,1.12,42.54,False,87.0,9.28,2.36,17.04,False
+FHG15 over,30-11 before,2-2.99,lay,1,10,hold,2783.5,2.99,0.62,6.6,1.11,12.41,False,2553.5,-0.23,1.95,-2.57,False
+OU25 over,10-2 before,1.01-1.49,lay,2,2,hold,160.5,27.63,28.91,25.82,1.1,115.85,False,156.8,-1.88,12.57,-14.39,False
+OU25 under,10-2 before,2-2.99,back,2,1,hold,606.0,9.33,5.35,14.18,1.09,39.52,False,720.0,1.07,7.97,-7.6,False
+OU35 over,10-2 before,3-4.99,lay,3,3,hold,321.6,6.26,6.18,6.36,1.08,26.61,False,381.6,1.5,7.5,-6.96,False
+MO dog,60-31 before,5-9.99,back,3,10,"offer 5 tick(s) back, else take at the off",1767.0,10.78,12.79,8.28,1.07,46.52,False,1235.0,-0.34,-6.39,6.63,False
+OU35 under,10-2 before,1.01-1.49,back,2,3,hold,530.2,4.76,5.21,4.4,1.07,20.58,False,612.8,1.34,2.17,0.42,False
+OU25 under,30-11 before,3-4.99,back,2,5,hold,237.0,19.96,3.15,54.22,1.06,86.78,False,265.0,-15.88,-15.6,-16.15,False
+FHG05 under,10-2 before,3-4.99,lay,1,5,hold,2887.4,2.06,1.87,2.33,1.06,8.91,False,2815.2,-1.24,-0.88,-1.62,False
+MO fav,60-31 before,1.01-1.49,lay,2,3,hold,765.0,12.2,20.45,0.15,1.05,53.31,False,552.0,-3.43,-11.71,7.33,False
+MO draw,10-2 before,3-4.99,lay,2,3,hold,2644.1,2.12,0.6,3.8,1.05,9.31,False,2488.6,-1.63,-2.04,-1.27,False
+FHG05 over,10-2 before,1.01-1.49,back,0,2,hold,2200.2,2.24,3.22,0.77,1.05,9.8,False,1911.0,-2.08,0.51,-4.87,False
+BTTS yes,10-2 before,2-2.99,back,0,5,hold,1428.5,5.16,2.94,8.23,1.03,22.96,False,1602.0,-1.32,7.8,-9.6,False
+FHG05 under,10-2 before,3-4.99,lay,2,5,hold,1511.0,2.78,2.95,2.55,1.03,12.4,False,1561.9,0.18,-0.77,1.17,False
+MO draw,10-2 before,3-4.99,lay,1,2,hold,6463.0,1.32,1.21,1.46,1.02,5.97,False,6203.0,-0.22,1.47,-1.83,False
+MO dog,10-2 before,5-9.99,back,1,3,hold,2600.0,8.18,3.46,13.87,1.01,37.45,False,2692.0,8.84,13.4,4.62,False
+OU15 under,60-31 before,3-4.99,back,2,5,"offer 3 tick(s) back, else take at the off",436.0,7.74,0.27,13.89,1.01,35.28,False,379.0,4.16,11.98,-4.78,False
+OU15 under,60-31 before,3-4.99,back,2,5,take at the off,436.0,7.75,0.11,14.05,1.01,35.29,False,379.0,3.91,11.77,-5.06,False
+OU25 over,60-31 before,1.01-1.49,lay,3,10,hold,183.9,24.9,34.53,5.28,1.01,113.64,False,160.5,-4.03,1.74,-11.94,False
+OU25 over,30-11 before,1.01-1.49,lay,0,10,hold,2039.6,6.4,0.15,17.7,1.01,29.25,False,2056.8,-4.7,2.36,-11.27,False
+OU15 under,60-31 before,3-4.99,back,2,5,"offer 5 tick(s) back, else take at the off",436.0,7.66,0.14,13.85,1.0,35.29,False,379.0,3.93,11.77,-5.02,False
+OU35 over,10-2 before,3-4.99,lay,2,10,hold,1308.0,2.92,2.32,3.55,1.0,13.43,False,1491.4,0.54,2.12,-1.26,False
+MO draw,10-2 before,3-4.99,lay,2,1,hold,1041.2,3.16,1.66,4.77,0.99,14.66,False,999.3,-1.55,0.13,-3.15,False
+MO draw,10-2 before,2-2.99,lay,0,2,hold,439.0,5.7,4.82,6.57,0.98,26.66,False,228.0,8.46,-0.6,12.99,False
+OU15 over,10-2 before,1.5-1.99,lay,2,2,hold,190.0,16.18,4.31,36.07,0.98,76.16,False,177.0,1.65,2.24,1.03,False
+OU25 under,30-11 before,3-4.99,back,0,3,hold,781.0,9.87,1.01,27.5,0.98,46.41,False,674.0,-3.37,7.77,-15.26,False
+OU25 under,10-2 before,2-2.99,back,3,1,hold,254.5,13.34,8.65,18.83,0.98,62.4,False,260.9,2.95,13.04,-12.37,False
+OU25 over,30-11 before,1.01-1.49,lay,2,10,hold,501.0,13.27,11.02,17.19,0.97,62.73,False,591.0,6.34,13.62,-1.94,False
+BTTS yes,30-11 before,2-2.99,back,0,1,hold,533.0,7.83,5.0,11.9,0.96,37.71,False,505.0,0.29,7.49,-7.17,False
+MO dog,10-2 before,5-9.99,back,2,5,"offer 1 tick(s) back, else take at the off",1410.0,10.51,12.11,8.66,0.95,51.13,False,1488.0,10.13,30.71,-8.25,False
+MO dog,10-2 before,5-9.99,back,2,5,"offer 2 tick(s) back, else take at the off",1410.0,10.51,12.11,8.66,0.95,51.13,False,1488.0,10.13,30.71,-8.25,False
+MO dog,10-2 before,5-9.99,back,2,5,take at the off,1410.0,10.51,12.11,8.66,0.95,51.13,False,1488.0,10.13,30.71,-8.25,False
+MO dog,10-2 before,5-9.99,back,2,10,"offer 1 tick(s) back, else take at the off",1840.0,9.22,12.18,5.78,0.95,44.78,False,1887.0,7.76,25.2,-8.58,False
+MO dog,10-2 before,5-9.99,back,2,10,"offer 2 tick(s) back, else take at the off",1840.0,9.22,12.18,5.78,0.95,44.78,False,1887.0,7.76,25.2,-8.58,False
+MO dog,10-2 before,5-9.99,back,2,10,take at the off,1840.0,9.22,12.18,5.78,0.95,44.78,False,1887.0,7.76,25.2,-8.58,False
+OU15 over,10-2 before,1.5-1.99,lay,2,3,hold,258.9,13.35,8.24,21.3,0.95,64.94,False,229.7,-2.0,-4.21,0.06,False
+OU35 over,60-31 before,3-4.99,lay,1,2,hold,881.0,3.35,2.39,4.19,0.95,16.23,False,776.0,2.72,9.04,-3.73,False
+BTTS yes,10-2 before,2-2.99,back,1,3,hold,715.1,6.86,6.11,8.04,0.95,33.18,False,823.4,2.4,14.75,-8.67,False
+FHG05 under,10-2 before,3-4.99,lay,0,2,hold,2550.0,1.93,2.33,1.33,0.95,9.35,False,2381.0,-3.64,-3.49,-3.81,False
+MO dog,10-2 before,5-9.99,back,2,5,hold,1410.0,10.43,12.11,8.5,0.94,51.13,False,1488.0,9.98,30.4,-8.25,False
+MO dog,10-2 before,5-9.99,back,2,10,hold,1840.0,9.16,12.18,5.65,0.94,44.78,False,1887.0,7.65,24.96,-8.58,False
+OU25 over,30-11 before,1.01-1.49,lay,1,5,hold,727.7,10.22,1.32,24.97,0.94,50.0,False,762.6,0.35,9.97,-8.89,False
+FHG05 under,60-31 before,3-4.99,lay,1,10,hold,791.6,3.47,5.42,0.09,0.94,16.94,False,656.4,0.53,1.43,-0.53,False
+FHG05 under,10-2 before,3-4.99,lay,2,3,hold,1213.0,2.83,3.51,1.9,0.94,13.85,False,1238.0,0.76,-0.57,2.3,False
+FHG05 under,10-2 before,3-4.99,lay,2,10,hold,1559.8,2.49,2.65,2.26,0.94,12.26,False,1605.6,-0.1,0.01,-0.22,False
+MO dog,10-2 before,5-9.99,back,2,5,"offer 5 tick(s) back, else take at the off",1410.0,10.31,11.61,8.82,0.93,51.08,False,1488.0,10.2,30.86,-8.25,False
+MO dog,10-2 before,5-9.99,back,2,10,"offer 3 tick(s) back, else take at the off",1840.0,9.06,11.79,5.9,0.93,44.74,False,1887.0,7.82,25.31,-8.58,False
+MO dog,10-2 before,5-9.99,back,2,10,"offer 5 tick(s) back, else take at the off",1840.0,9.07,11.79,5.91,0.93,44.74,False,1887.0,7.82,25.32,-8.58,False
+BTTS yes,10-2 before,2-2.99,back,1,5,hold,917.3,5.89,3.63,9.39,0.93,29.14,False,1057.8,0.28,11.27,-9.34,False
+FHG05 under,10-2 before,3-4.99,lay,0,3,hold,3277.6,1.67,2.01,1.17,0.93,8.26,False,3060.8,-2.84,-2.59,-3.12,False
+OU35 over,60-31 before,3-4.99,lay,0,2,hold,1456.0,2.46,0.33,4.5,0.9,12.59,False,1284.0,2.25,8.05,-3.14,False
+FHG05 under,30-11 before,3-4.99,lay,0,5,hold,1671.8,2.25,2.65,1.49,0.9,11.51,False,1515.6,-3.42,-3.56,-3.25,False
+FHG05 under,10-2 before,3-4.99,lay,0,5,hold,3990.9,1.47,1.48,1.45,0.9,7.52,False,3780.1,-2.76,-1.81,-3.72,False
+OU35 over,10-2 before,3-4.99,lay,3,5,hold,438.2,4.52,1.36,7.76,0.89,23.31,False,512.9,0.8,6.18,-6.23,False
+MO dog,60-31 before,2-2.99,back,3,1,hold,390.2,10.7,8.34,14.3,0.88,55.71,False,275.0,9.81,6.12,14.77,False
+MO dog,10-2 before,5-9.99,back,1,5,hold,3344.0,6.26,3.78,9.27,0.88,32.78,False,3416.0,8.96,14.19,4.1,False
+FHG05 under,10-2 before,3-4.99,lay,1,10,hold,3111.7,1.63,1.39,1.97,0.87,8.62,False,3027.5,-1.54,-0.58,-2.55,False
+MO draw,10-2 before,2-2.99,lay,0,1,hold,263.0,6.44,6.46,6.43,0.86,34.3,False,151.0,7.57,-0.3,11.47,False
+MO draw,10-2 before,2-2.99,lay,1,2,hold,247.0,6.69,3.23,9.79,0.86,35.75,False,105.0,9.13,0.23,13.03,False
+MO dog,10-2 before,5-9.99,back,1,5,"offer 1 tick(s) back, else take at the off",3344.0,6.12,3.62,9.15,0.86,32.75,False,3416.0,9.15,14.51,4.16,False
+MO dog,10-2 before,5-9.99,back,1,5,"offer 5 tick(s) back, else take at the off",3344.0,6.15,3.67,9.15,0.86,32.75,False,3416.0,9.18,14.58,4.16,False
+MO dog,10-2 before,5-9.99,back,1,5,take at the off,3344.0,6.12,3.62,9.15,0.86,32.75,False,3416.0,9.15,14.51,4.16,False
+OU15 over,10-2 before,1.5-1.99,lay,2,10,hold,385.6,9.85,9.29,10.74,0.86,52.96,False,331.4,-9.49,-13.5,-5.68,False
+OU15 over,10-2 before,1.5-1.99,lay,3,5,hold,167.7,15.21,4.74,32.37,0.86,81.35,False,98.9,-14.19,-14.03,-14.36,False
+OU25 over,60-31 before,1.01-1.49,lay,0,5,hold,1286.3,6.88,9.96,1.11,0.86,36.86,False,1058.7,4.39,8.82,0.46,False
+OU25 under,60-31 before,3-4.99,back,0,5,hold,735.0,8.8,8.22,9.82,0.86,47.22,False,580.0,-2.46,4.69,-8.82,False
+MO dog,10-2 before,5-9.99,back,1,5,"offer 2 tick(s) back, else take at the off",3344.0,6.04,3.42,9.21,0.85,32.74,False,3416.0,9.21,14.63,4.15,False
+MO dog,10-2 before,5-9.99,back,1,5,"offer 3 tick(s) back, else take at the off",3344.0,6.04,3.41,9.21,0.85,32.74,False,3416.0,9.04,14.28,4.16,False
+OU25 under,10-2 before,2-2.99,back,3,2,hold,388.4,9.22,6.35,12.41,0.85,49.98,False,413.8,0.54,5.94,-7.76,False
+FHG05 under,60-31 before,2-2.99,lay,0,2,hold,172.7,8.39,2.04,15.33,0.85,45.43,False,70.8,1.7,-11.88,15.64,False
+FHG05 under,10-2 before,3-4.99,lay,0,10,hold,4560.0,1.31,1.06,1.67,0.85,7.05,False,4343.5,-2.66,-1.06,-4.3,False
+MO dog,60-31 before,2-2.99,back,3,2,hold,675.0,7.59,9.54,4.82,0.83,42.16,False,507.0,1.53,-5.02,9.87,False
+OU35 under,60-31 before,1.01-1.49,back,2,3,hold,315.4,4.87,2.88,6.77,0.83,26.97,False,321.7,4.37,6.34,2.2,False
+MO dog,10-2 before,5-9.99,back,3,10,hold,822.0,12.33,16.33,7.94,0.82,68.81,False,854.0,13.97,33.92,-7.04,False
+MO dog,10-2 before,5-9.99,back,3,10,"offer 1 tick(s) back, else take at the off",822.0,12.33,16.33,7.94,0.82,68.81,False,854.0,14.1,34.17,-7.04,False
+MO dog,10-2 before,5-9.99,back,3,10,"offer 2 tick(s) back, else take at the off",822.0,12.33,16.33,7.94,0.82,68.81,False,854.0,14.1,34.17,-7.04,False
+MO dog,10-2 before,5-9.99,back,3,10,"offer 3 tick(s) back, else take at the off",822.0,12.33,16.33,7.94,0.82,68.81,False,854.0,14.1,34.17,-7.04,False
+MO dog,10-2 before,5-9.99,back,3,10,take at the off,822.0,12.33,16.33,7.94,0.82,68.81,False,854.0,14.1,34.17,-7.04,False
+OU15 over,10-2 before,1.5-1.99,lay,2,5,hold,340.7,9.96,7.22,14.18,0.81,56.55,False,287.5,-4.72,-8.1,-1.22,False
+MO dog,10-2 before,5-9.99,back,3,10,"offer 5 tick(s) back, else take at the off",822.0,11.98,15.42,8.2,0.8,68.68,False,854.0,14.1,34.18,-7.04,False
+BTTS yes,10-2 before,2-2.99,back,1,2,hold,528.4,6.72,10.03,1.14,0.8,38.74,False,624.4,2.21,14.92,-8.8,False
+FHG05 under,30-11 before,2-2.99,lay,0,2,hold,338.6,5.58,3.18,10.46,0.8,32.15,False,197.9,3.04,8.05,-2.93,False
+BTTS yes,60-31 before,2-2.99,lay,3,3,hold,228.4,8.25,14.88,2.04,0.79,48.0,False,210.8,3.8,-2.86,11.01,False
+BTTS no,60-31 before,2-2.99,back,1,1,hold,527.0,7.12,1.88,13.87,0.79,41.24,False,611.0,-0.51,-3.77,2.37,False
+MO draw,60-31 before,3-4.99,lay,2,2,hold,1406.3,2.13,2.69,1.46,0.78,12.61,False,1153.0,-1.82,3.58,-7.37,False
+OU15 over,30-11 before,1.5-1.99,lay,0,2,hold,578.7,7.29,5.47,10.21,0.78,42.97,False,524.1,-7.76,-4.94,-10.36,False
+FHG05 under,60-31 before,3-4.99,lay,2,10,hold,394.7,4.13,6.11,0.77,0.78,24.27,False,324.5,1.86,1.76,1.98,False
+MO fav,30-11 before,1.01-1.49,lay,3,3,hold,175.7,17.91,21.31,14.33,0.77,107.53,False,164.6,-9.78,-14.6,-4.86,False
+MO dog,60-31 before,5-9.99,back,2,10,"offer 1 tick(s) back, else take at the off",3315.0,5.53,2.81,8.91,0.76,33.37,False,2567.0,-0.56,-8.44,8.36,False
+MO dog,60-31 before,5-9.99,back,2,10,take at the off,3315.0,5.53,2.81,8.91,0.76,33.37,False,2567.0,-0.56,-8.44,8.36,False
+OU25 under,30-11 before,1.5-1.99,back,2,1,hold,502.0,5.28,5.95,4.35,0.76,32.17,False,571.0,-10.04,-13.2,-6.69,False
+FHG15 over,10-2 before,3-4.99,lay,0,1,hold,713.0,3.06,2.71,3.64,0.76,18.53,False,463.0,-0.92,-0.09,-1.86,False
+OU25 under,10-2 before,2-2.99,back,3,3,hold,583.8,6.62,4.45,9.1,0.75,40.38,False,672.3,-0.64,5.81,-9.54,False
+OU15 over,10-2 before,1.5-1.99,lay,1,3,hold,595.6,6.86,11.57,0.41,0.74,42.52,False,574.7,-9.13,-9.83,-8.49,False
+FHG05 over,10-2 before,1.01-1.49,back,1,2,hold,1456.4,1.98,2.23,1.63,0.74,12.33,False,1298.1,1.12,1.63,0.56,False
+MO dog,60-31 before,5-9.99,back,2,10,hold,3315.0,5.31,1.57,9.97,0.73,33.68,False,2567.0,-0.97,-8.26,7.29,False
+OU35 over,30-11 before,3-4.99,lay,2,5,hold,661.1,3.0,2.22,4.03,0.73,18.95,False,755.0,-3.02,-4.23,-1.64,False
+MO draw,10-2 before,2-2.99,lay,3,5,hold,151.7,7.15,4.63,9.54,0.72,45.99,False,64.0,8.33,-2.65,11.91,False
+OU15 over,10-2 before,1.5-1.99,lay,1,5,hold,737.7,6.01,8.16,2.95,0.72,38.26,False,676.9,-9.44,-10.05,-8.84,False
+OU35 over,60-31 before,3-4.99,lay,1,1,hold,531.0,3.11,0.74,5.1,0.69,20.91,False,448.0,2.3,8.24,-3.48,False
+OU35 over,10-2 before,3-4.99,lay,1,2,hold,1761.0,1.74,2.05,1.37,0.69,11.49,False,1948.0,0.38,1.42,-0.68,False
+MO dog,60-31 before,5-9.99,back,2,10,"offer 5 tick(s) back, else take at the off",3315.0,4.93,1.88,8.72,0.68,33.18,False,2567.0,-0.95,-8.96,8.12,False
+FHG05 over,10-2 before,1.01-1.49,back,3,5,hold,435.7,3.44,2.61,4.33,0.68,23.43,False,356.1,-1.6,-6.62,5.73,False
+FHG05 under,10-2 before,3-4.99,lay,0,1,hold,1404.0,1.86,2.28,1.25,0.68,12.59,False,1314.0,-4.32,-1.45,-7.6,False
+MO fav,10-2 before,1.01-1.49,lay,3,3,hold,164.6,17.68,31.99,4.24,0.67,120.69,False,168.0,-16.14,-24.45,-8.93,False
+OU25 under,60-31 before,3-4.99,back,2,5,hold,166.0,15.32,19.61,7.11,0.67,105.33,False,169.0,14.13,20.87,6.82,False
+OU35 over,60-31 before,3-4.99,lay,0,3,hold,1873.1,1.64,1.04,2.22,0.67,11.18,False,1658.2,1.98,6.73,-2.42,False
+BTTS yes,60-31 before,2-2.99,lay,3,2,hold,168.1,8.14,11.67,4.62,0.67,56.19,False,147.1,6.12,0.9,11.41,False
+FHG05 over,10-2 before,1.01-1.49,back,0,5,hold,3943.6,1.09,1.66,0.26,0.67,7.4,False,3419.3,-2.5,0.05,-5.24,False
+FHG15 over,60-31 before,3-4.99,lay,1,3,hold,152.0,5.78,7.38,3.57,0.67,39.62,False,121.0,0.74,3.95,-2.42,False
+MO dog,60-31 before,5-9.99,back,2,10,"offer 3 tick(s) back, else take at the off",3315.0,4.78,1.53,8.84,0.66,33.27,False,2567.0,-1.24,-9.71,8.35,False
+OU15 over,10-2 before,1.5-1.99,lay,1,1,hold,283.0,8.93,11.5,4.9,0.66,62.02,False,287.0,-9.05,-9.27,-8.86,False
+OU15 under,30-11 before,3-4.99,back,3,10,take at the off,421.0,4.65,0.89,8.53,0.66,32.55,False,546.0,0.29,-6.93,7.94,False
+OU35 over,60-31 before,2-2.99,lay,0,1,hold,1239.0,2.62,2.09,3.27,0.66,18.23,False,971.0,-1.34,4.85,-6.22,False
+FHG15 over,30-11 before,3-4.99,lay,1,1,hold,156.0,5.69,0.34,14.71,0.66,39.71,False,107.0,2.06,7.33,-2.57,False
+OU15 under,30-11 before,3-4.99,back,3,10,"offer 5 tick(s) back, else take at the off",421.0,4.63,0.89,8.48,0.65,32.55,False,546.0,0.28,-6.92,7.91,False
+OU35 over,60-31 before,3-4.99,lay,1,5,hold,1649.4,1.69,2.86,0.52,0.65,12.03,False,1525.6,3.89,8.19,-0.32,False
+OU15 under,30-11 before,3-4.99,back,3,10,"offer 2 tick(s) back, else take at the off",421.0,4.24,0.1,8.52,0.64,30.69,False,546.0,1.71,-5.55,9.4,False
+FHG05 under,30-11 before,3-4.99,lay,2,10,hold,925.1,2.23,1.08,4.21,0.64,16.01,False,822.6,1.72,0.82,2.84,False
+MO fav,60-31 before,1.5-1.99,lay,0,1,hold,6946.0,1.52,1.45,1.63,0.63,11.1,False,6077.0,2.51,2.84,2.19,False
+OU15 under,60-31 before,5-9.99,back,0,3,take at the off,966.7,8.45,4.84,13.9,0.63,62.06,False,709.6,-24.07,-16.48,-30.44,False
+MO draw,10-2 before,2-2.99,lay,2,3,hold,176.0,5.74,6.49,5.03,0.62,42.85,False,76.0,0.31,-7.8,3.21,False
+OU15 under,60-31 before,5-9.99,back,0,3,hold,966.7,8.36,6.47,11.2,0.62,62.39,False,709.6,-23.06,-13.94,-30.72,False
+OU15 under,60-31 before,5-9.99,back,0,3,"offer 2 tick(s) back, else take at the off",966.7,8.37,4.26,14.57,0.62,61.86,False,709.6,-23.17,-15.63,-29.5,False
+OU15 under,60-31 before,5-9.99,back,0,3,"offer 5 tick(s) back, else take at the off",966.7,8.31,4.43,14.14,0.62,61.97,False,709.6,-23.96,-16.53,-30.2,False
+MO fav,60-31 before,2-2.99,back,3,10,hold,6698.0,1.56,1.0,2.37,0.61,11.72,False,5127.0,0.13,6.29,-7.93,False
+BTTS yes,60-31 before,2-2.99,back,1,10,hold,1775.4,2.81,0.22,5.74,0.61,21.02,False,1528.0,-3.26,9.99,-14.14,False
+FHG05 under,10-2 before,3-4.99,lay,1,3,hold,2371.0,1.32,1.42,1.18,0.61,9.88,False,2281.0,-0.92,-1.24,-0.54,False
+MO dog,10-2 before,5-9.99,back,2,3,hold,968.0,7.99,13.37,1.97,0.6,61.46,False,1034.0,10.79,33.68,-9.28,False
+OU15 under,60-31 before,5-9.99,back,0,3,"offer 1 tick(s) back, else take at the off",966.7,8.07,4.71,13.14,0.6,61.88,False,709.6,-23.94,-15.92,-30.66,False
+OU15 under,60-31 before,5-9.99,back,0,3,"offer 3 tick(s) back, else take at the off",966.7,8.12,3.99,14.34,0.6,61.88,False,709.6,-23.83,-15.94,-30.45,False
+BTTS yes,10-2 before,2-2.99,back,1,1,hold,306.0,6.71,5.13,9.5,0.6,51.22,False,360.0,10.05,23.13,-1.27,False
+BTTS no,60-31 before,2-2.99,lay,3,2,hold,198.3,6.28,3.12,9.84,0.6,47.81,False,189.2,5.06,8.07,2.46,False
+FHG15 over,30-11 before,2-2.99,lay,1,2,hold,932.0,2.83,0.9,6.15,0.6,21.67,False,775.0,1.64,1.41,1.88,False
+OU15 under,60-31 before,3-4.99,back,2,10,"offer 2 tick(s) back, else take at the off",702.8,2.86,0.02,5.29,0.59,22.16,False,650.0,1.1,2.04,0.13,False
+FHG15 over,60-31 before,3-4.99,lay,0,3,hold,232.3,4.15,0.35,9.86,0.59,32.25,False,186.8,2.74,6.34,-0.69,False
+FHG05 over,10-2 before,1.01-1.49,back,3,3,hold,277.7,3.68,3.74,3.61,0.58,29.3,False,240.0,-2.9,-10.06,7.85,False
+MO fav,10-2 before,1.01-1.49,lay,1,2,hold,1351.0,6.06,7.82,3.5,0.57,49.19,False,1248.0,-3.61,-10.88,2.79,False
+OU15 over,10-2 before,1.5-1.99,lay,1,10,hold,796.7,4.57,7.57,0.25,0.57,36.71,False,727.4,-12.12,-13.78,-10.52,False
+FHG05 over,10-2 before,1.01-1.49,back,1,3,hold,2049.4,1.31,1.73,0.7,0.57,10.45,False,1813.4,0.27,-0.16,0.76,False
+MO draw,10-2 before,3-4.99,lay,2,2,hold,1944.6,1.34,0.08,2.75,0.56,10.92,False,1809.3,-1.9,-2.39,-1.46,False
+FHG15 over,30-11 before,2-2.99,lay,0,2,hold,1324.2,2.21,0.82,4.51,0.56,18.03,False,1117.6,2.73,3.78,1.62,False
+MO draw,30-11 before,3-4.99,lay,2,1,hold,792.9,2.04,3.6,0.37,0.55,17.14,False,678.2,-0.8,-0.53,-1.09,False
+OU15 under,10-2 before,3-4.99,back,2,10,hold,1228.4,4.73,1.99,7.57,0.55,39.86,False,1424.4,-0.27,-0.15,-0.42,False
+OU35 over,10-2 before,3-4.99,lay,1,10,hold,3077.6,1.02,1.02,1.02,0.54,8.75,False,3280.0,0.33,1.26,-0.61,False
+FHG05 over,10-2 before,1.01-1.49,back,3,2,hold,173.2,4.35,4.41,4.29,0.54,36.84,False,156.0,-1.48,-6.87,6.16,False
+OU35 under,60-31 before,1.01-1.49,back,2,2,hold,217.3,3.84,2.48,5.04,0.53,33.12,False,217.3,6.64,15.16,-2.17,False
+FHG05 over,10-2 before,1.01-1.49,back,2,3,hold,792.6,1.96,0.45,3.89,0.53,17.17,False,673.9,-0.11,-4.61,5.66,False
+MO fav,30-11 before,1.5-1.99,lay,2,5,hold,5074.0,1.46,1.39,1.55,0.52,12.95,False,5269.0,4.88,4.92,4.84,False
+OU35 over,60-31 before,3-4.99,lay,1,10,hold,2406.1,1.13,1.3,0.95,0.52,10.01,False,2297.3,4.97,8.87,1.22,False
+FHG05 under,10-2 before,3-4.99,lay,1,2,hold,1805.0,1.28,1.58,0.84,0.52,11.34,False,1697.0,-0.82,-1.22,-0.31,False
+OU25 under,10-2 before,2-2.99,back,3,10,hold,1327.6,2.92,3.1,2.72,0.51,26.58,False,1678.6,-0.75,0.84,-2.71,False
+FHG05 under,30-11 before,3-4.99,lay,2,5,hold,513.5,2.38,0.43,6.26,0.51,21.28,False,481.2,1.0,0.01,2.22,False
+OU15 over,10-2 before,1.5-1.99,lay,1,2,hold,467.7,5.21,6.7,3.13,0.5,47.85,False,467.7,-7.96,-7.15,-8.74,False
+BTTS yes,30-11 before,2-2.99,back,1,10,hold,1759.3,2.27,2.99,1.31,0.5,20.99,False,1822.8,-3.19,3.0,-9.74,False
+FHG05 over,10-2 before,1.5-1.99,back,1,10,hold,1045.8,2.03,3.05,0.06,0.5,18.73,False,660.1,-0.26,-2.13,2.38,False
+MO dog,10-2 before,5-9.99,back,1,10,hold,3940.0,2.9,0.89,5.35,0.45,29.78,False,3959.0,7.28,12.08,2.74,False
+OU25 under,10-2 before,2-2.99,back,2,10,hold,2656.0,1.77,0.22,3.76,0.44,18.5,False,3180.0,-1.06,-1.02,-1.1,False
+OU35 over,60-31 before,3-4.99,lay,2,3,hold,401.0,2.35,4.73,0.29,0.44,24.67,False,430.0,3.06,10.73,-5.35,False
+OU35 under,60-31 before,1.5-1.99,back,0,10,hold,4019.6,0.99,0.95,1.05,0.44,10.4,False,4089.5,-0.49,1.03,-1.71,False
+MO dog,10-2 before,5-9.99,back,1,10,"offer 1 tick(s) back, else take at the off",3940.0,2.78,0.75,5.24,0.43,29.76,False,3959.0,7.44,12.37,2.79,False
+MO dog,10-2 before,5-9.99,back,1,10,"offer 5 tick(s) back, else take at the off",3940.0,2.8,0.79,5.25,0.43,29.76,False,3959.0,7.47,12.43,2.79,False
+MO dog,10-2 before,5-9.99,back,1,10,take at the off,3940.0,2.78,0.75,5.24,0.43,29.76,False,3959.0,7.44,12.37,2.79,False
+MO dog,10-2 before,5-9.99,back,1,10,"offer 2 tick(s) back, else take at the off",3940.0,2.71,0.57,5.3,0.42,29.75,False,3959.0,7.49,12.47,2.79,False
+MO dog,10-2 before,5-9.99,back,1,10,"offer 3 tick(s) back, else take at the off",3940.0,2.71,0.57,5.3,0.42,29.75,False,3959.0,7.35,12.16,2.79,False
+OU35 over,60-31 before,3-4.99,lay,2,2,hold,272.0,2.7,3.69,1.9,0.42,29.89,False,305.0,3.65,11.35,-5.54,False
+FHG05 under,10-2 before,5-9.99,back,1,3,"offer 2 tick(s) back, else take at the off",376.0,8.26,10.38,3.79,0.42,91.33,False,296.0,8.0,2.74,13.55,False
+FHG05 under,10-2 before,5-9.99,back,1,3,"offer 5 tick(s) back, else take at the off",376.0,8.26,10.38,3.79,0.42,91.33,False,296.0,7.67,2.74,12.88,False
+OU25 under,10-2 before,3-4.99,back,0,10,hold,1216.0,3.25,4.7,1.11,0.41,36.43,False,1068.0,-10.97,-8.07,-13.62,False
+BTTS yes,30-11 before,2-2.99,back,0,10,hold,2638.8,1.49,1.45,1.54,0.41,16.85,False,2719.0,-3.03,3.85,-10.25,False
+BTTS no,60-31 before,3-4.99,back,1,10,hold,181.1,8.05,2.09,27.0,0.41,90.42,False,167.6,-0.8,9.87,-11.47,False
+OU15 under,60-31 before,3-4.99,back,1,2,"offer 5 tick(s) back, else take at the off",576.6,2.18,1.3,3.07,0.4,25.29,False,470.4,-0.42,-0.68,-0.17,False
+OU15 under,60-31 before,3-4.99,back,1,2,take at the off,576.6,2.2,1.22,3.18,0.4,25.3,False,470.4,-0.64,-0.67,-0.6,False
+FHG05 under,10-2 before,5-9.99,back,1,3,hold,376.0,8.01,10.01,3.79,0.4,91.36,False,296.0,7.67,2.74,12.88,False
+FHG05 under,10-2 before,5-9.99,back,1,3,"offer 1 tick(s) back, else take at the off",376.0,8.01,10.01,3.79,0.4,91.36,False,296.0,7.67,2.74,12.88,False
+FHG05 under,10-2 before,5-9.99,back,1,3,"offer 3 tick(s) back, else take at the off",376.0,8.01,10.01,3.79,0.4,91.36,False,296.0,7.67,2.74,12.88,False
+FHG05 under,10-2 before,5-9.99,back,1,3,take at the off,376.0,8.01,10.01,3.79,0.4,91.36,False,296.0,7.67,2.74,12.88,False
+OU15 over,60-31 before,1.01-1.49,lay,2,1,hold,165.6,9.16,15.4,1.77,0.38,110.17,False,189.9,18.24,50.0,-10.26,False
+OU15 under,30-11 before,3-4.99,back,2,5,"offer 5 tick(s) back, else take at the off",535.0,1.95,2.01,1.88,0.38,23.86,False,622.0,2.37,0.75,3.93,False
+OU15 under,30-11 before,3-4.99,back,2,5,take at the off,535.0,1.94,1.98,1.89,0.37,23.86,False,622.0,2.4,0.76,3.98,False
+MO fav,60-31 before,2-2.99,back,2,1,hold,2003.0,1.67,1.5,1.9,0.36,21.27,False,1549.0,-0.55,4.53,-7.56,False
+OU25 under,10-2 before,3-4.99,back,0,5,hold,1075.0,3.06,4.18,1.36,0.36,38.74,False,916.0,-10.96,-6.93,-14.55,False
+OU35 under,60-31 before,1.5-1.99,back,0,2,hold,1599.0,1.31,1.84,0.56,0.36,16.56,False,1523.0,1.1,1.52,0.77,False
+BTTS no,10-2 before,1.5-1.99,lay,0,10,hold,1385.5,1.82,1.93,1.69,0.36,23.23,False,1442.3,3.13,9.83,-3.21,False
+FHG05 over,10-2 before,1.01-1.49,back,1,5,hold,2635.4,0.67,0.57,0.81,0.33,9.28,False,2280.6,-0.41,0.05,-0.93,False
+OU15 under,30-11 before,3-4.99,back,2,5,"offer 3 tick(s) back, else take at the off",535.0,1.37,0.24,2.81,0.28,22.36,False,622.0,2.5,0.86,4.07,False
+MO draw,30-11 before,3-4.99,lay,2,2,hold,1433.3,0.74,0.93,0.54,0.27,12.84,False,1202.3,1.59,2.47,0.55,False
+MO fav,60-31 before,2-2.99,back,3,1,hold,991.4,1.53,0.13,3.61,0.23,30.44,False,711.6,-9.63,-5.83,-15.09,False
+FHG15 over,10-2 before,2-2.99,back,3,1,hold,175.0,3.48,3.82,3.0,0.21,75.2,False,175.0,0.27,-3.1,4.56,False
+OU15 under,60-31 before,3-4.99,back,1,2,"offer 3 tick(s) back, else take at the off",576.6,0.96,0.93,0.99,0.19,23.57,False,470.4,-0.32,-0.49,-0.17,False
+OU25 under,10-2 before,1.5-1.99,back,0,1,hold,2288.0,0.61,0.87,0.28,0.19,14.75,False,2345.0,-4.0,-2.68,-5.31,False
+OU25 over,10-2 before,3-4.99,lay,1,10,hold,174.6,1.28,2.35,0.06,0.15,39.18,False,110.7,-20.84,-44.92,4.92,False
+OU25 over,10-2 before,3-4.99,lay,0,2,hold,172.0,0.4,0.45,0.31,0.05,39.42,False,106.6,-20.94,-51.32,3.65,False
