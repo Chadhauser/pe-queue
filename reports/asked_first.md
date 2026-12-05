@@ -1,6 +1,6 @@
-BROKEN NOW: extra market types is not recording 1 of 89 football markets starting in the next 55 min
-As of 05 Dec 14:46 UK. The asker checks 75 things every 5 min, plus 34 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 7.7 GB at 12:32Z; biggest process 5.9 GB (python3, killed) at 09:22Z; kills: 0 server-wide, 5 inside a capped box (last 12:33Z claude 0.2 GB in its box); swap 1.5 GB. Research is capped at 10 GB (order 741).
+ALL RECORDING, nothing needs you
+As of 05 Dec 15:06 UK. The asker checks 75 things every 5 min, plus 34 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 7.7 GB at 12:32Z; biggest process 5.9 GB (python3, killed) at 09:22Z; kills: 0 server-wide, 6 inside a capped box (last 14:53Z python3 2.5 GB in its box); swap 1.6 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 4 breakdowns (0 critical, 4 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 6, ESPN facts 0. Slowest fix: s755fbou 41 min. Missed target: none.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): espn.
 Daily (the last line of each day; today updates every pass):
@@ -22,24 +22,23 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- cover:football:extra market types: extra market types is not recording 1 of 89 football markets inside its window: Worthing v Boston Utd 15:00 (since 05 Dec 14:15). Tried: session_started: critical repair session started (pid 3077235, 60 min, brief /root/pe-asker/sessi / session_ended: repair session ended NOT FIXED; its changes were put back from changed.txt / session_started: critical repair session started (pid 3100567, 60 min, brief /root/pe-asker/sessi / session_ended: repair session ended NOT FIXED; its changes were put back from changed.txt. Needs: two attempts today failed: needs a person.
-- cover:football:extra market types: a repair session could not fix it: its changes were put back from changed.txt
+- none
 - Paused on purpose and silent (not acted on): desk, player
 
 NEXT 3 HOURS
-- football: 139 events start (first 15:00). Recorded now, of those inside each feed's window: fast stream 117/117; order book 138/138; extra market types 88/89 MISSING Worthing v Boston Utd 15:00
-- racing: 6 events start (first 14:55). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 4/4
-- tennis: 10 events start (first 15:00). Recorded now, of those inside each feed's window: tennis prices 10/10
-- In play now (football match odds): fast stream 37/37; order book 37/37
-- For information (they do not list every match): Smarkets 0/139; Matchbook 49/139; live facts 104/104
-- Kick-offs in the last 3 h: 93 of 93 football matches had a stream price at the off (87 with a tick in the last 30 s).
-- Next 3 hours all covered on our feeds: NO
+- football: 65 events start (first 15:10). Recorded now, of those inside each feed's window: fast stream 53/53; order book 62/62; extra market types 27/27
+- racing: 6 events start (first 15:10). Recorded now, of those inside each feed's window: fast stream 2/2; racing recorder 5/5
+- tennis: 9 events start (first 15:30). Recorded now, of those inside each feed's window: tennis prices 9/9
+- In play now (football match odds): fast stream 114/114; order book 114/114
+- For information (they do not list every match): Smarkets 0/65; Matchbook 29/65; live facts 29/29
+- Kick-offs in the last 3 h: 152 of 152 football matches had a stream price at the off (145 with a tick in the last 30 s).
+- Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
-- 02 Dec: 94 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 02 Dec: 85 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 03 Dec: 115 on time, 0 late, 1 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 04 Dec: 177 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
-- 05 Dec: 164 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.1 s past due; stops and restarts 0
+- 05 Dec: 241 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.1 s past due; stops and restarts 0
 - The asker may restart the dry runner only while it is proved dry: yes (switch off, supervisor runs only t1_live.py, which locks itself to dry; every placer call in it is dry).
 
 FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5, first fix 10 min; minor: noticed 30, fixed 60)
@@ -48,5 +47,5 @@ FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5
 - mbvol (minor): frozen 07:20:55, noticed +19.1 min, first fix +24.2 min, fixed +29.1 min: PASS
 - iptape (critical, re-test): frozen 07:51:03, noticed +3.0 min, first fix +4.1 min, fixed +6.0 min: PASS
 
-Checks: database 45/100 connections, up since 03 Dec 05:29; disk 686 GB free; memory 10.2 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 12:05.
+Checks: database 46/100 connections, up since 03 Dec 05:29; disk 684 GB free; memory 10.4 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 12:05.
 Watchman/breaks lines read this pass: 8; checked; checked; ack; ack; checked; checked; ack; ack
