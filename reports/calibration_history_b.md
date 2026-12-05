@@ -4,7 +4,27 @@ _Sections run newest first. A later section replaces anything an earlier one sai
 - _Kick-off is the first in-running print of any goal line, which on quiet one-minute files can be a minute or two late, so "minute 80" means about minute 78-82. This does not depend on the result._
 - _The place-market rows of the limit-on-close test rest on only 766 judged races (few place markets have a morning price): too few to read._
 
-## Update 10:35 UTC, late under by OFFERING on our recorded one-second books, bottom line first
+## Update 10:40 UTC, greyhounds on the first 3.5 months of the two-year download, bottom line first
+
+**Greyhound BSP cannot be beaten on these months, and nothing clears the luck line in either direction. Closer to real money: no.** Distance to the gate: unchanged, no candidate, 0 of 100 paper orders.
+
+Who is paying (written before the numbers, `PLAN_racing.md`): a back at SP is paid by layers at the off. We only win if the price 5 minutes before the off, plus trap, grade and field size, knows something that BSP does not.
+
+- Data: own re-download (`h759_result` / `h759_other`), GB+IE WIN, **10,367 races, 1 Sep-15 Dec 2024**. Races with any missing BSP were dropped (36 rows; Postgres counts NaN as bigger than 1, which caught my first run).
+- Script: `history759/bin/gh_bsp.py`. Fit on the older half, judge on the newer half, then swapped. 2% commission. Bets are decided at T-5 only and banded by the T-5 price, never by BSP. The luck line is the best z of 16 rules when results are drawn as if BSP were exactly right (200 runs).
+
+| test | fit older, judge newer | swapped |
+|---|---|---|
+| recalibrated BSP (shape, trap, grade, field) vs BSP, per 1,000 | +0.02 (-0.07 to +0.12) **LEVEL** | -0.17 (-0.46 to +0.13) **LEVEL** |
+| price 2 min before the off vs BSP | -1.60 **WORSE** | -1.58 **WORSE** |
+| best limit-on-close rule (z) vs luck line | +1.09 (T-5 3-6, limit +20%: +9.50 per £100, 732 bets) vs 2.04 | same rule: +1.76, halves +11.3 / -7.6, z 0.24 vs 2.13 |
+
+- **What it does support:** BSP is the best price in the market. Late money adds information (the T-2 price is worse than BSP both ways), so anything we bet must be at SP, not before it.
+- Luck line: the best real rule (z 1.09) is about half the line (2.04). Every other cell sits between -1.8 and +0.7 and flips sign between halves.
+- Only about 37% of races have a print for every dog in the 10 minutes up to T-5, so the trade rows rest on 1,884 and 2,581 races.
+- **Next (started):** the download is running at about one month an hour (`dl_retry.sh`, 151 MB so far). The same script re-runs unchanged on the full Sep 2024-May 2026 when it lands, which gives about 6 times the races. A rule is only worth anything if it clears the luck line on both halves there.
+
+## Update ~10:30 UTC (earlier label 10:35 was ahead of the clock), late under by OFFERING on our recorded one-second books, bottom line first
 
 **Offering is worse than taking, by a lot. Closer to real money: no.** This closes the late-under family on both ways of trading.
 
