@@ -1,0 +1,14 @@
+offline test: 43/43 PASS
+2026-12-01 15:52:32 K7 exit PEPG
+2026-12-01 15:52:35 K7 exit PRG
+2026-12-01 15:52:36 K7 exit VCEL
+2026-12-01 15:52:38 K7 exit LBTYA
+2026-12-01 15:52:40 K7 exit BHC
+2026-12-01 15:52:41 K7 exit ENR
+2026-12-01 15:52:43 K7 exit AZTA
+2026-12-01 15:58:08 E1S {'note': 'no FOMC next (2026-12-02)'}
+closing orders attached: 10
+priced now: 10
+five-day sell rule: closed 16 priced 16 wins 4 total -255.06
+['| K7 | 16 | 16% | -255.06 |']
+exit=0 secs=22
