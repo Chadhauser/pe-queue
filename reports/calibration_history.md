@@ -91,7 +91,7 @@ Betfair's cricket results on this server only started in Oct 2025, so the Sep 20
 
 **What the data does support.** Cricket match odds are priced as well as our models can price them, before the off and in play by clock minute. **Not tested, and why:** in play by over and wickets (Basic files carry no score; over-by-over run-line markets are owned and queued for download, they settle on runs at fixed overs and can stand in for the score), country splits mostly under 300 matches (TOO FEW).
 
-## Football in play: one BEATS row out of 861 versions (over/under 2.5, about match minute 68, model blended with the market). It is real as a fair price but the TAKEN profit lives in stale prices, so nothing frozen as money (run 08:10-09:20 UTC, 5 Dec)
+## Football in play: one BEATS row out of 861 versions (over/under 2.5, about match minute 68, model blended with the market). It is real as a fair price but the TAKEN profit lives in stale prices, so nothing frozen as money (run 08:08-08:50 UTC, 5 Dec)
 
 Every 10 minutes in play, all matches with Betfair's match-odds and over/under 2.5 results, no selection on how the match ended. Fair prices: (1) Poisson from the pre-match goal rates (fitted to the match odds and over/under 2.5 one minute before the off) plus the score and the time left; (2) the market recalibrated per minute and score; (3) the two blended. Fit before 1 Sep 2025, judged from 1 Sep 2025 to 31 Jul 2026. All rows: calibration_history_football_ip_rows.md.
 
@@ -120,7 +120,7 @@ The Poisson model on its own is mostly WORSE than the market: the in-play market
 
 What it DOES support: on history, the late over/under 2.5 market leans slightly too high on goals around minute 65-70.
 
-### Forward replay of the candidate on the RECORDED one-second days (run 09:40-10:05 UTC, 5 Dec; bin/fwd_late_under.py, bin/fwd_late_under_break.py)
+### Forward replay of the candidate on the RECORDED one-second days (run 08:50-09:08 UTC, 5 Dec; bin/fwd_late_under.py, bin/fwd_late_under_break.py)
 
 Rule frozen before the replay (out/rule_late_under.json: weights refit on all 4,754 history rows, Poisson 0.456, market 0.623, constant -0.081; time-left scale 0.329). Moment = kick-off + 85 minutes, 0-2 goals, score from the live goal feed as it stood at the time, BEST back and lay actually on offer (one-second ticks, within 60 s, market open), no extra slippage, £10, 2% commission. 21 Nov-4 Dec: 911 matches on 14 days.
 
