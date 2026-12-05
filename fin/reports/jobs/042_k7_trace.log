@@ -1,0 +1,26 @@
+2026-12-02 15:52:03 K7 exit VCEL
+2026-12-02 15:52:04 K7 exit LBTYA
+2026-12-02 15:52:04 K7 exit BHC
+2026-12-02 15:52:05 K7 exit ENR
+2026-12-02 15:52:06 K7 exit AZTA
+2026-12-02 15:52:07 K7 exit ENOV
+2026-12-02 15:52:08 K7 exit WWW
+2026-12-02 15:52:08 K7 exit VIA
+2026-12-02 15:52:09 K7 exit XNCR
+2026-12-02 15:52:10 K7 exit OSW
+2026-12-02 15:52:11 K7 exit PRCH
+2026-12-02 15:53:01 K7 new ['STOK', 'TGLS', 'PAR']
+2026-12-03 15:52:48 K7 new ['XERS', 'PEPG', 'VCEL', 'AZTA']
+2026-12-04 15:52:54 K7 new ['LIND', 'MBX']
+ULCC book exit 2026-12-02 [('2026-11-23T20:52', 'sell', '58', '8.6', 'filled', 'k7-20261123-ULCC'), ('2026-12-01T20:52', 'buy', '58', '8.09', 'filled', 'k7x-20261201-ULCC')] | net shares 0.0 | result if flat 29.58
+XERS book exit 2026-12-02 [('2026-11-23T20:52', 'sell', '28', '17.42', 'filled', 'k7-20261123-XERS'), ('2026-12-01T20:52', 'buy', '28', '18.72', 'filled', 'k7x-20261201-XERS'), ('2026-12-03T20:52', 'sell', '26', '18.51', 'filled', 'k7-20261203-XERS')] | net shares 26.0 | result if flat None
+UPBD book exit 2026-12-02 [('2026-11-23T20:52', 'sell', '18', '26.55', 'filled', 'k7-20261123-UPBD'), ('2026-12-01T20:52', 'buy', '18', '28.21', 'filled', 'k7x-20261201-UPBD')] | net shares 0.0 | result if flat -29.88
+PEPG book exit 2026-12-02 [('2026-11-23T20:52', 'sell', '132', '3.76', 'filled', 'k7-20261123-PEPG'), ('2026-12-01T20:52', 'buy', '132', '4.37', 'filled', 'k7x-20261201-PEPG'), ('2026-12-03T20:52', 'sell', '119', '4.18', 'filled', 'k7-20261203-PEPG')] | net shares 119.0 | result if flat None
+PRG book exit 2026-12-02 [('2026-11-23T20:52', 'sell', '12', '40.35', 'filled', 'k7-20261123-PRG'), ('2026-12-01T20:52', 'buy', '12', '42.48', 'filled', 'k7x-20261201-PRG')] | net shares 0.0 | result if flat -25.56
+VCEL book exit 2026-12-02 [('2026-11-23T20:52', 'sell', '8', '58.91', 'filled', 'k7-20261123-VCEL'), ('2026-12-01T20:52', 'buy', '8', '60.61', 'filled', 'k7x-20261201-VCEL'), ('2026-12-03T20:52', 'sell', '8', '61.5', 'filled', 'k7-20261203-VCEL')] | net shares 8.0 | result if flat None
+LBTYA book exit 2026-12-02 [('2026-11-23T20:52', 'sell', '50', '9.96', 'filled', 'k7-20261123-LBTYA'), ('2026-12-01T20:52', 'buy', '50', '10.61', 'filled', 'k7x-20261201-LBTYA')] | net shares 0.0 | result if flat -32.5
+BHC book exit 2026-12-02 [('2026-11-23T20:52', 'sell', '60', '8.28', 'filled', 'k7-20261123-BHC'), ('2026-12-01T20:52', 'buy', '60', '8.35', 'filled', 'k7x-20261201-BHC')] | net shares 0.0 | result if flat -4.2
+ENR book exit 2026-12-02 [('2026-11-23T20:52', 'sell', '17', '29.02', 'filled', 'k7-20261123-ENR'), ('2026-12-01T20:52', 'buy', '17', '27.73', 'filled', 'k7x-20261201-ENR')] | net shares 0.0 | result if flat 21.93
+AZTA book exit 2026-12-02 [('2026-11-23T20:52', 'sell', '10', '47.59', 'filled', 'k7-20261123-AZTA'), ('2026-12-01T20:52', 'buy', '10', '48.36', 'filled', 'k7x-20261201-AZTA'), ('2026-12-03T20:52', 'sell', '10', '49.19', 'filled', 'k7-20261203-AZTA')] | net shares 10.0 | result if flat None
+ten trades without a closing id: flat 6 real result -40.63
+exit=0 secs=4
