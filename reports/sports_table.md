@@ -1,5 +1,19 @@
 # Table of sports (rule 755, deliverable 1), 3 Dec 2026, read 19:12-19:14 UTC; updated 19:58 UTC (bold = changed by the rule 755 session); **cells in bold with "4 Dec" updated by the daily improver 4 Dec 04:10-05:00 UTC (last rows, results, calibration, signal); market counts and 24-h row counts are still 3 Dec's**
 
+## 5 Dec 2026 update (daily improver, read 04:10-04:58 UTC): the seven sports in rule 755 order
+
+| sport | recorded now? (last row, UTC) | results stored? (last) | fair price built? | calibrated 5 Dec (BEATS / LEVEL / WORSE / TOO FEW) | signal? |
+|---|---|---|---|---|---|
+| Football | yes: fast stream 04:57:41; over/under 0.5-4.5 in play at 1 s 04:57:32 (one gap 04:17:32-04:18:31, caused by this session, see improver.md) | yes, book_result | yes | fair price 0 / 46 / 13 / 7: level before the off, in play worse on 13 rows (was 10) | goal v3 BEATS the calibrated 1-s over/under 2.5 price (923 matches, -0.0072); 35 / 7 / 0 rows (was 34 / 8 / 0). **New 5 Dec: v3 against the line just above the score: LEVEL overall (125 matches, 1.2 days), BEATS on the 1.5 and 3.5 lines** |
+| Tennis | yes: fast stream, tennis.score (no tennis in play at 04:10) | yes, tennis.result 00:34 | yes, point-on-serve model + set betting v2 | 0 / 59 / 4 / 11: **no BEATS row now** (4 Dec's lone set-2 row has gone: it was chance). Set betting v2 slipped from level to WORSE (+0.012, 142 matches). In play level overall; 4 in-play changes tried 5 Dec, none kept | break point: level |
+| Horse racing | yes: racing.snap, racing60, fast stream (GB/IE win); **new 5 Dec 04:24: every PLACE market, every country, 20 min before the off and in play, at 1 s (s755 stream, sport racing_place; 18 markets at 04:24)** | yes, s755.result | yes, place from win | 2 / 61 / 44 / 8: in-play 2-place markets BEATS (46 races) and price 1-1.5 (108 races), third day running | none (step 5 loses at real fills) |
+| Cricket | yes: s755 1 s 04:57, cricket.bf_* | yes, cricket.result 04:32 | yes, team form | 0 / 4 / 18 / 8 (unchanged after the 4 Dec form rebuild) | none |
+| Golf | yes: golf.bf, s755 | yes, golf.bf_res 04:00 | yes, player form | 0 / 4 / 12 / 24 | G2 stopped |
+| Greyhounds | yes: s755 1 s (last race 01:05; next Cranbourne 06:59, subscribes 90 min before) | yes, s755.result | yes, place from win | 1 / 36 / 33 / 3: odds 30+ BEATS (68 races); Romford no longer BEATS | none |
+| Basketball | yes: s755 1 s 04:57 | yes, s755.result | yes, other exchanges' prices | 0 / 31 / 2 / 12 | none |
+
+Small sports (ice hockey, American football, esports and the rest): recorded on the s755 stream and settled by s755.result; nothing built on them, per order 756. Recorders read at 04:10: s755 sports and fbou connected, results reader asked 25 / settled 5 in the last pass, asker gaps.json empty.
+
 Paper only, no order call. Markets: Betfair listEventTypes (read-only, /root/pe-asker/bf.py) at 19:12 UTC, given as **open in total / starting today (UTC)**. Feeds and rows: local DB queried now (min/max/count of each recorder table; rows are the sum over the listed feeds, last 24 h). Fair price, calibration and signal columns: the named report, with its file time.
 
 | sport | Betfair markets open / today | recorded now? | which feeds | first day recorded | last row (UTC) | rows last 24 h | results stored for settling? | fair price built? | calibrated against results? | signal? |

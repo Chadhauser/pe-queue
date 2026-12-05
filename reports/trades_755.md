@@ -1,4 +1,4 @@
-# Trades on the BEATS splits (rule 755, deliverable 3), 04 Dec 2026 04:59 UTC
+# Trades on the BEATS splits (rule 755, deliverable 3), 05 Dec 2026 04:57 UTC
 
 Paper only, historical replay on recorded prices, no order call. Decisions use only the 1-second book at the moment. Results are Betfair's own. 2% commission on winnings. Stake £10 back, or £10 liability on a lay; no lay at 5.0 or longer. TAKEN = the best price on offer, only if the money shown covers the stake. OFFERED = rest our price just inside fair value for 120 s. It fills only if a later recorded trade goes THROUGH our price and the traded money since posting covers the queue ahead plus our stake (bin/fill755.py, 7 hand-worked checks pass). Declared margin M = 0.03 (fair x price at least 1+M to back, at most 1-M to lay). 0.02 and 0.05 are shown beside it, not chosen after the fact.
 
@@ -56,17 +56,17 @@ Halves split at ALT: goal signal v3, offers rest 30 s: 2026-11-27; V1 (flawed: r
 | greyhounds | grey_romford | 0.05 | offered | lay | 93 | +110.44 | +11.9 | -1.71 | +112.15 | no |
 | greyhounds | grey_romford | 0.05 | taken | back | 64 | +114.50 | +17.9 | +12.60 | +101.90 | yes |
 | greyhounds | grey_romford | 0.05 | taken | lay | 78 | +143.06 | +18.3 | +24.88 | +118.18 | yes |
-| horse racing | racing_ip2 | 0.02 | offered | back | 36 | -151.60 | -42.1 | -67.36 | -84.24 | no |
-| horse racing | racing_ip2 | 0.02 | offered | lay | 76 | -140.11 | -18.4 | -33.94 | -106.17 | no |
-| horse racing | racing_ip2 | 0.02 | taken | back | 6 | -6.67 | -11.1 | +0.00 | -6.67 | no |
-| horse racing | racing_ip2 | 0.02 | taken | lay | 10 | +7.02 | +7.0 | +9.73 | -2.71 | no |
-| horse racing | racing_ip2 | 0.03 | offered | back | 36 | -146.80 | -40.8 | -64.12 | -82.68 | no |
-| horse racing | racing_ip2 | 0.03 | offered | lay | 75 | -150.31 | -20.0 | -34.93 | -115.38 | no |
-| horse racing | racing_ip2 | 0.03 | taken | back | 3 | -2.36 | -7.9 | +0.00 | -2.36 | no |
-| horse racing | racing_ip2 | 0.03 | taken | lay | 9 | +3.52 | +3.9 | +6.23 | -2.71 | no |
-| horse racing | racing_ip2 | 0.05 | offered | back | 32 | -114.44 | -35.8 | -54.91 | -59.53 | no |
-| horse racing | racing_ip2 | 0.05 | offered | lay | 72 | -109.58 | -15.2 | -46.78 | -62.80 | no |
-| horse racing | racing_ip2 | 0.05 | taken | back | 1 | +6.86 | +68.6 | +0.00 | +6.86 | no |
+| horse racing | racing_ip2 | 0.02 | offered | back | 40 | -191.60 | -47.9 | -67.36 | -124.24 | no |
+| horse racing | racing_ip2 | 0.02 | offered | lay | 89 | -200.63 | -22.5 | -33.94 | -166.69 | no |
+| horse racing | racing_ip2 | 0.02 | taken | back | 7 | -16.67 | -23.8 | +0.00 | -16.67 | no |
+| horse racing | racing_ip2 | 0.02 | taken | lay | 11 | +15.05 | +13.7 | +9.73 | +5.32 | yes |
+| horse racing | racing_ip2 | 0.03 | offered | back | 40 | -186.80 | -46.7 | -64.12 | -122.68 | no |
+| horse racing | racing_ip2 | 0.03 | offered | lay | 88 | -210.45 | -23.9 | -34.93 | -175.52 | no |
+| horse racing | racing_ip2 | 0.03 | taken | back | 4 | -12.36 | -30.9 | +0.00 | -12.36 | no |
+| horse racing | racing_ip2 | 0.03 | taken | lay | 10 | +11.55 | +11.6 | +6.23 | +5.32 | yes |
+| horse racing | racing_ip2 | 0.05 | offered | back | 37 | -146.60 | -39.6 | -54.91 | -91.69 | no |
+| horse racing | racing_ip2 | 0.05 | offered | lay | 83 | -149.06 | -18.0 | -46.78 | -102.28 | no |
+| horse racing | racing_ip2 | 0.05 | taken | back | 2 | -3.14 | -15.7 | +0.00 | -3.14 | no |
 | horse racing | racing_ip2 | 0.05 | taken | lay | 5 | +24.10 | +48.2 | +6.81 | +17.29 | yes |
 
 ## The 40 most recent orders per split at the declared margin (every order: reports/trades_755_orders.csv)
@@ -153,25 +153,6 @@ Halves split at ALT: goal signal v3, offers rest 30 s: 2026-11-27; V1 (flawed: r
 | greyhounds | 2026-12-02 | Romford 2026-12-02 21:33 | 4. Drombeg Dusty | back | offered | 1.56 | 10.00 | WON | +5.49 |
 | greyhounds | 2026-12-02 | Romford 2026-12-02 21:33 | 1. Jeopardy Diva | lay | offered | 3.15 | 4.65 | WON | +4.56 |
 | greyhounds | 2026-12-02 | Romford 2026-12-02 21:33 | 2. Razldazl Barkley | lay | offered | 4.00 | 3.33 | WON | +3.27 |
-| horse racing | 2026-12-03 | Leicester 2026-12-03 12:49 | Kaydence | back | taken | 1.08 | 10.00 | WON | +0.78 |
-| horse racing | 2026-12-03 | Leicester 2026-12-03 12:49 | Rhythm Of Life | lay | offered | 1.60 | 16.67 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Leicester 2026-12-03 12:49 | Avas Friend Bill | back | offered | 2.38 | 10.00 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Leicester 2026-12-03 13:59 | Aimeric | back | offered | 2.90 | 10.00 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Leicester 2026-12-03 13:59 | Welsh Charger | lay | offered | 1.89 | 11.24 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Leicester 2026-12-03 13:59 | King Jon Oliver | back | offered | 1.96 | 10.00 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Leicester 2026-12-03 14:34 | Burning Embers | lay | offered | 2.04 | 9.62 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Leicester 2026-12-03 14:34 | Viva Vincente | lay | offered | 1.98 | 10.20 | WON | +10.00 |
-| horse racing | 2026-12-03 | Leicester 2026-12-03 15:08 | Mcflo | lay | offered | 2.20 | 8.33 | WON | +8.17 |
-| horse racing | 2026-12-03 | Leicester 2026-12-03 15:08 | Chambers | back | offered | 2.16 | 10.00 | WON | +11.37 |
-| horse racing | 2026-12-03 | Market Rasen 2026-12-03 11:48 | Final Surprise | lay | offered | 1.43 | 23.26 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Market Rasen 2026-12-03 11:48 | Lightning Flash | lay | offered | 1.94 | 10.64 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Market Rasen 2026-12-03 15:16 | Lou Prince | lay | offered | 1.23 | 43.48 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Market Rasen 2026-12-03 15:16 | Lalpagueur | lay | offered | 1.83 | 12.05 | WON | +11.81 |
-| horse racing | 2026-12-03 | Southwell 2026-12-03 19:30 | Noozhaa | lay | offered | 1.05 | 200.00 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Southwell 2026-12-03 19:30 | El Presidente | lay | offered | 1.15 | 66.67 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Thurles 2026-12-03 12:40 | Quatre Saison | lay | offered | 2.12 | 8.93 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Thurles 2026-12-03 12:40 | Green Heritage | lay | offered | 2.42 | 7.04 | WON | +6.90 |
-| horse racing | 2026-12-03 | Thurles 2026-12-03 12:40 | Lakeshore | back | offered | 1.51 | 10.00 | WON | +5.00 |
 | horse racing | 2026-12-03 | Wincanton 2026-12-03 12:32 | Roxy Russet | lay | taken | 2.40 | 7.14 | LOST | -10.00 |
 | horse racing | 2026-12-03 | Wincanton 2026-12-03 12:32 | Another Classic | lay | offered | 1.32 | 31.25 | LOST | -10.00 |
 | horse racing | 2026-12-03 | Wincanton 2026-12-03 12:32 | Roxy Russet | back | offered | 2.58 | 10.00 | WON | +15.48 |
@@ -183,16 +164,35 @@ Halves split at ALT: goal signal v3, offers rest 30 s: 2026-11-27; V1 (flawed: r
 | horse racing | 2026-12-03 | Wincanton 2026-12-03 13:07 | Thankyouandplease | lay | offered | 1.44 | 22.73 | LOST | -10.00 |
 | horse racing | 2026-12-03 | Wincanton 2026-12-03 13:42 | Roly Mo | lay | offered | 2.12 | 8.93 | WON | +8.75 |
 | horse racing | 2026-12-03 | Wincanton 2026-12-03 14:17 | Religous Cross | back | taken | 1.83 | 10.00 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Wincanton 2026-12-03 14:17 | Woodstock City | lay | offered | 1.46 | 21.74 | WON | +21.30 |
-| horse racing | 2026-12-03 | Wincanton 2026-12-03 14:17 | Religous Cross | back | offered | 1.84 | 10.00 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Wincanton 2026-12-03 14:17 | Secret Sniper | lay | offered | 1.94 | 10.64 | LOST | -10.00 |
 | horse racing | 2026-12-03 | Wincanton 2026-12-03 14:17 | Maasai Mara | lay | offered | 3.50 | 4.00 | LOST | -10.00 |
+| horse racing | 2026-12-03 | Wincanton 2026-12-03 14:17 | Secret Sniper | lay | offered | 1.94 | 10.64 | LOST | -10.00 |
+| horse racing | 2026-12-03 | Wincanton 2026-12-03 14:17 | Religous Cross | back | offered | 1.84 | 10.00 | LOST | -10.00 |
+| horse racing | 2026-12-03 | Wincanton 2026-12-03 14:17 | Woodstock City | lay | offered | 1.46 | 21.74 | WON | +21.30 |
 | horse racing | 2026-12-03 | Wincanton 2026-12-03 14:52 | Crest Of Arms | lay | offered | 1.55 | 18.18 | LOST | -10.00 |
 | horse racing | 2026-12-03 | Wincanton 2026-12-03 14:52 | Rangatira Jack | lay | offered | 1.79 | 12.66 | WON | +12.41 |
+| horse racing | 2026-12-03 | Wincanton 2026-12-03 15:23 | Saint Invictus | lay | offered | 2.44 | 6.94 | WON | +6.81 |
 | horse racing | 2026-12-03 | Wincanton 2026-12-03 15:23 | Of Corse I Can | back | offered | 2.02 | 10.00 | WON | +10.00 |
 | horse racing | 2026-12-03 | Wincanton 2026-12-03 15:23 | Black Dakota | lay | offered | 2.14 | 8.77 | LOST | -10.00 |
-| horse racing | 2026-12-03 | Wincanton 2026-12-03 15:23 | Saint Invictus | lay | offered | 2.44 | 6.94 | WON | +6.81 |
 | horse racing | 2026-12-03 | Wincanton 2026-12-03 15:23 | Daring To Dream | lay | offered | 2.46 | 6.85 | WON | +6.71 |
+| horse racing | 2026-12-04 | Dundalk 2026-12-04 20:30 | Serenity Blue | lay | offered | 1.67 | 14.93 | LOST | -10.00 |
+| horse racing | 2026-12-04 | Exeter 2026-12-04 15:01 | Enjoy Dallen | back | taken | 3.60 | 10.00 | LOST | -10.00 |
+| horse racing | 2026-12-04 | Exeter 2026-12-04 15:01 | Carrigmoorna Rowan | back | offered | 2.14 | 10.00 | LOST | -10.00 |
+| horse racing | 2026-12-04 | Exeter 2026-12-04 15:01 | Dwight K Schrute | lay | offered | 2.48 | 6.76 | LOST | -10.00 |
+| horse racing | 2026-12-04 | Exeter 2026-12-04 15:01 | Enjoy Dallen | back | offered | 3.75 | 10.00 | LOST | -10.00 |
+| horse racing | 2026-12-04 | Newcastle 2026-12-04 15:45 | Ranting Duke | lay | offered | 1.25 | 40.00 | LOST | -10.00 |
+| horse racing | 2026-12-04 | Newcastle 2026-12-04 15:45 | Cyberspace | back | offered | 1.65 | 10.00 | LOST | -10.00 |
+| horse racing | 2026-12-04 | Newcastle 2026-12-04 15:45 | Madeleine | lay | offered | 4.90 | 2.56 | LOST | -10.00 |
+| horse racing | 2026-12-04 | Newcastle 2026-12-04 16:15 | Yimmna | lay | offered | 1.33 | 30.30 | LOST | -10.00 |
+| horse racing | 2026-12-04 | Newcastle 2026-12-04 16:15 | Warning Symbol | back | offered | 1.85 | 10.00 | LOST | -10.00 |
+| horse racing | 2026-12-04 | Sandown 2026-12-04 12:40 | Valpovo | lay | taken | 2.22 | 8.20 | WON | +8.03 |
+| horse racing | 2026-12-04 | Sandown 2026-12-04 12:40 | Mix Match | lay | offered | 1.67 | 14.93 | LOST | -10.00 |
+| horse racing | 2026-12-04 | Sandown 2026-12-04 12:40 | Heroics | lay | offered | 1.90 | 11.11 | WON | +10.89 |
+| horse racing | 2026-12-04 | Sandown 2026-12-04 12:40 | Valpovo | lay | offered | 2.20 | 8.33 | WON | +8.17 |
+| horse racing | 2026-12-04 | Sandown 2026-12-04 13:40 | Vango Can Go | lay | offered | 1.64 | 15.63 | LOST | -10.00 |
+| horse racing | 2026-12-04 | Sandown 2026-12-04 13:40 | Smokehouse | lay | offered | 2.66 | 6.02 | WON | +5.90 |
+| horse racing | 2026-12-04 | Sandown 2026-12-04 14:15 | Chart Topper | lay | offered | 3.00 | 5.00 | WON | +4.90 |
+| horse racing | 2026-12-04 | Sandown 2026-12-04 14:15 | No Drama This End | lay | offered | 1.54 | 18.52 | LOST | -10.00 |
+| horse racing | 2026-12-04 | Sandown 2026-12-04 14:15 | Johnnys Jury | lay | offered | 1.62 | 16.13 | LOST | -10.00 |
 
 ## Forward paper on the BEATS split (new days only, from 3 Dec)
 
@@ -200,5 +200,5 @@ GV3-OU25-BACK: football in play, 0-2 goals in, back Over 2.5 at the best price o
 
 | method | days | settled orders (of 100) | profit £ | per £100 | first half £ | second half £ |
 |---|---|---|---|---|---|---|
-| offered | 1 | 10 | -35.60 | -35.6 | +0.00 | -35.60 |
-| taken | 1 | 50 | +3.99 | +0.8 | +0.00 | +3.99 |
+| offered | 2 | 29 | -160.52 | -55.4 | -35.60 | -124.92 |
+| taken | 2 | 166 | -320.75 | -19.3 | +3.99 | -324.74 |
