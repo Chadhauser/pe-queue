@@ -1,4 +1,4 @@
-# Watch card — Fri 04 Dec 2026 (built 16:30 UK)
+# Watch card — Sat 05 Dec 2026 (built 09:30 UK)
 
 Paper only, no trade instructions. Biggest games by money matched on Betfair (we hold no TV listings). The machine answers every question itself at its moment from our live figures; Peter's answer is logged beside it: `record_eye.py answer <team> <Q> yes|no`.
 
@@ -8,35 +8,35 @@ Paper only, no trade instructions. Biggest games by money matched on Betfair (we
 - **QHT_00** at half-time, if 0-0: has it been open, real chances at both ends? Yes: over 1.5 landed 52% v 44% priced, +22.7.
 *Comes back* = avoided defeat after conceding first; *folds* = failed to win after scoring first; *late* = share of goals after 75 min.
 
-## Bologna v Roma — 19:45 UK, Italian Serie A, £335,489
-- **Form v price:** Bologna 22% v 19%, draw 23% v 26%, Roma 55% v 55% (form v price). Price rates the draw 3 pts above form.
-- **In play (2 seasons):** Bologna comes back 45%, folds 33%, late goals 18% for / 22% against. Roma comes back 48%, folds 15%, late goals 20% for / 33% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Roma on top at 25 min? · QHT_LEVEL if level at half-time, has Roma made clearly the better chances? · QHT_00 if 0-0, open game?
+## Barcelona v Celta Vigo — 20:00 UK, Spanish La Liga, £257,690
+- **Form v price:** Barcelona 86% v 84%, draw 10% v 11%, Celta Vigo 4% v 6% (form v price). Price rates Barcelona 2 pts below form.
+- **In play (2 seasons):** Barcelona comes back 65%, folds 13%, late goals 21% for / 22% against. Celta Vigo comes back 38%, folds 43%, late goals 22% for / 20% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Barcelona on top at 25 min? · QHT_LEVEL if level at half-time, has Barcelona made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Bayern Munich v Paderborn — 19:30 UK, German Bundesliga, £285,654
-- **Form v price:** Bayern Munich 91% v 84%, draw 8% v 10%, Paderborn 2% v 6% (form v price). Price rates Bayern Munich 6 pts below form.
-- **In play (2 seasons):** Bayern Munich comes back 86%, folds 13%, late goals 24% for / 30% against. Paderborn comes back 48%, folds 32%, late goals 27% for / 22% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Bayern Munich on top at 25 min? · QHT_LEVEL if level at half-time, has Bayern Munich made clearly the better chances? · QHT_00 if 0-0, open game?
+## Man Utd v Coventry — 15:00 UK, English Premier League, £174,706
+- **Form v price:** Man Utd 78% v 62%, draw 15% v 21%, Coventry 7% v 17% (form v price). Price rates Man Utd 16 pts below form.
+- **In play (2 seasons):** Man Utd comes back 41%, folds 36%, late goals 34% for / 26% against. Coventry comes back 33%, folds 23%, late goals 21% for / 22% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Man Utd on top at 25 min? · QHT_LEVEL if level at half-time, has Man Utd made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Alaves v Espanyol — 20:00 UK, Spanish La Liga, £141,989
-- **Form v price:** Alaves 55% v 49%, draw 26% v 28%, Espanyol 20% v 23% (form v price). Price rates Alaves 6 pts below form.
-- **In play (2 seasons):** Alaves comes back 37%, folds 42%, late goals 26% for / 27% against. Espanyol comes back 26%, folds 46%, late goals 23% for / 29% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Alaves on top at 25 min? · QHT_LEVEL if level at half-time, has Alaves made clearly the better chances? · QHT_00 if 0-0, open game?
+## Chelsea v Liverpool — 12:30 UK, English Premier League, £131,407
+- **Form v price:** Chelsea 31% v 28%, draw 29% v 25%, Liverpool 40% v 47% (form v price). Price rates Liverpool 7 pts above form.
+- **In play (2 seasons):** Chelsea comes back 37%, folds 35%, late goals 17% for / 24% against. Liverpool comes back 46%, folds 23%, late goals 23% for / 27% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Liverpool on top at 25 min? · QHT_LEVEL if level at half-time, has Liverpool made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Toulouse v Paris St-G — 19:45 UK, French Ligue 1, £89,401
-- **Form v price:** Toulouse 20% v 13%, draw 23% v 18%, Paris St-G 57% v 69% (form v price). Price rates Paris St-G 12 pts above form — the kind of gap where the priced side has beaten even its price.
-- **In play (2 seasons):** Toulouse comes back 38%, folds 30%, late goals 29% for / 20% against. Paris St-G comes back 63%, folds 15%, late goals 23% for / 21% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Paris St-G on top at 25 min? · QHT_LEVEL if level at half-time, has Paris St-G made clearly the better chances? · QHT_00 if 0-0, open game?
+## Villarreal v Real Sociedad — 17:30 UK, Spanish La Liga, £98,253
+- **Form v price:** Villarreal 60% v 48%, draw 24% v 24%, Real Sociedad 17% v 29% (form v price). Price rates Real Sociedad 12 pts above form — the kind of gap where the priced side has beaten even its price.
+- **In play (2 seasons):** Villarreal comes back 31%, folds 31%, late goals 18% for / 21% against. Real Sociedad comes back 26%, folds 31%, late goals 21% for / 22% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Villarreal on top at 25 min? · QHT_LEVEL if level at half-time, has Villarreal made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Galatasaray v Rizespor — 17:00 UK, Turkish Super League, £89,329
-- **Form v price:** Galatasaray 74% v 70%, draw 18% v 17%, Rizespor 8% v 13% (form v price). Price rates Rizespor 5 pts above form.
-- **In play (2 seasons):** Galatasaray comes back 50%, folds 14%, late goals 21% for / 14% against. Rizespor comes back 29%, folds 36%, late goals 28% for / 32% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Galatasaray on top at 25 min? · QHT_LEVEL if level at half-time, has Galatasaray made clearly the better chances? · QHT_00 if 0-0, open game?
+## RB Leipzig v Mainz — 14:30 UK, German Bundesliga, £95,085
+- **Form v price:** RB Leipzig 63% v 62%, draw 23% v 20%, Mainz 14% v 18% (form v price). Price rates Mainz 4 pts above form.
+- **In play (2 seasons):** RB Leipzig comes back 36%, folds 27%, late goals 18% for / 23% against. Mainz comes back 34%, folds 38%, late goals 24% for / 28% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is RB Leipzig on top at 25 min? · QHT_LEVEL if level at half-time, has RB Leipzig made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Sheff Utd v West Ham — 20:00 UK, English Sky Bet Championship, £36,349
-- **Form v price:** Sheff Utd 28% v 32%, draw 29% v 28%, West Ham 43% v 41% (form v price). Price rates Sheff Utd 3 pts above form.
-- **In play (2 seasons):** Sheff Utd comes back 36%, folds 34%, late goals 15% for / 23% against. West Ham comes back 33%, folds 37%, late goals 26% for / 22% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is West Ham on top at 25 min? · QHT_LEVEL if level at half-time, has West Ham made clearly the better chances? · QHT_00 if 0-0, open game?
+## Freiburg v Hoffenheim — 14:30 UK, German Bundesliga, £83,022
+- **Form v price:** Freiburg 45% v 53%, draw 28% v 24%, Hoffenheim 27% v 23% (form v price). Price rates Freiburg 8 pts above form.
+- **In play (2 seasons):** Freiburg comes back 42%, folds 30%, late goals 20% for / 26% against. Hoffenheim comes back 41%, folds 24%, late goals 18% for / 24% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Freiburg on top at 25 min? · QHT_LEVEL if level at half-time, has Freiburg made clearly the better chances? · QHT_00 if 0-0, open game?
 
 
 *Value per question is a first estimate from 1,634 top-five-league matches (Aug 2024 - May 2026, shot-by-shot expected goals, Betfair last traded prices at that minute): ideas, not money. The score sheet (football_form.eye_calls) measures it on real prices from today.*
