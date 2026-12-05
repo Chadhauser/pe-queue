@@ -52,3 +52,29 @@ Fitted on 25,576 matches scheduled before 1 Jul 2025; judged on 24,796 matches f
 **Not tested, and why:** in play by set and game: the Basic files carry no score. Set results are being rebuilt from the set-winner markets (85,668 files, downloading now, judged months first); the in-play by-set split runs as soon as they land. Set betting, handicaps and totals against match odds (coherence) need the same download. Offered prices: cannot be judged on Basic files (no queue, no money shown).
 
 **Next way forward (rule 745), started:** (1) set-winner download running; by-set calibration and "back the set 1 winner" on 24,796 matches as soon as it lands; (2) the same method on cricket (extraction running), golf and other sports.
+
+## Football before the off: thin markets priced from match odds + over/under 2.5 are LEVEL with the market; the only BEATS (correct-score long shots) can only be traded as lays at 100+, which are barred (run 07:00 UTC, 5 Dec)
+
+Goal rates for each match fitted at the same minute to match odds and over/under 2.5 (last traded, normalised), then over/under 0.5, 1.5, 3.5, 4.5, both teams to score, correct score, draw no bet, double chance, half-time result and first-half goals priced from them. Fitted parts (recalibration, blend) on 12,579 matches before 1 Sep 2025; judged on **15,279 matches, 1 Sep 2025 to 31 Jul 2026**. Only whole markets (every runner priced at that minute and settled). Correct score has no stored Betfair result here, so its result is read from Betfair's own results of the same match (match odds, over/under 0.5-4.5, both to score fix the score up to 4 goals; 5+ goal matches are left out of correct score only, which makes the long-shot rows slightly flattering to us, see break tests). **213 versions tried; luck line 3.28 standard errors.** Who is paying (written before): fans backing their team and punters backing goals.
+
+| fair price | rows | BEATS | LEVEL | WORSE | TOO FEW | in one line |
+|---|---|---|---|---|---|---|
+| thin markets priced from match odds + over/under 2.5 (no fitting) | 71 | 3 | 65 | 3 | 0 | The market restated, as on our recorded days: level in every family. |
+| the same, recalibrated per family | 71 | 2 | 62 | 7 | 0 | Recalibrating on older months does not help. |
+| the same, blended with the market's own price | 71 | 2 | 61 | 8 | 0 | Nor does blending. |
+
+**Breaking the BEATS rows** (bin/fb_break.py, bin/fb_csdutch.py):
+
+| row | difference | break test | result | verdict after breaking |
+|---|---|---|---|---|
+| runners priced 100+, 1 min before (all 3 fair prices) | -0.0007 to -0.0014 | what they are | 99% correct-score scores; market says 0.56%, ours 0.48%, they won 0.21% | real long-shot bias in correct score |
+| | | both halves | first half -0.0004 (range crosses zero), second -0.0010 | only the second half is clear |
+| | | prices fresh (every runner traded in the last 2 min) | 8 matches: cannot be tested | the long-shot prices are mostly old trades, not prices on offer |
+| | | the trade it implies: LAY the long shots | barred (no lay at 5.0 or longer) | **not tradeable under Peter's rules** |
+| | | back only the long shots we rate higher, 1 tick against us | 1,884 bets, +£764 on £18,840 (+£4.06 per £100), halves -£1,930 / +£2,694, worst month Jan 2026 -£3,414 | **fails both halves**; with 2 ticks it "makes" more (+£5,239), which shows it is a few lottery wins, not an edge |
+| | | back-only twin of the lay: back every score under 100 (dutch) | 4,440 matches, -£2,337 on £44,400 (-£5.26 per £100) at 1 tick; -£1.94 per £100 even at the last traded price | **loses**: the bias is smaller than the cost of backing 15 scores |
+| runners 30-100, 1 h before, blended | -0.0008 | second half | -0.0003 (crosses zero) | chance |
+
+**What the data does support.** On 15,279 unseen matches, Betfair's thin football markets before the off agree with what match odds and over/under 2.5 imply, to within 0.001 log loss; correct-score long shots at 100+ are over-priced by about 2.5 times (0.56% priced, 0.21% won), but only as old last-traded prices, and the only way to collect it is a lay Peter has barred.
+
+**Not tested here:** in play by minute and score (needs goal minutes joined to Betfair events: fts_advanced_results has 44,668 matches with goal times and hist_goals 13,284; the join is the next step); Asian handicap, half-time score, HT/FT, team goals (extracted families can be added in one line).
