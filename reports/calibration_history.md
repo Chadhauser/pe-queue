@@ -137,6 +137,26 @@ Rule frozen before the replay (out/rule_late_under.json: weights refit on all 4,
 
 **Data-health finding for every lane (goal feed):** the live goal feed's score (goaltrade cache, sc_calls hg/ag) misses goals in about 4% of matches, almost all late ones. Anything settled or labelled from it (over/under results, "goal in the next 10 minutes" labels) leans towards "no goal". Settle on Betfair's result (book_result) instead.
 
+## Tennis in play by set: trial on Jul-Oct 2025 is LEVEL in every live state; the classic "back the set 1 winner / loser" trades lose (run 09:12-09:25 UTC, 5 Dec; full run starts by itself when the Jul 2025-Mar 2026 set files finish, cut 1 Jan 2026)
+
+Set results and their times from Betfair's own set-winner markets; match-odds price 1 minute after each set settled, both players traded within 5 minutes and agreeing (book 98-104%). Fit before 15 Sep 2025 (4,551 matches), judged after (about 2,500 matches).
+
+**Broken before reporting:** the first trial showed BEATS after set 2 at 2-0 / 0-2 (-0.0276). That is a leak, not an edge: in best-of-3 the match is over there. Now only live states are kept: 0-1, 1-0, 1-1 everywhere; 2-1, 1-2, 2-2 only in best-of-5; 2-0 and 0-2 dropped everywhere (keeping best-of-5 2-0 would select on the trailer winning set 3).
+
+| state | matches judged | ours minus market (95% range) | verdict |
+|---|---|---|---|
+| after set 1, 0-1 | 1,203 | +0.0005 (-0.0014 to +0.0024) | LEVEL |
+| after set 1, 1-0 | 1,289 | -0.0001 (-0.0022 to +0.0018) | LEVEL |
+| after set 2, 1-1 | 896 | -0.0007 (-0.0025 to +0.0013) | LEVEL |
+
+| trade after set 1, TAKEN (one-minute last trade, book agrees) | 2 ticks | 4 ticks |
+|---|---|---|
+| back the set 1 winner (2,395 bets) | -1.60 per £100 | -3.25 |
+| back the set 1 loser (2,491 bets) | -5.29 | -9.48 |
+| back the set 1 winner priced 1.5-3.0 (328 bets) | -3.89 | -5.09 |
+
+Not money (Basic files, last traded prices). Nothing frozen. What it DOES support: the in-play tennis market prices the set score correctly; the popular "back the player who lost set 1" angle is the worst of the three.
+
 ## Step 4, tennis: trades TAKING the price on the rows that crossed the luck line: nothing frozen; the apparent profit is out-of-line last traded prices (run 07:50 UTC, 5 Dec)
 
 Taken at the one-minute last traded price moved 1, 2, then 3, 4 and 7 ticks against us; £10 back stake or £10 lay liability; 2% commission on each market's net winnings; Betfair's result; no lay at 5.0 or longer. **This is not money:** Basic files show no back or lay prices and no money available, so a "taken" last traded price may never have been on offer, and offered prices cannot be judged at all on these files.
