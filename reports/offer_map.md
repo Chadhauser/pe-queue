@@ -1,13 +1,16 @@
 # 768 Offer map — resting our own price on the one-second books (paper research; no order call anywhere)
-Updated 5 Dec 2026 21:35 UK. FOOTBALL FIND DAYS (14-28 Nov) done; confirm days (29 Nov-5 Dec) and racing/tennis/greyhounds running.
+Updated 5 Dec 2026 23:20 UK. FOOTBALL DONE: find days 14-28 Nov, confirm days 29 Nov-5 Dec untouched until now. Racing, tennis and greyhounds running.
 
-## Bottom line (football, first read; the confirm days are still running)
+## Bottom line (football; the confirm days are now in)
 - **Offering does not pay in football on our recorded books.** No paper offer cell beats our luck line (the same search with back and lay labels shuffled).
   Real best: +91 per £100 / £258 a day, almost all from long-price bets held to the result. Shuffled runs with no edge reach +351 / £430.
 - **Reason, measured: we get picked off.** In play, a resting offer that fills sees the price move **2.2-3.6 ticks against it within 10 seconds**.
   That costs more than the 1-2 tick gap we were trying to earn. In-play fills lose 7-24 per £100 for every price rule and every exit.
 - **Before kick-off it is close but under water.** Valued at the price at the off (the low-noise measure), every pre-match offer loses after 2% commission:
   backs -2.5 to -6.5 per £100, lays -0.6 to -2.0. Best: **lay at fair value less 1%, resting until the off: -0.64 per £100**. Before commission that is roughly break-even.
+- **The confirm days agree.** The frozen find-day hills, read on 7 untouched days: traded-out cells pooled -2.2 per £100 (3 of 43 positive);
+  held cells -2.4 (37 of 68 positive, a coin flip); in-play cells keyed by the goal signal +18.4 found, **-13.2 on confirm** (88 of 457 positive).
+  Nothing confirms, so nothing is frozen, nothing goes on the watch card, and no stake is quoted.
 - Moves us closer to real money? **Neither.** It closes a door properly, at real speed and with fills from recorded trades only. The next steps below are already running.
 
 ## Who pays (written before the numbers)
@@ -30,7 +33,11 @@ In play, 1 tick inside the gap is the least bad rule (back -5.4, lay -3.3 with t
 | held to result | 265 | +91.4, £258 | +351, £430 (median 138 hills) | luck |
 | traded out | 43 | +12.6, £32 | median 66 hills | luck |
 | value at the off | 5 | +1.14, £1.19 | +1.33, £0.97 | at the line; tiny |
-The value-at-the-off cells are all one thing: lay first-half goals (0.5 / 1.5) 10-3 min before kick-off at fair value less 1-3%. They are on the confirm days now (see next steps).
+The value-at-the-off cells are all one thing: lay first-half goals (0.5 / 1.5) 10-3 min before kick-off at fair value less 1-3%.
+On the confirm days only one had fills: lay first-half goals 1.5 at 1.01-1.49, 30-10 min before, fair value less 1%, rest to the off.
+It made +4.1 per £100 on 109 fills (49 matches), £6.80 a day, but on the find days it was under the luck line, so it is not frozen.
+The first-half 0.5 market stopped being recorded before kick-off during the period, so its four cells could not be confirmed.
+That is a recorder gap, not a result. Nearest candidate, if any: this lay. It needs about 10x the matches before it means anything.
 
 ## What I checked to break it
 Fill engine = fill755 exactly (1,309 random real orders, 0 disagreements; 12 hand-worked tests pass). Fills only on ticks where money actually traded
@@ -41,11 +48,14 @@ book wait for a trade instead of matching at once. Score state is approximate: t
 Betfair's settled score, and 14-16 Nov have no match lookup. Score is a drill-down only, not a hill key.
 
 ## Next steps (745): already started
-1. Confirm days 29 Nov-5 Dec: map finishing, then the frozen find-day hills are read on them. Running now; result in this file tonight.
+1. Confirm days 29 Nov-5 Dec: DONE (above).
 2. Racing (win, 60 min before the off and in running; place from 1 Dec), tennis, greyhounds, basketball and the rest: the same engine. Queued behind football, running tonight.
-3. In-play offers only when the goal signal says LOW (v3 cut): 457 find-day cells; luck line and confirm run in the full search tonight.
-4. A cancel-when-threatened variant: pull the offer the moment the other side's best price moves toward ours, the picking-off defence.
-   Build starts after step 2 (needs one change to the engine); dated 6 Dec.
+3. Offers keyed by the goal signal: DONE, fails on confirm (above).
+4. CANCEL WHEN THREATENED, the picking-off defence: pull the resting offer the moment the mid moves 1 tick toward hurting it (the cancel lands 0.2 s later).
+   Built and tested (engine test 13). Pilot: 60 matches on 21 Nov, same entries:
+   - picked-off move falls from 3.4 to 0.2 ticks (backs) and from 1.7 to -0.5 (lays); fills fall 5x
+   - in-play lays: -8.2 -> -5.9 per £100 with a 1-tick exit; -10.6 -> -1.9 held. Still negative.
+   The full 22-day run with the luck line and confirm is QUEUED behind the other sports tonight (label football__c1).
 5. out/ltp_bias.csv: last traded price vs the real best back and lay, by minute and price band (football done for 6 days, all sports tonight).
    In play, the one-minute last traded price sits outside the live back/lay gap 17-37% of the time.
 
