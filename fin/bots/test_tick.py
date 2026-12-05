@@ -220,4 +220,11 @@ check('P4 broker refuses the stop+target pair: a plain stop for 66 at 499.5 goes
 json.dump({'ORB': True, 'ORB_SPY': False, 'ORB_IWM': False, 'M7B': True, 'K2': True, 'K4': True, 'E1S': True}, open(T.CFG_PATH, 'w'))
 dq1 = dt.date(2026, 12, 29); f.pos['SPY'] = 5; run_day(f, dq1); sq = json.load(open(os.path.join(TMP, 'bots', f'day_{dq1}.json'))); os.remove(T.CFG_PATH)
 check('Q1 S&P and small-company opening break switched off: only the Nasdaq fund trades (+132.00); a leftover S&P holding is still closed', sq.get('ORB', {}).get('qty') == 66 and 'ORB_SPY' not in sq and 'ORB_IWM' not in sq and sq['settle']['ORB']['pnl_usd'] == 132.0 and 'SPY' not in f.pos and 'IWM' not in f.pos, (sq.get('ORB_SPY'), sq.get('ORB_IWM'), f.pos.get('SPY'), sq['settle'].get('ORB')))
+# ---- R: a crash during the entry scan must not lose the record of closes already sent (1 Dec: ten K7 closes went unrecorded)
+T.assets = lambda: {k: (True, True) for k in uni}; f.k7c = [('FFF', 0.30, 5e7, 9.0)]; dr1 = dt.date(2027, 1, 4); run_day(f, dr1, start=(15, 49), end=(16, 20)); f.k7c = []
+for d_ in (dt.date(2027, 1, 5), dt.date(2027, 1, 6), dt.date(2027, 1, 7), dt.date(2027, 1, 8)): run_day(f, d_, start=(15, 49), end=(16, 20))
+def boom(u, d): raise RuntimeError('killed mid-scan')
+keepc = T.k7_candidates; T.k7_candidates = boom; run_day(f, dt.date(2027, 1, 11), start=(15, 49), end=(16, 20)); T.k7_candidates = keepc
+br = json.load(open(os.path.join(TMP, 'bots', 'k7_book.json'))); lastc = [p for p in br['closed'] if p['sym'] == 'FFF' and p['date'] == str(dr1)]
+check('R1 entry scan crashes after the close was sent: the close and its order id are still in the book, nothing left short', lastc and lastc[0].get('exit_order') and lastc[0].get('exit_date') == '2027-01-11' and not [p for p in br['open'] if p['sym'] == 'FFF'] and 'FFF' not in f.pos, (lastc, br['open'], f.pos.get('FFF')))
 print(f"\n{sum(1 for r in RES if r[1])}/{len(RES)} PASS"); shutil.rmtree(TMP); sys.exit(0 if all(r[1] for r in RES) else 1)

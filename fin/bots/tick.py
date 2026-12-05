@@ -307,6 +307,7 @@ def k4_run(st, day, entries):
             p['exit_date'] = str(day); book['closed'].append(p); log(f"K4 exit {p['sym']}")
         else: keep.append(p)
     book['open'] = keep; new = []
+    jsave(os.path.join(BOTS, 'k4_book.json'), book)                       # save the closes before the slow entry scan (same fault as K7 on 1 Dec)
     if entries:
         uni, ed = universe(); k2 = {l['sym'] for l in st.get('K2', {}).get('legs', [])}
         held = {p['sym'] for p in keep} | {p['sym'] for p in book['closed'] if p.get('exit_date') == str(day)} | {p['sym'] for p in k7_book()['open']}   # no same-day re-buy
@@ -354,10 +355,11 @@ def k7_run(st, day, entries):
             p['exit_date'] = str(day); book['closed'].append(p); log(f"K7 exit {p['sym']}")
         else: keep.append(p)
     book['open'] = keep; new = []
+    jsave(os.path.join(BOTS, 'k7_book.json'), book)                       # save the closes BEFORE the slow entry scan (1 Dec: the tick was killed mid-scan and ten closes were never recorded)
     if entries:
         uni, ed = universe(); A = assets(); k2 = {l['sym'] for l in st.get('K2', {}).get('legs', [])}
         held = {p['sym'] for p in keep} | {p['sym'] for p in book['closed'] if p.get('exit_date') == str(day)} | {p['sym'] for p in k4_book()['open']}
-        cands = [c for c in k7_candidates(uni, day) if c[1] >= 0.25 and c[2] >= 30e6 and c[3] >= 3 and c[0] not in held and c[0] not in k2
+        cands = [c for c in with_timeout(lambda: k7_candidates(uni, day), 150, []) if c[1] >= 0.25 and c[2] >= 30e6 and c[3] >= 3 and c[0] not in held and c[0] not in k2
                  and c[0] not in ETF_SYMS and all(can(A, c[0]))]
         for s_, r20, dv, px in sorted(cands, key=lambda c: -c[1])[:10]:
             qty = max(1, int(500.0 // px))
