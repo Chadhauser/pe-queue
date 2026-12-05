@@ -90,3 +90,21 @@ Betfair's cricket results on this server only started in Oct 2025, so the Sep 20
 | price move since the previous moment | 164 | 0 | 70 | 0 | 94 | Level. |
 
 **What the data does support.** Cricket match odds are priced as well as our models can price them, before the off and in play by clock minute. **Not tested, and why:** in play by over and wickets (Basic files carry no score; over-by-over run-line markets are owned and queued for download, they settle on runs at fixed overs and can stand in for the score), country splits mostly under 300 matches (TOO FEW).
+
+## Step 4, tennis: trades TAKING the price on the rows that crossed the luck line: nothing frozen; the apparent profit is out-of-line last traded prices (run 07:50 UTC, 5 Dec)
+
+Taken at the one-minute last traded price moved 1, 2, then 3, 4 and 7 ticks against us; £10 back stake or £10 lay liability; 2% commission on each market's net winnings; Betfair's result; no lay at 5.0 or longer. **This is not money:** Basic files show no back or lay prices and no money available, so a "taken" last traded price may never have been on offer, and offered prices cannot be judged at all on these files.
+
+| row | slippage | bets | £ per £100 | halves (£) | worst month | verdict |
+|---|---|---|---|---|---|---|
+| doubles, in play minute 60, recalibrated market (fit Sep 2024-Jun 2025, trade Jul 2025-Mar 2026) | 1 tick | 1,767 | +5.91 | +714 / +331 | Aug 2025 -£56 | looked like a pass |
+| same | 2 ticks | 1,311 | +5.67 | +401 / +343 | Aug 2025 -£11 | |
+| same, fit and trade periods swapped | 1 tick | 1,801 | +7.75 | +1,017 / +378 | Feb 2025 -£143 | |
+| **break 1: real gap on our recorded one-second days** (29 Nov-4 Dec, tennis in play, median ticks between best back and best lay) | | | | | | **doubles 6.5 ticks (1.01-1.5), 14-16 ticks (1.5-5); singles 2-4 ticks**; 1-2 ticks of slippage is far too kind for doubles |
+| same row at 4 / 7 ticks | 4 / 7 ticks | 822 / 346 | +5.94 / +4.78 | +197/+291; +20/+145 | | still positive... |
+| **break 2: singles as a control** (calibration there was LEVEL) | 1-4 ticks | 1,643-11,670 | -4.84 to +8.50 | mostly positive | | a rule with no calibration edge "wins" too, and often MORE with more slippage: a warning sign |
+| **break 3: only minutes where the two players' prices agree** (book 98-104%) | 4 ticks | 356 / 235 (swapped) | +5.80 / -2.05 | +208/-1; -19/-29 | | **fails**: minute 45 loses (-15.53 at 4 ticks), minute 30 has 18-42 bets |
+| the same rule where the two prices DISAGREE (book under 98% or over 104%) | 1 tick | 227-574 | +3.88 to +29.94 | | | the profit lives here: backing a player whose last trade was stale and long, laying one whose last trade was stale and short. Those prices were not on offer. |
+| favourite 1.01-1.25, 15 min before, Elo blend | 1 / 2 ticks | 148 / 80 | +1.51 / +12.55 | +140/-117; +100/+0 | Jan 2026 -£101 / -£140 | fails the halves at 1 tick |
+
+**Frozen and handed to the forward replay: nothing from tennis.** What it taught us for every sport: on Basic files a trade test must only use minutes where all runners' last trades agree (book within a few percent), or the test pays out on prices that never existed. That check is now built into the trade tester (take_trades.py) for every later family.
