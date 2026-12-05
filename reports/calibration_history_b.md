@@ -1,0 +1,92 @@
+# History back-test, lane two (759): goal signal, racing, greyhounds. Tier one, money £0 (paper only, no orders)
+
+**Bottom line, 5 Dec 08:10 UTC:**
+- On 56,454 never-seen matches (Mar 2024-Sep 2026), the goal signal that history can rebuild (prices only) is **not better than the market's own price** once the market is given the clock and the score.
+- Trading it at taken prices **loses** in every main version after 1-2 ticks and commission.
+- Racing before the off: a place price built from win BSP is **worse** than the place market's own BSP.
+- **Closer to real money? No.** Nothing here goes to paper.
+- **What follows:** two adjacent doors are already running: (1) the fresh-price re-run of "back the under late, held to the result", and (2) in-running place against win in racing (place files downloading now).
+- **Distance to the gate from this lane: no candidate yet.**
+
+Data health: one-minute last traded prices only (Betfair Basic files). The server holds **no tick (sub-minute) football history**: the "tick" set is `bf_hist_price`, 37,125 matches Aug 2024-Jun 2026 at one-minute prints, and no Advanced or Pro months are owned. Recorders were up at 06:40 UTC (`recorder.py`, `racing_recorder.py`, `liq_recorder.py`, `score_recorder.py`).
+
+## 1. Football goal signal on history (brief 758 step 3)
+
+**Who is paying** (written at 06:45 UTC, before any number; `history759/PLAN_football_goal_signal.md`):
+- LOW, back the under: in-play over backers and clock-only bots in quiet matches.
+- HIGH, back the over: time-decay layers of overs in matches that are heating up.
+
+**Which v3 inputs history has.** Version 3 uses: price moves and drifts (match odds and every over line), the pre-match goal expectation, minute, score, half; plus live-only inputs: money traded per minute, spread and weight of money, live stats (shots, corners), events (cards, substitutions), books. History holds the **prices, minute, score and half** (and goal and red-card minutes for about 45,000 linked matches through api-football). It does **not** hold money per minute, the order book, shots or corners. The nearest version history supports is session 23's **price-only signal**: fitted Jan 2019-Jul 2021, one choice on Aug 2021-Feb 2024, then frozen (`goaltrade/cache/bt`). I reused it rather than rebuild it.
+
+**Calibration**, goal within 10 minutes. Gain = log loss saved per 1,000 calls (positive = closer to the truth). Range = 95%, resampling whole matches. Both models were fitted on the same months as the signal.
+
+| set | calls (matches) | signal ALONE against market given price, minute and score | verdict | market + signal against market | verdict |
+|---|---|---|---|---|---|
+| never seen, Mar 2024-Sep 2026 | 4,339,375 (56,454) | -1.34 (-1.49 to -1.15) | **WORSE** | +0.10 (+0.04 to +0.15) | BEATS, but tiny |
+| 2-season set (bf_hist_price matches, Aug 2024-Jun 2026) | 2,589,500 (33,543) | -1.25 (-1.46 to -1.05) | **WORSE** | +0.04 (-0.01 to +0.11) | LEVEL |
+| HIGH calls only | 526,688 | -1.73 | WORSE | +0.28 (+0.07 to +0.52) | BEATS, tiny |
+| LOW calls only | 269,607 | -1.42 | WORSE | +0.06 (-0.16 to +0.28) | LEVEL |
+| minutes 0-15 / 15-30 | 783,798 / 799,508 | -0.20 / -0.30 | LEVEL | +0.19 / +0.23 | BEATS, tiny |
+| minutes 45-60 / 60-75 / 75-90 | | -0.84 / -0.51 / -4.45 | WORSE | -0.02 / +0.12 / -0.06 | LEVEL |
+| first / second half of the period | | -1.46 / -1.21 | WORSE | +0.13 / +0.07 | BEATS / LEVEL |
+
+Full table, 48 splits by minute, score, band, pre-match goals and over price: `history759/out/gs_calib_table_strong.csv`.
+
+**How I tried to break it, and what changed because of that.** My first market baseline turned the over price into a 10-minute chance by spreading its goals evenly over the minutes left. Against that, the signal BEATS everywhere (+1.85; LOW +14.6; minute 75+ +9.3). That was the flaw: the crude conversion is wrong late in matches and at long over prices, and the signal knows the exact minute. Given the same facts, the market model wins. **So the scorecard's history figures (HIGH +7 points, LOW -7 points against "normal") are mostly what the price and the clock already say.** That fits session 25's finding that HIGH was no better than the price.
+
+**How much of v3's lead survives without the live-only inputs:** on history, almost none beyond the price. Whatever lead v3 has on recorded days must come from the live inputs (money per minute, stats). Those can only be judged on recorded days, never on these files.
+
+## 2. Trades on the goal signal (step 4), TAKING the price
+
+Rules fixed before any trade number:
+- One entry per match per 10 minutes; back only; prices 1.05-20.
+- 1 and 2 ticks against us on the one-minute last traded price; 2% commission on net winnings; Betfair's own line result.
+- Exit after 10 minutes by laying back, unless that lay would be at 5.0 or longer (held to the result instead), or held to the result.
+- 31 months, 4.2 million calls. Code: `bin/gs_trades.py`; 4 hand-worked tests pass (`bin/test_gs_trades.py`).
+
+| way of trading | trades | £ per £100, 1 tick | 1st half | 2nd half | 2 ticks | worst month |
+|---|---|---|---|---|---|---|
+| LOW -> back the under, out after 10 min | 47,731 | **-2.27** | -1.97 | -2.57 | -3.72 | 2024-11 -6.1 |
+| LOW -> back the under, held to result | 47,731 | +0.25 | +1.21 | **-0.72** | -0.72 | 2024-11 -5.3 |
+| HIGH -> back the over, out after 10 min | 60,322 | **-3.83** | -4.88 | -2.78 | -5.09 | 2024-04 -6.5 |
+| HIGH -> back the over, held to result | 60,322 | -6.31 | -7.96 | -4.66 | -7.21 | 2024-04 -10.5 |
+| opposite side: HIGH -> back the under, held | 59,895 | +1.96 | +4.22 | **-0.29** | +0.69 | 2025-08 -12.3 |
+| opposite side: LOW -> back the over, out after 10 | 48,324 | -7.66 | -9.98 | -5.35 | -9.31 | |
+| every call, back the under, held | 341,501 | +1.08 | +2.53 | **-0.37** | -0.63 | |
+
+- **Best of 68 versions** (32 above plus 36 minute-by-score cells): LOW, back the under, minutes 0-15 at 0-0, out after 10 min. **+10.0 per £100**, 1,523 trades, halves +4.3 / +15.7.
+- **Luck line** (labels shuffled within month × minute × score): the first shuffles give best cells of +3.9 to +5.6. The full 40-shuffle line will be added when it finishes.
+- **It does not stand.** 63% of its trades end up held to full time as "no goal" bets at a median 6.4. Apr 2024 alone gives half the profit. The same trade on **every** call in that cell, whatever the signal says, makes +2.1 on 32,359 trades. So the signal adds nothing there.
+- **OFFERED prices cannot be judged on Basic files** (no queue, no money shown). Offers are confirmed only on our recorded one-second days.
+
+**The door the data opens, and why it is not yet believed:** "back the under on the next goal line and hold to the result" is mildly positive in several later cells even at 2 ticks:
+- Under 0.5, minutes 60-75: +2.2, both halves.
+- Under 1.5, minutes 75-90: +2.3, both halves.
+- Full grid: `out/gs_under_cells.csv`.
+
+**Suspected flaw:** the under price shortens every minute without a goal, and these prices could be up to 5 minutes old. A stale under price is too long, so it flatters every back-under trade. **Started 07:15 UTC:** the prep is being re-run with each print's age, and the cells will be re-judged on prints 60 seconds old or less. If they survive that, the next steps are: the luck line, the who-is-paying line, then freeze and hand to the forward replay as a named paper rule. If not, they are written off here.
+
+## 3. Horse racing, before the off (BSP), place from win
+
+Who is paying (written before): place-market SP takers who never check the win market.
+
+- Data: bfsp_history, GB/IE. Fitted on 11,770 races before Jul 2025; judged on 8,735 races (74,919 runners) Jul 2025-Sep 2026.
+- Method: place chance from win BSP by the Harville split (simulated, checked against exact values: 0.8393 / 0.6746 / 0.4861 against 0.8393 / 0.6750 / 0.4857).
+
+| ours | against | gain per 1,000 runners | verdict |
+|---|---|---|---|
+| place chance from win BSP (Harville) | place BSP | -6.10 (-7.06 to -5.06) | **WORSE**, in every price band, field size, place terms and both halves |
+| blend of the two (fitted on the old part) | place BSP | +0.02 (-0.10 to +0.15) | LEVEL |
+| blend, 2-place races only | place BSP | +0.32 (+0.08 to +0.61) | BEATS, but 1 of 36 splits, too small to trade |
+
+- Harville overrates short-priced horses: 92% predicted place against 85% real for win BSP 1-2.
+- **The place SP is efficient against the win SP.** Nothing to trade.
+- **Next door, started:** in-running place against win. The PLACE and OTHER_PLACE files Peter owns (Basic plan, nothing bought) are downloading into `h759_other`. Sep 2024 is done (3,213 files); all 25 months take about 4 hours.
+
+## 4. Greyhounds (claimed by lane two)
+
+- Betfair's results for GB dogs are loaded **only for Jun-Oct 2026** (about 38,000 races). Prices go back to Sep 2024, but older results are not on the server.
+- GB dog markets never go in-running, so the winner cannot be read from the price.
+- **Started:** (a) Jun-Oct 2026 extract for a first calibration (fit Jun-Aug, judge Sep-Oct); (b) re-download of the owned Sep 2024-May 2026 greyhound WIN files, which carry Betfair's results and each dog's BSP. It is queued behind the racing download.
+
+_Files: /root/pe-sports/history759 (bin, out, logs; CLAIMED_football_goal_signal, CLAIMED_horse_racing, CLAIMED_greyhounds)._
