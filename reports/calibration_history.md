@@ -118,7 +118,24 @@ The Poisson model on its own is mostly WORSE than the market: the in-play market
 
 > **"Late under, blended" (candidate, 758):** from match minute 60 to 70, with over/under 2.5 still open, fair chance of over = the blend fitted here (weights: our Poisson 0.44, market 0.65, constant -0.09 on the log-odds scale). Back under when our chance of under beats the best BACK price by 2%; lay over when our chance of over is 2% below the best LAY price and that lay is under 5.0. Judged only on recorded one-second days, at the best back and lay actually on offer.
 
-What it DOES support: the late over/under 2.5 market leans slightly too high on goals around minute 65-70. Next door (started now, 5 Dec): the same rule on the recorded one-second over/under 2.5 days (3,490 in-play markets since 14 Nov) with real best back and lay prices.
+What it DOES support: on history, the late over/under 2.5 market leans slightly too high on goals around minute 65-70.
+
+### Forward replay of the candidate on the RECORDED one-second days (run 09:40-10:05 UTC, 5 Dec; bin/fwd_late_under.py, bin/fwd_late_under_break.py)
+
+Rule frozen before the replay (out/rule_late_under.json: weights refit on all 4,754 history rows, Poisson 0.456, market 0.623, constant -0.081; time-left scale 0.329). Moment = kick-off + 85 minutes, 0-2 goals, score from the live goal feed as it stood at the time, BEST back and lay actually on offer (one-second ticks, within 60 s, market open), no extra slippage, £10, 2% commission. 21 Nov-4 Dec: 911 matches on 14 days.
+
+| how it was judged | result |
+|---|---|
+| settled on the goal feed's final score | +10.53 per £100, 849 bets, looked like a pass |
+| **break: Betfair's own settlement (book_result) for all 911 markets** | **the feed missed a goal in 36 matches (4%): all 36 were settled OVER by Betfair while the feed said under.** Over rate: feed 25.9%, Betfair 29.7%, market said 33.6% |
+| settled on Betfair | **+1.95 per £100, 849 bets on 498 matches, 6 of 14 days up, daily t +0.43** |
+| control: back the under blind at the same moment | +5.02 per £100 (882 bets): these 14 days had few late goals. On history the same blind bet loses -4.78 per £100 at 2 ticks (13,648 bets, 19 months, 21 of 81 weeks up) |
+| luck line: the model's lean shuffled across matches 1,000 times | 88% of shuffles do as well: **the model adds nothing on these days** |
+| calibration, Betfair results | ours minus market -0.0011 (-0.0072 to +0.0049): **LEVEL**; 6 of 14 days better |
+
+**Verdict: NOT YET.** History says BEATS (-0.0067), the first 14 recorded days say LEVEL, and with only 911 matches the range is too wide to tell -0.0067 from 0. The trade has not shown money at real prices. Next test: re-run `bin/fwd_late_under.py` then `bin/fwd_late_under_break.py` on 19 Dec with about 1,800 more matches; it needs the calibration range below zero AND a trade that beats its own shuffle. Until then it stays a named paper candidate only.
+
+**Data-health finding for every lane (goal feed):** the live goal feed's score (goaltrade cache, sc_calls hg/ag) misses goals in about 4% of matches, almost all late ones. Anything settled or labelled from it (over/under results, "goal in the next 10 minutes" labels) leans towards "no goal". Settle on Betfair's result (book_result) instead.
 
 ## Step 4, tennis: trades TAKING the price on the rows that crossed the luck line: nothing frozen; the apparent profit is out-of-line last traded prices (run 07:50 UTC, 5 Dec)
 
