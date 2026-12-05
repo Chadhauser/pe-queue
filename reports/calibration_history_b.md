@@ -1,6 +1,26 @@
 # History back-test, lane two (759): goal signal, racing, greyhounds. Tier one, money £0 (paper only, no orders)
 
-## Update 09:00 UTC, bottom line first
+## Update 09:05 UTC, racing, bottom line first
+
+**Closer to real money? No.** Three racing doors tried, none passes. Racing has no candidate for paper.
+
+**What it changes:** in-running racing is dropped from history testing because one-minute files cannot judge it (reason below). The racing place download was stopped on purpose (Sep 2024-Feb 2025 and Apr 2025 kept, nothing deleted) so the greyhound download (two years of results and BSP) starts now.
+
+| racing door | test | result |
+|---|---|---|
+| in running: place chance from the WIN prices against the PLACE price | one-minute files, Sep-Dec 2024 (1,017 judged races), book check, prints within 10 s | Looks huge (+41 to +53 per £100) and **does not fall as slippage rises**: the artefact signature lane one described. Basic files give one snapshot a minute, and a thin place market's "last traded" price in it can be from a trade almost a minute old. **Not judgeable on history.** |
+| the same, on OUR one-second books (racing60.ticks, 1-4 Dec, 47 races with tight win books) | back the place at the best price actually on offer, 0.2 s after the decision, £2+ shown, Betfair's result | **Loses -10 to -20 per £100** (31-91 bets). The win book overrated placers: 60% predicted, 47% placed. Small sample, but no sign of an edge at real prices. |
+| before the off: win BSP recalibrated (price shape, field size, handicap, morning-to-SP move) | 10,361 judged races, Jul 2025-Sep 2026 | LEVEL overall (+0.03; -0.00 to +0.06). Place BSP LEVEL (-0.04). |
+| limit-on-close back at SP, decided on the MORNING price only | 32 rules, luck line in standard errors (1.9) | I caught two look-aheads in my own first versions: deciding on the BSP itself, and banding by BSP (an SP order can set a minimum, never a maximum). Fixed: bands by morning price, filled only when BSP ≥ limit. Then "morning 8-20, backed at SP at or above our morning fair price" showed +9.3 per £100, z 2.36, both halves positive, 13,342 bets. **Broken by swapping the periods:** fit on the newer part and judged on Jan 2024-Jun 2025 it **loses -11.6 per £100 (z -3.8)**. Model-free "back morning 8-20 drifters at SP": +8.1 in one period, -11.2 in the other. Not stable; no edge. |
+
+**Racing summary for the sports table:**
+- Recorded: yes (win, place, each-way, other-place, one-second books from 1 Dec).
+- Fair price: built three ways (Harville from win BSP, recalibrated BSP, morning-price model).
+- Calibrated on history: yes. **LEVEL against BSP everywhere that matters; no BEATS split usable.**
+
+**Next racing step (dated 6 Dec):** the only honest place for in-running racing is our one-second recorder. It needs about 300 more recorded races (roughly 2-3 weeks) before the place-from-win test above can be re-judged. It belongs to the forward/recorded lane, not history.
+
+## Update 09:00 UTC, football, bottom line first
 
 **Closer to real money? Not yet.** One lead survives two break tests but failed a third; it is being rebuilt cleanly now.
 
