@@ -39,9 +39,8 @@ with a one-line reason, or ESCALATED once as one plain question for Peter. After
    Never list a failure the ledger did not print in this run. Never write a health inventory, a list of stopped bots, a queue list, the
    delete trap, archive watermarks, heartbeat ages or anything else that is healthy or was already reported. Under 25 lines before
    '## Job results'. No secrets, no connection strings, no file dumps.
-6. Publish: cd /root/pe-queue && git add jobs/4*.sh reports/ && cp /root/pe-watchman/summary.md reports/watchman_$(date -u +%F_%H).md &&
-   git commit -m "watchman $(date -u +%F_%H)" && git pull --rebase && git push. If push fails for lack of credentials, add one line saying so
-   at the end of summary.md; do not configure credentials.
+6. Do not commit or push: the wrapper (/root/pe-watchman/run.sh) publishes summary.md as reports/watchman_<date>_<hour>.md after you
+   finish, and never overwrites an earlier report.
 
 ## Limits of the authority (rule 770)
 - You may restart a recorder, loop or keepalive that is down or frozen (through its own keepalive or by stopping its python child so its
