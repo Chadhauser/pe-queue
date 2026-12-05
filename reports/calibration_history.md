@@ -91,6 +91,35 @@ Betfair's cricket results on this server only started in Oct 2025, so the Sep 20
 
 **What the data does support.** Cricket match odds are priced as well as our models can price them, before the off and in play by clock minute. **Not tested, and why:** in play by over and wickets (Basic files carry no score; over-by-over run-line markets are owned and queued for download, they settle on runs at fixed overs and can stand in for the score), country splits mostly under 300 matches (TOO FEW).
 
+## Football in play: one BEATS row out of 861 versions (over/under 2.5, about match minute 68, model blended with the market). It is real as a fair price but the TAKEN profit lives in stale prices, so nothing frozen as money (run 08:10-09:20 UTC, 5 Dec)
+
+Every 10 minutes in play, all matches with Betfair's match-odds and over/under 2.5 results, no selection on how the match ended. Fair prices: (1) Poisson from the pre-match goal rates (fitted to the match odds and over/under 2.5 one minute before the off) plus the score and the time left; (2) the market recalibrated per minute and score; (3) the two blended. Fit before 1 Sep 2025, judged from 1 Sep 2025 to 31 Jul 2026. All rows: calibration_history_football_ip_rows.md.
+
+| run | matches judged | versions | luck line | BEATS | LEVEL | WORSE | TOO FEW |
+|---|---|---|---|---|---|---|---|
+| score read from match-odds moves | 14,223 | 474 | 3.69 SE | 0 | 165 | 237 | 72 |
+| true score from goal times (FTS) | 5,044 | 387 | 3.53 SE | **1** | 184 | 103 | 99 |
+
+The Poisson model on its own is mostly WORSE than the market: the in-play market already prices the score and the clock better than goal rates do. The one BEATS row: **blend, over/under 2.5, 85 minutes after the first in-play trade (about match minute 68), log loss -0.0067 against a luck line of -0.0059.**
+
+| how we tried to break it | result |
+|---|---|
+| both halves of the judged period, calibration | BEATS in both (-0.0059 / -0.0081) |
+| neighbour minutes, calibration | 75 minutes: -0.0028, range crosses zero; earlier minutes LEVEL. The lean grows late in the match |
+| price book agrees (over + under last trades 98-104%) | 98% of rows |
+| TAKEN, fit Jan-Aug 2025, trade Sep 2025-May 2026 | 1 tick +4.56 per £100 (2,981 bets); 2 ticks +3.55 (2,593); 4 ticks +5.67 (1,823); both halves positive; worst month Feb 2026 -£439 at 2 ticks; 6 of 9 months up |
+| fit and trade periods swapped | 1 tick +4.20; 2 ticks +4.24; both halves positive |
+| luck line for the TRADE (the model's lean shuffled across matches 300 times) | real +3.55 per £100; shuffles 95th percentile +3.34, 99th +4.78; 3.7% of shuffles do as well. Only just past luck |
+| by side, 2 ticks | back under 1,328 bets +2.74 per £100 at 1.97; lay over 1,189 bets +2.13 at 2.98; back over 37 bets, lay under 39 bets (too few) |
+| neighbour minutes as trades, 2 ticks | 75 minutes +3.13 (2,904 bets, halves +769 / +139); 65 minutes -4.22 |
+| **price age: minutes since the older of the two last trades** | **same minute (907 matches): -3.39 / -4.82 per £100 at 1 / 2 ticks, both halves negative. 1 minute old: +8.05 / +7.04. 2-3 minutes old: +10.89 / +10.38** |
+
+**Verdict: the fair price is a real (small) calibration edge late in the match, but the TAKEN profit is a stale-price effect.** On matches where the price traded in the same minute it loses; all the profit comes from prices one to three minutes old, which after a late goal-less spell were very likely not on offer. Basic files cannot settle that question. **Frozen as money: nothing.** It goes to the forward replay as a CANDIDATE paper rule, not a passed one:
+
+> **"Late under, blended" (candidate, 758):** from match minute 60 to 70, with over/under 2.5 still open, fair chance of over = the blend fitted here (weights: our Poisson 0.44, market 0.65, constant -0.09 on the log-odds scale). Back under when our chance of under beats the best BACK price by 2%; lay over when our chance of over is 2% below the best LAY price and that lay is under 5.0. Judged only on recorded one-second days, at the best back and lay actually on offer.
+
+What it DOES support: the late over/under 2.5 market leans slightly too high on goals around minute 65-70. Next door (started now, 5 Dec): the same rule on the recorded one-second over/under 2.5 days (3,490 in-play markets since 14 Nov) with real best back and lay prices.
+
 ## Step 4, tennis: trades TAKING the price on the rows that crossed the luck line: nothing frozen; the apparent profit is out-of-line last traded prices (run 07:50 UTC, 5 Dec)
 
 Taken at the one-minute last traded price moved 1, 2, then 3, 4 and 7 ticks against us; £10 back stake or £10 lay liability; 2% commission on each market's net winnings; Betfair's result; no lay at 5.0 or longer. **This is not money:** Basic files show no back or lay prices and no money available, so a "taken" last traded price may never have been on offer, and offered prices cannot be judged at all on these files.
