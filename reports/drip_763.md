@@ -31,3 +31,16 @@ How it was built: one row per match, none dropped. Goals are found from the pric
 60 s late, 95% within 4.4 min, on tradeable matches). Entry only where the over/under book agrees (take_trades.book_ok), with both
 sides printed within 60 s. Betfair's own result; 2% commission. Bets placed within 90 s before a detected goal are voided (this
 removes winners, so it is against us). Known-answer tests pass: bin/drip_eval.py, take_trades.py.
+
+## 2. The family (declared before running: 54 versions x 1 and 2 ticks = 108; 8 positive, all of them the mirror at 1 tick)
+| family | versions | best £/£100 (1 tick) | 2019-23 | 2024-26 | at 2 ticks |
+|---|---|---|---|---|---|
+| back over 0.5 while 0-0, 2-3 steps, hold | 12 | −1.48 (25/35/45) | −1.75 | −0.92 | −2.29 |
+| back over 1.5 while 0-0, lay same / level / hold | 36 | −3.06 (15/30 hold) | −3.71 | −1.67 | worse |
+| back over 2.5 while 0-0, lay same / level / hold | 36 | −5.50 (15/30 hold) | −6.82 | −2.51 | worse |
+| MIRROR: back under 2.5 after the 1st goal, exit on the 2nd | 24 | **+1.41** (goal+10/20, lay same) | +1.33 | +1.58 | −0.07 |
+Mirror best (27,421 bets): positive in 15 of 20 leagues at 1 tick. Positive for a first goal at 15-30, 30-45 and 45-60 minutes
+(+1.19 / +1.62 / +1.55). Positive in every pre-match price band (+0.29 to +2.45). Laying to level profit: +0.68. Holding: −1.42.
+Tried to break it: (a) 44 matches with an untimed second goal are left out; if all lost, the mirror drops at most 0.16. (b) No void
+window on under bets (a void would hide losers). (c) A late-detected second goal makes our entry price WORSE, not better.
+(d) It is one tick deep, so it can only become money on prices really on offer.
