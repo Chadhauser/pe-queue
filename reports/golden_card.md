@@ -1,4 +1,4 @@
-## Golden times (766, frozen 2026-12-05 15:30 UTC; built 16:10 UTC; paper only)
+## Golden times (766, frozen 2026-12-05 15:30 UTC; built 16:15 UTC; paper only)
 
 Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick), beyond the luck line of 4.13; history chances are from Betfair last traded prices, so they are ideas until the recorded days pay. Entry = the price at which the window pays with 5% to spare after 2% commission; exit = trade out at the end of the window or hold if the goal comes.
 
@@ -37,7 +37,7 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
-**Frosinone v Inter** 17:00 UTC, Italian Serie A (favourite 66%, over 2.5 76%)
+**Frosinone v Inter** 17:00 UTC, Italian Serie A (favourite 67%, over 2.5 76%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
@@ -183,7 +183,7 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 
-**CDT Real Oruro v Real Tomayapo** 19:30 UTC, Bolivian Liga de Futbol Profesional (favourite 57%, over 2.5 69%)
+**CDT Real Oruro v Real Tomayapo** 19:30 UTC, Bolivian Liga de Futbol Profesional (favourite 55%, over 2.5 69%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
