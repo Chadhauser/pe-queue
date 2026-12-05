@@ -585,3 +585,6 @@
 2026-12-05T03:21 BREAK: bot process not running;
 2026-12-05T04:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 74: Smarkets orders endpoint)
 2026-12-05T04:21 BREAK: bot process not running;
+2026-12-05T04:58 BREAK: placer (dry) stopped for the UK day 2026-12-05: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+2026-12-05T05:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-sports/speed/xx_summary.py (line 111: Smarkets orders endpoint); order-sending call in /root/pe-sports/xxdry/xx_taker.py (line 74: Smarkets orders endpoint)
+2026-12-05T05:21 BREAK: bot process not running;
