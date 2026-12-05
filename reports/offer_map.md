@@ -1,8 +1,8 @@
 # 768 Offer map — resting our own price on the one-second books (paper research; no order call anywhere)
-Updated 5 Dec 2026 22:50 UTC. Football and racing: find days 14-28 Nov; confirm days 29 Nov-5 Dec were left untouched until each search was frozen. Tennis, greyhounds and the rest are running.
+Updated 5 Dec 2026 23:10 UTC. Football and racing: find days 14-28 Nov; confirm days 29 Nov-5 Dec were left untouched until each search was frozen. Tennis 14 Nov-5 Dec and the s755 sports (3-5 Dec) are now in too.
 
 ## Bottom line
-- **Resting offers do not beat the luck line in football or racing.** (The luck line is the same search with the back/lay labels shuffled.) Nothing is frozen, nothing goes on the watch card, and no stake is quoted.
+- **Resting offers do not confirm in any recorded sport.** Football, racing and greyhounds stay under the luck line; tennis beats it but fails on the untouched days. (The luck line is the same search with the back/lay labels shuffled.) Nothing is frozen, nothing goes on the watch card, and no stake is quoted.
 - **Why, measured: a filled offer gets picked off.** In play the price moves against a filled offer by **2.2-3.6 ticks (football)** or **4.1 ticks (racing)** within 10 s.
   That is more than the gap we earn. In-play fills lose 7-24 per £100 in football.
 - **What it does support: pre-off lays, which are close to break-even.** Valued at the price at the off, after 2% commission: football lays -0.6 to -2.0 per £100
@@ -25,7 +25,9 @@ Before the off there are no live events, but the late money moving the price is 
 | football, keyed by goal signal | 457 | +18.4 pooled | - | 88 of 457 positive, pooled -13.2 | fails |
 | racing, held to result | 476 | +69, £1,068 | +332, £3,975 | 6 of 241 positive, pooled -16.5 | luck |
 | racing, traded out | 32 | +8.5, £74 | +160, £4,037 | 18 of 31 positive, pooled -0.08 | luck; break-even |
-| tennis, greyhounds, basketball, cricket, others | running | | | | |
+| tennis, held to result | 11 | +9.5, £158 | no shuffled hills at all | 4 of 11 positive, pooled -0.49 (2,161 fills) | beat the luck line, failed confirm |
+| greyhounds (3 days only), held / out / at the off | 86 / 120 / 17 | +47.8 / +34.8 / +4.2 | +55.4 / +55.3 / +6.2 | 54 of 223 positive, pooled -9.1 | luck |
+| basketball, cricket, ice hockey, darts, snooker, rugby, US football (3 days each) | 0 | - | - | - | no hills |
 
 Football: 155 m paper offers and 13.2 m fills. Racing: 78 k cells. Price rules: at the best price; 1, 2 or 3 ticks out; 1 tick inside the gap; fair value less 1, 2 or 3%.
 Rests: 15 s, 30 s, 1, 2 or 5 min, to a goal or the off. Exits: hold, or an exit offer of 1/2/3/5 ticks with stops at 1, 2 or 5 min or a goal. Both halves and the worst day are shown for each cell in out/*_hills_confirmed.parquet.
@@ -45,8 +47,9 @@ Racing in running: backs are picked off by 4.1 ticks (held -16.9, out -17.5); la
 - Collateral: the server's shared 6 GB memory cap killed some processes (OOM). My early pulls killed map765 engine runs (they retried) and one 1.6 GB fv_fit of another session's. Since then everything streams under 1 GB.
 
 ## Next steps (745): already started
-1. Tennis is mapping (18 of 22 days). Then greyhounds, basketball, cricket, ice hockey, darts, snooker and rugby, then hills, luck line and confirm for each (bin/chain_sports.sh).
-2. **CANCEL WHEN THREATENED** (pull the offer when the mid moves 1 tick against it), full 22-day football run with luck line and confirm. It queues itself after step 1 (bin/chain_cancel.sh).
+1. All sports mapped (above). Tennis is the one sport whose find-day hills beat the luck line. Best confirm cell: lay match odds at 3.0-4.99,
+   60-90 min in play, at the best price, held: +9.1 per £100 on 93 fills, but its worst day was -£250, so it is not a rule. The s755 sports have only 3 recorded days (from 3 Dec).
+2. **CANCEL WHEN THREATENED**, running now: (pull the offer when the mid moves 1 tick against it), full 22-day football run with luck line and confirm. Started 23:00 UTC (bin/chain_cancel.sh). The same run for tennis queues itself straight after (bin/chain_cancel_tennis.sh).
    Pilot (60 matches): the picked-off move fell from 3.4 to 0.2 ticks and fills fell 5x. In-play lays went from -8.2 to -5.9 per £100 out, and from -10.6 to -1.9 held.
 3. reports/ltp_bias.csv: the one-minute last traded price vs the real best back and lay, by minute and price band (football, racing and tennis, 22 days).
    In play, the football LTP sits outside the live gap 21-41% of the time; racing pre-off, 1-2%.
