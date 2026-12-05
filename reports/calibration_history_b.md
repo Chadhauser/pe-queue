@@ -1,5 +1,31 @@
 # History back-test, lane two (759): goal signal, racing, greyhounds. Tier one, money £0 (paper only, no orders)
 
+## Update 09:00 UTC, bottom line first
+
+**Closer to real money? Not yet.** One lead survives two break tests but failed a third; it is being rebuilt cleanly now.
+
+**The lead: "back the under on the next goal line from minute 60, held to the result".**
+
+Taken at prices 2 ticks worse than last traded, it is still +1.5 to +2.0 per £100 in both halves, on four cells of 12,000-27,000 bets each, after:
+- (a) keeping only under prices printed in the last 60 seconds, and
+- (b) lane one's book check (over and under both fresh, 1/over + 1/under between 0.98 and 1.04).
+
+It falls to about 0 at 4 ticks. Profit falls as slippage rises, which is the healthy sign. Table: `out/gs_fresh.csv`.
+
+**But the history build it came from dropped 1,070 matches (1.9%) whose goal came so late its market settled with the final whistle.** Those are losing late-under bets that were never counted. That bias is about the size of the whole edge, so the +2 is **not believed**.
+
+**Started 08:40 UTC:**
+- A rebuild that drops no match for anything that happened in it (`bin/gs_lateunder.py`, rule frozen and written down before any look at 2019-Feb 2024).
+- It is judged first on **Jan 2019-Feb 2024, never looked at for this rule**, all 93 months, with a luck line (`bin/lu_eval.py`).
+- If it passes there in both halves at 2 ticks, it is frozen and handed to the forward replay as a named paper rule today. Our recorded one-second days will then show the real gap between best back and best lay on these unders (lane one measured 2-4 ticks in tennis), which decides whether 2 ticks is honest.
+
+| check | result |
+|---|---|
+| goal signal's best cell (LOW, back the under, 0-15 min, 0-0) | +10.0 per £100. **Luck line +9.79** (95th percentile of the best of 40 label shuffles): not clear of it. Discarded. |
+| distance to the gate | No candidate from this lane is on paper. The earliest the late under could reach 100 settled forward paper bets: about 2-3 days of matches after it is frozen (it fires in most matches). |
+| greyhounds (fit Jun-Aug 2026, judged on 5,269 Sep-Oct races) | Recalibrated price (price shape, trap, late move) is **WORSE** than the market's own price 1 minute before the off: -0.8 (-1.6 to -0.1) per 1,000 races; no split BEATS. So no greyhound rule is allowed (step 4). Only Jun-Oct 2026 results are loaded; the Sep 2024-May 2026 files (with results and BSP) are queued to download after racing, so the test can be re-run on two years. |
+| racing in running, place from win | Extract built (`bin/rc_inplay.py`: every runner's win and place price fresh within 60 s, both books agree, places from the market's own name, e.g. "2 TBP"). One-minute files are thin in running: about 500-600 usable moments a month, so about 12,000 over two years. Sep-Dec 2024 extracted; download at Apr 2025. Jan and Mar 2025 were refused by Betfair (too many requests) and are queued for retry. |
+
 **Bottom line, 5 Dec 08:10 UTC:**
 - On 56,454 never-seen matches (Mar 2024-Sep 2026), the goal signal that history can rebuild (prices only) is **not better than the market's own price** once the market is given the clock and the score.
 - Trading it at taken prices **loses** in every main version after 1-2 ticks and commission.
