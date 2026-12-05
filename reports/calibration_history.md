@@ -78,3 +78,15 @@ Goal rates for each match fitted at the same minute to match odds and over/under
 **What the data does support.** On 15,279 unseen matches, Betfair's thin football markets before the off agree with what match odds and over/under 2.5 imply, to within 0.001 log loss; correct-score long shots at 100+ are over-priced by about 2.5 times (0.56% priced, 0.21% won), but only as old last-traded prices, and the only way to collect it is a lay Peter has barred.
 
 **Not tested here:** in play by minute and score (needs goal minutes joined to Betfair events: fts_advanced_results has 44,668 matches with goal times and hist_goals 13,284; the join is the next step); Asian handicap, half-time score, HT/FT, team goals (extracted families can be added in one line).
+
+## Cricket, match odds: 0 BEATS on 4,805 unseen matches (run 07:30 UTC, 5 Dec)
+
+Betfair's cricket results on this server only started in Oct 2025, so the Sep 2024-Sep 2025 match-odds files were re-downloaded today for their results (3,574 matches). Fitted on 3,339 matches before 1 Sep 2025; judged on 4,805 matches, 1 Sep 2025 to 30 Sep 2026. Moments: 3 h, 1 h, 15 min, 1 min before; in play at 5 to 150 minutes after the first in-play trade. Splits: two runners or three (draw possible), favourite's price band, country, halves. **561 versions tried; luck line 3.19 standard errors.** Who is paying (written before): patriotic and favourite backers in big international games.
+
+| fair price | rows | BEATS | LEVEL | WORSE | TOO FEW | in one line |
+|---|---|---|---|---|---|---|
+| market price recalibrated | 202 | 0 | 84 | 0 | 118 | Level everywhere; the best rows (heavy favourites 1 min before, -0.0042) sit inside the luck line. |
+| team rating from Betfair's own earlier results, blended with the market | 195 | 0 | 83 | 1 | 111 | Adds nothing (matches our recorded-days finding that the form rating is no help). |
+| price move since the previous moment | 164 | 0 | 70 | 0 | 94 | Level. |
+
+**What the data does support.** Cricket match odds are priced as well as our models can price them, before the off and in play by clock minute. **Not tested, and why:** in play by over and wickets (Basic files carry no score; over-by-over run-line markets are owned and queued for download, they settle on runs at fixed overs and can stand in for the score), country splits mostly under 300 matches (TOO FEW).
