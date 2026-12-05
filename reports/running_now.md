@@ -31,3 +31,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 767 check 18:02 UTC 05 Dec: map 1 | golden 0 | history lanes 0/0 | drip 0 | football map report: 0 | last sessions: history 759 session ended 2026-12-05 10:34 exit 0;drip 763 session ended 2026-12-05 12:33 exit 0;playbook 764 session ended 2026-12-05 12:48 exit 0;golden 766 session ended 2026-12-05 16:12 exit 0; | free memory 11 GB
 768 started 18:04 UTC 05 Dec: offer map session running: 1 | map (history) running: 1 | free memory 11 GB
 769 started 19:08 UTC 05 Dec: order 769 in brief: 1 | refine session: 1 | offer map: 1 | history map: 1 | free memory 10 GB
+770 started 19:26 UTC 05 Dec: rule 770 in brief: 1 | repair session running: 1 | REAL_MONEY_OFF present: yes | free memory 9 GB | disk free 588G
