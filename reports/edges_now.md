@@ -1,4 +1,4 @@
-# What is still alive (05 Dec 2026 16:09 UTC)
+# What is still alive (06 Dec 2026 05:21 UTC)
 
 Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+ orders first, at the stake the market really offered (capped £50). "Forward" = days after the rule was frozen; "as measured" = no forward record yet. Days to go = days left to 300 orders on 10 days.
 
@@ -13,17 +13,17 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 | Fair price (frozen paper since 17 Nov): thin football markets priced from match odds and over/under 2.5, bet 2-5 min before on the real book, £2; per £100 at risk (a lay risks its liability) | 814 | 16 | +0.5 | +0.7 / +0.3 | £31 | 0 | forward |
 | Late under C: back the under, minutes 65-90, line two goals away, rated 80-97% (trial) | 1,359 | 10 | +0.4 | +2.7 / -1.7 | £25 | 0 | forward |
 | Quoting everywhere: offer to lay at fair price minus 10 ticks (under 5.0, £5) in every football, racing and tennis market, 10 to 1 min before the off (three doors, forward replay; lead) | 46 | 1 | +10.5 | +10.5 / - | £22 | 9 | forward |
-| Fair price, Peter's rule (no lay at 5.0 or longer): the same paper without its long-priced lays (436 of 1,000 outsider backs; at 31 a day the gate is about 23 Dec) | 532 | 16 | +31.3 | +52.8 / +14.3 | £21 | 0 | forward |
+| Fair price, Peter's rule (no lay at 5.0 or longer): the same paper without its long-priced lays (436 of 1,000 outsider backs; at 26 a day the gate is about 28 Dec) | 532 | 16 | +31.3 | +52.8 / +14.3 | £21 | 0 | forward |
 | Over/under 2.5 at 80 min, back what is rated 80-85% (trial) | 61 | 11 | +4.9 | +5.8 / +3.6 | £11 | 44 | forward |
 | Thin both-teams-to-score: lay Yes two minutes before, £1-5k matched (forward replay) | 51 | 3 | +0.3 | -4.5 / +9.5 | £2 | 15 | forward |
 | Golf overnight leader: back the leader before rounds 3 and 4, hold (golf paper trial) **(too few to judge: under 30 orders)** | 3 | 2 | +149.6 | +245.0 / +101.9 | £90 | 198 | forward |
 | Over/under 2.5 at 90 min after the start, back what is rated 65-70% after a 7-20% drift (trial) **(too few to judge: under 30 orders)** | 21 | 8 | +21.8 | +45.6 / +13.9 | £19 | 107 | forward |
 | Line-up news: when either team's usual scorer is not starting, back under 3.5 goals when the line-up reaches us, hold (three doors, forward replay; unproven) **(too few to judge: under 30 orders)** | 27 | 1 | +1.4 | +1.4 / - | £15 | 11 | forward |
 
-- **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 14 scored days, after a LOW call goals came 6.9 points less often than normal (27,668 calls), after a HIGH +4.4 points (57,163), after a HIGH from minute 75 +11.0 points (8,221). A scorecard, not money: it earns only through the rules that read it.
+- **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 15 scored days, after a LOW call goals came 6.9 points less often than normal (31,915 calls), after a HIGH +4.4 points (65,283), after a HIGH from minute 75 +10.9 points (9,290). A scorecard, not money: it earns only through the rules that read it.
 
-- **Improver, 5 Dec (rule 755, day 3 of the new order). Getting better: no. Nothing kept from 9 tries (35 since 2 Dec).** Fair price: football still the market restated before the off, and in play now worse on 13 rows (was 10). Tennis has no beating split, and its in-play tries (serve updated in the match, blend with the market, market step) all came out level. Goal signal v3 still BEATS the calibrated 1-second over/under 2.5 price (923 matches, -0.0072, every break test but the 60-s-late price). On the line just above the score it is level so far (125 matches). The one running rule, GV3-OU25-BACK, is -£320.75 taken on 166 forward orders (3-4 Dec) and fails the gate for now. Next: offer rather than take (6 Dec). New: racing place markets recorded at 1 second from 5 Dec 04:24.
-- **Goal signal v3.1 forward from 2 Dec (3 days, 25,523 calls; points against v3's fixed normal):** v3.1 LOW +14.8 (5,187), HIGH +8.4 (10,599), late HIGH +9.1 (1,296); v3 on the same calls LOW +15.4 (5,114), HIGH +8.4 (9,257), late HIGH +7.6 (1,166).
+- **Improver, 6 Dec (rule 755, day 4 of the new order). Getting better: no. Nothing kept from 13 tries (48 since 2 Dec).** Fair price: football still the market restated before the off, in play worse on 15 rows (was 13); on history (refine769) team form taken before each match adds nothing to the in-play fair value (level 2024-25, worse 2025-26). Tennis: our score feed is a median 26 s behind the market, and three blends aimed at it were level. Goal signal v3 still BEATS the calibrated 1-second over/under 2.5 price (1,181 matches, -0.0069; every break test but the 60-s-late price). GV3-OU25-BACK forward 3-5 Dec: -£1,153.12 on 548 settled; offering the exit instead of holding earns less. New: racing WIN markets recorded at 1 second in play from 6 Dec 04:15.
+- **Goal signal v3.1 forward from 2 Dec (4 days, 49,047 calls; points against v3's fixed normal):** v3.1 LOW +14.6 (9,946), HIGH +8.9 (20,234), late HIGH +7.9 (2,432); v3 on the same calls LOW +15.2 (9,783), HIGH +8.6 (17,410), late HIGH +7.1 (2,235).
 - **Fair price, off-stream watch (FP-OFF; STOPPED by rule 755 on 3 Dec 19:47, no BEATS split, takes no new paper orders; record kept):** 0 bets on 0 days, no settled day yet; measured 17 Nov-2 Dec +63.1 per £100 on 561 (range crosses zero; mostly backs at 10-100).
 
 **Who is on the other side:**
