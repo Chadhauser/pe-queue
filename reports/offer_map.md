@@ -1,5 +1,5 @@
 # 768 Offer map — resting our own price on the one-second books (paper research; no order call anywhere)
-Updated 6 Dec 2026 01:30 UTC. Football and racing: find days 14-28 Nov; confirm days 29 Nov-5 Dec were left untouched until each search was frozen. Tennis 14 Nov-5 Dec and the s755 sports (3-5 Dec) are now in too.
+Updated 6 Dec 2026 01:35 UTC. Football and racing: find days 14-28 Nov; confirm days 29 Nov-5 Dec were left untouched until each search was frozen. Tennis 14 Nov-5 Dec and the s755 sports (3-5 Dec) are now in too.
 
 ## Bottom line
 - **Resting offers do not confirm in any recorded sport.** Football, racing and greyhounds stay under the luck line; tennis beats it but fails on the untouched days. (The luck line is the same search with the back/lay labels shuffled.) Nothing is frozen, nothing goes on the watch card, and no stake is quoted.
@@ -10,7 +10,7 @@ Updated 6 Dec 2026 01:30 UTC. Football and racing: find days 14-28 Nov; confirm 
   The best of those cells is lay win at 2.0-3.0, fair value less 1%, 1-min rest, exit offer 5 ticks: +1.07 per £100 on 642 confirm fills, £48 a day, worst day -£20.
   It failed the luck line on the find days, so it is a lead, not a rule.
 - Moves us closer to real money? **Not yet.** It closes the plain resting-offer door at real speed, with fills from recorded trades only. The adjacent door,
-  cancelling an offer when it is threatened, has now run on all 22 football days and does not confirm either (table). The tennis cancel run is going now.
+  cancelling an offer when it is threatened, has now run on all 22 football days and does not confirm either (table). So has tennis: under the luck line. The racing cancel run is going now.
 
 ## Who pays (written before the numbers)
 Takers who want a position now pay the gap. We pay them back by being picked off, and in play the picking-off is bigger than the gap.
@@ -26,6 +26,7 @@ Before the off there are no live events, but the late money moving the price is 
 | racing, held to result | 476 | +69, £1,068 | +332, £3,975 | 6 of 241 positive, pooled -16.5 | luck |
 | racing, traded out | 32 | +8.5, £74 | +160, £4,037 | 18 of 31 positive, pooled -0.08 | luck; break-even |
 | tennis, held to result | 11 | +9.5, £158 | no shuffled hills at all | 4 of 11 positive, pooled -0.49 (2,161 fills) | beat the luck line, failed confirm |
+| tennis + cancel when threatened, held | 16 | +21.4, £69 | +30.9, £73 | 7 of 16 positive, pooled +1.36 (2,478 fills) | luck |
 | greyhounds (3 days only), held / out / at the off | 86 / 120 / 17 | +47.8 / +34.8 / +4.2 | +55.4 / +55.3 / +6.2 | 54 of 223 positive, pooled -9.1 | luck |
 | basketball, cricket, ice hockey, darts, snooker, rugby, US football (3 days each) | 0 | - | - | - | no hills |
 | football + cancel when threatened: held / out / at the off | 161 / 9 / 4 | +92.8 / +14.4 / +1.85 | +80.9 / +86.4 / +1.48 | held 42 of 98, pooled -3.1; out 0 of 6, -2.0; at the off: no data | fails confirm; at-the-off untestable |
@@ -50,7 +51,7 @@ Racing in running: backs are picked off by 4.1 ticks (held -16.9, out -17.5); la
 ## Next steps (745): already started
 1. All sports mapped (above). Tennis is the one sport whose find-day hills beat the luck line. Best confirm cell: lay match odds at 3.0-4.99,
    60-90 min in play, at the best price, held: +9.1 per £100 on 93 fills, but its worst day was -£250, so it is not a rule. The s755 sports have only 3 recorded days (from 3 Dec).
-2. **CANCEL WHEN THREATENED** (pull the offer when the mid moves 1 tick against it): football done, fails confirm (table). Tennis running now (bin/chain_cancel_tennis.sh).
+2. **CANCEL WHEN THREATENED** (pull the offer when the mid moves 1 tick against it): football and tennis done, neither confirms (table). Racing started 01:30 UTC (bin/chain_cancel_racing.sh), aimed at the break-even pre-off lays.
    Its at-the-off cells (lay first-half goals 0.5, 30-3 min before, fair value less 1%) beat the luck line, but that market has not been recorded at all since 22 Nov (0 entries on 14 days), so it can be neither confirmed nor forward-tested.
    Recording that market pre-play is a recorder change, which this brief forbids me to make; it is the one door left in football and belongs to whoever owns the recorders.
 3. reports/ltp_bias.csv: the one-minute last traded price vs the real best back and lay, by minute and price band (football, racing and tennis, 22 days).
