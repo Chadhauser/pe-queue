@@ -102,7 +102,7 @@ def prices(sym, t):
     base = {'QQQ': 501 if h < 15 * 60 else (508 if h < 15 * 60 + 58 else 503), 'QQQM': 210 if h < 15 * 60 + 59 else 211,
             'SPY': 501 if h < 15 * 60 + 58 else 503, 'IWM': 501 if h < 15 * 60 + 58 else 503,
             'VOO': 400 if t.date() == dt.date(2026, 11, 17) else 404,
-            'AAA': 11 if h < 15 * 60 + 55 else 10.5, 'BBB': 20.5, 'CCC': 4.5, 'DDD': 7 if h < 15 * 60 + 55 else 7.2, 'EEE': 8, 'FFF': 9}
+            'AAA': 11 if h < 15 * 60 + 55 else 10.5, 'BBB': 20.5, 'CCC': 4.5, 'DDD': 7 if h < 15 * 60 + 55 else 7.2, 'EEE': 8, 'FFF': 9, 'HHH': 5.0}
     return base[sym]
 uni = {'AAA': 10, 'BBB': 20, 'CCC': 5, 'DDD': 8, 'EEE': 8.1, 'FFF': 9}
 day = dt.date(2026, 11, 17)
@@ -138,11 +138,6 @@ check('C3 disk 20 GB: ORB flatten still closes the stray QQQ', 'QQQ' not in f.po
 # ---- D: Saturday -> nothing
 sat = dt.date(2026, 11, 21); before = len(f.orders); f.disk = 100.0; run_day(f, sat)
 check('D1 Saturday: no state file, no orders', not os.path.exists(os.path.join(TMP, 'bots', f'day_{sat}.json')) and len(f.orders) == before)
-# ---- E: half day (13:00 close) -> M7B and K4 skipped; flats move to 12:55/12:58/12:59
-half = dt.date(2026, 11, 27); f.half = True; os.remove(os.path.join(TMP, 'bots', 'calendar.json'))
-run_day(f, half, end=(13, 20)); st3 = json.load(open(os.path.join(TMP, 'bots', f'day_{half}.json')))
-check('E1 half day: M7B and K4 not run', 'M7B_entry' not in st3['done'] and 'K4_run' not in st3['done'], st3['done'])
-check('E2 half day: ORB entered and flattened before 13:00, settle ran', 'ORB_entry' in st3['done'] and 'ORB_flat' in st3['done'] and 'settle' in st3['done'] and 'QQQ' not in f.pos, st3['done'])
 # ---- F: K4 exit on the 5th trading day after entry (17 Nov entry -> exit 24 Nov: 17,18,19,20,23,24 = 6 days incl. both -> n-1 = 5)
 f.half = False; os.remove(os.path.join(TMP, 'bots', 'calendar.json'))
 for d in (dt.date(2026, 11, 23),):
@@ -152,6 +147,14 @@ check('F1 23 Nov (4th trading day after): EEE still held', any(p['sym'] == 'EEE'
 run_day(f, dt.date(2026, 11, 24), start=(15, 49), end=(16, 20)); book = json.load(open(os.path.join(TMP, 'bots', 'k4_book.json')))
 eee = next((p for p in book['closed'] if p['sym'] == 'EEE'), None)
 check('F2 24 Nov (5th trading day): EEE sold and priced, pnl 0.00 (62 x (8-8))', eee is not None and eee.get('pnl_usd') == 0.0 and 'EEE' not in f.pos, eee)
+# ---- E: half day (13:00 close) -> M7B skipped; the five-day rules CLOSE what is due at 12:50 and open nothing; flats move to 12:55/12:58/12:59
+half = dt.date(2026, 11, 27); f.half = True; os.remove(os.path.join(TMP, 'bots', 'calendar.json'))
+bk = json.load(open(os.path.join(TMP, 'bots', 'k4_book.json'))); oh = f.fill('HHH', 'buy', 10, 'k4-20261119-HHH'); bk['open'].append(dict(sym='HHH', date='2026-11-19', qty=10, ref=5.0, r5=-0.2, order=oh['id'])); json.dump(bk, open(os.path.join(TMP, 'bots', 'k4_book.json'), 'w'))
+run_day(f, half, end=(13, 20)); st3 = json.load(open(os.path.join(TMP, 'bots', f'day_{half}.json'))); bk = json.load(open(os.path.join(TMP, 'bots', 'k4_book.json')))
+check('E1 half day: M7B not run, five-day rules ran with no new entries', 'M7B_entry' not in st3['done'] and 'K4_run' in st3['done'] and st3['K4']['new'] == [] and st3.get('K7', {}).get('new', []) == [], (st3['done'], st3.get('K4'), st3.get('K7')))
+check('E3 half day: the five-day position that was due is sold before the early close', any(p['sym'] == 'HHH' and p.get('exit_date') == str(half) for p in bk['closed']) and not f.pos.get('HHH'), [p for p in bk['closed'] if p['sym'] == 'HHH'])
+check('E2 half day: ORB entered and flattened before 13:00, settle ran', 'ORB_entry' in st3['done'] and 'ORB_flat' in st3['done'] and 'settle' in st3['done'] and 'QQQ' not in f.pos, st3['done'])
+f.half = False; os.remove(os.path.join(TMP, 'bots', 'calendar.json'))
 # ---- G: KILL file blocks entries
 open(os.path.join(TMP, 'KILL'), 'w').close(); d = dt.date(2026, 11, 25); run_day(f, d, end=(10, 0))
 st4 = json.load(open(os.path.join(TMP, 'bots', f'day_{d}.json'))); check('G1 KILL file: ORB entry blocked', st4['ORB'].get('note') == 'entries blocked', st4['ORB'])

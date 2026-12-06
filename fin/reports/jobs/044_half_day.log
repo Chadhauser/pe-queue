@@ -1,0 +1,7 @@
+offline test: 44/44 PASS
+2
+early closes: [('2026-12-24', '13:00')]
+k4 open 25 closed 79 priced 79 total 3346.04 entry dates open ['2026-11-30', '2026-12-02', '2026-12-03', '2026-12-04']
+k7 open 11 closed 16 priced 16 total -255.06 entry dates open ['2026-11-30', '2026-12-02', '2026-12-03', '2026-12-04']
+equity 100459.59
+exit=0 secs=23
