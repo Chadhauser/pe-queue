@@ -1,10 +1,10 @@
 BROKEN NOW: a program not on the list writes to the database: /root/pe-sports/grid/cache.py (tables public.onetest_cache)
-As of 06 Dec 12:45 UK. The asker checks 76 things every 5 min, plus 40 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 5.4 GB at 08:08Z; biggest process 3.4 GB (cmp_cache.py) at 08:34Z; kills: 0 server-wide, 4 inside a capped box (last 08:26Z python3 3.0 GB in its box); swap 1.6 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 6 breakdowns (0 critical, 6 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: tennisscore 60 min. Missed target: tennisscore (fixed after 60.1 min (target 60)); h759_dl_py (still broken, 1061 min).
+As of 06 Dec 12:55 UK. The asker checks 76 things every 5 min, plus 40 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 5.4 GB at 08:08Z; biggest process 3.4 GB (cmp_cache.py) at 08:34Z; kills: 0 server-wide, 4 inside a capped box (last 08:26Z python3 3.0 GB in its box); swap 1.7 GB. Research is capped at 10 GB (order 741).
+LAST 24 H: 6 breakdowns (0 critical, 6 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: tennisscore 60 min. Missed target: tennisscore (fixed after 60.1 min (target 60)); h759_dl_py (still broken, 1070 min).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): espn.
 Daily (the last line of each day; today updates every pass):
-- Sun 06 Dec: 6 breakdowns (0 critical, 6 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: tennisscore 60 min. Missed target: tennisscore (fixed after 60.1 min (target 60)); h759_dl_py (still broken, 1061 min).
+- Sun 06 Dec: 6 breakdowns (0 critical, 6 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: tennisscore 60 min. Missed target: tennisscore (fixed after 60.1 min (target 60)); h759_dl_py (still broken, 1070 min).
 - Sat 05 Dec: 5 breakdowns (0 critical, 5 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 6, ESPN facts 0. Slowest fix: s755fbou 41 min. Missed target: h759_dl_py (still broken, 290 min).
 - Fri 04 Dec: 6 breakdowns (1 critical, 5 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 5, ESPN facts 0. Slowest fix: s755fbou 56 min. Missed target: desk (still broken, 995 min).
 
@@ -25,9 +25,9 @@ COULD NOT FIX
 - none
 
 NEXT 3 HOURS
-- football: 80 events start (first 13:00). Recorded now, of those inside each feed's window: fast stream 57/57; order book 76/76; extra market types 33/33
-- racing: 3 events start (first 12:55). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 2/2
-- tennis: 22 events start (first 12:55). Recorded now, of those inside each feed's window: tennis prices 22/22
+- football: 80 events start (first 13:00). Recorded now, of those inside each feed's window: fast stream 57/57; order book 76/76; extra market types 34/34
+- racing: 3 events start (first 13:10). Recorded now, of those inside each feed's window: racing recorder 2/2
+- tennis: 21 events start (first 13:00). Recorded now, of those inside each feed's window: tennis prices 21/21
 - cricket: 1 events start (first 14:30). Recorded now, of those inside each feed's window: cricket prices 1/1
 - In play now (football match odds): fast stream 35/35; order book 35/35
 - For information (they do not list every match): Smarkets 0/80; Matchbook 38/80; live facts 53/53
@@ -47,4 +47,4 @@ FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5
 - mbvol (minor): frozen 07:20:55, noticed +19.1 min, first fix +24.2 min, fixed +29.1 min: PASS
 - iptape (critical, re-test): frozen 07:51:03, noticed +3.0 min, first fix +4.1 min, fixed +6.0 min: PASS
 
-Checks: database 44/100 connections, up since 03 Dec 05:29; disk 529 GB free; memory 11.6 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 11:25.
+Checks: database 45/100 connections, up since 03 Dec 05:29; disk 528 GB free; memory 10.3 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 11:25.

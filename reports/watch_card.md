@@ -240,4 +240,73 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
+<!-- 765-FOOTBALL START -->
+## 765 football map rules — today's plan (built 06 Dec 2026 12:56 UTC; PAPER rules on forward replay, not money yet)
 
+**M765-FB1** — lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0 (sides relative to the pre-match favourite), first-half over 0.5 goals is priced 2.00-3.00, out stop 40%. History (2019-26, real-book prices): +1.8 per £100 on 4,875 confirm trades.
+
+Cost if wrong: the whole liability when held to the result (per £10 liability: £10); with a target/stop exit, the move from entry to exit price.
+
+| kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
+|---|---|---|---|---|---|---|
+| 12:30 | St Pauli v FC Heidenheim | German Bundesliga 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:30 | Wolfsburg v FC Magdeburg | German Bundesliga 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:30 | UTA Arad v FC Voluntari | Romanian Liga I | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:30 | Rochefort v Yellow-Red Mechelen | Belgian Cup | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:30 | Jahn Regensburg v Preussen Munster | German 3 Liga | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:30 | SV Darmstadt v Braunschweig | German Bundesliga 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:35 | Al-Ula FC v Al-Saqer FC | Saudi 1st Division | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 13:00 | FC Basel v Servette | Swiss Super League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 13:00 | Genclerbirligi v Eyupspor | Turkish Super League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 13:00 | Celta Vigo B v Mallorca | Spanish Segunda Division | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 13:00 | Kalamata v Levadiakos | Greek Super League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 13:00 | Midtjylland v Silkeborg | Danish Superliga | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 13:00 | Besiktas v Samsunspor | Turkish Super League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 13:00 | FC Nordsjaelland v Lyngby | Danish Superliga | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 13:00 | Osasuna v Elche | Spanish La Liga | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+
+**M765-FB2** — lay first-half over 1.5 goals in play, minutes 40-44 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was no pre-match price, first-half over 1.5 goals is priced 3.00-5.00, out at minute 45. History (2019-26, real-book prices): +4.5 per £100 on 894 confirm trades.
+
+Cost if wrong: the whole liability when held to the result (per £10 liability: £10); with a target/stop exit, the move from entry to exit price.
+
+| kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
+|---|---|---|---|---|---|---|
+| 12:30 | St Pauli v FC Heidenheim | German Bundesliga 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:30 | Wolfsburg v FC Magdeburg | German Bundesliga 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:30 | Rochefort v Yellow-Red Mechelen | Belgian Cup | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:30 | SV Darmstadt v Braunschweig | German Bundesliga 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:30 | UTA Arad v FC Voluntari | Romanian Liga I | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:30 | Jahn Regensburg v Preussen Munster | German 3 Liga | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:35 | Al-Ula FC v Al-Saqer FC | Saudi 1st Division | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 13:00 | FC Basel v Servette | Swiss Super League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 13:00 | Genclerbirligi v Eyupspor | Turkish Super League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 13:00 | Celta Vigo B v Mallorca | Spanish Segunda Division | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 13:00 | Kalamata v Levadiakos | Greek Super League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 13:00 | Midtjylland v Silkeborg | Danish Superliga | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 13:00 | Besiktas v Samsunspor | Turkish Super League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 13:00 | FC Nordsjaelland v Lyngby | Danish Superliga | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 13:00 | Osasuna v Elche | Spanish La Liga | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+
+**M765-FB3** — back over 1.5 goals in play, minutes 55-59 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was fav 2.60+, over2.5 2.40+, over 1.5 goals is priced 3.00-5.00, out stop 40%. History (2019-26, real-book prices): +8.5 per £100 on 148 confirm trades.
+
+Cost if wrong: the whole stake when held to the result (per £10 stake: £10); with a target/stop exit, the move from entry to exit price.
+
+| kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
+|---|---|---|---|---|---|---|
+| 12:30 | SV Darmstadt v Braunschweig | German Bundesliga 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:30 | Wolfsburg v FC Magdeburg | German Bundesliga 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:30 | Rochefort v Yellow-Red Mechelen | Belgian Cup | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:30 | UTA Arad v FC Voluntari | Romanian Liga I | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:30 | Jahn Regensburg v Preussen Munster | German 3 Liga | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:30 | St Pauli v FC Heidenheim | German Bundesliga 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:35 | Al-Ula FC v Al-Saqer FC | Saudi 1st Division | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 13:00 | FC Basel v Servette | Swiss Super League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 13:00 | Genclerbirligi v Eyupspor | Turkish Super League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 13:00 | Celta Vigo B v Mallorca | Spanish Segunda Division | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 13:00 | Kalamata v Levadiakos | Greek Super League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 13:00 | Midtjylland v Silkeborg | Danish Superliga | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 13:00 | Besiktas v Samsunspor | Turkish Super League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 13:00 | FC Nordsjaelland v Lyngby | Danish Superliga | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 13:00 | Osasuna v Elche | Spanish La Liga | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+
+<!-- 765-FOOTBALL END -->
