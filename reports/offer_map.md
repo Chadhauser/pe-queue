@@ -42,8 +42,7 @@ Racing in running: backs are picked off by 4.1 ticks (held -16.9, out -17.5); la
 ## What I checked to break it
 - Fill engine: matches fill755 exactly (1,309 real orders, 0 disagreements; 13 hand-worked tests pass). Fills only where money traded through our price, enough to cover the queue plus our stake.
 - Timing and limits: orders land 0.2 s after the decision, never post into a suspended market, and lays at 5.0+ are barred.
-- Biases that make reality **worse** than this map: the ~5 s in-play bet delay is not modelled, and many goals have no recorded suspension.
-- Bias in our favour: exit offers wait for a trade rather than crossing at once.
+- Biases that make reality **worse** than this map: the ~5 s in-play bet delay is not modelled, and many goals have no recorded suspension. In our favour: exit offers wait for a trade rather than crossing at once.
 - Score state is approximate: goal totals are right in 54% of matches.
 - Racing gaps: the 60-min pre-off and place books exist only from 1 Dec (confirm days only), so racing find days cover only about 12 min before the off.
 - Collateral: the server's shared 6 GB memory cap killed some processes (OOM). My early pulls killed map765 engine runs (they retried) and one 1.6 GB fv_fit of another session's. Since then everything streams under 1 GB.
