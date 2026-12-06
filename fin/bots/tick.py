@@ -457,10 +457,11 @@ def tick():
             sleep(4)
     if C.get('M7B') and cl.time() == dt.time(16, 0):
         run('M7B_entry', at(day, 15, 0, 5), at(day, 15, 20), lambda: m7b_entry(st, day, op))
-    if C.get('K4') and cl.time() == dt.time(16, 0):
-        run('K4_run', at(day, 15, 50), at(day, 15, 57), lambda: k4_run(st, day, entries_allowed()), needs_entry=False)
-    if C.get('K7', True) and cl.time() == dt.time(16, 0):
-        run('K7_run', at(day, 15, 52), at(day, 15, 57), lambda: k7_run(st, day, entries_allowed()), needs_entry=False)
+    full = cl.time() == dt.time(16, 0)                                    # half day (24 Dec): the five-day rules still CLOSE what is due, ten minutes before the early close; no new entries
+    if C.get('K4'):
+        run('K4_run', cl - dt.timedelta(minutes=10), cl - dt.timedelta(minutes=3), lambda: k4_run(st, day, full and entries_allowed()), needs_entry=False)
+    if C.get('K7', True):
+        run('K7_run', cl - dt.timedelta(minutes=8), cl - dt.timedelta(minutes=3), lambda: k7_run(st, day, full and entries_allowed()), needs_entry=False)
     if C.get('K2'):  run('K2_flat', cl - dt.timedelta(minutes=5), cl, lambda: flatten_many([l['sym'] for l in st.get('K2', {}).get('legs', []) if l.get('status', 999) < 300]), needs_entry=False)
     for sym, key in (('QQQ', 'ORB'), ('SPY', 'ORB_SPY'), ('IWM', 'ORB_IWM')):
         run(f'{key}_flat', cl - dt.timedelta(minutes=2), cl, lambda s_=sym: flatten(s_), needs_entry=False)   # always: a rule switched off mid-day must still be closed (3 Dec)

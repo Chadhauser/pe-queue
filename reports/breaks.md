@@ -616,3 +616,5 @@
 2026-12-05T18:22 BREAK: no bot bets in 6 hours while football is on (284 match-odds markets on the tape); bot process not running;
 2026-12-05T19:30 FIN BREAK+FIX: 1 Dec the five-day sell rule tick was killed after sending ten closing orders and before saving its book; the closes filled at the broker but went unrecorded (no stray positions: every position matches the books); both five-day rules now save their closes before the slow entry scan and the scan has a time limit; ten closes re-attached from the broker fills; 43/43 PASS;
 2026-12-06T02:22 BREAK: racing silent 6 hours on stream_ticks;
+
+- 2026-12-06T08:20 fin: five-day rules (buy and sell) did not run at all on a half day, so a position due on 24 Dec would have been closed a day late. Now they run ten minutes before any early close, close what is due, open nothing. Offline tests 44/44. Check job fin 044.
