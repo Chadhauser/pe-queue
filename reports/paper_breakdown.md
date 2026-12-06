@@ -1,4 +1,4 @@
-# Paper record: trades against bets - Sun 06 Dec 2026 16:03 UK
+# Paper record: trades against bets - Sun 06 Dec 2026 16:43 UK
 
 Counted from the restart (21 Nov 2026 18:40 UK) only. Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
 
@@ -7,8 +7,8 @@ Settled paper bets, each bet counted once (the same bet from several rules once)
 | Day | TRADES | BETS | open now |
 |---|---|---|---|
 | Sat 05 Nov | 40 bets, £1,182 staked, -£39, -3.3 per £100 | 5 bets, £179 staked, -£179, -100.0 per £100 | 0 |
-| Sun 06 Nov | 1,368 bets, £42,756 staked, +£938, +2.2 per £100 | 491 bets, £17,026 staked, -£200, -1.2 per £100 | 368 |
-| All | 1,408 bets, £43,938 staked, +£899, +2.0 per £100 | 496 bets, £17,205 staked, -£379, -2.2 per £100 | 368 |
+| Sun 06 Nov | 1,368 bets, £42,756 staked, +£938, +2.2 per £100 | 491 bets, £17,026 staked, -£200, -1.2 per £100 | 505 |
+| All | 1,408 bets, £43,938 staked, +£899, +2.0 per £100 | 496 bets, £17,205 staked, -£379, -2.2 per £100 | 505 |
 
 | Sport | TRADES | BETS |
 |---|---|---|
@@ -42,6 +42,6 @@ Ten rules that made most:
 - way 3099: On Betfair, in football half-time result markets, back a selection rated a 40-50% chance 2 minutes before and lay it again in the middle third of play. TRADE; 72 orders, £2,071 staked, +£234; league test +4.3 per £100.
 
 Of the total +£519: BETS -£379; outsiders (entry price 5.0 or longer, trades and bets) +£461; trades whose exit was missed +£90. (These overlap: an outsider can be a bet.)
-TRADES: 45% of 1,470 exits filled (311 only in part); a position was open 63 minutes on average (33 when the exit filled, 88 when it was held to the result).
+TRADES: 46% of 1,503 exits filled (322 only in part); a position was open 62 minutes on average (32 when the exit filled, 88 when it was held to the result).
 
-Bank book (£2,000, TRADES only, limits on), by day placed: Sat 05 +£37.84 (17 taken, 0 open, 23 skipped); Sun 06 -£178.43 (22 taken, 0 open, 1701 skipped). Bank now £1,859.41.
+Bank book (£2,000, TRADES only, limits on), by day placed: Sat 05 +£37.84 (17 taken, 0 open, 23 skipped); Sun 06 -£178.43 (22 taken, 0 open, 1807 skipped). Bank now £1,859.41.
