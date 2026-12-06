@@ -9,29 +9,29 @@
 | football | 00:16 | CD Motagua v Lobos UPNFM | The Draw | back | offered | 4.20 | £1.94 | lost | -£1.94 | 4445 | bet |
 | football | 00:17 | Managua FC v UNAN Managua | Over 2.5 Goals | back | taken | 1.10 | £50.00 | lost | -£50.00 | 10423 | trade |
 | football | 00:18 | Deportivo Cali v America de Cali S.A | Over 2.5 Goals | back | taken | 1.19 | £50.00 | lost | -£0.83 | 11681 | trade |
-| football | 00:20 | New England Revolution v Columbus | Columbus | lay | taken | 2.98 | £2.53 | lost | -£0.03 | 11416 | trade |
-| football | 00:20 | New England Revolution v Columbus | The Draw | back | taken | 3.50 | £47.46 | lost | -£27.85 | 11410 | trade |
 | football | 00:20 | New England Revolution v Columbus | Over 2.5 Goals | lay | taken | 1.98 | £51.02 | lost | -£7.50 | 1924 | trade |
 | football | 00:20 | New England Revolution v Columbus | The Draw | back | taken | 2.34 | £49.00 | won | +£64.35 | 2163 | trade |
+| football | 00:20 | New England Revolution v Columbus | The Draw | back | taken | 3.50 | £47.46 | lost | -£27.85 | 11410 | trade |
+| football | 00:20 | New England Revolution v Columbus | Columbus | lay | taken | 2.98 | £2.53 | lost | -£0.03 | 11416 | trade |
 | football | 00:20 | Deportivo Cali v America de Cali S.A | The Draw | back | taken | 2.86 | £8.79 | won | +£16.02 | 1228 | bet |
 | football | 00:20 | Atletico Bucaramanga v Millonarios | Atletico Bucaramanga | back | taken | 2.76 | £2.01 | won | +£3.47 | 1228 | bet |
 | football | 00:21 | Nacional (Uru) v Juventud De Las Piedras | Nacional (Uru) | back | taken | 2.06 | £10.02 | won | +£10.41 | 670 | bet |
 | football | 00:22 | Internacional Santa Tecla v CD Luis Angel Firpo | Internacional Santa Tecla | back | taken | 3.20 | £50.00 | won | +£107.80 | 1228 | bet |
 | football | 00:23 | Internacional Santa Tecla v CD Luis Angel Firpo | Over 2.5 Goals | lay | taken | 3.80 | £17.86 | lost | -£50.00 | 1026 | bet |
-| football | 00:28 | New England Revolution v Columbus | Over 4.5 Goals | back | taken | 7.00 | £50.00 | lost | -£50.00 | 9156 | bet |
 | football | 00:28 | New England Revolution v Columbus | The Draw | lay | taken | 3.55 | £19.61 | lost | -£4.90 | 168 | trade |
 | football | 00:28 | New England Revolution v Columbus | The Draw | back | taken | 2.34 | £48.95 | won | +£64.28 | 1842 | trade |
 | football | 00:28 | New England Revolution v Columbus | Columbus | lay | taken | 3.00 | £25.00 | won | +£0.40 | 4454 | trade |
+| football | 00:28 | New England Revolution v Columbus | Over 4.5 Goals | back | taken | 7.00 | £50.00 | lost | -£50.00 | 9156 | bet |
 | football | 00:28 | New England Revolution v Columbus | The Draw | back | offered | 3.50 | £50.00 | lost | -£50.00 | 2105 | bet |
-| football | 00:50 | CD Motagua v Lobos UPNFM | CD Motagua | back | taken | 2.20 | £5.36 | won | +£6.30 | 2163 | trade |
 | football | 00:50 | CD Motagua v Lobos UPNFM | Over 2.5 Goals | lay | taken | 1.78 | £32.76 | lost | -£23.96 | 1924 | trade |
+| football | 00:50 | CD Motagua v Lobos UPNFM | CD Motagua | back | taken | 2.20 | £5.36 | won | +£6.30 | 2163 | trade |
 | football | 00:50 | New England Revolution v Columbus | Under 2.5 Goals | back | taken | 1.86 | £50.00 | lost | -£46.21 | 11681 | trade |
 | football | 00:53 | New England Revolution v Columbus | Over 2.5 Goals | back | taken | 1.41 | £50.00 | won | +£0.71 | 11681 | trade |
-| football | 00:58 | CD Motagua v Lobos UPNFM | The Draw | lay | taken | 4.40 | £14.71 | won | +£11.45 | 168 | trade |
-| football | 00:58 | CD Motagua v Lobos UPNFM | CD Motagua | back | taken | 2.24 | £5.35 | won | +£6.50 | 1842 | trade |
-| football | 00:58 | CD Motagua v Lobos UPNFM | CD Motagua | back | taken | 1.66 | £50.00 | lost | -£30.17 | 2031 | trade |
-| football | 00:58 | CD Motagua v Lobos UPNFM | Over 4.5 Goals | back | taken | 5.60 | £21.97 | lost | -£21.97 | 9156 | bet |
 | football | 00:58 | CD Motagua v Lobos UPNFM | CD Motagua | lay | taken | 1.70 | £11.47 | lost | -£0.35 | 11454 | trade |
+| football | 00:58 | CD Motagua v Lobos UPNFM | Over 4.5 Goals | back | taken | 5.60 | £21.97 | lost | -£21.97 | 9156 | bet |
+| football | 00:58 | CD Motagua v Lobos UPNFM | CD Motagua | back | taken | 2.24 | £5.35 | won | +£6.50 | 1842 | trade |
+| football | 00:58 | CD Motagua v Lobos UPNFM | The Draw | lay | taken | 4.40 | £14.71 | won | +£11.45 | 168 | trade |
+| football | 00:58 | CD Motagua v Lobos UPNFM | CD Motagua | back | taken | 1.66 | £50.00 | lost | -£30.17 | 2031 | trade |
 | football | 01:00 | CD Fas v AD Isidro Metapan | No | lay | taken | 2.02 | £27.62 | lost | -£28.17 | 1800 | trade |
 | football | 01:00 | CD Fas v AD Isidro Metapan | 1 - 0 | back | taken | 7.40 | £3.40 | lost | -£3.40 | 2167 | trade |
 | football | 01:00 | Wellington Phoenix v Adelaide United | Any Other Home Win | back | taken | 8.20 | £18.14 | lost | -£6.24 | 2167 | trade |
@@ -41,25 +41,25 @@
 | football | 01:16 | Mount Pleasant FC v Portmore Utd | Over 2.5 Goals | lay | taken | 1.44 | £75.62 | lost | -£33.27 | 10927 | trade |
 | football | 01:24 | New England Revolution v Columbus | Over 2.5 Goals | back | taken | 1.14 | £2.00 | lost | -£0.22 | 10423 | trade |
 | football | 01:31 | Atletico Bucaramanga v Millonarios | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 11014 | trade |
-| football | 01:31 | Managua FC v UNAN Managua | Over 2.5 Goals | lay | taken | 1.45 | £80.79 | won | +£79.17 | 10933 | trade |
 | football | 01:31 | Managua FC v UNAN Managua | Under 2.5 Goals | back | taken | 3.20 | £36.61 | won | +£78.93 | 11014 | trade |
-| football | 01:33 | Internacional Santa Tecla v CD Luis Angel Firpo | Over 2.5 Goals | lay | taken | 2.06 | £47.17 | lost | -£50.00 | 10933 | trade |
+| football | 01:31 | Managua FC v UNAN Managua | Over 2.5 Goals | lay | taken | 1.45 | £80.79 | won | +£79.17 | 10933 | trade |
 | football | 01:33 | Internacional Santa Tecla v CD Luis Angel Firpo | Under 2.5 Goals | back | taken | 1.95 | £50.00 | lost | -£50.00 | 11014 | trade |
+| football | 01:33 | Internacional Santa Tecla v CD Luis Angel Firpo | Over 2.5 Goals | lay | taken | 2.06 | £47.17 | lost | -£50.00 | 10933 | trade |
 | football | 01:33 | Atletico Bucaramanga v Millonarios | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£0.86 | 11681 | trade |
 | football | 01:36 | Mount Pleasant FC v Portmore Utd | Over 2.5 Goals | lay | taken | 2.20 | £41.67 | lost | -£50.00 | 10933 | trade |
 | football | 01:36 | Mount Pleasant FC v Portmore Utd | Under 2.5 Goals | back | taken | 1.83 | £50.00 | lost | -£50.00 | 11014 | trade |
-| football | 01:50 | CD Fas v AD Isidro Metapan | Cd Fas | back | taken | 1.84 | £4.31 | won | +£3.55 | 11410 | trade |
-| football | 01:50 | Wellington Phoenix v Adelaide United | Adelaide United | back | taken | 3.80 | £50.00 | lost | -£32.46 | 11410 | trade |
-| football | 01:50 | CD Fas v AD Isidro Metapan | The Draw | back | taken | 2.28 | £13.33 | lost | -£13.33 | 2163 | trade |
-| football | 01:50 | CD Fas v AD Isidro Metapan | Under 2.5 Goals | lay | taken | 1.87 | £9.00 | won | +£8.82 | 1924 | trade |
 | football | 01:50 | CD Fas v AD Isidro Metapan | Yes | lay | taken | 2.02 | £19.24 | won | +£18.86 | 1920 | trade |
+| football | 01:50 | CD Fas v AD Isidro Metapan | Under 2.5 Goals | lay | taken | 1.87 | £9.00 | won | +£8.82 | 1924 | trade |
+| football | 01:50 | CD Fas v AD Isidro Metapan | The Draw | back | taken | 2.28 | £13.33 | lost | -£13.33 | 2163 | trade |
+| football | 01:50 | Wellington Phoenix v Adelaide United | Adelaide United | back | taken | 3.80 | £50.00 | lost | -£32.46 | 11410 | trade |
+| football | 01:50 | CD Fas v AD Isidro Metapan | Cd Fas | back | taken | 1.84 | £4.31 | won | +£3.55 | 11410 | trade |
 | football | 01:54 | New England Revolution v Columbus | Over 2.5 Goals | lay | taken | 1.30 | £166.67 | lost | -£50.00 | 10927 | trade |
 | football | 01:56 | CD Motagua v Lobos UPNFM | Over 2.5 Goals | lay | taken | 2.24 | £4.17 | lost | -£3.58 | 595 | trade |
 | football | 01:56 | CD Motagua v Lobos UPNFM | Under 2.5 Goals | back | taken | 1.80 | £5.19 | lost | -£5.19 | 847 | bet |
+| football | 01:58 | Wellington Phoenix v Adelaide United | Wellington Phoenix | lay | taken | 1.96 | £52.08 | won | +£18.24 | 11454 | trade |
+| football | 01:58 | Wellington Phoenix v Adelaide United | Over 4.5 Goals | back | taken | 4.40 | £18.20 | lost | -£18.20 | 9156 | bet |
 | football | 01:58 | Wellington Phoenix v Adelaide United | The Draw | lay | taken | 4.40 | £14.71 | won | +£14.41 | 168 | trade |
 | football | 01:58 | Wellington Phoenix v Adelaide United | Wellington Phoenix | back | taken | 1.95 | £50.00 | lost | -£2.50 | 2031 | trade |
-| football | 01:58 | Wellington Phoenix v Adelaide United | Over 4.5 Goals | back | taken | 4.40 | £18.20 | lost | -£18.20 | 9156 | bet |
-| football | 01:58 | Wellington Phoenix v Adelaide United | Wellington Phoenix | lay | taken | 1.96 | £52.08 | won | +£18.24 | 11454 | trade |
 | football | 02:00 | Cruz Azul v Toluca | Yes | lay | taken | 1.72 | £34.25 | won | +£23.64 | 1800 | trade |
 | football | 02:00 | Cruz Azul v Toluca | 2 - 1 | back | taken | 9.40 | £4.53 | lost | -£0.47 | 2167 | trade |
 | football | 02:01 | Wellington Phoenix v Adelaide United | Wellington Phoenix | back | taken | 1.93 | £18.63 | won | +£16.98 | 9412 | bet |
@@ -69,45 +69,45 @@
 | football | 02:31 | CD Motagua v Lobos UPNFM | Over 2.5 Goals | lay | taken | 1.57 | £2.93 | lost | -£1.67 | 10933 | trade |
 | football | 02:50 | Cruz Azul v Toluca | Cruz Azul | back | taken | 2.34 | £50.00 | lost | -£50.00 | 2163 | trade |
 | football | 02:50 | Cruz Azul v Toluca | The Draw | back | taken | 4.30 | £50.00 | lost | -£42.25 | 11410 | trade |
-| football | 02:58 | Cruz Azul v Toluca | The Draw | lay | taken | 4.50 | £14.29 | won | +£14.00 | 168 | trade |
-| football | 02:58 | Cruz Azul v Toluca | Cruz Azul | back | taken | 2.38 | £50.00 | lost | -£50.00 | 1842 | trade |
+| football | 02:58 | Cruz Azul v Toluca | Over 4.5 Goals | back | taken | 5.10 | £36.93 | lost | -£36.93 | 9156 | bet |
 | football | 02:58 | Cruz Azul v Toluca | Cruz Azul | back | taken | 1.83 | £6.38 | lost | -£1.07 | 2031 | trade |
 | football | 02:58 | Cruz Azul v Toluca | Toluca | lay | taken | 4.40 | £14.71 | won | +£14.41 | 9062 | bet |
-| football | 02:58 | Cruz Azul v Toluca | Over 4.5 Goals | back | taken | 5.10 | £36.93 | lost | -£36.93 | 9156 | bet |
+| football | 02:58 | Cruz Azul v Toluca | The Draw | lay | taken | 4.50 | £14.29 | won | +£14.00 | 168 | trade |
+| football | 02:58 | Cruz Azul v Toluca | Cruz Azul | back | taken | 2.38 | £50.00 | lost | -£50.00 | 1842 | trade |
 | football | 02:59 | Cruz Azul v Toluca | The Draw | back | offered | 4.40 | £50.00 | lost | -£50.00 | 2105 | bet |
-| football | 03:00 | Yamagata v Iwaki SC | 0 - 1 | back | taken | 9.80 | £4.52 | lost | -£4.52 | 2167 | trade |
-| football | 03:00 | Nagano Parceiro v Kanazawa | 1 - 1 | back | taken | 7.40 | £50.00 | lost | -£50.00 | 2167 | trade |
 | football | 03:00 | Nagano Parceiro v Kanazawa | Yes | lay | taken | 1.75 | £39.68 | won | +£38.89 | 1800 | trade |
 | football | 03:00 | Yamagata v Iwaki SC | Yes | lay | taken | 1.82 | £12.32 | lost | -£10.10 | 1800 | trade |
+| football | 03:00 | Nagano Parceiro v Kanazawa | 1 - 1 | back | taken | 7.40 | £50.00 | lost | -£50.00 | 2167 | trade |
+| football | 03:00 | Yamagata v Iwaki SC | 0 - 1 | back | taken | 9.80 | £4.52 | lost | -£4.52 | 2167 | trade |
 | football | 03:31 | Cruz Azul v Toluca | Under 2.5 Goals | back | taken | 1.63 | £50.00 | won | +£1.55 | 11681 | trade |
 | football | 03:34 | CD Fas v AD Isidro Metapan | Over 2.5 Goals | lay | taken | 1.86 | £2.00 | lost | -£1.72 | 10933 | trade |
+| football | 03:50 | Yamagata v Iwaki SC | The Draw | back | taken | 2.32 | £16.99 | lost | -£16.99 | 2163 | trade |
 | football | 03:50 | Nagano Parceiro v Kanazawa | Kanazawa | lay | taken | 2.66 | £2.00 | lost | -£0.05 | 11416 | trade |
 | football | 03:50 | Nagano Parceiro v Kanazawa | Nagano Parceiro | back | taken | 2.86 | £2.00 | lost | -£0.05 | 11410 | trade |
-| football | 03:50 | Yamagata v Iwaki SC | The Draw | back | taken | 2.32 | £16.99 | lost | -£16.99 | 2163 | trade |
-| football | 03:50 | Nagano Parceiro v Kanazawa | The Draw | back | taken | 2.32 | £9.00 | lost | -£9.00 | 2163 | trade |
 | football | 03:50 | Yamagata v Iwaki SC | The Draw | back | taken | 3.65 | £10.34 | won | +£26.85 | 11410 | trade |
+| football | 03:50 | Nagano Parceiro v Kanazawa | The Draw | back | taken | 2.32 | £9.00 | lost | -£9.00 | 2163 | trade |
+| football | 03:50 | Yamagata v Iwaki SC | Over 2.5 Goals | lay | taken | 1.94 | £28.89 | lost | -£27.16 | 1924 | trade |
 | football | 03:50 | Nagano Parceiro v Kanazawa | Over 2.5 Goals | lay | taken | 1.95 | £22.00 | won | +£0.95 | 1924 | trade |
 | football | 03:50 | Yamagata v Iwaki SC | No | lay | taken | 2.32 | £13.93 | won | +£13.65 | 1920 | trade |
 | football | 03:50 | Nagano Parceiro v Kanazawa | No | lay | taken | 2.30 | £37.27 | lost | -£21.70 | 1920 | trade |
-| football | 03:50 | Yamagata v Iwaki SC | Over 2.5 Goals | lay | taken | 1.94 | £28.89 | lost | -£27.16 | 1924 | trade |
 | football | 03:58 | Yamagata v Iwaki SC | The Draw | lay | taken | 3.75 | £2.67 | lost | -£7.34 | 168 | trade |
 | football | 03:58 | Nagano Parceiro v Kanazawa | The Draw | lay | taken | 3.70 | £18.52 | won | +£18.15 | 168 | trade |
 | football | 03:58 | Yamagata v Iwaki SC | The Draw | back | taken | 2.32 | £35.69 | lost | -£35.69 | 1842 | trade |
 | football | 03:58 | Yamagata v Iwaki SC | Iwaki SC | lay | taken | 2.24 | £40.32 | lost | -£9.68 | 2428 | trade |
 | football | 03:58 | Nagano Parceiro v Kanazawa | Nagano Parceiro | lay | taken | 2.92 | £3.36 | won | +£3.29 | 4454 | trade |
-| football | 04:00 | Tottori v Kagoshima Utd | Any Other Away Win | back | taken | 8.60 | £33.86 | lost | -£33.86 | 2167 | trade |
-| football | 04:00 | Nara Club v FC Osaka | 1 - 1 | back | taken | 8.20 | £39.89 | lost | -£39.89 | 2167 | trade |
-| football | 04:00 | Gangwon v FC Seoul | 1 - 1 | back | taken | 8.80 | £37.30 | won | +£285.12 | 2167 | trade |
 | football | 04:00 | Hiroshima v Kobe | Any Other Home Win | back | taken | 8.60 | £5.08 | lost | -£5.08 | 2167 | trade |
-| football | 04:00 | Daejeon Citizen v Ulsan Hyundai Horang-i | 1 - 1 | back | taken | 8.60 | £26.10 | lost | -£26.10 | 2167 | trade |
-| football | 04:00 | Jeonbuk Motors v Incheon Utd | 1 - 1 | back | taken | 8.00 | £50.00 | lost | -£50.00 | 2167 | trade |
 | football | 04:00 | Sendai v Shonan | Any Other Home Win | back | taken | 9.40 | £24.69 | lost | -£24.69 | 2167 | trade |
-| football | 04:00 | Ehime v FC Ryukyu | 1 - 1 | back | taken | 8.80 | £4.79 | void (non-runner) | £0.00 | 2167 | trade |
+| football | 04:00 | Daejeon Citizen v Ulsan Hyundai Horang-i | 1 - 1 | back | taken | 8.60 | £26.10 | lost | -£26.10 | 2167 | trade |
+| football | 04:00 | Nara Club v FC Osaka | 1 - 1 | back | taken | 8.20 | £39.89 | lost | -£39.89 | 2167 | trade |
+| football | 04:00 | Tottori v Kagoshima Utd | Any Other Away Win | back | taken | 8.60 | £33.86 | lost | -£33.86 | 2167 | trade |
+| football | 04:00 | Gangwon v FC Seoul | 1 - 1 | back | taken | 8.80 | £37.30 | won | +£285.12 | 2167 | trade |
 | football | 04:00 | Sendai v Shonan | Yes | lay | taken | 1.83 | £12.25 | lost | -£10.17 | 1800 | trade |
+| football | 04:00 | Renofa Yamaguchi v Kumamoto | 1 - 1 | back | taken | 7.20 | £7.03 | void (non-runner) | £0.00 | 2167 | trade |
+| football | 04:00 | Ehime v FC Ryukyu | 1 - 1 | back | taken | 8.80 | £4.79 | void (non-runner) | £0.00 | 2167 | trade |
 | football | 04:00 | Tottori v Kagoshima Utd | Yes | lay | taken | 1.86 | £38.25 | won | +£37.48 | 1800 | trade |
 | football | 04:00 | Jeonbuk Motors v Incheon Utd | Yes | lay | taken | 1.71 | £70.42 | lost | -£50.00 | 1800 | trade |
-| football | 04:00 | Renofa Yamaguchi v Kumamoto | 1 - 1 | back | taken | 7.20 | £7.03 | void (non-runner) | £0.00 | 2167 | trade |
 | football | 04:00 | Renofa Yamaguchi v Kumamoto | Yes | lay | taken | 1.92 | £11.66 | void (non-runner) | £0.00 | 1800 | trade |
+| football | 04:00 | Jeonbuk Motors v Incheon Utd | 1 - 1 | back | taken | 8.00 | £50.00 | lost | -£50.00 | 2167 | trade |
 | football | 04:00 | Jeonbuk Motors v Incheon Utd | The Draw | back | offered | 3.80 | £50.00 | lost | -£50.00 | 4445 | bet |
 | football | 04:00 | Gangwon v FC Seoul | FC Seoul | back | offered | 3.85 | £50.00 | lost | -£50.00 | 4445 | bet |
 | football | 04:00 | Hiroshima v Kobe | Kobe | back | offered | 3.90 | £50.00 | won | +£142.10 | 4445 | bet |
@@ -116,37 +116,37 @@
 | football | 04:03 | Kamatamare Sanuki v Fukushima Utd | The Draw | back | offered | 3.95 | £50.00 | void (non-runner) | £0.00 | 4445 | bet |
 | tennis | 04:13 | S D  Dev v Pe Charusorn | S D Prajwal Dev | back | taken | 1.07 | £47.55 | won | +£3.26 | 449 | bet |
 | tennis | 04:15 | Jul de Cuyper v Yan  Chen | Yan Cheng Chen | back | taken | 1.09 | £6.10 | won | +£0.54 | 449 | bet |
-| football | 04:32 | Cruz Azul v Toluca | Under 2.5 Goals | back | taken | 2.48 | £50.00 | won | +£72.52 | 11014 | trade |
 | football | 04:32 | Cruz Azul v Toluca | Over 2.5 Goals | lay | taken | 1.67 | £55.50 | won | +£54.39 | 10933 | trade |
+| football | 04:32 | Cruz Azul v Toluca | Under 2.5 Goals | back | taken | 2.48 | £50.00 | won | +£72.52 | 11014 | trade |
 | football | 04:35 | Ehime v FC Ryukyu | The Draw | back | offered | 3.95 | £3.87 | void (non-runner) | £0.00 | 4445 | bet |
 | football | 04:44 | Daejeon Citizen v Ulsan Hyundai Horang-i | The Draw | back | offered | 3.85 | £1.94 | lost | -£1.94 | 4445 | bet |
-| football | 04:50 | Kamatamare Sanuki v Fukushima Utd | The Draw | back | taken | 3.95 | £4.64 | void (non-runner) | £0.00 | 11410 | trade |
-| football | 04:50 | Gangwon v FC Seoul | The Draw | lay | taken | 4.20 | £15.62 | lost | -£0.78 | 11416 | trade |
-| football | 04:50 | Toyama v Omiya | The Draw | lay | taken | 4.20 | £15.62 | lost | -£0.38 | 11416 | trade |
-| football | 04:50 | Daejeon Citizen v Ulsan Hyundai Horang-i | The Draw | lay | taken | 3.90 | £11.10 | won | +£10.88 | 11416 | trade |
-| football | 04:50 | Hiroshima v Kobe | Kobe | lay | taken | 3.95 | £16.95 | lost | -£0.22 | 11416 | trade |
+| football | 04:50 | Renofa Yamaguchi v Kumamoto | Renofa Yamaguchi | back | taken | 2.42 | £12.02 | void (non-runner) | £0.00 | 11410 | trade |
+| football | 04:50 | Jeonbuk Motors v Incheon Utd | Jeonbuk Motors | back | taken | 2.24 | £13.37 | lost | -£0.12 | 11410 | trade |
+| football | 04:50 | Tottori v Kagoshima Utd | The Draw | back | taken | 4.10 | £6.77 | lost | -£6.77 | 11410 | trade |
+| football | 04:50 | Gangwon v FC Seoul | Gangwon | back | taken | 1.89 | £50.00 | lost | -£0.26 | 11410 | trade |
+| football | 04:50 | Sendai v Shonan | Sendai | back | taken | 1.82 | £2.00 | lost | -£0.02 | 11410 | trade |
 | football | 04:50 | Nara Club v FC Osaka | The Draw | lay | taken | 4.00 | £12.13 | lost | -£36.39 | 11416 | trade |
 | football | 04:50 | Jeonbuk Motors v Incheon Utd | Incheon Utd | lay | taken | 3.30 | £6.05 | level | £0.00 | 11416 | trade |
+| football | 04:50 | Kamatamare Sanuki v Fukushima Utd | The Draw | back | taken | 3.95 | £4.64 | void (non-runner) | £0.00 | 11410 | trade |
+| football | 04:50 | Hiroshima v Kobe | Kobe | lay | taken | 3.95 | £16.95 | lost | -£0.22 | 11416 | trade |
+| football | 04:50 | Daejeon Citizen v Ulsan Hyundai Horang-i | The Draw | lay | taken | 3.90 | £11.10 | won | +£10.88 | 11416 | trade |
+| football | 04:50 | Gangwon v FC Seoul | The Draw | lay | taken | 4.20 | £15.62 | lost | -£0.78 | 11416 | trade |
 | football | 04:50 | Ehime v FC Ryukyu | FC Ryukyu | lay | taken | 3.40 | £4.08 | void (non-runner) | £0.00 | 11416 | trade |
-| football | 04:50 | Gangwon v FC Seoul | Gangwon | back | taken | 1.89 | £50.00 | lost | -£0.26 | 11410 | trade |
-| football | 04:50 | Tottori v Kagoshima Utd | The Draw | back | taken | 4.10 | £6.77 | lost | -£6.77 | 11410 | trade |
-| football | 04:50 | Jeonbuk Motors v Incheon Utd | Jeonbuk Motors | back | taken | 2.24 | £13.37 | lost | -£0.12 | 11410 | trade |
-| football | 04:50 | Renofa Yamaguchi v Kumamoto | Renofa Yamaguchi | back | taken | 2.42 | £12.02 | void (non-runner) | £0.00 | 11410 | trade |
 | football | 04:50 | Sendai v Shonan | The Draw | back | taken | 2.42 | £31.00 | lost | -£31.00 | 2163 | trade |
-| football | 04:50 | Sendai v Shonan | Sendai | back | taken | 1.82 | £2.00 | lost | -£0.02 | 11410 | trade |
+| football | 04:50 | Toyama v Omiya | The Draw | lay | taken | 4.20 | £15.62 | lost | -£0.38 | 11416 | trade |
 | football | 04:50 | Tottori v Kagoshima Utd | Kagoshima Utd | back | taken | 2.38 | £12.10 | lost | -£12.10 | 2163 | trade |
 | football | 04:50 | Gangwon v FC Seoul | The Draw | back | taken | 2.40 | £50.00 | won | +£68.60 | 2163 | trade |
 | football | 04:50 | Renofa Yamaguchi v Kumamoto | No | lay | taken | 2.16 | £36.04 | void (non-runner) | £0.00 | 1920 | trade |
 | football | 04:50 | Tottori v Kagoshima Utd | No | lay | taken | 2.26 | £39.68 | lost | -£50.00 | 1920 | trade |
 | football | 04:50 | Sendai v Shonan | No | lay | taken | 2.26 | £39.68 | won | +£38.89 | 1920 | trade |
-| football | 04:50 | Renofa Yamaguchi v Kumamoto | Under 2.5 Goals | lay | taken | 1.92 | £14.40 | void (non-runner) | £0.00 | 1924 | trade |
-| football | 04:50 | Jeonbuk Motors v Incheon Utd | Over 2.5 Goals | lay | taken | 1.70 | £71.43 | won | +£32.22 | 1924 | trade |
 | football | 04:50 | Kamatamare Sanuki v Fukushima Utd | Over 2.5 Goals | lay | taken | 1.72 | £36.99 | void (non-runner) | £0.00 | 1924 | trade |
+| football | 04:50 | Renofa Yamaguchi v Kumamoto | Under 2.5 Goals | lay | taken | 1.92 | £14.40 | void (non-runner) | £0.00 | 1924 | trade |
+| football | 04:50 | Gangwon v FC Seoul | Over 2.5 Goals | lay | taken | 1.85 | £58.82 | won | +£43.13 | 1924 | trade |
 | football | 04:50 | Tottori v Kagoshima Utd | Over 2.5 Goals | lay | taken | 1.83 | £4.73 | won | +£4.64 | 1924 | trade |
 | football | 04:50 | Nara Club v FC Osaka | Over 2.5 Goals | lay | taken | 1.68 | £36.37 | lost | -£24.73 | 1924 | trade |
 | football | 04:50 | Sendai v Shonan | Over 2.5 Goals | lay | taken | 1.88 | £51.91 | lost | -£45.68 | 1924 | trade |
 | football | 04:50 | Renofa Yamaguchi v Kumamoto | The Draw | back | taken | 2.24 | £11.00 | lost | -£11.00 | 2163 | trade |
-| football | 04:50 | Gangwon v FC Seoul | Over 2.5 Goals | lay | taken | 1.85 | £58.82 | won | +£43.13 | 1924 | trade |
+| football | 04:50 | Jeonbuk Motors v Incheon Utd | Over 2.5 Goals | lay | taken | 1.70 | £71.43 | won | +£32.22 | 1924 | trade |
 | football | 04:58 | Hiroshima v Kobe | Over 2.5 Goals | back | taken | 6.20 | £50.00 | lost | -£50.00 | 2633 | trade |
 | football | 04:58 | Sendai v Shonan | Over 2.5 Goals | back | taken | 8.00 | £10.00 | lost | -£10.00 | 2633 | trade |
 | football | 04:58 | Daejeon Citizen v Ulsan Hyundai Horang-i | Over 2.5 Goals | back | taken | 6.20 | £25.71 | won | +£131.02 | 2633 | trade |
@@ -161,12 +161,11 @@
 | football | 04:58 | Ehime v FC Ryukyu | Ehime | lay | taken | 2.42 | £2.65 | void (non-runner) | £0.00 | 2428 | trade |
 | football | 04:58 | Jeonbuk Motors v Incheon Utd | Over 2.5 Goals | back | taken | 6.60 | £33.58 | lost | -£33.58 | 2633 | trade |
 | football | 04:58 | Renofa Yamaguchi v Kumamoto | Kumamoto | lay | taken | 3.30 | £3.27 | void (non-runner) | £0.00 | 4454 | trade |
-| football | 04:58 | Jeonbuk Motors v Incheon Utd | Over 4.5 Goals | back | taken | 5.10 | £50.00 | lost | -£50.00 | 9156 | bet |
+| football | 04:58 | Gangwon v FC Seoul | Over 4.5 Goals | back | taken | 6.20 | £50.00 | lost | -£50.00 | 9156 | bet |
 | football | 04:58 | Toyama v Omiya | Omiya | lay | taken | 3.15 | £23.26 | won | +£15.61 | 4454 | trade |
 | football | 04:58 | Ehime v FC Ryukyu | Over 4.5 Goals | back | taken | 4.60 | £43.65 | void (non-runner) | £0.00 | 9156 | bet |
-| football | 04:58 | Sendai v Shonan | Sendai | lay | taken | 1.84 | £14.77 | lost | -£12.41 | 11947 | bet |
 | football | 04:58 | Kamatamare Sanuki v Fukushima Utd | Over 4.5 Goals | back | taken | 5.20 | £17.49 | void (non-runner) | £0.00 | 9156 | bet |
-| football | 04:58 | Gangwon v FC Seoul | Over 4.5 Goals | back | taken | 6.20 | £50.00 | lost | -£50.00 | 9156 | bet |
+| football | 04:58 | Jeonbuk Motors v Incheon Utd | Over 4.5 Goals | back | taken | 5.10 | £50.00 | lost | -£50.00 | 9156 | bet |
 | football | 04:58 | Tottori v Kagoshima Utd | Over 4.5 Goals | back | taken | 5.90 | £13.84 | lost | -£13.84 | 9156 | bet |
 | football | 04:58 | Nara Club v FC Osaka | Over 4.5 Goals | back | taken | 4.90 | £13.69 | lost | -£13.69 | 9156 | bet |
 | football | 04:58 | Hiroshima v Kobe | Over 4.5 Goals | back | taken | 4.70 | £2.55 | lost | -£2.55 | 9156 | bet |
@@ -174,39 +173,40 @@
 | football | 04:58 | Sendai v Shonan | Over 4.5 Goals | back | taken | 6.40 | £45.37 | lost | -£45.37 | 9156 | bet |
 | football | 04:58 | Gangwon v FC Seoul | Gangwon | lay | taken | 1.90 | £2.84 | lost | -£0.05 | 11454 | trade |
 | football | 04:58 | Tottori v Kagoshima Utd | Kagoshima Utd | lay | taken | 1.78 | £64.10 | won | +£62.82 | 11947 | bet |
+| football | 04:58 | Sendai v Shonan | Sendai | lay | taken | 1.84 | £14.77 | lost | -£12.41 | 11947 | bet |
 | football | 04:58 | Kamatamare Sanuki v Fukushima Utd | Fukushima Utd | lay | taken | 2.08 | £11.95 | void (non-runner) | £0.00 | 2428 | trade |
 | football | 04:58 | Nara Club v FC Osaka | Nara Club | lay | taken | 3.10 | £23.81 | won | +£20.39 | 4454 | trade |
 | football | 04:58 | Renofa Yamaguchi v Kumamoto | Renofa Yamaguchi | lay | taken | 2.50 | £4.32 | void (non-runner) | £0.00 | 2428 | trade |
-| football | 04:58 | Gangwon v FC Seoul | The Draw | lay | taken | 4.10 | £4.59 | lost | -£14.23 | 168 | trade |
+| football | 04:58 | Tottori v Kagoshima Utd | The Draw | back | taken | 2.42 | £20.63 | won | +£28.71 | 1842 | trade |
 | football | 04:58 | Hiroshima v Kobe | Hiroshima | back | taken | 1.97 | £50.00 | lost | -£5.36 | 2031 | trade |
 | football | 04:58 | Ehime v FC Ryukyu | The Draw | lay | taken | 3.60 | £19.23 | void (non-runner) | £0.00 | 168 | trade |
 | football | 04:58 | Renofa Yamaguchi v Kumamoto | The Draw | lay | taken | 3.50 | £20.00 | void (non-runner) | £0.00 | 168 | trade |
 | football | 04:58 | Kamatamare Sanuki v Fukushima Utd | The Draw | lay | taken | 4.10 | £5.95 | void (non-runner) | £0.00 | 168 | trade |
 | football | 04:58 | Jeonbuk Motors v Incheon Utd | The Draw | lay | taken | 4.10 | £16.13 | won | +£1.41 | 168 | trade |
-| football | 04:58 | Nara Club v FC Osaka | The Draw | lay | taken | 4.00 | £12.13 | lost | -£36.39 | 168 | trade |
+| football | 04:58 | Sendai v Shonan | Sendai | back | taken | 1.82 | £24.19 | won | +£15.52 | 2031 | trade |
 | football | 04:58 | Tottori v Kagoshima Utd | The Draw | lay | taken | 4.30 | £13.60 | won | +£13.33 | 168 | trade |
 | football | 04:58 | Hiroshima v Kobe | The Draw | lay | taken | 4.30 | £15.15 | won | +£10.60 | 168 | trade |
 | football | 04:58 | Daejeon Citizen v Ulsan Hyundai Horang-i | The Draw | lay | taken | 3.90 | £17.24 | won | +£16.90 | 168 | trade |
 | football | 04:58 | Toyama v Omiya | The Draw | lay | taken | 4.30 | £15.15 | won | +£8.46 | 168 | trade |
 | football | 04:58 | Sendai v Shonan | The Draw | lay | taken | 4.20 | £15.62 | won | +£15.31 | 168 | trade |
-| football | 04:58 | Sendai v Shonan | Sendai | back | taken | 1.82 | £24.19 | won | +£15.52 | 2031 | trade |
+| football | 04:58 | Gangwon v FC Seoul | The Draw | lay | taken | 4.10 | £4.59 | lost | -£14.23 | 168 | trade |
+| football | 04:58 | Ehime v FC Ryukyu | Over 0.5 Goals | lay | taken | 1.34 | £97.55 | void (non-runner) | £0.00 | 204 | trade |
 | football | 04:58 | Jeonbuk Motors v Incheon Utd | Over 0.5 Goals | lay | taken | 1.38 | £11.11 | lost | -£4.22 | 204 | trade |
 | football | 04:58 | Renofa Yamaguchi v Kumamoto | Over 0.5 Goals | lay | taken | 1.52 | £37.32 | lost | -£19.41 | 204 | trade |
-| football | 04:58 | Ehime v FC Ryukyu | Over 0.5 Goals | lay | taken | 1.34 | £97.55 | void (non-runner) | £0.00 | 204 | trade |
+| football | 04:58 | Nara Club v FC Osaka | The Draw | lay | taken | 4.00 | £12.13 | lost | -£36.39 | 168 | trade |
 | football | 04:58 | Tottori v Kagoshima Utd | Over 0.5 Goals | lay | taken | 1.42 | £63.64 | won | +£62.37 | 204 | trade |
-| football | 04:58 | Gangwon v FC Seoul | Gangwon | back | taken | 1.88 | £50.00 | lost | -£6.14 | 2031 | trade |
-| football | 04:58 | Tottori v Kagoshima Utd | Kagoshima Utd | back | taken | 1.73 | £12.00 | lost | -£12.00 | 2031 | trade |
-| football | 04:58 | Sendai v Shonan | The Draw | back | taken | 2.42 | £31.00 | lost | -£31.00 | 1842 | trade |
-| football | 04:58 | Nara Club v FC Osaka | Over 0.5 Goals | lay | taken | 1.37 | £99.19 | lost | -£36.70 | 204 | trade |
-| football | 04:58 | Tottori v Kagoshima Utd | The Draw | back | taken | 2.42 | £20.63 | won | +£28.71 | 1842 | trade |
-| football | 04:58 | Renofa Yamaguchi v Kumamoto | The Draw | back | taken | 2.22 | £11.00 | lost | -£11.00 | 1842 | trade |
-| football | 04:58 | Gangwon v FC Seoul | The Draw | back | taken | 2.40 | £50.00 | won | +£68.60 | 1842 | trade |
-| football | 04:58 | Kamatamare Sanuki v Fukushima Utd | Over 0.5 Goals | lay | taken | 1.38 | £47.00 | lost | -£17.86 | 204 | trade |
-| football | 04:58 | Sendai v Shonan | Over 0.5 Goals | lay | taken | 1.42 | £119.05 | lost | -£50.00 | 204 | trade |
-| football | 04:58 | Toyama v Omiya | Over 0.5 Goals | lay | taken | 1.29 | £172.41 | lost | -£50.00 | 204 | trade |
-| football | 04:58 | Daejeon Citizen v Ulsan Hyundai Horang-i | Over 0.5 Goals | lay | taken | 1.35 | £107.95 | lost | -£37.78 | 204 | trade |
 | football | 04:58 | Hiroshima v Kobe | Over 0.5 Goals | lay | taken | 1.35 | £142.86 | won | +£140.00 | 204 | trade |
+| football | 04:58 | Daejeon Citizen v Ulsan Hyundai Horang-i | Over 0.5 Goals | lay | taken | 1.35 | £107.95 | lost | -£37.78 | 204 | trade |
+| football | 04:58 | Toyama v Omiya | Over 0.5 Goals | lay | taken | 1.29 | £172.41 | lost | -£50.00 | 204 | trade |
+| football | 04:58 | Sendai v Shonan | Over 0.5 Goals | lay | taken | 1.42 | £119.05 | lost | -£50.00 | 204 | trade |
+| football | 04:58 | Kamatamare Sanuki v Fukushima Utd | Over 0.5 Goals | lay | taken | 1.38 | £47.00 | lost | -£17.86 | 204 | trade |
 | football | 04:58 | Gangwon v FC Seoul | Over 0.5 Goals | lay | taken | 1.42 | £107.69 | won | +£105.54 | 204 | trade |
+| football | 04:58 | Renofa Yamaguchi v Kumamoto | The Draw | back | taken | 2.22 | £11.00 | lost | -£11.00 | 1842 | trade |
+| football | 04:58 | Nara Club v FC Osaka | Over 0.5 Goals | lay | taken | 1.37 | £99.19 | lost | -£36.70 | 204 | trade |
+| football | 04:58 | Gangwon v FC Seoul | The Draw | back | taken | 2.40 | £50.00 | won | +£68.60 | 1842 | trade |
+| football | 04:58 | Sendai v Shonan | The Draw | back | taken | 2.42 | £31.00 | lost | -£31.00 | 1842 | trade |
+| football | 04:58 | Tottori v Kagoshima Utd | Kagoshima Utd | back | taken | 1.73 | £12.00 | lost | -£12.00 | 2031 | trade |
+| football | 04:58 | Gangwon v FC Seoul | Gangwon | back | taken | 1.88 | £50.00 | lost | -£6.14 | 2031 | trade |
 | football | 04:58 | Kamatamare Sanuki v Fukushima Utd | The Draw | back | offered | 4.00 | £16.28 | void (non-runner) | £0.00 | 2105 | bet |
 | football | 04:58 | Nara Club v FC Osaka | The Draw | back | offered | 3.95 | £36.04 | won | +£104.18 | 2105 | bet |
 | football | 04:58 | Hiroshima v Kobe | Kobe | back | offered | 3.85 | £50.00 | won | +£139.65 | 2105 | bet |
@@ -244,30 +244,30 @@
 | football | 05:50 | Sydney FC v Melbourne Victory | Sydney FC | lay | taken | 2.64 | £30.49 | lost | -£0.23 | 11416 | trade |
 | football | 05:50 | Sydney FC v Melbourne Victory | Melbourne Victory | back | taken | 2.98 | £11.79 | lost | -£0.08 | 11410 | trade |
 | football | 05:50 | G-Osaka v Yokohama FM | The Draw | back | taken | 2.44 | £50.00 | won | +£70.56 | 2163 | trade |
-| football | 05:50 | FC Imabari v Oita | No | lay | taken | 2.24 | £4.57 | void (non-runner) | £0.00 | 1920 | trade |
 | football | 05:50 | FC Imabari v Oita | The Draw | back | taken | 2.24 | £33.60 | void (non-runner) | £0.00 | 2163 | trade |
 | football | 05:50 | Sydney FC v Melbourne Victory | Over 2.5 Goals | lay | taken | 1.99 | £50.51 | lost | -£20.50 | 1924 | trade |
 | football | 05:50 | G-Osaka v Yokohama FM | Over 2.5 Goals | lay | taken | 1.75 | £66.67 | won | +£58.19 | 1924 | trade |
 | football | 05:50 | FC Imabari v Oita | Under 2.5 Goals | lay | taken | 1.93 | £53.76 | void (non-runner) | £0.00 | 1924 | trade |
+| football | 05:50 | FC Imabari v Oita | No | lay | taken | 2.24 | £4.57 | void (non-runner) | £0.00 | 1920 | trade |
 | football | 05:50 | Sydney FC v Melbourne Victory | The Draw | back | taken | 2.32 | £50.00 | lost | -£50.00 | 2163 | trade |
 | football | 05:55 | Jeonbuk Motors v Incheon Utd | Under 2.5 Goals | lay | taken | 2.34 | £17.50 | lost | -£12.83 | 595 | trade |
 | football | 05:55 | Jeonbuk Motors v Incheon Utd | Over 2.5 Goals | back | taken | 1.75 | £50.00 | won | +£36.75 | 847 | bet |
 | football | 05:55 | Kamatamare Sanuki v Fukushima Utd | Over 2.5 Goals | back | taken | 1.02 | £50.00 | void (non-runner) | £0.00 | 10423 | trade |
+| football | 05:58 | Sydney FC v Melbourne Victory | Sydney FC | lay | taken | 2.64 | £30.49 | won | +£26.45 | 4454 | trade |
+| football | 05:58 | FC Imabari v Oita | Over 4.5 Goals | back | taken | 7.60 | £50.00 | void (non-runner) | £0.00 | 9156 | bet |
 | football | 05:58 | Sydney FC v Melbourne Victory | Over 4.5 Goals | back | taken | 7.20 | £50.00 | lost | -£50.00 | 9156 | bet |
 | football | 05:58 | G-Osaka v Yokohama FM | Yokohama FM | lay | taken | 3.30 | £21.74 | won | +£6.02 | 4454 | trade |
-| football | 05:58 | Sydney FC v Melbourne Victory | Sydney FC | lay | taken | 2.64 | £30.49 | won | +£26.45 | 4454 | trade |
 | football | 05:58 | G-Osaka v Yokohama FM | G-Osaka | lay | taken | 2.32 | £28.54 | won | +£27.97 | 2428 | trade |
-| football | 05:58 | FC Imabari v Oita | FC Imabari | lay | taken | 2.38 | £36.23 | void (non-runner) | £0.00 | 2428 | trade |
-| football | 05:58 | Sydney FC v Melbourne Victory | The Draw | lay | taken | 3.50 | £20.00 | lost | -£1.21 | 168 | trade |
 | football | 05:58 | FC Imabari v Oita | The Draw | back | taken | 2.24 | £50.00 | void (non-runner) | £0.00 | 1842 | trade |
-| football | 05:58 | G-Osaka v Yokohama FM | The Draw | lay | taken | 3.90 | £17.24 | lost | -£50.00 | 168 | trade |
-| football | 05:58 | FC Imabari v Oita | The Draw | lay | taken | 3.40 | £20.83 | void (non-runner) | £0.00 | 168 | trade |
-| football | 05:58 | FC Imabari v Oita | Over 4.5 Goals | back | taken | 7.60 | £50.00 | void (non-runner) | £0.00 | 9156 | bet |
 | football | 05:58 | G-Osaka v Yokohama FM | The Draw | back | taken | 2.46 | £50.00 | won | +£71.54 | 1842 | trade |
-| football | 06:00 | FC Machida v Okayama | 2 - 1 | back | taken | 9.00 | £50.00 | lost | -£50.00 | 2167 | trade |
-| football | 06:00 | Kashiwa v Fukuoka | Any Other Home Win | back | taken | 6.00 | £50.00 | lost | -£50.00 | 2167 | trade |
+| football | 05:58 | FC Imabari v Oita | FC Imabari | lay | taken | 2.38 | £36.23 | void (non-runner) | £0.00 | 2428 | trade |
+| football | 05:58 | G-Osaka v Yokohama FM | The Draw | lay | taken | 3.90 | £17.24 | lost | -£50.00 | 168 | trade |
+| football | 05:58 | Sydney FC v Melbourne Victory | The Draw | lay | taken | 3.50 | £20.00 | lost | -£1.21 | 168 | trade |
+| football | 05:58 | FC Imabari v Oita | The Draw | lay | taken | 3.40 | £20.83 | void (non-runner) | £0.00 | 168 | trade |
 | football | 06:00 | Kashiwa v Fukuoka | Yes | lay | taken | 1.99 | £50.51 | won | +£49.49 | 1800 | trade |
 | football | 06:00 | FC Machida v Okayama | No | lay | taken | 2.02 | £49.02 | won | +£48.04 | 1800 | trade |
+| football | 06:00 | Kashiwa v Fukuoka | Any Other Home Win | back | taken | 6.00 | £50.00 | lost | -£50.00 | 2167 | trade |
+| football | 06:00 | FC Machida v Okayama | 2 - 1 | back | taken | 9.00 | £50.00 | lost | -£50.00 | 2167 | trade |
 | football | 06:04 | G-Osaka v Yokohama FM | G-Osaka | back | taken | 2.34 | £50.00 | lost | -£50.00 | 9412 | bet |
 | football | 06:05 | FC Imabari v Oita | FC Imabari | back | taken | 2.36 | £50.00 | void (non-runner) | £0.00 | 9412 | bet |
 | football | 06:10 | Gangwon v FC Seoul | Over 2.5 Goals | lay | taken | 2.82 | £27.47 | won | +£26.92 | 10927 | trade |
@@ -285,22 +285,22 @@
 | football | 06:34 | Hiroshima v Kobe | Under 2.5 Goals | back | taken | 1.25 | £50.00 | won | +£8.78 | 11014 | trade |
 | football | 06:34 | Tottori v Kagoshima Utd | Under 2.5 Goals | back | taken | 1.01 | £50.00 | level | £0.00 | 11014 | trade |
 | football | 06:48 | Tottori v Kagoshima Utd | Under 2.5 Goals | back | taken | 1.03 | £50.00 | won | +£0.48 | 11681 | trade |
-| football | 06:50 | FC Machida v Okayama | FC Machida | lay | taken | 1.74 | £4.74 | won | +£4.65 | 11416 | trade |
-| football | 06:50 | Kashiwa v Fukuoka | Kashiwa | back | taken | 2.04 | £50.00 | won | +£50.96 | 2163 | trade |
-| football | 06:50 | FC Machida v Okayama | The Draw | back | taken | 2.32 | £50.00 | won | +£64.68 | 2163 | trade |
-| football | 06:50 | FC Machida v Okayama | Okayama | back | taken | 5.70 | £14.54 | lost | -£4.34 | 11410 | trade |
-| football | 06:50 | Kashiwa v Fukuoka | Over 2.5 Goals | lay | taken | 1.86 | £36.36 | won | +£35.63 | 1924 | trade |
-| football | 06:50 | FC Machida v Okayama | No | lay | taken | 2.02 | £49.02 | won | +£48.04 | 1920 | trade |
-| football | 06:50 | FC Machida v Okayama | Under 2.5 Goals | lay | taken | 1.96 | £52.08 | lost | -£49.00 | 1924 | trade |
 | football | 06:50 | Kashiwa v Fukuoka | Yes | lay | taken | 2.08 | £46.30 | won | +£45.37 | 1920 | trade |
+| football | 06:50 | FC Machida v Okayama | No | lay | taken | 2.02 | £49.02 | won | +£48.04 | 1920 | trade |
+| football | 06:50 | Kashiwa v Fukuoka | Over 2.5 Goals | lay | taken | 1.86 | £36.36 | won | +£35.63 | 1924 | trade |
+| football | 06:50 | FC Machida v Okayama | Under 2.5 Goals | lay | taken | 1.96 | £52.08 | lost | -£49.00 | 1924 | trade |
+| football | 06:50 | FC Machida v Okayama | The Draw | back | taken | 2.32 | £50.00 | won | +£64.68 | 2163 | trade |
+| football | 06:50 | Kashiwa v Fukuoka | Kashiwa | back | taken | 2.04 | £50.00 | won | +£50.96 | 2163 | trade |
+| football | 06:50 | FC Machida v Okayama | Okayama | back | taken | 5.70 | £14.54 | lost | -£4.34 | 11410 | trade |
+| football | 06:50 | FC Machida v Okayama | FC Machida | lay | taken | 1.74 | £4.74 | won | +£4.65 | 11416 | trade |
 | football | 06:53 | Gangwon v FC Seoul | Under 2.5 Goals | back | taken | 1.22 | £2.00 | won | +£0.16 | 11681 | trade |
-| football | 06:58 | FC Machida v Okayama | The Draw | lay | taken | 4.10 | £16.13 | lost | -£50.00 | 168 | trade |
-| football | 06:58 | FC Machida v Okayama | The Draw | back | taken | 2.32 | £50.00 | won | +£64.68 | 1842 | trade |
-| football | 06:58 | Kashiwa v Fukuoka | Kashiwa | back | taken | 2.04 | £50.00 | won | +£50.96 | 1842 | trade |
-| football | 06:58 | FC Machida v Okayama | FC Machida | back | taken | 1.73 | £50.00 | lost | -£7.60 | 2031 | trade |
-| football | 06:58 | Kashiwa v Fukuoka | Kashiwa | back | taken | 1.47 | £4.62 | won | +£2.13 | 9048 | bet |
-| football | 06:58 | Kashiwa v Fukuoka | Over 4.5 Goals | back | taken | 6.40 | £50.00 | lost | -£50.00 | 9156 | bet |
 | football | 06:58 | FC Machida v Okayama | FC Machida | lay | taken | 1.74 | £5.75 | level | £0.00 | 11454 | trade |
+| football | 06:58 | Kashiwa v Fukuoka | Over 4.5 Goals | back | taken | 6.40 | £50.00 | lost | -£50.00 | 9156 | bet |
+| football | 06:58 | Kashiwa v Fukuoka | Kashiwa | back | taken | 1.47 | £4.62 | won | +£2.13 | 9048 | bet |
+| football | 06:58 | FC Machida v Okayama | FC Machida | back | taken | 1.73 | £50.00 | lost | -£7.60 | 2031 | trade |
+| football | 06:58 | Kashiwa v Fukuoka | Kashiwa | back | taken | 2.04 | £50.00 | won | +£50.96 | 1842 | trade |
+| football | 06:58 | FC Machida v Okayama | The Draw | back | taken | 2.32 | £50.00 | won | +£64.68 | 1842 | trade |
+| football | 06:58 | FC Machida v Okayama | The Draw | lay | taken | 4.10 | £16.13 | lost | -£50.00 | 168 | trade |
 | football | 07:04 | FC Machida v Okayama | FC Machida | back | taken | 1.73 | £50.00 | lost | -£50.00 | 9412 | bet |
 | football | 07:04 | Kashiwa v Fukuoka | Kashiwa | back | taken | 1.47 | £50.00 | won | +£23.03 | 9408 | bet |
 | football | 07:07 | FC Machida v Okayama | Under 2.5 Goals | back | taken | 1.83 | £50.00 | won | +£1.38 | 11681 | trade |
@@ -309,11 +309,11 @@
 | football | 07:17 | Sydney FC v Melbourne Victory | Over 2.5 Goals | lay | taken | 1.27 | £185.19 | lost | -£50.00 | 10927 | trade |
 | football | 07:17 | G-Osaka v Yokohama FM | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£0.84 | 11681 | trade |
 | cricket | 07:20 | Nepal v Uganda | Uganda | lay | taken | 4.70 | £9.82 | won | +£9.62 | 10636 | trade |
-| football | 07:30 | Persebaya Surabaya v Persib Bandung | Yes | lay | taken | 1.78 | £32.77 | lost | -£25.56 | 1800 | trade |
-| football | 07:30 | Psms Medan v Bekasi City | Any Other Home Win | back | taken | 5.20 | £10.58 | lost | -£4.97 | 2167 | trade |
+| football | 07:30 | Deltras Sidoarjo v Persipura Jayapura | 1 - 1 | back | taken | 7.80 | £8.69 | lost | -£8.69 | 2167 | trade |
 | football | 07:30 | Semen Padang v Persikad Depok | 1 - 0 | back | taken | 9.40 | £5.83 | lost | -£5.83 | 2167 | trade |
 | football | 07:30 | Persebaya Surabaya v Persib Bandung | 1 - 1 | back | taken | 7.40 | £7.95 | lost | -£7.95 | 2167 | trade |
-| football | 07:30 | Deltras Sidoarjo v Persipura Jayapura | 1 - 1 | back | taken | 7.80 | £8.69 | lost | -£8.69 | 2167 | trade |
+| football | 07:30 | Persebaya Surabaya v Persib Bandung | Yes | lay | taken | 1.78 | £32.77 | lost | -£25.56 | 1800 | trade |
+| football | 07:30 | Psms Medan v Bekasi City | Any Other Home Win | back | taken | 5.20 | £10.58 | lost | -£4.97 | 2167 | trade |
 | football | 07:30 | Semen Padang v Persikad Depok | The Draw | back | offered | 4.40 | £13.06 | lost | -£13.06 | 4445 | bet |
 | football | 07:34 | G-Osaka v Yokohama FM | Under 2.5 Goals | back | taken | 1.06 | £50.00 | won | +£2.94 | 11014 | trade |
 | football | 07:37 | Sydney FC v Melbourne Victory | Over 2.5 Goals | lay | taken | 1.61 | £81.97 | lost | -£50.00 | 10933 | trade |
@@ -321,32 +321,32 @@
 | football | 07:58 | Kashiwa v Fukuoka | Over 2.5 Goals | lay | taken | 2.06 | £3.57 | won | +£3.50 | 595 | trade |
 | football | 07:58 | Kashiwa v Fukuoka | Under 2.5 Goals | back | taken | 1.94 | £3.79 | won | +£3.49 | 847 | bet |
 | football | 08:13 | Kashiwa v Fukuoka | Over 2.5 Goals | lay | taken | 2.56 | £32.05 | won | +£31.41 | 10927 | trade |
-| football | 08:20 | Semen Padang v Persikad Depok | No | lay | taken | 2.40 | £25.35 | won | +£24.84 | 1920 | trade |
+| football | 08:20 | Semen Padang v Persikad Depok | Over 2.5 Goals | lay | taken | 1.80 | £34.16 | lost | -£4.33 | 1924 | trade |
 | football | 08:20 | Deltras Sidoarjo v Persipura Jayapura | Persipura Jayapura | lay | taken | 2.86 | £3.31 | lost | -£0.14 | 11416 | trade |
 | football | 08:20 | Semen Padang v Persikad Depok | Semen Padang | lay | taken | 1.87 | £3.00 | lost | -£0.13 | 11416 | trade |
 | football | 08:20 | Persebaya Surabaya v Persib Bandung | Persebaya Surabaya | back | taken | 3.45 | £50.00 | lost | -£30.39 | 11410 | trade |
+| football | 08:20 | Semen Padang v Persikad Depok | The Draw | back | taken | 4.00 | £9.94 | lost | -£0.90 | 11410 | trade |
 | football | 08:20 | Persebaya Surabaya v Persib Bandung | The Draw | back | taken | 2.34 | £8.49 | lost | -£8.49 | 2163 | trade |
 | football | 08:20 | Semen Padang v Persikad Depok | Semen Padang | back | taken | 2.38 | £6.40 | won | +£8.66 | 2163 | trade |
-| football | 08:20 | Semen Padang v Persikad Depok | The Draw | back | taken | 4.00 | £9.94 | lost | -£0.90 | 11410 | trade |
-| football | 08:20 | Persebaya Surabaya v Persib Bandung | Over 2.5 Goals | lay | taken | 1.99 | £50.51 | won | +£1.68 | 1924 | trade |
-| football | 08:20 | Semen Padang v Persikad Depok | Over 2.5 Goals | lay | taken | 1.80 | £34.16 | lost | -£4.33 | 1924 | trade |
-| football | 08:20 | Deltras Sidoarjo v Persipura Jayapura | Over 2.5 Goals | lay | taken | 1.73 | £4.00 | won | +£3.92 | 1924 | trade |
 | football | 08:20 | Psms Medan v Bekasi City | Yes | lay | taken | 2.30 | £27.16 | lost | -£5.55 | 1920 | trade |
+| football | 08:20 | Persebaya Surabaya v Persib Bandung | Over 2.5 Goals | lay | taken | 1.99 | £50.51 | won | +£1.68 | 1924 | trade |
+| football | 08:20 | Deltras Sidoarjo v Persipura Jayapura | Over 2.5 Goals | lay | taken | 1.73 | £4.00 | won | +£3.92 | 1924 | trade |
 | football | 08:20 | Persebaya Surabaya v Persib Bandung | No | lay | taken | 2.34 | £5.02 | won | +£4.92 | 1920 | trade |
+| football | 08:20 | Semen Padang v Persikad Depok | No | lay | taken | 2.40 | £25.35 | won | +£24.84 | 1920 | trade |
 | football | 08:20 | Psms Medan v Bekasi City | Over 2.5 Goals | lay | taken | 1.79 | £36.65 | lost | -£28.95 | 1924 | trade |
-| football | 08:28 | Semen Padang v Persikad Depok | Over 4.5 Goals | back | taken | 5.60 | £29.51 | lost | -£29.51 | 9156 | bet |
-| football | 08:28 | Psms Medan v Bekasi City | PSMS Medan | lay | taken | 1.42 | £119.05 | lost | -£50.00 | 11947 | bet |
-| football | 08:28 | Semen Padang v Persikad Depok | Semen Padang | lay | taken | 1.85 | £3.13 | lost | -£0.44 | 11454 | trade |
 | football | 08:28 | Psms Medan v Bekasi City | Over 4.5 Goals | back | taken | 5.40 | £9.59 | lost | -£9.59 | 9156 | bet |
-| football | 08:28 | Persebaya Surabaya v Persib Bandung | Over 4.5 Goals | back | taken | 7.20 | £5.57 | lost | -£5.57 | 9156 | bet |
-| football | 08:28 | Psms Medan v Bekasi City | PSMS Medan | back | taken | 1.38 | £26.13 | won | +£9.73 | 9048 | bet |
+| football | 08:28 | Semen Padang v Persikad Depok | Semen Padang | lay | taken | 1.85 | £3.13 | lost | -£0.44 | 11454 | trade |
+| football | 08:28 | Semen Padang v Persikad Depok | Over 4.5 Goals | back | taken | 5.60 | £29.51 | lost | -£29.51 | 9156 | bet |
 | football | 08:28 | Deltras Sidoarjo v Persipura Jayapura | Deltras Sidoarjo | lay | taken | 2.60 | £13.24 | won | +£12.98 | 11947 | bet |
+| football | 08:28 | Psms Medan v Bekasi City | PSMS Medan | lay | taken | 1.42 | £119.05 | lost | -£50.00 | 11947 | bet |
+| football | 08:28 | Psms Medan v Bekasi City | PSMS Medan | back | taken | 1.38 | £26.13 | won | +£9.73 | 9048 | bet |
+| football | 08:28 | Persebaya Surabaya v Persib Bandung | Over 4.5 Goals | back | taken | 7.20 | £5.57 | lost | -£5.57 | 9156 | bet |
 | football | 08:28 | Persebaya Surabaya v Persib Bandung | Persib Bandung | lay | taken | 2.34 | £37.31 | won | +£18.36 | 2428 | trade |
+| football | 08:28 | Deltras Sidoarjo v Persipura Jayapura | Persipura Jayapura | lay | taken | 2.94 | £3.53 | won | +£2.01 | 4454 | trade |
 | football | 08:28 | Semen Padang v Persikad Depok | Semen Padang | back | taken | 1.80 | £50.00 | won | +£16.82 | 2031 | trade |
 | football | 08:28 | Persebaya Surabaya v Persib Bandung | The Draw | lay | taken | 3.55 | £19.61 | level | £0.00 | 168 | trade |
 | football | 08:28 | Semen Padang v Persikad Depok | The Draw | lay | taken | 4.40 | £14.71 | won | +£12.17 | 168 | trade |
 | football | 08:28 | Deltras Sidoarjo v Persipura Jayapura | The Draw | lay | taken | 4.20 | £15.62 | lost | -£50.00 | 168 | trade |
-| football | 08:28 | Deltras Sidoarjo v Persipura Jayapura | Persipura Jayapura | lay | taken | 2.94 | £3.53 | won | +£2.01 | 4454 | trade |
 | football | 08:29 | Persebaya Surabaya v Persib Bandung | The Draw | back | offered | 3.50 | £50.00 | lost | -£50.00 | 2105 | bet |
 | football | 08:30 | Termez Surkhon v FK Kokand 1912 | No | lay | taken | 1.93 | £21.83 | lost | -£20.30 | 1800 | trade |
 | football | 08:30 | Yadanarbon v Shan United | Yes | lay | taken | 1.87 | £13.69 | won | +£13.42 | 1800 | trade |
@@ -370,12 +370,12 @@
 | football | 09:05 | Persebaya Surabaya v Persib Bandung | Under 2.5 Goals | back | taken | 1.27 | £25.91 | lost | -£9.21 | 11681 | trade |
 | football | 09:14 | CF Esperanca d'Andorra v Atletic Club Escaldes | The Draw | back | offered | 3.75 | £40.08 | lost | -£50.00 | 4445 | bet |
 | football | 09:20 | Termez Surkhon v FK Kokand 1912 | The Draw | lay | taken | 3.35 | £19.15 | won | +£18.77 | 11416 | trade |
-| football | 09:20 | Termez Surkhon v FK Kokand 1912 | Termez Surkhon | back | taken | 2.36 | £5.48 | lost | -£5.48 | 11410 | trade |
-| football | 09:20 | Austria Wien (A) v Admira Wacker | The Draw | back | taken | 4.10 | £15.44 | lost | -£0.37 | 11410 | trade |
 | football | 09:20 | Yadanarbon v Shan United | Shan United | back | taken | 1.21 | £14.39 | won | +£2.96 | 11410 | trade |
-| football | 09:20 | Yadanarbon v Shan United | No | lay | taken | 2.48 | £12.74 | lost | -£18.86 | 1920 | trade |
-| football | 09:20 | Termez Surkhon v FK Kokand 1912 | The Draw | back | taken | 2.12 | £5.58 | lost | -£5.58 | 2163 | trade |
+| football | 09:20 | Termez Surkhon v FK Kokand 1912 | Termez Surkhon | back | taken | 2.36 | £5.48 | lost | -£5.48 | 11410 | trade |
 | football | 09:20 | Termez Surkhon v FK Kokand 1912 | Yes | lay | taken | 2.14 | £43.86 | won | +£42.98 | 1920 | trade |
+| football | 09:20 | Termez Surkhon v FK Kokand 1912 | The Draw | back | taken | 2.12 | £5.58 | lost | -£5.58 | 2163 | trade |
+| football | 09:20 | Yadanarbon v Shan United | No | lay | taken | 2.48 | £12.74 | lost | -£18.86 | 1920 | trade |
+| football | 09:20 | Austria Wien (A) v Admira Wacker | The Draw | back | taken | 4.10 | £15.44 | lost | -£0.37 | 11410 | trade |
 | football | 09:26 | Semen Padang v Persikad Depok | Over 2.5 Goals | lay | taken | 2.16 | £3.18 | won | +£1.91 | 595 | trade |
 | football | 09:26 | Semen Padang v Persikad Depok | Under 2.5 Goals | back | taken | 1.86 | £3.70 | lost | -£3.70 | 847 | bet |
 | football | 09:28 | Austria Wien (A) v Admira Wacker | The Draw | lay | taken | 4.20 | £15.62 | lost | -£50.00 | 168 | trade |
@@ -399,39 +399,38 @@
 | football | 09:41 | Persebaya Surabaya v Persib Bandung | Over 2.5 Goals | lay | taken | 1.40 | £125.00 | lost | -£50.00 | 10927 | trade |
 | football | 09:41 | Psms Medan v Bekasi City | Over 2.5 Goals | lay | taken | 1.36 | £138.89 | lost | -£50.00 | 10927 | trade |
 | football | 09:41 | Semen Padang v Persikad Depok | Over 2.5 Goals | lay | taken | 2.50 | £5.69 | won | +£1.22 | 10927 | trade |
-| football | 09:45 | Arda v Dunav Ruse | 1 - 0 | back | taken | 6.40 | £33.57 | lost | -£22.21 | 2167 | trade |
 | football | 09:45 | Arda v Dunav Ruse | No | lay | taken | 1.84 | £59.52 | lost | -£8.50 | 1800 | trade |
+| football | 09:45 | Arda v Dunav Ruse | 1 - 0 | back | taken | 6.40 | £33.57 | lost | -£22.21 | 2167 | trade |
 | football | 09:45 | Batman Petrolspor v Keciorengucu | Keciorengucu | back | offered | 3.95 | £2.00 | lost | -£2.00 | 4445 | bet |
-| football | 09:50 | ACS Fotbal Club Bacau v Chindia Targoviste | The Draw | lay | taken | 3.75 | £5.90 | won | +£3.19 | 11416 | trade |
-| football | 09:50 | ACS Fotbal Club Bacau v Chindia Targoviste | No | lay | taken | 2.30 | £18.85 | lost | -£24.51 | 1920 | trade |
-| football | 09:50 | Gzira United FC v Birkirkara | Yes | lay | taken | 2.08 | £10.66 | won | +£3.86 | 1920 | trade |
-| football | 09:50 | ACS Fotbal Club Bacau v Chindia Targoviste | Over 2.5 Goals | lay | taken | 1.95 | £4.00 | won | +£3.92 | 1924 | trade |
-| football | 09:50 | Gzira United FC v Birkirkara | Over 2.5 Goals | lay | taken | 2.00 | £6.00 | won | +£5.88 | 1924 | trade |
-| football | 09:50 | CF Esperanca d'Andorra v Atletic Club Escaldes | Over 2.5 Goals | lay | taken | 1.82 | £60.98 | won | +£59.76 | 1924 | trade |
-| football | 09:50 | ACS Fotbal Club Bacau v Chindia Targoviste | The Draw | back | taken | 2.36 | £13.83 | won | +£18.43 | 2163 | trade |
-| football | 09:50 | Gzira United FC v Birkirkara | Birkirkara | back | taken | 2.16 | £7.88 | lost | -£7.88 | 2163 | trade |
 | football | 09:50 | CF Esperanca d'Andorra v Atletic Club Escaldes | The Draw | lay | taken | 3.80 | £3.31 | won | +£3.24 | 11416 | trade |
+| football | 09:50 | ACS Fotbal Club Bacau v Chindia Targoviste | The Draw | lay | taken | 3.75 | £5.90 | won | +£3.19 | 11416 | trade |
+| football | 09:50 | ACS Fotbal Club Bacau v Chindia Targoviste | The Draw | back | taken | 2.36 | £13.83 | won | +£18.43 | 2163 | trade |
+| football | 09:50 | CF Esperanca d'Andorra v Atletic Club Escaldes | Over 2.5 Goals | lay | taken | 1.82 | £60.98 | won | +£59.76 | 1924 | trade |
+| football | 09:50 | Gzira United FC v Birkirkara | Birkirkara | back | taken | 2.16 | £7.88 | lost | -£7.88 | 2163 | trade |
+| football | 09:50 | ACS Fotbal Club Bacau v Chindia Targoviste | Over 2.5 Goals | lay | taken | 1.95 | £4.00 | won | +£3.92 | 1924 | trade |
+| football | 09:50 | Gzira United FC v Birkirkara | Yes | lay | taken | 2.08 | £10.66 | won | +£3.86 | 1920 | trade |
+| football | 09:50 | ACS Fotbal Club Bacau v Chindia Targoviste | No | lay | taken | 2.30 | £18.85 | lost | -£24.51 | 1920 | trade |
+| football | 09:50 | Gzira United FC v Birkirkara | Over 2.5 Goals | lay | taken | 2.00 | £6.00 | won | +£5.88 | 1924 | trade |
 | football | 09:51 | Austria Wien (A) v Admira Wacker | Admira Wacker | back | taken | 2.02 | £50.00 | lost | -£50.00 | 670 | bet |
-| football | 09:58 | ACS Fotbal Club Bacau v Chindia Targoviste | Over 2.5 Goals | back | taken | 7.80 | £3.50 | lost | -£3.50 | 2633 | trade |
-| football | 09:58 | Gzira United FC v Birkirkara | Over 2.5 Goals | back | taken | 7.80 | £4.18 | lost | -£4.18 | 2633 | trade |
+| football | 09:58 | CF Esperanca d'Andorra v Atletic Club Escaldes | CF Esperanca d'Andorra | lay | taken | 2.46 | £34.25 | lost | -£45.00 | 2428 | trade |
 | football | 09:58 | CF Esperanca d'Andorra v Atletic Club Escaldes | Over 4.5 Goals | back | taken | 4.90 | £2.81 | lost | -£2.81 | 9156 | bet |
 | football | 09:58 | Gzira United FC v Birkirkara | Over 4.5 Goals | back | taken | 6.80 | £31.66 | lost | -£31.66 | 9156 | bet |
-| football | 09:58 | CF Esperanca d'Andorra v Atletic Club Escaldes | CF Esperanca d'Andorra | lay | taken | 2.46 | £34.25 | lost | -£45.00 | 2428 | trade |
 | football | 09:58 | ACS Fotbal Club Bacau v Chindia Targoviste | ACS Fotbal Club Bacau | lay | taken | 3.30 | £9.51 | won | +£1.23 | 4454 | trade |
+| football | 09:58 | Gzira United FC v Birkirkara | Over 2.5 Goals | back | taken | 7.80 | £4.18 | lost | -£4.18 | 2633 | trade |
+| football | 09:58 | ACS Fotbal Club Bacau v Chindia Targoviste | Over 2.5 Goals | back | taken | 7.80 | £3.50 | lost | -£3.50 | 2633 | trade |
 | football | 09:58 | ACS Fotbal Club Bacau v Chindia Targoviste | Chindia Targoviste | lay | taken | 2.44 | £12.40 | lost | -£17.86 | 2428 | trade |
-| football | 09:58 | Gzira United FC v Birkirkara | The Draw | lay | taken | 4.80 | £13.16 | lost | -£50.00 | 168 | trade |
+| football | 09:58 | Gzira United FC v Birkirkara | Birkirkara | lay | taken | 1.60 | £83.33 | won | +£81.67 | 11947 | bet |
 | football | 09:58 | ACS Fotbal Club Bacau v Chindia Targoviste | The Draw | back | taken | 2.36 | £7.00 | won | +£9.33 | 1842 | trade |
 | football | 09:58 | Gzira United FC v Birkirkara | Over 0.5 Goals | lay | taken | 1.42 | £11.97 | won | +£11.73 | 204 | trade |
 | football | 09:58 | ACS Fotbal Club Bacau v Chindia Targoviste | Over 0.5 Goals | lay | taken | 1.41 | £19.23 | won | +£18.85 | 204 | trade |
 | football | 09:58 | CF Esperanca d'Andorra v Atletic Club Escaldes | Over 0.5 Goals | lay | taken | 1.37 | £2.00 | lost | -£0.74 | 204 | trade |
 | football | 09:58 | CF Esperanca d'Andorra v Atletic Club Escaldes | The Draw | lay | taken | 3.80 | £17.86 | won | +£14.37 | 168 | trade |
+| football | 09:58 | Gzira United FC v Birkirkara | The Draw | lay | taken | 4.80 | £13.16 | lost | -£50.00 | 168 | trade |
 | football | 09:58 | ACS Fotbal Club Bacau v Chindia Targoviste | The Draw | lay | taken | 3.70 | £6.37 | won | +£4.03 | 168 | trade |
 | football | 09:58 | Gzira United FC v Birkirkara | Birkirkara | back | taken | 2.16 | £7.88 | lost | -£7.88 | 1842 | trade |
-| football | 09:58 | Gzira United FC v Birkirkara | Birkirkara | lay | taken | 1.60 | £83.33 | won | +£81.67 | 11947 | bet |
 | football | 09:58 | Kayserispor v Bodrum Belediyesi Bodrumspor | The Draw | back | offered | 4.90 | £11.68 | lost | -£11.68 | 4445 | bet |
 | football | 09:58 | Gzira United FC v Birkirkara | The Draw | back | offered | 4.50 | £39.35 | won | +£134.98 | 2105 | bet |
 | cricket | 09:59 | Western Province W v Titans W | Titans W | lay | taken | 4.90 | £2.75 | won | +£2.69 | 10636 | trade |
-| football | 10:00 | Chiangrai Utd v Ayutthaya United | 1 - 0 | back | taken | 9.20 | £10.11 | lost | -£10.11 | 2167 | trade |
 | football | 10:00 | KF Arsimi 1973 v FK Struga Trim-Lum | 1 - 1 | back | taken | 8.00 | £3.60 | lost | -£3.60 | 2167 | trade |
 | football | 10:00 | 3K Football Club v Mathare United FC | 0 - 0 | back | taken | 6.20 | £6.62 | won | +£33.74 | 2167 | trade |
 | football | 10:00 | Song Lam Nghe An v Thanh Hoa | 1 - 0 | back | taken | 6.80 | £19.45 | lost | -£19.45 | 2167 | trade |
@@ -439,11 +438,12 @@
 | football | 10:00 | Real Madrid Castilla v Real Jaen | 1 - 0 | back | taken | 9.00 | £34.76 | lost | -£34.76 | 2167 | trade |
 | football | 10:00 | UD Ourense v CD Coria | 1 - 1 | back | taken | 7.20 | £12.36 | won | +£75.10 | 2167 | trade |
 | football | 10:00 | Arenas Club de Getxo v Lugo | 1 - 1 | back | taken | 7.60 | £50.00 | won | +£323.40 | 2167 | trade |
-| football | 10:00 | Polonia Warszawa v Podbeskidzie B-B | 1 - 0 | back | taken | 9.40 | £16.90 | lost | -£16.90 | 2167 | trade |
-| football | 10:00 | Portimonense v Felgueiras | 1 - 0 | back | taken | 7.60 | £5.15 | lost | -£5.15 | 2167 | trade |
+| football | 10:00 | Chiangrai Utd v Ayutthaya United | 1 - 0 | back | taken | 9.20 | £10.11 | lost | -£10.11 | 2167 | trade |
 | football | 10:00 | Dynamo Kiev v Fc Kharkiv | 1 - 1 | back | taken | 7.60 | £11.00 | lost | -£11.00 | 2167 | trade |
-| football | 10:00 | 3K Football Club v Mathare United FC | No | lay | taken | 1.76 | £16.55 | lost | -£12.58 | 1800 | trade |
+| football | 10:00 | Polonia Warszawa v Podbeskidzie B-B | 1 - 0 | back | taken | 9.40 | £16.90 | lost | -£16.90 | 2167 | trade |
 | football | 10:00 | Song Lam Nghe An v Thanh Hoa | No | lay | taken | 1.99 | £49.81 | lost | -£49.31 | 1800 | trade |
+| football | 10:00 | Chiangrai Utd v Ayutthaya United | Yes | lay | taken | 1.84 | £59.52 | lost | -£50.00 | 1800 | trade |
+| football | 10:00 | 3K Football Club v Mathare United FC | No | lay | taken | 1.76 | £16.55 | lost | -£12.58 | 1800 | trade |
 | football | 10:00 | Ninh Binh v Cong An Ha Noi | Yes | lay | taken | 1.73 | £32.00 | won | +£31.36 | 1800 | trade |
 | football | 10:00 | Real Madrid Castilla v Real Jaen | Yes | lay | taken | 1.90 | £11.80 | won | +£11.56 | 1800 | trade |
 | football | 10:00 | Dynamo Kiev v Fc Kharkiv | Yes | lay | taken | 1.82 | £60.98 | won | +£59.76 | 1800 | trade |
@@ -451,7 +451,7 @@
 | football | 10:00 | KF Arsimi 1973 v FK Struga Trim-Lum | Yes | lay | taken | 1.97 | £4.23 | lost | -£4.10 | 1800 | trade |
 | football | 10:00 | Arenas Club de Getxo v Lugo | Yes | lay | taken | 1.79 | £63.29 | lost | -£50.00 | 1800 | trade |
 | football | 10:00 | Polonia Warszawa v Podbeskidzie B-B | Yes | lay | taken | 1.82 | £12.14 | lost | -£9.95 | 1800 | trade |
-| football | 10:00 | Chiangrai Utd v Ayutthaya United | Yes | lay | taken | 1.84 | £59.52 | lost | -£50.00 | 1800 | trade |
+| football | 10:00 | Portimonense v Felgueiras | 1 - 0 | back | taken | 7.60 | £5.15 | lost | -£5.15 | 2167 | trade |
 | football | 10:00 | Shamakhi FK v Kapaz Ganja | The Draw | back | offered | 3.45 | £50.00 | lost | -£50.00 | 4445 | bet |
 | football | 10:01 | Persebaya Surabaya v Persib Bandung | Over 2.5 Goals | lay | taken | 2.10 | £36.78 | lost | -£40.46 | 10933 | trade |
 | football | 10:01 | Persebaya Surabaya v Persib Bandung | Under 2.5 Goals | back | taken | 1.90 | £50.00 | lost | -£50.00 | 11014 | trade |
@@ -470,8 +470,8 @@
 | football | 10:20 | Shamakhi FK v Kapaz Ganja | Shamakhi FK | back | taken | 2.30 | £9.00 | won | +£11.47 | 11410 | trade |
 | football | 10:20 | Batman Petrolspor v Keciorengucu | Keciorengucu | back | taken | 3.80 | £3.59 | lost | -£3.59 | 11410 | trade |
 | football | 10:20 | Erzurum BB v Kocaelispor | Kocaelispor | back | taken | 2.88 | £4.83 | lost | -£0.07 | 11410 | trade |
-| football | 10:20 | Kayserispor v Bodrum Belediyesi Bodrumspor | Kayserispor | back | taken | 2.02 | £28.99 | won | +£28.98 | 2163 | trade |
 | football | 10:20 | Shamakhi FK v Kapaz Ganja | The Draw | back | taken | 2.28 | £20.00 | lost | -£20.00 | 2163 | trade |
+| football | 10:20 | Kayserispor v Bodrum Belediyesi Bodrumspor | Kayserispor | back | taken | 2.02 | £28.99 | won | +£28.98 | 2163 | trade |
 | football | 10:20 | Shamakhi FK v Kapaz Ganja | Under 2.5 Goals | lay | taken | 1.92 | £38.47 | won | +£37.70 | 1924 | trade |
 | football | 10:20 | Erzurum BB v Kocaelispor | Under 2.5 Goals | lay | taken | 1.68 | £73.53 | won | +£23.06 | 1924 | trade |
 | football | 10:20 | Erzurum BB v Kocaelispor | Yes | lay | taken | 2.08 | £13.68 | lost | -£14.77 | 1920 | trade |
@@ -483,26 +483,26 @@
 | football | 10:24 | UD Ourense v CD Coria | The Draw | back | offered | 3.50 | £1.45 | won | +£3.54 | 4445 | bet |
 | football | 10:25 | Radomiak Radom v Rakow Czestochowa | The Draw | back | offered | 4.20 | £2.24 | lost | -£2.24 | 4445 | bet |
 | football | 10:25 | KF Arsimi 1973 v FK Struga Trim-Lum | KF Arsimi 1973 | back | offered | 4.60 | £17.39 | lost | -£17.39 | 4445 | bet |
-| football | 10:28 | Erzurum BB v Kocaelispor | Kocaelispor | lay | taken | 2.94 | £8.76 | won | +£0.82 | 4454 | trade |
-| football | 10:28 | Kayserispor v Bodrum Belediyesi Bodrumspor | Kayserispor | lay | taken | 1.52 | £96.15 | won | +£94.23 | 11947 | bet |
-| football | 10:28 | Batman Petrolspor v Keciorengucu | Over 4.5 Goals | back | taken | 4.70 | £3.36 | lost | -£3.36 | 9156 | bet |
-| football | 10:28 | Kayserispor v Bodrum Belediyesi Bodrumspor | Over 4.5 Goals | back | taken | 5.10 | £48.34 | won | +£194.23 | 9156 | bet |
 | football | 10:28 | Shamakhi FK v Kapaz Ganja | Shamakhi FK | lay | taken | 2.34 | £37.31 | lost | -£32.50 | 2428 | trade |
+| football | 10:28 | Kayserispor v Bodrum Belediyesi Bodrumspor | Kayserispor | lay | taken | 1.52 | £96.15 | won | +£94.23 | 11947 | bet |
+| football | 10:28 | Kayserispor v Bodrum Belediyesi Bodrumspor | Over 4.5 Goals | back | taken | 5.10 | £48.34 | won | +£194.23 | 9156 | bet |
+| football | 10:28 | Erzurum BB v Kocaelispor | Kocaelispor | lay | taken | 2.94 | £8.76 | won | +£0.82 | 4454 | trade |
 | football | 10:28 | Batman Petrolspor v Keciorengucu | Batman Petrolspor | lay | taken | 2.10 | £45.45 | lost | -£48.00 | 2428 | trade |
-| football | 10:28 | Shamakhi FK v Kapaz Ganja | The Draw | back | taken | 2.28 | £20.00 | lost | -£20.00 | 1842 | trade |
+| football | 10:28 | Batman Petrolspor v Keciorengucu | Over 4.5 Goals | back | taken | 4.70 | £3.36 | lost | -£3.36 | 9156 | bet |
 | football | 10:28 | Erzurum BB v Kocaelispor | The Draw | back | taken | 2.10 | £50.00 | won | +£53.90 | 1842 | trade |
 | football | 10:28 | Shamakhi FK v Kapaz Ganja | The Draw | lay | taken | 3.55 | £19.61 | won | +£3.35 | 168 | trade |
 | football | 10:28 | Batman Petrolspor v Keciorengucu | The Draw | lay | taken | 4.10 | £16.13 | lost | -£1.05 | 168 | trade |
 | football | 10:28 | Erzurum BB v Kocaelispor | The Draw | lay | taken | 3.25 | £22.22 | lost | -£27.25 | 168 | trade |
+| football | 10:28 | Shamakhi FK v Kapaz Ganja | The Draw | back | taken | 2.28 | £20.00 | lost | -£20.00 | 1842 | trade |
 | football | 10:28 | Kayserispor v Bodrum Belediyesi Bodrumspor | The Draw | back | offered | 5.00 | £2.00 | lost | -£2.00 | 2105 | bet |
 | football | 10:28 | Batman Petrolspor v Keciorengucu | The Draw | back | offered | 3.95 | £50.00 | lost | -£50.00 | 2105 | bet |
 | football | 10:28 | Shamakhi FK v Kapaz Ganja | Kapaz Ganja | back | offered | 3.60 | £25.96 | lost | -£25.96 | 2105 | bet |
 | football | 10:30 | Ratchaburi v Uthai Thani | 2 - 1 | back | taken | 9.20 | £27.92 | lost | -£27.92 | 2167 | trade |
-| football | 10:30 | Catania v Cavese 1919 | 1 - 0 | back | taken | 6.80 | £8.52 | lost | -£8.52 | 2167 | trade |
 | football | 10:30 | Treviso v Arzignanochiampo | 1 - 1 | back | taken | 7.00 | £25.69 | lost | -£25.69 | 2167 | trade |
 | football | 10:30 | Kerala Blasters FC v Churchill Brothers | 1 - 1 | back | taken | 9.00 | £47.28 | lost | -£47.28 | 2167 | trade |
 | football | 10:30 | Genoa v Torino | 0 - 0 | back | taken | 9.00 | £50.00 | lost | -£50.00 | 2167 | trade |
 | football | 10:30 | US Pianese v Reggiana | 1 - 1 | back | taken | 7.40 | £5.60 | lost | -£1.19 | 2167 | trade |
+| football | 10:30 | Catania v Cavese 1919 | 1 - 0 | back | taken | 6.80 | £8.52 | lost | -£8.52 | 2167 | trade |
 | football | 10:30 | Kerala Blasters FC v Churchill Brothers | Yes | lay | taken | 1.78 | £64.10 | lost | -£50.00 | 1800 | trade |
 | football | 10:30 | Ratchaburi v Uthai Thani | Yes | lay | taken | 1.82 | £33.58 | lost | -£27.54 | 1800 | trade |
 | football | 10:30 | US Pianese v Reggiana | Yes | lay | taken | 1.93 | £53.76 | lost | -£50.00 | 1800 | trade |
@@ -513,9 +513,9 @@
 | football | 10:31 | Batman Petrolspor v Keciorengucu | Batman Petrolspor | back | taken | 1.99 | £29.56 | won | +£28.68 | 9412 | bet |
 | football | 10:31 | Shamakhi FK v Kapaz Ganja | Shamakhi FK | back | taken | 2.20 | £50.00 | won | +£58.80 | 9412 | bet |
 | football | 10:33 | Kayserispor v Bodrum Belediyesi Bodrumspor | Kayserispor | back | taken | 1.52 | £3.26 | lost | -£3.26 | 9412 | bet |
-| football | 10:35 | Arda v Dunav Ruse | Yes | lay | taken | 2.28 | £39.06 | won | +£38.28 | 1920 | trade |
-| football | 10:35 | Arda v Dunav Ruse | Under 2.5 Goals | lay | taken | 1.91 | £11.57 | lost | -£6.85 | 1924 | trade |
 | football | 10:35 | Arda v Dunav Ruse | Arda | back | taken | 2.10 | £45.67 | lost | -£45.67 | 2163 | trade |
+| football | 10:35 | Arda v Dunav Ruse | Under 2.5 Goals | lay | taken | 1.91 | £11.57 | lost | -£6.85 | 1924 | trade |
+| football | 10:35 | Arda v Dunav Ruse | Yes | lay | taken | 2.28 | £39.06 | won | +£38.28 | 1920 | trade |
 | football | 10:40 | Yadanarbon v Shan United | Over 2.5 Goals | lay | taken | 1.65 | £19.24 | won | +£18.86 | 10927 | trade |
 | football | 10:42 | Termez Surkhon v FK Kokand 1912 | Over 2.5 Goals | lay | taken | 3.30 | £21.74 | won | +£21.30 | 10927 | trade |
 | football | 10:42 | Austria Wien (A) v Admira Wacker | Over 2.5 Goals | lay | taken | 4.60 | £13.89 | won | +£13.61 | 10927 | trade |
@@ -529,47 +529,47 @@
 | football | 10:45 | BSK Bijelo Brdo v Segesta | 1 - 0 | back | taken | 8.60 | £7.59 | lost | -£7.59 | 2167 | trade |
 | football | 10:45 | Heerenveen v Cambuur Leeuwarden | The Draw | back | offered | 4.70 | £50.00 | lost | -£50.00 | 4445 | bet |
 | football | 10:47 | Arda v Dunav Ruse | Arda | back | taken | 1.51 | £50.00 | lost | -£50.00 | 9412 | bet |
+| football | 10:50 | UD Ourense v CD Coria | The Draw | back | taken | 2.30 | £14.00 | lost | -£14.00 | 2163 | trade |
 | football | 10:50 | Real Madrid Castilla v Real Jaen | Real Madrid Castilla | back | taken | 2.02 | £50.00 | lost | -£50.00 | 2163 | trade |
 | football | 10:50 | Ninh Binh v Cong An Ha Noi | The Draw | back | taken | 2.28 | £50.00 | won | +£62.72 | 2163 | trade |
 | football | 10:50 | Song Lam Nghe An v Thanh Hoa | The Draw | back | taken | 2.06 | £16.95 | won | +£17.61 | 2163 | trade |
 | football | 10:50 | KF Arsimi 1973 v FK Struga Trim-Lum | FK Struga Trim-Lum | back | taken | 2.34 | £2.09 | won | +£2.74 | 2163 | trade |
 | football | 10:50 | Chiangrai Utd v Ayutthaya United | Chiangrai Utd | back | taken | 2.36 | £41.94 | won | +£55.90 | 2163 | trade |
-| football | 10:50 | GP TS Avia Swidnik v Gornik Leczna | Gornik Leczna | back | taken | 2.02 | £2.00 | closed at 2.40, waiting for the result | - | 11410 | trade |
 | football | 10:50 | Dynamo Kiev v Fc Kharkiv | Dynamo Kiev | back | taken | 2.36 | £12.00 | lost | -£0.30 | 11410 | trade |
 | football | 10:50 | Shanghai Port FC v Yunnan Yukun | Yunnan Yukun | back | taken | 5.80 | £10.96 | lost | -£0.96 | 11410 | trade |
+| football | 10:50 | Arenas Club de Getxo v Lugo | The Draw | back | taken | 2.44 | £13.00 | lost | -£13.00 | 2163 | trade |
 | football | 10:50 | UD Ourense v CD Coria | The Draw | back | taken | 3.45 | £11.00 | lost | -£0.46 | 11410 | trade |
-| football | 10:50 | Portimonense v Felgueiras | Portimonense | lay | taken | 2.14 | £29.93 | lost | -£0.57 | 11416 | trade |
 | football | 10:50 | Polonia Warszawa v Podbeskidzie B-B | Polonia Warszawa | back | taken | 1.62 | £2.28 | lost | -£2.28 | 11410 | trade |
-| football | 10:50 | Song Lam Nghe An v Thanh Hoa | The Draw | back | taken | 3.25 | £2.00 | won | +£4.41 | 11410 | trade |
 | football | 10:50 | KF Arsimi 1973 v FK Struga Trim-Lum | The Draw | back | taken | 3.80 | £3.00 | lost | -£3.00 | 11410 | trade |
-| football | 10:50 | UD Ourense v CD Coria | The Draw | back | taken | 2.30 | £14.00 | lost | -£14.00 | 2163 | trade |
+| football | 10:50 | GP TS Avia Swidnik v Gornik Leczna | Gornik Leczna | back | taken | 2.02 | £2.00 | void (non-runner) | £0.00 | 11410 | trade |
+| football | 10:50 | Portimonense v Felgueiras | Portimonense | lay | taken | 2.14 | £29.93 | lost | -£0.57 | 11416 | trade |
 | football | 10:50 | Shanghai Port FC v Yunnan Yukun | Shanghai Port FC | lay | taken | 1.56 | £89.29 | lost | -£22.50 | 11416 | trade |
 | football | 10:50 | Song Lam Nghe An v Thanh Hoa | Song Lam Nghe An | lay | taken | 2.22 | £4.50 | won | +£4.41 | 11416 | trade |
 | football | 10:50 | 3K Football Club v Mathare United FC | The Draw | lay | taken | 2.98 | £3.00 | lost | -£5.94 | 11416 | trade |
 | football | 10:50 | KF Arsimi 1973 v FK Struga Trim-Lum | FK Struga Trim-Lum | lay | taken | 1.88 | £2.00 | lost | -£1.76 | 11416 | trade |
 | football | 10:50 | Ninh Binh v Cong An Ha Noi | The Draw | back | taken | 3.60 | £2.00 | lost | -£0.05 | 11410 | trade |
-| football | 10:50 | Arenas Club de Getxo v Lugo | The Draw | back | taken | 2.44 | £13.00 | lost | -£13.00 | 2163 | trade |
-| football | 10:50 | Chiangrai Utd v Ayutthaya United | No | lay | taken | 2.28 | £39.06 | lost | -£7.81 | 1920 | trade |
+| football | 10:50 | Shanghai Port FC v Yunnan Yukun | Shanghai Port FC | back | taken | 2.00 | £50.00 | won | +£49.00 | 2163 | trade |
+| football | 10:50 | Song Lam Nghe An v Thanh Hoa | The Draw | back | taken | 3.25 | £2.00 | won | +£4.41 | 11410 | trade |
+| football | 10:50 | Polonia Warszawa v Podbeskidzie B-B | Polonia Warszawa | back | taken | 2.16 | £50.00 | lost | -£50.00 | 2163 | trade |
 | football | 10:50 | Dynamo Kiev v Fc Kharkiv | The Draw | back | taken | 2.30 | £23.24 | lost | -£23.24 | 2163 | trade |
 | football | 10:50 | UD Ourense v CD Coria | No | lay | taken | 2.26 | £9.92 | won | +£9.72 | 1920 | trade |
 | football | 10:50 | KF Arsimi 1973 v FK Struga Trim-Lum | No | lay | taken | 2.20 | £18.30 | lost | -£1.02 | 1920 | trade |
 | football | 10:50 | Polonia Warszawa v Podbeskidzie B-B | No | lay | taken | 2.26 | £39.68 | won | +£38.89 | 1920 | trade |
 | football | 10:50 | Portimonense v Felgueiras | Yes | lay | taken | 2.04 | £9.25 | won | +£4.86 | 1920 | trade |
-| football | 10:50 | Shanghai Port FC v Yunnan Yukun | Shanghai Port FC | back | taken | 2.00 | £50.00 | won | +£49.00 | 2163 | trade |
+| football | 10:50 | Chiangrai Utd v Ayutthaya United | No | lay | taken | 2.28 | £39.06 | lost | -£7.81 | 1920 | trade |
 | football | 10:50 | Dynamo Kiev v Fc Kharkiv | No | lay | taken | 2.22 | £40.98 | lost | -£50.00 | 1920 | trade |
 | football | 10:50 | Real Madrid Castilla v Real Jaen | No | lay | taken | 2.34 | £37.31 | lost | -£50.00 | 1920 | trade |
 | football | 10:50 | Ninh Binh v Cong An Ha Noi | No | lay | taken | 2.50 | £33.33 | lost | -£50.00 | 1920 | trade |
-| football | 10:50 | Song Lam Nghe An v Thanh Hoa | Yes | lay | taken | 2.14 | £43.86 | won | +£42.98 | 1920 | trade |
 | football | 10:50 | Arenas Club de Getxo v Lugo | No | lay | taken | 2.44 | £2.10 | won | +£2.06 | 1920 | trade |
+| football | 10:50 | Portimonense v Felgueiras | Under 2.5 Goals | lay | taken | 1.77 | £13.00 | lost | -£9.96 | 1924 | trade |
+| football | 10:50 | Portimonense v Felgueiras | The Draw | back | taken | 2.20 | £23.34 | won | +£27.45 | 2163 | trade |
 | football | 10:50 | Polonia Warszawa v Podbeskidzie B-B | Over 2.5 Goals | lay | taken | 1.77 | £29.63 | won | +£18.55 | 1924 | trade |
 | football | 10:50 | Ninh Binh v Cong An Ha Noi | Over 2.5 Goals | lay | taken | 1.86 | £33.29 | won | +£27.89 | 1924 | trade |
 | football | 10:50 | Song Lam Nghe An v Thanh Hoa | Under 2.5 Goals | lay | taken | 1.76 | £2.33 | lost | -£1.73 | 1924 | trade |
+| football | 10:50 | Song Lam Nghe An v Thanh Hoa | Yes | lay | taken | 2.14 | £43.86 | won | +£42.98 | 1920 | trade |
 | football | 10:50 | Dynamo Kiev v Fc Kharkiv | Under 2.5 Goals | lay | taken | 1.96 | £17.00 | lost | -£16.32 | 1924 | trade |
 | football | 10:50 | UD Ourense v CD Coria | Under 2.5 Goals | lay | taken | 1.98 | £8.00 | lost | -£7.84 | 1924 | trade |
-| football | 10:50 | Portimonense v Felgueiras | Under 2.5 Goals | lay | taken | 1.77 | £13.00 | lost | -£9.96 | 1924 | trade |
 | football | 10:50 | Real Madrid Castilla v Real Jaen | Over 2.5 Goals | lay | taken | 2.26 | £2.98 | won | +£2.92 | 1924 | trade |
-| football | 10:50 | Portimonense v Felgueiras | The Draw | back | taken | 2.20 | £23.34 | won | +£27.45 | 2163 | trade |
-| football | 10:50 | Polonia Warszawa v Podbeskidzie B-B | Polonia Warszawa | back | taken | 2.16 | £50.00 | lost | -£50.00 | 2163 | trade |
 | football | 10:50 | Batman Petrolspor v Keciorengucu | Batman Petrolspor | back | taken | 2.20 | £2.59 | won | +£3.05 | 670 | bet |
 | football | 10:50 | Erzurum BB v Kocaelispor | Kocaelispor | back | taken | 3.15 | £50.00 | lost | -£50.00 | 1228 | bet |
 | football | 10:51 | Erzurum BB v Kocaelispor | Over 2.5 Goals | lay | taken | 3.45 | £20.41 | lost | -£50.00 | 1026 | bet |
@@ -582,9 +582,9 @@
 | football | 10:58 | UD Ourense v CD Coria | CD Coria | lay | taken | 3.10 | £23.81 | won | +£16.44 | 4454 | trade |
 | football | 10:58 | Ninh Binh v Cong An Ha Noi | Cong An Ha Noi | lay | taken | 2.58 | £4.49 | won | +£0.59 | 4454 | trade |
 | football | 10:58 | Portimonense v Felgueiras | Felgueiras | lay | taken | 4.20 | £15.62 | won | +£15.31 | 9062 | bet |
-| football | 10:58 | GP TS Avia Swidnik v Gornik Leczna | Over 4.5 Goals | back | taken | 5.30 | £6.28 | open | - | 9156 | bet |
+| football | 10:58 | GP TS Avia Swidnik v Gornik Leczna | Over 4.5 Goals | back | taken | 5.30 | £6.28 | void (non-runner) | £0.00 | 9156 | bet |
 | football | 10:58 | Polonia Warszawa v Podbeskidzie B-B | Over 4.5 Goals | back | taken | 5.50 | £2.98 | lost | -£2.98 | 9156 | bet |
-| football | 10:58 | KF Arsimi 1973 v FK Struga Trim-Lum | FK Struga Trim-Lum | lay | taken | 1.88 | £2.00 | lost | -£1.76 | 11947 | bet |
+| football | 10:58 | Chiangrai Utd v Ayutthaya United | Chiangrai Utd | lay | taken | 1.80 | £11.00 | won | +£10.78 | 11947 | bet |
 | football | 10:58 | Real Madrid Castilla v Real Jaen | Over 4.5 Goals | back | taken | 5.10 | £2.52 | lost | -£2.52 | 9156 | bet |
 | football | 10:58 | Ninh Binh v Cong An Ha Noi | Over 4.5 Goals | back | taken | 6.00 | £50.00 | lost | -£50.00 | 9156 | bet |
 | football | 10:58 | KF Arsimi 1973 v FK Struga Trim-Lum | Over 4.5 Goals | back | taken | 6.60 | £2.00 | lost | -£2.00 | 9156 | bet |
@@ -594,25 +594,24 @@
 | football | 10:58 | Shanghai Port FC v Yunnan Yukun | Shanghai Port FC | lay | taken | 1.58 | £86.21 | lost | -£50.00 | 11947 | bet |
 | football | 10:58 | UD Ourense v CD Coria | UD Ourense | lay | taken | 2.64 | £6.94 | won | +£6.80 | 11947 | bet |
 | football | 10:58 | 3K Football Club v Mathare United FC | 3K Football Club | lay | taken | 2.66 | £25.52 | won | +£25.01 | 11947 | bet |
-| football | 10:58 | GP TS Avia Swidnik v Gornik Leczna | Gornik Leczna | lay | taken | 2.40 | £9.09 | open | - | 2428 | trade |
-| football | 10:58 | Chiangrai Utd v Ayutthaya United | Chiangrai Utd | lay | taken | 1.80 | £11.00 | won | +£10.78 | 11947 | bet |
+| football | 10:58 | KF Arsimi 1973 v FK Struga Trim-Lum | FK Struga Trim-Lum | lay | taken | 1.88 | £2.00 | lost | -£1.76 | 11947 | bet |
+| football | 10:58 | GP TS Avia Swidnik v Gornik Leczna | Gornik Leczna | lay | taken | 2.40 | £9.09 | void (non-runner) | £0.00 | 2428 | trade |
 | football | 10:58 | Arenas Club de Getxo v Lugo | Over 4.5 Goals | back | taken | 5.90 | £17.31 | lost | -£17.31 | 9156 | bet |
 | football | 10:58 | Chiangrai Utd v Ayutthaya United | Chiangrai Utd | back | taken | 1.79 | £31.00 | won | +£9.90 | 2031 | trade |
-| football | 10:58 | Song Lam Nghe An v Thanh Hoa | The Draw | back | taken | 2.06 | £16.18 | won | +£16.81 | 1842 | trade |
+| football | 10:58 | Arenas Club de Getxo v Lugo | The Draw | lay | taken | 3.80 | £10.81 | won | +£1.44 | 168 | trade |
 | football | 10:58 | Chiangrai Utd v Ayutthaya United | Chiangrai Utd | back | taken | 2.38 | £23.91 | won | +£32.34 | 1842 | trade |
+| football | 10:58 | KF Arsimi 1973 v FK Struga Trim-Lum | FK Struga Trim-Lum | back | taken | 1.80 | £3.78 | won | +£1.20 | 2031 | trade |
 | football | 10:58 | Dynamo Kiev v Fc Kharkiv | The Draw | lay | taken | 3.55 | £19.61 | won | +£2.58 | 168 | trade |
 | football | 10:58 | Portimonense v Felgueiras | The Draw | lay | taken | 3.50 | £20.00 | lost | -£42.15 | 168 | trade |
-| football | 10:58 | Arenas Club de Getxo v Lugo | The Draw | lay | taken | 3.80 | £10.81 | won | +£1.44 | 168 | trade |
-| football | 10:58 | KF Arsimi 1973 v FK Struga Trim-Lum | FK Struga Trim-Lum | back | taken | 1.80 | £3.78 | won | +£1.20 | 2031 | trade |
-| football | 10:58 | KF Arsimi 1973 v FK Struga Trim-Lum | The Draw | lay | taken | 4.10 | £12.84 | lost | -£13.22 | 168 | trade |
+| football | 10:58 | Ninh Binh v Cong An Ha Noi | The Draw | lay | taken | 3.80 | £14.73 | won | +£2.51 | 168 | trade |
 | football | 10:58 | Polonia Warszawa v Podbeskidzie B-B | The Draw | lay | taken | 4.60 | £13.89 | lost | -£50.00 | 168 | trade |
 | football | 10:58 | UD Ourense v CD Coria | The Draw | lay | taken | 3.60 | £3.00 | lost | -£7.80 | 168 | trade |
 | football | 10:58 | Real Madrid Castilla v Real Jaen | The Draw | lay | taken | 4.90 | £12.82 | lost | -£50.00 | 168 | trade |
 | football | 10:58 | Song Lam Nghe An v Thanh Hoa | The Draw | lay | taken | 3.50 | £20.00 | lost | -£50.00 | 168 | trade |
 | football | 10:58 | 3K Football Club v Mathare United FC | The Draw | lay | taken | 3.10 | £6.27 | lost | -£13.17 | 168 | trade |
 | football | 10:58 | Chiangrai Utd v Ayutthaya United | The Draw | lay | taken | 4.10 | £9.00 | lost | -£27.90 | 168 | trade |
-| football | 10:58 | Ninh Binh v Cong An Ha Noi | The Draw | lay | taken | 3.80 | £14.73 | won | +£2.51 | 168 | trade |
-| football | 10:58 | Song Lam Nghe An v Thanh Hoa | Over 0.5 Goals | lay | taken | 1.61 | £20.70 | won | +£20.29 | 204 | trade |
+| football | 10:58 | Ninh Binh v Cong An Ha Noi | Over 0.5 Goals | lay | taken | 1.44 | £17.55 | won | +£17.20 | 204 | trade |
+| football | 10:58 | KF Arsimi 1973 v FK Struga Trim-Lum | The Draw | lay | taken | 4.10 | £12.84 | lost | -£13.22 | 168 | trade |
 | football | 10:58 | Arenas Club de Getxo v Lugo | Over 0.5 Goals | lay | taken | 1.40 | £47.72 | lost | -£19.09 | 204 | trade |
 | football | 10:58 | Portimonense v Felgueiras | The Draw | back | taken | 2.20 | £23.34 | won | +£27.45 | 1842 | trade |
 | football | 10:58 | Polonia Warszawa v Podbeskidzie B-B | Polonia Warszawa | back | taken | 2.16 | £50.00 | lost | -£50.00 | 1842 | trade |
@@ -620,49 +619,50 @@
 | football | 10:58 | Shanghai Port FC v Yunnan Yukun | Shanghai Port FC | back | taken | 2.00 | £50.00 | won | +£49.00 | 1842 | trade |
 | football | 10:58 | Arenas Club de Getxo v Lugo | The Draw | back | taken | 2.44 | £13.00 | lost | -£13.00 | 1842 | trade |
 | football | 10:58 | UD Ourense v CD Coria | The Draw | back | taken | 2.30 | £12.54 | lost | -£12.54 | 1842 | trade |
-| football | 10:58 | Real Madrid Castilla v Real Jaen | Real Madrid Castilla | back | taken | 2.10 | £14.16 | lost | -£14.16 | 1842 | trade |
-| football | 10:58 | Ninh Binh v Cong An Ha Noi | The Draw | back | taken | 2.28 | £49.99 | won | +£62.71 | 1842 | trade |
 | football | 10:58 | KF Arsimi 1973 v FK Struga Trim-Lum | The Draw | back | taken | 2.44 | £4.00 | lost | -£4.00 | 1842 | trade |
-| football | 10:58 | Ninh Binh v Cong An Ha Noi | Over 0.5 Goals | lay | taken | 1.44 | £17.55 | won | +£17.20 | 204 | trade |
+| football | 10:58 | Real Madrid Castilla v Real Jaen | Real Madrid Castilla | back | taken | 2.10 | £14.16 | lost | -£14.16 | 1842 | trade |
+| football | 10:58 | Song Lam Nghe An v Thanh Hoa | Over 0.5 Goals | lay | taken | 1.61 | £20.70 | won | +£20.29 | 204 | trade |
+| football | 10:58 | Ninh Binh v Cong An Ha Noi | The Draw | back | taken | 2.28 | £49.99 | won | +£62.71 | 1842 | trade |
+| football | 10:58 | Song Lam Nghe An v Thanh Hoa | The Draw | back | taken | 2.06 | £16.18 | won | +£16.81 | 1842 | trade |
 | football | 10:58 | Dynamo Kiev v Fc Kharkiv | The Draw | back | offered | 3.50 | £50.00 | lost | -£50.00 | 2105 | bet |
 | football | 10:58 | Chiangrai Utd v Ayutthaya United | The Draw | back | offered | 4.00 | £11.94 | won | +£35.10 | 2105 | bet |
 | football | 10:58 | Polonia Warszawa v Podbeskidzie B-B | The Draw | back | offered | 4.50 | £18.13 | won | +£62.19 | 2105 | bet |
 | football | 10:58 | Dynamo Kiev v Fc Kharkiv | FC Kharkiv | back | offered | 3.45 | £50.00 | lost | -£50.00 | 2105 | bet |
 | football | 10:59 | Song Lam Nghe An v Thanh Hoa | Thanh Hoa | back | offered | 3.65 | £3.83 | lost | -£3.83 | 2105 | bet |
-| football | 11:00 | Kosova Vushtrri v KF Feronikeli | 0 - 1 | back | taken | 5.30 | £4.58 | open | - | 2167 | trade |
-| football | 11:00 | KF Llapi v Drenica Skenderaj | 1 - 0 | back | taken | 6.60 | £6.83 | open | - | 2167 | trade |
-| football | 11:00 | Vozdovac v FK Teleoptik Zemun | 1 - 0 | back | taken | 7.40 | £31.01 | open | - | 2167 | trade |
-| football | 11:00 | Al Jeel v Al-Anwar Club | 1 - 1 | back | taken | 7.00 | £3.85 | open | - | 2167 | trade |
-| football | 11:00 | Fk Smederevo v FK Backa Topola | 1 - 1 | back | taken | 7.80 | £2.00 | open | - | 2167 | trade |
-| football | 11:00 | FK Dubocica v FK Graficar | 1 - 0 | back | taken | 7.40 | £31.01 | open | - | 2167 | trade |
-| football | 11:00 | Xorazm FK Urganch v Bunyodkor | 1 - 0 | back | taken | 8.00 | £40.14 | open | - | 2167 | trade |
-| football | 11:00 | Buriram Utd v Port FC | 2 - 1 | back | taken | 9.20 | £26.01 | open | - | 2167 | trade |
-| football | 11:00 | Pss Sleman v Persita Tangerang | 1 - 1 | back | taken | 8.60 | £4.01 | open | - | 2167 | trade |
-| football | 11:00 | FC Ararat Yerevan v FC Noah | 0 - 3 | back | taken | 7.80 | £14.72 | open | - | 2167 | trade |
-| football | 11:00 | Sloga Doboj v Sarajevo | 0 - 0 | back | taken | 8.80 | £3.96 | open | - | 2167 | trade |
-| football | 11:00 | Bohemians 1905 v Zlin | 1 - 0 | back | taken | 7.20 | £2.00 | open | - | 2167 | trade |
-| football | 11:00 | Burnley v Preston | 1 - 1 | back | taken | 8.80 | £44.16 | open | - | 2167 | trade |
-| football | 11:00 | KF Ballkani v Malisheva | Yes | lay | taken | 1.85 | £13.32 | lost | -£11.32 | 1800 | trade |
-| football | 11:00 | FC Ararat Yerevan v FC Noah | No | lay | taken | 1.74 | £9.40 | closed at 1.13, waiting for the result | - | 1800 | trade |
-| football | 11:00 | Fk Smederevo v FK Backa Topola | Yes | lay | taken | 1.80 | £23.91 | closed at 2.14, waiting for the result | - | 1800 | trade |
+| football | 11:00 | KF Llapi v Drenica Skenderaj | 1 - 0 | back | taken | 6.60 | £6.83 | lost | -£6.83 | 2167 | trade |
+| football | 11:00 | Vozdovac v FK Teleoptik Zemun | 1 - 0 | back | taken | 7.40 | £31.01 | lost | -£31.01 | 2167 | trade |
+| football | 11:00 | Al Jeel v Al-Anwar Club | 1 - 1 | back | taken | 7.00 | £3.85 | lost | -£3.85 | 2167 | trade |
+| football | 11:00 | Fk Smederevo v FK Backa Topola | 1 - 1 | back | taken | 7.80 | £2.00 | lost | -£2.00 | 2167 | trade |
+| football | 11:00 | FK Dubocica v FK Graficar | 1 - 0 | back | taken | 7.40 | £31.01 | lost | -£31.01 | 2167 | trade |
+| football | 11:00 | Xorazm FK Urganch v Bunyodkor | 1 - 0 | back | taken | 8.00 | £40.14 | lost | -£40.14 | 2167 | trade |
+| football | 11:00 | Burnley v Preston | 1 - 1 | back | taken | 8.80 | £44.16 | won | +£337.56 | 2167 | trade |
+| football | 11:00 | Pss Sleman v Persita Tangerang | 1 - 1 | back | taken | 8.60 | £4.01 | lost | -£4.01 | 2167 | trade |
+| football | 11:00 | FC Ararat Yerevan v FC Noah | 0 - 3 | back | taken | 7.80 | £14.72 | lost | -£14.72 | 2167 | trade |
+| football | 11:00 | Sloga Doboj v Sarajevo | 0 - 0 | back | taken | 8.80 | £3.96 | lost | -£3.96 | 2167 | trade |
+| football | 11:00 | Kosova Vushtrri v KF Feronikeli | 0 - 1 | back | taken | 5.30 | £4.58 | lost | -£4.58 | 2167 | trade |
+| football | 11:00 | Bohemians 1905 v Zlin | 1 - 0 | back | taken | 7.20 | £2.00 | lost | -£2.00 | 2167 | trade |
+| football | 11:00 | Buriram Utd v Port FC | 2 - 1 | back | taken | 9.20 | £26.01 | lost | -£26.01 | 2167 | trade |
+| football | 11:00 | FC Ararat Yerevan v FC Noah | No | lay | taken | 1.74 | £9.40 | lost | -£5.07 | 1800 | trade |
+| football | 11:00 | FK Radnicki 1923 v Partizan Belgrade | Yes | lay | taken | 1.85 | £46.33 | open | - | 1800 | trade |
 | football | 11:00 | Pss Sleman v Persita Tangerang | Yes | lay | taken | 1.74 | £67.57 | lost | -£50.00 | 1800 | trade |
 | football | 11:00 | Xorazm FK Urganch v Bunyodkor | Yes | lay | taken | 1.89 | £56.18 | lost | -£50.00 | 1800 | trade |
 | football | 11:00 | Al Jeel v Al-Anwar Club | Yes | lay | taken | 1.95 | £43.06 | lost | -£40.91 | 1800 | trade |
-| football | 11:00 | FK Radnicki 1923 v Partizan Belgrade | Yes | lay | taken | 1.85 | £46.33 | open | - | 1800 | trade |
-| football | 11:00 | Burnley v Preston | Yes | lay | taken | 1.72 | £36.26 | lost | -£26.11 | 1800 | trade |
+| football | 11:00 | Bohemians 1905 v Zlin | No | lay | taken | 1.99 | £9.15 | won | +£8.97 | 1800 | trade |
+| football | 11:00 | Fk Smederevo v FK Backa Topola | Yes | lay | taken | 1.80 | £23.91 | won | +£3.72 | 1800 | trade |
 | football | 11:00 | Sloga Doboj v Sarajevo | No | lay | taken | 1.79 | £10.00 | won | +£9.80 | 1800 | trade |
 | football | 11:00 | FK Dubocica v FK Graficar | Yes | lay | taken | 2.00 | £16.81 | lost | -£16.81 | 1800 | trade |
 | football | 11:00 | KF Llapi v Drenica Skenderaj | Yes | lay | taken | 2.08 | £12.02 | lost | -£12.98 | 1800 | trade |
-| football | 11:00 | Bohemians 1905 v Zlin | No | lay | taken | 1.99 | £9.15 | won | +£8.97 | 1800 | trade |
-| football | 11:00 | FK Dubocica v FK Graficar | The Draw | back | offered | 3.50 | £10.80 | open | - | 4445 | bet |
+| football | 11:00 | KF Ballkani v Malisheva | Yes | lay | taken | 1.85 | £13.32 | lost | -£11.32 | 1800 | trade |
+| football | 11:00 | Burnley v Preston | Yes | lay | taken | 1.72 | £36.26 | lost | -£26.11 | 1800 | trade |
+| football | 11:00 | FK Dubocica v FK Graficar | The Draw | back | offered | 3.50 | £10.80 | lost | -£50.00 | 4445 | bet |
 | football | 11:00 | Treviso v Arzignanochiampo | The Draw | back | offered | 3.50 | £50.00 | won | +£122.50 | 4445 | bet |
 | football | 11:00 | Yadanarbon v Shan United | Under 2.5 Goals | back | taken | 1.30 | £37.54 | won | +£11.04 | 11014 | trade |
 | football | 11:00 | Yadanarbon v Shan United | Over 2.5 Goals | lay | taken | 4.30 | £5.00 | won | +£4.90 | 10933 | trade |
 | football | 11:00 | Portimonense v Felgueiras | Portimonense | back | taken | 2.08 | £50.00 | lost | -£50.00 | 9412 | bet |
 | football | 11:01 | 3K Football Club v Mathare United FC | 3K Football Club | back | taken | 2.30 | £50.00 | lost | -£50.00 | 9412 | bet |
-| football | 11:02 | FK Dubocica v FK Graficar | FK Graficar | back | offered | 3.60 | £20.72 | open | - | 4445 | bet |
+| football | 11:02 | FK Dubocica v FK Graficar | FK Graficar | back | offered | 3.60 | £20.72 | won | +£127.40 | 4445 | bet |
 | football | 11:02 | Song Lam Nghe An v Thanh Hoa | Song Lam Nghe An | back | taken | 2.18 | £50.00 | lost | -£50.00 | 9412 | bet |
-| football | 11:02 | Bohemians 1905 v Zlin | The Draw | back | offered | 4.00 | £50.00 | open | - | 4445 | bet |
+| football | 11:02 | Bohemians 1905 v Zlin | The Draw | back | offered | 4.00 | £50.00 | lost | -£50.00 | 4445 | bet |
 | football | 11:02 | Austria Wien (A) v Admira Wacker | Under 2.5 Goals | back | taken | 1.05 | £50.00 | won | +£2.45 | 11014 | trade |
 | football | 11:03 | Polonia Warszawa v Podbeskidzie B-B | Polonia Warszawa | back | taken | 1.60 | £4.32 | lost | -£4.32 | 9412 | bet |
 | football | 11:05 | Heerenveen v Cambuur Leeuwarden | Heerenveen | back | taken | 1.68 | £50.00 | lost | -£0.30 | 11410 | trade |
@@ -676,17 +676,17 @@
 | football | 11:13 | Heerenveen v Cambuur Leeuwarden | Heerenveen | back | taken | 1.68 | £16.24 | lost | -£3.49 | 2031 | trade |
 | football | 11:13 | Radomiak Radom v Rakow Czestochowa | Rakow Czestochowa | back | taken | 1.98 | £50.00 | won | +£38.41 | 2031 | trade |
 | football | 11:13 | Radomiak Radom v Rakow Czestochowa | Over 4.5 Goals | back | taken | 4.40 | £50.00 | won | +£166.60 | 9156 | bet |
-| football | 11:15 | Ha Noi FC v Hai Phong | 2 - 1 | back | taken | 9.20 | £13.77 | open | - | 2167 | trade |
-| football | 11:15 | Salisbury City v Blackpool | 1 - 1 | back | taken | 9.40 | £35.82 | open | - | 2167 | trade |
+| football | 11:15 | Ha Noi FC v Hai Phong | 2 - 1 | back | taken | 9.20 | £13.77 | lost | -£13.77 | 2167 | trade |
+| football | 11:15 | Salisbury City v Blackpool | 1 - 1 | back | taken | 9.40 | £35.82 | lost | -£35.82 | 2167 | trade |
 | football | 11:16 | Real Madrid Castilla v Real Jaen | Under 2.5 Goals | back | taken | 1.19 | £7.41 | lost | -£1.93 | 10423 | trade |
 | football | 11:17 | Radomiak Radom v Rakow Czestochowa | Rakow Czestochowa | back | taken | 1.96 | £4.27 | won | +£4.02 | 9412 | bet |
 | football | 11:17 | Arenas Club de Getxo v Lugo | Over 2.5 Goals | back | taken | 1.27 | £16.67 | lost | -£2.56 | 10423 | trade |
-| football | 11:18 | Burnley v Preston | The Draw | back | offered | 4.10 | £50.00 | open | - | 4445 | bet |
+| football | 11:18 | Burnley v Preston | The Draw | back | offered | 4.10 | £50.00 | won | +£151.90 | 4445 | bet |
 | football | 11:19 | Portimonense v Felgueiras | Portimonense | back | taken | 2.22 | £5.59 | lost | -£5.59 | 670 | bet |
 | football | 11:19 | Heerenveen v Cambuur Leeuwarden | Heerenveen | back | taken | 1.71 | £50.00 | won | +£34.79 | 9412 | bet |
 | football | 11:20 | Catania v Cavese 1919 | Catania | back | taken | 2.24 | £34.90 | lost | -£34.90 | 2163 | trade |
 | football | 11:20 | US Pianese v Reggiana | The Draw | back | taken | 2.26 | £8.00 | won | +£9.88 | 2163 | trade |
-| football | 11:20 | Al Orubah v Al Taee | 1 - 1 | back | taken | 8.20 | £5.86 | open | - | 2167 | trade |
+| football | 11:20 | Al Orubah v Al Taee | 1 - 1 | back | taken | 8.20 | £5.86 | lost | -£5.86 | 2167 | trade |
 | football | 11:20 | Kerala Blasters FC v Churchill Brothers | The Draw | back | taken | 3.80 | £20.09 | lost | -£3.14 | 11410 | trade |
 | football | 11:20 | Treviso v Arzignanochiampo | The Draw | back | taken | 2.30 | £17.00 | lost | -£17.00 | 2163 | trade |
 | football | 11:20 | Catania v Cavese 1919 | Catania | back | taken | 1.64 | £2.00 | lost | -£0.02 | 11410 | trade |
@@ -694,15 +694,15 @@
 | football | 11:20 | Ratchaburi v Uthai Thani | Uthai Thani | back | taken | 7.60 | £4.20 | lost | -£0.40 | 11410 | trade |
 | football | 11:20 | Treviso v Arzignanochiampo | Arzignanochiampo | back | taken | 5.00 | £17.91 | lost | -£6.01 | 11410 | trade |
 | football | 11:20 | Kerala Blasters FC v Churchill Brothers | The Draw | back | taken | 2.44 | £23.00 | lost | -£23.00 | 2163 | trade |
-| football | 11:20 | US Pianese v Reggiana | Under 2.5 Goals | lay | taken | 1.85 | £38.47 | won | +£37.70 | 1924 | trade |
+| football | 11:20 | US Pianese v Reggiana | No | lay | taken | 2.16 | £43.10 | won | +£42.24 | 1920 | trade |
 | football | 11:20 | Catania v Cavese 1919 | Under 2.5 Goals | lay | taken | 1.91 | £38.47 | lost | -£32.01 | 1924 | trade |
-| football | 11:20 | Genoa v Torino | The Draw | back | taken | 2.10 | £50.00 | won | +£53.90 | 2163 | trade |
+| football | 11:20 | US Pianese v Reggiana | Under 2.5 Goals | lay | taken | 1.85 | £38.47 | won | +£37.70 | 1924 | trade |
 | football | 11:20 | Kerala Blasters FC v Churchill Brothers | Over 2.5 Goals | lay | taken | 1.89 | £27.00 | lost | -£24.03 | 1924 | trade |
 | football | 11:20 | Treviso v Arzignanochiampo | Under 2.5 Goals | lay | taken | 1.83 | £23.27 | won | +£22.80 | 1924 | trade |
 | football | 11:20 | Catania v Cavese 1919 | Yes | lay | taken | 2.14 | £18.30 | won | +£17.93 | 1920 | trade |
 | football | 11:20 | Kerala Blasters FC v Churchill Brothers | No | lay | taken | 2.34 | £37.31 | won | +£36.57 | 1920 | trade |
 | football | 11:20 | Ratchaburi v Uthai Thani | No | lay | taken | 2.28 | £3.09 | won | +£3.03 | 1920 | trade |
-| football | 11:20 | US Pianese v Reggiana | No | lay | taken | 2.16 | £43.10 | won | +£42.24 | 1920 | trade |
+| football | 11:20 | Genoa v Torino | The Draw | back | taken | 2.10 | £50.00 | won | +£53.90 | 2163 | trade |
 | football | 11:20 | Genoa v Torino | Yes | lay | taken | 2.06 | £2.00 | lost | -£2.12 | 1920 | trade |
 | football | 11:20 | Al Orubah v Al Taee | Yes | lay | taken | 1.81 | £61.73 | lost | -£50.00 | 1800 | trade |
 | football | 11:20 | Portimonense v Felgueiras | Over 2.5 Goals | lay | taken | 3.70 | £18.52 | won | +£18.15 | 1026 | bet |
@@ -715,23 +715,23 @@
 | football | 11:22 | Song Lam Nghe An v Thanh Hoa | Over 2.5 Goals | lay | taken | 3.65 | £18.87 | won | +£18.49 | 1026 | bet |
 | football | 11:22 | Real Madrid Castilla v Real Jaen | Real Madrid Castilla | back | taken | 2.06 | £7.56 | lost | -£7.56 | 670 | bet |
 | football | 11:22 | Real Madrid Castilla v Real Jaen | The Draw | back | taken | 3.05 | £11.16 | won | +£22.42 | 1228 | bet |
-| football | 11:25 | Sloga Doboj v Sarajevo | The Draw | back | offered | 3.65 | £5.86 | open | - | 4445 | bet |
+| football | 11:25 | Sloga Doboj v Sarajevo | The Draw | back | offered | 3.65 | £5.86 | lost | -£35.52 | 4445 | bet |
+| football | 11:28 | Ratchaburi v Uthai Thani | Ratchaburi | lay | taken | 1.47 | £106.38 | won | +£104.26 | 11947 | bet |
 | football | 11:28 | Kerala Blasters FC v Churchill Brothers | Kerala Blasters FC | lay | taken | 1.95 | £52.63 | lost | -£50.00 | 11947 | bet |
 | football | 11:28 | Treviso v Arzignanochiampo | Treviso | lay | taken | 1.89 | £53.34 | won | +£17.61 | 11454 | trade |
 | football | 11:28 | Ratchaburi v Uthai Thani | Over 4.5 Goals | back | taken | 4.40 | £50.00 | lost | -£50.00 | 9156 | bet |
-| football | 11:28 | Ratchaburi v Uthai Thani | Ratchaburi | lay | taken | 1.47 | £106.38 | won | +£104.26 | 11947 | bet |
 | football | 11:28 | Ratchaburi v Uthai Thani | Ratchaburi | back | taken | 1.45 | £50.00 | lost | -£50.00 | 9048 | bet |
 | football | 11:28 | Genoa v Torino | Genoa | lay | taken | 2.40 | £35.71 | lost | -£14.29 | 2428 | trade |
 | football | 11:28 | Treviso v Arzignanochiampo | Treviso | back | taken | 1.86 | £50.00 | lost | -£50.00 | 2031 | trade |
-| football | 11:28 | Genoa v Torino | The Draw | back | taken | 2.10 | £50.00 | won | +£53.90 | 1842 | trade |
+| football | 11:28 | Genoa v Torino | The Draw | lay | taken | 3.20 | £22.73 | lost | -£50.00 | 168 | trade |
 | football | 11:28 | US Pianese v Reggiana | The Draw | back | taken | 2.26 | £8.00 | won | +£9.88 | 1842 | trade |
 | football | 11:28 | Kerala Blasters FC v Churchill Brothers | The Draw | back | taken | 2.42 | £26.00 | lost | -£26.00 | 1842 | trade |
-| football | 11:28 | Genoa v Torino | The Draw | lay | taken | 3.20 | £22.73 | lost | -£50.00 | 168 | trade |
+| football | 11:28 | Genoa v Torino | The Draw | back | taken | 2.10 | £50.00 | won | +£53.90 | 1842 | trade |
 | football | 11:28 | Treviso v Arzignanochiampo | The Draw | lay | taken | 3.70 | £16.56 | won | +£3.18 | 168 | trade |
 | football | 11:28 | Kerala Blasters FC v Churchill Brothers | The Draw | lay | taken | 3.90 | £15.25 | won | +£7.50 | 168 | trade |
 | football | 11:28 | Kerala Blasters FC v Churchill Brothers | Kerala Blasters FC | back | taken | 1.91 | £50.00 | won | +£36.86 | 2031 | trade |
 | football | 11:28 | Treviso v Arzignanochiampo | The Draw | back | offered | 3.65 | £47.22 | won | +£122.62 | 2105 | bet |
-| football | 11:29 | KF Ballkani v Malisheva | The Draw | back | offered | 3.40 | £11.78 | open | - | 4445 | bet |
+| football | 11:29 | KF Ballkani v Malisheva | The Draw | back | offered | 3.40 | £11.78 | won | +£27.71 | 4445 | bet |
 | football | 11:30 | Rochefort v Yellow-Red Mechelen | Any Other Away Win | back | taken | 5.00 | £44.48 | closed at 9.80, waiting for the result | - | 2167 | trade |
 | football | 11:30 | UTA Arad v FC Voluntari | 1 - 0 | back | taken | 9.20 | £7.73 | closed at 7.60, waiting for the result | - | 2167 | trade |
 | football | 11:30 | Jahn Regensburg v Preussen Munster | 1 - 1 | back | taken | 8.40 | £4.01 | open | - | 2167 | trade |
@@ -741,7 +741,7 @@
 | football | 11:30 | UTA Arad v FC Voluntari | Yes | lay | taken | 1.87 | £57.47 | open | - | 1800 | trade |
 | football | 11:30 | SV Darmstadt v Braunschweig | 1 - 1 | back | taken | 7.80 | £2.62 | open | - | 2167 | trade |
 | football | 11:30 | Wolfsburg v FC Magdeburg | FC Magdeburg | back | offered | 4.00 | £50.00 | open | - | 4445 | bet |
-| football | 11:30 | Salisbury City v Blackpool | The Draw | back | offered | 4.50 | £50.00 | open | - | 4445 | bet |
+| football | 11:30 | Salisbury City v Blackpool | The Draw | back | offered | 4.50 | £50.00 | lost | -£50.00 | 4445 | bet |
 | football | 11:30 | CF Esperanca d'Andorra v Atletic Club Escaldes | Under 2.5 Goals | back | taken | 1.42 | £3.75 | won | +£1.54 | 11014 | trade |
 | football | 11:31 | Ratchaburi v Uthai Thani | Ratchaburi | back | taken | 1.45 | £50.00 | lost | -£50.00 | 9408 | bet |
 | football | 11:31 | Kerala Blasters FC v Churchill Brothers | Kerala Blasters FC | back | taken | 1.90 | £2.88 | won | +£2.54 | 9412 | bet |
@@ -751,51 +751,51 @@
 | football | 11:32 | Catania v Cavese 1919 | Catania | back | taken | 1.62 | £38.00 | lost | -£38.00 | 9412 | bet |
 | football | 11:32 | Genoa v Torino | Genoa | back | taken | 2.36 | £50.00 | lost | -£50.00 | 9412 | bet |
 | football | 11:34 | Genoa v Torino | Under 2.5 Goals | back | taken | 1.64 | £50.00 | lost | -£0.90 | 11681 | trade |
-| football | 11:35 | Al-Ula FC v Al-Saqer FC | No | lay | taken | 1.80 | £44.18 | open | - | 1800 | trade |
+| football | 11:35 | BSK Bijelo Brdo v Segesta | Segesta | lay | taken | 3.40 | £3.00 | lost | -£0.19 | 11416 | trade |
+| football | 11:35 | BSK Bijelo Brdo v Segesta | The Draw | back | taken | 3.35 | £2.00 | lost | -£0.09 | 11410 | trade |
+| football | 11:35 | Al-Ula FC v Al-Saqer FC | 3 - 0 | back | taken | 8.60 | £7.54 | open | - | 2167 | trade |
 | football | 11:35 | BSK Bijelo Brdo v Segesta | No | lay | taken | 2.14 | £34.52 | won | +£33.83 | 1920 | trade |
 | football | 11:35 | BSK Bijelo Brdo v Segesta | Under 2.5 Goals | lay | taken | 1.82 | £38.47 | won | +£1.20 | 1924 | trade |
+| football | 11:35 | Al-Ula FC v Al-Saqer FC | No | lay | taken | 1.80 | £44.18 | closed at 1.29, waiting for the result | - | 1800 | trade |
 | football | 11:35 | BSK Bijelo Brdo v Segesta | The Draw | back | taken | 2.22 | £8.00 | lost | -£8.00 | 2163 | trade |
-| football | 11:35 | Al-Ula FC v Al-Saqer FC | 3 - 0 | back | taken | 8.60 | £7.54 | open | - | 2167 | trade |
-| football | 11:35 | BSK Bijelo Brdo v Segesta | The Draw | back | taken | 3.35 | £2.00 | lost | -£0.09 | 11410 | trade |
-| football | 11:35 | BSK Bijelo Brdo v Segesta | Segesta | lay | taken | 3.40 | £3.00 | lost | -£0.19 | 11416 | trade |
 | football | 11:37 | Radomiak Radom v Rakow Czestochowa | Under 2.5 Goals | lay | taken | 3.65 | £5.70 | won | +£5.59 | 1026 | bet |
-| football | 11:38 | Al Orubah v Al Taee | Al Taee | back | offered | 4.00 | £13.14 | open | - | 4445 | bet |
+| football | 11:38 | Al Orubah v Al Taee | Al Taee | back | offered | 4.00 | £13.14 | lost | -£50.00 | 4445 | bet |
 | football | 11:40 | Genoa v Torino | Over 2.5 Goals | back | taken | 2.78 | £50.00 | won | +£38.22 | 11681 | trade |
 | football | 11:41 | Batman Petrolspor v Keciorengucu | Over 2.5 Goals | lay | taken | 1.44 | £4.58 | won | +£4.49 | 10927 | trade |
-| football | 11:41 | Fk Smederevo v FK Backa Topola | FK Smederevo | back | offered | 4.20 | £2.90 | open | - | 4445 | bet |
-| football | 11:42 | Pss Sleman v Persita Tangerang | The Draw | back | offered | 4.10 | £12.39 | open | - | 4445 | bet |
-| football | 11:43 | BSK Bijelo Brdo v Segesta | The Draw | back | taken | 2.14 | £9.33 | lost | -£9.33 | 1842 | trade |
+| football | 11:41 | Fk Smederevo v FK Backa Topola | FK Smederevo | back | offered | 4.20 | £2.90 | won | +£9.10 | 4445 | bet |
+| football | 11:42 | Pss Sleman v Persita Tangerang | The Draw | back | offered | 4.10 | £12.39 | lost | -£12.39 | 4445 | bet |
 | football | 11:43 | BSK Bijelo Brdo v Segesta | The Draw | lay | taken | 3.45 | £20.41 | won | +£20.00 | 168 | trade |
+| football | 11:43 | BSK Bijelo Brdo v Segesta | The Draw | back | taken | 2.14 | £9.33 | lost | -£9.33 | 1842 | trade |
 | horse racing | 11:45 | Cork 6th Dec | Lupe Lamora | back | offered | 16.00 | £50.00 | lost | -£50.00 | 4044 | bet |
-| football | 11:50 | Bohemians 1905 v Zlin | Bohemians 1905 | back | taken | 2.28 | £29.99 | won | +£37.62 | 2163 | trade |
-| football | 11:50 | Burnley v Preston | Burnley | back | taken | 2.32 | £50.00 | won | +£64.68 | 2163 | trade |
-| football | 11:50 | Sloga Doboj v Sarajevo | Sarajevo | back | taken | 2.38 | £15.00 | won | +£20.29 | 2163 | trade |
-| football | 11:50 | Xorazm FK Urganch v Bunyodkor | The Draw | back | taken | 2.36 | £17.00 | lost | -£17.00 | 2163 | trade |
-| football | 11:50 | FK Dubocica v FK Graficar | The Draw | back | taken | 2.26 | £5.00 | lost | -£5.00 | 2163 | trade |
-| football | 11:50 | Fk Smederevo v FK Backa Topola | FK Backa Topola | back | taken | 2.40 | £7.77 | lost | -£7.77 | 2163 | trade |
-| football | 11:50 | Al Jeel v Al-Anwar Club | The Draw | back | taken | 2.22 | £13.00 | won | +£15.54 | 2163 | trade |
-| football | 11:50 | KF Llapi v Drenica Skenderaj | KF Llapi | back | taken | 2.34 | £5.48 | lost | -£5.48 | 2163 | trade |
 | football | 11:50 | KF Ballkani v Malisheva | The Draw | back | taken | 2.36 | £5.00 | lost | -£5.00 | 2163 | trade |
-| horse racing | 11:50 | Cork 6th Dec | Zephyrus Power | back | taken | 2.78 | £31.58 | won | +£0.06 | 9024 | trade |
-| football | 11:50 | FK Radnicki 1923 v Partizan Belgrade | Partizan Belgrade | back | taken | 2.32 | £2.09 | open | - | 11410 | trade |
-| football | 11:50 | Bohemians 1905 v Zlin | Bohemians 1905 | back | taken | 1.68 | £50.00 | open | - | 11410 | trade |
-| football | 11:50 | Pss Sleman v Persita Tangerang | PSS Sleman | lay | taken | 4.20 | £15.62 | open | - | 11416 | trade |
-| football | 11:50 | Burnley v Preston | Preston | back | taken | 5.00 | £50.00 | closed at 5.00, waiting for the result | - | 11410 | trade |
-| football | 11:50 | Buriram Utd v Port FC | Buriram Utd | back | taken | 1.76 | £2.00 | closed at 1.79, waiting for the result | - | 11410 | trade |
-| football | 11:50 | FK Dubocica v FK Graficar | The Draw | back | taken | 3.50 | £2.00 | closed at 3.65, waiting for the result | - | 11410 | trade |
-| football | 11:50 | Fk Smederevo v FK Backa Topola | FK Smederevo | back | taken | 4.30 | £5.00 | closed at 4.80, waiting for the result | - | 11410 | trade |
-| football | 11:50 | KF Llapi v Drenica Skenderaj | KF Llapi | back | taken | 1.76 | £5.52 | closed at 1.84, waiting for the result | - | 11410 | trade |
-| football | 11:50 | Kosova Vushtrri v KF Feronikeli | The Draw | back | taken | 4.90 | £2.56 | closed at 5.10, waiting for the result | - | 11410 | trade |
-| football | 11:50 | FK Dubocica v FK Graficar | Under 2.5 Goals | lay | taken | 1.92 | £2.00 | won | +£1.96 | 1924 | trade |
-| football | 11:50 | Burnley v Preston | The Draw | lay | taken | 4.30 | £15.15 | closed at 4.20, waiting for the result | - | 11416 | trade |
-| football | 11:50 | Xorazm FK Urganch v Bunyodkor | Bunyodkor | lay | taken | 4.70 | £4.00 | closed at 4.50, waiting for the result | - | 11416 | trade |
-| football | 11:50 | KF Llapi v Drenica Skenderaj | The Draw | lay | taken | 4.10 | £3.00 | closed at 3.95, waiting for the result | - | 11416 | trade |
-| horse racing | 11:50 | Cork 6th Dec | Glenageary | back | taken | 2.76 | £50.00 | lost | -£47.12 | 11479 | trade |
-| football | 11:50 | Sloga Doboj v Sarajevo | Sarajevo | back | taken | 1.68 | £2.84 | open | - | 11410 | trade |
-| football | 11:50 | Xorazm FK Urganch v Bunyodkor | Under 2.5 Goals | lay | taken | 2.00 | £5.00 | won | +£4.90 | 1924 | trade |
+| football | 11:50 | KF Llapi v Drenica Skenderaj | KF Llapi | back | taken | 2.34 | £5.48 | lost | -£5.48 | 2163 | trade |
+| football | 11:50 | Al Jeel v Al-Anwar Club | The Draw | back | taken | 2.22 | £13.00 | won | +£15.54 | 2163 | trade |
+| football | 11:50 | Fk Smederevo v FK Backa Topola | FK Backa Topola | back | taken | 2.40 | £7.77 | lost | -£7.77 | 2163 | trade |
+| football | 11:50 | FK Dubocica v FK Graficar | The Draw | back | taken | 2.26 | £5.00 | lost | -£5.00 | 2163 | trade |
 | football | 11:50 | Buriram Utd v Port FC | Buriram Utd | back | taken | 2.32 | £24.37 | lost | -£24.37 | 2163 | trade |
-| football | 11:50 | Bohemians 1905 v Zlin | Under 2.5 Goals | lay | taken | 1.94 | £24.30 | won | +£23.81 | 1924 | trade |
-| football | 11:50 | Fk Smederevo v FK Backa Topola | No | lay | taken | 2.42 | £28.52 | open | - | 1920 | trade |
+| horse racing | 11:50 | Cork 6th Dec | Glenageary | back | taken | 2.76 | £50.00 | lost | -£47.12 | 11479 | trade |
+| football | 11:50 | Sloga Doboj v Sarajevo | Sarajevo | back | taken | 2.38 | £15.00 | won | +£20.29 | 2163 | trade |
+| football | 11:50 | Burnley v Preston | Burnley | back | taken | 2.32 | £50.00 | won | +£64.68 | 2163 | trade |
+| football | 11:50 | Bohemians 1905 v Zlin | Bohemians 1905 | back | taken | 2.28 | £29.99 | won | +£37.62 | 2163 | trade |
+| football | 11:50 | Xorazm FK Urganch v Bunyodkor | The Draw | back | taken | 2.36 | £17.00 | lost | -£17.00 | 2163 | trade |
+| football | 11:50 | FK Radnicki 1923 v Partizan Belgrade | Partizan Belgrade | back | taken | 2.32 | £2.09 | open | - | 11410 | trade |
+| football | 11:50 | Xorazm FK Urganch v Bunyodkor | Bunyodkor | lay | taken | 4.70 | £4.00 | lost | -£0.18 | 11416 | trade |
+| football | 11:50 | Burnley v Preston | Preston | back | taken | 5.00 | £50.00 | lost | -£37.50 | 11410 | trade |
+| football | 11:50 | Sloga Doboj v Sarajevo | Sarajevo | back | taken | 1.68 | £2.84 | won | +£1.89 | 11410 | trade |
+| football | 11:50 | Buriram Utd v Port FC | Buriram Utd | back | taken | 1.76 | £2.00 | lost | -£0.03 | 11410 | trade |
+| football | 11:50 | FK Dubocica v FK Graficar | The Draw | back | taken | 3.50 | £2.00 | lost | -£0.08 | 11410 | trade |
+| football | 11:50 | Fk Smederevo v FK Backa Topola | FK Smederevo | back | taken | 4.30 | £5.00 | won | +£2.61 | 11410 | trade |
+| football | 11:50 | KF Llapi v Drenica Skenderaj | KF Llapi | back | taken | 1.76 | £5.52 | lost | -£3.52 | 11410 | trade |
+| football | 11:50 | Kosova Vushtrri v KF Feronikeli | The Draw | back | taken | 4.90 | £2.56 | lost | -£0.10 | 11410 | trade |
+| football | 11:50 | Burnley v Preston | The Draw | lay | taken | 4.30 | £15.15 | lost | -£0.36 | 11416 | trade |
+| football | 11:50 | Pss Sleman v Persita Tangerang | PSS Sleman | lay | taken | 4.20 | £15.62 | lost | -£50.00 | 11416 | trade |
+| football | 11:50 | KF Bashkimi Kumanovo v Shkendija | Over 2.5 Goals | lay | taken | 1.70 | £18.27 | won | +£9.89 | 1924 | trade |
+| football | 11:50 | KF Llapi v Drenica Skenderaj | The Draw | lay | taken | 4.10 | £3.00 | lost | -£0.13 | 11416 | trade |
+| football | 11:50 | Bohemians 1905 v Zlin | Bohemians 1905 | back | taken | 1.68 | £50.00 | won | +£33.32 | 11410 | trade |
+| football | 11:50 | KF Ballkani v Malisheva | Over 2.5 Goals | lay | taken | 2.00 | £2.03 | lost | -£0.15 | 1924 | trade |
+| horse racing | 11:50 | Cork 6th Dec | Zephyrus Power | back | taken | 2.78 | £31.58 | won | +£0.06 | 9024 | trade |
+| football | 11:50 | Burnley v Preston | Over 2.5 Goals | lay | taken | 1.72 | £69.44 | won | +£24.90 | 1924 | trade |
+| football | 11:50 | FC Ararat Yerevan v FC Noah | Over 2.5 Goals | lay | taken | 1.95 | £11.00 | won | +£7.78 | 1924 | trade |
 | football | 11:50 | Pss Sleman v Persita Tangerang | No | lay | taken | 2.44 | £34.72 | won | +£34.03 | 1920 | trade |
 | football | 11:50 | Buriram Utd v Port FC | No | lay | taken | 2.46 | £20.70 | won | +£4.44 | 1920 | trade |
 | football | 11:50 | Xorazm FK Urganch v Bunyodkor | No | lay | taken | 2.20 | £41.67 | won | +£5.74 | 1920 | trade |
@@ -805,23 +805,23 @@
 | football | 11:50 | FK Dubocica v FK Graficar | No | lay | taken | 2.12 | £22.43 | won | +£18.74 | 1920 | trade |
 | football | 11:50 | KF Ballkani v Malisheva | No | lay | taken | 2.42 | £13.00 | won | +£8.51 | 1920 | trade |
 | football | 11:50 | Sloga Doboj v Sarajevo | Yes | lay | taken | 2.48 | £10.60 | lost | -£15.69 | 1920 | trade |
-| football | 11:50 | Vozdovac v FK Teleoptik Zemun | Yes | lay | taken | 2.12 | £5.50 | lost | -£6.16 | 1920 | trade |
-| football | 11:50 | FC Ararat Yerevan v FC Noah | Yes | lay | taken | 2.54 | £8.83 | open | - | 1920 | trade |
 | football | 11:50 | KF Llapi v Drenica Skenderaj | No | lay | taken | 2.46 | £31.97 | won | +£31.33 | 1920 | trade |
-| football | 11:50 | Burnley v Preston | Over 2.5 Goals | lay | taken | 1.72 | £69.44 | closed at 1.76, waiting for the result | - | 1924 | trade |
-| football | 11:50 | FC Ararat Yerevan v FC Noah | Over 2.5 Goals | lay | taken | 1.95 | £11.00 | closed at 7.00, waiting for the result | - | 1924 | trade |
-| football | 11:50 | Buriram Utd v Port FC | Over 2.5 Goals | lay | taken | 1.70 | £27.00 | closed at 1.83, waiting for the result | - | 1924 | trade |
-| football | 11:50 | KF Llapi v Drenica Skenderaj | Over 2.5 Goals | lay | taken | 1.89 | £11.86 | closed at 1.82, waiting for the result | - | 1924 | trade |
-| football | 11:50 | KF Ballkani v Malisheva | Over 2.5 Goals | lay | taken | 2.00 | £2.03 | closed at 1.86, waiting for the result | - | 1924 | trade |
-| football | 11:50 | KF Bashkimi Kumanovo v Shkendija | Over 2.5 Goals | lay | taken | 1.70 | £18.27 | closed at 3.80, waiting for the result | - | 1924 | trade |
-| football | 11:50 | Pss Sleman v Persita Tangerang | Over 2.5 Goals | lay | taken | 1.77 | £41.53 | lost | -£31.98 | 1924 | trade |
-| football | 11:50 | Kosova Vushtrri v KF Feronikeli | Under 2.5 Goals | lay | taken | 1.98 | £51.02 | won | +£50.00 | 1924 | trade |
-| football | 11:50 | Fk Smederevo v FK Backa Topola | Over 2.5 Goals | lay | taken | 1.87 | £3.35 | won | +£2.08 | 1924 | trade |
-| football | 11:50 | Al Jeel v Al-Anwar Club | Under 2.5 Goals | lay | taken | 1.81 | £55.00 | won | +£4.90 | 1924 | trade |
+| football | 11:50 | FC Ararat Yerevan v FC Noah | Yes | lay | taken | 2.54 | £8.83 | won | +£8.65 | 1920 | trade |
+| football | 11:50 | Vozdovac v FK Teleoptik Zemun | Yes | lay | taken | 2.12 | £5.50 | lost | -£6.16 | 1920 | trade |
 | football | 11:50 | FK Radnicki 1923 v Partizan Belgrade | Over 2.5 Goals | lay | taken | 2.00 | £14.83 | open | - | 1924 | trade |
+| football | 11:50 | FK Dubocica v FK Graficar | Under 2.5 Goals | lay | taken | 1.92 | £2.00 | won | +£1.96 | 1924 | trade |
+| football | 11:50 | Xorazm FK Urganch v Bunyodkor | Under 2.5 Goals | lay | taken | 2.00 | £5.00 | won | +£4.90 | 1924 | trade |
 | football | 11:50 | Sloga Doboj v Sarajevo | Under 2.5 Goals | lay | taken | 1.71 | £4.17 | won | +£4.09 | 1924 | trade |
-| football | 11:51 | Treviso v Arzignanochiampo | The Draw | back | taken | 3.05 | £50.00 | won | +£100.45 | 1228 | bet |
+| football | 11:50 | Fk Smederevo v FK Backa Topola | No | lay | taken | 2.42 | £28.52 | lost | -£40.50 | 1920 | trade |
+| football | 11:50 | Al Jeel v Al-Anwar Club | Under 2.5 Goals | lay | taken | 1.81 | £55.00 | won | +£4.90 | 1924 | trade |
+| football | 11:50 | Bohemians 1905 v Zlin | Under 2.5 Goals | lay | taken | 1.94 | £24.30 | won | +£23.81 | 1924 | trade |
+| football | 11:50 | Kosova Vushtrri v KF Feronikeli | Under 2.5 Goals | lay | taken | 1.98 | £51.02 | won | +£50.00 | 1924 | trade |
+| football | 11:50 | Pss Sleman v Persita Tangerang | Over 2.5 Goals | lay | taken | 1.77 | £41.53 | lost | -£31.98 | 1924 | trade |
+| football | 11:50 | KF Llapi v Drenica Skenderaj | Over 2.5 Goals | lay | taken | 1.89 | £11.86 | won | +£7.98 | 1924 | trade |
+| football | 11:50 | Buriram Utd v Port FC | Over 2.5 Goals | lay | taken | 1.70 | £27.00 | won | +£20.70 | 1924 | trade |
+| football | 11:50 | Fk Smederevo v FK Backa Topola | Over 2.5 Goals | lay | taken | 1.87 | £3.35 | won | +£2.08 | 1924 | trade |
 | football | 11:51 | Treviso v Arzignanochiampo | Treviso | back | taken | 2.24 | £50.00 | lost | -£50.00 | 670 | bet |
+| football | 11:51 | Treviso v Arzignanochiampo | The Draw | back | taken | 3.05 | £50.00 | won | +£100.45 | 1228 | bet |
 | football | 11:51 | US Pianese v Reggiana | US Pianese | back | taken | 2.88 | £8.86 | lost | -£8.86 | 1228 | bet |
 | horse racing | 11:53 | Cork 6th Dec | Try Once More | back | taken | 60.00 | £3.96 | lost | -£3.96 | 9789 | trade |
 | horse racing | 11:53 | Cork 6th Dec | Glenageary | back | offered | 2.92 | £50.00 | lost | -£25.00 | 63513 | trade |
@@ -833,50 +833,49 @@
 | horse racing | 11:55 | Kelso 6th Dec | Attin | back | taken | 1.55 | £50.00 | level | £0.00 | 11698 | trade |
 | football | 11:55 | Chiangrai Utd v Ayutthaya United | Over 2.5 Goals | lay | taken | 2.20 | £41.67 | won | +£35.93 | 595 | trade |
 | football | 11:55 | Chiangrai Utd v Ayutthaya United | Under 2.5 Goals | back | taken | 1.83 | £50.00 | won | +£40.67 | 847 | bet |
-| football | 11:56 | KF Arsimi 1973 v FK Struga Trim-Lum | Under 2.5 Goals | back | taken | 1.78 | £50.00 | lost | -£50.00 | 847 | bet |
 | football | 11:56 | KF Arsimi 1973 v FK Struga Trim-Lum | Over 2.5 Goals | lay | taken | 2.30 | £38.46 | lost | -£50.00 | 595 | trade |
+| football | 11:56 | KF Arsimi 1973 v FK Struga Trim-Lum | Under 2.5 Goals | back | taken | 1.78 | £50.00 | lost | -£50.00 | 847 | bet |
 | football | 11:56 | St Pauli v FC Heidenheim | FC Heidenheim | back | offered | 3.65 | £50.00 | open | - | 4445 | bet |
 | horse racing | 11:56 | Cork 6th Dec | Glenageary | back | taken | 1.68 | £11.73 | lost | -£6.45 | 11698 | trade |
 | horse racing | 11:56 | Kelso 6th Dec | Dotinthedistance | back | offered | 310.00 | £21.60 | lost | -£21.60 | 4044 | bet |
 | football | 11:57 | Arenas Club de Getxo v Lugo | Over 2.5 Goals | lay | taken | 2.06 | £47.17 | won | +£36.44 | 595 | trade |
 | football | 11:57 | Arenas Club de Getxo v Lugo | Under 2.5 Goals | back | taken | 1.96 | £50.00 | won | +£47.04 | 847 | bet |
 | horse racing | 11:57 | Cork 6th Dec | Silks Legacy | back | taken | 5.30 | £3.13 | lost | -£3.13 | 1248 | bet |
-| football | 11:58 | Xorazm FK Urganch v Bunyodkor | Bunyodkor | lay | taken | 4.70 | £4.00 | open | - | 9062 | bet |
-| football | 11:58 | FK Dubocica v FK Graficar | FK Dubocica | lay | taken | 2.32 | £3.00 | open | - | 2428 | trade |
-| football | 11:58 | KF Ballkani v Malisheva | KF Ballkani | lay | taken | 2.66 | £7.61 | open | - | 4454 | trade |
-| football | 11:58 | Vozdovac v FK Teleoptik Zemun | Vozdovac | back | taken | 1.39 | £50.00 | open | - | 9048 | bet |
-| football | 11:58 | KF Bashkimi Kumanovo v Shkendija | Shkendija | back | taken | 1.26 | £38.19 | open | - | 9048 | bet |
-| football | 11:58 | Pss Sleman v Persita Tangerang | PSS Sleman | lay | taken | 4.20 | £15.62 | open | - | 9062 | bet |
-| football | 11:58 | Fk Smederevo v FK Backa Topola | FK Smederevo | lay | taken | 4.70 | £13.51 | open | - | 9062 | bet |
-| football | 11:58 | Xorazm FK Urganch v Bunyodkor | Xorazm FK Urganch | back | taken | 1.92 | £50.00 | closed at 6.40, waiting for the result | - | 2031 | trade |
-| football | 11:58 | FC Ararat Yerevan v FC Noah | Over 4.5 Goals | back | taken | 6.60 | £13.33 | open | - | 9156 | bet |
-| football | 11:58 | KF Bashkimi Kumanovo v Shkendija | Over 4.5 Goals | back | taken | 4.30 | £8.19 | open | - | 9156 | bet |
-| football | 11:58 | Burnley v Preston | Burnley | lay | taken | 1.77 | £64.94 | closed at 1.91, waiting for the result | - | 11454 | trade |
-| football | 11:58 | Vozdovac v FK Teleoptik Zemun | Vozdovac | lay | taken | 1.42 | £3.30 | closed at 1.43, waiting for the result | - | 11454 | trade |
-| football | 11:58 | Sloga Doboj v Sarajevo | Sarajevo | lay | taken | 1.70 | £6.65 | open | - | 11947 | bet |
-| football | 11:58 | Pss Sleman v Persita Tangerang | Persita Tangerang | lay | taken | 1.95 | £36.73 | open | - | 11947 | bet |
-| football | 11:58 | Burnley v Preston | Over 4.5 Goals | back | taken | 5.50 | £18.98 | open | - | 9156 | bet |
-| football | 11:58 | Pss Sleman v Persita Tangerang | Persita Tangerang | back | taken | 1.94 | £48.57 | closed at 1.33, waiting for the result | - | 2031 | trade |
-| football | 11:58 | Pss Sleman v Persita Tangerang | The Draw | lay | taken | 4.20 | £15.62 | closed at 3.25, waiting for the result | - | 168 | trade |
-| football | 11:58 | Bohemians 1905 v Zlin | Bohemians 1905 | back | taken | 1.68 | £24.42 | closed at 1.24, waiting for the result | - | 2031 | trade |
-| football | 11:58 | Sloga Doboj v Sarajevo | Sarajevo | back | taken | 1.65 | £7.06 | open | - | 2031 | trade |
+| football | 11:58 | Pss Sleman v Persita Tangerang | Persita Tangerang | lay | taken | 1.95 | £36.73 | won | +£36.00 | 11947 | bet |
+| football | 11:58 | FK Dubocica v FK Graficar | FK Dubocica | lay | taken | 2.32 | £3.00 | won | +£2.94 | 2428 | trade |
+| football | 11:58 | KF Ballkani v Malisheva | KF Ballkani | lay | taken | 2.66 | £7.61 | won | +£7.46 | 4454 | trade |
+| football | 11:58 | Vozdovac v FK Teleoptik Zemun | Vozdovac | back | taken | 1.39 | £50.00 | won | +£19.11 | 9048 | bet |
+| football | 11:58 | KF Bashkimi Kumanovo v Shkendija | Shkendija | back | taken | 1.26 | £38.19 | lost | -£38.19 | 9048 | bet |
+| football | 11:58 | Pss Sleman v Persita Tangerang | PSS Sleman | lay | taken | 4.20 | £15.62 | lost | -£50.00 | 9062 | bet |
+| football | 11:58 | Xorazm FK Urganch v Bunyodkor | Bunyodkor | lay | taken | 4.70 | £4.00 | won | +£3.92 | 9062 | bet |
+| football | 11:58 | Sloga Doboj v Sarajevo | Sarajevo | lay | taken | 1.70 | £6.65 | lost | -£4.66 | 11947 | bet |
+| football | 11:58 | Burnley v Preston | Over 4.5 Goals | back | taken | 5.50 | £18.98 | lost | -£18.98 | 9156 | bet |
+| football | 11:58 | FC Ararat Yerevan v FC Noah | Over 4.5 Goals | back | taken | 6.60 | £13.33 | lost | -£13.33 | 9156 | bet |
+| football | 11:58 | KF Bashkimi Kumanovo v Shkendija | Over 4.5 Goals | back | taken | 4.30 | £8.19 | lost | -£8.19 | 9156 | bet |
+| football | 11:58 | Burnley v Preston | Burnley | lay | taken | 1.77 | £64.94 | won | +£14.64 | 11454 | trade |
+| football | 11:58 | Vozdovac v FK Teleoptik Zemun | Vozdovac | lay | taken | 1.42 | £3.30 | won | +£0.02 | 11454 | trade |
+| football | 11:58 | Xorazm FK Urganch v Bunyodkor | Xorazm FK Urganch | back | taken | 1.92 | £50.00 | lost | -£4.00 | 2031 | trade |
+| football | 11:58 | Fk Smederevo v FK Backa Topola | FK Smederevo | lay | taken | 4.70 | £13.51 | lost | -£50.00 | 9062 | bet |
+| football | 11:58 | Pss Sleman v Persita Tangerang | Persita Tangerang | back | taken | 1.94 | £48.57 | won | +£21.83 | 2031 | trade |
+| football | 11:58 | Sloga Doboj v Sarajevo | Sarajevo | back | taken | 1.65 | £7.06 | won | +£4.50 | 2031 | trade |
+| football | 11:58 | Bohemians 1905 v Zlin | Bohemians 1905 | back | taken | 1.68 | £24.42 | won | +£8.49 | 2031 | trade |
 | football | 11:58 | Kosova Vushtrri v KF Feronikeli | KF Feronikeli | back | taken | 2.00 | £11.51 | won | +£11.28 | 1842 | trade |
 | football | 11:58 | FK Dubocica v FK Graficar | The Draw | back | taken | 2.26 | £5.00 | lost | -£5.00 | 1842 | trade |
 | football | 11:58 | Buriram Utd v Port FC | Buriram Utd | back | taken | 2.32 | £24.37 | lost | -£24.37 | 1842 | trade |
 | football | 11:58 | Burnley v Preston | Burnley | back | taken | 2.32 | £50.00 | won | +£64.68 | 1842 | trade |
-| football | 11:58 | Burnley v Preston | Burnley | back | taken | 1.76 | £50.00 | closed at 1.31, waiting for the result | - | 2031 | trade |
-| football | 11:58 | Fk Smederevo v FK Backa Topola | The Draw | lay | taken | 4.20 | £15.62 | closed at 1.52, waiting for the result | - | 168 | trade |
-| football | 11:58 | Sloga Doboj v Sarajevo | The Draw | lay | taken | 3.95 | £10.66 | closed at 7.60, waiting for the result | - | 168 | trade |
-| football | 11:58 | Xorazm FK Urganch v Bunyodkor | The Draw | lay | taken | 3.90 | £17.24 | open | - | 168 | trade |
-| football | 11:58 | Bohemians 1905 v Zlin | The Draw | lay | taken | 4.20 | £15.62 | open | - | 168 | trade |
+| football | 11:58 | Fk Smederevo v FK Backa Topola | The Draw | lay | taken | 4.20 | £15.62 | won | +£2.92 | 168 | trade |
+| football | 11:58 | FK Dubocica v FK Graficar | The Draw | lay | taken | 3.65 | £7.50 | won | +£4.86 | 168 | trade |
+| football | 11:58 | Xorazm FK Urganch v Bunyodkor | The Draw | lay | taken | 3.90 | £17.24 | won | +£16.90 | 168 | trade |
+| football | 11:58 | Sloga Doboj v Sarajevo | The Draw | lay | taken | 3.95 | £10.66 | won | +£5.02 | 168 | trade |
+| football | 11:58 | Pss Sleman v Persita Tangerang | The Draw | lay | taken | 4.20 | £15.62 | won | +£13.35 | 168 | trade |
+| football | 11:58 | Burnley v Preston | The Draw | lay | taken | 4.30 | £15.15 | lost | -£15.87 | 168 | trade |
+| football | 11:58 | Bohemians 1905 v Zlin | The Draw | lay | taken | 4.20 | £15.62 | won | +£15.31 | 168 | trade |
 | football | 11:58 | FK Radnicki 1923 v Partizan Belgrade | The Draw | lay | taken | 3.75 | £9.66 | open | - | 168 | trade |
-| football | 11:58 | FK Dubocica v FK Graficar | The Draw | lay | taken | 3.65 | £7.50 | closed at 2.02, waiting for the result | - | 168 | trade |
-| football | 11:58 | Burnley v Preston | The Draw | lay | taken | 4.30 | £15.15 | closed at 2.10, waiting for the result | - | 168 | trade |
-| football | 11:58 | KF Ballkani v Malisheva | The Draw | lay | taken | 3.80 | £2.37 | closed at 3.30, waiting for the result | - | 168 | trade |
+| football | 11:58 | KF Ballkani v Malisheva | The Draw | lay | taken | 3.80 | £2.37 | lost | -£0.36 | 168 | trade |
+| football | 11:58 | Burnley v Preston | Burnley | back | taken | 1.76 | £50.00 | won | +£16.83 | 2031 | trade |
 | football | 11:58 | Polonia Warszawa v Podbeskidzie B-B | Under 2.5 Goals | lay | taken | 2.02 | £49.02 | lost | -£47.64 | 595 | trade |
 | horse racing | 11:58 | Kelso 6th Dec | Middle Please | back | offered | 110.00 | £14.51 | lost | -£14.51 | 4044 | bet |
 | horse racing | 11:59 | Kelso 6th Dec | Step Inside Love | back | offered | 14.00 | £50.00 | lost | -£50.00 | 4044 | bet |
-| horse racing | 12:00 | Kelso 6th Dec | Camden Bard | back | taken | 15.00 | £38.52 | lost | -£35.19 | 11479 | trade |
 | horse racing | 12:00 | Kelso 6th Dec | Dotinthedistance | back | taken | 310.00 | £2.48 | lost | -£2.48 | 9024 | trade |
 | football | 12:00 | Celta Vigo B v Mallorca | 1 - 1 | back | taken | 8.00 | £50.00 | closed at 7.40, waiting for the result | - | 2167 | trade |
 | football | 12:00 | FC Basel v Servette | 1 - 1 | back | taken | 7.80 | £2.92 | closed at 7.20, waiting for the result | - | 2167 | trade |
@@ -887,18 +886,19 @@
 | football | 12:00 | FC Wil v Etoile Carouge | 1 - 1 | back | taken | 9.00 | £19.05 | open | - | 2167 | trade |
 | football | 12:00 | Rapperswil-Jona v Neuchatel Xamax | 1 - 1 | back | taken | 8.40 | £46.58 | open | - | 2167 | trade |
 | football | 12:00 | Muglaspor v Antalyaspor | 1 - 1 | back | taken | 7.00 | £8.41 | open | - | 2167 | trade |
+| horse racing | 12:00 | Kelso 6th Dec | Camden Bard | back | taken | 15.00 | £38.52 | lost | -£35.19 | 11479 | trade |
 | football | 12:00 | Vejle v Hobro | 1 - 0 | back | taken | 8.80 | £24.09 | open | - | 2167 | trade |
 | football | 12:00 | Midtjylland v Silkeborg | 2 - 0 | back | taken | 8.80 | £3.10 | open | - | 2167 | trade |
 | football | 12:00 | Besiktas v Samsunspor | 3 - 0 | back | taken | 9.20 | £50.00 | open | - | 2167 | trade |
-| football | 12:00 | Muglaspor v Antalyaspor | Yes | lay | taken | 1.90 | £10.09 | open | - | 1800 | trade |
+| football | 12:00 | Besiktas v Samsunspor | Yes | lay | taken | 1.98 | £51.02 | lost | -£50.00 | 1800 | trade |
 | football | 12:00 | Kalamata v Levadiakos | 0 - 0 | back | taken | 9.60 | £3.79 | open | - | 2167 | trade |
-| football | 12:00 | Osasuna v Elche | Yes | lay | taken | 1.97 | £14.07 | open | - | 1800 | trade |
-| football | 12:00 | Kalamata v Levadiakos | Yes | lay | taken | 2.00 | £50.00 | open | - | 1800 | trade |
-| football | 12:00 | Genclerbirligi v Eyupspor | No | lay | taken | 1.84 | £59.52 | open | - | 1800 | trade |
-| football | 12:00 | Besiktas v Samsunspor | Yes | lay | taken | 1.98 | £51.02 | open | - | 1800 | trade |
 | football | 12:00 | Genclerbirligi v Eyupspor | 1 - 0 | back | taken | 6.80 | £50.00 | open | - | 2167 | trade |
-| football | 12:00 | Celta Vigo B v Mallorca | Yes | lay | taken | 1.90 | £55.56 | open | - | 1800 | trade |
+| football | 12:00 | Kalamata v Levadiakos | Yes | lay | taken | 2.00 | £50.00 | lost | -£50.00 | 1800 | trade |
+| football | 12:00 | Genclerbirligi v Eyupspor | No | lay | taken | 1.84 | £59.52 | open | - | 1800 | trade |
 | football | 12:00 | FC Nordsjaelland v Lyngby | Yes | lay | taken | 1.71 | £70.42 | open | - | 1800 | trade |
+| football | 12:00 | Celta Vigo B v Mallorca | Yes | lay | taken | 1.90 | £55.56 | open | - | 1800 | trade |
+| football | 12:00 | Osasuna v Elche | Yes | lay | taken | 1.97 | £14.07 | open | - | 1800 | trade |
+| football | 12:00 | Muglaspor v Antalyaspor | Yes | lay | taken | 1.90 | £10.09 | open | - | 1800 | trade |
 | football | 12:00 | Orgryte v Varbergs BoIS | Yes | lay | taken | 1.84 | £59.52 | open | - | 1800 | trade |
 | football | 12:00 | Panserraikos v PAOK B | No | lay | taken | 1.74 | £45.93 | open | - | 1800 | trade |
 | football | 12:00 | Black Bulls v USM Alger | No | lay | taken | 1.90 | £32.69 | won | +£32.04 | 1800 | trade |
@@ -906,48 +906,48 @@
 | football | 12:00 | Vejle v Hobro | No | lay | taken | 2.02 | £6.17 | open | - | 1800 | trade |
 | football | 12:00 | Orgryte v Varbergs BoIS | Varbergs BoIS | back | offered | 3.60 | £6.58 | open | - | 4445 | bet |
 | football | 12:00 | Celta Vigo B v Mallorca | The Draw | back | offered | 3.90 | £13.05 | open | - | 4445 | bet |
-| football | 12:00 | KF Bashkimi Kumanovo v Shkendija | Shkendija | back | taken | 1.26 | £9.98 | open | - | 9408 | bet |
-| football | 12:01 | Pss Sleman v Persita Tangerang | Persita Tangerang | back | taken | 1.91 | £50.00 | open | - | 9412 | bet |
-| football | 12:01 | Buriram Utd v Port FC | Buriram Utd | back | taken | 1.74 | £50.00 | open | - | 9412 | bet |
-| football | 12:01 | Al Orubah v Al Taee | The Draw | back | offered | 3.85 | £50.00 | open | - | 4445 | bet |
+| football | 12:00 | KF Bashkimi Kumanovo v Shkendija | Shkendija | back | taken | 1.26 | £9.98 | lost | -£9.98 | 9408 | bet |
+| football | 12:01 | Pss Sleman v Persita Tangerang | Persita Tangerang | back | taken | 1.91 | £50.00 | lost | -£50.00 | 9412 | bet |
+| football | 12:01 | Buriram Utd v Port FC | Buriram Utd | back | taken | 1.74 | £50.00 | lost | -£50.00 | 9412 | bet |
+| football | 12:01 | Al Orubah v Al Taee | The Draw | back | offered | 3.85 | £50.00 | lost | -£50.00 | 4445 | bet |
 | football | 12:01 | Erzurum BB v Kocaelispor | Under 2.5 Goals | back | taken | 1.17 | £50.00 | lost | -£34.76 | 11014 | trade |
-| football | 12:01 | Batman Petrolspor v Keciorengucu | Over 2.5 Goals | lay | taken | 1.79 | £2.88 | won | +£2.82 | 10933 | trade |
 | football | 12:01 | Batman Petrolspor v Keciorengucu | Under 2.5 Goals | back | taken | 2.28 | £2.26 | won | +£2.83 | 11014 | trade |
-| football | 12:01 | Kosova Vushtrri v KF Feronikeli | KF Feronikeli | back | taken | 1.38 | £6.00 | open | - | 9408 | bet |
-| football | 12:01 | KF Llapi v Drenica Skenderaj | KF Llapi | back | taken | 1.69 | £3.00 | open | - | 9412 | bet |
+| football | 12:01 | Batman Petrolspor v Keciorengucu | Over 2.5 Goals | lay | taken | 1.79 | £2.88 | won | +£2.82 | 10933 | trade |
+| football | 12:01 | Kosova Vushtrri v KF Feronikeli | KF Feronikeli | back | taken | 1.38 | £6.00 | won | +£2.23 | 9408 | bet |
+| football | 12:01 | KF Llapi v Drenica Skenderaj | KF Llapi | back | taken | 1.69 | £3.00 | lost | -£3.00 | 9412 | bet |
 | football | 12:02 | FC Wil v Etoile Carouge | The Draw | back | offered | 4.40 | £5.33 | open | - | 4445 | bet |
-| football | 12:02 | Burnley v Preston | Burnley | back | taken | 1.78 | £50.00 | open | - | 9412 | bet |
+| football | 12:02 | Burnley v Preston | Burnley | back | taken | 1.78 | £50.00 | lost | -£50.00 | 9412 | bet |
 | horse racing | 12:02 | Kelso 6th Dec | Camden Bard | back | offered | 16.00 | £50.00 | lost | -£50.00 | 4044 | bet |
-| football | 12:02 | Sloga Doboj v Sarajevo | Sarajevo | back | taken | 1.65 | £39.00 | open | - | 9412 | bet |
+| football | 12:02 | Sloga Doboj v Sarajevo | Sarajevo | back | taken | 1.65 | £39.00 | won | +£24.84 | 9412 | bet |
 | horse racing | 12:03 | Kelso 6th Dec | Camden Bard | back | taken | 16.50 | £7.87 | lost | -£5.79 | 41 | trade |
 | horse racing | 12:03 | Kelso 6th Dec | Cool Off | back | taken | 50.00 | £19.25 | lost | -£19.25 | 9789 | trade |
 | football | 12:03 | Erzurum BB v Kocaelispor | Under 2.5 Goals | back | taken | 1.16 | £50.00 | lost | -£0.43 | 11681 | trade |
-| football | 12:03 | KF Llapi v Drenica Skenderaj | Over 2.5 Goals | back | taken | 1.27 | £4.08 | closed at 2.26, waiting for the result | - | 10423 | trade |
-| football | 12:03 | FK Dubocica v FK Graficar | FK Dubocica | back | taken | 2.26 | £3.66 | open | - | 9412 | bet |
-| football | 12:03 | Vozdovac v FK Teleoptik Zemun | Vozdovac | back | taken | 1.41 | £50.00 | open | - | 9408 | bet |
-| football | 12:03 | Fk Smederevo v FK Backa Topola | FK Backa Topola | back | taken | 1.82 | £50.00 | open | - | 9412 | bet |
-| football | 12:03 | FC Ararat Yerevan v FC Noah | FC Noah | back | taken | 1.28 | £9.99 | open | - | 9408 | bet |
+| football | 12:03 | KF Llapi v Drenica Skenderaj | Over 2.5 Goals | back | taken | 1.27 | £4.08 | lost | -£1.79 | 10423 | trade |
+| football | 12:03 | FK Dubocica v FK Graficar | FK Dubocica | back | taken | 2.26 | £3.66 | lost | -£3.66 | 9412 | bet |
+| football | 12:03 | Vozdovac v FK Teleoptik Zemun | Vozdovac | back | taken | 1.41 | £50.00 | won | +£20.09 | 9408 | bet |
+| football | 12:03 | Fk Smederevo v FK Backa Topola | FK Backa Topola | back | taken | 1.82 | £50.00 | lost | -£50.00 | 9412 | bet |
+| football | 12:03 | FC Ararat Yerevan v FC Noah | FC Noah | back | taken | 1.28 | £9.99 | won | +£2.74 | 9408 | bet |
 | football | 12:03 | Kosova Vushtrri v KF Feronikeli | Over 2.5 Goals | back | taken | 1.28 | £5.00 | won | +£1.37 | 10423 | trade |
 | football | 12:03 | BSK Bijelo Brdo v Segesta | BSK Bijelo Brdo | back | taken | 2.64 | £50.00 | won | +£80.36 | 1228 | bet |
 | horse racing | 12:04 | Kelso 6th Dec | Jubilate | back | taken | 440.00 | £2.55 | lost | -£2.55 | 9042 | trade |
 | football | 12:04 | BSK Bijelo Brdo v Segesta | Over 2.5 Goals | lay | taken | 4.10 | £16.13 | lost | -£50.00 | 1026 | bet |
-| football | 12:04 | Bohemians 1905 v Zlin | Bohemians 1905 | back | taken | 1.65 | £50.00 | open | - | 9412 | bet |
-| football | 12:05 | Salisbury City v Blackpool | Salisbury City | lay | taken | 4.90 | £12.82 | closed at 4.80, waiting for the result | - | 11416 | trade |
-| football | 12:05 | Ha Noi FC v Hai Phong | Ha Noi FC | lay | taken | 1.52 | £4.31 | open | - | 11416 | trade |
-| football | 12:05 | Ha Noi FC v Hai Phong | The Draw | back | taken | 5.20 | £2.51 | open | - | 11410 | trade |
-| football | 12:05 | Ha Noi FC v Hai Phong | Ha Noi FC | back | taken | 1.93 | £50.00 | lost | -£50.00 | 2163 | trade |
+| football | 12:04 | Bohemians 1905 v Zlin | Bohemians 1905 | back | taken | 1.65 | £50.00 | won | +£31.85 | 9412 | bet |
+| football | 12:05 | Salisbury City v Blackpool | No | lay | taken | 2.54 | £32.47 | lost | -£45.83 | 1920 | trade |
+| football | 12:05 | Ha Noi FC v Hai Phong | No | lay | taken | 2.36 | £36.76 | lost | -£33.00 | 1920 | trade |
 | football | 12:05 | Salisbury City v Blackpool | Blackpool | back | taken | 2.26 | £24.54 | won | +£30.30 | 2163 | trade |
-| football | 12:05 | Ha Noi FC v Hai Phong | No | lay | taken | 2.36 | £36.76 | closed at 1.34, waiting for the result | - | 1920 | trade |
-| football | 12:05 | Salisbury City v Blackpool | No | lay | taken | 2.54 | £32.47 | closed at 1.89, waiting for the result | - | 1920 | trade |
+| football | 12:05 | Ha Noi FC v Hai Phong | Ha Noi FC | back | taken | 1.93 | £50.00 | lost | -£50.00 | 2163 | trade |
+| football | 12:05 | Ha Noi FC v Hai Phong | The Draw | back | taken | 5.20 | £2.51 | lost | -£2.51 | 11410 | trade |
+| football | 12:05 | Ha Noi FC v Hai Phong | Ha Noi FC | lay | taken | 1.52 | £4.31 | lost | -£2.24 | 11416 | trade |
+| football | 12:05 | Salisbury City v Blackpool | Salisbury City | lay | taken | 4.90 | £12.82 | lost | -£0.27 | 11416 | trade |
 | horse racing | 12:05 | Huntingdon 6th Dec | Greatness Awaits | back | offered | 110.00 | £5.16 | lost | -£5.16 | 4044 | bet |
 | horse racing | 12:07 | Huntingdon 6th Dec | A Good Yomp | back | taken | 5.90 | £50.00 | lost | -£40.38 | 11698 | trade |
 | football | 12:07 | Genclerbirligi v Eyupspor | The Draw | back | offered | 4.80 | £50.00 | open | - | 4445 | bet |
 | horse racing | 12:07 | Kelso 6th Dec | Jackson Court | back | taken | 7.80 | £3.35 | won | +£22.32 | 1248 | bet |
 | horse racing | 12:09 | Kelso 6th Dec | Jackson Court | lay | taken | 1.10 | £5.71 | lost | -£0.57 | 11710 | trade |
 | horse racing | 12:09 | Kelso 6th Dec | Jackson Court | back | taken | 1.02 | £50.00 | won | +£0.98 | 11698 | trade |
-| horse racing | 12:10 | Huntingdon 6th Dec | Nobody Told Me | back | taken | 2.66 | £50.00 | won | +£32.34 | 11479 | trade |
+| football | 12:10 | Al Orubah v Al Taee | The Draw | back | taken | 4.00 | £2.44 | lost | -£0.12 | 11410 | trade |
 | football | 12:10 | Al Orubah v Al Taee | Al Orubah | back | taken | 2.40 | £33.54 | won | +£46.02 | 2163 | trade |
-| football | 12:10 | Al Orubah v Al Taee | The Draw | back | taken | 4.00 | £2.44 | closed at 4.20, waiting for the result | - | 11410 | trade |
+| horse racing | 12:10 | Huntingdon 6th Dec | Nobody Told Me | back | taken | 2.66 | £50.00 | won | +£32.34 | 11479 | trade |
 | football | 12:10 | Al Orubah v Al Taee | No | lay | taken | 2.24 | £33.88 | won | +£33.20 | 1920 | trade |
 | football | 12:10 | Al Orubah v Al Taee | Over 2.5 Goals | lay | taken | 1.92 | £13.00 | lost | -£11.96 | 1924 | trade |
 | football | 12:10 | FC Basel v Servette | The Draw | back | offered | 3.65 | £45.67 | open | - | 4445 | bet |
@@ -957,17 +957,17 @@
 | football | 12:11 | BSK Bijelo Brdo v Segesta | Under 2.5 Goals | back | taken | 1.94 | £50.00 | won | +£4.11 | 10423 | trade |
 | football | 12:12 | Arenas Club de Getxo v Lugo | Over 2.5 Goals | lay | taken | 2.22 | £40.98 | won | +£40.16 | 10927 | trade |
 | horse racing | 12:12 | Huntingdon 6th Dec | Nobody Told Me | lay | taken | 2.84 | £27.17 | lost | -£0.39 | 11710 | trade |
-| football | 12:13 | Johor Darul Ta'zim v Kuala Lumpur | Johor Darul Ta'zim | back | taken | 1.05 | £50.00 | open | - | 9048 | bet |
-| football | 12:13 | Ha Noi FC v Hai Phong | Ha Noi FC | lay | taken | 1.52 | £42.13 | closed at 1.52, waiting for the result | - | 11454 | trade |
-| football | 12:13 | Ha Noi FC v Hai Phong | Over 4.5 Goals | back | taken | 4.40 | £28.24 | open | - | 9156 | bet |
-| football | 12:13 | Salisbury City v Blackpool | Over 4.5 Goals | back | taken | 4.40 | £50.00 | open | - | 9156 | bet |
-| horse racing | 12:13 | Huntingdon 6th Dec | Mollys Lad | lay | taken | 3.45 | £11.51 | won | +£11.28 | 4287 | bet |
+| football | 12:13 | Ha Noi FC v Hai Phong | Ha Noi FC | lay | taken | 1.52 | £42.13 | level | £0.00 | 11454 | trade |
 | horse racing | 12:13 | Huntingdon 6th Dec | Greatness Awaits | back | taken | 110.00 | £31.41 | lost | -£31.41 | 9789 | trade |
+| football | 12:13 | Ha Noi FC v Hai Phong | Over 4.5 Goals | back | taken | 4.40 | £28.24 | lost | -£28.24 | 9156 | bet |
+| football | 12:13 | Johor Darul Ta'zim v Kuala Lumpur | Johor Darul Ta'zim | back | taken | 1.05 | £50.00 | won | +£2.45 | 9048 | bet |
+| horse racing | 12:13 | Huntingdon 6th Dec | Mollys Lad | lay | taken | 3.45 | £11.51 | won | +£11.28 | 4287 | bet |
+| football | 12:13 | Salisbury City v Blackpool | Over 4.5 Goals | back | taken | 4.40 | £50.00 | lost | -£50.00 | 9156 | bet |
 | football | 12:13 | Ha Noi FC v Hai Phong | Ha Noi FC | back | taken | 1.96 | £5.86 | lost | -£5.86 | 1842 | trade |
 | football | 12:13 | Salisbury City v Blackpool | Blackpool | back | taken | 2.28 | £2.35 | won | +£2.95 | 1842 | trade |
-| football | 12:13 | Salisbury City v Blackpool | The Draw | lay | taken | 4.70 | £13.51 | open | - | 168 | trade |
-| football | 12:13 | Salisbury City v Blackpool | Blackpool | back | taken | 1.72 | £9.00 | closed at 1.32, waiting for the result | - | 2031 | trade |
+| football | 12:13 | Salisbury City v Blackpool | The Draw | lay | taken | 4.70 | £13.51 | won | +£13.24 | 168 | trade |
 | horse racing | 12:13 | Huntingdon 6th Dec | Asta La Vista | back | taken | 8.60 | £13.00 | lost | -£6.24 | 41 | trade |
+| football | 12:13 | Salisbury City v Blackpool | Blackpool | back | taken | 1.72 | £9.00 | won | +£2.67 | 2031 | trade |
 | football | 12:13 | Polonia Warszawa v Podbeskidzie B-B | Over 2.5 Goals | lay | taken | 2.34 | £37.31 | won | +£36.57 | 10927 | trade |
 | horse racing | 12:13 | Huntingdon 6th Dec | Nobody Told Me | back | offered | 2.92 | £50.00 | won | +£45.08 | 63513 | trade |
 | horse racing | 12:13 | Huntingdon 6th Dec | Mollys Lad | back | taken | 3.40 | £50.00 | lost | -£29.59 | 11698 | trade |
@@ -977,49 +977,49 @@
 | horse racing | 12:15 | Cork 6th Dec | Shestakingchances | back | offered | 230.00 | £50.00 | lost | -£50.00 | 4044 | bet |
 | horse racing | 12:15 | Cork 6th Dec | Miracle Mile | back | offered | 110.00 | £50.00 | lost | -£50.00 | 4044 | bet |
 | horse racing | 12:15 | Cork 6th Dec | Careys Road | back | offered | 18.50 | £50.00 | lost | -£50.00 | 4044 | bet |
-| football | 12:15 | Ha Noi FC v Hai Phong | Ha Noi FC | back | taken | 1.45 | £50.00 | open | - | 9412 | bet |
+| football | 12:15 | Ha Noi FC v Hai Phong | Ha Noi FC | back | taken | 1.45 | £50.00 | won | +£22.05 | 9412 | bet |
 | horse racing | 12:15 | Huntingdon 6th Dec | Nobody Told Me | back | taken | 3.40 | £50.00 | won | +£117.60 | 9800 | bet |
 | horse racing | 12:15 | Cork 6th Dec | Ocean Warrior | back | offered | 60.00 | £50.00 | lost | -£50.00 | 4044 | bet |
-| football | 12:16 | Johor Darul Ta'zim v Kuala Lumpur | Johor Darul Ta'zim | back | taken | 1.03 | £50.00 | open | - | 9408 | bet |
+| football | 12:16 | Johor Darul Ta'zim v Kuala Lumpur | Johor Darul Ta'zim | back | taken | 1.03 | £50.00 | won | +£1.47 | 9408 | bet |
 | football | 12:16 | Dynamo Kiev v Fc Kharkiv | Over 2.5 Goals | lay | taken | 3.50 | £20.00 | lost | -£2.22 | 10927 | trade |
 | football | 12:16 | Arda v Dunav Ruse | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 11014 | trade |
-| football | 12:16 | Salisbury City v Blackpool | Blackpool | back | taken | 1.71 | £50.00 | open | - | 9412 | bet |
+| football | 12:16 | Salisbury City v Blackpool | Blackpool | back | taken | 1.71 | £50.00 | won | +£34.79 | 9412 | bet |
 | horse racing | 12:17 | Huntingdon 6th Dec | Asta La Vista | back | taken | 9.40 | £3.60 | lost | -£3.60 | 1248 | bet |
-| football | 12:18 | Al Orubah v Al Taee | The Draw | lay | taken | 4.20 | £15.62 | closed at 3.75, waiting for the result | - | 168 | trade |
+| football | 12:18 | Al Orubah v Al Taee | The Draw | lay | taken | 4.20 | £15.62 | won | +£13.35 | 168 | trade |
 | football | 12:18 | Al Orubah v Al Taee | The Draw | back | taken | 2.44 | £7.00 | lost | -£7.00 | 1842 | trade |
-| football | 12:18 | Al Orubah v Al Taee | Al Orubah | back | taken | 1.77 | £50.00 | closed at 1.07, waiting for the result | - | 2031 | trade |
-| football | 12:18 | Al Orubah v Al Taee | Al Orubah | lay | taken | 1.80 | £62.50 | open | - | 11947 | bet |
-| football | 12:19 | Xorazm FK Urganch v Bunyodkor | The Draw | back | taken | 3.05 | £50.00 | open | - | 1228 | bet |
-| football | 12:19 | Xorazm FK Urganch v Bunyodkor | Xorazm FK Urganch | back | taken | 2.14 | £50.00 | open | - | 670 | bet |
+| football | 12:18 | Al Orubah v Al Taee | Al Orubah | back | taken | 1.77 | £50.00 | won | +£35.81 | 2031 | trade |
+| football | 12:18 | Al Orubah v Al Taee | Al Orubah | lay | taken | 1.80 | £62.50 | lost | -£50.00 | 11947 | bet |
+| football | 12:19 | Xorazm FK Urganch v Bunyodkor | Xorazm FK Urganch | back | taken | 2.14 | £50.00 | won | +£55.86 | 670 | bet |
+| football | 12:19 | Xorazm FK Urganch v Bunyodkor | The Draw | back | taken | 3.05 | £50.00 | lost | -£50.00 | 1228 | bet |
 | horse racing | 12:20 | Cork 6th Dec | Straight Bourbon | back | taken | 110.00 | £2.18 | won | +£232.87 | 9024 | trade |
-| horse racing | 12:20 | Cork 6th Dec | Watty Dobbin | back | taken | 22.00 | £13.75 | lost | -£11.48 | 11479 | trade |
-| football | 12:20 | Jahn Regensburg v Preussen Munster | Preussen Munster | lay | taken | 3.45 | £6.49 | closed at 3.35, waiting for the result | - | 11416 | trade |
-| football | 12:20 | Wolfsburg v FC Magdeburg | FC Magdeburg | lay | taken | 3.85 | £17.54 | closed at 3.80, waiting for the result | - | 11416 | trade |
-| football | 12:20 | SV Darmstadt v Braunschweig | Braunschweig | lay | taken | 3.20 | £22.73 | closed at 3.10, waiting for the result | - | 11416 | trade |
-| football | 12:20 | St Pauli v FC Heidenheim | The Draw | lay | taken | 4.10 | £16.13 | closed at 4.00, waiting for the result | - | 11416 | trade |
 | football | 12:20 | UTA Arad v FC Voluntari | The Draw | back | taken | 3.85 | £2.93 | closed at 3.85, waiting for the result | - | 11410 | trade |
-| football | 12:20 | UTA Arad v FC Voluntari | The Draw | back | taken | 2.44 | £15.00 | won | +£21.17 | 2163 | trade |
-| football | 12:20 | Wolfsburg v FC Magdeburg | Wolfsburg | back | taken | 2.46 | £50.00 | lost | -£50.00 | 2163 | trade |
+| football | 12:20 | St Pauli v FC Heidenheim | The Draw | lay | taken | 4.10 | £16.13 | closed at 4.00, waiting for the result | - | 11416 | trade |
+| horse racing | 12:20 | Cork 6th Dec | Watty Dobbin | back | taken | 22.00 | £13.75 | lost | -£11.48 | 11479 | trade |
+| football | 12:20 | Wolfsburg v FC Magdeburg | FC Magdeburg | lay | taken | 3.85 | £17.54 | closed at 3.80, waiting for the result | - | 11416 | trade |
+| football | 12:20 | Jahn Regensburg v Preussen Munster | Preussen Munster | lay | taken | 3.45 | £6.49 | closed at 3.35, waiting for the result | - | 11416 | trade |
 | football | 12:20 | Rochefort v Yellow-Red Mechelen | Yellow-Red Mechelen | back | taken | 1.99 | £10.83 | lost | -£10.83 | 2163 | trade |
+| football | 12:20 | SV Darmstadt v Braunschweig | Braunschweig | lay | taken | 3.20 | £22.73 | closed at 3.10, waiting for the result | - | 11416 | trade |
+| football | 12:20 | UTA Arad v FC Voluntari | The Draw | back | taken | 2.44 | £15.00 | won | +£21.17 | 2163 | trade |
 | football | 12:20 | St Pauli v FC Heidenheim | St Pauli | back | taken | 2.46 | £50.00 | lost | -£50.00 | 2163 | trade |
+| football | 12:20 | SV Darmstadt v Braunschweig | The Draw | back | taken | 2.42 | £7.92 | lost | -£7.92 | 2163 | trade |
+| football | 12:20 | Jahn Regensburg v Preussen Munster | Over 2.5 Goals | lay | taken | 1.82 | £30.00 | closed at 2.00, waiting for the result | - | 1924 | trade |
+| football | 12:20 | SV Darmstadt v Braunschweig | Over 2.5 Goals | lay | taken | 1.89 | £13.13 | closed at 5.90, waiting for the result | - | 1924 | trade |
 | football | 12:20 | UTA Arad v FC Voluntari | Over 2.5 Goals | lay | taken | 1.90 | £20.64 | open | - | 1924 | trade |
-| football | 12:20 | Jahn Regensburg v Preussen Munster | Over 2.5 Goals | lay | taken | 1.82 | £30.00 | open | - | 1924 | trade |
-| football | 12:20 | SV Darmstadt v Braunschweig | Over 2.5 Goals | lay | taken | 1.89 | £13.13 | open | - | 1924 | trade |
 | football | 12:20 | Jahn Regensburg v Preussen Munster | No | lay | taken | 2.54 | £32.47 | won | +£31.82 | 1920 | trade |
 | football | 12:20 | Rochefort v Yellow-Red Mechelen | No | lay | taken | 2.50 | £33.33 | open | - | 1920 | trade |
 | football | 12:20 | UTA Arad v FC Voluntari | No | lay | taken | 2.28 | £13.78 | open | - | 1920 | trade |
 | football | 12:20 | SV Darmstadt v Braunschweig | No | lay | taken | 2.42 | £35.21 | open | - | 1920 | trade |
-| football | 12:20 | SV Darmstadt v Braunschweig | The Draw | back | taken | 2.42 | £7.92 | lost | -£7.92 | 2163 | trade |
-| football | 12:20 | Pss Sleman v Persita Tangerang | PSS Sleman | back | taken | 2.22 | £50.00 | open | - | 670 | bet |
-| football | 12:20 | Buriram Utd v Port FC | Buriram Utd | back | taken | 2.64 | £17.92 | open | - | 1228 | bet |
-| football | 12:20 | KF Ballkani v Malisheva | KF Ballkani | back | taken | 2.38 | £6.13 | open | - | 1228 | bet |
-| football | 12:20 | Al Jeel v Al-Anwar Club | Al-Anwar Club | back | taken | 2.76 | £50.00 | open | - | 1228 | bet |
-| football | 12:20 | Buriram Utd v Port FC | Under 2.5 Goals | lay | taken | 4.00 | £2.37 | open | - | 1026 | bet |
+| football | 12:20 | Wolfsburg v FC Magdeburg | Wolfsburg | back | taken | 2.46 | £50.00 | lost | -£50.00 | 2163 | trade |
+| football | 12:20 | Pss Sleman v Persita Tangerang | PSS Sleman | back | taken | 2.22 | £50.00 | won | +£59.78 | 670 | bet |
+| football | 12:20 | Buriram Utd v Port FC | Buriram Utd | back | taken | 2.64 | £17.92 | lost | -£17.92 | 1228 | bet |
+| football | 12:20 | KF Ballkani v Malisheva | KF Ballkani | back | taken | 2.38 | £6.13 | lost | -£6.13 | 1228 | bet |
+| football | 12:20 | Al Jeel v Al-Anwar Club | Al-Anwar Club | back | taken | 2.76 | £50.00 | won | +£86.24 | 1228 | bet |
+| football | 12:20 | Buriram Utd v Port FC | Under 2.5 Goals | lay | taken | 4.00 | £2.37 | lost | -£7.11 | 1026 | bet |
 | football | 12:20 | Xorazm FK Urganch v Bunyodkor | Over 2.5 Goals | lay | taken | 3.45 | £20.41 | lost | -£50.00 | 1026 | bet |
 | football | 12:20 | Pss Sleman v Persita Tangerang | Under 2.5 Goals | lay | taken | 3.40 | £20.83 | won | +£20.42 | 1026 | bet |
 | horse racing | 12:21 | Cork 6th Dec | Bon Bon Fizz | back | taken | 2.30 | £8.86 | lost | -£6.86 | 11698 | trade |
-| football | 12:21 | Al Orubah v Al Taee | Al Orubah | back | taken | 1.78 | £50.00 | open | - | 9412 | bet |
-| football | 12:22 | Burnley v Preston | Under 2.5 Goals | lay | taken | 3.55 | £18.25 | open | - | 1026 | bet |
+| football | 12:21 | Al Orubah v Al Taee | Al Orubah | back | taken | 1.78 | £50.00 | won | +£38.22 | 9412 | bet |
+| football | 12:22 | Burnley v Preston | Under 2.5 Goals | lay | taken | 3.55 | £18.25 | lost | -£46.54 | 1026 | bet |
 | football | 12:22 | Vozdovac v FK Teleoptik Zemun | Under 2.5 Goals | lay | taken | 3.60 | £5.49 | won | +£5.38 | 1026 | bet |
 | horse racing | 12:23 | Cork 6th Dec | Midnight Reign | back | taken | 240.00 | £2.25 | lost | -£2.25 | 41 | trade |
 | horse racing | 12:23 | Cork 6th Dec | Granite Bay | lay | taken | 4.10 | £16.06 | won | +£15.74 | 4287 | bet |
@@ -1045,49 +1045,49 @@
 | football | 12:28 | UTA Arad v FC Voluntari | FC Voluntari | lay | taken | 4.50 | £14.29 | open | - | 9062 | bet |
 | football | 12:28 | St Pauli v FC Heidenheim | FC Heidenheim | lay | taken | 4.20 | £15.62 | open | - | 9062 | bet |
 | football | 12:28 | SV Darmstadt v Braunschweig | Braunschweig | lay | taken | 3.25 | £22.22 | closed at 11.50, waiting for the result | - | 4454 | trade |
-| football | 12:28 | Jahn Regensburg v Preussen Munster | Jahn Regensburg | lay | taken | 2.28 | £39.06 | open | - | 2428 | trade |
-| football | 12:28 | SV Darmstadt v Braunschweig | SV Darmstadt | lay | taken | 2.46 | £34.25 | open | - | 2428 | trade |
+| football | 12:28 | Jahn Regensburg v Preussen Munster | Jahn Regensburg | lay | taken | 2.28 | £39.06 | closed at 4.00, waiting for the result | - | 2428 | trade |
+| football | 12:28 | SV Darmstadt v Braunschweig | SV Darmstadt | lay | taken | 2.46 | £34.25 | closed at 1.35, waiting for the result | - | 2428 | trade |
 | football | 12:28 | UTA Arad v FC Voluntari | UTA Arad | back | taken | 1.93 | £50.00 | closed at 2.20, waiting for the result | - | 2031 | trade |
+| football | 12:28 | Jahn Regensburg v Preussen Munster | The Draw | lay | taken | 3.85 | £17.54 | open | - | 168 | trade |
 | football | 12:28 | Wolfsburg v FC Magdeburg | Wolfsburg | back | taken | 1.95 | £46.00 | closed at 15.00, waiting for the result | - | 2031 | trade |
-| football | 12:28 | St Pauli v FC Heidenheim | The Draw | lay | taken | 4.30 | £15.15 | open | - | 168 | trade |
 | football | 12:28 | UTA Arad v FC Voluntari | The Draw | back | taken | 2.44 | £14.95 | won | +£21.10 | 1842 | trade |
 | football | 12:28 | Wolfsburg v FC Magdeburg | Wolfsburg | back | taken | 2.46 | £50.00 | lost | -£50.00 | 1842 | trade |
 | football | 12:28 | SV Darmstadt v Braunschweig | The Draw | back | taken | 2.38 | £50.00 | lost | -£50.00 | 1842 | trade |
 | football | 12:28 | St Pauli v FC Heidenheim | St Pauli | back | taken | 2.46 | £50.00 | lost | -£50.00 | 1842 | trade |
 | football | 12:28 | UTA Arad v FC Voluntari | The Draw | lay | taken | 3.90 | £17.24 | open | - | 168 | trade |
-| football | 12:28 | Jahn Regensburg v Preussen Munster | The Draw | lay | taken | 3.85 | £17.54 | open | - | 168 | trade |
+| football | 12:28 | St Pauli v FC Heidenheim | St Pauli | back | taken | 1.91 | £9.54 | closed at 5.70, waiting for the result | - | 2031 | trade |
 | football | 12:28 | Wolfsburg v FC Magdeburg | The Draw | lay | taken | 4.40 | £14.71 | open | - | 168 | trade |
 | football | 12:28 | SV Darmstadt v Braunschweig | The Draw | lay | taken | 3.70 | £18.52 | open | - | 168 | trade |
-| football | 12:28 | St Pauli v FC Heidenheim | St Pauli | back | taken | 1.91 | £9.54 | closed at 5.70, waiting for the result | - | 2031 | trade |
+| football | 12:28 | St Pauli v FC Heidenheim | The Draw | lay | taken | 4.30 | £15.15 | open | - | 168 | trade |
 | football | 12:29 | Jahn Regensburg v Preussen Munster | The Draw | back | offered | 3.80 | £50.00 | open | - | 2105 | bet |
 | football | 12:29 | SV Darmstadt v Braunschweig | The Draw | back | offered | 3.65 | £50.00 | open | - | 2105 | bet |
 | football | 12:29 | Heerenveen v Cambuur Leeuwarden | Over 2.5 Goals | lay | taken | 2.14 | £43.86 | lost | -£50.00 | 10927 | trade |
 | football | 12:29 | UTA Arad v FC Voluntari | The Draw | back | offered | 3.80 | £50.00 | open | - | 2105 | bet |
-| football | 12:30 | A.C. Trento S.C.S.D. v Renate | 1 - 0 | back | taken | 9.20 | £3.22 | open | - | 2167 | trade |
-| football | 12:30 | Giana Erminio v Novara | 1 - 1 | back | taken | 6.40 | £41.39 | open | - | 2167 | trade |
-| football | 12:30 | Union Brescia v Juventus B | 1 - 0 | back | taken | 9.20 | £2.00 | open | - | 2167 | trade |
-| football | 12:30 | Sarpsborg v Brann | Any Other Home Win | back | taken | 6.80 | £24.35 | open | - | 2167 | trade |
-| football | 12:30 | AZ Picerno ASD v Foggia | 1 - 0 | back | taken | 9.40 | £2.67 | open | - | 2167 | trade |
-| football | 12:30 | Caratese v Albinoleffe | 1 - 0 | back | taken | 9.40 | £25.39 | open | - | 2167 | trade |
-| football | 12:30 | RZ Pellets WAC v SC Austria Lustenau | 1 - 1 | back | taken | 8.60 | £26.99 | closed at 8.20, waiting for the result | - | 2167 | trade |
-| football | 12:30 | Cosenza v Salernitana | 1 - 1 | back | taken | 7.00 | £8.23 | closed at 7.20, waiting for the result | - | 2167 | trade |
 | football | 12:30 | TS Galaxy FC v Richards Bay FC | 0 - 0 | back | taken | 8.40 | £7.42 | closed at 5.30, waiting for the result | - | 2167 | trade |
-| horse racing | 12:30 | Kelso 6th Dec | No Airs Or Graces | back | taken | 44.00 | £3.65 | lost | -£3.65 | 9024 | trade |
+| football | 12:30 | Cosenza v Salernitana | 1 - 1 | back | taken | 7.00 | £8.23 | closed at 7.20, waiting for the result | - | 2167 | trade |
+| football | 12:30 | RZ Pellets WAC v SC Austria Lustenau | 1 - 1 | back | taken | 8.60 | £26.99 | closed at 8.20, waiting for the result | - | 2167 | trade |
 | football | 12:30 | Ruch Chorzow v Puszcza Niepolomice | 1 - 0 | back | taken | 7.20 | £17.17 | closed at 6.20, waiting for the result | - | 2167 | trade |
-| football | 12:30 | FC Bukovyna v Chernomorets Odesa | 1 - 0 | back | taken | 8.60 | £41.25 | open | - | 2167 | trade |
-| football | 12:30 | AZ Picerno ASD v Foggia | Yes | lay | taken | 1.91 | £22.62 | open | - | 1800 | trade |
-| football | 12:30 | Go Ahead Eagles v FC Twente | Any Other Away Win | back | taken | 4.90 | £50.00 | open | - | 2167 | trade |
-| football | 12:30 | Heracles v Emmen | Yes | lay | taken | 1.76 | £5.69 | open | - | 1800 | trade |
-| football | 12:30 | FC Bukovyna v Chernomorets Odesa | Yes | lay | taken | 1.89 | £53.36 | open | - | 1800 | trade |
-| football | 12:30 | Caratese v Albinoleffe | Yes | lay | taken | 1.98 | £51.02 | open | - | 1800 | trade |
-| football | 12:30 | A.C. Trento S.C.S.D. v Renate | Yes | lay | taken | 1.83 | £25.69 | open | - | 1800 | trade |
-| football | 12:30 | Giana Erminio v Novara | Yes | lay | taken | 1.82 | £5.96 | open | - | 1800 | trade |
-| football | 12:30 | Ruch Chorzow v Puszcza Niepolomice | No | lay | taken | 1.96 | £48.72 | open | - | 1800 | trade |
-| football | 12:30 | Cosenza v Salernitana | Yes | lay | taken | 1.93 | £53.76 | open | - | 1800 | trade |
+| football | 12:30 | AZ Picerno ASD v Foggia | 1 - 0 | back | taken | 9.40 | £2.67 | open | - | 2167 | trade |
+| football | 12:30 | Sarpsborg v Brann | Any Other Home Win | back | taken | 6.80 | £24.35 | open | - | 2167 | trade |
+| football | 12:30 | Union Brescia v Juventus B | 1 - 0 | back | taken | 9.20 | £2.00 | open | - | 2167 | trade |
+| football | 12:30 | Giana Erminio v Novara | 1 - 1 | back | taken | 6.40 | £41.39 | open | - | 2167 | trade |
+| football | 12:30 | A.C. Trento S.C.S.D. v Renate | 1 - 0 | back | taken | 9.20 | £3.22 | open | - | 2167 | trade |
+| football | 12:30 | Caratese v Albinoleffe | 1 - 0 | back | taken | 9.40 | £25.39 | open | - | 2167 | trade |
+| horse racing | 12:30 | Kelso 6th Dec | No Airs Or Graces | back | taken | 44.00 | £3.65 | lost | -£3.65 | 9024 | trade |
 | football | 12:30 | FC Eindhoven v Roda JC | 1 - 1 | back | taken | 8.60 | £10.13 | open | - | 2167 | trade |
-| football | 12:30 | TS Galaxy FC v Richards Bay FC | No | lay | taken | 1.87 | £9.75 | open | - | 1800 | trade |
+| football | 12:30 | FC Bukovyna v Chernomorets Odesa | 1 - 0 | back | taken | 8.60 | £41.25 | open | - | 2167 | trade |
 | football | 12:30 | SV Ried v WSG Wattens | 1 - 1 | back | taken | 8.20 | £42.96 | open | - | 2167 | trade |
+| football | 12:30 | Cosenza v Salernitana | Yes | lay | taken | 1.93 | £53.76 | lost | -£50.00 | 1800 | trade |
+| football | 12:30 | Caratese v Albinoleffe | Yes | lay | taken | 1.98 | £51.02 | lost | -£50.00 | 1800 | trade |
+| football | 12:30 | FC Bukovyna v Chernomorets Odesa | Yes | lay | taken | 1.89 | £53.36 | lost | -£47.49 | 1800 | trade |
+| football | 12:30 | TS Galaxy FC v Richards Bay FC | No | lay | taken | 1.87 | £9.75 | open | - | 1800 | trade |
+| football | 12:30 | AZ Picerno ASD v Foggia | Yes | lay | taken | 1.91 | £22.62 | open | - | 1800 | trade |
 | football | 12:30 | Union Brescia v Juventus B | Yes | lay | taken | 1.91 | £5.59 | open | - | 1800 | trade |
+| football | 12:30 | Giana Erminio v Novara | Yes | lay | taken | 1.82 | £5.96 | open | - | 1800 | trade |
+| football | 12:30 | A.C. Trento S.C.S.D. v Renate | Yes | lay | taken | 1.83 | £25.69 | open | - | 1800 | trade |
+| football | 12:30 | Ruch Chorzow v Puszcza Niepolomice | No | lay | taken | 1.96 | £48.72 | open | - | 1800 | trade |
+| football | 12:30 | Heracles v Emmen | Yes | lay | taken | 1.76 | £5.69 | open | - | 1800 | trade |
+| football | 12:30 | Go Ahead Eagles v FC Twente | Any Other Away Win | back | taken | 4.90 | £50.00 | open | - | 2167 | trade |
 | football | 12:30 | Portimonense v Felgueiras | Under 2.5 Goals | back | taken | 1.02 | £2.50 | won | +£0.05 | 11014 | trade |
 | horse racing | 12:30 | Cork 6th Dec | Straight Bourbon | back | taken | 1.18 | £50.00 | won | +£8.82 | 11698 | trade |
 | football | 12:30 | Chiangrai Utd v Ayutthaya United | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 11014 | trade |
@@ -1102,15 +1102,15 @@
 | football | 12:32 | Arenas Club de Getxo v Lugo | Under 2.5 Goals | back | taken | 2.16 | £50.00 | won | +£56.84 | 11014 | trade |
 | football | 12:32 | Rochefort v Yellow-Red Mechelen | Yellow-Red Mechelen | back | taken | 1.50 | £50.00 | open | - | 9412 | bet |
 | horse racing | 12:32 | Kelso 6th Dec | Divine Diva | lay | taken | 2.62 | £30.86 | won | +£0.23 | 11710 | trade |
-| horse racing | 12:33 | Kelso 6th Dec | Changemyluck | back | taken | 12.50 | £10.45 | lost | -£5.90 | 41 | trade |
-| horse racing | 12:33 | Kelso 6th Dec | Clovelly Charm | lay | taken | 4.00 | £16.67 | lost | -£50.00 | 4287 | bet |
-| football | 12:33 | Al-Ula FC v Al-Saqer FC | Al-Ula FC | back | taken | 1.30 | £50.00 | open | - | 9048 | bet |
+| football | 12:33 | Al-Ula FC v Al-Saqer FC | Al-Ula FC | lay | taken | 1.32 | £156.25 | open | - | 11947 | bet |
 | football | 12:33 | Al-Ula FC v Al-Saqer FC | Over 4.5 Goals | back | taken | 4.80 | £50.00 | open | - | 9156 | bet |
 | horse racing | 12:33 | Kelso 6th Dec | No Airs Or Graces | back | taken | 44.00 | £14.45 | lost | -£14.45 | 9789 | trade |
-| football | 12:33 | Al-Ula FC v Al-Saqer FC | Al-Ula FC | lay | taken | 1.32 | £156.25 | open | - | 11947 | bet |
+| horse racing | 12:33 | Kelso 6th Dec | Clovelly Charm | lay | taken | 4.00 | £16.67 | lost | -£50.00 | 4287 | bet |
+| horse racing | 12:33 | Kelso 6th Dec | Changemyluck | back | taken | 12.50 | £10.45 | lost | -£5.90 | 41 | trade |
+| football | 12:33 | Al-Ula FC v Al-Saqer FC | Al-Ula FC | back | taken | 1.30 | £50.00 | open | - | 9048 | bet |
 | football | 12:33 | Polonia Warszawa v Podbeskidzie B-B | Under 2.5 Goals | back | taken | 1.25 | £9.45 | won | +£2.32 | 11014 | trade |
 | horse racing | 12:33 | Kelso 6th Dec | Clovelly Charm | back | offered | 4.50 | £50.00 | won | +£122.50 | 63513 | trade |
-| tennis | 12:33 | Joshu Charlton v Gannon | Joshua Charlton | lay | taken | 2.18 | £42.37 | closed at 2.12, waiting for the result | - | 475 | trade |
+| tennis | 12:33 | Joshu Charlton v Gannon | Joshua Charlton | lay | taken | 2.18 | £42.37 | lost | -£39.12 | 475 | trade |
 | football | 12:34 | Jahn Regensburg v Preussen Munster | Jahn Regensburg | back | taken | 2.20 | £50.00 | open | - | 9412 | bet |
 | horse racing | 12:34 | Kelso 6th Dec | Double Annie | lay | taken | 4.10 | £16.13 | won | +£0.38 | 11710 | trade |
 | horse racing | 12:35 | Huntingdon 6th Dec | Red Acres Max | lay | taken | 1.78 | £64.10 | won | +£13.82 | 11710 | trade |
@@ -1129,19 +1129,18 @@
 | horse racing | 12:43 | Huntingdon 6th Dec | Mister Realistic | back | taken | 27.00 | £2.66 | won | +£18.78 | 41 | trade |
 | horse racing | 12:43 | Huntingdon 6th Dec | Moments Away | lay | taken | 4.50 | £14.29 | won | +£14.00 | 4287 | bet |
 | horse racing | 12:43 | Huntingdon 6th Dec | Red Acres Max | back | taken | 1.73 | £21.70 | lost | -£0.61 | 11518 | trade |
-| tennis | 12:43 | Sperle v Hrazdil | John Sperle | lay | taken | 2.34 | £34.90 | closed at 3.55, waiting for the result | - | 475 | trade |
+| tennis | 12:43 | Sperle v Hrazdil | John Sperle | lay | taken | 2.34 | £34.90 | lost | -£15.73 | 475 | trade |
 | football | 12:43 | Heerenveen v Cambuur Leeuwarden | Under 2.5 Goals | back | taken | 1.48 | £50.00 | won | +£1.71 | 11681 | trade |
 | horse racing | 12:44 | Huntingdon 6th Dec | Mister Realistic | back | taken | 28.00 | £3.36 | won | +£39.91 | 9042 | trade |
 | football | 12:45 | Pogon Szczecin v Gornik Zabrze | Yes | lay | taken | 1.84 | £59.52 | open | - | 1800 | trade |
 | football | 12:45 | Pogon Szczecin v Gornik Zabrze | 1 - 1 | back | taken | 7.00 | £43.55 | open | - | 2167 | trade |
-| football | 12:45 | FC Ararat Yerevan v FC Noah | Under 2.5 Goals | back | taken | 1.25 | £50.00 | closed at 1.24, waiting for the result | - | 10423 | trade |
+| football | 12:45 | FC Ararat Yerevan v FC Noah | Under 2.5 Goals | back | taken | 1.25 | £50.00 | won | +£0.40 | 10423 | trade |
 | horse racing | 12:46 | Cork 6th Dec | Tommie K | back | offered | 560.00 | £41.36 | lost | -£41.36 | 4044 | bet |
-| cricket | 12:46 | Muscat Thunders v Yalla Shabab Giants | Muscat Thunders | lay | taken | 4.00 | £16.67 | open | - | 10636 | trade |
+| cricket | 12:46 | Muscat Thunders v Yalla Shabab Giants | Muscat Thunders | lay | taken | 4.00 | £16.67 | won | +£16.33 | 10636 | trade |
 | football | 12:46 | Pogon Szczecin v Gornik Zabrze | The Draw | back | offered | 3.40 | £50.00 | open | - | 4445 | bet |
 | horse racing | 12:47 | Huntingdon 6th Dec | Moments Away | back | taken | 7.40 | £25.09 | lost | -£25.09 | 1248 | bet |
 | football | 12:49 | Heerenveen v Cambuur Leeuwarden | Over 2.5 Goals | lay | taken | 4.20 | £15.62 | lost | -£50.00 | 10933 | trade |
 | football | 12:49 | Heerenveen v Cambuur Leeuwarden | Under 2.5 Goals | back | taken | 1.32 | £50.00 | lost | -£50.00 | 11014 | trade |
-| football | 12:50 | FC Basel v Servette | The Draw | back | taken | 2.46 | £22.00 | won | +£31.48 | 2163 | trade |
 | horse racing | 12:50 | Cork 6th Dec | Zagor | back | taken | 5.70 | £22.11 | lost | -£17.17 | 9024 | trade |
 | football | 12:50 | FC Nordsjaelland v Lyngby | Lyngby | back | taken | 10.00 | £4.61 | open | - | 11410 | trade |
 | football | 12:50 | Kalamata v Levadiakos | Kalamata | back | taken | 2.96 | £29.34 | closed at 3.05, waiting for the result | - | 11410 | trade |
@@ -1151,43 +1150,44 @@
 | football | 12:50 | FC Basel v Servette | Servette | back | taken | 2.68 | £26.05 | closed at 2.76, waiting for the result | - | 11410 | trade |
 | football | 12:50 | Celta Vigo B v Mallorca | Celta Vigo B | back | taken | 4.10 | £50.00 | closed at 4.20, waiting for the result | - | 11410 | trade |
 | football | 12:50 | Muglaspor v Antalyaspor | Muglaspor | back | taken | 3.20 | £22.46 | closed at 3.30, waiting for the result | - | 11410 | trade |
-| football | 12:50 | Orgryte v Varbergs BoIS | Orgryte | lay | taken | 2.24 | £10.00 | closed at 2.20, waiting for the result | - | 11416 | trade |
-| football | 12:50 | FC Wil v Etoile Carouge | The Draw | back | taken | 3.90 | £5.48 | closed at 4.10, waiting for the result | - | 11410 | trade |
-| football | 12:50 | Orgryte v Varbergs BoIS | The Draw | back | taken | 3.50 | £21.84 | closed at 3.65, waiting for the result | - | 11410 | trade |
+| football | 12:50 | Rapperswil-Jona v Neuchatel Xamax | The Draw | back | taken | 3.85 | £4.67 | closed at 3.95, waiting for the result | - | 11410 | trade |
 | football | 12:50 | Panserraikos v PAOK B | Panserraikos | back | taken | 1.33 | £3.00 | closed at 1.37, waiting for the result | - | 11410 | trade |
-| football | 12:50 | Black Bulls v USM Alger | Black Bulls | lay | taken | 3.55 | £4.03 | closed at 3.35, waiting for the result | - | 11416 | trade |
+| football | 12:50 | Orgryte v Varbergs BoIS | The Draw | back | taken | 3.50 | £21.84 | closed at 3.65, waiting for the result | - | 11410 | trade |
+| football | 12:50 | Black Bulls v USM Alger | The Draw | back | taken | 2.04 | £6.77 | won | +£6.90 | 2163 | trade |
+| football | 12:50 | Osasuna v Elche | The Draw | lay | taken | 3.80 | £17.86 | closed at 3.75, waiting for the result | - | 11416 | trade |
 | football | 12:50 | Midtjylland v Silkeborg | Midtjylland | lay | taken | 1.32 | £88.88 | closed at 1.31, waiting for the result | - | 11416 | trade |
 | football | 12:50 | FC Basel v Servette | FC Basel | lay | taken | 2.82 | £27.47 | closed at 2.74, waiting for the result | - | 11416 | trade |
 | football | 12:50 | Vejle v Hobro | Vejle | lay | taken | 1.37 | £135.14 | closed at 1.36, waiting for the result | - | 11416 | trade |
 | football | 12:50 | Muglaspor v Antalyaspor | Antalyaspor | lay | taken | 2.58 | £18.00 | closed at 2.54, waiting for the result | - | 11416 | trade |
 | football | 12:50 | FC Wil v Etoile Carouge | FC Wil | lay | taken | 2.28 | £9.38 | closed at 2.22, waiting for the result | - | 11416 | trade |
-| football | 12:50 | Black Bulls v USM Alger | The Draw | back | taken | 2.04 | £6.77 | open | - | 2163 | trade |
-| football | 12:50 | Rapperswil-Jona v Neuchatel Xamax | The Draw | back | taken | 3.85 | £4.67 | closed at 3.95, waiting for the result | - | 11410 | trade |
-| football | 12:50 | Orgryte v Varbergs BoIS | The Draw | back | taken | 2.32 | £46.00 | open | - | 2163 | trade |
-| football | 12:50 | Osasuna v Elche | The Draw | lay | taken | 3.80 | £17.86 | closed at 3.75, waiting for the result | - | 11416 | trade |
-| football | 12:50 | Genclerbirligi v Eyupspor | Genclerbirligi | back | taken | 2.00 | £40.00 | lost | -£40.00 | 2163 | trade |
-| football | 12:50 | Muglaspor v Antalyaspor | The Draw | back | taken | 2.26 | £19.00 | open | - | 2163 | trade |
+| football | 12:50 | Orgryte v Varbergs BoIS | Orgryte | lay | taken | 2.24 | £10.00 | closed at 2.20, waiting for the result | - | 11416 | trade |
+| football | 12:50 | Black Bulls v USM Alger | Black Bulls | lay | taken | 3.55 | £4.03 | closed at 3.35, waiting for the result | - | 11416 | trade |
+| football | 12:50 | FC Wil v Etoile Carouge | The Draw | back | taken | 3.90 | £5.48 | closed at 4.10, waiting for the result | - | 11410 | trade |
+| football | 12:50 | Orgryte v Varbergs BoIS | The Draw | back | taken | 2.32 | £46.00 | lost | -£46.00 | 2163 | trade |
+| football | 12:50 | Muglaspor v Antalyaspor | Under 2.5 Goals | lay | taken | 1.84 | £43.50 | open | - | 1924 | trade |
+| football | 12:50 | Celta Vigo B v Mallorca | The Draw | back | taken | 2.40 | £21.52 | won | +£29.53 | 2163 | trade |
 | football | 12:50 | Osasuna v Elche | No | lay | taken | 2.04 | £6.81 | open | - | 1920 | trade |
-| football | 12:50 | Kalamata v Levadiakos | Yes | lay | taken | 2.04 | £17.43 | open | - | 1920 | trade |
 | football | 12:50 | Genclerbirligi v Eyupspor | Yes | lay | taken | 2.26 | £4.97 | open | - | 1920 | trade |
 | football | 12:50 | FC Nordsjaelland v Lyngby | No | lay | taken | 2.50 | £33.33 | open | - | 1920 | trade |
-| football | 12:50 | Vejle v Hobro | Yes | lay | taken | 2.14 | £43.86 | open | - | 1920 | trade |
-| football | 12:50 | Muglaspor v Antalyaspor | No | lay | taken | 2.14 | £2.10 | open | - | 1920 | trade |
-| football | 12:50 | Besiktas v Samsunspor | No | lay | taken | 2.08 | £46.30 | closed at 1.29, waiting for the result | - | 1920 | trade |
-| football | 12:50 | Orgryte v Varbergs BoIS | No | lay | taken | 2.18 | £42.37 | closed at 2.00, waiting for the result | - | 1920 | trade |
-| football | 12:50 | Midtjylland v Silkeborg | No | lay | taken | 2.10 | £45.45 | won | +£44.55 | 1920 | trade |
 | football | 12:50 | Celta Vigo B v Mallorca | No | lay | taken | 2.20 | £41.67 | open | - | 1920 | trade |
-| football | 12:50 | Osasuna v Elche | Under 2.5 Goals | lay | taken | 1.88 | £56.59 | open | - | 1924 | trade |
+| football | 12:50 | Vejle v Hobro | Yes | lay | taken | 2.14 | £43.86 | open | - | 1920 | trade |
+| football | 12:50 | Orgryte v Varbergs BoIS | No | lay | taken | 2.18 | £42.37 | closed at 2.00, waiting for the result | - | 1920 | trade |
+| football | 12:50 | Besiktas v Samsunspor | No | lay | taken | 2.08 | £46.30 | won | +£31.29 | 1920 | trade |
+| football | 12:50 | Midtjylland v Silkeborg | No | lay | taken | 2.10 | £45.45 | won | +£44.55 | 1920 | trade |
+| football | 12:50 | Black Bulls v USM Alger | Yes | lay | taken | 2.32 | £23.74 | lost | -£31.34 | 1920 | trade |
+| football | 12:50 | Kalamata v Levadiakos | Yes | lay | taken | 2.04 | £17.43 | lost | -£18.13 | 1920 | trade |
+| football | 12:50 | Muglaspor v Antalyaspor | No | lay | taken | 2.14 | £2.10 | open | - | 1920 | trade |
 | football | 12:50 | Genclerbirligi v Eyupspor | Over 2.5 Goals | lay | taken | 1.95 | £52.63 | open | - | 1924 | trade |
 | football | 12:50 | Celta Vigo B v Mallorca | Over 2.5 Goals | lay | taken | 1.97 | £20.03 | open | - | 1924 | trade |
-| football | 12:50 | Muglaspor v Antalyaspor | Under 2.5 Goals | lay | taken | 1.84 | £43.50 | open | - | 1924 | trade |
+| football | 12:50 | Muglaspor v Antalyaspor | The Draw | back | taken | 2.26 | £19.00 | won | +£23.46 | 2163 | trade |
 | football | 12:50 | FC Wil v Etoile Carouge | Over 2.5 Goals | lay | taken | 1.68 | £2.13 | open | - | 1924 | trade |
-| football | 12:50 | Black Bulls v USM Alger | Yes | lay | taken | 2.32 | £23.74 | lost | -£31.34 | 1920 | trade |
 | football | 12:50 | Orgryte v Varbergs BoIS | Over 2.5 Goals | lay | taken | 2.00 | £38.00 | open | - | 1924 | trade |
-| football | 12:50 | Panserraikos v PAOK B | Over 2.5 Goals | lay | taken | 2.04 | £4.00 | open | - | 1924 | trade |
-| football | 12:50 | Osasuna v Elche | The Draw | back | taken | 2.28 | £50.00 | open | - | 2163 | trade |
-| football | 12:50 | Kalamata v Levadiakos | The Draw | back | taken | 2.14 | £13.94 | open | - | 2163 | trade |
-| football | 12:50 | Celta Vigo B v Mallorca | The Draw | back | taken | 2.40 | £21.52 | open | - | 2163 | trade |
+| football | 12:50 | Osasuna v Elche | Under 2.5 Goals | lay | taken | 1.88 | £56.59 | open | - | 1924 | trade |
+| football | 12:50 | Panserraikos v PAOK B | Over 2.5 Goals | lay | taken | 2.04 | £4.00 | lost | -£4.16 | 1924 | trade |
+| football | 12:50 | Genclerbirligi v Eyupspor | Genclerbirligi | back | taken | 2.00 | £40.00 | lost | -£40.00 | 2163 | trade |
+| football | 12:50 | FC Basel v Servette | The Draw | back | taken | 2.46 | £22.00 | won | +£31.48 | 2163 | trade |
+| football | 12:50 | Osasuna v Elche | The Draw | back | taken | 2.28 | £50.00 | lost | -£50.00 | 2163 | trade |
+| football | 12:50 | Kalamata v Levadiakos | The Draw | back | taken | 2.14 | £13.94 | lost | -£13.94 | 2163 | trade |
 | horse racing | 12:50 | Huntingdon 6th Dec | Mister Realistic | back | taken | 2.44 | £2.34 | won | +£3.25 | 11698 | trade |
 | football | 12:50 | St Pauli v FC Heidenheim | St Pauli | back | taken | 2.36 | £25.42 | open | - | 670 | bet |
 | football | 12:50 | Wolfsburg v FC Magdeburg | Wolfsburg | back | taken | 2.24 | £50.00 | open | - | 670 | bet |
@@ -1203,17 +1203,17 @@
 | horse racing | 12:54 | Cork 6th Dec | Kildinan Lass | back | taken | 210.00 | £3.37 | lost | -£3.37 | 9042 | trade |
 | football | 12:54 | BSK Bijelo Brdo v Segesta | Over 2.5 Goals | lay | taken | 1.86 | £58.14 | lost | -£50.00 | 10927 | trade |
 | horse racing | 12:55 | Cork 6th Dec | The Wager | lay | taken | 2.06 | £47.17 | lost | -£1.39 | 11710 | trade |
-| football | 12:55 | Al-Ula FC v Al-Saqer FC | Under 2.5 Goals | lay | taken | 3.65 | £18.87 | open | - | 1026 | bet |
-| football | 12:55 | Buriram Utd v Port FC | Under 2.5 Goals | lay | taken | 2.16 | £43.10 | closed at 2.18, waiting for the result | - | 595 | trade |
-| football | 12:55 | Buriram Utd v Port FC | Over 2.5 Goals | back | taken | 1.87 | £50.00 | open | - | 847 | bet |
+| football | 12:55 | Al-Ula FC v Al-Saqer FC | Under 2.5 Goals | lay | taken | 3.65 | £18.87 | won | +£18.49 | 1026 | bet |
+| football | 12:55 | Buriram Utd v Port FC | Under 2.5 Goals | lay | taken | 2.16 | £43.10 | lost | -£19.69 | 595 | trade |
+| football | 12:55 | Buriram Utd v Port FC | Over 2.5 Goals | back | taken | 1.87 | £50.00 | lost | -£50.00 | 847 | bet |
 | football | 12:55 | Xorazm FK Urganch v Bunyodkor | Over 2.5 Goals | lay | taken | 2.34 | £37.31 | lost | -£50.00 | 595 | trade |
 | football | 12:55 | Xorazm FK Urganch v Bunyodkor | Under 2.5 Goals | back | taken | 1.75 | £50.00 | lost | -£50.00 | 847 | bet |
-| football | 12:55 | KF Ballkani v Malisheva | Under 2.5 Goals | back | taken | 1.71 | £2.00 | open | - | 847 | bet |
+| football | 12:55 | KF Ballkani v Malisheva | Under 2.5 Goals | back | taken | 1.71 | £2.00 | won | +£1.39 | 847 | bet |
 | horse racing | 12:56 | Cork 6th Dec | Broadway Ted | back | taken | 3.95 | £50.00 | lost | -£32.46 | 11698 | trade |
-| football | 12:56 | KF Llapi v Drenica Skenderaj | Over 2.5 Goals | lay | taken | 2.46 | £26.24 | closed at 1.82, waiting for the result | - | 595 | trade |
-| football | 12:56 | KF Llapi v Drenica Skenderaj | Under 2.5 Goals | back | taken | 1.69 | £38.20 | open | - | 847 | bet |
-| football | 12:57 | Burnley v Preston | Over 2.5 Goals | back | taken | 1.98 | £32.11 | open | - | 847 | bet |
-| football | 12:57 | Burnley v Preston | Under 2.5 Goals | lay | taken | 2.02 | £21.13 | closed at 2.28, waiting for the result | - | 595 | trade |
+| football | 12:56 | KF Llapi v Drenica Skenderaj | Over 2.5 Goals | lay | taken | 2.46 | £26.24 | won | +£22.07 | 595 | trade |
+| football | 12:56 | KF Llapi v Drenica Skenderaj | Under 2.5 Goals | back | taken | 1.69 | £38.20 | won | +£25.83 | 847 | bet |
+| football | 12:57 | Burnley v Preston | Over 2.5 Goals | back | taken | 1.98 | £32.11 | lost | -£32.11 | 847 | bet |
+| football | 12:57 | Burnley v Preston | Under 2.5 Goals | lay | taken | 2.02 | £21.13 | won | +£2.36 | 595 | trade |
 | football | 12:57 | FK Dubocica v FK Graficar | Over 2.5 Goals | lay | taken | 2.44 | £34.72 | lost | -£50.00 | 595 | trade |
 | football | 12:57 | FK Dubocica v FK Graficar | Under 2.5 Goals | back | taken | 1.70 | £50.00 | lost | -£50.00 | 847 | bet |
 | football | 12:58 | Celta Vigo B v Mallorca | Celta Vigo B | lay | taken | 4.20 | £15.62 | open | - | 9062 | bet |
@@ -1226,42 +1226,42 @@
 | football | 12:58 | Panserraikos v PAOK B | Panserraikos | back | taken | 1.32 | £50.00 | open | - | 9048 | bet |
 | football | 12:58 | Osasuna v Elche | Elche | lay | taken | 4.90 | £12.82 | open | - | 9062 | bet |
 | football | 12:58 | Genclerbirligi v Eyupspor | Over 4.5 Goals | back | taken | 7.40 | £5.09 | open | - | 9156 | bet |
-| football | 12:58 | Muglaspor v Antalyaspor | Muglaspor | lay | taken | 3.30 | £6.71 | open | - | 11454 | trade |
-| football | 12:58 | Panserraikos v PAOK B | Panserraikos | lay | taken | 1.36 | £85.01 | open | - | 11947 | bet |
+| football | 12:58 | Midtjylland v Silkeborg | Midtjylland | lay | taken | 1.32 | £156.25 | closed at 1.34, waiting for the result | - | 11454 | trade |
 | football | 12:58 | FC Basel v Servette | Over 4.5 Goals | back | taken | 5.90 | £17.98 | open | - | 9156 | bet |
 | football | 12:58 | Vejle v Hobro | Over 4.5 Goals | back | taken | 5.00 | £21.86 | open | - | 9156 | bet |
 | football | 12:58 | FC Wil v Etoile Carouge | Over 4.5 Goals | back | taken | 5.10 | £12.55 | open | - | 9156 | bet |
 | football | 12:58 | Panserraikos v PAOK B | Over 4.5 Goals | back | taken | 6.80 | £11.78 | open | - | 9156 | bet |
+| football | 12:58 | Muglaspor v Antalyaspor | Muglaspor | lay | taken | 3.30 | £6.71 | open | - | 11454 | trade |
 | football | 12:58 | Kalamata v Levadiakos | Levadiakos | lay | taken | 2.94 | £12.65 | closed at 11.50, waiting for the result | - | 4454 | trade |
-| football | 12:58 | Midtjylland v Silkeborg | Midtjylland | lay | taken | 1.32 | £156.25 | closed at 1.34, waiting for the result | - | 11454 | trade |
 | football | 12:58 | Vejle v Hobro | Vejle | lay | taken | 1.37 | £80.25 | closed at 1.42, waiting for the result | - | 11454 | trade |
 | football | 12:58 | FC Nordsjaelland v Lyngby | FC Nordsjaelland | lay | taken | 1.33 | £151.52 | open | - | 11947 | bet |
 | football | 12:58 | FC Basel v Servette | Servette | lay | taken | 2.74 | £20.00 | open | - | 11947 | bet |
+| football | 12:58 | Panserraikos v PAOK B | Panserraikos | lay | taken | 1.36 | £85.01 | open | - | 11947 | bet |
 | football | 12:58 | Midtjylland v Silkeborg | Over 4.5 Goals | back | taken | 4.10 | £50.00 | open | - | 9156 | bet |
 | football | 12:58 | FC Wil v Etoile Carouge | Etoile Carouge | lay | taken | 3.30 | £21.74 | closed at 12.00, waiting for the result | - | 4454 | trade |
-| football | 12:58 | Osasuna v Elche | The Draw | back | taken | 2.28 | £50.00 | open | - | 1842 | trade |
+| football | 12:58 | Celta Vigo B v Mallorca | The Draw | back | taken | 2.40 | £21.47 | won | +£29.46 | 1842 | trade |
 | football | 12:58 | Muglaspor v Antalyaspor | Antalyaspor | lay | taken | 2.58 | £31.65 | open | - | 4454 | trade |
-| football | 12:58 | Kalamata v Levadiakos | The Draw | lay | taken | 3.20 | £6.87 | open | - | 168 | trade |
-| football | 12:58 | FC Basel v Servette | The Draw | lay | taken | 3.75 | £18.18 | open | - | 168 | trade |
 | football | 12:58 | Celta Vigo B v Mallorca | The Draw | lay | taken | 3.85 | £17.54 | open | - | 168 | trade |
 | football | 12:58 | Muglaspor v Antalyaspor | The Draw | lay | taken | 3.40 | £20.83 | open | - | 168 | trade |
 | football | 12:58 | Rapperswil-Jona v Neuchatel Xamax | The Draw | lay | taken | 3.95 | £16.95 | open | - | 168 | trade |
 | football | 12:58 | FC Wil v Etoile Carouge | The Draw | lay | taken | 4.10 | £16.13 | open | - | 168 | trade |
 | football | 12:58 | Orgryte v Varbergs BoIS | The Draw | lay | taken | 3.60 | £19.23 | open | - | 168 | trade |
+| football | 12:58 | Osasuna v Elche | The Draw | lay | taken | 3.80 | £17.86 | closed at 17.00, waiting for the result | - | 168 | trade |
 | football | 12:58 | Black Bulls v USM Alger | The Draw | lay | taken | 3.30 | £21.74 | open | - | 168 | trade |
-| football | 12:58 | Kalamata v Levadiakos | The Draw | back | taken | 2.14 | £13.94 | open | - | 1842 | trade |
-| football | 12:58 | Celta Vigo B v Mallorca | The Draw | back | taken | 2.40 | £21.47 | open | - | 1842 | trade |
-| football | 12:58 | Muglaspor v Antalyaspor | The Draw | back | taken | 2.24 | £18.00 | open | - | 1842 | trade |
-| football | 12:58 | Orgryte v Varbergs BoIS | The Draw | back | taken | 2.30 | £29.95 | open | - | 1842 | trade |
-| football | 12:58 | Black Bulls v USM Alger | The Draw | back | taken | 2.04 | £27.76 | open | - | 1842 | trade |
+| football | 12:58 | FC Basel v Servette | FC Basel | lay | taken | 2.82 | £27.47 | closed at 3.35, waiting for the result | - | 4454 | trade |
 | football | 12:58 | Genclerbirligi v Eyupspor | Genclerbirligi | back | taken | 2.00 | £39.94 | lost | -£39.94 | 1842 | trade |
 | football | 12:58 | FC Basel v Servette | The Draw | back | taken | 2.46 | £21.95 | won | +£31.41 | 1842 | trade |
+| football | 12:58 | Osasuna v Elche | The Draw | back | taken | 2.28 | £50.00 | lost | -£50.00 | 1842 | trade |
+| football | 12:58 | Kalamata v Levadiakos | The Draw | back | taken | 2.14 | £13.94 | lost | -£13.94 | 1842 | trade |
+| football | 12:58 | Muglaspor v Antalyaspor | The Draw | back | taken | 2.24 | £18.00 | won | +£21.87 | 1842 | trade |
+| football | 12:58 | Orgryte v Varbergs BoIS | The Draw | back | taken | 2.30 | £29.95 | lost | -£29.95 | 1842 | trade |
+| football | 12:58 | Black Bulls v USM Alger | The Draw | back | taken | 2.04 | £27.76 | won | +£28.29 | 1842 | trade |
 | football | 12:58 | Osasuna v Elche | Osasuna | back | taken | 1.90 | £50.00 | closed at 1.39, waiting for the result | - | 2031 | trade |
 | football | 12:58 | Celta Vigo B v Mallorca | Mallorca | lay | taken | 2.04 | £48.08 | open | - | 2428 | trade |
 | football | 12:58 | FC Wil v Etoile Carouge | FC Wil | lay | taken | 2.30 | £38.46 | open | - | 2428 | trade |
 | football | 12:58 | Black Bulls v USM Alger | USM Alger | lay | taken | 2.54 | £32.47 | open | - | 2428 | trade |
-| football | 12:58 | Osasuna v Elche | The Draw | lay | taken | 3.80 | £17.86 | open | - | 168 | trade |
-| football | 12:58 | FC Basel v Servette | FC Basel | lay | taken | 2.82 | £27.47 | closed at 3.35, waiting for the result | - | 4454 | trade |
+| football | 12:58 | FC Basel v Servette | The Draw | lay | taken | 3.75 | £18.18 | open | - | 168 | trade |
+| football | 12:58 | Kalamata v Levadiakos | The Draw | lay | taken | 3.20 | £6.87 | open | - | 168 | trade |
 | football | 12:58 | FC Basel v Servette | The Draw | back | offered | 3.70 | £28.14 | open | - | 2105 | bet |
 | football | 12:58 | Orgryte v Varbergs BoIS | Varbergs BoIS | back | offered | 3.70 | £4.27 | open | - | 2105 | bet |
 | football | 12:58 | Rapperswil-Jona v Neuchatel Xamax | The Draw | back | offered | 3.85 | £20.29 | open | - | 2105 | bet |
@@ -1270,23 +1270,23 @@
 | horse racing | 12:59 | Cork 6th Dec | Broadway Ted | back | taken | 3.50 | £48.67 | lost | -£48.67 | 9800 | bet |
 | football | 12:59 | Bohemians 1905 v Zlin | Over 2.5 Goals | lay | taken | 2.44 | £2.27 | lost | -£3.27 | 595 | trade |
 | football | 12:59 | Bohemians 1905 v Zlin | Under 2.5 Goals | back | taken | 1.67 | £50.00 | lost | -£50.00 | 847 | bet |
-| football | 13:00 | Everton v Fulham | 1 - 0 | back | taken | 9.20 | £50.00 | open | - | 2167 | trade |
-| football | 13:00 | Vizela v Farense | 1 - 1 | back | taken | 6.80 | £36.84 | open | - | 2167 | trade |
 | football | 13:00 | Calcio Avellino SSD v Sudtirol | 1 - 0 | back | taken | 7.40 | £50.00 | open | - | 2167 | trade |
 | football | 13:00 | Varazdin v HNK Gorica | 1 - 1 | back | taken | 8.00 | £43.76 | open | - | 2167 | trade |
 | football | 13:00 | Northeast United v Chennaiyin FC | 1 - 1 | back | taken | 7.80 | £50.00 | open | - | 2167 | trade |
-| football | 13:00 | FC Shirak v FC Van Yerevan | 1 - 0 | back | taken | 8.80 | £7.79 | open | - | 2167 | trade |
 | football | 13:00 | Macva Sabac v Radnik Surdulica | 1 - 1 | back | taken | 6.60 | £50.00 | open | - | 2167 | trade |
-| football | 13:00 | NK Maribor v NK Radomlje | 3 - 0 | back | taken | 9.20 | £10.60 | open | - | 2167 | trade |
+| football | 13:00 | Fredericia v Hvidovre | 2 - 1 | back | taken | 9.40 | £22.91 | closed at 9.60, waiting for the result | - | 2167 | trade |
+| football | 13:00 | Mladost Lucani v Zemun | 1 - 1 | back | taken | 7.40 | £5.15 | open | - | 2167 | trade |
 | football | 13:00 | Plzen v Teplice | 2 - 1 | back | taken | 9.60 | £2.79 | open | - | 2167 | trade |
-| football | 13:00 | US Cremonese v Catanzaro | 1 - 0 | back | taken | 9.00 | £4.17 | open | - | 2167 | trade |
-| football | 13:00 | Fredericia v Hvidovre | 2 - 1 | back | taken | 9.40 | £22.91 | open | - | 2167 | trade |
-| football | 13:00 | FK Sumqayit v PFK Turan Tovuz | 1 - 1 | back | taken | 8.20 | £20.35 | open | - | 2167 | trade |
+| football | 13:00 | US Cremonese v Catanzaro | 1 - 0 | back | taken | 9.00 | £4.17 | closed at 6.60, waiting for the result | - | 2167 | trade |
+| football | 13:00 | Newcastle v Sunderland | 1 - 0 | back | taken | 7.80 | £26.00 | closed at 5.60, waiting for the result | - | 2167 | trade |
+| football | 13:00 | Vizela v Farense | 1 - 1 | back | taken | 6.80 | £36.84 | open | - | 2167 | trade |
 | football | 13:00 | Borac Banja Luka v Siroki Brijeg | 3 - 0 | back | taken | 8.40 | £6.50 | open | - | 2167 | trade |
 | football | 13:00 | Pafos FC v Digenis Ypsona | 3 - 0 | back | taken | 7.60 | £34.75 | open | - | 2167 | trade |
-| football | 13:00 | Mladost Lucani v Zemun | 1 - 1 | back | taken | 7.40 | £5.15 | open | - | 2167 | trade |
-| football | 13:00 | Newcastle v Sunderland | 1 - 0 | back | taken | 7.80 | £26.00 | open | - | 2167 | trade |
-| football | 13:00 | Mladost Lucani v Zemun | No | lay | taken | 1.99 | £23.43 | open | - | 1800 | trade |
+| football | 13:00 | FC Shirak v FC Van Yerevan | 1 - 0 | back | taken | 8.80 | £7.79 | closed at 7.20, waiting for the result | - | 2167 | trade |
+| football | 13:00 | NK Maribor v NK Radomlje | 3 - 0 | back | taken | 9.20 | £10.60 | closed at 13.00, waiting for the result | - | 2167 | trade |
+| football | 13:00 | FK Sumqayit v PFK Turan Tovuz | 1 - 1 | back | taken | 8.20 | £20.35 | open | - | 2167 | trade |
+| football | 13:00 | Everton v Fulham | 1 - 0 | back | taken | 9.20 | £50.00 | open | - | 2167 | trade |
+| football | 13:00 | Plzen v Teplice | Yes | lay | taken | 1.82 | £30.58 | open | - | 1800 | trade |
 | football | 13:00 | Lazio v Atalanta | 1 - 1 | back | taken | 9.60 | £50.00 | open | - | 2167 | trade |
 | football | 13:00 | ESTAC Troyes v Lyon | Yes | lay | taken | 1.87 | £2.02 | open | - | 1800 | trade |
 | football | 13:00 | Asteras Tripolis v Kifisia | No | lay | taken | 1.99 | £10.00 | open | - | 1800 | trade |
@@ -1296,13 +1296,13 @@
 | football | 13:00 | Calcio Avellino SSD v Sudtirol | No | lay | taken | 2.00 | £9.75 | open | - | 1800 | trade |
 | football | 13:00 | Varazdin v HNK Gorica | No | lay | taken | 2.00 | £13.97 | open | - | 1800 | trade |
 | football | 13:00 | Asteras Tripolis v Kifisia | 0 - 0 | back | taken | 9.20 | £11.29 | open | - | 2167 | trade |
-| football | 13:00 | Plzen v Teplice | Yes | lay | taken | 1.82 | £30.58 | open | - | 1800 | trade |
-| football | 13:00 | ESTAC Troyes v Lyon | 1 - 1 | back | taken | 7.60 | £16.89 | open | - | 2167 | trade |
-| football | 13:00 | Borac Banja Luka v Siroki Brijeg | No | lay | taken | 1.80 | £62.50 | open | - | 1800 | trade |
-| football | 13:00 | Macva Sabac v Radnik Surdulica | Yes | lay | taken | 1.98 | £51.02 | open | - | 1800 | trade |
-| football | 13:00 | Fredericia v Hvidovre | Yes | lay | taken | 1.71 | £19.67 | open | - | 1800 | trade |
+| football | 13:00 | Mladost Lucani v Zemun | No | lay | taken | 1.99 | £23.43 | open | - | 1800 | trade |
 | football | 13:00 | NK Maribor v NK Radomlje | No | lay | taken | 2.02 | £49.02 | open | - | 1800 | trade |
+| football | 13:00 | Fredericia v Hvidovre | Yes | lay | taken | 1.71 | £19.67 | open | - | 1800 | trade |
 | football | 13:00 | FK Sumqayit v PFK Turan Tovuz | No | lay | taken | 1.98 | £16.23 | open | - | 1800 | trade |
+| football | 13:00 | Borac Banja Luka v Siroki Brijeg | No | lay | taken | 1.80 | £62.50 | open | - | 1800 | trade |
+| football | 13:00 | ESTAC Troyes v Lyon | 1 - 1 | back | taken | 7.60 | £16.89 | open | - | 2167 | trade |
+| football | 13:00 | Macva Sabac v Radnik Surdulica | Yes | lay | taken | 1.98 | £51.02 | open | - | 1800 | trade |
 | horse racing | 13:00 | Kelso 6th Dec | An Mhi | back | offered | 620.00 | £37.40 | lost | -£37.40 | 4044 | bet |
 | football | 13:00 | Varazdin v HNK Gorica | The Draw | back | offered | 4.00 | £5.23 | open | - | 4445 | bet |
 | football | 13:00 | Genclerbirligi v Eyupspor | Genclerbirligi | back | taken | 1.44 | £50.00 | open | - | 9408 | bet |
@@ -1322,40 +1322,40 @@
 | football | 13:03 | Panserraikos v PAOK B | Panserraikos | back | taken | 1.34 | £7.63 | open | - | 9408 | bet |
 | football | 13:04 | FC Nordsjaelland v Lyngby | Over 2.5 Goals | back | taken | 1.44 | £50.00 | closed at 1.49, waiting for the result | - | 11681 | trade |
 | horse racing | 13:04 | Kelso 6th Dec | Evaluation | back | taken | 8.00 | £50.00 | lost | -£42.65 | 11698 | trade |
-| football | 13:05 | Zalaegerszeg v Gyori | Over 2.5 Goals | lay | taken | 1.77 | £12.51 | open | - | 1924 | trade |
-| football | 13:05 | Lokomotiv Plovdiv v PFC Levski Sofia | PFC Levski Sofia | back | taken | 2.28 | £25.33 | open | - | 2163 | trade |
+| football | 13:05 | Zalaegerszeg v Gyori | Over 2.5 Goals | lay | taken | 1.77 | £12.51 | lost | -£9.63 | 1924 | trade |
+| football | 13:05 | Lokomotiv Plovdiv v PFC Levski Sofia | PFC Levski Sofia | back | taken | 2.28 | £25.33 | lost | -£25.33 | 2163 | trade |
 | horse racing | 13:05 | Kelso 6th Dec | Evaluation | back | taken | 7.60 | £33.01 | lost | -£24.68 | 9024 | trade |
 | football | 13:05 | Lokomotiv Plovdiv v PFC Levski Sofia | PFC Levski Sofia | lay | taken | 1.59 | £84.75 | closed at 1.58, waiting for the result | - | 11416 | trade |
-| tennis | 13:07 | Ol Ovcharenko v Al Reco | Oleksandr Ovcharenko | back | taken | 1.13 | £29.40 | open | - | 449 | bet |
-| horse racing | 13:08 | Kelso 6th Dec | Eloi Du Puy | back | taken | 28.00 | £3.25 | lost | -£1.73 | 41 | trade |
+| tennis | 13:07 | Ol Ovcharenko v Al Reco | Oleksandr Ovcharenko | back | taken | 1.13 | £29.40 | won | +£3.75 | 449 | bet |
 | horse racing | 13:08 | Kelso 6th Dec | Starlyte | back | taken | 42.00 | £13.65 | lost | -£13.65 | 9789 | trade |
+| horse racing | 13:08 | Kelso 6th Dec | Eloi Du Puy | back | taken | 28.00 | £3.25 | lost | -£1.73 | 41 | trade |
 | horse racing | 13:08 | Kelso 6th Dec | Berwick Law | back | offered | 5.70 | £50.00 | won | +£181.30 | 63513 | trade |
 | horse racing | 13:08 | Huntingdon 6th Dec | Fleu Du Glaye | back | offered | 160.00 | £13.22 | lost | -£13.22 | 4044 | bet |
 | horse racing | 13:08 | Huntingdon 6th Dec | Weafers Cross | back | offered | 650.00 | £1.66 | lost | -£1.66 | 4044 | bet |
 | horse racing | 13:08 | Huntingdon 6th Dec | Burk Flight | back | offered | 520.00 | £39.89 | lost | -£39.89 | 4044 | bet |
 | horse racing | 13:09 | Kelso 6th Dec | Rauzan | back | taken | 27.00 | £25.06 | lost | -£23.45 | 9042 | trade |
 | horse racing | 13:09 | Kelso 6th Dec | Berwick Law | back | taken | 5.30 | £28.06 | won | +£69.24 | 11698 | trade |
-| football | 13:10 | Buriram Utd v Port FC | Over 2.5 Goals | lay | taken | 1.31 | £8.33 | closed at 2.16, waiting for the result | - | 10927 | trade |
+| football | 13:10 | Buriram Utd v Port FC | Over 2.5 Goals | lay | taken | 1.31 | £8.33 | won | +£3.21 | 10927 | trade |
 | football | 13:10 | Xorazm FK Urganch v Bunyodkor | Over 2.5 Goals | lay | taken | 2.66 | £30.12 | lost | -£50.00 | 10927 | trade |
 | football | 13:10 | Wolfsburg v FC Magdeburg | Over 2.5 Goals | back | taken | 1.12 | £50.00 | lost | -£0.44 | 11681 | trade |
 | football | 13:10 | Al Jeel v Al-Anwar Club | Over 2.5 Goals | lay | taken | 1.53 | £94.34 | lost | -£50.00 | 10927 | trade |
-| football | 13:10 | KF Ballkani v Malisheva | Over 2.5 Goals | lay | taken | 2.74 | £4.17 | closed at 1.22, waiting for the result | - | 10927 | trade |
-| football | 13:11 | Salisbury City v Blackpool | Over 2.5 Goals | lay | taken | 2.12 | £6.40 | lost | -£7.17 | 595 | trade |
+| football | 13:10 | KF Ballkani v Malisheva | Over 2.5 Goals | lay | taken | 2.74 | £4.17 | lost | -£5.20 | 10927 | trade |
 | football | 13:11 | Salisbury City v Blackpool | Under 2.5 Goals | back | taken | 1.89 | £7.18 | lost | -£7.18 | 847 | bet |
-| football | 13:11 | KF Llapi v Drenica Skenderaj | Over 2.5 Goals | lay | taken | 3.05 | £11.27 | closed at 1.76, waiting for the result | - | 10927 | trade |
+| football | 13:11 | Salisbury City v Blackpool | Over 2.5 Goals | lay | taken | 2.12 | £6.40 | lost | -£7.17 | 595 | trade |
+| football | 13:11 | KF Llapi v Drenica Skenderaj | Over 2.5 Goals | lay | taken | 3.05 | £11.27 | won | +£8.24 | 10927 | trade |
 | horse racing | 13:11 | Huntingdon 6th Dec | Forthfactor | back | taken | 1.81 | £50.00 | won | +£1.39 | 11698 | trade |
 | horse racing | 13:12 | Huntingdon 6th Dec | Forthfactor | lay | taken | 1.77 | £64.94 | lost | -£11.50 | 11710 | trade |
-| football | 13:12 | Burnley v Preston | Over 2.5 Goals | lay | taken | 2.28 | £39.06 | closed at 1.59, waiting for the result | - | 10927 | trade |
+| football | 13:12 | Burnley v Preston | Over 2.5 Goals | lay | taken | 2.28 | £39.06 | lost | -£10.94 | 10927 | trade |
 | football | 13:12 | Vozdovac v FK Teleoptik Zemun | Over 2.5 Goals | lay | taken | 2.28 | £39.06 | lost | -£50.00 | 10927 | trade |
-| football | 13:12 | FC Ararat Yerevan v FC Noah | Over 2.5 Goals | lay | taken | 2.90 | £26.32 | open | - | 10927 | trade |
+| football | 13:12 | FC Ararat Yerevan v FC Noah | Over 2.5 Goals | lay | taken | 2.90 | £26.32 | won | +£25.79 | 10927 | trade |
 | football | 13:12 | Fk Smederevo v FK Backa Topola | Over 2.5 Goals | lay | taken | 2.34 | £37.31 | won | +£8.96 | 10927 | trade |
 | football | 13:12 | Sloga Doboj v Sarajevo | Over 2.5 Goals | lay | taken | 3.45 | £20.41 | lost | -£50.00 | 10927 | trade |
-| football | 13:13 | Lokomotiv Plovdiv v PFC Levski Sofia | The Draw | lay | taken | 3.85 | £17.54 | open | - | 168 | trade |
-| football | 13:13 | Zalaegerszeg v Gyori | The Draw | lay | taken | 3.85 | £17.54 | closed at 3.90, waiting for the result | - | 168 | trade |
-| football | 13:13 | Zalaegerszeg v Gyori | Zalaegerszeg | lay | taken | 2.40 | £35.71 | open | - | 2428 | trade |
-| football | 13:13 | Zalaegerszeg v Gyori | Gyori | lay | taken | 3.25 | £22.22 | open | - | 4454 | trade |
-| horse racing | 13:13 | Huntingdon 6th Dec | College Road | back | taken | 710.00 | £2.37 | lost | -£2.37 | 9024 | trade |
 | horse racing | 13:13 | Huntingdon 6th Dec | Forthfactor | back | taken | 1.74 | £50.00 | lost | -£1.93 | 11479 | trade |
+| football | 13:13 | Zalaegerszeg v Gyori | Gyori | lay | taken | 3.25 | £22.22 | closed at 1.72, waiting for the result | - | 4454 | trade |
+| horse racing | 13:13 | Huntingdon 6th Dec | College Road | back | taken | 710.00 | £2.37 | lost | -£2.37 | 9024 | trade |
+| football | 13:13 | Zalaegerszeg v Gyori | The Draw | lay | taken | 3.85 | £17.54 | closed at 3.90, waiting for the result | - | 168 | trade |
+| football | 13:13 | Lokomotiv Plovdiv v PFC Levski Sofia | The Draw | lay | taken | 3.85 | £17.54 | open | - | 168 | trade |
+| football | 13:13 | Zalaegerszeg v Gyori | Zalaegerszeg | lay | taken | 2.40 | £35.71 | open | - | 2428 | trade |
 | horse racing | 13:13 | Kelso 6th Dec | Berwick Law | back | taken | 6.40 | £3.33 | won | +£17.62 | 1248 | bet |
 | football | 13:14 | Zalaegerszeg v Gyori | The Draw | back | offered | 3.75 | £50.00 | open | - | 2105 | bet |
 | football | 13:14 | BSK Bijelo Brdo v Segesta | Over 2.5 Goals | lay | taken | 2.40 | £13.00 | lost | -£18.20 | 10933 | trade |
@@ -1370,17 +1370,17 @@
 | horse racing | 13:17 | Huntingdon 6th Dec | Feel Gut | lay | taken | 2.80 | £27.78 | lost | -£0.82 | 11710 | trade |
 | horse racing | 13:18 | Huntingdon 6th Dec | Feel Gut | back | taken | 2.76 | £21.66 | won | +£0.80 | 11698 | trade |
 | horse racing | 13:19 | Huntingdon 6th Dec | Feel Gut | back | taken | 2.74 | £6.00 | lost | -£6.00 | 9800 | bet |
-| football | 13:20 | Union Brescia v Juventus B | Union Brescia | back | taken | 2.10 | £22.34 | open | - | 2163 | trade |
-| football | 13:20 | Cosenza v Salernitana | The Draw | back | taken | 2.24 | £16.00 | open | - | 2163 | trade |
-| football | 13:20 | AZ Picerno ASD v Foggia | The Draw | back | taken | 2.22 | £9.00 | open | - | 2163 | trade |
-| football | 13:20 | TS Galaxy FC v Richards Bay FC | The Draw | back | taken | 2.08 | £45.34 | open | - | 2163 | trade |
+| football | 13:20 | Caratese v Albinoleffe | The Draw | back | taken | 2.16 | £19.00 | lost | -£19.00 | 2163 | trade |
+| football | 13:20 | Giana Erminio v Novara | The Draw | back | taken | 2.24 | £8.00 | won | +£9.72 | 2163 | trade |
+| football | 13:20 | AZ Picerno ASD v Foggia | The Draw | back | taken | 2.22 | £9.00 | lost | -£9.00 | 2163 | trade |
+| football | 13:20 | TS Galaxy FC v Richards Bay FC | The Draw | back | taken | 2.08 | £45.34 | lost | -£45.34 | 2163 | trade |
 | football | 13:20 | Al Jahra v Al Tadhamon | 1 - 1 | back | taken | 7.20 | £22.31 | open | - | 2167 | trade |
 | horse racing | 13:20 | Cork 6th Dec | Emerald Enigma | back | taken | 6.80 | £32.31 | lost | -£24.73 | 9024 | trade |
 | football | 13:20 | FC Eindhoven v Roda JC | FC Eindhoven | back | taken | 3.55 | £5.07 | open | - | 11410 | trade |
 | football | 13:20 | A.C. Trento S.C.S.D. v Renate | A.C. Trento S.C.S.D. | back | taken | 1.87 | £2.00 | open | - | 11410 | trade |
 | football | 13:20 | RZ Pellets WAC v SC Austria Lustenau | The Draw | back | taken | 3.80 | £19.18 | closed at 3.95, waiting for the result | - | 11410 | trade |
 | football | 13:20 | SV Ried v WSG Wattens | SV Ried | back | taken | 2.32 | £34.54 | closed at 2.36, waiting for the result | - | 11410 | trade |
-| horse racing | 13:20 | Cork 6th Dec | Theflyingking | back | taken | 2.82 | £35.39 | lost | -£11.00 | 11479 | trade |
+| football | 13:20 | Heracles v Emmen | The Draw | back | taken | 9.80 | £29.09 | closed at 10.50, waiting for the result | - | 11410 | trade |
 | football | 13:20 | Go Ahead Eagles v FC Twente | FC Twente | back | taken | 1.67 | £2.88 | closed at 1.68, waiting for the result | - | 11410 | trade |
 | football | 13:20 | Ajax v FC Utrecht | Ajax | back | taken | 1.32 | £50.00 | closed at 1.33, waiting for the result | - | 11410 | trade |
 | football | 13:20 | Giana Erminio v Novara | The Draw | back | taken | 3.10 | £13.19 | closed at 3.20, waiting for the result | - | 11410 | trade |
@@ -1391,65 +1391,64 @@
 | football | 13:20 | Caratese v Albinoleffe | Albinoleffe | lay | taken | 2.84 | £3.73 | closed at 2.62, waiting for the result | - | 11416 | trade |
 | football | 13:20 | Union Brescia v Juventus B | Union Brescia | lay | taken | 1.57 | £2.50 | closed at 1.53, waiting for the result | - | 11416 | trade |
 | football | 13:20 | Cosenza v Salernitana | Cosenza | lay | taken | 3.40 | £2.78 | closed at 3.50, waiting for the result | - | 11416 | trade |
-| football | 13:20 | Giana Erminio v Novara | The Draw | back | taken | 2.24 | £8.00 | open | - | 2163 | trade |
-| football | 13:20 | Heracles v Emmen | The Draw | back | taken | 9.80 | £29.09 | closed at 10.50, waiting for the result | - | 11410 | trade |
-| football | 13:20 | Caratese v Albinoleffe | The Draw | back | taken | 2.16 | £19.00 | open | - | 2163 | trade |
-| football | 13:20 | Go Ahead Eagles v FC Twente | FC Twente | back | taken | 2.12 | £13.17 | open | - | 2163 | trade |
-| football | 13:20 | FC Bukovyna v Chernomorets Odesa | FC Bukovyna | back | taken | 2.26 | £22.12 | open | - | 2163 | trade |
-| football | 13:20 | Al Jahra v Al Tadhamon | Yes | lay | taken | 1.90 | £17.59 | open | - | 1800 | trade |
-| football | 13:20 | Ruch Chorzow v Puszcza Niepolomice | Yes | lay | taken | 2.18 | £42.37 | open | - | 1920 | trade |
-| football | 13:20 | Heracles v Emmen | No | lay | taken | 2.20 | £37.73 | open | - | 1920 | trade |
-| football | 13:20 | FC Bukovyna v Chernomorets Odesa | No | lay | taken | 2.14 | £43.86 | open | - | 1920 | trade |
-| football | 13:20 | A.C. Trento S.C.S.D. v Renate | No | lay | taken | 2.32 | £37.88 | open | - | 1920 | trade |
-| football | 13:20 | Giana Erminio v Novara | No | lay | taken | 2.26 | £39.68 | open | - | 1920 | trade |
+| horse racing | 13:20 | Cork 6th Dec | Theflyingking | back | taken | 2.82 | £35.39 | lost | -£11.00 | 11479 | trade |
+| football | 13:20 | FC Bukovyna v Chernomorets Odesa | FC Bukovyna | back | taken | 2.26 | £22.12 | lost | -£22.12 | 2163 | trade |
+| football | 13:20 | Cosenza v Salernitana | The Draw | back | taken | 2.24 | £16.00 | open | - | 2163 | trade |
 | football | 13:20 | Union Brescia v Juventus B | No | lay | taken | 2.16 | £43.10 | open | - | 1920 | trade |
-| football | 13:20 | Cosenza v Salernitana | No | lay | taken | 2.20 | £41.67 | open | - | 1920 | trade |
+| football | 13:20 | Go Ahead Eagles v FC Twente | FC Twente | back | taken | 2.12 | £13.17 | open | - | 2163 | trade |
+| football | 13:20 | Heracles v Emmen | No | lay | taken | 2.20 | £37.73 | open | - | 1920 | trade |
+| football | 13:20 | Giana Erminio v Novara | No | lay | taken | 2.26 | £39.68 | open | - | 1920 | trade |
+| football | 13:20 | Union Brescia v Juventus B | Union Brescia | back | taken | 2.10 | £22.34 | open | - | 2163 | trade |
 | football | 13:20 | AZ Picerno ASD v Foggia | No | lay | taken | 2.12 | £44.64 | open | - | 1920 | trade |
 | football | 13:20 | TS Galaxy FC v Richards Bay FC | Yes | lay | taken | 2.14 | £9.37 | open | - | 1920 | trade |
-| football | 13:20 | AZ Picerno ASD v Foggia | Under 2.5 Goals | lay | taken | 1.79 | £17.00 | open | - | 1924 | trade |
-| football | 13:20 | RZ Pellets WAC v SC Austria Lustenau | Over 2.5 Goals | lay | taken | 1.76 | £65.79 | open | - | 1924 | trade |
+| football | 13:20 | A.C. Trento S.C.S.D. v Renate | No | lay | taken | 2.32 | £37.88 | closed at 2.90, waiting for the result | - | 1920 | trade |
+| football | 13:20 | FC Bukovyna v Chernomorets Odesa | No | lay | taken | 2.14 | £43.86 | won | +£42.98 | 1920 | trade |
+| football | 13:20 | Cosenza v Salernitana | No | lay | taken | 2.20 | £41.67 | won | +£40.83 | 1920 | trade |
+| football | 13:20 | Ruch Chorzow v Puszcza Niepolomice | Under 2.5 Goals | lay | taken | 1.99 | £10.23 | open | - | 1924 | trade |
+| football | 13:20 | Ruch Chorzow v Puszcza Niepolomice | Yes | lay | taken | 2.18 | £42.37 | open | - | 1920 | trade |
 | football | 13:20 | SV Ried v WSG Wattens | Over 2.5 Goals | lay | taken | 1.79 | £31.04 | open | - | 1924 | trade |
-| football | 13:20 | FC Eindhoven v Roda JC | Over 2.5 Goals | lay | taken | 1.72 | £7.03 | open | - | 1924 | trade |
 | football | 13:20 | FC Bukovyna v Chernomorets Odesa | Over 2.5 Goals | lay | taken | 1.84 | £6.09 | open | - | 1924 | trade |
-| football | 13:20 | Caratese v Albinoleffe | Under 2.5 Goals | lay | taken | 1.73 | £17.00 | open | - | 1924 | trade |
 | football | 13:20 | A.C. Trento S.C.S.D. v Renate | Over 2.5 Goals | lay | taken | 1.89 | £3.00 | open | - | 1924 | trade |
 | football | 13:20 | Giana Erminio v Novara | Under 2.5 Goals | lay | taken | 1.88 | £9.34 | open | - | 1924 | trade |
 | football | 13:20 | Union Brescia v Juventus B | Over 2.5 Goals | lay | taken | 1.75 | £33.35 | open | - | 1924 | trade |
 | football | 13:20 | Cosenza v Salernitana | Under 2.5 Goals | lay | taken | 1.85 | £14.00 | open | - | 1924 | trade |
-| football | 13:20 | Ruch Chorzow v Puszcza Niepolomice | Under 2.5 Goals | lay | taken | 1.99 | £10.23 | open | - | 1924 | trade |
+| football | 13:20 | AZ Picerno ASD v Foggia | Under 2.5 Goals | lay | taken | 1.79 | £17.00 | open | - | 1924 | trade |
+| football | 13:20 | RZ Pellets WAC v SC Austria Lustenau | Over 2.5 Goals | lay | taken | 1.76 | £65.79 | lost | -£50.00 | 1924 | trade |
+| football | 13:20 | Caratese v Albinoleffe | Under 2.5 Goals | lay | taken | 1.73 | £17.00 | won | +£16.66 | 1924 | trade |
 | football | 13:20 | Ruch Chorzow v Puszcza Niepolomice | Ruch Chorzow | back | taken | 2.18 | £50.00 | open | - | 2163 | trade |
+| football | 13:20 | FC Eindhoven v Roda JC | Over 2.5 Goals | lay | taken | 1.72 | £7.03 | open | - | 1924 | trade |
+| football | 13:20 | Al Jahra v Al Tadhamon | Yes | lay | taken | 1.90 | £17.59 | open | - | 1800 | trade |
 | football | 13:20 | FC Wil v Etoile Carouge | Under 2.5 Goals | lay | taken | 3.60 | £19.23 | open | - | 1026 | bet |
 | football | 13:20 | FC Basel v Servette | FC Basel | back | taken | 2.78 | £2.91 | open | - | 1228 | bet |
 | football | 13:20 | Muglaspor v Antalyaspor | Antalyaspor | back | taken | 2.74 | £50.00 | open | - | 1228 | bet |
 | football | 13:20 | Orgryte v Varbergs BoIS | Orgryte | back | taken | 2.54 | £50.00 | open | - | 1228 | bet |
 | football | 13:21 | Muglaspor v Antalyaspor | Over 2.5 Goals | lay | taken | 3.60 | £19.23 | open | - | 1026 | bet |
-| football | 13:21 | Celta Vigo B v Mallorca | The Draw | back | taken | 3.25 | £10.06 | open | - | 1228 | bet |
 | football | 13:21 | Celta Vigo B v Mallorca | Mallorca | back | taken | 2.14 | £40.10 | open | - | 670 | bet |
+| football | 13:21 | Celta Vigo B v Mallorca | The Draw | back | taken | 3.25 | £10.06 | open | - | 1228 | bet |
 | football | 13:21 | Rapperswil-Jona v Neuchatel Xamax | Rapperswil-Jona | back | taken | 2.52 | £3.41 | open | - | 1228 | bet |
 | football | 13:22 | Kalamata v Levadiakos | Levadiakos | back | taken | 3.15 | £5.64 | open | - | 1228 | bet |
-| football | 13:22 | Kalamata v Levadiakos | Over 2.5 Goals | lay | taken | 3.55 | £19.61 | open | - | 1026 | bet |
+| football | 13:22 | Kalamata v Levadiakos | Over 2.5 Goals | lay | taken | 3.55 | £19.61 | lost | -£50.00 | 1026 | bet |
 | horse racing | 13:23 | Cork 6th Dec | Emerald Enigma | back | taken | 6.40 | £8.65 | lost | -£1.37 | 41 | trade |
 | horse racing | 13:23 | Cork 6th Dec | Master Locksley | back | taken | 95.00 | £3.02 | lost | -£3.02 | 9789 | trade |
 | horse racing | 13:23 | Cork 6th Dec | Theflyingking | back | offered | 2.96 | £50.00 | lost | -£24.49 | 63513 | trade |
-| football | 13:23 | Panserraikos v PAOK B | Under 2.5 Goals | lay | taken | 3.80 | £16.29 | open | - | 1026 | bet |
+| football | 13:23 | Panserraikos v PAOK B | Under 2.5 Goals | lay | taken | 3.80 | £16.29 | won | +£15.96 | 1026 | bet |
 | horse racing | 13:23 | Cork 6th Dec | Theflyingking | lay | taken | 2.92 | £26.04 | won | +£0.51 | 11710 | trade |
 | horse racing | 13:24 | Cork 6th Dec | Casey West | back | taken | 250.00 | £5.25 | lost | -£5.25 | 9042 | trade |
 | horse racing | 13:24 | Cork 6th Dec | Theflyingking | back | taken | 3.00 | £50.00 | lost | -£33.20 | 11698 | trade |
 | horse racing | 13:24 | Cork 6th Dec | Captains Speech | back | taken | 4.60 | £42.64 | lost | -£27.49 | 11698 | trade |
-| football | 13:25 | St Pauli v FC Heidenheim | Under 2.5 Goals | lay | taken | 2.20 | £41.67 | open | - | 595 | trade |
-| football | 13:25 | St Pauli v FC Heidenheim | Over 2.5 Goals | back | taken | 1.84 | £50.00 | open | - | 847 | bet |
-| football | 13:25 | SV Darmstadt v Braunschweig | Over 2.5 Goals | lay | taken | 2.28 | £4.78 | open | - | 595 | trade |
+| football | 13:25 | St Pauli v FC Heidenheim | Under 2.5 Goals | lay | taken | 2.20 | £41.67 | won | +£25.66 | 595 | trade |
+| football | 13:25 | St Pauli v FC Heidenheim | Over 2.5 Goals | back | taken | 1.84 | £50.00 | won | +£41.16 | 847 | bet |
+| football | 13:25 | SV Darmstadt v Braunschweig | Over 2.5 Goals | lay | taken | 2.28 | £4.78 | closed at 5.90, waiting for the result | - | 595 | trade |
 | football | 13:25 | SV Darmstadt v Braunschweig | Under 2.5 Goals | back | taken | 1.79 | £6.09 | open | - | 847 | bet |
 | football | 13:25 | Johor Darul Ta'zim v Kuala Lumpur | Over 2.5 Goals | lay | taken | 1.08 | £178.66 | lost | -£14.29 | 10927 | trade |
 | football | 13:26 | Salisbury City v Blackpool | Over 2.5 Goals | lay | taken | 1.26 | £84.17 | lost | -£21.88 | 10927 | trade |
 | horse racing | 13:26 | Cork 6th Dec | Theflyingking | back | taken | 3.00 | £50.00 | lost | -£50.00 | 9800 | bet |
 | horse racing | 13:27 | Cork 6th Dec | Captains Speech | lay | taken | 4.70 | £12.68 | lost | -£1.51 | 387 | trade |
-| football | 13:28 | RZ Pellets WAC v SC Austria Lustenau | The Draw | lay | taken | 3.95 | £16.95 | open | - | 168 | trade |
-| football | 13:28 | SV Ried v WSG Wattens | WSG Wattens | lay | taken | 3.35 | £21.28 | open | - | 4454 | trade |
 | football | 13:28 | Caratese v Albinoleffe | Albinoleffe | lay | taken | 2.68 | £29.76 | open | - | 4454 | trade |
-| football | 13:28 | Giana Erminio v Novara | Novara | lay | taken | 2.82 | £27.47 | open | - | 4454 | trade |
-| football | 13:28 | Sarpsborg v Brann | Brann | lay | taken | 2.94 | £15.47 | open | - | 4454 | trade |
-| football | 13:28 | AZ Picerno ASD v Foggia | AZ Picerno ASD | lay | taken | 3.05 | £24.39 | open | - | 4454 | trade |
+| football | 13:28 | TS Galaxy FC v Richards Bay FC | TS Galaxy FC | lay | taken | 2.58 | £18.99 | open | - | 4454 | trade |
+| football | 13:28 | SV Ried v WSG Wattens | WSG Wattens | lay | taken | 3.35 | £21.28 | closed at 3.60, waiting for the result | - | 4454 | trade |
+| football | 13:28 | Sarpsborg v Brann | Brann | lay | taken | 2.94 | £15.47 | closed at 3.05, waiting for the result | - | 4454 | trade |
+| football | 13:28 | AZ Picerno ASD v Foggia | AZ Picerno ASD | lay | taken | 3.05 | £24.39 | closed at 1.47, waiting for the result | - | 4454 | trade |
 | football | 13:28 | Heracles v Emmen | Heracles | back | taken | 1.18 | £50.00 | open | - | 9048 | bet |
 | football | 13:28 | RZ Pellets WAC v SC Austria Lustenau | SC AUSTRIA LUSTENAU | lay | taken | 3.25 | £22.22 | open | - | 4454 | trade |
 | football | 13:28 | Ajax v FC Utrecht | Ajax | back | taken | 1.32 | £50.00 | open | - | 9048 | bet |
@@ -1461,22 +1460,23 @@
 | football | 13:28 | AZ Picerno ASD v Foggia | Foggia | lay | taken | 2.88 | £19.29 | open | - | 11947 | bet |
 | football | 13:28 | A.C. Trento S.C.S.D. v Renate | Renate | lay | taken | 4.90 | £12.82 | open | - | 9062 | bet |
 | football | 13:28 | Sarpsborg v Brann | Sarpsborg | lay | taken | 2.32 | £37.88 | open | - | 2428 | trade |
-| football | 13:28 | TS Galaxy FC v Richards Bay FC | TS Galaxy FC | lay | taken | 2.58 | £18.99 | open | - | 4454 | trade |
+| football | 13:28 | Giana Erminio v Novara | Novara | lay | taken | 2.82 | £27.47 | closed at 2.58, waiting for the result | - | 4454 | trade |
 | football | 13:28 | SV Ried v WSG Wattens | SV Ried | lay | taken | 2.36 | £36.76 | open | - | 2428 | trade |
-| football | 13:28 | FC Eindhoven v Roda JC | Roda JC | lay | taken | 2.14 | £43.86 | open | - | 2428 | trade |
+| football | 13:28 | SV Ried v WSG Wattens | The Draw | lay | taken | 3.70 | £18.52 | open | - | 168 | trade |
 | football | 13:28 | Go Ahead Eagles v FC Twente | The Draw | lay | taken | 4.70 | £13.51 | open | - | 168 | trade |
-| football | 13:28 | FC Eindhoven v Roda JC | The Draw | lay | taken | 4.20 | £15.62 | open | - | 168 | trade |
+| football | 13:28 | FC Eindhoven v Roda JC | Roda JC | lay | taken | 2.14 | £43.86 | open | - | 2428 | trade |
+| football | 13:28 | RZ Pellets WAC v SC Austria Lustenau | The Draw | lay | taken | 3.95 | £16.95 | closed at 3.80, waiting for the result | - | 168 | trade |
 | football | 13:28 | FC Bukovyna v Chernomorets Odesa | The Draw | lay | taken | 4.40 | £14.71 | open | - | 168 | trade |
-| football | 13:28 | A.C. Trento S.C.S.D. v Renate | The Draw | lay | taken | 3.90 | £17.24 | open | - | 168 | trade |
+| football | 13:28 | Giana Erminio v Novara | The Draw | lay | taken | 3.20 | £22.73 | open | - | 168 | trade |
 | football | 13:28 | Sarpsborg v Brann | The Draw | lay | taken | 4.50 | £14.29 | open | - | 168 | trade |
 | football | 13:28 | TS Galaxy FC v Richards Bay FC | The Draw | lay | taken | 3.20 | £22.73 | closed at 2.92, waiting for the result | - | 168 | trade |
-| football | 13:28 | SV Ried v WSG Wattens | The Draw | lay | taken | 3.70 | £18.52 | open | - | 168 | trade |
-| football | 13:28 | Giana Erminio v Novara | The Draw | lay | taken | 3.20 | £22.73 | open | - | 168 | trade |
+| football | 13:28 | FC Eindhoven v Roda JC | The Draw | lay | taken | 4.20 | £15.62 | open | - | 168 | trade |
 | football | 13:28 | Go Ahead Eagles v FC Twente | FC Twente | back | taken | 2.10 | £50.00 | open | - | 1842 | trade |
-| football | 13:28 | Giana Erminio v Novara | The Draw | back | taken | 2.24 | £6.94 | open | - | 1842 | trade |
 | football | 13:28 | Union Brescia v Juventus B | Union Brescia | back | taken | 2.04 | £47.53 | open | - | 1842 | trade |
-| football | 13:28 | Go Ahead Eagles v FC Twente | FC Twente | back | taken | 1.66 | £50.00 | open | - | 2031 | trade |
+| football | 13:28 | A.C. Trento S.C.S.D. v Renate | The Draw | lay | taken | 3.90 | £17.24 | closed at 6.40, waiting for the result | - | 168 | trade |
+| football | 13:28 | Giana Erminio v Novara | The Draw | back | taken | 2.24 | £6.94 | won | +£8.43 | 1842 | trade |
 | football | 13:28 | FC Bukovyna v Chernomorets Odesa | FC Bukovyna | back | taken | 1.67 | £50.00 | open | - | 2031 | trade |
+| football | 13:28 | Go Ahead Eagles v FC Twente | FC Twente | back | taken | 1.66 | £50.00 | closed at 3.80, waiting for the result | - | 2031 | trade |
 | football | 13:28 | RZ Pellets WAC v SC Austria Lustenau | RZ Pellets WAC | lay | taken | 2.32 | £13.19 | open | - | 2428 | trade |
 | football | 13:28 | Osasuna v Elche | Over 2.5 Goals | back | taken | 1.61 | £24.12 | closed at 1.70, waiting for the result | - | 11681 | trade |
 | horse racing | 13:28 | Cork 6th Dec | Minella Emperor | back | taken | 5.50 | £50.00 | lost | -£50.00 | 1248 | bet |
@@ -1486,118 +1486,119 @@
 | football | 13:30 | Schalke 04 v Dortmund | Yes | lay | taken | 1.72 | £69.44 | open | - | 1800 | trade |
 | football | 13:30 | Dunajska Streda v MFK Skalica | Yes | lay | taken | 2.02 | £3.47 | open | - | 1800 | trade |
 | football | 13:30 | Schalke 04 v Dortmund | 1 - 1 | back | taken | 9.00 | £50.00 | open | - | 2167 | trade |
-| horse racing | 13:30 | Kelso 6th Dec | Puddlesinthepark | back | offered | 23.00 | £50.00 | open | - | 4044 | bet |
-| football | 13:30 | Buriram Utd v Port FC | Over 2.5 Goals | lay | taken | 1.84 | £30.44 | closed at 2.16, waiting for the result | - | 10933 | trade |
-| football | 13:30 | Buriram Utd v Port FC | Under 2.5 Goals | back | taken | 2.18 | £25.69 | closed at 1.86, waiting for the result | - | 11014 | trade |
-| football | 13:30 | KF Bashkimi Kumanovo v Shkendija | Over 2.5 Goals | lay | taken | 4.20 | £15.62 | open | - | 10933 | trade |
-| football | 13:30 | KF Bashkimi Kumanovo v Shkendija | Under 2.5 Goals | back | taken | 1.31 | £50.00 | open | - | 11014 | trade |
-| football | 13:30 | Al Jeel v Al-Anwar Club | Over 2.5 Goals | lay | taken | 2.14 | £43.86 | lost | -£50.00 | 10933 | trade |
+| horse racing | 13:30 | Kelso 6th Dec | Puddlesinthepark | back | offered | 23.00 | £50.00 | lost | -£50.00 | 4044 | bet |
+| football | 13:30 | Buriram Utd v Port FC | Over 2.5 Goals | lay | taken | 1.84 | £30.44 | won | +£4.42 | 10933 | trade |
+| football | 13:30 | Buriram Utd v Port FC | Under 2.5 Goals | back | taken | 2.18 | £25.69 | won | +£4.33 | 11014 | trade |
+| football | 13:30 | KF Bashkimi Kumanovo v Shkendija | Over 2.5 Goals | lay | taken | 4.20 | £15.62 | won | +£15.31 | 10933 | trade |
+| football | 13:30 | KF Bashkimi Kumanovo v Shkendija | Under 2.5 Goals | back | taken | 1.31 | £50.00 | won | +£15.19 | 11014 | trade |
 | football | 13:30 | Al Jeel v Al-Anwar Club | Under 2.5 Goals | back | taken | 1.87 | £50.00 | lost | -£50.00 | 11014 | trade |
-| football | 13:30 | KF Ballkani v Malisheva | Under 2.5 Goals | back | taken | 2.10 | £2.00 | open | - | 11014 | trade |
-| football | 13:30 | KF Ballkani v Malisheva | Over 2.5 Goals | lay | taken | 1.91 | £2.20 | open | - | 10933 | trade |
-| horse racing | 13:30 | Kelso 6th Dec | Bridge Court | back | taken | 4.50 | £50.00 | closed at 4.30, waiting for the result | - | 11698 | trade |
+| football | 13:30 | Al Jeel v Al-Anwar Club | Over 2.5 Goals | lay | taken | 2.14 | £43.86 | lost | -£50.00 | 10933 | trade |
+| football | 13:30 | KF Ballkani v Malisheva | Over 2.5 Goals | lay | taken | 1.91 | £2.20 | won | +£2.16 | 10933 | trade |
+| football | 13:30 | KF Ballkani v Malisheva | Under 2.5 Goals | back | taken | 2.10 | £2.00 | won | +£2.16 | 11014 | trade |
+| horse racing | 13:30 | Kelso 6th Dec | Bridge Court | back | taken | 4.50 | £50.00 | lost | -£34.85 | 11698 | trade |
 | football | 13:31 | RZ Pellets WAC v SC Austria Lustenau | RZ Pellets WAC | back | taken | 2.26 | £50.00 | open | - | 9412 | bet |
 | football | 13:31 | FC Bukovyna v Chernomorets Odesa | The Draw | back | offered | 4.30 | £35.97 | open | - | 2105 | bet |
 | football | 13:31 | SV Ried v WSG Wattens | SV Ried | back | taken | 2.24 | £50.00 | open | - | 9412 | bet |
-| football | 13:31 | KF Llapi v Drenica Skenderaj | Over 2.5 Goals | lay | taken | 2.10 | £9.99 | closed at 4.70, waiting for the result | - | 10933 | trade |
-| football | 13:31 | KF Llapi v Drenica Skenderaj | Under 2.5 Goals | back | taken | 1.90 | £11.04 | closed at 1.27, waiting for the result | - | 11014 | trade |
+| football | 13:31 | KF Llapi v Drenica Skenderaj | Over 2.5 Goals | lay | taken | 2.10 | £9.99 | won | +£5.42 | 10933 | trade |
+| football | 13:31 | KF Llapi v Drenica Skenderaj | Under 2.5 Goals | back | taken | 1.90 | £11.04 | won | +£5.37 | 11014 | trade |
 | football | 13:31 | Al Orubah v Al Taee | Over 2.5 Goals | lay | taken | 1.32 | £156.25 | lost | -£50.00 | 10927 | trade |
 | football | 13:32 | Union Brescia v Juventus B | Union Brescia | back | taken | 1.51 | £50.00 | open | - | 9412 | bet |
 | football | 13:32 | Cosenza v Salernitana | Salernitana | back | taken | 2.28 | £50.00 | open | - | 9412 | bet |
 | football | 13:32 | A.C. Trento S.C.S.D. v Renate | A.C. Trento S.C.S.D. | back | taken | 1.86 | £50.00 | open | - | 9412 | bet |
-| football | 13:32 | Caratese v Albinoleffe | Over 2.5 Goals | back | taken | 1.35 | £34.99 | closed at 1.60, waiting for the result | - | 10423 | trade |
-| football | 13:32 | Burnley v Preston | Under 2.5 Goals | back | taken | 2.28 | £50.00 | open | - | 11014 | trade |
-| football | 13:32 | Burnley v Preston | Over 2.5 Goals | lay | taken | 1.79 | £63.29 | open | - | 10933 | trade |
+| football | 13:32 | Caratese v Albinoleffe | Over 2.5 Goals | back | taken | 1.35 | £34.99 | lost | -£5.47 | 10423 | trade |
+| football | 13:32 | Burnley v Preston | Over 2.5 Goals | lay | taken | 1.79 | £63.29 | won | +£62.03 | 10933 | trade |
+| football | 13:32 | Burnley v Preston | Under 2.5 Goals | back | taken | 2.28 | £50.00 | won | +£62.72 | 11014 | trade |
 | football | 13:32 | FC Eindhoven v Roda JC | FC Eindhoven | back | offered | 3.55 | £50.00 | open | - | 2105 | bet |
 | football | 13:32 | Ajax v FC Utrecht | Ajax | back | taken | 1.30 | £50.00 | open | - | 9408 | bet |
 | football | 13:32 | Go Ahead Eagles v FC Twente | FC Twente | back | taken | 1.66 | £28.88 | open | - | 9412 | bet |
-| football | 13:32 | Vozdovac v FK Teleoptik Zemun | Over 2.5 Goals | lay | taken | 1.79 | £50.81 | lost | -£40.14 | 10933 | trade |
 | football | 13:32 | Vozdovac v FK Teleoptik Zemun | Under 2.5 Goals | back | taken | 2.28 | £39.89 | lost | -£39.89 | 11014 | trade |
-| football | 13:32 | FC Ararat Yerevan v FC Noah | Under 2.5 Goals | back | taken | 1.13 | £50.00 | open | - | 11014 | trade |
+| football | 13:32 | Vozdovac v FK Teleoptik Zemun | Over 2.5 Goals | lay | taken | 1.79 | £50.81 | lost | -£40.14 | 10933 | trade |
+| football | 13:32 | FC Ararat Yerevan v FC Noah | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 11014 | trade |
 | football | 13:32 | Fk Smederevo v FK Backa Topola | Under 2.5 Goals | back | taken | 1.24 | £5.00 | lost | -£5.00 | 11014 | trade |
 | football | 13:33 | Ruch Chorzow v Puszcza Niepolomice | Ruch Chorzow | back | taken | 1.61 | £50.00 | open | - | 9412 | bet |
 | football | 13:33 | FC Eindhoven v Roda JC | Roda JC | back | taken | 2.10 | £50.00 | open | - | 9412 | bet |
 | football | 13:33 | Sarpsborg v Brann | Sarpsborg | back | taken | 2.28 | £50.00 | open | - | 9412 | bet |
-| football | 13:35 | Pogon Szczecin v Gornik Zabrze | The Draw | lay | taken | 3.60 | £19.23 | closed at 3.50, waiting for the result | - | 11416 | trade |
-| horse racing | 13:35 | Kelso 6th Dec | Golden Point | back | taken | 5.30 | £50.00 | closed at 5.80, waiting for the result | - | 11479 | trade |
-| football | 13:35 | Pogon Szczecin v Gornik Zabrze | Pogon Szczecin | back | taken | 2.76 | £6.09 | closed at 2.80, waiting for the result | - | 11410 | trade |
+| football | 13:35 | Pogon Szczecin v Gornik Zabrze | No | lay | taken | 2.22 | £17.88 | open | - | 1920 | trade |
 | football | 13:35 | Pogon Szczecin v Gornik Zabrze | Under 2.5 Goals | lay | taken | 1.96 | £52.08 | open | - | 1924 | trade |
 | football | 13:35 | Pogon Szczecin v Gornik Zabrze | The Draw | back | taken | 2.30 | £11.13 | open | - | 2163 | trade |
-| horse racing | 13:35 | Kelso 6th Dec | Blakey Boy | back | taken | 7.60 | £50.00 | closed at 8.40, waiting for the result | - | 9024 | trade |
-| football | 13:35 | Pogon Szczecin v Gornik Zabrze | No | lay | taken | 2.22 | £17.88 | open | - | 1920 | trade |
-| football | 13:36 | Burnley v Preston | Under 2.5 Goals | back | taken | 2.12 | £50.00 | closed at 1.93, waiting for the result | - | 11681 | trade |
-| horse racing | 13:36 | Kelso 6th Dec | Bridge Court | lay | taken | 4.40 | £14.71 | closed at 4.40, waiting for the result | - | 11710 | trade |
+| horse racing | 13:35 | Kelso 6th Dec | Blakey Boy | back | taken | 7.60 | £50.00 | lost | -£43.24 | 9024 | trade |
+| football | 13:35 | Pogon Szczecin v Gornik Zabrze | Pogon Szczecin | back | taken | 2.76 | £6.09 | closed at 2.80, waiting for the result | - | 11410 | trade |
+| football | 13:35 | Pogon Szczecin v Gornik Zabrze | The Draw | lay | taken | 3.60 | £19.23 | closed at 3.50, waiting for the result | - | 11416 | trade |
+| horse racing | 13:35 | Kelso 6th Dec | Golden Point | back | taken | 5.30 | £50.00 | won | +£161.70 | 11479 | trade |
+| football | 13:36 | Burnley v Preston | Under 2.5 Goals | back | taken | 2.12 | £50.00 | won | +£5.88 | 11681 | trade |
+| horse racing | 13:36 | Kelso 6th Dec | Bridge Court | lay | taken | 4.40 | £14.71 | level | £0.00 | 11710 | trade |
 | football | 13:36 | ESTAC Troyes v Lyon | ESTAC Troyes | back | offered | 3.95 | £50.00 | open | - | 4445 | bet |
-| football | 13:37 | Buriram Utd v Port FC | Under 2.5 Goals | back | taken | 1.76 | £50.00 | closed at 1.22, waiting for the result | - | 10423 | trade |
-| horse racing | 13:38 | Kelso 6th Dec | Planned Paradise | back | taken | 19.50 | £25.92 | closed at 18.00, waiting for the result | - | 9789 | trade |
-| horse racing | 13:38 | Kelso 6th Dec | Grozni | back | taken | 12.50 | £8.17 | closed at 13.00, waiting for the result | - | 11518 | trade |
-| horse racing | 13:38 | Kelso 6th Dec | Young Jack | back | taken | 7.00 | £50.00 | closed at 8.20, waiting for the result | - | 41 | trade |
-| horse racing | 13:38 | Kelso 6th Dec | Bridge Court | lay | taken | 4.40 | £14.71 | open | - | 4287 | bet |
-| horse racing | 13:38 | Huntingdon 6th Dec | Zacony Rebel | back | offered | 85.00 | £50.00 | open | - | 4044 | bet |
-| horse racing | 13:38 | Huntingdon 6th Dec | Catwalk Girl | back | offered | 16.50 | £50.00 | open | - | 4044 | bet |
-| horse racing | 13:39 | Kelso 6th Dec | Young Jack | back | taken | 8.00 | £44.95 | closed at 8.20, waiting for the result | - | 9042 | trade |
+| football | 13:37 | Buriram Utd v Port FC | Under 2.5 Goals | back | taken | 1.76 | £50.00 | won | +£33.60 | 10423 | trade |
+| horse racing | 13:38 | Kelso 6th Dec | Young Jack | back | taken | 7.00 | £50.00 | lost | -£43.06 | 41 | trade |
+| horse racing | 13:38 | Kelso 6th Dec | Bridge Court | lay | taken | 4.40 | £14.71 | won | +£14.41 | 4287 | bet |
+| horse racing | 13:38 | Kelso 6th Dec | Planned Paradise | back | taken | 19.50 | £25.92 | lost | -£22.98 | 9789 | trade |
+| horse racing | 13:38 | Kelso 6th Dec | Grozni | back | taken | 12.50 | £8.17 | lost | -£4.00 | 11518 | trade |
+| horse racing | 13:38 | Huntingdon 6th Dec | Zacony Rebel | back | offered | 85.00 | £50.00 | lost | -£50.00 | 4044 | bet |
+| horse racing | 13:38 | Huntingdon 6th Dec | Catwalk Girl | back | offered | 16.50 | £50.00 | lost | -£50.00 | 4044 | bet |
+| horse racing | 13:39 | Kelso 6th Dec | Young Jack | back | taken | 8.00 | £44.95 | lost | -£38.01 | 9042 | trade |
 | football | 13:39 | Heracles v Emmen | Heracles | back | taken | 1.21 | £2.71 | open | - | 9408 | bet |
-| football | 13:40 | St Pauli v FC Heidenheim | Over 2.5 Goals | lay | taken | 2.06 | £47.17 | open | - | 10927 | trade |
+| football | 13:40 | St Pauli v FC Heidenheim | Over 2.5 Goals | lay | taken | 2.06 | £47.17 | lost | -£50.00 | 10927 | trade |
 | football | 13:40 | SV Darmstadt v Braunschweig | Over 2.5 Goals | lay | taken | 2.70 | £18.22 | open | - | 10927 | trade |
 | football | 13:41 | FC Nordsjaelland v Lyngby | Under 2.5 Goals | back | taken | 1.62 | £50.00 | closed at 1.63, waiting for the result | - | 11681 | trade |
-| horse racing | 13:41 | Kelso 6th Dec | Bridge Court | lay | taken | 4.10 | £16.13 | closed at 4.00, waiting for the result | - | 387 | trade |
+| horse racing | 13:41 | Kelso 6th Dec | Bridge Court | lay | taken | 4.10 | £16.13 | won | +£5.23 | 387 | trade |
 | football | 13:42 | Rochefort v Yellow-Red Mechelen | Over 2.5 Goals | lay | taken | 2.26 | £19.74 | closed at 3.55, waiting for the result | - | 10927 | trade |
-| horse racing | 13:43 | Huntingdon 6th Dec | Dangerous Touch | back | taken | 19.50 | £26.65 | closed at 21.00, waiting for the result | - | 11479 | trade |
-| horse racing | 13:43 | Huntingdon 6th Dec | Zacony Rebel | back | taken | 70.00 | £20.11 | open | - | 9024 | trade |
 | football | 13:43 | Pogon Szczecin v Gornik Zabrze | The Draw | lay | taken | 3.60 | £19.23 | open | - | 168 | trade |
 | football | 13:43 | Pogon Szczecin v Gornik Zabrze | The Draw | back | taken | 2.30 | £11.08 | open | - | 1842 | trade |
 | football | 13:43 | Pogon Szczecin v Gornik Zabrze | Pogon Szczecin | lay | taken | 2.76 | £28.41 | open | - | 4454 | trade |
-| horse racing | 13:43 | Kelso 6th Dec | Golden Point | back | taken | 5.90 | £13.68 | open | - | 1248 | bet |
+| horse racing | 13:43 | Huntingdon 6th Dec | Zacony Rebel | back | taken | 70.00 | £20.11 | lost | -£20.11 | 9024 | trade |
+| horse racing | 13:43 | Huntingdon 6th Dec | Dangerous Touch | back | taken | 19.50 | £26.65 | lost | -£24.15 | 11479 | trade |
+| horse racing | 13:43 | Kelso 6th Dec | Golden Point | back | taken | 5.90 | £13.68 | won | +£65.69 | 1248 | bet |
 | football | 13:43 | Jahn Regensburg v Preussen Munster | Over 2.5 Goals | lay | taken | 1.40 | £125.00 | open | - | 10927 | trade |
 | football | 13:44 | Pogon Szczecin v Gornik Zabrze | The Draw | back | offered | 3.55 | £50.00 | open | - | 2105 | bet |
-| horse racing | 13:44 | win (1.266482607) | Zanoosh | back | taken | 1.91 | £6.04 | closed at 1.96, waiting for the result | - | 11698 | trade |
+| horse racing | 13:44 | win (1.266482607) | Zanoosh | back | taken | 1.91 | £6.04 | lost | -£0.15 | 11698 | trade |
 | football | 13:44 | Ajax v FC Utrecht | Over 2.5 Goals | back | taken | 1.49 | £50.00 | closed at 1.54, waiting for the result | - | 11681 | trade |
-| football | 13:45 | Al-Ula FC v Al-Saqer FC | Over 2.5 Goals | lay | taken | 1.22 | £227.27 | open | - | 10927 | trade |
-| football | 13:45 | Ha Noi FC v Hai Phong | Under 2.5 Goals | back | taken | 1.19 | £50.00 | open | - | 11014 | trade |
-| horse racing | 13:46 | Huntingdon 6th Dec | Harrys Hope | back | taken | 27.00 | £2.00 | closed at 29.00, waiting for the result | - | 41 | trade |
-| horse racing | 13:46 | Huntingdon 6th Dec | Zacony Rebel | back | taken | 70.00 | £5.23 | open | - | 9789 | trade |
-| horse racing | 13:46 | Huntingdon 6th Dec | Ignore The Door | back | offered | 5.90 | £50.00 | closed at 5.70, waiting for the result | - | 63513 | trade |
+| football | 13:45 | Al-Ula FC v Al-Saqer FC | Over 2.5 Goals | lay | taken | 1.22 | £227.27 | lost | -£50.00 | 10927 | trade |
+| football | 13:45 | Ha Noi FC v Hai Phong | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£0.84 | 11014 | trade |
+| horse racing | 13:46 | Huntingdon 6th Dec | Harrys Hope | back | taken | 27.00 | £2.00 | lost | -£0.21 | 41 | trade |
+| horse racing | 13:46 | Huntingdon 6th Dec | Zacony Rebel | back | taken | 70.00 | £5.23 | lost | -£5.23 | 9789 | trade |
+| horse racing | 13:46 | Huntingdon 6th Dec | Ignore The Door | back | offered | 5.90 | £50.00 | lost | -£39.36 | 63513 | trade |
 | football | 13:46 | Lokomotiv Plovdiv v PFC Levski Sofia | The Draw | back | taken | 3.30 | £23.41 | open | - | 1228 | bet |
 | football | 13:46 | Lokomotiv Plovdiv v PFC Levski Sofia | Over 2.5 Goals | lay | taken | 4.30 | £15.15 | open | - | 1026 | bet |
-| horse racing | 13:47 | Huntingdon 6th Dec | Awaythelad | back | taken | 8.80 | £50.00 | closed at 9.20, waiting for the result | - | 9042 | trade |
-| horse racing | 13:48 | Huntingdon 6th Dec | Awaythelad | back | taken | 6.60 | £50.00 | closed at 6.80, waiting for the result | - | 11698 | trade |
+| horse racing | 13:47 | Huntingdon 6th Dec | Awaythelad | back | taken | 8.80 | £50.00 | won | +£333.20 | 9042 | trade |
+| horse racing | 13:48 | Huntingdon 6th Dec | Awaythelad | back | taken | 6.60 | £50.00 | won | +£225.40 | 11698 | trade |
+| football | 13:50 | Everton v Fulham | The Draw | back | taken | 2.28 | £10.67 | open | - | 2163 | trade |
 | football | 13:50 | Vizela v Farense | The Draw | back | taken | 2.20 | £28.00 | open | - | 2163 | trade |
 | football | 13:50 | Calcio Avellino SSD v Sudtirol | The Draw | back | taken | 2.28 | £36.00 | open | - | 2163 | trade |
+| football | 13:50 | Varazdin v HNK Gorica | Varazdin | back | taken | 2.44 | £20.49 | open | - | 2163 | trade |
 | football | 13:50 | Northeast United v Chennaiyin FC | The Draw | back | taken | 2.44 | £18.00 | open | - | 2163 | trade |
 | football | 13:50 | Macva Sabac v Radnik Surdulica | The Draw | back | taken | 2.22 | £19.00 | open | - | 2163 | trade |
 | football | 13:50 | Mladost Lucani v Zemun | The Draw | back | taken | 2.28 | £18.00 | open | - | 2163 | trade |
 | football | 13:50 | Fredericia v Hvidovre | Fredericia | back | taken | 2.00 | £50.00 | open | - | 2163 | trade |
-| football | 13:50 | Everton v Fulham | The Draw | back | taken | 2.28 | £10.67 | open | - | 2163 | trade |
 | football | 13:50 | FK Sumqayit v PFK Turan Tovuz | The Draw | back | taken | 2.34 | £17.00 | open | - | 2163 | trade |
-| horse racing | 13:50 | win (1.266482607) | Amen Kate | back | taken | 11.50 | £19.24 | closed at 12.00, waiting for the result | - | 9024 | trade |
+| horse racing | 13:50 | win (1.266482607) | Amen Kate | back | taken | 11.50 | £19.24 | lost | -£14.69 | 9024 | trade |
 | football | 13:50 | Vizela v Farense | Farense | back | taken | 2.66 | £9.70 | open | - | 11410 | trade |
 | football | 13:50 | NK Maribor v NK Radomlje | NK Radomlje | back | taken | 14.00 | £12.00 | open | - | 11410 | trade |
 | football | 13:50 | Lazio v Atalanta | Lazio | back | taken | 1.99 | £50.00 | closed at 2.00, waiting for the result | - | 11410 | trade |
 | football | 13:50 | Calcio Avellino SSD v Sudtirol | Avellino | back | taken | 1.81 | £50.00 | closed at 1.83, waiting for the result | - | 11410 | trade |
-| football | 13:50 | Varazdin v HNK Gorica | The Draw | back | taken | 3.55 | £50.00 | closed at 3.65, waiting for the result | - | 11410 | trade |
-| football | 13:50 | Asteras Tripolis v Kifisia | Kifisia | lay | taken | 3.15 | £17.82 | closed at 3.10, waiting for the result | - | 11416 | trade |
+| football | 13:50 | US Cremonese v Catanzaro | The Draw | back | taken | 2.40 | £29.41 | open | - | 2163 | trade |
+| football | 13:50 | Northeast United v Chennaiyin FC | The Draw | back | taken | 3.75 | £2.00 | closed at 3.85, waiting for the result | - | 11410 | trade |
 | football | 13:50 | Mladost Lucani v Zemun | Mladost Lucani | back | taken | 1.93 | £2.00 | closed at 1.95, waiting for the result | - | 11410 | trade |
 | football | 13:50 | Fredericia v Hvidovre | The Draw | back | taken | 5.10 | £10.56 | closed at 5.30, waiting for the result | - | 11410 | trade |
 | football | 13:50 | FK Sumqayit v PFK Turan Tovuz | The Draw | back | taken | 3.60 | £2.61 | closed at 3.70, waiting for the result | - | 11410 | trade |
-| football | 13:50 | FC Shirak v FC Van Yerevan | The Draw | back | taken | 4.00 | £9.47 | closed at 4.30, waiting for the result | - | 11410 | trade |
+| horse racing | 13:50 | win (1.266482607) | La Note Verte | back | taken | 4.50 | £50.00 | won | +£122.50 | 11479 | trade |
 | football | 13:50 | ESTAC Troyes v Lyon | Lyon | lay | taken | 2.06 | £47.17 | closed at 2.04, waiting for the result | - | 11416 | trade |
 | football | 13:50 | Lazio v Atalanta | The Draw | lay | taken | 4.10 | £16.13 | closed at 4.00, waiting for the result | - | 11416 | trade |
+| football | 13:50 | Asteras Tripolis v Kifisia | Kifisia | lay | taken | 3.15 | £17.82 | closed at 3.10, waiting for the result | - | 11416 | trade |
 | football | 13:50 | Fredericia v Hvidovre | Fredericia | lay | taken | 1.54 | £7.96 | closed at 1.53, waiting for the result | - | 11416 | trade |
 | football | 13:50 | FK Sumqayit v PFK Turan Tovuz | PFK Turan Tovuz | lay | taken | 1.94 | £14.42 | closed at 1.90, waiting for the result | - | 11416 | trade |
 | football | 13:50 | Borac Banja Luka v Siroki Brijeg | Borac Banja Luka | lay | taken | 1.24 | £17.82 | closed at 1.22, waiting for the result | - | 11416 | trade |
 | football | 13:50 | Pafos FC v Digenis Ypsona | Pafos FC | lay | taken | 1.22 | £220.00 | closed at 1.21, waiting for the result | - | 11416 | trade |
 | football | 13:50 | FC Shirak v FC Van Yerevan | FC Shirak | lay | taken | 1.86 | £13.02 | closed at 1.81, waiting for the result | - | 11416 | trade |
-| horse racing | 13:50 | win (1.266482607) | La Note Verte | back | taken | 4.50 | £50.00 | closed at 4.70, waiting for the result | - | 11479 | trade |
-| football | 13:50 | US Cremonese v Catanzaro | The Draw | back | taken | 2.40 | £29.41 | open | - | 2163 | trade |
-| football | 13:50 | Northeast United v Chennaiyin FC | The Draw | back | taken | 3.75 | £2.00 | closed at 3.85, waiting for the result | - | 11410 | trade |
+| football | 13:50 | Varazdin v HNK Gorica | The Draw | back | taken | 3.55 | £50.00 | closed at 3.65, waiting for the result | - | 11410 | trade |
 | football | 13:50 | Newcastle v Sunderland | Newcastle | back | taken | 2.44 | £50.00 | open | - | 2163 | trade |
-| football | 13:50 | Varazdin v HNK Gorica | Varazdin | back | taken | 2.44 | £20.49 | open | - | 2163 | trade |
+| football | 13:50 | FC Shirak v FC Van Yerevan | The Draw | back | taken | 4.00 | £9.47 | closed at 4.30, waiting for the result | - | 11410 | trade |
 | football | 13:50 | ESTAC Troyes v Lyon | The Draw | back | taken | 2.36 | £50.00 | open | - | 2163 | trade |
+| football | 13:50 | Asteras Tripolis v Kifisia | The Draw | back | taken | 2.12 | £20.12 | open | - | 2163 | trade |
 | football | 13:50 | ESTAC Troyes v Lyon | No | lay | taken | 2.20 | £3.06 | open | - | 1920 | trade |
 | football | 13:50 | Asteras Tripolis v Kifisia | Yes | lay | taken | 2.04 | £14.23 | open | - | 1920 | trade |
-| football | 13:50 | Newcastle v Sunderland | Yes | lay | taken | 2.04 | £10.00 | open | - | 1920 | trade |
 | football | 13:50 | US Cremonese v Catanzaro | No | lay | taken | 2.24 | £3.13 | open | - | 1920 | trade |
 | football | 13:50 | Everton v Fulham | No | lay | taken | 2.18 | £42.37 | open | - | 1920 | trade |
+| football | 13:50 | Vizela v Farense | No | lay | taken | 2.10 | £45.45 | open | - | 1920 | trade |
 | football | 13:50 | Calcio Avellino SSD v Sudtirol | Yes | lay | taken | 2.04 | £48.08 | open | - | 1920 | trade |
 | football | 13:50 | Varazdin v HNK Gorica | No | lay | taken | 2.06 | £47.17 | open | - | 1920 | trade |
 | football | 13:50 | Northeast United v Chennaiyin FC | No | lay | taken | 2.52 | £32.89 | open | - | 1920 | trade |
@@ -1606,80 +1607,79 @@
 | football | 13:50 | Plzen v Teplice | No | lay | taken | 2.12 | £44.64 | open | - | 1920 | trade |
 | football | 13:50 | NK Maribor v NK Radomlje | No | lay | taken | 2.04 | £48.08 | open | - | 1920 | trade |
 | football | 13:50 | Fredericia v Hvidovre | No | lay | taken | 2.50 | £33.33 | open | - | 1920 | trade |
-| football | 13:50 | FK Sumqayit v PFK Turan Tovuz | No | lay | taken | 2.08 | £46.30 | open | - | 1920 | trade |
-| football | 13:50 | Vizela v Farense | No | lay | taken | 2.10 | £45.45 | open | - | 1920 | trade |
-| football | 13:50 | Pafos FC v Digenis Ypsona | Yes | lay | taken | 2.48 | £33.78 | open | - | 1920 | trade |
+| football | 13:50 | Newcastle v Sunderland | Yes | lay | taken | 2.04 | £10.00 | open | - | 1920 | trade |
+| football | 13:50 | Borac Banja Luka v Siroki Brijeg | Yes | lay | taken | 2.38 | £36.23 | open | - | 1920 | trade |
 | football | 13:50 | FK Sumqayit v PFK Turan Tovuz | Under 2.5 Goals | lay | taken | 1.92 | £5.17 | open | - | 1924 | trade |
 | football | 13:50 | Mladost Lucani v Zemun | Under 2.5 Goals | lay | taken | 1.85 | £12.68 | open | - | 1924 | trade |
 | football | 13:50 | Macva Sabac v Radnik Surdulica | Under 2.5 Goals | lay | taken | 1.79 | £63.29 | open | - | 1924 | trade |
+| football | 13:50 | FK Sumqayit v PFK Turan Tovuz | No | lay | taken | 2.08 | £46.30 | open | - | 1920 | trade |
 | football | 13:50 | Varazdin v HNK Gorica | Under 2.5 Goals | lay | taken | 1.92 | £54.35 | open | - | 1924 | trade |
-| football | 13:50 | Asteras Tripolis v Kifisia | The Draw | back | taken | 2.12 | £20.12 | open | - | 2163 | trade |
-| football | 13:50 | Borac Banja Luka v Siroki Brijeg | Yes | lay | taken | 2.38 | £36.23 | open | - | 1920 | trade |
+| football | 13:50 | Vizela v Farense | Under 2.5 Goals | lay | taken | 1.77 | £40.00 | open | - | 1924 | trade |
 | football | 13:50 | Calcio Avellino SSD v Sudtirol | Under 2.5 Goals | lay | taken | 1.85 | £58.82 | open | - | 1924 | trade |
-| football | 13:50 | Everton v Fulham | Under 2.5 Goals | lay | taken | 1.85 | £58.82 | open | - | 1924 | trade |
 | football | 13:50 | US Cremonese v Catanzaro | Over 2.5 Goals | lay | taken | 1.98 | £51.02 | open | - | 1924 | trade |
 | football | 13:50 | Newcastle v Sunderland | Under 2.5 Goals | lay | taken | 1.87 | £57.47 | open | - | 1924 | trade |
 | football | 13:50 | Asteras Tripolis v Kifisia | Under 2.5 Goals | lay | taken | 1.69 | £26.37 | open | - | 1924 | trade |
 | football | 13:50 | ESTAC Troyes v Lyon | Under 2.5 Goals | lay | taken | 2.00 | £50.00 | open | - | 1924 | trade |
 | football | 13:50 | FC Shirak v FC Van Yerevan | No | lay | taken | 2.32 | £37.88 | open | - | 1920 | trade |
-| football | 13:50 | Vizela v Farense | Under 2.5 Goals | lay | taken | 1.77 | £40.00 | open | - | 1924 | trade |
+| football | 13:50 | Pafos FC v Digenis Ypsona | Yes | lay | taken | 2.48 | £33.78 | open | - | 1920 | trade |
+| football | 13:50 | Everton v Fulham | Under 2.5 Goals | lay | taken | 1.85 | £58.82 | open | - | 1924 | trade |
 | football | 13:50 | AZ Picerno ASD v Foggia | Foggia | back | taken | 3.10 | £50.00 | open | - | 1228 | bet |
 | football | 13:51 | Cosenza v Salernitana | Salernitana | back | taken | 2.50 | £50.00 | open | - | 1228 | bet |
-| football | 13:51 | RZ Pellets WAC v SC Austria Lustenau | Under 2.5 Goals | lay | taken | 3.45 | £20.41 | open | - | 1026 | bet |
+| football | 13:51 | RZ Pellets WAC v SC Austria Lustenau | Under 2.5 Goals | lay | taken | 3.45 | £20.41 | won | +£20.00 | 1026 | bet |
 | football | 13:51 | A.C. Trento S.C.S.D. v Renate | Renate | back | taken | 2.42 | £50.00 | open | - | 670 | bet |
 | football | 13:51 | SV Ried v WSG Wattens | Under 2.5 Goals | lay | taken | 3.55 | £19.61 | open | - | 1026 | bet |
 | football | 13:51 | A.C. Trento S.C.S.D. v Renate | Under 2.5 Goals | lay | taken | 3.80 | £5.48 | open | - | 1026 | bet |
 | football | 13:51 | Union Brescia v Juventus B | Under 2.5 Goals | lay | taken | 4.40 | £14.71 | open | - | 1026 | bet |
 | football | 13:51 | Giana Erminio v Novara | Novara | back | taken | 2.54 | £50.00 | open | - | 1228 | bet |
-| horse racing | 13:52 | Huntingdon 6th Dec | Mr Mcwhinny | back | taken | 6.20 | £22.21 | open | - | 1248 | bet |
+| horse racing | 13:52 | Huntingdon 6th Dec | Mr Mcwhinny | back | taken | 6.20 | £22.21 | lost | -£22.21 | 1248 | bet |
 | football | 13:52 | Cosenza v Salernitana | Over 2.5 Goals | lay | taken | 3.75 | £7.06 | open | - | 1026 | bet |
 | football | 13:52 | FC Eindhoven v Roda JC | Roda JC | back | taken | 2.20 | £50.00 | open | - | 670 | bet |
-| horse racing | 13:52 | win (1.266482607) | Zanoosh | lay | taken | 1.91 | £17.95 | closed at 1.93, waiting for the result | - | 11710 | trade |
+| horse racing | 13:52 | win (1.266482607) | Zanoosh | lay | taken | 1.91 | £17.95 | won | +£0.18 | 11710 | trade |
 | football | 13:52 | Sarpsborg v Brann | Brann | back | taken | 2.76 | £10.86 | open | - | 1228 | bet |
-| horse racing | 13:53 | win (1.266482607) | La Note Verte | lay | taken | 4.70 | £13.51 | open | - | 4287 | bet |
-| horse racing | 13:53 | Huntingdon 6th Dec | Ignore The Door | back | taken | 3.50 | £50.00 | closed at 3.00, waiting for the result | - | 11698 | trade |
-| horse racing | 13:54 | win (1.266482607) | Sixandahalf | back | taken | 9.40 | £24.79 | closed at 10.00, waiting for the result | - | 9042 | trade |
+| horse racing | 13:53 | win (1.266482607) | La Note Verte | lay | taken | 4.70 | £13.51 | lost | -£50.00 | 4287 | bet |
+| horse racing | 13:53 | Huntingdon 6th Dec | Ignore The Door | back | taken | 3.50 | £50.00 | lost | -£45.26 | 11698 | trade |
+| horse racing | 13:54 | win (1.266482607) | Sixandahalf | back | taken | 9.40 | £24.79 | lost | -£19.23 | 9042 | trade |
 | football | 13:54 | TS Galaxy FC v Richards Bay FC | TS Galaxy FC | back | taken | 2.58 | £50.00 | open | - | 1228 | bet |
 | football | 13:54 | FC Bukovyna v Chernomorets Odesa | FC Bukovyna | back | taken | 2.92 | £50.00 | open | - | 1228 | bet |
-| horse racing | 13:54 | win (1.266482607) | La Note Verte | back | taken | 5.00 | £50.00 | closed at 5.40, waiting for the result | - | 11698 | trade |
+| horse racing | 13:54 | win (1.266482607) | La Note Verte | back | taken | 5.00 | £50.00 | won | +£147.00 | 11698 | trade |
 | football | 13:55 | Vejle v Hobro | Under 2.5 Goals | lay | taken | 2.04 | £48.08 | open | - | 595 | trade |
 | football | 13:55 | Vejle v Hobro | Over 2.5 Goals | back | taken | 1.98 | £50.00 | open | - | 847 | bet |
-| football | 13:55 | FC Wil v Etoile Carouge | Over 2.5 Goals | back | taken | 1.97 | £2.66 | open | - | 847 | bet |
 | football | 13:55 | FC Wil v Etoile Carouge | Under 2.5 Goals | lay | taken | 2.04 | £48.08 | open | - | 595 | trade |
+| football | 13:55 | FC Wil v Etoile Carouge | Over 2.5 Goals | back | taken | 1.97 | £2.66 | open | - | 847 | bet |
 | football | 13:55 | TS Galaxy FC v Richards Bay FC | Over 2.5 Goals | lay | taken | 4.60 | £13.89 | open | - | 1026 | bet |
 | football | 13:56 | Osasuna v Elche | Over 2.5 Goals | lay | taken | 2.26 | £22.78 | open | - | 595 | trade |
-| football | 13:57 | Rapperswil-Jona v Neuchatel Xamax | Over 2.5 Goals | lay | taken | 2.18 | £23.16 | open | - | 595 | trade |
 | football | 13:57 | Rapperswil-Jona v Neuchatel Xamax | Under 2.5 Goals | back | taken | 1.85 | £27.29 | open | - | 847 | bet |
-| horse racing | 13:57 | win (1.266482607) | La Note Verte | lay | taken | 4.10 | £16.13 | open | - | 387 | trade |
-| football | 13:57 | Cosenza v Salernitana | Under 2.5 Goals | back | taken | 1.26 | £17.48 | open | - | 10423 | trade |
-| football | 13:58 | NK Maribor v NK Radomlje | NK Maribor | lay | taken | 1.26 | £192.31 | open | - | 11947 | bet |
-| football | 13:58 | US Cremonese v Catanzaro | Catanzaro | lay | taken | 4.80 | £13.16 | open | - | 9062 | bet |
-| football | 13:58 | ESTAC Troyes v Lyon | ESTAC Troyes | lay | taken | 4.10 | £16.13 | open | - | 9062 | bet |
-| football | 13:58 | Pafos FC v Digenis Ypsona | Pafos FC | back | taken | 1.21 | £50.00 | open | - | 9048 | bet |
+| football | 13:57 | Rapperswil-Jona v Neuchatel Xamax | Over 2.5 Goals | lay | taken | 2.18 | £23.16 | open | - | 595 | trade |
+| horse racing | 13:57 | win (1.266482607) | La Note Verte | lay | taken | 4.10 | £16.13 | lost | -£1.05 | 387 | trade |
+| football | 13:57 | Cosenza v Salernitana | Under 2.5 Goals | back | taken | 1.26 | £17.48 | closed at 5.20, waiting for the result | - | 10423 | trade |
 | football | 13:58 | Vizela v Farense | Vizela | lay | taken | 3.20 | £22.73 | open | - | 4454 | trade |
-| football | 13:58 | NK Maribor v NK Radomlje | NK Maribor | back | taken | 1.24 | £50.00 | open | - | 9048 | bet |
 | football | 13:58 | Plzen v Teplice | Plzen | back | taken | 1.32 | £50.00 | open | - | 9048 | bet |
-| football | 13:58 | ESTAC Troyes v Lyon | Over 4.5 Goals | back | taken | 7.80 | £50.00 | open | - | 9156 | bet |
+| football | 13:58 | NK Maribor v NK Radomlje | NK Maribor | back | taken | 1.24 | £50.00 | open | - | 9048 | bet |
 | football | 13:58 | Borac Banja Luka v Siroki Brijeg | Borac Banja Luka | back | taken | 1.22 | £50.00 | open | - | 9048 | bet |
+| football | 13:58 | Pafos FC v Digenis Ypsona | Pafos FC | back | taken | 1.21 | £50.00 | open | - | 9048 | bet |
+| football | 13:58 | ESTAC Troyes v Lyon | ESTAC Troyes | lay | taken | 4.10 | £16.13 | open | - | 9062 | bet |
+| football | 13:58 | US Cremonese v Catanzaro | Catanzaro | lay | taken | 4.80 | £13.16 | open | - | 9062 | bet |
+| football | 13:58 | ESTAC Troyes v Lyon | Over 4.5 Goals | back | taken | 7.80 | £50.00 | open | - | 9156 | bet |
 | football | 13:58 | US Cremonese v Catanzaro | Over 4.5 Goals | back | taken | 7.20 | £50.00 | open | - | 9156 | bet |
-| football | 13:58 | Asteras Tripolis v Kifisia | Kifisia | lay | taken | 3.20 | £3.43 | open | - | 11454 | trade |
+| football | 13:58 | Northeast United v Chennaiyin FC | Over 4.5 Goals | back | taken | 5.90 | £3.00 | open | - | 9156 | bet |
 | football | 13:58 | Plzen v Teplice | Over 4.5 Goals | back | taken | 4.20 | £29.08 | open | - | 9156 | bet |
 | football | 13:58 | Pafos FC v Digenis Ypsona | Over 4.5 Goals | back | taken | 4.50 | £3.33 | open | - | 9156 | bet |
-| football | 13:58 | Asteras Tripolis v Kifisia | Asteras Tripolis | lay | taken | 2.78 | £28.09 | open | - | 4454 | trade |
-| football | 13:58 | Newcastle v Sunderland | Newcastle | lay | taken | 1.78 | £64.10 | open | - | 11454 | trade |
-| football | 13:58 | Vizela v Farense | Farense | lay | taken | 2.70 | £17.57 | open | - | 11454 | trade |
-| football | 13:58 | Varazdin v HNK Gorica | Varazdin | lay | taken | 1.91 | £5.96 | open | - | 11454 | trade |
+| football | 13:58 | Asteras Tripolis v Kifisia | Kifisia | lay | taken | 3.20 | £3.43 | open | - | 11454 | trade |
 | football | 13:58 | Fredericia v Hvidovre | Fredericia | lay | taken | 1.54 | £2.26 | open | - | 11454 | trade |
-| football | 13:58 | FK Sumqayit v PFK Turan Tovuz | PFK Turan Tovuz | lay | taken | 1.94 | £14.42 | open | - | 11454 | trade |
-| football | 13:58 | Pafos FC v Digenis Ypsona | Pafos FC | lay | taken | 1.22 | £148.46 | open | - | 11454 | trade |
+| football | 13:58 | Newcastle v Sunderland | Newcastle | lay | taken | 1.78 | £64.10 | closed at 1.65, waiting for the result | - | 11454 | trade |
+| football | 13:58 | Vizela v Farense | Farense | lay | taken | 2.70 | £17.57 | closed at 2.74, waiting for the result | - | 11454 | trade |
+| football | 13:58 | Varazdin v HNK Gorica | Varazdin | lay | taken | 1.91 | £5.96 | closed at 1.85, waiting for the result | - | 11454 | trade |
+| football | 13:58 | FK Sumqayit v PFK Turan Tovuz | PFK Turan Tovuz | lay | taken | 1.94 | £14.42 | closed at 2.12, waiting for the result | - | 11454 | trade |
+| football | 13:58 | Pafos FC v Digenis Ypsona | Pafos FC | lay | taken | 1.22 | £148.46 | closed at 1.22, waiting for the result | - | 11454 | trade |
 | football | 13:58 | Northeast United v Chennaiyin FC | Chennaiyin FC | lay | taken | 3.60 | £19.23 | open | - | 11947 | bet |
-| football | 13:58 | Northeast United v Chennaiyin FC | Over 4.5 Goals | back | taken | 5.90 | £3.00 | open | - | 9156 | bet |
+| football | 13:58 | NK Maribor v NK Radomlje | NK Maribor | lay | taken | 1.26 | £192.31 | open | - | 11947 | bet |
+| football | 13:58 | Borac Banja Luka v Siroki Brijeg | Borac Banja Luka | lay | taken | 1.23 | £176.67 | open | - | 11947 | bet |
+| football | 13:58 | Asteras Tripolis v Kifisia | Asteras Tripolis | lay | taken | 2.78 | £28.09 | open | - | 4454 | trade |
 | football | 13:58 | Everton v Fulham | Everton | lay | taken | 2.36 | £36.76 | open | - | 2428 | trade |
-| football | 13:58 | Calcio Avellino SSD v Sudtirol | Avellino | back | taken | 1.82 | £47.65 | open | - | 2031 | trade |
+| football | 13:58 | ESTAC Troyes v Lyon | Lyon | lay | taken | 2.10 | £45.45 | open | - | 2428 | trade |
 | football | 13:58 | FK Sumqayit v PFK Turan Tovuz | PFK Turan Tovuz | back | taken | 1.91 | £50.00 | open | - | 2031 | trade |
 | football | 13:58 | ESTAC Troyes v Lyon | The Draw | lay | taken | 3.70 | £18.52 | open | - | 168 | trade |
 | football | 13:58 | Lazio v Atalanta | The Draw | lay | taken | 4.10 | £16.13 | open | - | 168 | trade |
-| football | 13:58 | Asteras Tripolis v Kifisia | The Draw | lay | taken | 3.15 | £23.26 | open | - | 168 | trade |
 | football | 13:58 | Newcastle v Sunderland | The Draw | lay | taken | 3.90 | £17.24 | open | - | 168 | trade |
 | football | 13:58 | US Cremonese v Catanzaro | The Draw | lay | taken | 3.60 | £19.23 | open | - | 168 | trade |
 | football | 13:58 | Everton v Fulham | The Draw | lay | taken | 3.40 | £20.83 | open | - | 168 | trade |
@@ -1687,8 +1687,8 @@
 | football | 13:58 | Calcio Avellino SSD v Sudtirol | The Draw | lay | taken | 3.60 | £19.23 | open | - | 168 | trade |
 | football | 13:58 | Varazdin v HNK Gorica | The Draw | lay | taken | 3.70 | £18.52 | open | - | 168 | trade |
 | football | 13:58 | FK Sumqayit v PFK Turan Tovuz | The Draw | lay | taken | 3.65 | £18.87 | open | - | 168 | trade |
+| football | 13:58 | Asteras Tripolis v Kifisia | The Draw | lay | taken | 3.15 | £23.26 | closed at 4.20, waiting for the result | - | 168 | trade |
 | football | 13:58 | US Cremonese v Catanzaro | The Draw | back | taken | 2.40 | £29.36 | open | - | 1842 | trade |
-| football | 13:58 | ESTAC Troyes v Lyon | The Draw | back | taken | 2.34 | £37.17 | open | - | 1842 | trade |
 | football | 13:58 | Asteras Tripolis v Kifisia | The Draw | back | taken | 2.12 | £20.12 | open | - | 1842 | trade |
 | football | 13:58 | Newcastle v Sunderland | Newcastle | back | taken | 2.40 | £50.00 | open | - | 1842 | trade |
 | football | 13:58 | Everton v Fulham | The Draw | back | taken | 2.20 | £50.00 | open | - | 1842 | trade |
@@ -1697,9 +1697,142 @@
 | football | 13:58 | Lazio v Atalanta | Lazio | back | taken | 1.99 | £50.00 | open | - | 2031 | trade |
 | football | 13:58 | Newcastle v Sunderland | Newcastle | back | taken | 1.77 | £50.00 | open | - | 2031 | trade |
 | football | 13:58 | US Cremonese v Catanzaro | US Cremonese | back | taken | 1.95 | £50.00 | open | - | 2031 | trade |
+| football | 13:58 | Calcio Avellino SSD v Sudtirol | Avellino | back | taken | 1.82 | £47.65 | open | - | 2031 | trade |
 | football | 13:58 | Varazdin v HNK Gorica | Varazdin | back | taken | 1.88 | £50.00 | open | - | 2031 | trade |
-| football | 13:58 | ESTAC Troyes v Lyon | Lyon | lay | taken | 2.10 | £45.45 | open | - | 2428 | trade |
-| football | 13:58 | Borac Banja Luka v Siroki Brijeg | Borac Banja Luka | lay | taken | 1.23 | £176.67 | open | - | 11947 | bet |
+| football | 13:58 | ESTAC Troyes v Lyon | The Draw | back | taken | 2.34 | £37.17 | open | - | 1842 | trade |
+| football | 13:58 | Varazdin v HNK Gorica | HNK Gorica | back | offered | 5.00 | £50.00 | open | - | 2105 | bet |
+| football | 14:00 | Botosani v Universitatea Cluj | 1 - 1 | back | taken | 7.80 | £37.12 | open | - | 2167 | trade |
+| football | 14:00 | KF Tirana v Partizani Tirana | 1 - 0 | back | taken | 6.80 | £4.40 | open | - | 2167 | trade |
+| football | 14:00 | Eupen v Seraing Utd | 1 - 0 | back | taken | 9.20 | £19.66 | open | - | 2167 | trade |
+| football | 14:00 | Deportivo La Coruna II v Real Aviles | 1 - 1 | back | taken | 8.40 | £9.69 | open | - | 2167 | trade |
+| football | 14:00 | Ponferradina v UD Logrones | 1 - 0 | back | taken | 8.80 | £7.69 | open | - | 2167 | trade |
+| football | 14:00 | Antequera CF v CE Europa | 1 - 0 | back | taken | 8.00 | £5.11 | open | - | 2167 | trade |
+| football | 14:00 | Univ de Concepcion v Univ Catolica (Chile) | 1 - 2 | back | taken | 9.40 | £45.98 | open | - | 2167 | trade |
+| football | 14:00 | Egnatia Rrogozhine v KF Laci | 1 - 0 | back | taken | 7.00 | £3.53 | open | - | 2167 | trade |
+| football | 14:00 | Antequera CF v CE Europa | Yes | lay | taken | 1.96 | £15.44 | open | - | 1800 | trade |
+| football | 14:00 | Ponferradina v UD Logrones | Yes | lay | taken | 1.96 | £34.25 | open | - | 1800 | trade |
+| football | 14:00 | Egnatia Rrogozhine v KF Laci | No | lay | taken | 2.02 | £36.82 | open | - | 1800 | trade |
+| football | 14:00 | KF Tirana v Partizani Tirana | No | lay | taken | 2.06 | £47.17 | open | - | 1800 | trade |
+| football | 14:00 | Eupen v Seraing Utd | Yes | lay | taken | 1.86 | £18.43 | open | - | 1800 | trade |
+| football | 14:00 | Brondby v OB | Yes | lay | taken | 1.73 | £68.49 | open | - | 1800 | trade |
+| football | 14:00 | Brondby v OB | 1 - 1 | back | taken | 8.40 | £29.69 | open | - | 2167 | trade |
+| football | 14:00 | Univ de Concepcion v Univ Catolica (Chile) | Univ de Concepcion | back | offered | 4.10 | £50.00 | open | - | 4445 | bet |
+| football | 14:00 | St Pauli v FC Heidenheim | Over 2.5 Goals | lay | taken | 4.40 | £14.71 | lost | -£50.00 | 10933 | trade |
+| football | 14:00 | St Pauli v FC Heidenheim | Under 2.5 Goals | back | taken | 1.30 | £15.48 | lost | -£15.48 | 11014 | trade |
+| football | 14:00 | SV Darmstadt v Braunschweig | Under 2.5 Goals | back | taken | 1.20 | £50.00 | closed at 1.01, waiting for the result | - | 11014 | trade |
+| horse racing | 14:01 | Kelso 6th Dec | The G Wizard | back | taken | 7.00 | £50.00 | closed at 7.20, waiting for the result | - | 11698 | trade |
+| football | 14:01 | Newcastle v Sunderland | Newcastle | back | taken | 1.71 | £50.00 | open | - | 9412 | bet |
+| football | 14:01 | Northeast United v Chennaiyin FC | Northeast United | back | taken | 2.16 | £50.00 | open | - | 9412 | bet |
+| football | 14:01 | Varazdin v HNK Gorica | Varazdin | back | taken | 1.86 | £19.63 | open | - | 9412 | bet |
+| football | 14:01 | UTA Arad v FC Voluntari | Under 2.5 Goals | back | taken | 1.02 | £50.00 | open | - | 11014 | trade |
+| football | 14:01 | Everton v Fulham | Everton | back | taken | 2.32 | £50.00 | open | - | 9412 | bet |
+| football | 14:02 | Univ de Concepcion v Univ Catolica (Chile) | The Draw | back | offered | 4.40 | £50.00 | open | - | 4445 | bet |
+| football | 14:02 | US Cremonese v Catanzaro | US Cremonese | back | taken | 1.98 | £42.17 | open | - | 9412 | bet |
+| football | 14:02 | Lazio v Atalanta | Lazio | back | taken | 2.00 | £50.00 | open | - | 9412 | bet |
+| football | 14:02 | Rochefort v Yellow-Red Mechelen | Under 2.5 Goals | back | taken | 1.18 | £50.00 | closed at 1.88, waiting for the result | - | 11014 | trade |
+| football | 14:02 | Borac Banja Luka v Siroki Brijeg | Borac Banja Luka | back | taken | 1.21 | £12.36 | open | - | 9408 | bet |
+| football | 14:03 | Plzen v Teplice | Plzen | back | taken | 1.32 | £50.00 | open | - | 9408 | bet |
+| football | 14:03 | NK Maribor v NK Radomlje | NK Maribor | back | taken | 1.23 | £12.27 | open | - | 9408 | bet |
+| football | 14:03 | Fredericia v Hvidovre | Fredericia | back | taken | 1.51 | £50.00 | open | - | 9412 | bet |
+| football | 14:03 | Jahn Regensburg v Preussen Munster | Over 2.5 Goals | lay | taken | 2.04 | £48.08 | open | - | 10933 | trade |
+| football | 14:03 | Jahn Regensburg v Preussen Munster | Under 2.5 Goals | back | taken | 1.96 | £50.00 | open | - | 11014 | trade |
+| horse racing | 14:04 | Kelso 6th Dec | Norman Fletcher | lay | taken | 4.40 | £14.71 | closed at 4.40, waiting for the result | - | 11710 | trade |
+| football | 14:04 | Pafos FC v Digenis Ypsona | Pafos FC | back | taken | 1.18 | £50.00 | open | - | 9408 | bet |
+| football | 14:04 | FK Sumqayit v PFK Turan Tovuz | PFK Turan Tovuz | back | taken | 1.90 | £15.88 | open | - | 9412 | bet |
+| football | 14:04 | Calcio Avellino SSD v Sudtirol | Avellino | back | taken | 1.80 | £50.00 | open | - | 9412 | bet |
+| football | 14:04 | Mladost Lucani v Zemun | Mladost Lucani | back | taken | 1.88 | £50.00 | open | - | 9412 | bet |
+| football | 14:04 | Macva Sabac v Radnik Surdulica | Radnik Surdulica | back | taken | 2.18 | £50.00 | open | - | 9412 | bet |
+| horse racing | 14:05 | Kelso 6th Dec | Nells Son | back | taken | 17.50 | £50.00 | closed at 19.00, waiting for the result | - | 9024 | trade |
+| horse racing | 14:05 | Kelso 6th Dec | Wise Eagle | back | taken | 10.00 | £50.00 | closed at 11.00, waiting for the result | - | 11479 | trade |
+| football | 14:05 | KF Tirana v Partizani Tirana | The Draw | back | offered | 3.45 | £9.01 | open | - | 4445 | bet |
+| football | 14:05 | Besiktas v Samsunspor | Over 2.5 Goals | back | taken | 1.44 | £50.00 | closed at 1.50, waiting for the result | - | 11681 | trade |
+| football | 14:06 | Pogon Szczecin v Gornik Zabrze | Pogon Szczecin | back | taken | 2.78 | £5.34 | open | - | 1228 | bet |
+| football | 14:07 | Everton v Fulham | Under 2.5 Goals | back | taken | 1.71 | £50.00 | closed at 1.69, waiting for the result | - | 11681 | trade |
+| tennis | 14:07 | G Pinheiro da Cruz Jr v Valentino Grippo | Valentino Grippo | back | taken | 1.20 | £50.00 | open | - | 449 | bet |
+| horse racing | 14:07 | Kelso 6th Dec | Norman Fletcher | back | taken | 4.50 | £50.00 | closed at 4.30, waiting for the result | - | 11698 | trade |
+| horse racing | 14:08 | Kelso 6th Dec | Norman Fletcher | back | taken | 4.50 | £22.90 | closed at 4.40, waiting for the result | - | 41 | trade |
+| horse racing | 14:08 | Kelso 6th Dec | Norman Fletcher | lay | taken | 4.60 | £13.89 | open | - | 4287 | bet |
+| horse racing | 14:08 | Kelso 6th Dec | Idem | back | taken | 20.00 | £34.52 | closed at 20.00, waiting for the result | - | 9789 | trade |
+| football | 14:08 | Osasuna v Elche | Over 2.5 Goals | back | taken | 1.25 | £2.50 | closed at 1.50, waiting for the result | - | 10423 | trade |
+| horse racing | 14:08 | Kelso 6th Dec | Indeevar Bleu | back | offered | 9.00 | £3.50 | closed at 8.60, waiting for the result | - | 63513 | trade |
+| horse racing | 14:09 | Kelso 6th Dec | Wise Eagle | back | taken | 8.80 | £50.00 | closed at 8.80, waiting for the result | - | 9042 | trade |
+| football | 14:10 | Al Jahra v Al Tadhamon | No | lay | taken | 2.22 | £9.26 | open | - | 1920 | trade |
+| football | 14:10 | Al Jahra v Al Tadhamon | Under 2.5 Goals | lay | taken | 1.97 | £38.47 | open | - | 1924 | trade |
+| football | 14:10 | Al Jahra v Al Tadhamon | The Draw | back | taken | 2.34 | £16.00 | open | - | 2163 | trade |
+| football | 14:10 | Vejle v Hobro | Over 2.5 Goals | lay | taken | 2.56 | £32.05 | open | - | 10927 | trade |
+| football | 14:10 | FC Wil v Etoile Carouge | Over 2.5 Goals | lay | taken | 2.36 | £36.76 | open | - | 10927 | trade |
+| football | 14:10 | FC Nordsjaelland v Lyngby | Over 2.5 Goals | lay | taken | 3.50 | £20.00 | open | - | 10927 | trade |
+| football | 14:11 | Orgryte v Varbergs BoIS | Over 2.5 Goals | lay | taken | 2.82 | £27.47 | open | - | 10927 | trade |
+| football | 14:11 | Osasuna v Elche | Over 2.5 Goals | lay | taken | 1.40 | £125.00 | open | - | 10927 | trade |
+| football | 14:12 | Rapperswil-Jona v Neuchatel Xamax | Over 2.5 Goals | lay | taken | 2.54 | £6.08 | open | - | 10927 | trade |
+| football | 14:12 | Lazio v Atalanta | Over 2.5 Goals | back | taken | 1.64 | £50.00 | closed at 1.64, waiting for the result | - | 11681 | trade |
+| horse racing | 14:12 | Kelso 6th Dec | Wise Eagle | back | taken | 7.20 | £3.87 | open | - | 1248 | bet |
+| football | 14:15 | CD Castellon v Almeria | 1 - 1 | back | taken | 9.40 | £32.56 | open | - | 2167 | trade |
+| horse racing | 14:15 | Huntingdon 6th Dec | Magna Victor | back | taken | 4.10 | £50.00 | closed at 4.20, waiting for the result | - | 11479 | trade |
+| football | 14:15 | CD Castellon v Almeria | Yes | lay | taken | 1.77 | £64.94 | open | - | 1800 | trade |
+| football | 14:15 | Athletic Bilbao v Real Madrid | 1 - 2 | back | taken | 9.00 | £50.00 | open | - | 2167 | trade |
+| football | 14:15 | CD Castellon v Almeria | The Draw | back | offered | 4.50 | £50.00 | open | - | 4445 | bet |
+| football | 14:15 | Crewe v Plymouth | Crewe | back | offered | 3.60 | £50.00 | open | - | 4445 | bet |
+| horse racing | 14:16 | Huntingdon 6th Dec | La Luna Artista | back | taken | 4.40 | £29.07 | closed at 4.50, waiting for the result | - | 11698 | trade |
+| horse racing | 14:16 | Huntingdon 6th Dec | Magna Victor | back | taken | 4.00 | £50.00 | closed at 4.20, waiting for the result | - | 11698 | trade |
+| football | 14:16 | Crewe v Plymouth | The Draw | back | offered | 3.80 | £50.00 | open | - | 4445 | bet |
+| horse racing | 14:16 | Huntingdon 6th Dec | Paddockwood | back | taken | 2.82 | £35.72 | closed at 2.68, waiting for the result | - | 11698 | trade |
+| horse racing | 14:17 | Huntingdon 6th Dec | Paddockwood | lay | taken | 2.72 | £29.07 | closed at 2.64, waiting for the result | - | 11710 | trade |
+| horse racing | 14:17 | Huntingdon 6th Dec | La Luna Artista | lay | taken | 4.60 | £13.89 | closed at 4.10, waiting for the result | - | 11710 | trade |
+| horse racing | 14:18 | Huntingdon 6th Dec | Magna Victor | back | taken | 4.40 | £49.87 | closed at 5.00, waiting for the result | - | 41 | trade |
+| football | 14:18 | Al Jahra v Al Tadhamon | The Draw | lay | taken | 3.55 | £19.61 | open | - | 168 | trade |
+| football | 14:18 | Al Jahra v Al Tadhamon | Al Tadhamon | lay | taken | 2.44 | £34.72 | open | - | 2428 | trade |
+| horse racing | 14:18 | Huntingdon 6th Dec | Magna Victor | lay | taken | 4.50 | £14.29 | open | - | 4287 | bet |
+| horse racing | 14:18 | Huntingdon 6th Dec | Paddockwood | back | taken | 2.64 | £2.18 | closed at 2.64, waiting for the result | - | 11518 | trade |
+| football | 14:18 | Al Jahra v Al Tadhamon | Al Jahra | back | offered | 3.40 | £5.37 | open | - | 2105 | bet |
+| football | 14:18 | Al Jahra v Al Tadhamon | The Draw | back | offered | 3.40 | £4.71 | open | - | 2105 | bet |
+| horse racing | 14:19 | Huntingdon 6th Dec | Burano Murano | back | taken | 12.50 | £50.00 | closed at 13.50, waiting for the result | - | 9042 | trade |
+| football | 14:20 | Schalke 04 v Dortmund | Over 2.5 Goals | lay | taken | 1.71 | £10.72 | open | - | 1924 | trade |
+| football | 14:20 | Schalke 04 v Dortmund | Dortmund | back | taken | 2.22 | £50.00 | open | - | 2163 | trade |
+| football | 14:20 | AFC Fylde v Luton | The Draw | back | taken | 5.30 | £50.00 | closed at 5.40, waiting for the result | - | 11410 | trade |
+| football | 14:20 | Schalke 04 v Dortmund | Dortmund | back | taken | 1.70 | £50.00 | closed at 1.70, waiting for the result | - | 11410 | trade |
+| horse racing | 14:20 | win (1.266483471) | Touch Me Not | back | offered | 28.00 | £50.00 | open | - | 4044 | bet |
+| football | 14:20 | ESTAC Troyes v Lyon | Lyon | back | taken | 2.04 | £50.00 | open | - | 670 | bet |
+| football | 14:20 | Varazdin v HNK Gorica | Varazdin | back | taken | 2.14 | £35.06 | open | - | 670 | bet |
+| football | 14:20 | Varazdin v HNK Gorica | The Draw | back | taken | 3.10 | £8.08 | open | - | 1228 | bet |
+| horse racing | 14:20 | win (1.266483471) | Dinoblue | lay | taken | 3.10 | £23.81 | closed at 3.10, waiting for the result | - | 11710 | trade |
+| football | 14:20 | Northeast United v Chennaiyin FC | Under 2.5 Goals | lay | taken | 3.90 | £17.24 | open | - | 1026 | bet |
+| football | 14:20 | Everton v Fulham | Over 2.5 Goals | back | taken | 1.58 | £2.44 | closed at 1.34, waiting for the result | - | 11681 | trade |
+| football | 14:20 | Vizela v Farense | Vizela | back | taken | 3.20 | £50.00 | open | - | 1228 | bet |
+| horse racing | 14:20 | Huntingdon 6th Dec | Paddockwood | back | taken | 2.72 | £10.27 | open | - | 9800 | bet |
+| horse racing | 14:21 | Huntingdon 6th Dec | Magna Victor | lay | taken | 4.90 | £7.69 | closed at 4.40, waiting for the result | - | 387 | trade |
+| football | 14:21 | US Cremonese v Catanzaro | US Cremonese | back | taken | 2.10 | £50.00 | open | - | 670 | bet |
+| football | 14:21 | US Cremonese v Catanzaro | The Draw | back | taken | 3.20 | £49.58 | open | - | 1228 | bet |
+| football | 14:22 | Lazio v Atalanta | Under 2.5 Goals | lay | taken | 4.90 | £2.12 | open | - | 1026 | bet |
+| football | 14:22 | Al Jahra v Al Tadhamon | Al Tadhamon | back | taken | 2.38 | £2.00 | open | - | 9412 | bet |
+| horse racing | 14:22 | Huntingdon 6th Dec | Burano Murano | back | taken | 9.20 | £8.34 | open | - | 1248 | bet |
+| football | 14:23 | FK Sumqayit v PFK Turan Tovuz | PFK Turan Tovuz | back | taken | 2.24 | £50.00 | open | - | 670 | bet |
+| football | 14:23 | FK Sumqayit v PFK Turan Tovuz | The Draw | back | taken | 3.00 | £50.00 | open | - | 1228 | bet |
+| football | 14:23 | Calcio Avellino SSD v Sudtirol | Avellino | back | taken | 2.06 | £3.02 | open | - | 670 | bet |
+| football | 14:23 | Calcio Avellino SSD v Sudtirol | The Draw | back | taken | 3.10 | £9.67 | open | - | 1228 | bet |
+| football | 14:23 | Macva Sabac v Radnik Surdulica | Radnik Surdulica | back | taken | 2.48 | £50.00 | open | - | 1228 | bet |
+| football | 14:23 | Calcio Avellino SSD v Sudtirol | Over 2.5 Goals | lay | taken | 3.40 | £2.09 | open | - | 1026 | bet |
+| football | 14:24 | Botosani v Universitatea Cluj | The Draw | back | offered | 3.70 | £50.00 | open | - | 4445 | bet |
+| horse racing | 14:24 | win (1.266483471) | Dinoblue | back | taken | 2.82 | £50.00 | closed at 2.74, waiting for the result | - | 11698 | trade |
+| horse racing | 14:25 | win (1.266483471) | Dinoblue | back | taken | 2.74 | £50.00 | open | - | 9024 | trade |
+| football | 14:25 | Egnatia Rrogozhine v KF Laci | The Draw | back | offered | 3.80 | £3.99 | open | - | 4445 | bet |
+| horse racing | 14:25 | win (1.266483471) | Kargese | back | taken | 3.20 | £50.00 | closed at 3.20, waiting for the result | - | 11698 | trade |
+| horse racing | 14:25 | win (1.266483471) | Kargese | lay | taken | 3.25 | £22.22 | closed at 3.25, waiting for the result | - | 11710 | trade |
+| football | 14:26 | Union Brescia v Juventus B | Under 2.5 Goals | lay | taken | 2.10 | £45.45 | open | - | 595 | trade |
+| football | 14:26 | Union Brescia v Juventus B | Over 2.5 Goals | back | taken | 1.92 | £50.00 | open | - | 847 | bet |
+| football | 14:27 | Go Ahead Eagles v FC Twente | Under 2.5 Goals | lay | taken | 2.50 | £33.33 | open | - | 595 | trade |
+| football | 14:27 | Go Ahead Eagles v FC Twente | Over 2.5 Goals | back | taken | 1.67 | £50.00 | open | - | 847 | bet |
+| horse racing | 14:28 | win (1.266483471) | Salvator Mundi | back | taken | 9.00 | £37.44 | open | - | 41 | trade |
+| football | 14:28 | Schalke 04 v Dortmund | The Draw | lay | taken | 4.40 | £14.71 | open | - | 168 | trade |
+| football | 14:28 | Schalke 04 v Dortmund | Dortmund | back | taken | 2.24 | £50.00 | open | - | 1842 | trade |
+| football | 14:28 | Schalke 04 v Dortmund | Dortmund | back | taken | 1.71 | £50.00 | open | - | 2031 | trade |
+| horse racing | 14:28 | win (1.266483471) | Kargese | lay | taken | 3.45 | £20.41 | open | - | 4287 | bet |
+| football | 14:28 | AFC Fylde v Luton | Luton | back | taken | 1.45 | £50.00 | open | - | 9048 | bet |
+| football | 14:28 | Dunajska Streda v MFK Skalica | Dunajska Streda | back | taken | 1.26 | £50.00 | open | - | 9048 | bet |
+| football | 14:28 | Schalke 04 v Dortmund | Over 4.5 Goals | back | taken | 5.40 | £50.00 | open | - | 9156 | bet |
+| horse racing | 14:28 | win (1.266483471) | Touch Me Not | back | taken | 28.00 | £14.23 | open | - | 9789 | trade |
+| horse racing | 14:28 | win (1.266483471) | Found A Fifty | back | taken | 5.60 | £18.33 | open | - | 11508 | trade |
+| horse racing | 14:28 | win (1.266483471) | Dinoblue | back | offered | 2.68 | £50.00 | open | - | 63513 | trade |
 
-Today's total: -£1,033.86 on 980 settled of 1700 trades; running total since the restart (21 Nov 2026 18:40 UK), rules on paper only: -£1,252.82.
-Bank book (£2,000, trades only, limits on): today -£178.43, since the restart (21 Nov 2026 18:40 UK) -£140.59, bank now £1,859.41, skipped 1,330.
+Today's total: -£844.35 on 1204 settled of 1833 trades; running total since the restart (21 Nov 2026 18:40 UK), rules on paper only: -£1,063.31.
+Bank book (£2,000, trades only, limits on): today -£178.43, since the restart (21 Nov 2026 18:40 UK) -£140.59, bank now £1,859.41, skipped 1,415.
