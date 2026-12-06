@@ -21,3 +21,33 @@
 - **Asker:** `check_paper_775()` runs on the 5-minute quick pass. Passers and nothing on paper = BREAKDOWN, and it runs `grid/promote775.py` at once. Ways on paper, their markets open (prices in the last 15 min) and no paper order for 6 h = BREAKDOWN, and it restarts the paper trader at once. Live run: 92 on paper, healthy, 0.2 s.
 - **Result:** 114 passing; 92 on paper as candidates (56 distinct effects), of which 37 back outsiders and need 1,000 settled orders. **Barred, 22 ways whose lay entries have a median price at 5.0 or longer** (way, median lay price): 32 (13.5); 38 (10.0); 243 (17.5); 625 (16.5); 671 (7.6); 741 (7.6); 1029 (18.5); 1043 (17.5); 1122 (6.6); 1407 (40.0); 2924 (7.2); 4020 (7.4); 9206 (7.5); 9230 (5.3); 9231 (5.3); 9422 (5.0); 9782 (6.0); 9806 (6.0); 10687 (7.8); 11190 (15.5); 11191 (15.0); 11994 (16.5). Medians were measured on the league's own test, 7, 14 and 18 Nov.
 - **Tests:** `grid/test_775.py` 18/18 PASS; `pe-asker/test_775_asker.py` 8/8 PASS; `grid/test_known.py` 212/212 PASS. Three old checks were changed on purpose: the empty-day wording, the both-sides write now at price 3.0 (a new check shows 12.0 is refused), and the trades-file header.
+
+## 3. Trades (snapshot 09:25 UTC; the paper trader keeps running every 10 minutes)
+**The table Peter asked for is in `reports/trades_2026-12-06.md`**, one row per bet shown once, rewritten every 10 minutes: sport | time | event | selection | back or lay | taken or offered | price | stake | result | profit | way | kind. **Running totals per way** (label, who pays, bar, orders, settled, profit, first half, second half) for all 92 are in `reports/paper_forward.md`.
+- **Today so far:** 961 paper orders from 64 of the 92 ways (414 once the same bet from several ways is counted once). 319 are settled from Betfair's results, **+£361.59 after 2% commission on £11,012 staked**: football 316 settled +£348.97, tennis 3 settled +£12.62. Backs −£375.15 (178); lays +£736.74 (141). Taken: 299 settled; offered: 20 settled.
+- **Racing:** no British or Irish racing trades yet; the first races are this afternoon and the loop will pick them up. Tennis and cricket ways trade when their markets are open.
+- **Honest fills:** "taken" fills at the best price on offer, only up to the money shown there. "Offered" fills only when a later recorded trade goes *through* the price (a trade at the price is not a fill), and only for the money that traded. Same one test as the league, £50 cap, 2% commission. No lay at 5.0+ was placed: 27 were refused.
+- **Plainly:** today's orders up to 08:19 UTC were written at 08:23 from the recorded prices of the time. The rules were frozen on 30 Nov using data up to 19 Nov, and no later price was used; from 08:20 on, orders are written within 10 minutes. 45 orders placed between 23:00 and 24:00 on 5 Dec (for 6 Dec markets) are in the running total but not in today's table.
+- **The separate "bank book" line** (£2,000, trades only, limits on, 299 skipped) shows −£178.43 today. It is a stricter view: it counts only trades, under the bank's limits.
+- **Closest to the gate:** half-time result ways 2268, 2163 and 2935 (back the 40-50% chance 10 minutes before) have 20 of 100 settled, +£154.49 each, so each is 80 settled orders away from the gate. They are one distinct effect, so count them as one. The biggest losing effect is group 3552 (correct-score backs, outsider bar 1,000): 138 settled, −£1,424.17.
+- **Closer to money or not:** closer. Forward paper was empty for 15 days and now has 92 ways feeding the gate every 10 minutes. The asker now catches a stop within 5 minutes.
+
+## 4. Luck: these 114 came from 8,761 ways tested
+Many are luck. **Luck line (shuffle):** each tested way's daily £ per £100 is flipped + or − at random, 200 times, and the best score across all 6,278 ways with 5+ tested days is taken each time. That best typically scores 3.03; the line, the 95th percentile, is **3.37**. The best real passer scores 1.85 (way 1026); then 9782 (barred) 1.75, 4454 1.72, 4287 1.57. **None of the 76 distinct effects clears the line.** The check is on daily results, because order-level profits are not stored, so it is coarse. It treats ways as independent, which makes the line, if anything, strict. Forward paper is how the 76 get sorted. Every way on paper is a **candidate**; nothing is called proven.
+
+## Checked and fixed in my own work before reporting
+1. A candidate that later failed would have been marked "paper" again by the next league run; fixed and tested.
+2. On a busy Saturday, the whole-football block would need about 9.5 GB; it is now capped at 5.5M rows and skipped with a log line.
+3. The onetest tie fault (section 2).
+4. The trades file crashed on old test frames.
+5. The loop's exit codes always logged 0.
+6. **Fault of mine:** my first lay-price check ran in the shared AI box. At 08:02 UTC the kernel killed it and another python (1.7 GB) belonging to the map765 or keep14 session. keep14 finished normally at 08:33 (exit 0); map765 is still running. Every later heavy run went in the grid box.
+
+**Not done / watch:**
+- 153 two-exchange ways need a whole day, so they are logged, not run.
+- The first league catch-up (15 days at about 20 min each to build, then 8,887 ways) takes about 10 h. The first new league table is due around 20:00 UTC, and the loop runs every 6 h after that.
+- The onetest fix and the better money-matched figure will move some league numbers at that run.
+- Paper trader cycles grow through the day, about 200 s now.
+- Disk: the new cache days are about 2.5 GB; my work files are 175 MB.
+
+**Peter must check:** nothing to set up. If you want the luck line done order by order rather than by day, that needs order profits stored per way; say so and it will be started.
