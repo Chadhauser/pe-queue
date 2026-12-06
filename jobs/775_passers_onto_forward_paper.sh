@@ -1,0 +1,27 @@
+#!/bin/bash
+# 775 (Sun 6 Dec 2026 07:56, Peter): "114 passers, 0 paper trades in 15 days: name the stopped job, fix it and show the file,
+# then Trades." Forward paper is free and is the only road to the gate. Paper only. No orders. Nothing deleted.
+B=/root/pe-builder; F=$B/BRIEF_league.md
+grep -q 'ORDER 775' $F || cat >> $F <<'EOF'
+ORDER 775 (Peter, 6 Dec 2026: "114 passers, 0 paper trades in 15 days: name the stopped job, fix it ... then Trades"). FORWARD PAPER IS NEVER EMPTY. Every way that passes the league's test (300+ filled orders, profit after commission in both halves) goes onto forward paper the same day as a CANDIDATE, one line each saying who pays, with honest fills, Betfair's result and 2% commission. This amends the 21 Nov entry rule and step 4 of rule 755 for forward PAPER only: the three-slice fluke bar and the BEATS split no longer decide whether a way may be papered; they decide what it is CALLED (candidate until its forward record alone clears the gate). The gate to real money is unchanged: 100 settled forward paper orders (1,000 for outsider backs), profit overall and in each half, in line with the test, then Peter's yes; the switch stays off. No lay at 5.0 or longer goes on paper as a trade. A day with passers and no paper trades is a breakdown the asker must catch within the hour.
+EOF
+cat > $B/BRIEF_passers775.md <<'EOF'
+You are a Builder on Peter Edwards' trading server, 6 Dec 2026. Read /root/pe-builder/BRIEF_league.md first (hard rules; ORDER 775 above all, rules 745, 760, 761, 770). Paper only; never an order call; nothing in /root/pe-real touched; nothing deleted; credentials via creds.py; under 3 GB; do not disturb recorders or the map765 and keep14 sessions. Report reports/passers_775.md, in the order Peter asked.
+Peter, 6 Dec: "114 passers, 0 paper trades in 15 days: name the stopped job, fix it and show the file, then Trades." reports/grid_progress.md says: league last run 30 Nov 09:49 UTC, 8,887 ways, 114 passing, 0 on forward paper; reports/paper_forward.md says no rule on forward paper since the slate was cleared 21 Nov.
+1. NAME IT. Find exactly what stopped and when, with proof (file, line, cron or timer line, last log line, last row written): (a) why the league (grid) has not run since 30 Nov (the six-hourly run; the memory fence of 741/743; a crash; a guard); (b) what decides a passer goes onto forward paper (the entry rule of 21 Nov in the promotion step; the 755 stop list STOPPED_755.txt) and which line returned "nothing" for 15 days; (c) anything else in the chain (paper trader loop, settle, the report writer). Say it in one line each: job name, file, the line, since when.
+2. FIX IT, and show the file: restart the league run in blocks under the memory cap so it runs every six hours again and tests new ways; change the promotion step to ORDER 775 so every passing way (the 114, counted once per distinct effect: 76) is on forward paper as a candidate from today, each with its who-pays line, excluding any way whose trade is a lay at 5.0 or longer (list those as barred) and marking outsider backs (5.0+) as needing 1,000 orders; keep .bak copies; print in the report the changed lines of each file, before and after, and the cron/timer lines. Add to the asker: "passers exist and no paper order in 6 hours while their markets are open" = breakdown, repaired at once.
+3. TRADES. Run the paper trader now on today's recorded prices for those ways and keep it running (every 10 minutes as before). Then the trades table Peter's brief asks for: sport | event | selection | back or lay | taken or offered | price | stake | result | profit, for today, and a running total per way (orders, settled, profit, both halves) in reports/trades_2026-12-06.md and reports/paper_forward.md. Fills honest: taken at the price on offer with the money there; offers filled only when recorded trades go through the price.
+4. Beside the table, plainly: these 114 came from 8,761 ways tested, so many are luck; the league's luck line (shuffle) for that many; which of the 76 clear it. Forward paper is how the rest are sorted. Nothing is called proven.
+Bottom line first; under 70 lines plus the table. Push when 1-2 are done (do not wait for the day's trades), then again with trades: cd /root/pe-queue && git add reports && git commit -m "775: <what>" && git pull -q --no-rebase --no-edit; git push -q
+EOF
+cat > $B/run_passers775.sh <<'SH'
+#!/bin/bash
+CL=$(cat /root/pe-watchman/claude_path); ts=$(date -u +%F_%H%M); mkdir -p /root/pe-sports/passers775
+cd /root/pe-sports/passers775 && timeout -k 60 14400 "$CL" -p "$(cat /root/pe-builder/BRIEF_passers775.md)" --allowedTools "Bash,Read,Write,Edit,Glob,Grep" --max-turns 500 --output-format text > /root/pe-builder/runs/${ts}_passers775.log 2>&1
+echo "passers 775 session ended $(date -u '+%F %H:%M') exit $?" >> /root/pe-builder/sessions.log
+SH
+chmod +x $B/run_passers775.sh
+nohup setsid $B/run_passers775.sh > /dev/null 2>&1 < /dev/null &
+sleep 3
+echo "775 started $(date -u '+%H:%M UTC %d %b'): order 775 in brief: $(grep -c 'ORDER 775' $F) | passers session: $(pgrep -fc "^/bin/bash $B/run_passers775.sh") | grid cron: $(crontab -l 2>/dev/null | grep -c -i grid) lines | last league run file: $(ls -t /root/pe-sports/grid/*.log 2>/dev/null | head -1) " >> /root/pe-queue/reports/running_now.md
+cd /root/pe-queue && git add reports/running_now.md && git commit -q -m "775 started" && git pull -q --no-rebase --no-edit; git push -q
