@@ -1,4 +1,4 @@
-# Paper record: trades against bets - Sun 06 Dec 2026 08:23 UK
+# Paper record: trades against bets - Sun 06 Dec 2026 08:33 UK
 
 Counted from the restart (21 Nov 2026 18:40 UK) only. Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
 
@@ -7,8 +7,8 @@ Settled paper bets, each bet counted once (the same bet from several rules once)
 | Day | TRADES | BETS | open now |
 |---|---|---|---|
 | Sat 05 Nov | 40 bets, £1,182 staked, -£39, -3.3 per £100 | 5 bets, £179 staked, -£179, -100.0 per £100 | 0 |
-| Sun 06 Nov | 185 bets, £6,306 staked, +£558, +8.8 per £100 | 57 bets, £2,006 staked, -£149, -7.4 per £100 | 79 |
-| All | 225 bets, £7,488 staked, +£518, +6.9 per £100 | 62 bets, £2,186 staked, -£328, -15.0 per £100 | 79 |
+| Sun 06 Nov | 185 bets, £6,306 staked, +£558, +8.8 per £100 | 57 bets, £2,006 staked, -£149, -7.4 per £100 | 105 |
+| All | 225 bets, £7,488 staked, +£518, +6.9 per £100 | 62 bets, £2,186 staked, -£328, -15.0 per £100 | 105 |
 
 | Sport | TRADES | BETS |
 |---|---|---|
@@ -40,6 +40,6 @@ Ten rules that made most:
 - way 2268: On Betfair, in football half-time result markets, back every selection rated a 40-50% chance 10 minutes before and hold it to the result. BET; 19 orders, £538 staked, +£146; league test +5.5 per £100.
 
 Of the total +£190: BETS -£328; outsiders (entry price 5.0 or longer, trades and bets) -£314; trades whose exit was missed +£594. (These overlap: an outsider can be a bet.)
-TRADES: 40% of 241 exits filled (26 only in part); a position was open 66 minutes on average (40 when the exit filled, 84 when it was held to the result).
+TRADES: 41% of 245 exits filled (28 only in part); a position was open 65 minutes on average (38 when the exit filled, 84 when it was held to the result).
 
-Bank book (£2,000, TRADES only, limits on), by day placed: Sat 05 +£37.84 (17 taken, 0 open, 23 skipped); Sun 06 -£178.43 (22 taken, 0 open, 240 skipped). Bank now £1,859.41.
+Bank book (£2,000, TRADES only, limits on), by day placed: Sat 05 +£37.84 (17 taken, 0 open, 23 skipped); Sun 06 -£178.43 (22 taken, 0 open, 263 skipped). Bank now £1,859.41.
