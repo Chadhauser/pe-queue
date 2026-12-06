@@ -1,4 +1,4 @@
-# Paper record: trades against bets - Sun 06 Dec 2026 12:56 UK
+# Paper record: trades against bets - Sun 06 Dec 2026 13:07 UK
 
 Counted from the restart (21 Nov 2026 18:40 UK) only. Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
 
