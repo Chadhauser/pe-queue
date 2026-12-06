@@ -1,24 +1,22 @@
-# Tape replay of the passed cells — 2026-11-29 01:00 UTC
+# Tape replay of the passed cells — 2026-12-06 01:26 UTC
 
-Ladder recorded 2026-11-02 to today. Candidate bets 1081, settled from Betfair 567 (the rest: Betfair no longer returns a result for that market).
+Ladder recorded 2026-11-02 to today. Candidate bets 1865, settled from Betfair 1240 (the rest: Betfair no longer returns a result for that market).
 
 | cell | bets | profit after 2% | per £100 staked | first half | second half |
 |---|---|---|---|---|---|
-| ALL CELLS | 567 | £+45.98 | £+4.1 | £+58.09 | £-12.11 |
-| Horse Racing WIN 0.50-0.55 LAY | 33 | £+23.08 | £+35.0 | £+12.16 | £+10.92 |
-| Soccer BOTH_TEAMS_TO_SCORE 0.25-0.30 BACK | 10 | £+15.77 | £+78.9 | £+4.49 | £+11.29 |
-| Soccer BOTH_TEAMS_TO_SCORE 0.30-0.35 BACK | 30 | £+11.24 | £+18.7 | £+10.91 | £+0.33 |
-| Soccer BOTH_TEAMS_TO_SCORE 0.65-0.70 LAY | 34 | £+7.16 | £+10.5 | £+12.48 | £-5.32 |
-| Soccer BOTH_TEAMS_TO_SCORE 0.70-0.80 LAY | 19 | £+7.32 | £+19.3 | £+4.26 | £+3.06 |
-| Soccer CLEAN_SHEET 0.15-0.20 BACK | 1 | £-2.00 | £-100.0 | £+0.00 | £-2.00 |
-| Soccer CLEAN_SHEET 0.80-0.90 LAY | 1 | £-0.40 | £-20.0 | £+0.00 | £-0.40 |
-| Soccer CORRECT_SCORE 0.30-0.35 LAY | 17 | £-12.10 | £-35.6 | £-10.06 | £-2.04 |
-| Soccer DOUBLE_CHANCE 0.25-0.30 LAY | 20 | £+3.20 | £+8.0 | £+4.98 | £-1.78 |
-| Soccer DOUBLE_CHANCE 0.30-0.35 LAY | 42 | £+7.84 | £+9.3 | £+9.16 | £-1.32 |
-| Soccer FIRST_HALF_GOALS_15 0.40-0.45 LAY | 60 | £-9.76 | £-8.1 | £+2.68 | £-12.44 |
-| Soccer FIRST_HALF_GOALS_15 0.55-0.60 BACK | 57 | £+8.92 | £+7.8 | £+11.95 | £-3.03 |
-| Soccer HALF_TIME 0.60-0.65 BACK | 20 | £+7.11 | £+17.8 | £+4.88 | £+2.23 |
-| Soccer OVER_UNDER_35 0.25-0.30 LAY | 53 | £-10.08 | £-9.5 | £+0.34 | £-10.42 |
-| Soccer OVER_UNDER_45 0.90-1.00 LAY | 170 | £-11.32 | £-3.3 | £-3.74 | £-7.58 |
-| sport: Horse Racing | 33 | £+23.08 | £+35.0 | £+12.16 | £+10.92 |
-| sport: Soccer | 534 | £+22.90 | £+2.1 | £+38.13 | £-15.23 |
+| ALL CELLS | 1240 | £-22.53 | £-0.9 | £+43.71 | £-66.24 |
+| Horse Racing WIN 0.50-0.55 LAY | 66 | £+19.20 | £+14.5 | £+7.64 | £+11.56 |
+| Soccer BOTH_TEAMS_TO_SCORE 0.25-0.30 BACK | 17 | £+16.06 | £+47.2 | £+19.77 | £-3.71 |
+| Soccer BOTH_TEAMS_TO_SCORE 0.30-0.35 BACK | 71 | £+0.90 | £+0.6 | £-4.43 | £+5.33 |
+| Soccer BOTH_TEAMS_TO_SCORE 0.65-0.70 LAY | 74 | £+2.46 | £+1.7 | £+1.60 | £+0.86 |
+| Soccer BOTH_TEAMS_TO_SCORE 0.70-0.80 LAY | 33 | £+2.20 | £+3.3 | £+4.98 | £-2.78 |
+| Soccer CORRECT_SCORE 0.30-0.35 LAY | 29 | £-13.92 | £-24.0 | £-4.96 | £-8.96 |
+| Soccer DOUBLE_CHANCE 0.25-0.30 LAY | 66 | £-3.02 | £-2.3 | £+12.56 | £-15.58 |
+| Soccer DOUBLE_CHANCE 0.30-0.35 LAY | 96 | £-17.76 | £-9.3 | £-6.46 | £-11.30 |
+| Soccer FIRST_HALF_GOALS_15 0.40-0.45 LAY | 119 | £+2.04 | £+0.9 | £+17.24 | £-15.20 |
+| Soccer FIRST_HALF_GOALS_15 0.55-0.60 BACK | 113 | £+23.70 | £+10.5 | £+28.00 | £-4.29 |
+| Soccer HALF_TIME 0.60-0.65 BACK | 33 | £-3.46 | £-5.2 | £+5.33 | £-8.79 |
+| Soccer OVER_UNDER_35 0.25-0.30 LAY | 128 | £-31.06 | £-12.1 | £-17.36 | £-13.70 |
+| Soccer OVER_UNDER_45 0.90-1.00 LAY | 395 | £-19.88 | £-2.5 | £-13.30 | £-6.58 |
+| sport: Horse Racing | 66 | £+19.20 | £+14.5 | £+7.64 | £+11.56 |
+| sport: Soccer | 1174 | £-41.73 | £-1.8 | £+21.73 | £-63.46 |
