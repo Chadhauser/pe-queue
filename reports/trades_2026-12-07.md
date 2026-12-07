@@ -128,9 +128,9 @@
 | football | 03:39 | Guadalajara v Monterrey | 2 - 1 | back | taken | 3.00 | £50.00 | lost | -£27.27 | 11067 | trade |
 | football | 03:39 | Guadalajara v Monterrey | 1 - 1 | lay | taken | 3.60 | £19.23 | lost | -£50.00 | 70873 | bet |
 | football | 03:59 | Guadalajara v Monterrey | Under 2.5 Goals | back | taken | 1.67 | £50.00 | won | +£24.31 | 11680 | trade |
-| tennis | 04:21 | S D  Dev v V Kamput | S D Prajwal Dev | back | taken | 1.22 | £50.00 | open | - | 449 | bet |
-| tennis | 04:21 | Jo Simundza v Yan  Chen | Josip Simundza | back | taken | 1.17 | £50.00 | open | - | 449 | bet |
+| tennis | 04:21 | S D  Dev v V Kamput | S D Prajwal Dev | back | taken | 1.22 | £50.00 | won | +£10.78 | 449 | bet |
+| tennis | 04:21 | Jo Simundza v Yan  Chen | Josip Simundza | back | taken | 1.17 | £50.00 | won | +£8.33 | 449 | bet |
 
-Today's total: +£217.51 on 128 settled of 130 trades; running total since the restart (21 Nov 2026 18:40 UK), rules on paper only: -£2,073.05.
+Today's total: +£236.62 on 130 settled of 130 trades; running total since the restart (21 Nov 2026 18:40 UK), rules on paper only: -£2,053.94.
 Bank book (£2,000, trades only, limits on): today -£26.90, since the restart (21 Nov 2026 18:40 UK) -£48.95, bank now £1,951.05, skipped 5,987.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£217.51 on 128 settled, £4,898 staked (+4.4 per £100), 2 open; since the restart (21 Nov 2026 18:40 UK) -£4,991.36 on 8,943 settled, £284,456 staked (-1.8 per £100).
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£236.62 on 130 settled, £4,998 staked (+4.7 per £100), 0 open; since the restart (21 Nov 2026 18:40 UK) -£4,972.25 on 8,945 settled, £284,556 staked (-1.7 per £100).
