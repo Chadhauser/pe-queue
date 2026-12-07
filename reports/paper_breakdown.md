@@ -1,49 +1,34 @@
-# Paper record: trades against bets - Mon 07 Dec 2026 19:55 UK
+# Paper record: trades against bets - Mon 07 Dec 2026 20:16 UK
 
-Counted from the restart (21 Nov 2026 18:40 UK) only. Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
+**Shortlist first** (reports/shortlist.md, updated 2026-12-07 20:01 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- M765-FB1: forward 13 of 100, +23.59, +18.1 per £100, halves +1.0 / +32.8, 2 days
+- M765-FB2: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
+- M765-FB3: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
+- Way 3511: forward 223 of 100 (count met, but on 2 days only: halves not yet a fair test), +350.95, +4.6 per £100, halves +6.6 / +2.4, 2 days
+- WATCH-1: forward 25 of 1000, -13.09, -1.9 per £100, halves -26.7 / +20.8, 1 days
+- 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
+- Quiet-call trade: -; joins when built
+
+Search book: 278 rules on paper, 0 settled today, today's result £0.00; 1 promoted to the shortlist so far.
+
+Counted from the wide book's restart (07 Dec 2026 19:50 UK) only. Wide book restarted 7 Dec 2026 19:50 UK (order 792); the 21 Nov-7 Dec record is archived (paper_archive.*_21nov_to_7dec), not shown. Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
 
 Settled paper bets, each bet counted once (the same bet from several rules once). Staked = back stake, or a lay's liability. TRADE = the rule closes the position before the result; BET = held to the result.
 
 | Day | TRADES | BETS | open now |
 |---|---|---|---|
-| Sat 05 Dec | 82 bets, £2,451 staked, -£508, -20.7 per £100 | 36 bets, £1,146 staked, -£592, -51.7 per £100 | 0 |
-| Sun 06 Dec | 5,434 bets, £165,256 staked, +£2,297, +1.4 per £100 | 3,276 bets, £110,932 staked, -£6,431, -5.8 per £100 | 0 |
-| Mon 07 Dec | 1,124 bets, £31,729 staked, -£820, -2.6 per £100 | 867 bets, £25,060 staked, +£115, +0.5 per £100 | 469 |
-| All | 6,640 bets, £199,435 staked, +£968, +0.5 per £100 | 4,179 bets, £137,137 staked, -£6,907, -5.0 per £100 | 469 |
+| Mon 07 Dec | 0 bets, £0 staked, £0, - per £100 | 0 bets, £0 staked, £0, - per £100 | 33 |
+| All | 0 bets, £0 staked, £0, - per £100 | 0 bets, £0 staked, £0, - per £100 | 33 |
 
 | Sport | TRADES | BETS |
 |---|---|---|
-| football | 6,264 bets, £187,106 staked, -£648, -0.3 per £100 | 3,981 bets, £129,403 staked, -£6,503, -5.0 per £100 |
-| cricket | 5 bets, £197 staked, -£2, -0.9 per £100 | 0 bets, £0 staked, £0, - per £100 |
-| tennis | 5 bets, £200 staked, -£126, -63.1 per £100 | 41 bets, £1,838 staked, +£267, +14.6 per £100 |
-| horse racing | 366 bets, £11,932 staked, +£1,744, +14.6 per £100 | 157 bets, £5,897 staked, -£672, -11.4 per £100 |
 
 Ten rules that lost most (each rule's own orders, settled):
-- way 4124: On Betfair, in football correct score markets, 2 minutes before, offer to back a selection rated a 0-10% chance one tick inside the best price and hold it to the result if it is matched. BET; 302 orders, £3,487 staked, -£2,079; league test +40.5 per £100.
-- way 2716: On Betfair, in football correct score markets, 10 minutes before, offer to back a selection rated a 0-10% chance one tick inside the best price and hold it to the result if it is matched. BET; 251 orders, £3,748 staked, -£1,790; league test +2.4 per £100.
-- way 4044: On Betfair, in British and Irish horse racing win markets, 10 minutes before, offer to back a selection rated a 0-10% chance one tick inside the best price and hold it to the result if it is matched. BET; 36 orders, £1,332 staked, -£1,089; league test -4.6 per £100.
-- way 2167: On Betfair, in football correct score markets, back a selection rated a 10-20% chance 1 hour before and lay it again in the first third of play. TRADE; 237 orders, £5,061 staked, -£920; league test -4.7 per £100.
-- way 2300: On Betfair, in football correct score markets, back every selection rated a 10-20% chance 1 hour before and hold it to the result. BET; 237 orders, £5,061 staked, -£913; league test -4.8 per £100.
-- way 2527: On Betfair, in football correct score markets, back a selection rated a 10-20% chance 1 hour before and lay it again in the middle third of play. TRADE; 237 orders, £5,061 staked, -£831; league test -5.3 per £100.
-- way 9634: In football both teams to score markets, lay every selection priced from 2.5 to 4.0 60 seconds after it starts and hold it to the result. BET; 71 orders, £3,347 staked, -£824; league test +1.5 per £100.
-- way 2234: On Betfair, in football correct score markets, back a selection rated a 10-20% chance 1 hour before and lay it again 2 minutes before. TRADE; 237 orders, £5,061 staked, -£781; league test -5.3 per £100.
-- way 9412: In football match result markets, back every selection priced from 1.5 to 2.5 60 seconds after it starts and hold it to the result. BET; 139 orders, £5,624 staked, -£725; league test -0.5 per £100.
-- way 11068: In football correct score markets, back the most likely score (the favourite, usually the score as it stands) 90 minutes after it starts and close it 30 seconds after the next big event (a goal, wicket or break), or hold it to the result if there is none. TRADE; 72 orders, £2,384 staked, -£705; league test +3.7 per £100.
 
 Ten rules that made most:
-- way 69152: On Betfair, in football over or under 0.5 goals markets, back a selection rated a 0-10% chance 10 minutes before and lay it again in the middle third of play. TRADE; 214 orders, £2,542 staked, +£1,525; league test +5.6 per £100.
-- way 64353: On Betfair, in football over or under 0.5 goals markets, back a selection rated a 0-10% chance 10 minutes before and lay it again in the last third of play. TRADE; 214 orders, £2,542 staked, +£1,448; league test +7.2 per £100.
-- way 68832: On Betfair, in football over or under 0.5 goals markets, back every selection rated a 0-10% chance 10 minutes before and hold it to the result. BET; 214 orders, £2,542 staked, +£1,364; league test +6.5 per £100.
-- way 72578: On Betfair, in football over or under 0.5 goals markets, back a selection rated a 0-10% chance 10 minutes before and lay it again 2 minutes before. TRADE; 214 orders, £2,542 staked, +£1,353; league test +5.2 per £100.
-- way 71040: On Betfair, in football over or under 0.5 goals markets, back a selection rated a 0-10% chance 10 minutes before and lay it again in the first third of play. TRADE; 214 orders, £2,542 staked, +£1,351; league test +6.4 per £100.
-- way 2692: On Betfair, in football first-half goals over or under 0.5 markets, lay a selection rated a 70-80% chance 1 hour before and back it again in the last third of play. TRADE; 140 orders, £3,643 staked, +£1,244; league test +3.6 per £100.
-- way 3613: On Betfair, in football first-half goals over or under 0.5 markets, lay a selection rated a 70-80% chance 1 hour before and back it again in the middle third of play. TRADE; 140 orders, £3,643 staked, +£1,244; league test +3.6 per £100.
-- way 3445: On Betfair, in football first-half goals over or under 0.5 markets, lay every selection rated a 70-80% chance 1 hour before and hold it to the result. BET; 140 orders, £3,643 staked, +£1,244; league test +3.6 per £100.
-- way 9042: In British and Irish horse racing win markets, one minute before the start, when a selection's price has shortened by 10% or more since five minutes before the start, back it (ride the crowd) and close it thirty seconds before the start. TRADE; 19 orders, £499 staked, +£1,198; league test -5.8 per £100.
-- way 4496: On Betfair, in football first-half goals over or under 0.5 markets, lay a selection rated a 70-80% chance 1 hour before and back it again in the first third of play. TRADE; 140 orders, £3,643 staked, +£1,139; league test +3.8 per £100.
 
-Of the total -£5,939: BETS -£6,907; outsiders (entry price 5.0 or longer, trades and bets) -£3,862; trades whose exit was missed -£1,014. (These overlap: an outsider can be a bet.)
-TRADES: 41% of 6,736 exits filled (1,020 only in part); a position was open 67 minutes on average (30 when the exit filled, 92 when it was held to the result).
+Of the total £0: BETS £0; outsiders (entry price 5.0 or longer, trades and bets) £0; trades whose exit was missed £0. (These overlap: an outsider can be a bet.)
+TRADES: 100% of 2 exits filled (0 only in part); a position was open 0 minutes on average (0 when the exit filled, nan when it was held to the result).
 
-Bank book (£2,000, TRADES only, limits on), by day placed: Sat 05 +£40.91 (23 taken, 0 open, 61 skipped); Sun 06 -£62.96 (36 taken, 0 open, 5914 skipped); Mon 07 -£113.20 (38 taken, 0 open, 1500 skipped). Bank now £1,864.75.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£705.17 on 1,991 settled, £56,788 staked (-1.2 per £100), 469 open; since the restart (21 Nov 2026 18:40 UK) -£5,938.99 on 10,819 settled, £336,572 staked (-1.8 per £100).
+Bank book (£2,000, TRADES only, limits on), by day placed: Mon 07 £0.00 (13 taken, 13 open, 9 skipped). Bank now £2,000.00.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 33 open; since the wide book's restart (07 Dec 2026 19:50 UK) £0.00 on 0 settled, £0 staked (- per £100).
