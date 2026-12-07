@@ -1,5 +1,43 @@
 # Daily improver: fair price and goal signal (newest first, 14 days kept)
 
+## 7 Dec 2026 - day 6 (rule 755 order)
+**Money: real £0. Paper -£1,722.12 forward (GV3-OU25-BACK, 3-6 Dec: taken -£1,498.85 on 645, offered -£223.27 on 114; trades_755.md). 6 Dec alone: -£568.99 on 211.** Tier one; paper only; no order call.
+**Nightly refine (order 769): ran clean, done 02:56 UTC.** Every step present: calibration to 6 Dec (23 days), fair value 93 of 93 months, offer map 26 months from 2024-08, racing 25 of 25 DONE months, tennis 19 of 19, report dated today. **Improvement KEPT: a finer fill cell.** The offer map's fill haircut ignored how busy the market was. Adding market activity (prints in the 10 minutes before the offer) cuts the fill error by 7.0% on unseen days 30 Nov-6 Dec (range -7.9% to -6.0%). Break tests: the other half -6.5%; shuffled activity +0.3% (worse, as it should be). The old haircut over-counted fills in quiet markets by 8.5% and under-counted busy ones by 8.1%. The map was rebuilt at 06:02 with it: 729 hills (was 773), 0 clear of luck, 0 confirmed. So nothing is frozen and the watch card is unchanged. The old map is kept beside it (out/omap_pooled_20261207).
+
+**Recording gaps: one found and fixed.** Golf had open Betfair markets with no recorder: the only golf open this week is the five 2027 majors' outrights, outside the recorder's 5-day window (the asker showed golfrec broken for 6.5 h). The window now reaches the outrights (copy kept: golf_recorder.py.bak_improver_20261207). Restarted 04:11, and 5 markets and 326 rows were written at 04:12. The asker has cleared it. No other gaps: s755 stream and results heartbeats were fresh at 04:10, and the over/under stream was connected. Racing: only GB/IE (and some FR) place markets go in play on Betfair; AU/NZ/US do not. That is not a gap.
+**Own fault, fixed:** the calibration chain ran inside one 3.5 GB box, and cal_tennis (now 3.4 GB+) was killed, which stopped the chain at 04:21. It was re-run with one box per step (cal_tennis 5 GB) and finished at 06:06 with every step exit 0.
+
+**Calibration, every sport re-run to 6 Dec (BEATS / LEVEL / WORSE):**
+| sport | 7 Dec | 6 Dec | 3 Dec (day 1) |
+|---|---|---|---|
+| football fair price | 0 / 48 / 13 | 0 / 45 / 15 | 0 / 51 / 7 |
+| football goal signal | 38 / 18 / 0 (57 rows now) | 35 / 7 / 0 | 31 / 11 / 0 |
+| tennis | 1 / 65 / 6 | 0 / 58 / 4 | 0 / 51 / 6 |
+| horse racing | 1 / 66 / 43 | 1 / 59 / 48 | 1 / 66 / 33 |
+| cricket | 0 / 4 / 18 | 0 / 4 / 18 | 0 / 3 / 19 |
+| golf | 0 / 4 / 12 | 0 / 4 / 12 | 0 / 4 / 12 |
+| greyhounds | 1 / 28 / 41 | 1 / 32 / 37 | 2 / 35 / 32 |
+| basketball | 0 / 35 / 1 | 0 / 33 / 1 | 0 / 29 / 2 |
+Racing's in-play 2-place row is firmer: BEATS on 55 races (-0.017, range -0.033 to -0.0022). Tennis's one new BEATS row (before the off, price 5-10, 62 matches) is 1 of 71 rows, so it is probably chance.
+
+**Tried today: 10 (58 since 2 Dec; about 1-2 false passes expected by luck). 1 kept (the fill cell above).**
+2-5. Tennis, the first sport with no BEATS, done HISTORY FIRST: price at the off on 19 months (fit Sep 2024-Jun 2025, judged on 16,325 unseen matches Jul 2025-Mar 2026). Elo from Betfair results: level (0.0000). Market-residual player rating: level (-0.00013, range -0.0003 to +0.00003, the closest miss). Recalibration: WORSE (+0.00007). All three together: level. The tennis price at the off is efficient on history; not kept.
+6-10. GV3-OU25-BACK narrowed (declared before looking): v3.1 HIGH only, edge 10%+, no goal yet, before minute 60, NORMAL calls only. All five lose forward 3-6 Dec (-14 to -55 per £100). NORMAL-only was +£334 on the replay with both halves up, then -£834 on 209 forward. Not kept.
+Also: racing in-play place priced from the 1-second win book on 6 Dec: 5 two-place races, ours closer in direction (-0.004), too few to judge. The re-run is set for tonight.
+
+**Signals:** v3 BEATS on 1,098 unseen matches (-0.0072, range -0.0094 to -0.0049). Every break test holds (shuffled outcomes WORSE; each week, other half, live calls only, best five removed, price 30 s late or early all BEATS) except the price read 60 s late: LEVEL. v3.1 BEATS 2-6 Dec (721 matches, -0.0102); its LOW calls are the strongest row (-0.037). Who pays: in-play over/under layers whose quotes lag v3 by 30-60 s.
+
+**Trades:** GV3-OU25-BACK forward: taken -£1,498.85 on 645 (halves -£320.75 / -£1,178.10); offered -£223.27 on 114 (halves -£160.52 / -£62.75). This fails the gate. Racing 1 s on 6 Dec (3% margin): taken 3 backs +£41.06 and 6 lays -£18.99; offered 22 orders -£25.18 (too few to judge). No lay at 5.0+.
+
+**Rules:** none stopped, none restarted. GV3-OU25-BACK runs on because its split still BEATS (rule 755), though its own orders lose -23 per £100. STOPPED_755.txt is unchanged.
+
+**Next three, 8 Dec:**
+1. GV3: the other side (rule 708). Lay Over / back Under 2.5 on v3.1 LOW, its strongest row (-0.037). Replay lay on LOW is -6.8 per £100 taken, so judge the offered side and Under 2.5 at the same moments.
+2. Tennis on the other exchanges (rule 708c): do Smarkets/Matchbook tennis prices lag Betfair's 1-second jumps? Then cricket, the next sport with no BEATS.
+3. Refine: add the activity band to the exit offer too (exits are still pooled).
+
+**Running now:** improver/d7/racing_1s_wait.sh (pid 3612484) re-runs the 1-second racing place test on 7 Dec, and on 6+7 Dec together, after 23:30 UTC. Output goes to improver/d7/racing_1s_2026-12-07*.json. The refine nightly runs after 02:30 UTC with the new fill haircut (refine769/logs/nightly.log). GV3-OU25-BACK replays 7 Dec after 07:00 UTC 8 Dec (brief755/logs/fwd755.log).
+
 ## 6 Dec 2026 - day 5 (rule 755 order)
 **Money: real £0. Paper -£1,153.12 forward (GV3-OU25-BACK, 3-5 Dec: taken -£1,037.56 on 471, offered -£115.56 on 77; trades_755.md).** Tier one; paper only; no order call.
 **Nightly refine (order 769): ran clean, done 03:00 UTC.** Every step present: calibration to 5 Dec (22 days), fair value 93 of 93 months, offer map from 2024-08, racing 25 months, tennis 19 months (Apr 2026 on not loaded yet), report dated today. Improvement tried: team form taken before each match (football_form ratings, 34,215 matches) added to the in-play fair value. Unseen 2024-25 level (-0.03 thousandths, range -0.12 to +0.07); unseen 2025-26 WORSE (-0.19, -0.28 to -0.07). Not kept: the price already knows team strength. Nothing confirmed, so nothing frozen or added to the watch card.

@@ -1,5 +1,19 @@
 # Table of sports (rule 755, deliverable 1), 3 Dec 2026, read 19:12-19:14 UTC; updated 19:58 UTC (bold = changed by the rule 755 session); **cells in bold with "4 Dec" updated by the daily improver 4 Dec 04:10-05:00 UTC (last rows, results, calibration, signal); market counts and 24-h row counts are still 3 Dec's**
 
+## 7 Dec 2026 update (daily improver, read 04:10-06:10 UTC): the seven sports in rule 755 order
+
+| sport | recorded now? (last row, UTC) | results stored? | fair price built? | calibrated 7 Dec (BEATS / LEVEL / WORSE / TOO FEW) | signal? |
+|---|---|---|---|---|---|
+| Football | yes: s755 heartbeat 04:10, fbou (over/under 0.5-4.5 in play) connected 04:10 | yes, book_result | yes (+ history fair value in play, refine769; offer-map fill haircut now by market activity) | fair price 0 / 48 / 13 / 5: level before the off, in play worse on 13 rows (was 15) | goal signal v3 38 / 18 / 0 / 1: BEATS (1,098 unseen matches, -0.0072); v3.1 BEATS 2-6 Dec |
+| Tennis | yes: fast stream, tennis.score (asker: 8 of 8 starts recorded) | yes, tennis.result | yes, point-on-serve model + set betting v2 | 1 / 65 / 6 / 8: one BEATS row (before the off, price 5-10, 62 matches), likely chance; history (16,325 matches) says the price at the off is level | break point: level |
+| Horse racing | yes: racing.snap, racing60, s755 1 s WIN and PLACE (only GB/IE and some FR place markets go in play) | yes, s755.result | yes, place from win | 1 / 66 / 43 / 5: in-play 2-place BEATS (55 races, -0.017); at 1 s on 6 Dec only 5 races, too few | none |
+| Cricket | yes: s755 1 s (7 markets at 04:10) | yes, cricket.result | yes, team form | 0 / 4 / 18 / 8 | none |
+| Golf | **yes, fixed 7 Dec 04:12: golf.bf now also polls the ante-post outrights (the only golf open on Betfair this week: the five 2027 majors); 326 rows at 04:12** | yes, golf.bf_res | yes, player form | 0 / 4 / 12 / 24 | G2 stopped |
+| Greyhounds | yes: s755 1 s (22 markets at 04:10) | yes, s755.result | yes, place from win | 1 / 28 / 41 / 3: odds 30+ BEATS (83 races) | none |
+| Basketball | yes: s755 1 s | yes, s755.result | yes, other exchanges' prices | 0 / 35 / 1 / 10 | none |
+
+Small sports: recorded on the s755 stream and settled by s755.result (results heartbeat 04:10); nothing built on them (order 756). No gaps caused today.
+
 ## 6 Dec 2026 update (daily improver, read 04:10-05:20 UTC): the seven sports in rule 755 order
 
 | sport | recorded now? (last row, UTC) | results stored? | fair price built? | calibrated 6 Dec (BEATS / LEVEL / WORSE / TOO FEW) | signal? |
