@@ -1,37 +1,37 @@
-# Why the goal-signal trade loses (784) — FIRST VERSION, 7 Dec 10:58 CET, 4 of 16 days re-priced
+# Why the goal-signal trade loses (784): SECOND VERSION, 7 Dec 11:35 CET, all 16 days. Surface search (part 2) still running
 
-**Bottom line so far: the money is not lost to costs or speed. It is lost because the trade bets hardest exactly where the signal is most wrong.** On the 558 replay orders re-priced so far, the trade loses £21.36 per £100. £19.06 of that is lost at the middle price at the second it fired, before any cost. The gap costs £1.32, commission £0.98, and a 5-second delay costs nothing (£0.13 better). The bigger v3's disagreement with the price, the more often the price turns out right.
-PRELIMINARY: 21-24 Nov only (the other 12 days are extracting now). Final version replaces this today.
+**Bottom line: the signal is right about the next 10 minutes, but the Over 2.5 price already knows it.** Add v3 to the Over 2.5 price and you predict the Over 2.5 result no better (log loss 0.5566 both ways on unseen days; v3's fitted weight is −0.03, about zero). v3 only "beat the market" because we compared it with our own rough conversion of the price into a 10-minute chance. So at the middle price the trade has no edge (−£1.85 per £100), and the gap plus commission (−£3.14) make it a loser. Speed is not the problem.
+**Correction:** the first version (10:58) said −£21 and blamed late, long-priced bets. That came from 4 days only and was wrong. On all 16 days those states are noise.
 
-## Where each £100 goes (GV3-OU25-BACK, back Over 2.5 at the price on offer, held to the result)
+## 1. Where each £100 goes: GV3-OU25-BACK's own 2,194 orders (1,077 matches, 21 Nov to 6 Dec), re-priced on the 1-second stream
 | Piece | £ per £100 | Plain English |
 |---|---|---|
-| (a) at the middle price, the second it fired | **-19.06** | the bet itself is wrong before any cost |
-| ... of which the first 10 minutes (in and out at the middle price) | -17.53 | the price moves against us straight after we back |
-| ... of which held after 10 minutes to the result | -1.53 | holding on adds little either way |
-| (b) delay: taken 5 s later instead | +0.13 | not the problem (30 s later: -4.6) |
-| (c) gap between back and lay | -1.32 | small |
-| (d) 2% commission | -0.98 | small |
-| **Total, rebuilt** | **-21.36** | booked by the replay: -21.50 (check: they agree) |
+| (a) signal's advantage at the middle price, the second it fired, held to result | **−1.85** | no edge (95% range about −13 to +10) |
+| ... first 10 minutes, in and out at the middle price | −4.38 | the Over price drifts out as the clock runs |
+| ... held from 10 minutes to the result | +2.53 | |
+| (b) delay: taken 5 s later / 30 s later | +0.37 / −1.46 | not the problem |
+| (c) gap between back and lay | −1.95 | |
+| (d) 2% commission | −1.19 | |
+| (e) choice of market | see below | the Over 2.5 price shows none of v3's extra knowledge |
+| **Total, rebuilt / booked** | **−4.99 / −5.00** | they agree; range −16 to +7.7 |
+| replay (21 Nov–2 Dec, 1,549) / forward (3–6 Dec, 645) | +2.55 / −23.13 | at the middle: +5.78 / −20.22; mostly luck (312 matches) |
 
-## The clue: the further v3 sits above the price, the worse it does (every call, 4 days, 37,000+ calls)
-| v3's fair x price - 1 | calls | v3 said | market said | happened | back at middle price, per £100 |
+## 3. The signal itself: reliability on unseen days (2–6 Dec, 46,951 calls; goal in the next 10 minutes)
+| | v3 said | v3.2 said | market, raw conversion | market, calibrated | happened |
 |---|---|---|---|---|---|
-| below -10% | 4,635 | 23.5% | 26.6% | 26.6% | -9.4 |
-| -2% to 0 | 8,628 | 61.4% | 61.4% | 59.2% | -5.8 |
-| +3 to +6% (where the trade starts) | 2,119 | 43.4% | 41.2% | 40.1% | -8.7 |
-| +10 to +20% | 783 | 24.0% | 20.7% | 17.6% | -34.5 |
-| over +20% | 677 | 15.0% | 10.6% | 5.5% | -55.7 |
+| HIGH calls | 28.1% | 27.4% | 30.2% | 25.5% | 27.8% |
+| NORMAL | 22.0% | 23.7% | 26.3% | 23.9% | 23.1% |
+| LOW | 13.3% | 14.2% | 25.9% | 19.8% | 10.3% |
+| minutes 30–45+ (half-time inside the window) | 17.3% | 19.3% | 28.2% | 19.4% | 16.6% |
+v3 is already honest: by tenths of its own number, it said 9.7% and 9.4% happened, and it said 33.4% and 32.4% happened. Remapping it (v3.2, fitted on 21 Nov–1 Dec only) gains nothing (log loss 0.5316 → 0.5316). On the unseen days, the trade with v3.2: back Over −16.9 per £100 (n 1,057), back Under −1.5 (n 1,128), and the two halves flip sign. **Recalibration does not touch the leak.**
 
-## Which states carry the loss (orders)
-| State | orders | v3 said / market / happened | total per £100 | share of the loss |
-|---|---|---|---|---|
-| Over 2.5 price 5.0 and longer | 168 | 11.8 / 10.1 / 5.4% | -51.2 | 72% |
-| Minute 75+ | 146 | 26.9 / 24.1 / 22.6% | -40.7 | 50% |
-| Needs 2 more goals | 253 | 31.2 / 28.9 / 23.7% | -39.3 | 83% |
-| Needs 1 more goal (Over 2.5 = "a goal before the end") | 130 | 48.6 / 45.5 / 48.5% | **+1.2** | -1% |
-| v3 call HIGH | 406 | 38.4 / 35.9 / 32.5% | -24.1 | 82% |
+## 4. The same trail, shorter: the biggest losing paper families and way 3511 (forward paper, 5–7 Dec)
+| Family | bets | booked per £100 | at middle (selection) | gap | commission | timing (closing price) | verdict |
+|---|---|---|---|---|---|---|---|
+| Offer to back outsiders one tick inside before the start (2716, 4124, 4044) | 487 | −63.6 | −60.0 | −2.5 | −0.7 | −4.7 | won 4.0% v 4.0% priced: luck on long shots, plus fills as the price drifts. Nothing to fix; leave it |
+| Lay the draw in play, hold (10838, 10841) | 284 | −11.2 | −9.8 | −0.9 | −0.6 | −0.2 | draw won 38% v 32% priced: selection, 2 days. Nothing to fix; leave it |
+| Back correct score 10–20% an hour before (2167 group) | 234 | −18.2 | −45.7* | −1.2 | −0.9 | −2.3 | won 7% v 12% priced: selection. Nothing to fix; leave it |
+| Way 3511: lay both-teams-to-score 40–50%, ten minutes before | 177 | +4.9 | +8.8 | −1.5 | −1.0 | −0.1 | won 58% v 55% priced; costs 2.5 of an 8.8 gross. Keep running to its 100-gate; no change |
+*priced on 140 of 234 bets (no 1-second price for the rest).
 
-Working reading (to be confirmed on all 16 days): v3 is a 10-minute goal forecast; turning it into an Over 2.5 price multiplies its error when 2 or 3 more goals are needed late in a game, and the trade's 3% trigger picks those moments first. Where Over 2.5 means "one more goal", the signal and the market agree in size and the trade is level.
-
-Next in this run: all 16 days; the full surface (other markets, lay side, LOW calls, delays, exits, stake), recalibration v3.2, the four paper families.
+Still running: part 2 (every market × back/lay × taken/offered × delay × exit × state × stake; luck line). Final version follows.
