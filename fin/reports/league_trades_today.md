@@ -23,9 +23,9 @@
 | 2026-12-07 | KO | buy | 25 | 96.49 | 96.09 | stop | -10.0 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-07 | BABA | buy | 28 | 87.162143 | 86.5 | stop | -18.54 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-07 | PG | buy | 14 | 177.356428 | 176.63 | stop | -10.17 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-07 | JD | buy | 95 | 26.127895 | 25.97 | stop | -15.0 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-07 | GOOGL | buy | 8 | 289.955 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-07 | MCD | buy | 8 | 287.49875 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-07 | JD | buy | 95 | 26.127895 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-07 | SQQQ | buy | 53 | 46.71 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-07 | MS | sell | 14 | 167.63 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-07 | DAL | sell | 30 | 82.158333 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
