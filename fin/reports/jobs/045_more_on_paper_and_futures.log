@@ -1,0 +1,43 @@
+offline test, league robot: 10/10 PASS
+LIVE RULES
+  L19bbef At 10:00 New York time, sell short any of the 105 big shares and funds where against the market is "much weaker than the market"; hold overnight to the next open. {'net_bps': 13.8, 'half1': 14.3, 'half2': 13.4, 't': 3.74, 'trades_month': 108.4, 'usd_month': 375}
+  Ldf1ad9 At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far is "normal" and last 30 minutes is "rose"; hold overnight to the next open. {'net_bps': 9.4, 'half1': 5.7, 'half2': 12.7, 't': 3.66, 'trades_month': 159.6, 'usd_month': 374}
+  Lfe5b4f At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is "flat" and overnight gap is "big gap up"; hold to the close, stop at a quarter of a normal day's range. {'net_bps': 11.2, 'half1': 18.4, 'half2': 4.5, 't': 3.57, 'trades_month': 86.7, 'usd_month': 243}
+  L7c25a1 At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "big gap up"; hold to the close, stop at a quarter and bank at half a normal day's range. {'net_bps': 5.3, 'half1': 8.8, 'half2': 1.9, 't': 4.32, 'trades_month': 181.2, 'usd_month': 240}
+  La3080c At 10:00 New York time, sell short any of the 105 big shares and funds where place in today's range is "near the low"; hold to the close. {'net_bps': 3.9, 'half1': 4.1, 'half2': 3.7, 't': 4.43, 'trades_month': 209.6, 'usd_month': 204}
+  Ld71dd6 At 09:45 New York time, sell short any of the 105 big shares and funds where place in today's range is "near the low" and against the market is "weaker"; hold to the close. {'net_bps': 3.5, 'half1': 3.1, 'half2': 3.9, 't': 4.13, 'trades_month': 198.9, 'usd_month': 176}
+  L0a965d At 10:30 New York time, buy any of the 105 big shares and funds where place in today's range is "near the high" and volume so far is "quiet"; hold to the close, bank at half a normal day's range. {'net_bps': 8.0, 'half1': 14.0, 'half2': 2.3, 't': 4.48, 'trades_month': 83.2, 'usd_month': 166}
+  L89e8e1 At 10:30 New York time, buy any of the 105 big shares and funds where place in today's range is "near the high" and volume so far is "quiet"; hold to the close. {'net_bps': 7.7, 'half1': 12.4, 'half2': 3.3, 't': 4.29, 'trades_month': 83.2, 'usd_month': 160}
+  Lb48e43 At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is "big up day" and place in today's range is "near the low"; hold to the close, bank at half a normal day's range. {'net_bps': 7.0, 'half1': 9.5, 'half2': 4.7, 't': 3.54, 'trades_month': 81.8, 'usd_month': 144}
+  L23a968 At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold to the close. {'net_bps': 6.2, 'half1': 5.9, 'half2': 6.6, 't': 3.98, 'trades_month': 64.9, 'usd_month': 102}
+  Lbff817 At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold to the close, stop at a quarter of a normal day's range. {'net_bps': 3.8, 'half1': 7.1, 'half2': 0.6, 't': 3.57, 'trades_month': 63.1, 'usd_month': 59}
+  L416401 At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold two hours. {'net_bps': 2.8, 'half1': 5.3, 'half2': 0.3, 't': 4.45, 'trades_month': 64.9, 'usd_month': 45}
+  Ld4a100 At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "gap up" and against the market is "much stronger than the market"; hold overnight to the next open. {'net_bps': 20.1, 'half1': 27.5, 'half2': 13.4, 't': 3.58, 'trades_month': 52.1, 'usd_month': 262}
+  L6d3cf8 At 15:00 New York time, sell short any of the 105 big shares and funds where first five minutes is "tiny" and market so far (S&P 500 fund) is "market down"; hold overnight to the next open. {'net_bps': 10.7, 'half1': 15.9, 'half2': 5.9, 't': 3.51, 'trades_month': 42.5, 'usd_month': 114}
+  L3a5384 At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold to the close, stop at a quarter and bank at half a normal day's range. {'net_bps': 1.7, 'half1': 2.7, 'half2': 0.8, 't': 3.84, 'trades_month': 63.1, 'usd_month': 27}
+rules on paper now: 15
+---- futures day-trade search
+F rows 64196 symbols 6 days 1561 2020-08-10 to 2026-11-13
+universe F: ways tested 193746 | passing 11 | 6 futures markets (tested on their fund twins), 1561 days, same-day only, entry 2 minutes after the signal, futures costs
+do          hold                                                                 
+BUY         to the close                                                             2
+            to the close, bank at half a normal day's range                          2
+            two hours                                                                1
+SELL SHORT  30 minutes                                                               1
+            to the close                                                             1
+            to the close, bank at half a normal day's range                          1
+            to the close, stop at a quarter and bank at half a normal day's range    1
+            to the close, stop at a quarter of a normal day's range                  2
+   at                                                                facts         do                                                                  hold  days  per_day  trades_month  net_bps  half1  half2    t  usd_month
+11:30 {"yesterday": "flat day", "place in today's range": "near the high"}        BUY                       to the close, bank at half a normal day's range   246     1.31           4.3     11.4   20.9    5.3 4.77        492
+11:00 {"yesterday": "flat day", "place in today's range": "near the high"}        BUY                                                          to the close   225     1.30           3.9     12.4   13.3   11.9 3.64        489
+11:30 {"yesterday": "flat day", "place in today's range": "near the high"}        BUY                                                          to the close   246     1.31           4.3     10.8   19.7    5.2 4.42        469
+11:00 {"yesterday": "flat day", "place in today's range": "near the high"}        BUY                       to the close, bank at half a normal day's range   225     1.30           3.9     10.3   11.3    9.5 3.74        403
+15:00       {"against the market": "weaker", "which": "Nasdaq 100 future"} SELL SHORT                                                          to the close   328     1.00           4.4      6.8   11.1    2.3 4.05        301
+15:00       {"against the market": "weaker", "which": "Nasdaq 100 future"} SELL SHORT               to the close, stop at a quarter of a normal day's range   328     1.00           4.4      6.5   11.1    1.7 4.06        287
+11:00   {"yesterday": "up day", "place in today's range": "near the high"}        BUY                                                             two hours   259     1.30           4.5      6.1   11.4    2.6 3.51        278
+15:00       {"against the market": "weaker", "which": "Nasdaq 100 future"} SELL SHORT                       to the close, bank at half a normal day's range   328     1.00           4.4      6.3   10.5    1.8 4.06        276
+15:00       {"against the market": "weaker", "which": "Nasdaq 100 future"} SELL SHORT to the close, stop at a quarter and bank at half a normal day's range   328     1.00           4.4      5.9   10.5    1.1 4.08        262
+15:00       {"against the market": "weaker", "which": "Nasdaq 100 future"} SELL SHORT                                                            30 minutes   328     1.00           4.4      4.0    6.9    0.9 4.23        176
+15:30               {"overnight gap": "no gap", "which": "S&P 500 future"} SELL SHORT               to the close, stop at a quarter of a normal day's range   417     1.00           5.6      1.8    2.8    0.7 3.59        100
+exit=0 secs=32

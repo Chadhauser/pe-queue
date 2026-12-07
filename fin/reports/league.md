@@ -1,6 +1,6 @@
 # Financial league table
 
-Ways of earning tested: 791,747 | passing: 315 | on the practice account from this table: 12 (plus the 8 earlier rules)
+Ways of earning tested: 791,747 | passing: 315 | on the practice account from this table: 15 (plus the 8 earlier rules)
 
 One test for all: real prices, entry two minutes after the signal, real costs, profit after costs in both halves of history, 200+ separate days.
 
@@ -24,7 +24,7 @@ Stake per trade: big shares and funds $2,500 (up to 10 a day per way); small com
 | 7 | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "big down day" and market so far (S&P 500 fund) is "market down"; hold overnight to the next open. | 307 | 40 | 0.30% | 0.45% / 0.14% | no |
 | 8 | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is "big up day" and volume so far is "busy"; hold overnight to the next open. | 270 | 45 | 0.24% | 0.34% / 0.15% | no |
 | 9 | At 09:45 New York time, sell short any of the 105 big shares and funds where move so far today is "down half to one range" and market so far (S&P 500 fund) is "market flat"; hold overnight to the next open. | 270 | 54 | 0.20% | 0.30% / 0.11% | no |
-| 10 | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "gap up" and against the market is "much stronger than the market"; hold overnight to the next open. | 262 | 52 | 0.20% | 0.28% / 0.13% | no |
+| 10 | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "gap up" and against the market is "much stronger than the market"; hold overnight to the next open. | 262 | 52 | 0.20% | 0.28% / 0.13% | yes |
 | 11 | At 10:00 New York time, sell short any of the 105 big shares and funds where move so far today is "down half to one range" and volume so far is "normal"; hold overnight to the next open. | 256 | 58 | 0.17% | 0.19% / 0.16% | no |
 | 12 | Small companies, at the open: sell short where opening gap: gap up 5%+ and last 5 days: down 15%+; hold open to close. | 253 | 24 | 2.07% | 1.21% / 2.64% | no |
 | 13 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is "flat" and overnight gap is "big gap up"; hold to the close, stop at a quarter of a normal day's range. | 243 | 87 | 0.11% | 0.18% / 0.04% | yes |
