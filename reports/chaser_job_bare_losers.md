@@ -1,6 +1,6 @@
 # Chaser job bare_losers (794): WATCH-1's rule-790 line, 7 Dec 2026
 
-**Bottom line:** the one bare loser was WATCH-1 (forward 26 of 1,000, -£22.58, -3.2 per £100). I tested 3,360 versions of it in its own state. None is profitable on unseen days with both halves up, so nothing new goes on paper. WATCH-1 now carries its 790 line in shortlist.md. From the paper trader's next 10-minute run it also carries it in paper_forward.md and the trades file. Real money: no closer. The nearest candidate is still way 3511 (230 settled, +£350.05; it needs 5 days, so judged about 12 Dec).
+**Bottom line:** the one bare loser was WATCH-1 (forward 27 of 1,000, -£15.95, -2.2 per £100 at 21:57). I tested 3,360 versions of it in its own state. None is profitable on unseen days with both halves up, so nothing new goes on paper. WATCH-1 now carries its 790 line in shortlist.md, paper_forward.md and trades_2026-12-07.md. I checked all three after the paper trader's 21:57 run. Real money: no closer. The nearest candidate is still way 3511 (230 settled, +£350.05; it needs 5 days, so judged about 12 Dec).
 
 **The line (now printed beside the row):**
 WATCH-1: back over/under 2.5 in play, goal signal HIGH, 1 goal in, before minute 75, hold -> tried 3,360 versions in its state -> best on unseen 2-6 Dec: lay Under 2.5 in minutes 45-60, 211 orders, -9.0 per £100, halves +48.7 / -24.1, luck line 20.9 -> LEFT: priced right. The over/under 2.5 price already holds what the goal signal knows (job 784), so every version just pays the gap and commission.
