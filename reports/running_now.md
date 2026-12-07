@@ -52,3 +52,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 791 started 18:02 UTC 07 Dec: pin session: 1
 792 started 19:48 UTC 07 Dec: reset session: 1 | pin 791 still running: 0
 793 queued (two-slot queue) 19:54 UTC 07 Dec: wide session alive: 2 | queue: 2026-12-07 19:52:01 alive 1 queued 0 started 0 
+794 started 19:58 UTC 07 Dec: chaser session: 1 | reset 792 running: 1 | wide 793: 2
