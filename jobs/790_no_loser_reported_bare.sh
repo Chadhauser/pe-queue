@@ -1,0 +1,10 @@
+#!/bin/bash
+# 790 (Mon 7 Dec 2026 15:17, Peter): "why are you reporting losing positions/strategies without a full look at when they
+# could win or if you lay or slightly change the ways they are dealt with. I feel that you miss the mark all the time"
+B=/root/pe-builder
+cat >> $B/BRIEF_league.md <<'EOF'
+
+STANDING RULE 790 (Peter, 7 Dec 2026 15:17: "why are you reporting losing positions/strategies without a full look at when they could win or if you lay or slightly change the ways they are dealt with"). NO LOSER IS REPORTED BARE. Before any report, page, card or table calls a rule, way, trade or signal a loser, the same job must already have run, on the same data and the same honest test (older part to choose, newest part to judge, luck line, 2% commission, real prices), ALL of: (1) the opposite side (lay where it backs, back where it lays; never a lay at 5.0 or longer); (2) taken v offered; (3) every exit we can price (hold, time exits, stop, target, out when the state or signal changes); (4) where it wins: by state, minute, score, price band, competition tier, money matched, time to the start; (5) another market on the same event that pays on the same thing. The report line then reads: what it was -> what was tried (count) -> the best it became on unseen data (n, per £100, both halves, luck line) -> ON PAPER (frozen today) or LEFT (one plain reason: e.g. "priced right: won 4.0% v 4.0% expected, both sides just pay the costs"). A report that says "loses" without that line is unfinished and is not pushed. The league, the clinic, the improver, the watcher and every research job follow this; the paper reports (paper_forward.md, trades files, shortlist.md) show for each losing way its row from the clinic or "clinic pending, due <date>".
+EOF
+echo "790 $(date -u '+%H:%M UTC %d %b'): rule 790 in brief: $(grep -c 'STANDING RULE 790' $B/BRIEF_league.md)" >> /root/pe-queue/reports/running_now.md
+cd /root/pe-queue && git add reports/running_now.md && git commit -q -m "790 rule added" && git pull -q --no-rebase --no-edit; git push -q
