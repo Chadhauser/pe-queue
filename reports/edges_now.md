@@ -1,4 +1,4 @@
-# What is still alive (07 Dec 2026 06:55 UTC)
+# What is still alive (07 Dec 2026 07:25 UTC)
 
 Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+ orders first, at the stake the market really offered (capped £50). "Forward" = days after the rule was frozen; "as measured" = no forward record yet. Days to go = days left to 300 orders on 10 days.
 
