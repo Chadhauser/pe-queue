@@ -57,3 +57,4 @@
 | 2026-12-07 | PYPL | buy | 42 | 58.18 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-07 | OXY | buy | 45 | 54.86 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-07 | PLTR | buy | 14 | 176.267858 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-07 | PDD | buy | 28 |  | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
