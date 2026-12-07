@@ -1,5 +1,5 @@
 ALL RECORDING, nothing needs you
-As of 07 Dec 12:57 UK. The asker checks 79 things every 5 min, plus 43 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 07 Dec 13:17 UK. The asker checks 79 things every 5 min, plus 43 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 5.2 GB at 06:22Z; biggest process 5.5 GB (cache.py) at 06:28Z; kills: 0 server-wide, 1 inside a capped box (last 04:21Z python3 3.4 GB in its box); swap 1.8 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 12 breakdowns (0 critical, 12 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 3, Smarkets 0, Matchbook 0, order book 67, live events 93, ESPN facts 0. Slowest fix: s755fbou 4 h 17 min. Missed target: league_py (fixed after 215.0 min (target 60)); papertrader (fixed after 89.2 min (target 60)); golfrec (fixed after 185.1 min (target 60)); s755fbou (noticed after 222.9 min (target 30); fixed after 257.9 min (target 60)). Fire drill: 3 freezes on purpose (0 missed a target); their minutes are inside the lost counts.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn.
@@ -29,20 +29,20 @@ COULD NOT FIX
 - none
 
 NEXT 3 HOURS
-- football: 22 events start (first 13:00). Recorded now, of those inside each feed's window: fast stream 16/16; order book 22/22; extra market types 10/10
-- racing: 3 events start (first 13:07). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 3/3
-- tennis: 20 events start (first 13:00). Recorded now, of those inside each feed's window: tennis prices 20/20
+- football: 20 events start (first 13:40). Recorded now, of those inside each feed's window: fast stream 13/13; order book 20/20; extra market types 5/5
+- racing: 3 events start (first 13:25). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 3/3
+- tennis: 19 events start (first 13:20). Recorded now, of those inside each feed's window: tennis prices 19/19
 - cricket: 1 events start (first 14:30). Recorded now, of those inside each feed's window: cricket prices 1/1
-- In play now (football match odds): fast stream 14/14; order book 14/14
-- For information (they do not list every match): Smarkets 0/22; Matchbook 6/22; live facts 13/13
-- Kick-offs in the last 3 h: 23 of 23 football matches had a stream price at the off (21 with a tick in the last 30 s).
+- In play now (football match odds): fast stream 21/21; order book 21/21
+- For information (they do not list every match): Smarkets 0/20; Matchbook 6/20; live facts 7/7
+- Kick-offs in the last 3 h: 30 of 30 football matches had a stream price at the off (28 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
-- 04 Dec: 118 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 04 Dec: 105 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 05 Dec: 354 on time, 0 late, 1 MISSED (0 of them T1 picks); worst start +0.1 s past due; stops and restarts 0
 - 06 Dec: 260 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
-- 07 Dec: 29 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 07 Dec: 37 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - The asker may restart the dry runner only while it is proved dry: yes (switch off, supervisor runs only t1_live.py, which locks itself to dry; every placer call in it is dry).
 
 FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5, first fix 10 min; minor: noticed 30, fixed 60)
