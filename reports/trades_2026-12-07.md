@@ -34,11 +34,11 @@
 | football | 00:45 | Ind Medellin v Atletico Nacional Medellin | Ind Medellin | back | taken | 1.34 | £50.00 | won | +£16.66 | 1397 | bet |
 | football | 00:46 | LD Alajuelense v CS Cartagines | The Draw | lay | taken | 4.30 | £3.50 | won | +£3.43 | 10838 | bet |
 | football | 00:49 | Diriangen FC v Real Esteli FC | The Draw | lay | taken | 2.54 | £32.47 | lost | -£1.06 | 10839 | trade |
-| football | 00:50 | Rosario Central v Boca Juniors | Boca Juniors | back | taken | 2.28 | £50.00 | lost | -£50.00 | 47 | trade |
-| football | 00:50 | Rosario Central v Boca Juniors | Yes | lay | taken | 2.14 | £2.36 | won | +£2.31 | 3511 | bet |
-| football | 00:50 | Rosario Central v Boca Juniors | Over 0.5 Goals | both sides | offered | 1.58 | £13.95 | lost | -£8.09 | 11206 | trade |
-| football | 00:50 | Rosario Central v Boca Juniors | Over 2.5 Goals | lay | taken | 2.58 | £3.04 | won | +£2.98 | 55713 | bet |
 | football | 00:50 | Rosario Central v Boca Juniors | Under 2.5 Goals | back | taken | 1.63 | £6.67 | won | +£4.12 | 58455 | bet |
+| football | 00:50 | Rosario Central v Boca Juniors | Over 2.5 Goals | lay | taken | 2.58 | £3.04 | won | +£2.98 | 55713 | bet |
+| football | 00:50 | Rosario Central v Boca Juniors | Over 0.5 Goals | both sides | offered | 1.58 | £13.95 | lost | -£8.09 | 11206 | trade |
+| football | 00:50 | Rosario Central v Boca Juniors | Yes | lay | taken | 2.14 | £2.36 | won | +£2.31 | 3511 | bet |
+| football | 00:50 | Rosario Central v Boca Juniors | Boca Juniors | back | taken | 2.28 | £50.00 | lost | -£50.00 | 47 | trade |
 | football | 00:50 | Rosario Central v Boca Juniors | 1 - 0 | back | offered | 11.00 | £15.95 | lost | -£15.95 | 2716 | bet |
 | football | 00:50 | Once Caldas v Santa Fe | The Draw | lay | taken | 3.60 | £9.33 | lost | -£0.27 | 10839 | trade |
 | football | 00:50 | Olimpo v Club Cipolletti | Under 2.5 Goals | back | taken | 1.25 | £50.00 | won | +£12.25 | 1401 | bet |
@@ -50,11 +50,11 @@
 | football | 00:56 | LD Alajuelense v CS Cartagines | The Draw | lay | taken | 4.10 | £3.50 | lost | -£0.18 | 10839 | trade |
 | football | 00:57 | Rosario Central v Boca Juniors | Under 2.5 Goals | back | offered | 1.64 | £50.00 | won | +£31.36 | 67525 | bet |
 | football | 00:58 | Rosario Central v Boca Juniors | Under 1.5 Goals | back | taken | 1.34 | £50.00 | won | +£16.66 | 66565 | trade |
-| football | 00:58 | Rosario Central v Boca Juniors | Under 4.5 Goals | back | taken | 1.08 | £50.00 | won | +£3.92 | 58366 | bet |
 | football | 00:58 | Rosario Central v Boca Juniors | Boca Juniors | back | taken | 2.28 | £11.12 | lost | -£11.12 | 11932 | bet |
 | football | 00:58 | Rosario Central v Boca Juniors | Rosario Central | lay | taken | 4.80 | £13.16 | lost | -£50.00 | 9230 | bet |
-| football | 00:58 | Rosario Central v Boca Juniors | Yes | lay | taken | 2.12 | £3.14 | won | +£3.08 | 2124 | trade |
+| football | 00:58 | Rosario Central v Boca Juniors | Under 4.5 Goals | back | taken | 1.08 | £50.00 | won | +£3.92 | 58366 | bet |
 | football | 00:58 | Rosario Central v Boca Juniors | The Draw | lay | taken | 3.25 | £22.22 | won | +£2.39 | 4350 | trade |
+| football | 00:58 | Rosario Central v Boca Juniors | Yes | lay | taken | 2.12 | £3.14 | won | +£3.08 | 2124 | trade |
 | football | 00:58 | Rosario Central v Boca Juniors | Over 0.5 Goals | lay | taken | 1.60 | £83.33 | lost | -£50.00 | 203 | trade |
 | football | 00:58 | Rosario Central v Boca Juniors | Over 2.5 Goals | lay | taken | 2.58 | £15.51 | won | +£15.20 | 9082 | bet |
 | football | 00:59 | Rosario Central v Boca Juniors | 1 - 2 | back | offered | 11.00 | £11.75 | lost | -£11.75 | 4124 | bet |
@@ -63,17 +63,17 @@
 | football | 01:01 | Antofagasta v San Marcos | 1 - 0 | lay | taken | 4.70 | £7.54 | lost | -£27.90 | 70873 | bet |
 | football | 01:05 | Olimpo v Club Cipolletti | 0 - 1 | back | taken | 1.82 | £50.00 | won | +£40.18 | 11067 | trade |
 | football | 01:05 | Olimpo v Club Cipolletti | 1 - 1 | lay | taken | 4.70 | £3.45 | won | +£3.38 | 70873 | bet |
-| football | 01:07 | Guadalajara v Monterrey | Under 1.5 Goals | back | taken | 4.00 | £31.83 | lost | -£31.83 | 64048 | trade |
-| football | 01:07 | Guadalajara v Monterrey | Guadalajara | back | taken | 1.39 | £50.00 | void (non-runner) | £0.00 | 65714 | bet |
-| football | 01:07 | Guadalajara v Monterrey | Over 1.5 Goals | lay | taken | 1.33 | £91.11 | lost | -£15.07 | 65080 | trade |
 | football | 01:07 | Guadalajara v Monterrey | Draw or Away | back | taken | 2.12 | £50.00 | won | +£54.88 | 64683 | bet |
+| football | 01:07 | Guadalajara v Monterrey | Under 1.5 Goals | back | taken | 4.00 | £31.83 | lost | -£31.83 | 64048 | trade |
 | football | 01:07 | Guadalajara v Monterrey | Guadalajara | back | taken | 1.87 | £47.43 | lost | -£39.60 | 11363 | trade |
-| football | 01:07 | Guadalajara v Monterrey | Over 0.5 Goals | lay | taken | 1.44 | £113.64 | lost | -£50.00 | 2692 | trade |
-| football | 01:07 | Guadalajara v Monterrey | Guadalajara | lay | taken | 1.89 | £56.18 | won | +£55.06 | 3328 | bet |
-| football | 01:07 | Guadalajara v Monterrey | Under 2.5 Goals | back | taken | 1.12 | £50.00 | won | +£5.88 | 3273 | trade |
 | football | 01:07 | Guadalajara v Monterrey | Yes | back | taken | 1.87 | £50.00 | won | +£42.63 | 3337 | trade |
-| football | 01:07 | Guadalajara v Monterrey | Under 0.5 Goals | back | taken | 3.25 | £50.00 | lost | -£50.00 | 1978 | trade |
 | football | 01:07 | Guadalajara v Monterrey | Yes | both sides | offered | 1.87 | £51.07 | lost | -£0.93 | 279 | trade |
+| football | 01:07 | Guadalajara v Monterrey | Under 2.5 Goals | back | taken | 1.12 | £50.00 | won | +£5.88 | 3273 | trade |
+| football | 01:07 | Guadalajara v Monterrey | Over 0.5 Goals | lay | taken | 1.44 | £113.64 | lost | -£50.00 | 2692 | trade |
+| football | 01:07 | Guadalajara v Monterrey | Under 0.5 Goals | back | taken | 3.25 | £50.00 | lost | -£50.00 | 1978 | trade |
+| football | 01:07 | Guadalajara v Monterrey | Over 1.5 Goals | lay | taken | 1.33 | £91.11 | lost | -£15.07 | 65080 | trade |
+| football | 01:07 | Guadalajara v Monterrey | Guadalajara | lay | taken | 1.89 | £56.18 | won | +£55.06 | 3328 | bet |
+| football | 01:07 | Guadalajara v Monterrey | Guadalajara | back | taken | 1.39 | £50.00 | void (non-runner) | £0.00 | 65714 | bet |
 | football | 01:10 | Vancouver Whitecaps v San Jose Earthquakes | Any Other Home Win | back | taken | 1.98 | £7.31 | won | +£1.43 | 11067 | trade |
 | football | 01:10 | Vancouver Whitecaps v San Jose Earthquakes | Vancouver Whitecaps | back | taken | 1.17 | £50.00 | won | +£8.33 | 1081 | bet |
 | football | 01:18 | Tristan Suarez v Colon | Tristan Suarez | back | taken | 1.34 | £50.00 | lost | -£50.00 | 1397 | bet |
@@ -132,7 +132,25 @@
 | tennis | 04:21 | Jo Simundza v Yan  Chen | Josip Simundza | back | taken | 1.17 | £50.00 | won | +£8.33 | 449 | bet |
 | tennis | 06:55 | Karan  Singh v Bouzige | Moerani Bouzige | back | taken | 1.33 | £50.00 | open | - | 627 | bet |
 | tennis | 07:13 | Malaszszak v Uchiyama | Markus Malaszszak | back | taken | 1.37 | £50.00 | open | - | 627 | bet |
+| football | 07:30 | Persiku Kudus v Sumset United | No | both sides | offered | 2.02 | £24.54 | open | - | 279 | trade |
+| football | 07:30 | Persiku Kudus v Sumset United | Under 5.5 Goals | back | taken | 1.12 | £50.00 | open | - | 69840 | trade |
+| football | 07:30 | Persiku Kudus v Sumset United | Over 3.5 Goals | lay | taken | 2.36 | £5.86 | open | - | 68809 | trade |
+| football | 07:30 | RANS Nusantara FC v PS Barito Putera | Over 1.5 Goals | lay | taken | 1.31 | £161.29 | open | - | 65080 | trade |
+| football | 07:30 | Persiku Kudus v Sumset United | Any Other Away Win | back | taken | 3.90 | £23.02 | open | - | 65049 | trade |
+| football | 07:30 | Persiku Kudus v Sumset United | Under 0.5 Goals | back | taken | 4.90 | £2.14 | open | - | 64471 | trade |
+| football | 07:30 | RANS Nusantara FC v PS Barito Putera | PS Barito Putera | lay | taken | 2.66 | £4.00 | closed at 2.56, waiting for the result | - | 11393 | trade |
+| football | 07:30 | RANS Nusantara FC v PS Barito Putera | Under 1.5 Goals | back | taken | 4.00 | £3.00 | open | - | 64048 | trade |
+| football | 07:30 | RANS Nusantara FC v PS Barito Putera | Yes | back | taken | 1.69 | £50.00 | open | - | 3337 | trade |
+| football | 07:30 | RANS Nusantara FC v PS Barito Putera | Under 2.5 Goals | back | taken | 1.12 | £8.82 | open | - | 3273 | trade |
+| football | 07:30 | Persiku Kudus v Sumset United | Over 0.5 Goals | lay | taken | 1.27 | £55.27 | open | - | 2692 | trade |
+| football | 07:30 | RANS Nusantara FC v PS Barito Putera | Over 0.5 Goals | lay | taken | 1.43 | £6.89 | open | - | 2692 | trade |
+| football | 07:30 | RANS Nusantara FC v PS Barito Putera | Under 0.5 Goals | back | taken | 3.30 | £2.99 | open | - | 1978 | trade |
+| football | 07:30 | Persiku Kudus v Sumset United | Yes | back | taken | 1.90 | £25.06 | open | - | 3337 | trade |
+| football | 07:31 | Persiku Kudus v Sumset United | Over 3.5 Goals | lay | offered | 2.34 | £37.31 | open | - | 66930 | bet |
+| football | 07:44 | RANS Nusantara FC v PS Barito Putera | Under 2.5 Goals | lay | offered | 1.14 | £2.00 | open | - | 64593 | bet |
+| football | 07:53 | Persiku Kudus v Sumset United | Under 1.5 Goals | back | offered | 1.96 | £50.00 | open | - | 66049 | bet |
+| football | 07:53 | Persiku Kudus v Sumset United | Over 1.5 Goals | lay | offered | 2.04 | £48.08 | open | - | 66825 | bet |
 
-Today's total: +£236.62 on 130 settled of 132 trades; running total since the restart (21 Nov 2026 18:40 UK), rules on paper only: -£2,053.94.
-Bank book (£2,000, trades only, limits on): today -£26.90, since the restart (21 Nov 2026 18:40 UK) -£48.95, bank now £1,951.05, skipped 5,987.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£236.62 on 130 settled, £4,998 staked (+4.7 per £100), 2 open; since the restart (21 Nov 2026 18:40 UK) -£4,972.25 on 8,945 settled, £284,556 staked (-1.7 per £100).
+Today's total: +£236.62 on 130 settled of 150 trades; running total since the restart (21 Nov 2026 18:40 UK), rules on paper only: -£2,053.94.
+Bank book (£2,000, trades only, limits on): today -£26.90, since the restart (21 Nov 2026 18:40 UK) -£48.95, bank now £1,951.05, skipped 5,990.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£236.62 on 130 settled, £4,998 staked (+4.7 per £100), 20 open; since the restart (21 Nov 2026 18:40 UK) -£4,972.25 on 8,945 settled, £284,556 staked (-1.7 per £100).
