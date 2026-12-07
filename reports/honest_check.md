@@ -1,8 +1,118 @@
-# Standing check of the trial and paper books - 05 Dec 2026 03:02 UTC: CLEAN
+# Standing check of the trial and paper books - 07 Dec 2026 05:28 UTC: 111 BREAKS
 
-Orders written 5,428; settled 5,428; open for a known reason (no Betfair result yet) 0; open with a result available 0 (must be 0).
-Sample of 0 trial orders of 2026-12-04 (of 0) re-decided from prices stamped up to their own moment: 0 the same (must be all).
+Orders written 25,712; settled 25,443; open for a known reason (no Betfair result yet) 0; open with a result available 269 (must be 0).
+Sample of 0 trial orders of 2026-12-06 (of 0) re-decided from prices stamped up to their own moment: 0 the same (must be all).
 
-- No break.
+- BREAK: way 47 (grid.paper_trades), open with a result available: 4. 148 written, 144 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 4 open with a result available
+- BREAK: way 168 (grid.paper_trades), open with a result available: 3. 181 written, 178 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 279 (grid.paper_trades), open with a result available: 1. 90 written, 89 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 283 (grid.paper_trades), open with a result available: 2. 46 written, 44 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 311 (grid.paper_trades), open with a result available: 2. 41 written, 39 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 449 (grid.paper_trades), open with a result available: 2. 11 written, 9 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 501 (grid.paper_trades), open with a result available: 1. 32 written, 31 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 670 (grid.paper_trades), open with a result available: 2. 54 written, 52 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 817 (grid.paper_trades), open with a result available: 1. 65 written, 64 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 847 (grid.paper_trades), open with a result available: 1. 45 written, 44 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 937 (grid.paper_trades), open with a result available: 1. 74 written, 73 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 1123 (grid.paper_trades), open with a result available: 1. 28 written, 27 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 1167 (grid.paper_trades), open with a result available: 2. 44 written, 42 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 1800 (grid.paper_trades), open with a result available: 3. 170 written, 167 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 1920 (grid.paper_trades), open with a result available: 3. 175 written, 172 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 1924 (grid.paper_trades), open with a result available: 4. 160 written, 156 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 4 open with a result available
+- BREAK: way 1938 (grid.paper_trades), open with a result available: 4. 29 written, 25 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 4 open with a result available
+- BREAK: way 2031 (grid.paper_trades), open with a result available: 3. 55 written, 52 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 2124 (grid.paper_trades), open with a result available: 3. 139 written, 136 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 2167 (grid.paper_trades), open with a result available: 6. 237 written, 231 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 6 open with a result available
+- BREAK: way 2231 (grid.paper_trades), open with a result available: 6. 237 written, 231 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 6 open with a result available
+- BREAK: way 2234 (grid.paper_trades), open with a result available: 6. 237 written, 231 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 6 open with a result available
+- BREAK: way 2300 (grid.paper_trades), open with a result available: 6. 237 written, 231 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 6 open with a result available
+- BREAK: way 2346 (grid.paper_trades), open with a result available: 3. 170 written, 167 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 2421 (grid.paper_trades), open with a result available: 3. 139 written, 136 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 2428 (grid.paper_trades), open with a result available: 1. 68 written, 67 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 2502 (grid.paper_trades), open with a result available: 3. 55 written, 52 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 2527 (grid.paper_trades), open with a result available: 6. 237 written, 231 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 6 open with a result available
+- BREAK: way 2716 (grid.paper_trades), open with a result available: 3. 205 written, 202 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 2884 (grid.paper_trades), open with a result available: 3. 130 written, 127 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 2994 (grid.paper_trades), open with a result available: 3. 130 written, 127 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 3337 (grid.paper_trades), open with a result available: 3. 159 written, 156 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 3373 (grid.paper_trades), open with a result available: 3. 130 written, 127 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 3394 (grid.paper_trades), open with a result available: 4. 160 written, 156 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 4 open with a result available
+- BREAK: way 3463 (grid.paper_trades), open with a result available: 3. 130 written, 127 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 3511 (grid.paper_trades), open with a result available: 3. 177 written, 174 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 3552 (grid.paper_trades), open with a result available: 6. 237 written, 231 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 6 open with a result available
+- BREAK: way 3939 (grid.paper_trades), open with a result available: 3. 170 written, 167 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 4124 (grid.paper_trades), open with a result available: 3. 246 written, 243 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 4350 (grid.paper_trades), open with a result available: 1. 77 written, 76 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 4445 (grid.paper_trades), open with a result available: 7. 107 written, 100 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 7 open with a result available
+- BREAK: way 4454 (grid.paper_trades), open with a result available: 1. 74 written, 73 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 4484 (grid.paper_trades), open with a result available: 4. 160 written, 156 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 4 open with a result available
+- BREAK: way 9048 (grid.paper_trades), open with a result available: 1. 40 written, 39 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 9062 (grid.paper_trades), open with a result available: 4. 85 written, 81 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 4 open with a result available
+- BREAK: way 9082 (grid.paper_trades), open with a result available: 1. 15 written, 14 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 9156 (grid.paper_trades), open with a result available: 3. 93 written, 90 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 9157 (grid.paper_trades), open with a result available: 3. 93 written, 90 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 9360 (grid.paper_trades), open with a result available: 5. 14 written, 9 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 5 open with a result available
+- BREAK: way 9361 (grid.paper_trades), open with a result available: 5. 14 written, 9 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 5 open with a result available
+- BREAK: way 9490 (grid.paper_trades), open with a result available: 3. 114 written, 111 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 9491 (grid.paper_trades), open with a result available: 3. 114 written, 111 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 9634 (grid.paper_trades), open with a result available: 1. 59 written, 58 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 9635 (grid.paper_trades), open with a result available: 1. 59 written, 58 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 10838 (grid.paper_trades), open with a result available: 5. 157 written, 152 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 5 open with a result available
+- BREAK: way 10839 (grid.paper_trades), open with a result available: 2. 127 written, 125 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 10841 (grid.paper_trades), open with a result available: 2. 127 written, 125 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 10944 (grid.paper_trades), open with a result available: 1. 27 written, 26 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 10945 (grid.paper_trades), open with a result available: 1. 27 written, 26 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 10946 (grid.paper_trades), open with a result available: 1. 27 written, 26 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 11200 (grid.paper_trades), open with a result available: 1. 69 written, 68 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 11223 (grid.paper_trades), open with a result available: 1. 44 written, 43 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 11363 (grid.paper_trades), open with a result available: 3. 187 written, 184 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 11364 (grid.paper_trades), open with a result available: 3. 187 written, 184 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 11374 (grid.paper_trades), open with a result available: 2. 156 written, 154 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 11375 (grid.paper_trades), open with a result available: 2. 156 written, 154 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 11376 (grid.paper_trades), open with a result available: 2. 156 written, 154 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 11393 (grid.paper_trades), open with a result available: 1. 98 written, 97 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 11394 (grid.paper_trades), open with a result available: 1. 98 written, 97 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 11410 (grid.paper_trades), open with a result available: 4. 165 written, 161 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 4 open with a result available
+- BREAK: way 11412 (grid.paper_trades), open with a result available: 4. 165 written, 161 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 4 open with a result available
+- BREAK: way 11416 (grid.paper_trades), open with a result available: 2. 115 written, 113 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 11441 (grid.paper_trades), open with a result available: 5. 130 written, 125 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 5 open with a result available
+- BREAK: way 11454 (grid.paper_trades), open with a result available: 4. 99 written, 95 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 4 open with a result available
+- BREAK: way 11464 (grid.paper_trades), open with a result available: 4. 85 written, 81 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 4 open with a result available
+- BREAK: way 11466 (grid.paper_trades), open with a result available: 4. 85 written, 81 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 4 open with a result available
+- BREAK: way 11674 (grid.paper_trades), open with a result available: 2. 178 written, 176 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 11680 (grid.paper_trades), open with a result available: 1. 54 written, 53 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 11682 (grid.paper_trades), open with a result available: 1. 54 written, 53 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 11924 (grid.paper_trades), open with a result available: 1. 46 written, 45 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 11932 (grid.paper_trades), open with a result available: 2. 63 written, 61 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 11947 (grid.paper_trades), open with a result available: 4. 139 written, 135 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 4 open with a result available
+- BREAK: way 57176 (grid.paper_trades), open with a result available: 1. 60 written, 59 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 58366 (grid.paper_trades), open with a result available: 1. 36 written, 35 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 64048 (grid.paper_trades), open with a result available: 2. 118 written, 116 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 64553 (grid.paper_trades), open with a result available: 2. 71 written, 69 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 64683 (grid.paper_trades), open with a result available: 1. 62 written, 61 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 64783 (grid.paper_trades), open with a result available: 2. 71 written, 69 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 65049 (grid.paper_trades), open with a result available: 1. 17 written, 16 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 65080 (grid.paper_trades), open with a result available: 2. 117 written, 115 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 65359 (grid.paper_trades), open with a result available: 2. 118 written, 116 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 65714 (grid.paper_trades), open with a result available: 1. 39 written, 38 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 66035 (grid.paper_trades), open with a result available: 1. 20 written, 19 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 67379 (grid.paper_trades), open with a result available: 1. 20 written, 19 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 67515 (grid.paper_trades), open with a result available: 3. 57 written, 54 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 3 open with a result available
+- BREAK: way 67543 (grid.paper_trades), open with a result available: 1. 20 written, 19 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 67911 (grid.paper_trades), open with a result available: 1. 17 written, 16 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 68311 (grid.paper_trades), open with a result available: 1. 62 written, 61 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 68419 (grid.paper_trades), open with a result available: 1. 17 written, 16 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 68603 (grid.paper_trades), open with a result available: 2. 118 written, 116 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 68910 (grid.paper_trades), open with a result available: 1. 17 written, 16 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 68948 (grid.paper_trades), open with a result available: 1. 20 written, 19 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 69216 (grid.paper_trades), open with a result available: 1. 17 written, 16 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 69385 (grid.paper_trades), open with a result available: 1. 47 written, 46 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 69696 (grid.paper_trades), open with a result available: 2. 118 written, 116 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 70121 (grid.paper_trades), open with a result available: 2. 118 written, 116 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 70646 (grid.paper_trades), open with a result available: 1. 32 written, 31 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 70695 (grid.paper_trades), open with a result available: 1. 62 written, 61 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 71010 (grid.paper_trades), open with a result available: 2. 118 written, 116 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 2 open with a result available
+- BREAK: way 71820 (grid.paper_trades), open with a result available: 1. 20 written, 19 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
+- BREAK: way 72098 (grid.paper_trades), open with a result available: 1. 17 written, 16 settled, 0 open for a known reason (no Betfair result yet; 0 of them over 24 h), 1 open with a result available
 
 A rule with a BREAK shows UNVERIFIED on the trial page until a later run is clean. Paper only.
