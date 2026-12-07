@@ -1,6 +1,6 @@
 ALL RECORDING, nothing needs you
-As of 07 Dec 06:37 UK. The asker checks 76 things every 5 min, plus 43 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 5.2 GB at 06:22Z; biggest process 5.5 GB (cache.py) at 06:28Z; kills: 0 server-wide, 1 inside a capped box (last 04:21Z python3 3.4 GB in its box); swap 2.1 GB. Research is capped at 10 GB (order 741).
+As of 07 Dec 06:47 UK. The asker checks 76 things every 5 min, plus 43 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 5.2 GB at 06:22Z; biggest process 5.5 GB (cache.py) at 06:28Z; kills: 0 server-wide, 1 inside a capped box (last 04:21Z python3 3.4 GB in its box); swap 2.6 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 8 breakdowns (0 critical, 8 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 3, Smarkets 0, Matchbook 0, order book 67, live events 0, ESPN facts 0. Slowest fix: league_py 3 h 35 min. Missed target: league_py (fixed after 215.0 min (target 60)); papertrader (fixed after 89.2 min (target 60)); golfrec (fixed after 185.1 min (target 60)). Fire drill: 3 freezes on purpose (0 missed a target); their minutes are inside the lost counts.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): afevents, espn.
 Daily (the last line of each day; today updates every pass):
@@ -47,5 +47,5 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 42/100 connections, up since 03 Dec 05:29; disk 527 GB free; memory 8.7 GB free; clock synced yes (+0.1 s v Betfair); Betfair login 06:06.
+Checks: database 43/100 connections, up since 03 Dec 05:29; disk 564 GB free; memory 8.9 GB free; clock synced yes (+0.1 s v Betfair); Betfair login 06:06.
 Watchman/breaks lines read this pass: 1; open

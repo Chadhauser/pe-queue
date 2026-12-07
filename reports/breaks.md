@@ -626,3 +626,4 @@
 2026-12-07T03:40 BREAK: memory: research loop over 3 GB on 2026-12-06: run_league.sh 5.2 GB at 19:20Z (league.py); run_speed_nightly.sh 3.6 GB at 07:33Z (xxall.py); snapshot-bash-1796543894537-l0fky2.sh 3.6 GB at 08:32Z (cmp_cache.py); cal_chain_d6.sh 3.3 GB at 04:23Z (ignore); run_grid_recorded.sh 3.1 GB at 15:32Z (grid_recorded.py); guard.sh 3.0 GB at 06:27Z (crowd2.py) (order 741 nightly check)
 2026-12-07T05:22 HEALED:  committed stray edits and pulled;
 2026-12-07T05:22 BREAK: in-play tape stopped;
+2026-12-07T06:28 BREAK: memory: cache.py (pid 3531239) holds 5.5 GB, over the 5 GB line (order 741 memory guard)
