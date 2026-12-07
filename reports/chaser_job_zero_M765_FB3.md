@@ -1,7 +1,5 @@
 # Chaser job zero_M765_FB3 (7 Dec 2026)
-
 **Bottom line: nothing is broken. M765-FB3 took no orders because the match situation it waits for is rare: about 0.3 a day, so a day with none happens about 3 times in 4. Its forward code builds the match type exactly as history did. A repaired version that finds that situation 3.7 times as often failed its unseen check, so nothing new was frozen. FB3 stays on paper unchanged. It is too rare and too weak to reach the gate soon (about 4.5 orders a month, roughly 22 months to 100). The candidate nearest the gate is still M765-FB1: 13 of 100 settled orders, +18.1 per £100.**
-
 Funnel over the last 3 recorded days (5-7 Dec, 722 matches; 704 went in play):
 | step | 5 Dec | 6 Dec | 7 Dec |
 |---|---|---|---|
