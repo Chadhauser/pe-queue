@@ -1,15 +1,15 @@
 # Paper trades 2026-12-07 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-07 22:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-07 23:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - M765-FB1: forward 16 of 100, +8.92, +5.6 per £100, halves +13.7 / -2.5, 2 days
 - M765-FB2: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
 - M765-FB3: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
-- Way 3511: forward 239 of 100 (count met, but on 2 days only: halves not yet a fair test), +515.04, +6.1 per £100, halves +1.5 / +10.8, 2 days
+- Way 3511: forward 241 of 100 (count met, but on 2 days only: halves not yet a fair test), +561.06, +6.6 per £100, halves +1.4 / +11.8, 2 days
 - WATCH-1: forward 35 of 1000, +93.88, +9.2 per £100, halves -6.7 / +27.0, 1 days
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 278 rules on paper, 216 settled today, today's result +£716.73; 1 promoted to the shortlist so far.
+Search book: 278 rules on paper, 223 settled today, today's result +£602.65; 1 promoted to the shortlist so far.
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -20,15 +20,15 @@ Search book: 278 rules on paper, 216 settled today, today's result +£716.73; 1 
 | football | 19:51 | FC Dordrecht v Vitesse Arnhem | Under 1.5 Goals | back | taken | 4.10 | £6.34 | lost | -£0.29 | 11028 | trade |
 | football | 19:51 | Coventry City U21 v Bromley U21 | Over 1.5 Goals | lay | taken | 1.82 | £60.98 | lost | -£11.50 | 10893 | trade |
 | football | 19:51 | Coventry City U21 v Bromley U21 | Under 1.5 Goals | back | taken | 2.22 | £50.00 | lost | -£11.54 | 11028 | trade |
-| football | 19:51 | Plymouth Argyle U21 v Bournemouth U21 | Over 1.5 Goals | lay | taken | 1.09 | £215.38 | lost | -£15.38 | 10893 | trade |
 | football | 19:51 | Plymouth Argyle U21 v Bournemouth U21 | Under 1.5 Goals | back | taken | 11.50 | £50.00 | lost | -£46.00 | 11028 | trade |
+| football | 19:51 | Plymouth Argyle U21 v Bournemouth U21 | Over 1.5 Goals | lay | taken | 1.09 | £215.38 | lost | -£15.38 | 10893 | trade |
 | football | 19:51 | Hibernian v Rangers | Draw/Rangers | back | offered | 5.30 | £18.99 | lost | -£18.99 | 65492 | bet |
 | football | 19:51 | Hibernian v Rangers | Over 0.5 Goals | lay | offered | 1.33 | £151.52 | lost | -£50.00 | 4506 | bet |
 | football | 19:51 | Sevilla v Malaga | Over 0.5 Goals | lay | offered | 1.35 | £142.86 | lost | -£50.00 | 4506 | bet |
 | football | 19:51 | Sevilla v Malaga | The Draw | lay | offered | 2.78 | £28.09 | won | +£27.53 | 70554 | bet |
 | horse racing | 19:53 | win (1.266506874) | Mooncoin | lay | taken | 3.75 | £18.18 | won | +£2.63 | 11712 | trade |
-| football | 19:53 | Jong PSV Eindhoven v De Graafschap | Under 1.5 Goals | back | taken | 9.60 | £33.25 | lost | -£27.99 | 11028 | trade |
 | football | 19:53 | Jong PSV Eindhoven v De Graafschap | Over 1.5 Goals | lay | taken | 1.12 | £416.67 | lost | -£45.00 | 10893 | trade |
+| football | 19:53 | Jong PSV Eindhoven v De Graafschap | Under 1.5 Goals | back | taken | 9.60 | £33.25 | lost | -£27.99 | 11028 | trade |
 | football | 19:54 | Hibernian v Rangers | Under 0.5 Goals | back | offered | 4.00 | £50.00 | lost | -£50.00 | 65297 | bet |
 | football | 19:55 | Jong FC Utrecht v Almere City | The Draw | both sides | offered | 3.30 | £21.41 | lost | -£21.41 | 311 | trade |
 | football | 19:56 | Sevilla v Malaga | Draw/Sevilla | back | offered | 5.20 | £36.25 | lost | -£36.25 | 65492 | bet |
@@ -41,9 +41,9 @@ Search book: 278 rules on paper, 216 settled today, today's result +£716.73; 1 
 | football | 19:57 | Chelmsford v Hemel Hempstead | Under 1.5 Goals | back | taken | 3.95 | £50.00 | lost | -£46.00 | 11016 | trade |
 | football | 19:57 | Preston North End U21 v Burnley U21 | Over 2.5 Goals | back | taken | 1.16 | £50.00 | lost | -£0.85 | 11674 | trade |
 | horse racing | 19:57 | win (1.266506874) | Metallic | lay | taken | 4.50 | £14.29 | won | +£14.00 | 11712 | trade |
+| football | 19:58 | Hibernian v Rangers | No | lay | taken | 2.38 | £36.23 | won | +£35.51 | 3112 | trade |
 | football | 19:58 | Sevilla v Malaga | No | lay | taken | 2.14 | £43.86 | won | +£42.98 | 3112 | trade |
 | football | 19:58 | Sevilla v Malaga | Over 1.5 Goals | lay | taken | 2.54 | £18.73 | lost | -£28.84 | 3584 | trade |
-| football | 19:58 | Hibernian v Rangers | No | lay | taken | 2.38 | £36.23 | won | +£35.51 | 3112 | trade |
 | horse racing | 19:58 | win (1.266506874) | New Bay Star | back | taken | 6.80 | £24.02 | lost | -£24.02 | 11520 | trade |
 | football | 19:58 | Hibernian v Rangers | Over 3.5 Goals | lay | offered | 2.72 | £29.07 | won | +£28.49 | 65769 | bet |
 | football | 19:58 | Hibernian v Rangers | Yes | back | offered | 1.73 | £50.00 | won | +£35.77 | 69385 | bet |
@@ -53,15 +53,15 @@ Search book: 278 rules on paper, 216 settled today, today's result +£716.73; 1 
 | football | 19:59 | Hibernian v Rangers | No | lay | offered | 2.36 | £2.00 | won | +£1.96 | 57377 | bet |
 | football | 19:59 | Monopoli v FC Giugliano | Under 1.5 Goals | back | taken | 3.10 | £50.00 | lost | -£45.63 | 11016 | trade |
 | football | 19:59 | Fiorentina v Cagliari | Under 1.5 Goals | back | taken | 3.70 | £50.00 | lost | -£46.00 | 11016 | trade |
-| football | 20:00 | Real Espana (Res) v FC Olancho (Res) | Yes | back | taken | 1.63 | £18.63 | won | +£11.50 | 2219 | trade |
-| football | 20:00 | CD Olimpia (Res) v Lobos UPNFM (Res) | CD Olimpia (Res) | lay | taken | 1.76 | £6.44 | won | +£6.31 | 3328 | bet |
-| football | 20:00 | Real Espana (Res) v FC Olancho (Res) | Real Espana (Res) | lay | taken | 1.82 | £19.75 | won | +£19.36 | 3328 | bet |
-| football | 20:00 | Real Espana (Res) v FC Olancho (Res) | FC Olancho (Res) | back | taken | 4.60 | £5.22 | lost | -£5.22 | 11363 | trade |
-| football | 20:00 | Real Espana (Res) v FC Olancho (Res) | Draw or Away | back | taken | 2.22 | £13.57 | won | +£16.22 | 64683 | bet |
-| football | 20:00 | CD Olimpia (Res) v Lobos UPNFM (Res) | Over 3.5 Goals | lay | taken | 2.28 | £8.98 | lost | -£11.49 | 68809 | trade |
-| football | 20:00 | CD Olimpia (Res) v Lobos UPNFM (Res) | Over 1.5 Goals | lay | taken | 1.18 | £2.00 | lost | -£0.36 | 69405 | trade |
-| football | 20:00 | Real Espana (Res) v FC Olancho (Res) | Over 1.5 Goals | lay | taken | 1.26 | £2.00 | lost | -£0.10 | 69405 | trade |
 | football | 20:00 | CD Olimpia (Res) v Lobos UPNFM (Res) | Under 5.5 Goals | back | taken | 1.13 | £19.85 | won | +£2.53 | 69840 | trade |
+| football | 20:00 | Real Espana (Res) v FC Olancho (Res) | Over 1.5 Goals | lay | taken | 1.26 | £2.00 | lost | -£0.10 | 69405 | trade |
+| football | 20:00 | CD Olimpia (Res) v Lobos UPNFM (Res) | Over 3.5 Goals | lay | taken | 2.28 | £8.98 | lost | -£11.49 | 68809 | trade |
+| football | 20:00 | Real Espana (Res) v FC Olancho (Res) | Draw or Away | back | taken | 2.22 | £13.57 | won | +£16.22 | 64683 | bet |
+| football | 20:00 | CD Olimpia (Res) v Lobos UPNFM (Res) | Over 1.5 Goals | lay | taken | 1.18 | £2.00 | lost | -£0.36 | 69405 | trade |
+| football | 20:00 | Real Espana (Res) v FC Olancho (Res) | Real Espana (Res) | lay | taken | 1.82 | £19.75 | won | +£19.36 | 3328 | bet |
+| football | 20:00 | CD Olimpia (Res) v Lobos UPNFM (Res) | CD Olimpia (Res) | lay | taken | 1.76 | £6.44 | won | +£6.31 | 3328 | bet |
+| football | 20:00 | Real Espana (Res) v FC Olancho (Res) | Yes | back | taken | 1.63 | £18.63 | won | +£11.50 | 2219 | trade |
+| football | 20:00 | Real Espana (Res) v FC Olancho (Res) | FC Olancho (Res) | back | taken | 4.60 | £5.22 | lost | -£5.22 | 11363 | trade |
 | football | 20:00 | Sheff Utd U21 v Brighton U21 | Brighton U21 | back | offered | 4.10 | £50.00 | won | +£151.90 | 1123 | bet |
 | football | 20:01 | Sevilla v Malaga | Any Other Away Win | back | offered | 120.00 | £9.04 | lost | -£9.04 | 4124 | bet |
 | football | 20:01 | Zaragoza v Aguilas | Over 1.5 Goals | lay | taken | 2.70 | £18.35 | won | +£17.98 | 11144 | bet |
@@ -86,13 +86,13 @@ Search book: 278 rules on paper, 216 settled today, today's result +£716.73; 1 
 | football | 20:12 | Hibernian v Rangers | Under 1.5 Goals | back | taken | 4.30 | £3.31 | won | +£0.63 | 11016 | trade |
 | football | 20:12 | Zaragoza v Aguilas | Over 1.5 Goals | lay | taken | 1.25 | £200.00 | won | +£147.00 | 10890 | trade |
 | football | 20:12 | Alverca v Moreirense | Draw/Alverca | back | offered | 5.80 | £6.83 | lost | -£6.83 | 65492 | bet |
-| football | 20:13 | Alverca v Moreirense | Over 0.5 Goals | lay | taken | 1.55 | £90.91 | lost | -£50.00 | 204 | trade |
+| football | 20:13 | Alverca v Moreirense | Under 5.5 Goals | back | taken | 1.03 | £50.00 | lost | -£50.00 | 69770 | bet |
+| football | 20:13 | Alverca v Moreirense | Alverca | back | taken | 2.16 | £50.00 | won | +£56.84 | 11932 | bet |
+| football | 20:13 | Alverca v Moreirense | The Draw | lay | taken | 3.40 | £20.83 | won | +£20.42 | 11924 | bet |
 | football | 20:13 | Alverca v Moreirense | Under 2.5 Goals | lay | taken | 1.73 | £3.00 | won | +£1.57 | 1938 | trade |
 | football | 20:13 | Alverca v Moreirense | Yes | lay | taken | 2.04 | £22.56 | lost | -£23.46 | 3112 | trade |
+| football | 20:13 | Alverca v Moreirense | Over 0.5 Goals | lay | taken | 1.55 | £90.91 | lost | -£50.00 | 204 | trade |
 | football | 20:13 | Alverca v Moreirense | Over 1.5 Goals | lay | taken | 1.48 | £104.17 | lost | -£50.00 | 9098 | bet |
-| football | 20:13 | Alverca v Moreirense | The Draw | lay | taken | 3.40 | £20.83 | won | +£20.42 | 11924 | bet |
-| football | 20:13 | Alverca v Moreirense | Alverca | back | taken | 2.16 | £50.00 | won | +£56.84 | 11932 | bet |
-| football | 20:13 | Alverca v Moreirense | Under 5.5 Goals | back | taken | 1.03 | £50.00 | lost | -£50.00 | 69770 | bet |
 | football | 20:13 | Sevilla v Malaga | Under 1.5 Goals | back | taken | 16.00 | £50.00 | lost | -£50.00 | 11016 | trade |
 | football | 20:13 | Alverca v Moreirense | 0 - 3 | back | offered | 95.00 | £28.00 | lost | -£28.00 | 4124 | bet |
 | football | 20:13 | Alverca v Moreirense | 3 - 0 | back | offered | 27.00 | £33.29 | lost | -£33.29 | 4124 | bet |
@@ -113,8 +113,8 @@ Search book: 278 rules on paper, 216 settled today, today's result +£716.73; 1 
 | football | 20:19 | Monopoli v FC Giugliano | Under 1.5 Goals | back | taken | 7.00 | £2.51 | won | +£0.85 | 11022 | trade |
 | football | 20:19 | Fiorentina v Cagliari | Under 1.5 Goals | back | taken | 9.80 | £7.41 | lost | -£7.41 | 11022 | trade |
 | football | 20:19 | Fiorentina v Cagliari | Over 2.5 Goals | back | taken | 1.55 | £50.00 | lost | -£0.32 | 11680 | trade |
-| horse racing | 20:20 | Wolverhampton 7th Dec | Forever Perfect | back | taken | 11.50 | £50.00 | lost | -£50.00 | 63537 | bet |
 | horse racing | 20:20 | Wolverhampton 7th Dec | Arouse | lay | taken | 4.40 | £14.71 | won | +£14.41 | 2413 | bet |
+| horse racing | 20:20 | Wolverhampton 7th Dec | Forever Perfect | back | taken | 11.50 | £50.00 | lost | -£50.00 | 63537 | bet |
 | football | 20:20 | Hibernian v Rangers | Under 2.5 Goals | back | taken | 1.89 | £50.00 | level | £0.00 | 11680 | trade |
 | football | 20:20 | Jong PSV Eindhoven v De Graafschap | Under 2.5 Goals | back | taken | 1.85 | £50.00 | lost | -£0.53 | 11674 | trade |
 | football | 20:20 | Preston North End U21 v Burnley U21 | 1 - 1 | back | taken | 4.00 | £6.00 | lost | -£6.00 | 11065 | trade |
@@ -126,8 +126,8 @@ Search book: 278 rules on paper, 216 settled today, today's result +£716.73; 1 
 | football | 20:22 | Hibernian v Rangers | Under 2.5 Goals | back | taken | 1.84 | £50.00 | lost | -£50.00 | 689 | bet |
 | football | 20:22 | Hibernian v Rangers | Over 2.5 Goals | lay | taken | 2.18 | £21.04 | lost | -£1.67 | 727 | trade |
 | football | 20:22 | Hibernian v Rangers | Over 0.5 Goals | lay | taken | 1.73 | £68.49 | lost | -£7.55 | 11127 | trade |
-| football | 20:22 | Zaragoza v Aguilas | Over 1.5 Goals | lay | taken | 1.31 | £161.29 | won | +£126.66 | 10893 | trade |
 | football | 20:22 | Zaragoza v Aguilas | Under 1.5 Goals | back | taken | 4.20 | £50.00 | won | +£107.80 | 11028 | trade |
+| football | 20:22 | Zaragoza v Aguilas | Over 1.5 Goals | lay | taken | 1.31 | £161.29 | won | +£126.66 | 10893 | trade |
 | football | 20:23 | Jong PSV Eindhoven v De Graafschap | Over 1.5 Goals | lay | taken | 1.29 | £172.41 | lost | -£24.50 | 10902 | trade |
 | football | 20:23 | Jong PSV Eindhoven v De Graafschap | Under 1.5 Goals | back | taken | 4.50 | £5.64 | won | +£2.93 | 11037 | trade |
 | horse racing | 20:25 | Wolverhampton 7th Dec | Arouse | lay | taken | 4.20 | £15.62 | won | +£15.31 | 11712 | trade |
@@ -144,8 +144,8 @@ Search book: 278 rules on paper, 216 settled today, today's result +£716.73; 1 
 | football | 20:31 | FC Dordrecht v Vitesse Arnhem | Under 2.5 Goals | back | taken | 2.02 | £41.56 | won | +£1.03 | 11674 | trade |
 | football | 20:32 | Hibernian v Rangers | Under 1.5 Goals | back | taken | 2.80 | £50.00 | lost | -£41.38 | 11022 | trade |
 | horse racing | 20:33 | Wolverhampton 7th Dec | Amrum | lay | taken | 1.17 | £2.19 | lost | -£0.37 | 11712 | trade |
-| football | 20:36 | Rodez v Reims | Over 1.5 Goals | lay | taken | 1.22 | £227.27 | won | +£173.73 | 10893 | trade |
 | football | 20:36 | Rodez v Reims | Under 1.5 Goals | back | taken | 5.70 | £10.70 | won | +£49.28 | 11028 | trade |
+| football | 20:36 | Rodez v Reims | Over 1.5 Goals | lay | taken | 1.22 | £227.27 | won | +£173.73 | 10893 | trade |
 | football | 20:37 | Alverca v Moreirense | Alverca | back | taken | 2.42 | £12.84 | won | +£17.87 | 670 | bet |
 | football | 20:38 | Real Espana (Res) v FC Olancho (Res) | Under 3.5 Goals | back | offered | 1.55 | £5.02 | lost | -£5.02 | 63937 | bet |
 | football | 20:39 | Monopoli v FC Giugliano | Over 1.5 Goals | lay | taken | 1.33 | £151.52 | lost | -£46.99 | 10893 | trade |
@@ -190,7 +190,7 @@ Search book: 278 rules on paper, 216 settled today, today's result +£716.73; 1 
 | football | 21:03 | Fiorentina v Cagliari | Fiorentina | back | taken | 1.24 | £50.00 | won | +£11.76 | 1397 | bet |
 | football | 21:04 | Monopoli v FC Giugliano | Monopoli | back | taken | 1.19 | £22.86 | won | +£4.26 | 1397 | bet |
 | football | 21:05 | Molynes United FC v Humble Lions | Any Other Home Win | back | taken | 4.60 | £9.61 | open | - | 65049 | trade |
-| football | 21:05 | Molynes United FC v Humble Lions | Over 3.5 Goals | lay | taken | 2.22 | £40.98 | open | - | 68809 | trade |
+| football | 21:05 | Molynes United FC v Humble Lions | Over 3.5 Goals | lay | taken | 2.22 | £40.98 | lost | -£50.00 | 68809 | trade |
 | football | 21:05 | Molynes United FC v Humble Lions | Over 1.5 Goals | lay | taken | 1.17 | £238.80 | lost | -£40.60 | 69405 | trade |
 | football | 21:05 | Molynes United FC v Humble Lions | Under 5.5 Goals | back | taken | 1.14 | £50.00 | open | - | 69840 | trade |
 | football | 21:05 | Rodez v Reims | 0 - 1 | back | taken | 2.96 | £5.76 | won | +£11.06 | 11065 | trade |
@@ -199,8 +199,8 @@ Search book: 278 rules on paper, 216 settled today, today's result +£716.73; 1 
 | football | 21:06 | Chelmsford v Hemel Hempstead | Any Other Home Win | back | taken | 1.77 | £50.00 | lost | -£50.00 | 11065 | trade |
 | football | 21:06 | Alverca v Moreirense | Over 2.5 Goals | back | taken | 1.35 | £50.00 | lost | -£0.73 | 11674 | trade |
 | football | 21:09 | Monopoli v FC Giugliano | 1 - 0 | back | taken | 2.46 | £9.80 | lost | -£9.80 | 11065 | trade |
-| football | 21:09 | Monopoli v FC Giugliano | Over 1.5 Goals | lay | taken | 1.69 | £12.42 | lost | -£5.27 | 10902 | trade |
 | football | 21:09 | Monopoli v FC Giugliano | Under 1.5 Goals | back | taken | 2.46 | £8.53 | lost | -£5.23 | 11037 | trade |
+| football | 21:09 | Monopoli v FC Giugliano | Over 1.5 Goals | lay | taken | 1.69 | £12.42 | lost | -£5.27 | 10902 | trade |
 | football | 21:10 | CD Olimpia (Res) v Lobos UPNFM (Res) | Under 1.5 Goals | back | taken | 7.20 | £2.23 | won | +£0.62 | 11016 | trade |
 | football | 21:11 | Monopoli v FC Giugliano | Under 2.5 Goals | back | taken | 1.24 | £16.92 | won | +£0.04 | 11674 | trade |
 | football | 21:13 | Alverca v Moreirense | Over 2.5 Goals | back | taken | 1.36 | £50.00 | won | +£17.64 | 1167 | bet |
@@ -217,31 +217,31 @@ Search book: 278 rules on paper, 216 settled today, today's result +£716.73; 1 
 | football | 21:30 | CD Olimpia (Res) v Lobos UPNFM (Res) | Under 1.5 Goals | back | taken | 3.55 | £8.95 | won | +£1.82 | 11022 | trade |
 | football | 21:31 | Real Espana (Res) v FC Olancho (Res) | Under 1.5 Goals | back | taken | 10.50 | £2.51 | lost | -£2.51 | 11022 | trade |
 | football | 21:40 | CD Olimpia (Res) v Lobos UPNFM (Res) | Over 1.5 Goals | lay | taken | 1.61 | £38.27 | lost | -£22.66 | 10890 | trade |
-| football | 21:51 | Real Espana (Res) v FC Olancho (Res) | Over 1.5 Goals | lay | taken | 1.23 | £25.73 | lost | -£5.20 | 10893 | trade |
 | football | 21:51 | Real Espana (Res) v FC Olancho (Res) | Under 1.5 Goals | back | taken | 5.40 | £5.86 | lost | -£0.40 | 11028 | trade |
-| football | 21:55 | Molynes United FC v Humble Lions | Under 5.5 Goals | back | taken | 1.15 | £50.00 | open | - | 71130 | trade |
-| football | 21:55 | Molynes United FC v Humble Lions | Molynes United FC | back | taken | 1.13 | £16.93 | open | - | 70646 | trade |
-| football | 21:55 | Molynes United FC v Humble Lions | Any Other Home Win | back | taken | 3.65 | £25.91 | open | - | 66035 | bet |
+| football | 21:51 | Real Espana (Res) v FC Olancho (Res) | Over 1.5 Goals | lay | taken | 1.23 | £25.73 | lost | -£5.20 | 10893 | trade |
+| football | 21:55 | Molynes United FC v Humble Lions | Under 4.5 Goals | both sides | offered | 1.38 | £9.56 | closed at 1.42, waiting for the result | - | 274 | trade |
+| football | 21:55 | Molynes United FC v Humble Lions | No | lay | taken | 2.34 | £37.31 | won | +£36.57 | 3511 | bet |
+| football | 21:55 | Molynes United FC v Humble Lions | No | both sides | offered | 2.20 | £39.17 | lost | -£9.92 | 11203 | trade |
+| football | 21:55 | Molynes United FC v Humble Lions | Molynes United FC | both sides | offered | 1.13 | £2.64 | closed at 1.12, waiting for the result | - | 11219 | trade |
+| football | 21:55 | Molynes United FC v Humble Lions | Over 2.5 Goals | back | taken | 1.41 | £50.00 | won | +£20.09 | 58455 | bet |
 | football | 21:55 | Molynes United FC v Humble Lions | Over 1.5 Goals | lay | taken | 1.15 | £15.19 | lost | -£2.28 | 64100 | trade |
 | football | 21:55 | Molynes United FC v Humble Lions | Under 1.5 Goals | back | taken | 7.40 | £8.00 | lost | -£8.00 | 65834 | trade |
-| football | 21:55 | Molynes United FC v Humble Lions | Molynes United FC | both sides | offered | 1.13 | £2.64 | closed at 1.12, waiting for the result | - | 11219 | trade |
-| football | 21:55 | Molynes United FC v Humble Lions | No | both sides | offered | 2.20 | £39.17 | closed at 2.36, waiting for the result | - | 11203 | trade |
-| football | 21:55 | Molynes United FC v Humble Lions | No | lay | taken | 2.34 | £37.31 | won | +£36.57 | 3511 | bet |
-| football | 21:55 | Molynes United FC v Humble Lions | Under 4.5 Goals | both sides | offered | 1.38 | £9.56 | closed at 1.42, waiting for the result | - | 274 | trade |
-| football | 21:55 | Molynes United FC v Humble Lions | Over 2.5 Goals | back | taken | 1.41 | £50.00 | won | +£20.09 | 58455 | bet |
+| football | 21:55 | Molynes United FC v Humble Lions | Any Other Home Win | back | taken | 3.65 | £25.91 | open | - | 66035 | bet |
+| football | 21:55 | Molynes United FC v Humble Lions | Molynes United FC | back | taken | 1.13 | £16.93 | open | - | 70646 | trade |
+| football | 21:55 | Molynes United FC v Humble Lions | Under 5.5 Goals | back | taken | 1.15 | £50.00 | open | - | 71130 | trade |
 | football | 21:55 | Real Espana (Res) v FC Olancho (Res) | The Draw | back | offered | 3.40 | £50.00 | won | +£117.60 | 1123 | bet |
-| football | 22:00 | Blooming Santa Cruz v Real Potosi | Real Potosi | lay | taken | 2.30 | £36.67 | open | - | 66367 | trade |
 | football | 22:00 | Club Independiente Petrolero v The Strongest | Under 5.5 Goals | back | taken | 1.18 | £50.00 | open | - | 69840 | trade |
+| football | 22:00 | Club Independiente Petrolero v The Strongest | Over 1.5 Goals | lay | taken | 1.14 | £215.15 | lost | -£30.12 | 69405 | trade |
 | football | 22:00 | Blooming Santa Cruz v Real Potosi | Over 1.5 Goals | lay | taken | 1.25 | £36.00 | open | - | 69405 | trade |
-| football | 22:00 | Club Independiente Petrolero v The Strongest | Over 1.5 Goals | lay | taken | 1.14 | £215.15 | open | - | 69405 | trade |
-| football | 22:00 | Club Independiente Petrolero v The Strongest | Under 3.5 Goals | lay | taken | 2.02 | £13.95 | open | - | 68809 | trade |
+| football | 22:00 | Blooming Santa Cruz v Real Potosi | Real Potosi | lay | taken | 2.30 | £36.67 | open | - | 66367 | trade |
 | football | 22:00 | Club Independiente Petrolero v The Strongest | Any Other Home Win | back | taken | 3.45 | £50.00 | open | - | 65049 | trade |
-| football | 22:00 | Club Independiente Petrolero v The Strongest | Club Independiente Petrolero | both sides | offered | 1.16 | £11.47 | open | - | 11216 | trade |
+| football | 22:00 | Club Independiente Petrolero v The Strongest | Under 3.5 Goals | lay | taken | 2.02 | £13.95 | open | - | 68809 | trade |
 | football | 22:00 | Club Independiente Petrolero v The Strongest | Club Independiente Petrolero | back | taken | 1.36 | £10.03 | closed at 1.38, waiting for the result | - | 11363 | trade |
 | football | 22:00 | Nacional Potosi v San Antonio Bulo Bulo | Nacional Potosi | both sides | offered | 1.06 | £1.13 | open | - | 11216 | trade |
-| football | 22:00 | Nacional Potosi v San Antonio Bulo Bulo | Yes | back | taken | 1.79 | £50.00 | open | - | 2219 | trade |
-| football | 22:00 | Club Independiente Petrolero v The Strongest | Yes | back | taken | 1.71 | £50.00 | open | - | 2219 | trade |
 | football | 22:00 | Nacional Potosi v San Antonio Bulo Bulo | The Draw | back | taken | 10.50 | £7.74 | closed at 12.00, waiting for the result | - | 11363 | trade |
+| football | 22:00 | Club Independiente Petrolero v The Strongest | Club Independiente Petrolero | both sides | offered | 1.16 | £11.47 | open | - | 11216 | trade |
+| football | 22:00 | Club Independiente Petrolero v The Strongest | Yes | back | taken | 1.71 | £50.00 | won | +£34.79 | 2219 | trade |
+| football | 22:00 | Nacional Potosi v San Antonio Bulo Bulo | Yes | back | taken | 1.79 | £50.00 | open | - | 2219 | trade |
 | football | 22:00 | Blooming Santa Cruz v Real Potosi | Over 3.5 Goals | lay | offered | 2.84 | £27.17 | open | - | 66458 | bet |
 | football | 22:01 | Nacional Potosi v San Antonio Bulo Bulo | Under 3.5 Goals | lay | offered | 2.98 | £25.25 | open | - | 66458 | bet |
 | football | 22:01 | Blooming Santa Cruz v Real Potosi | Under 1.5 Goals | back | offered | 1.61 | £48.98 | open | - | 68630 | bet |
@@ -258,33 +258,63 @@ Search book: 278 rules on paper, 216 settled today, today's result +£716.73; 1 
 | football | 22:30 | CD Olimpia (Res) v Lobos UPNFM (Res) | Under 2.5 Goals | back | taken | 1.09 | £31.94 | lost | -£31.94 | 972 | bet |
 | football | 22:31 | Nacional Potosi v San Antonio Bulo Bulo | Under 1.5 Goals | lay | offered | 2.60 | £31.25 | open | - | 66251 | bet |
 | football | 22:41 | CD Olimpia (Res) v Lobos UPNFM (Res) | Under 2.5 Goals | back | taken | 1.11 | £50.00 | won | +£1.36 | 11674 | trade |
-| football | 22:50 | Club Independiente Petrolero v The Strongest | Under 5.5 Goals | back | taken | 1.17 | £50.00 | open | - | 71130 | trade |
 | football | 22:50 | Club Independiente Petrolero v The Strongest | Club Independiente Petrolero | back | taken | 1.21 | £3.00 | open | - | 70646 | trade |
 | football | 22:50 | Club Independiente Petrolero v The Strongest | Draw or Away | back | taken | 3.10 | £50.00 | open | - | 69674 | trade |
 | football | 22:50 | Nacional Potosi v San Antonio Bulo Bulo | Nacional Potosi | back | taken | 1.07 | £50.00 | open | - | 67498 | trade |
 | football | 22:50 | Club Independiente Petrolero v The Strongest | Any Other Home Win | back | taken | 4.00 | £50.00 | open | - | 66035 | bet |
-| football | 22:50 | Blooming Santa Cruz v Real Potosi | Under 1.5 Goals | back | taken | 4.90 | £28.47 | open | - | 65834 | trade |
-| football | 22:50 | Club Independiente Petrolero v The Strongest | Under 1.5 Goals | back | taken | 7.80 | £4.10 | open | - | 65834 | trade |
+| football | 22:50 | Club Independiente Petrolero v The Strongest | Under 1.5 Goals | back | taken | 7.80 | £4.10 | lost | -£4.10 | 65834 | trade |
+| football | 22:50 | Blooming Santa Cruz v Real Potosi | Under 1.5 Goals | back | taken | 4.90 | £28.47 | closed at 3.20, waiting for the result | - | 65834 | trade |
+| football | 22:50 | Club Independiente Petrolero v The Strongest | Over 1.5 Goals | lay | taken | 1.15 | £145.70 | lost | -£21.85 | 64100 | trade |
 | football | 22:50 | Blooming Santa Cruz v Real Potosi | Over 1.5 Goals | lay | taken | 1.25 | £11.68 | open | - | 64100 | trade |
-| football | 22:50 | Club Independiente Petrolero v The Strongest | Over 1.5 Goals | lay | taken | 1.15 | £145.70 | open | - | 64100 | trade |
-| football | 22:50 | Club Independiente Petrolero v The Strongest | Over 2.5 Goals | back | taken | 1.44 | £18.30 | open | - | 58455 | bet |
+| football | 22:50 | Club Independiente Petrolero v The Strongest | Under 5.5 Goals | back | taken | 1.17 | £50.00 | open | - | 71130 | trade |
 | football | 22:50 | Nacional Potosi v San Antonio Bulo Bulo | Home or Draw | both sides | offered | 1.07 | £33.14 | closed at 1.07, waiting for the result | - | 11223 | trade |
 | football | 22:50 | Club Independiente Petrolero v The Strongest | Draw or Away | both sides | offered | 3.10 | £2.87 | closed at 2.84, waiting for the result | - | 11223 | trade |
 | football | 22:50 | Club Independiente Petrolero v The Strongest | Club Independiente Petrolero | both sides | offered | 1.21 | £11.28 | open | - | 11219 | trade |
 | football | 22:50 | Nacional Potosi v San Antonio Bulo Bulo | Yes | both sides | offered | 1.71 | £51.46 | open | - | 11203 | trade |
-| football | 22:50 | Club Independiente Petrolero v The Strongest | Yes | both sides | offered | 1.68 | £50.89 | closed at 1.65, waiting for the result | - | 11202 | trade |
+| football | 22:50 | Club Independiente Petrolero v The Strongest | Yes | both sides | offered | 1.68 | £50.89 | lost | -£32.87 | 11202 | trade |
 | football | 22:50 | Club Independiente Petrolero v The Strongest | Any Other Home Win | both sides | offered | 4.00 | £18.76 | closed at 5.00, waiting for the result | - | 11190 | trade |
-| football | 22:50 | Club Independiente Petrolero v The Strongest | The Strongest | back | taken | 6.40 | £11.82 | open | - | 47 | trade |
+| football | 22:50 | Club Independiente Petrolero v The Strongest | The Strongest | back | taken | 6.40 | £11.82 | closed at 5.50, waiting for the result | - | 47 | trade |
+| football | 22:50 | Club Independiente Petrolero v The Strongest | Over 2.5 Goals | back | taken | 1.44 | £18.30 | open | - | 58455 | bet |
 | football | 22:55 | Club Independiente Petrolero v The Strongest | The Draw | lay | offered | 3.15 | £23.26 | open | - | 70554 | bet |
 | football | 22:56 | Nacional Potosi v San Antonio Bulo Bulo | Draw/Nacional Potos | back | offered | 5.00 | £1.36 | open | - | 65492 | bet |
-| football | 22:58 | Blooming Santa Cruz v Real Potosi | Real Potosi | lay | taken | 3.60 | £10.53 | open | - | 1823 | trade |
-| football | 22:58 | Blooming Santa Cruz v Real Potosi | Blooming Santa Cruz | lay | taken | 2.74 | £10.06 | open | - | 4350 | trade |
-| football | 22:58 | Blooming Santa Cruz v Real Potosi | The Draw | lay | taken | 3.35 | £21.28 | open | - | 11924 | bet |
-| football | 22:58 | Club Independiente Petrolero v The Strongest | Club Independiente Petrolero | back | taken | 1.51 | £10.54 | open | - | 11932 | bet |
-| football | 22:58 | Blooming Santa Cruz v Real Potosi | Blooming Santa Cruz | back | taken | 2.70 | £50.00 | open | - | 11932 | bet |
 | football | 22:58 | Nacional Potosi v San Antonio Bulo Bulo | Nacional Potosi | back | taken | 1.20 | £50.00 | open | - | 11932 | bet |
+| football | 22:58 | Blooming Santa Cruz v Real Potosi | Blooming Santa Cruz | back | taken | 2.70 | £50.00 | open | - | 11932 | bet |
+| football | 22:58 | Club Independiente Petrolero v The Strongest | Club Independiente Petrolero | back | taken | 1.51 | £10.54 | open | - | 11932 | bet |
+| football | 22:58 | Blooming Santa Cruz v Real Potosi | Real Potosi | lay | taken | 3.60 | £10.53 | open | - | 1823 | trade |
+| football | 22:58 | Blooming Santa Cruz v Real Potosi | Blooming Santa Cruz | lay | taken | 2.74 | £10.06 | closed at 2.62, waiting for the result | - | 4350 | trade |
+| football | 22:58 | Blooming Santa Cruz v Real Potosi | The Draw | lay | taken | 3.35 | £21.28 | open | - | 11924 | bet |
+| football | 22:58 | Nacional Potosi v San Antonio Bulo Bulo | Under 3.5 Goals | lay | offered | 2.64 | £30.49 | open | - | 65769 | bet |
+| football | 22:58 | Nacional Potosi v San Antonio Bulo Bulo | 2 - 2 | back | offered | 28.00 | £50.00 | open | - | 4124 | bet |
+| football | 22:58 | Blooming Santa Cruz v Real Potosi | 3 - 3 | back | offered | 46.00 | £42.75 | open | - | 4124 | bet |
+| football | 22:58 | Nacional Potosi v San Antonio Bulo Bulo | 1 - 0 | back | offered | 22.00 | £36.06 | open | - | 4124 | bet |
+| football | 22:58 | Club Independiente Petrolero v The Strongest | 2 - 0 | back | offered | 11.00 | £15.03 | open | - | 4124 | bet |
+| football | 22:58 | Blooming Santa Cruz v Real Potosi | 1 - 0 | back | offered | 14.50 | £23.83 | open | - | 4124 | bet |
+| football | 22:58 | Nacional Potosi v San Antonio Bulo Bulo | 3 - 2 | back | offered | 27.00 | £50.00 | open | - | 4124 | bet |
+| football | 22:58 | Nacional Potosi v San Antonio Bulo Bulo | 3 - 0 | back | offered | 11.00 | £50.00 | open | - | 4124 | bet |
+| football | 22:58 | Blooming Santa Cruz v Real Potosi | Any Other Away Win | back | offered | 19.00 | £50.00 | open | - | 4124 | bet |
+| football | 22:58 | Blooming Santa Cruz v Real Potosi | 1 - 3 | back | offered | 29.00 | £17.74 | open | - | 4124 | bet |
+| football | 22:58 | Blooming Santa Cruz v Real Potosi | 3 - 0 | back | offered | 38.00 | £23.42 | open | - | 4124 | bet |
+| football | 22:58 | Blooming Santa Cruz v Real Potosi | Any Other Home Win | back | offered | 15.50 | £50.00 | open | - | 4124 | bet |
+| football | 22:59 | Club Independiente Petrolero v The Strongest | 3 - 0 | back | offered | 13.00 | £11.04 | open | - | 4124 | bet |
+| football | 22:59 | Blooming Santa Cruz v Real Potosi | 1 - 2 | back | offered | 13.00 | £19.90 | open | - | 4124 | bet |
+| football | 22:59 | Nacional Potosi v San Antonio Bulo Bulo | Any Other Away Win | back | offered | 110.00 | £41.20 | open | - | 4124 | bet |
+| football | 22:59 | Blooming Santa Cruz v Real Potosi | 2 - 1 | back | offered | 12.00 | £19.70 | open | - | 4124 | bet |
+| football | 23:00 | Molynes United FC v Humble Lions | Molynes United FC | both sides | offered | 1.13 | £50.00 | closed at 1.16, waiting for the result | - | 311 | trade |
+| football | 23:00 | Molynes United FC v Humble Lions | Molynes United FC | back | taken | 1.13 | £50.00 | open | - | 561 | bet |
+| football | 23:00 | Blooming Santa Cruz v Real Potosi | 0 - 3 | back | offered | 46.00 | £11.16 | open | - | 4124 | bet |
+| football | 23:03 | Blooming Santa Cruz v Real Potosi | Draw or Away | back | taken | 1.58 | £50.00 | open | - | 9748 | bet |
+| football | 23:08 | Blooming Santa Cruz v Real Potosi | Over 2.5 Goals | back | taken | 2.10 | £40.08 | closed at 2.10, waiting for the result | - | 11674 | trade |
+| football | 23:10 | Nacional Potosi v San Antonio Bulo Bulo | Over 2.5 Goals | back | taken | 1.29 | £40.47 | closed at 1.30, waiting for the result | - | 11674 | trade |
+| football | 23:13 | Blooming Santa Cruz v Real Potosi | Under 1.5 Goals | back | taken | 3.55 | £50.00 | closed at 3.20, waiting for the result | - | 11016 | trade |
+| football | 23:17 | Nacional Potosi v San Antonio Bulo Bulo | Under 1.5 Goals | back | taken | 8.60 | £18.85 | closed at 5.60, waiting for the result | - | 11016 | trade |
+| football | 23:23 | Blooming Santa Cruz v Real Potosi | Over 0.5 Goals | lay | taken | 1.85 | £3.32 | open | - | 11127 | trade |
+| football | 23:23 | Blooming Santa Cruz v Real Potosi | Under 2.5 Goals | back | taken | 1.69 | £50.00 | open | - | 689 | bet |
+| football | 23:23 | Blooming Santa Cruz v Real Potosi | Over 2.5 Goals | lay | taken | 2.46 | £34.25 | open | - | 727 | trade |
+| football | 23:27 | Nacional Potosi v San Antonio Bulo Bulo | Over 0.5 Goals | lay | taken | 1.50 | £100.00 | open | - | 11127 | trade |
+| football | 23:27 | Nacional Potosi v San Antonio Bulo Bulo | Over 2.5 Goals | back | taken | 1.69 | £3.00 | open | - | 689 | bet |
+| football | 23:27 | Nacional Potosi v San Antonio Bulo Bulo | Under 2.5 Goals | lay | taken | 2.46 | £9.24 | open | - | 727 | trade |
 
-Today's total: +£716.73 on 216 settled of 270 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£28.22, bank now £1,971.78, skipped 138.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£716.73 on 216 settled, £6,888 staked (+10.4 per £100), 54 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£716.73 on 216 settled, £6,888 staked (+10.4 per £100).
+Today's total: +£602.65 on 223 settled of 300 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£28.22, bank now £1,971.78, skipped 149.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£602.65 on 223 settled, £7,118 staked (+8.5 per £100), 77 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£602.65 on 223 settled, £7,118 staked (+8.5 per £100).
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 35 paper trades on 2026-12-07, +£93.88 settled; since start 35, +£93.88; gate 35 of 1,000 settled (it sometimes backs at 5.0 or longer) on 1 of 5 days (halves -£35.98 / +£129.86).
