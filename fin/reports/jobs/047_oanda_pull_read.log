@@ -1,0 +1,45 @@
+import os, sys, time, datetime, requests, pandas as pd
+sys.path.insert(0,'/root/pe-queue/runner'); import creds
+E=creds.all_vars(); T=E.get('OANDA_TOKEN'); ENV=E.get('OANDA_ENV','practice')
+if not T: print("NO OANDA_TOKEN"); sys.exit(1)
+HOST='https://api-fxtrade.oanda.com' if ENV=='live' else 'https://api-fxpractice.oanda.com'
+H={'Authorization':f'Bearer {T}','Accept-Datetime-Format':'RFC3339'}; BASE='/root/pe-data/oanda'
+INST=['EUR_USD','GBP_USD','USD_JPY','AUD_USD','USD_CAD','XAU_USD']
+START=datetime.date(2020,1,1); today=datetime.date.today(); cur=today.replace(day=1)
+months=[]; m=cur
+while m>=START: months.append(m); m=(m-datetime.timedelta(days=1)).replace(day=1)
+budget=time.time()+9000
+def fetch_month(inst,m0):
+    m1=min((m0.replace(day=28)+datetime.timedelta(days=4)).replace(day=1), today+datetime.timedelta(days=1)); frames=[]; t0=f"{m0}T00:00:00Z"
+    while True:
+        p={'granularity':'M1','price':'MBA','count':5000,'from':t0,'includeFirst':'false' if frames else 'true'}
+        for a in range(5):
+            r=requests.get(f"{HOST}/v3/instruments/{inst}/candles",params=p,headers=H,timeout=60)
+            if r.status_code in (429,502,503,504): time.sleep(2+3*a); continue
+            break
+        if r.status_code!=200: print(inst,m0,"HTTP",r.status_code,r.text[:150]); return None
+        c=r.json().get('candles',[])
+        if not c: break
+        rows=[dict(ts=x['time'],open=float(x['mid']['o']),high=float(x['mid']['h']),low=float(x['mid']['l']),close=float(x['mid']['c']),
+                   spread=float(x['ask']['c'])-float(x['bid']['c']),volume=x['volume'],ticks=x['volume']) for x in c if x.get('complete')]
+        frames.append(pd.DataFrame(rows)); t0=c[-1]['time']
+        if pd.Timestamp(t0)>=pd.Timestamp(f"{m1}T00:00:00Z") or len(c)<4000: break
+        time.sleep(0.15)
+    if not frames: return pd.DataFrame()
+    b=pd.concat(frames); b['ts']=pd.to_datetime(b.ts,utc=True); b=b.set_index('ts').sort_index(); b=b[~b.index.duplicated()]
+    return b[(b.index>=pd.Timestamp(f"{m0}T00:00:00Z"))&(b.index<pd.Timestamp(f"{m1}T00:00:00Z"))]
+for inst in INST:
+    os.makedirs(f"{BASE}/{inst}",exist_ok=True); new=0
+    for m0 in months:
+        out=f"{BASE}/{inst}/1m_{m0:%Y-%m}.parquet"
+        if os.path.exists(out) and m0!=cur: continue
+        if time.time()>budget: print("budget hit, resume next run"); break
+        b=fetch_month(inst,m0)
+        if b is None: break
+        if len(b): b.to_parquet(out); new+=1
+        if new%12==1: print(inst,m0.strftime('%Y-%m'),"bars",len(b),"spread",round(b.spread.mean(),5),flush=True)
+    print(inst,"months on disk",len([f for f in os.listdir(f"{BASE}/{inst}") if f.endswith('.parquet')]))
+USD_CAD months on disk 84
+XAU_USD 2026-12 bars 5448 spread 0.49256
+XAU_USD months on disk 84
+exit=0 secs=0
