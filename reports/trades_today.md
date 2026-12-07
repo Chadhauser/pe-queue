@@ -2,35 +2,36 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | football | 00:00 | Diriangen FC v Real Esteli FC | Over 3.5 Goals | lay | taken | 3.80 | £17.29 | won | +£16.94 | 9490 | bet |
 | football | 00:00 | Rosario Central v Boca Juniors | Under 0.5 Goals | lay | offered | 2.76 | £13.72 | won | +£13.45 | 70464 | bet |
-| football | 00:01 | Once Caldas v Santa Fe | Over 3.5 Goals | lay | taken | 3.90 | £17.24 | open | - | 9490 | bet |
+| football | 00:01 | Once Caldas v Santa Fe | Over 3.5 Goals | lay | taken | 3.90 | £17.24 | won | +£16.90 | 9490 | bet |
 | football | 00:02 | CA Atlanta v Deportivo Madryn | Under 2.5 Goals | back | taken | 1.07 | £2.27 | lost | -£0.02 | 11674 | trade |
 | football | 00:04 | Tristan Suarez v Colon | Yes | lay | taken | 3.05 | £24.39 | lost | -£50.00 | 9634 | bet |
 | football | 00:06 | Real Espana v Estrella Roja | Yes | lay | taken | 2.84 | £14.79 | lost | -£27.21 | 11110 | trade |
 | football | 00:07 | LD Alajuelense v CS Cartagines | Over 2.5 Goals | lay | taken | 2.76 | £28.41 | lost | -£50.00 | 9442 | bet |
 | football | 00:09 | Diriangen FC v Real Esteli FC | Over 3.5 Goals | lay | taken | 4.90 | £12.82 | won | +£10.60 | 10935 | trade |
-| football | 00:10 | Ind Medellin v Atletico Nacional Medellin | The Draw | lay | taken | 3.45 | £20.41 | open | - | 10838 | bet |
-| football | 00:10 | Ind Medellin v Atletico Nacional Medellin | Over 3.5 Goals | lay | taken | 3.80 | £17.86 | open | - | 10944 | trade |
-| football | 00:10 | San Luis v Deportes Recoleta | The Draw | lay | taken | 3.25 | £10.25 | open | - | 10838 | bet |
-| football | 00:11 | Antofagasta v San Marcos | The Draw | lay | taken | 2.70 | £29.41 | open | - | 10838 | bet |
-| football | 00:11 | Real Espana v Estrella Roja | Real Espana | both sides | offered | 1.24 | £99.28 | closed at 1.25, waiting for the result | - | 311 | trade |
+| football | 00:10 | Ind Medellin v Atletico Nacional Medellin | The Draw | lay | taken | 3.45 | £20.41 | won | +£20.00 | 10838 | bet |
+| football | 00:10 | Ind Medellin v Atletico Nacional Medellin | Over 3.5 Goals | lay | taken | 3.80 | £17.86 | won | +£17.50 | 10944 | trade |
+| football | 00:10 | San Luis v Deportes Recoleta | The Draw | lay | taken | 3.25 | £10.25 | lost | -£23.06 | 10838 | bet |
+| football | 00:11 | Antofagasta v San Marcos | The Draw | lay | taken | 2.70 | £29.41 | won | +£28.82 | 10838 | bet |
+| football | 00:11 | Real Espana v Estrella Roja | Real Espana | both sides | offered | 1.24 | £99.28 | won | +£0.39 | 311 | trade |
 | football | 00:11 | Real Espana v Estrella Roja | Real Espana | back | taken | 1.24 | £50.00 | won | +£11.76 | 561 | bet |
 | football | 00:15 | Rosario Central v Boca Juniors | Over 0.5 Goals | back | offered | 1.57 | £10.64 | won | +£5.95 | 68257 | bet |
-| football | 00:15 | Olimpo v Club Cipolletti | The Draw | lay | taken | 3.60 | £12.53 | open | - | 10838 | bet |
-| football | 00:20 | Vancouver Whitecaps v San Jose Earthquakes | The Draw | lay | taken | 3.60 | £19.23 | open | - | 10838 | bet |
+| football | 00:15 | Olimpo v Club Cipolletti | The Draw | lay | taken | 3.60 | £12.53 | won | +£12.28 | 10838 | bet |
+| football | 00:20 | Vancouver Whitecaps v San Jose Earthquakes | The Draw | lay | taken | 3.60 | £19.23 | won | +£18.85 | 10838 | bet |
 | football | 00:20 | Once Caldas v Santa Fe | Once Caldas | back | taken | 2.10 | £14.28 | lost | -£14.28 | 670 | bet |
-| football | 00:25 | Olimpo v Club Cipolletti | The Draw | lay | taken | 3.65 | £18.87 | closed at 3.50, waiting for the result | - | 10839 | trade |
-| football | 00:25 | Ind Medellin v Atletico Nacional Medellin | Under 2.5 Goals | back | taken | 1.93 | £50.00 | open | - | 847 | bet |
-| football | 00:27 | Antofagasta v San Marcos | Under 2.5 Goals | back | taken | 1.20 | £50.00 | open | - | 817 | bet |
-| football | 00:27 | San Luis v Deportes Recoleta | Over 2.5 Goals | back | taken | 1.25 | £50.00 | open | - | 1167 | bet |
-| football | 00:29 | Ind Medellin v Atletico Nacional Medellin | The Draw | back | offered | 5.00 | £50.00 | open | - | 1123 | bet |
-| football | 00:30 | Olimpo v Club Cipolletti | Club Cipolletti | both sides | offered | 1.59 | £20.47 | closed at 1.62, waiting for the result | - | 311 | trade |
-| football | 00:30 | Olimpo v Club Cipolletti | Club Cipolletti | back | taken | 1.59 | £50.00 | open | - | 501 | bet |
-| football | 00:30 | Vancouver Whitecaps v San Jose Earthquakes | The Draw | lay | taken | 3.35 | £21.28 | open | - | 10839 | trade |
-| football | 00:30 | Olimpo v Club Cipolletti | Under 2.5 Goals | back | taken | 1.34 | £50.00 | open | - | 1167 | bet |
+| football | 00:25 | Olimpo v Club Cipolletti | The Draw | lay | taken | 3.65 | £18.87 | lost | -£0.81 | 10839 | trade |
+| football | 00:25 | Ind Medellin v Atletico Nacional Medellin | Under 2.5 Goals | back | taken | 1.93 | £50.00 | won | +£45.57 | 847 | bet |
+| football | 00:27 | Antofagasta v San Marcos | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 817 | bet |
+| football | 00:27 | San Luis v Deportes Recoleta | Over 2.5 Goals | back | taken | 1.25 | £50.00 | lost | -£50.00 | 1167 | bet |
+| football | 00:29 | Ind Medellin v Atletico Nacional Medellin | The Draw | back | offered | 5.00 | £50.00 | lost | -£50.00 | 1123 | bet |
+| football | 00:30 | Olimpo v Club Cipolletti | Club Cipolletti | both sides | offered | 1.59 | £20.47 | lost | -£0.25 | 311 | trade |
+| football | 00:30 | Olimpo v Club Cipolletti | Club Cipolletti | back | taken | 1.59 | £50.00 | won | +£28.91 | 501 | bet |
+| football | 00:30 | Vancouver Whitecaps v San Jose Earthquakes | The Draw | lay | taken | 3.35 | £21.28 | lost | -£0.65 | 10839 | trade |
+| football | 00:30 | Olimpo v Club Cipolletti | Under 2.5 Goals | back | taken | 1.34 | £50.00 | won | +£16.66 | 1167 | bet |
 | football | 00:31 | Real Espana v Estrella Roja | Real Espana | back | taken | 1.22 | £50.00 | won | +£10.78 | 1397 | bet |
 | football | 00:32 | Once Caldas v Santa Fe | Under 2.5 Goals | back | taken | 1.44 | £50.00 | level | £0.00 | 11674 | trade |
-| football | 00:38 | San Luis v Deportes Recoleta | Over 2.5 Goals | back | taken | 1.27 | £50.00 | closed at 1.28, waiting for the result | - | 11674 | trade |
+| football | 00:38 | San Luis v Deportes Recoleta | Over 2.5 Goals | back | taken | 1.27 | £50.00 | lost | -£0.39 | 11674 | trade |
 | football | 00:40 | Once Caldas v Santa Fe | The Draw | lay | taken | 3.65 | £13.49 | won | +£13.22 | 10838 | bet |
+| football | 00:45 | Ind Medellin v Atletico Nacional Medellin | Ind Medellin | back | taken | 1.34 | £50.00 | won | +£16.66 | 1397 | bet |
 | football | 00:46 | LD Alajuelense v CS Cartagines | The Draw | lay | taken | 4.30 | £3.50 | won | +£3.43 | 10838 | bet |
 | football | 00:49 | Diriangen FC v Real Esteli FC | The Draw | lay | taken | 2.54 | £32.47 | lost | -£1.06 | 10839 | trade |
 | football | 00:50 | Rosario Central v Boca Juniors | Boca Juniors | back | taken | 2.28 | £50.00 | lost | -£50.00 | 47 | trade |
@@ -40,31 +41,41 @@
 | football | 00:50 | Rosario Central v Boca Juniors | Under 2.5 Goals | back | taken | 1.63 | £6.67 | won | +£4.12 | 58455 | bet |
 | football | 00:50 | Rosario Central v Boca Juniors | 1 - 0 | back | offered | 11.00 | £15.95 | lost | -£15.95 | 2716 | bet |
 | football | 00:50 | Once Caldas v Santa Fe | The Draw | lay | taken | 3.60 | £9.33 | lost | -£0.27 | 10839 | trade |
+| football | 00:50 | Olimpo v Club Cipolletti | Under 2.5 Goals | back | taken | 1.25 | £50.00 | won | +£12.25 | 1401 | bet |
+| football | 00:50 | San Luis v Deportes Recoleta | 1 - 1 | back | taken | 3.20 | £50.00 | won | +£107.80 | 11064 | trade |
 | football | 00:54 | Diriangen FC v Real Esteli FC | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 817 | bet |
 | football | 00:55 | Rosario Central v Boca Juniors | 1 - 2 | back | offered | 11.00 | £14.80 | lost | -£14.80 | 2716 | bet |
+| football | 00:55 | Vancouver Whitecaps v San Jose Earthquakes | Vancouver Whitecaps | back | taken | 1.19 | £50.00 | won | +£9.31 | 1397 | bet |
 | football | 00:56 | Once Caldas v Santa Fe | Under 2.5 Goals | back | taken | 1.89 | £50.00 | won | +£43.61 | 847 | bet |
 | football | 00:56 | LD Alajuelense v CS Cartagines | The Draw | lay | taken | 4.10 | £3.50 | lost | -£0.18 | 10839 | trade |
 | football | 00:57 | Rosario Central v Boca Juniors | Under 2.5 Goals | back | offered | 1.64 | £50.00 | won | +£31.36 | 67525 | bet |
-| football | 00:58 | Rosario Central v Boca Juniors | Over 0.5 Goals | lay | taken | 1.60 | £83.33 | lost | -£50.00 | 203 | trade |
+| football | 00:58 | Rosario Central v Boca Juniors | Under 1.5 Goals | back | taken | 1.34 | £50.00 | won | +£16.66 | 66565 | trade |
+| football | 00:58 | Rosario Central v Boca Juniors | Under 4.5 Goals | back | taken | 1.08 | £50.00 | won | +£3.92 | 58366 | bet |
+| football | 00:58 | Rosario Central v Boca Juniors | Boca Juniors | back | taken | 2.28 | £11.12 | lost | -£11.12 | 11932 | bet |
+| football | 00:58 | Rosario Central v Boca Juniors | Rosario Central | lay | taken | 4.80 | £13.16 | lost | -£50.00 | 9230 | bet |
 | football | 00:58 | Rosario Central v Boca Juniors | Yes | lay | taken | 2.12 | £3.14 | won | +£3.08 | 2124 | trade |
 | football | 00:58 | Rosario Central v Boca Juniors | The Draw | lay | taken | 3.25 | £22.22 | won | +£2.39 | 4350 | trade |
+| football | 00:58 | Rosario Central v Boca Juniors | Over 0.5 Goals | lay | taken | 1.60 | £83.33 | lost | -£50.00 | 203 | trade |
 | football | 00:58 | Rosario Central v Boca Juniors | Over 2.5 Goals | lay | taken | 2.58 | £15.51 | won | +£15.20 | 9082 | bet |
-| football | 00:58 | Rosario Central v Boca Juniors | Rosario Central | lay | taken | 4.80 | £13.16 | lost | -£50.00 | 9230 | bet |
-| football | 00:58 | Rosario Central v Boca Juniors | Boca Juniors | back | taken | 2.28 | £11.12 | lost | -£11.12 | 11932 | bet |
-| football | 00:58 | Rosario Central v Boca Juniors | Under 4.5 Goals | back | taken | 1.08 | £50.00 | won | +£3.92 | 58366 | bet |
-| football | 00:58 | Rosario Central v Boca Juniors | Under 1.5 Goals | back | taken | 1.34 | £50.00 | won | +£16.66 | 66565 | trade |
 | football | 00:59 | Rosario Central v Boca Juniors | 1 - 2 | back | offered | 11.00 | £11.75 | lost | -£11.75 | 4124 | bet |
+| football | 01:00 | Ind Medellin v Atletico Nacional Medellin | Ind Medellin | back | taken | 1.16 | £50.00 | won | +£7.84 | 1081 | bet |
+| football | 01:01 | Antofagasta v San Marcos | 0 - 0 | back | taken | 2.16 | £50.00 | lost | -£50.00 | 11067 | trade |
+| football | 01:01 | Antofagasta v San Marcos | 1 - 0 | lay | taken | 4.70 | £7.54 | lost | -£27.90 | 70873 | bet |
+| football | 01:05 | Olimpo v Club Cipolletti | 0 - 1 | back | taken | 1.82 | £50.00 | won | +£40.18 | 11067 | trade |
+| football | 01:05 | Olimpo v Club Cipolletti | 1 - 1 | lay | taken | 4.70 | £3.45 | won | +£3.38 | 70873 | bet |
+| football | 01:07 | Guadalajara v Monterrey | Under 1.5 Goals | back | taken | 4.00 | £31.83 | lost | -£31.83 | 64048 | trade |
 | football | 01:07 | Guadalajara v Monterrey | Guadalajara | back | taken | 1.39 | £50.00 | void (non-runner) | £0.00 | 65714 | bet |
 | football | 01:07 | Guadalajara v Monterrey | Over 1.5 Goals | lay | taken | 1.33 | £91.11 | lost | -£15.07 | 65080 | trade |
 | football | 01:07 | Guadalajara v Monterrey | Draw or Away | back | taken | 2.12 | £50.00 | won | +£54.88 | 64683 | bet |
-| football | 01:07 | Guadalajara v Monterrey | Under 1.5 Goals | back | taken | 4.00 | £31.83 | lost | -£31.83 | 64048 | trade |
 | football | 01:07 | Guadalajara v Monterrey | Guadalajara | back | taken | 1.87 | £47.43 | lost | -£39.60 | 11363 | trade |
-| football | 01:07 | Guadalajara v Monterrey | Yes | back | taken | 1.87 | £50.00 | won | +£42.63 | 3337 | trade |
+| football | 01:07 | Guadalajara v Monterrey | Under 0.5 Goals | back | taken | 3.25 | £50.00 | lost | -£50.00 | 1978 | trade |
 | football | 01:07 | Guadalajara v Monterrey | Guadalajara | lay | taken | 1.89 | £56.18 | won | +£55.06 | 3328 | bet |
 | football | 01:07 | Guadalajara v Monterrey | Under 2.5 Goals | back | taken | 1.12 | £50.00 | won | +£5.88 | 3273 | trade |
 | football | 01:07 | Guadalajara v Monterrey | Over 0.5 Goals | lay | taken | 1.44 | £113.64 | lost | -£50.00 | 2692 | trade |
-| football | 01:07 | Guadalajara v Monterrey | Under 0.5 Goals | back | taken | 3.25 | £50.00 | lost | -£50.00 | 1978 | trade |
+| football | 01:07 | Guadalajara v Monterrey | Yes | back | taken | 1.87 | £50.00 | won | +£42.63 | 3337 | trade |
 | football | 01:07 | Guadalajara v Monterrey | Yes | both sides | offered | 1.87 | £51.07 | lost | -£0.93 | 279 | trade |
+| football | 01:10 | Vancouver Whitecaps v San Jose Earthquakes | Any Other Home Win | back | taken | 1.98 | £7.31 | won | +£1.43 | 11067 | trade |
+| football | 01:10 | Vancouver Whitecaps v San Jose Earthquakes | Vancouver Whitecaps | back | taken | 1.17 | £50.00 | won | +£8.33 | 1081 | bet |
 | football | 01:18 | Tristan Suarez v Colon | Tristan Suarez | back | taken | 1.34 | £50.00 | lost | -£50.00 | 1397 | bet |
 | football | 01:19 | Diriangen FC v Real Esteli FC | 1 - 0 | back | taken | 2.88 | £50.00 | won | +£92.12 | 11064 | trade |
 | football | 01:20 | Once Caldas v Santa Fe | 0 - 1 | back | taken | 3.00 | £50.00 | won | +£98.00 | 11064 | trade |
@@ -120,6 +131,6 @@
 | tennis | 04:21 | S D  Dev v V Kamput | S D Prajwal Dev | back | taken | 1.22 | £50.00 | open | - | 449 | bet |
 | tennis | 04:21 | Jo Simundza v Yan  Chen | Josip Simundza | back | taken | 1.17 | £50.00 | open | - | 449 | bet |
 
-Today's total: -£2.28 on 99 settled of 119 trades; running total since the restart (21 Nov 2026 18:40 UK), rules on paper only: -£2,474.87.
-Bank book (£2,000, trades only, limits on): today -£76.58, since the restart (21 Nov 2026 18:40 UK) -£98.62, bank now £1,901.38, skipped 5,986.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£2.28 on 99 settled, £3,624 staked (-0.1 per £100), 20 open; since the restart (21 Nov 2026 18:40 UK) -£5,490.28 on 8,809 settled, £279,882 staked (-2.0 per £100).
+Today's total: +£217.51 on 128 settled of 130 trades; running total since the restart (21 Nov 2026 18:40 UK), rules on paper only: -£2,073.05.
+Bank book (£2,000, trades only, limits on): today -£26.90, since the restart (21 Nov 2026 18:40 UK) -£48.95, bank now £1,951.05, skipped 5,987.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£217.51 on 128 settled, £4,898 staked (+4.4 per £100), 2 open; since the restart (21 Nov 2026 18:40 UK) -£4,991.36 on 8,943 settled, £284,456 staked (-1.8 per £100).
