@@ -68,10 +68,10 @@
 | 2026-12-07 | TLT | sell | 31 | 80.59 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
 | 2026-12-07 | WYNN | sell | 30 | 83.2 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
 | 2026-12-07 | RCL | sell | 7 | 325.64 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
-| 2026-12-07 | HOOD | sell | 36 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-07 | HOOD | sell | 36 | 68.565556 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-07 | NIO | sell | 1048 | 2.37 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-07 | GS | sell | 3 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-07 | MGM | sell | 76 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-07 | ORCL | sell | 26 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-07 | RIVN | sell | 208 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-07 | ARM | sell | 16 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-07 | GS | sell | 3 | 803.54 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-07 | MGM | sell | 76 | 32.76 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-07 | ORCL | sell | 26 | 93.691154 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-07 | RIVN | sell | 208 | 11.98 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-07 | ARM | sell | 16 | 153.353125 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
