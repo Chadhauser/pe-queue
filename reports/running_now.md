@@ -49,3 +49,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 788 09:36 UTC 07 Dec: why784 processes before: 3948675 3948679  | kept session 3948675 | stopped duplicates: none | now: 3948675 bash -c bash '/root/pe-builder/run_why784.sh'; echo $? > '/root/pe-builder/queue78;3948679 bash /root/pe-builder/run_why784.sh; | claude sessions in why784 folder: 0 | queue status: 2026-12-07 09:36:02 alive 2 queued 1 started 0  | first report file:  | why784 folder: NOTE_from_duplicate_1034.md __pycache__ lib784.py out q.py x_ou25.log x_ou25.py 
 789 started 15:18 UTC 07 Dec: fix session: 1 | signals785: 0 | clinic: 0 | queue: 2026-12-07 15:18:02 alive 0 queued 0 started 0 
 790 15:20 UTC 07 Dec: rule 790 in brief: 1
+791 started 18:02 UTC 07 Dec: pin session: 1
