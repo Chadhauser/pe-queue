@@ -28,6 +28,17 @@ for _, r in D.iterrows():
     f = json.loads(r.facts); w = f.pop('which', None)
     rows.append(dict(src='D', usd=r.usd_month, sentence=f"At {r['at']}, {'buy' if r['do'] == 'BUY' else 'sell'} {w or 'any of the five currencies and gold'} when {facts_text(f)}; hold {r['hold']}. (no practice account connected for currencies yet)",
                      trades_month=r.trades_month, net=r.net_bps, h1=r.half1, h2=r.half2, t=r.t, days=r.days, stake=r.stake, spec=None))
+# S: slow search, one decision a day, held 1 to 20 days: currencies, metals, commodities, share indices, bonds (7 Dec)
+mS = meta('S'); tested['slow, held for days: currencies, metals, commodities, indices'] = mS['tested']; Sx = pd.read_csv(f'{S}/league_S.csv') if os.path.exists(f'{S}/league_S.csv') and os.path.getsize(f'{S}/league_S.csv') > 5 else pd.DataFrame(); passing['slow, held for days: currencies, metals, commodities, indices'] = len(Sx)
+for _, r in Sx.iterrows():
+    f = json.loads(r.facts); w = f.pop('which', None); k = f.pop('kind', None)
+    rows.append(dict(src='S', usd=r.usd_month, sentence=f"At the daily close, {'buy' if r['do'] == 'BUY' else 'sell'} {w or ('any ' + k if k else 'any of the markets')} when {facts_text(f)}; hold {r['hold']}. (not on the practice account yet)",
+                     trades_month=r.trades_month, net=r.net_bps, h1=r.half1, h2=r.half2, t=r.t, days=r.days, stake=r.stake, spec=None))
+mF = meta('F'); tested['futures day trades'] = mF['tested']; Fx = pd.read_csv(f'{S}/league_F.csv') if os.path.exists(f'{S}/league_F.csv') and os.path.getsize(f'{S}/league_F.csv') > 5 else pd.DataFrame(); passing['futures day trades'] = len(Fx)
+for _, r in Fx.iterrows():
+    f = json.loads(r.facts); w = f.pop('which', None)
+    rows.append(dict(src='F', usd=r.usd_month, sentence=f"At {r['at']} New York time, {'buy' if r['do'] == 'BUY' else 'sell'} {w or 'any of the six futures markets'} when {facts_text(f)}; hold {r['hold']}. (not on the practice account yet)",
+                     trades_month=r.trades_month, net=r.net_bps, h1=r.half1, h2=r.half2, t=r.t, days=r.days, stake=r.stake, spec=None))
 T = pd.DataFrame(rows).sort_values('usd', ascending=False).reset_index(drop=True) if rows else pd.DataFrame()
 # ---- which shares-and-funds ways go on paper: best per (time, way out), frequent first, never dropping one already live
 old = json.load(open(f'{S}/live_rules.json')) if os.path.exists(f'{S}/live_rules.json') else []; live = list(old); have = {(r['at'], r['hold'], r['do']) for r in live}
@@ -47,7 +58,7 @@ tt = sum(tested.values()); tp = sum(passing.values())
 L = ['# Financial league table', '', f'Ways of earning tested: {tt:,} | passing: {tp:,} | on the practice account from this table: {len(live)} (plus the 8 earlier rules)', '',
      'One test for all: real prices, entry two minutes after the signal, real costs, profit after costs in both halves of history, 200+ separate days.', '',
      '| universe | ways tested | passing |', '|---|---|---|'] + [f'| {k} | {tested[k]:,} | {passing[k]:,} |' for k in tested] + ['',
-     'Stake per trade: big shares and funds $2,500 (up to 10 a day per way); small companies $500 (up to 30 a day); currencies $20,000.', '',
+     'Stake per trade: big shares and funds $2,500 (up to 10 a day per way); small companies $500 (up to 30 a day); currencies and the slow search $20,000; futures day trades $100,000.', '',
      '| rank | the way of earning, in one sentence | $ a month | trades a month | kept per trade after costs | first half / second half | on paper |', '|---|---|---|---|---|---|---|']
 for i, r in T.head(60).iterrows():
     onp = 'yes' if (r.spec and json.dumps(r.spec, sort_keys=True) in liveids) else ('yes (earlier rule)' if 'already on paper' in r.sentence else 'no')
