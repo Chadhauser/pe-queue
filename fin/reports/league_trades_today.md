@@ -53,6 +53,6 @@
 | 2026-12-07 | ARKK | buy | 35 | 70.485143 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-07 | AFRM | buy | 39 | 63.47 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-07 | GE | buy | 7 | 333.77 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
-| 2026-12-07 | GME | buy | 98 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-07 | PYPL | buy | 42 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-07 | OXY | buy | 45 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-07 | GME | buy | 98 | 25.328673 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-07 | PYPL | buy | 42 | 58.18 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-07 | OXY | buy | 45 | 54.86 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
