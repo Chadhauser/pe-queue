@@ -1,7 +1,7 @@
 # 765 map rules on forward paper (recorded real best prices, settled by Betfair)
 
-_updated 2026-12-07 15:34 UTC by map765/bin/fwd_765.py v2; one line per order in map765/out/forward.csv_
+_updated 2026-12-07 17:33 UTC by map765/bin/fwd_765.py v2; one line per order in map765/out/forward.csv_
 
-- **M765-FB1** (frozen 2026-12-06 12:45): lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0 (sides relative to the pre-match favourite), first-half over 0.5 goals is priced 2.00-3.00, out stop 40% — **10 of 100** settled paper orders on 2 days, +7.8 per £100 (halves -10.4 / +26.1)
-- **M765-FB2** (frozen 2026-12-06 12:45): lay first-half over 1.5 goals in play, minutes 40-44 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was no pre-match price, first-half over 1.5 goals is priced 3.00-5.00, out at minute 45 — 0 of 100 settled paper orders yet
+- **M765-FB1** (frozen 2026-12-06 12:45): lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0 (sides relative to the pre-match favourite), first-half over 0.5 goals is priced 2.00-3.00, out stop 40% — **11 of 100** settled paper orders on 2 days, +11.6 per £100 (halves -10.4 / +29.9)
+- **M765-FB2** (frozen 2026-12-06 12:45): lay first-half over 1.5 goals in play, minutes 40-44 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was no pre-match price, first-half over 1.5 goals is priced 3.00-5.00, out at minute 45 — **1 of 100** settled paper orders on 1 days, -100.0 per £100 — **STOPPED 2026-12-07 15:40 UTC**: 789: data fault - 99% of its 2024-26 history trades were in first halves already holding a goal (score label missed it); at a real 0-0 its price band occurs in 0.9% of recorded minutes. To the clinic (779) as: lay FH over 1.5 at minutes 40-44 with exactly one goal in, priced 3.00-5.00.
 - **M765-FB3** (frozen 2026-12-06 12:45): back over 1.5 goals in play, minutes 55-59 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was fav 2.60+, over2.5 2.40+, over 1.5 goals is priced 3.00-5.00, out stop 40% — 0 of 100 settled paper orders yet
