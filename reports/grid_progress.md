@@ -1,6 +1,6 @@
-# Grid progress - Monday 07 December 2026, 07:07 UTC
+# Grid progress - Monday 07 December 2026, 08:07 UTC
 
-League of ways of earning (last run 06 Dec 23:42 UTC): 14,083 ways in the registry, 13,957 tested, 964 tested this week, 318 passing (300 or more filled orders and profit after commission in both halves), 275 on forward paper.
+League of ways of earning (last run 06 Dec 23:42 UTC): 14,083 ways in the registry, 13,957 tested, 1,405 tested this week, 318 passing (300 or more filled orders and profit after commission in both halves), 275 on forward paper.
 New ways this week: 0 from traders' methods (a), 103 from our own data (b), 0 from other ideas (c).
 Distinct effects passing: 195 (passing rows that are the same bets are counted once).
 Every figure below is at real prices on offer with real fills and 2% commission. Paper only: nothing here is real money. Full table: reports/league_table.md.
