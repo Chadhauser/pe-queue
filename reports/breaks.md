@@ -627,3 +627,5 @@
 2026-12-07T05:22 HEALED:  committed stray edits and pulled;
 2026-12-07T05:22 BREAK: in-play tape stopped;
 2026-12-07T06:28 BREAK: memory: cache.py (pid 3531239) holds 5.5 GB, over the 5 GB line (order 741 memory guard)
+
+- 2026-12-07T08:25 fin: Peter 7 Dec "Yes, start them". League passers on paper widened from the 12 busiest to every distinct passer trading 40+ times a month (cap 24, 8 held overnight). New league universe F: same-day trades in seven markets with a futures twin, futures costs. Smoke test on random prices: 137,102 ways tested, 0 passing. Job fin 045.

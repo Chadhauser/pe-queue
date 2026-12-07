@@ -2,7 +2,7 @@
 # and writes: league.md (the table), live_rules.json (what the paper executor trades), liquid_symbols.json.
 import os, sys, json, hashlib, pandas as pd
 S = sys.argv[1] if len(sys.argv) > 1 else '/root/pe-finq/state/league'; R = os.path.join(os.path.dirname(S), 'research')
-PAPER_STAKE = 2500.0; MAX_LIVE = 12; MAX_OVERNIGHT = 5
+PAPER_STAKE = 2500.0; MAX_LIVE = 24; MAX_OVERNIGHT = 8   # 7 Dec: every distinct passer that trades 40+ times a month goes on paper, not just the 12 busiest
 def facts_text(f):
     f = {k: v for k, v in f.items() if k != 'always'}
     return ' and '.join(f"{k} is \"{v}\"" for k, v in f.items()) if f else 'on every one, no condition'
@@ -32,7 +32,7 @@ T = pd.DataFrame(rows).sort_values('usd', ascending=False).reset_index(drop=True
 # ---- which shares-and-funds ways go on paper: best per (time, way out), frequent first, never dropping one already live
 old = json.load(open(f'{S}/live_rules.json')) if os.path.exists(f'{S}/live_rules.json') else []; live = list(old); have = {(r['at'], r['hold'], r['do']) for r in live}
 def rid(sp): return 'L' + hashlib.md5(json.dumps(sp, sort_keys=True).encode()).hexdigest()[:6]
-cand = T[(T.src == 'A') & (T.trades_month >= 60)] if len(T) else T
+cand = T[(T.src == 'A') & (T.trades_month >= 40)] if len(T) else T
 for _, r in cand.iterrows():
     if len(live) >= MAX_LIVE: break
     sp = r.spec; key = (sp['at'], sp['hold'], sp['do']); night = sp['hold'].startswith('overnight') or sp['hold'].startswith('to the next day')

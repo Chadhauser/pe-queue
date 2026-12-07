@@ -50,11 +50,15 @@ def finish(name, out, tested, outdir, extra=''):
         pd.set_option('display.width', 330); pd.set_option('display.max_colwidth', 110); pd.set_option('display.max_rows', 100)
         print(T.groupby(['do', 'hold']).size().to_string()); print(T.sort_values('usd_month', ascending=False).head(30).drop(columns=['universe', 'stake', 'trades']).to_string(index=False))
 # ---------------------------------------------------------------- A: shares and funds, minute bars, regular session
-def run_A(outdir):
+# F (7 Dec): the same test on the seven funds that each have a futures twin a prop firm lets you day-trade, one instrument at a time
+# or pooled, in and out the same day only, at futures costs (hundredths of a percent a round trip, a tick each way plus commission).
+FUT = {'SPY': ('S&P 500 future', 2.0), 'QQQ': ('Nasdaq 100 future', 2.0), 'IWM': ('Russell 2000 future', 2.5), 'DIA': ('Dow future', 2.0),
+       'GLD': ('gold future', 3.0), 'TLT': ('long bond future', 4.0), 'USO': ('oil future', 4.0)}
+def run_A(outdir, fut=False):
     os.makedirs(outdir, exist_ok=True)
     import mech2
     TS = [5, 15, 30, 60, 90, 120, 180, 240, 300, 330, 360]; NM = {t: f'{(570 + t) // 60:02d}:{(570 + t) % 60:02d}' for t in TS}
-    syms = sorted(s for s in os.listdir('/root/pe-data/alpaca') if 'USD' not in s); D = {}; rows = []
+    syms = sorted(s for s in os.listdir('/root/pe-data/alpaca') if 'USD' not in s and (not fut or s in FUT)); D = {}; rows = []
     def prep(s):
         b = mech2.bars(s)
         if b is None or len(b) < 50000: return None
@@ -70,7 +74,7 @@ def run_A(outdir):
             if r is None: continue
             P, V, O, Hh, Ll = r; C = P[389]; adr = ((Hh - Ll) / O).rolling(20, min_periods=10).mean().shift(1); pc = C.shift(1)
             gapn = (O / pc - 1) / adr; prevn = (pc / C.shift(2) - 1) / adr.shift(1); f5n = ((P.iloc[:, :5].max(axis=1) - P.iloc[:, :5].min(axis=1)) / O) / adr
-            nxtO = O.shift(-1); nxtC = P[387].shift(-1); Pv = P.values; cost = 3.0 if s in FUNDS else 6.0
+            nxtO = O.shift(-1); nxtC = P[387].shift(-1); Pv = P.values; cost = FUT[s][1] if fut else (3.0 if s in FUNDS else 6.0)
             for T in TS:
                 pT = P[T - 1]; e = P[T + 1]; mv = pT / O - 1; moven = mv / adr
                 lo = P.iloc[:, :T].min(axis=1); hi = P.iloc[:, :T].max(axis=1); pos = (pT - lo) / (hi - lo).replace(0, np.nan)
@@ -95,19 +99,25 @@ def run_A(outdir):
                     d[f'y{tag}_stop'] = np.where(i_s < 10 ** 6, stopv, plain) * 1e4
                     d[f'y{tag}_st'] = np.where((i_s < i_t), stopv, np.where(i_t < 10 ** 6, tgtv, plain)) * 1e4
                     d[f'y{tag}_tgt'] = np.where(i_t < 10 ** 6, tgtv, plain) * 1e4
+                if fut: d['which'] = FUT[s][0]
                 rows.append(d.dropna(subset=['move so far today', 'yclose']))
         except Exception as ex: print('skip', s, str(ex)[:90])
     X = pd.concat(rows, ignore_index=True); days = np.sort(X.date.unique()); mid = days[len(days) // 2]
     # The share list is today's well-known names, so history flatters every BUY (they are the ones that went up). Each share is
     # therefore also scored against the average of ALL shares at the same moment; a way must pass on both measures. Funds are not adjusted.
     ycs = [c for c in X.columns if c.startswith('y') and c != 'yesterday']; sh = X.kind == 'share'
-    mu = X[sh].groupby(['date', 'time'])[ycs].transform('mean')
-    for c in ycs: X[c + '_x'] = X[c]; X.loc[sh, c + '_x'] = X.loc[sh, c] - mu[c]
-    print('A rows', len(X), 'symbols', X.sym.nunique(), 'days', len(days), str(days[0])[:10], 'to', str(days[-1])[:10])
+    if not fut:
+        mu = X[sh].groupby(['date', 'time'])[ycs].transform('mean')
+        for c in ycs: X[c + '_x'] = X[c]; X.loc[sh, c + '_x'] = X.loc[sh, c] - mu[c]
+    print('F' if fut else 'A', 'rows', len(X), 'symbols', X.sym.nunique(), 'days', len(days), str(days[0])[:10], 'to', str(days[-1])[:10])
     feats = ['always', 'move so far today', 'overnight gap', 'yesterday', 'first five minutes', "place in today's range", 'volume so far', 'market so far (S&P 500 fund)', 'against the market', 'last 30 minutes', 'weekday', 'kind']
     ycols = [('30 minutes', 'y30', 'both', 1), ('60 minutes', 'y60', 'both', 1), ('two hours', 'y120', 'both', 1), ('to the close', 'yclose', 'both', 1), ('overnight to the next open', 'yon', 'both', 1), ('to the next day\'s close', 'ync', 'both', 2)]
     for tag, mode in (('L', 'long'), ('S', 'short')):
         ycols += [('to the close, stop at a quarter of a normal day\'s range', f'y{tag}_stop', mode, 1), ('to the close, stop at a quarter and bank at half a normal day\'s range', f'y{tag}_st', mode, 1), ('to the close, bank at half a normal day\'s range', f'y{tag}_tgt', mode, 1)]
+    if fut:
+        feats = [f for f in feats if f != 'kind'] + ['which']; ycols = [y for y in ycols if y[1] not in ('yon', 'ync')]
+        out, tested = score(X, ycols, feats, len(days), mid, 100000.0, 3, 21, 'futures day trades')
+        return finish('F', out, tested, outdir, f'{X.sym.nunique()} futures markets (tested on their fund twins), {len(days)} days, same-day only, entry 2 minutes after the signal, futures costs')
     X[X.date == days[-1]][['date', 'sym', 'time'] + [f for f in feats if f not in ('always',)]].to_csv(os.path.join(outdir, 'parity_A.csv'), index=False)   # for the live-executor parity check
     out, tested = score(X, ycols, feats, len(days), mid, 10000.0, 10, 21, 'shares and funds')
     finish('A', out, tested, outdir, f'{X.sym.nunique()} shares and funds, {len(days)} days, entry 2 minutes after the signal, cost 3 (funds) / 6 (shares) hundredths of a percent a round trip')
@@ -144,4 +154,4 @@ def run_24(outdir, name):
     finish(name, out, tested, outdir, f'{len(syms)} instruments, {len(days)} days, hourly decisions, entry 2 minutes after the hour, average cost {X.cost.mean():.1f} hundredths of a percent a round trip')
 if __name__ == '__main__':
     m = sys.argv[1]; od = sys.argv[2] if len(sys.argv) > 2 else '/root/pe-finq/state/league'
-    run_A(od) if m == 'A' else run_24(od, m)
+    run_A(od) if m == 'A' else run_A(od, fut=True) if m == 'F' else run_24(od, m)
