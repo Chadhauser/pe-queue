@@ -17,10 +17,10 @@
 | 2026-12-07 | T | buy | 106 | 23.441415 | 23.248868 | stop | -20.41 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-07 | TMUS | buy | 14 | 172.73 | 171.48 | stop | -17.5 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-07 | PEP | buy | 17 | 139.16 | 138.340588 | stop | -13.93 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-07 | MSFT | buy | 5 | 458.446 | open | stop |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-07 | GOOGL | buy | 8 | 289.955 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-07 | CRM | buy | 13 | 185.14 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-07 | PG | buy | 14 | 177.356428 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-07 | MSFT | buy | 5 | 458.446 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-07 | MCD | buy | 8 | 287.49875 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-07 | V | buy | 5 | 436.76 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-07 | JD | buy | 95 | 26.127895 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
@@ -50,6 +50,6 @@
 | 2026-12-07 | CAT | sell | 4 | 566.97 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-07 | BAC | sell | 53 | 46.61 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-07 | JPM | sell | 7 | 316.0 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-07 | ARKK | buy | 35 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-07 | ARKK | buy | 35 | 70.485143 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-07 | AFRM | buy | 39 | 63.47 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
-| 2026-12-07 | GE | buy | 7 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-07 | GE | buy | 7 | 333.77 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
