@@ -12,19 +12,11 @@
 | 6 Promises kept | PASS | 4 promised dates still ahead, none missed | - |
 
 **How it acts:** if a rule's own price loop has died, it restarts it once itself. If restarting doesn't fix it, it writes a job brief and queues it through queue780.
-**Flood guards (tested):**
-- at most 3 new jobs a day, and at most 2 of its own jobs open at once
-- never the same gap while its job is queued or running, and not again within 24 hours
-- only one copy runs at a time
-- the "session ended" trigger runs at most once every 30 minutes
-- 100 repeat runs in one day still produced only 3 jobs
+**Flood guards (tested):** at most 3 new jobs a day and 2 of its own open at once; never the same gap while its job is queued or running, nor again within 24 hours; one copy at a time; the session-end trigger at most every 30 minutes. 100 repeat runs in one day still made only 3 jobs.
 **It never:** places an order, touches /root/pe-real, the gate or credentials, or deletes anything. Any file it replaces is kept as a .bak first.
 
 **Tests** (`python3 /root/pe-chaser/test_chaser.py`, made-up rules and assets, real enqueue780 on a throwaway queue): each of the six failures is caught and its job written; a dead loop gets restarted once and then turned into a job; restarts on the money path are refused; if the database can't be read, the report shows a FAIL row. Output: /root/pe-chaser/state/test_output.txt.
-**Registered:**
-- crontab: 2 lines, backup /root/crontab.bak_794_*
-- the mechanic: stale:chaser, alarm if chaser.md is over 26 hours old
-- the asker: row chaser794, in its live table and in things_seed.py; .bak_794 copies kept
+**Registered:** crontab (2 lines; backup /root/crontab.bak_794_*), the mechanic (stale:chaser: alarm if chaser.md is over 26 hours old), the asker (row chaser794); .bak_794 copies kept.
 
 **Limits, said straight:**
 1. Check 2 counts matches in play in a rule's market, not the matches that reached its exact state. The FB3 job is told to run that count. Job 789 already found FB3 rare (about one a week), so the likely result is the clinic.
