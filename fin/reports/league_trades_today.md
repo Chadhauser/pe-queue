@@ -37,3 +37,16 @@
 | 2026-12-07 | WFC | sell | 31 | 80.569355 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-07 | DE | sell | 3 | 660.72 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
 | 2026-12-07 | GM | sell | 29 | 84.21 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
+| 2026-12-07 | LUV | sell | 54 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-07 | TSLA | sell | 6 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-07 | MARA | sell | 533 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-07 | TGT | sell | 14 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-07 | VZ | sell | 50 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-07 | WMT | sell | 19 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-07 | AMZN | sell | 9 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-07 | CCL | sell | 87 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-07 | C | sell | 21 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-07 | COST | sell | 2 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-07 | CAT | sell | 4 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-07 | BAC | sell | 53 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-07 | JPM | sell | 7 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
