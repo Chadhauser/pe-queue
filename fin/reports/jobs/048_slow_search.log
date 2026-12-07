@@ -1,0 +1,63 @@
+instruments offered: 117 {'CURRENCY': 68, 'CFD': 28, 'METAL': 21}
+daily files on disk: 117
+S rows 415202 instruments 117 {'bond': 1, 'commodity': 8, 'currency': 68, 'metal': 21, 'share index': 19} days 3686 2013-01-01 to 2026-12-02
+universe S: ways tested 60480 | passing 37 | 117 markets, 3686 days, one decision a day at the daily close, entry at the next open, spread plus financing for every night held
+do          hold   
+BUY         10 days    12
+            2 days      1
+            20 days    12
+            3 days      2
+            5 days      8
+            one day     1
+SELL SHORT  20 days     1
+             at                                                                     facts         do    hold  days  per_day  trades_month  net_bps  half1  half2    t  usd_month
+the daily close                                                      {"which": "USD/TRY"}        BUY 20 days  3589      1.0          20.4    150.0   94.3  204.0 5.32       6133
+the daily close                                                      {"which": "EUR/TRY"}        BUY 20 days  3589      1.0          20.4    131.8   68.4  193.3 5.00       5389
+the daily close   {"place in the last year's range": "near the high", "which": "USD/TRY"}        BUY 20 days  2242      1.0          12.8    201.2  189.0  207.0 4.63       5139
+the daily close {"place in the last 20 days' range": "near the high", "which": "USD/TRY"}        BUY 20 days  1958      1.0          11.2    209.1  179.1  222.9 4.47       4664
+the daily close   {"place in the last year's range": "near the high", "which": "EUR/TRY"}        BUY 20 days  2219      1.0          12.6    181.0  148.3  198.5 4.41       4576
+the daily close                                                   {"which": "US Nas 100"}        BUY 20 days  3578      1.0          20.4     90.0   80.0   99.8 3.74       3671
+the daily close                           {"today's range": "normal", "which": "EUR/TRY"}        BUY 20 days  2475      1.0          14.1    121.4   64.3  177.2 4.24       3424
+the daily close                           {"today's range": "normal", "which": "USD/TRY"}        BUY 20 days  2126      1.0          12.1    131.0   78.5  205.8 3.94       3174
+the daily close                                                      {"which": "TRY/JPY"} SELL SHORT 20 days  3549      1.0          20.2     73.4   41.3  105.5 3.91       2969
+the daily close                              {"last 60 days": "rose", "which": "EUR/TRY"}        BUY 20 days  1400      1.0           8.0    182.0  136.9  228.7 3.84       2903
+the daily close                              {"last 20 days": "rose", "which": "USD/TRY"}        BUY 20 days  1219      1.0           6.9    175.9  140.3  208.0 3.78       2444
+the daily close                                                      {"which": "USD/TRY"}        BUY 10 days  3599      1.0          20.5     56.2   28.8   82.6 5.53       2304
+the daily close   {"place in the last year's range": "near the high", "which": "USD/TRY"}        BUY 10 days  2252      1.0          12.8     78.0   64.7   84.3 4.78       2001
+the daily close                              {"last 60 days": "rose", "which": "USD/TRY"}        BUY 20 days  1140      1.0           6.5    145.1  138.8  154.6 3.78       1885
+the daily close                              {"last 20 days": "flat", "which": "EUR/TRY"}        BUY 20 days  1130      1.0           6.4    145.5  113.2  183.3 3.59       1873
+the daily close {"place in the last 20 days' range": "near the high", "which": "USD/TRY"}        BUY 10 days  1968      1.0          11.2     82.3   77.5   84.6 4.63       1847
+the daily close                                                      {"which": "EUR/TRY"}        BUY 10 days  3599      1.0          20.5     43.3   13.9   71.6 5.18       1774
+the daily close                                                   {"which": "US Nas 100"}        BUY 10 days  3588      1.0          20.4     43.3   38.6   48.0 3.70       1772
+the daily close   {"place in the last year's range": "near the high", "which": "EUR/TRY"}        BUY 10 days  2229      1.0          12.7     65.7   50.9   73.5 4.69       1667
+the daily close                           {"today's range": "normal", "which": "USD/TRY"}        BUY 10 days  2129      1.0          12.1     49.1   23.7   85.0 4.54       1190
+the daily close {"place in the last 20 days' range": "near the high", "which": "EUR/TRY"}        BUY 10 days  1566      1.0           8.9     64.5   30.0   85.9 3.61       1150
+the daily close                           {"today's range": "normal", "which": "EUR/TRY"}        BUY 10 days  2484      1.0          14.2     37.9   10.5   64.5 4.52       1074
+the daily close                              {"last 60 days": "rose", "which": "EUR/TRY"}        BUY 10 days  1401      1.0           8.0     65.4   50.5   80.9 4.08       1045
+the daily close                              {"last 20 days": "rose", "which": "USD/TRY"}        BUY 10 days  1219      1.0           6.9     73.7   57.7   88.0 3.94       1023
+the daily close                                                   {"which": "US Nas 100"}        BUY  5 days  3593      1.0          20.5     20.9   17.8   23.9 3.66        855
+the daily close {"place in the last 20 days' range": "near the high", "which": "USD/TRY"}        BUY  5 days  1973      1.0          11.2     25.1   25.6   24.8 4.67        563
+the daily close   {"place in the last year's range": "near the high", "which": "USD/TRY"}        BUY  5 days  2257      1.0          12.9     21.6   13.8   25.3 4.72        556
+the daily close                              {"last 20 days": "flat", "which": "EUR/TRY"}        BUY 10 days  1136      1.0           6.5     42.9   35.7   51.1 3.61        555
+the daily close                                                   {"which": "US Nas 100"}        BUY  3 days  3595      1.0          20.5     11.7    9.4   13.9 3.65        478
+the daily close   {"place in the last year's range": "near the high", "which": "EUR/TRY"}        BUY  5 days  2234      1.0          12.7     13.0    7.5   15.9 4.80        331
+
+passers by market: {'USD/TRY': 16, 'EUR/TRY': 14, 'US Nas 100': 6, 'TRY/JPY': 1}
+passers by hold: {'20 days': 13, '10 days': 12, '5 days': 8, '3 days': 2, 'one day': 1, '2 days': 1}
+---- league table rebuilt
+# Financial league table
+
+Ways of earning tested: 1,045,973 | passing: 363 | on the practice account from this table: 15 (plus the 8 earlier rules)
+
+One test for all: real prices, entry two minutes after the signal, real costs, profit after costs in both halves of history, 200+ separate days.
+
+| universe | ways tested | passing |
+|---|---|---|
+| big shares and funds | 217,710 | 241 |
+| small companies | 4,685 | 63 |
+| crypto | 285,446 | 0 |
+| currencies and gold | 283,906 | 11 |
+| slow, held for days: currencies, metals, commodities, indices | 60,480 | 37 |
+| futures day trades | 193,746 | 11 |
+rules on paper: 15
+exit=0 secs=196
