@@ -1,0 +1,102 @@
+__pycache__
+af_daily.log
+af_daily.py
+alpaca
+archive.log
+bsp_daily.log
+bsp_daily.py
+crumbs
+duka
+events
+integrity.log
+integrity_suite.py
+integrity_suite.py.bak_411
+integrity_suite.py.bak_721
+integrity_suite.py.bak_770
+integrity_suite.py.bak_770_liq_20261207
+integrity_suite.py.bak_773
+integrity_suite.py.bak_rep1956
+ledger.log
+oanda
+paper_ledger.py
+tape_archive.py
+yf1m
+/root/pe-data/__pycache__/ 5 items, 56K: af_daily.cpython-312.pyc bsp_daily.cpython-312.pyc integrity_suite.cpython-312.pyc paper_ledger.cpython-312.pyc tape_archive.cpython-312.pyc 
+/root/pe-data/alpaca/ 108 items, 1.3G: AAL AAPL ABBV ADBE AFRM AMC AMD AMGN AMZN ARKK ARM AVGO 
+/root/pe-data/crumbs/ 3 items, 107M: daily_all.parquet earnings_dates.json universe_small.csv 
+/root/pe-data/duka/ 4 items, 11M: EURUSD GBPUSD STATUS USATECHIDXUSD 
+/root/pe-data/events/ 1 items, 8.0K: fomc.csv 
+/root/pe-data/oanda/ 6 items, 334M: AUD_USD EUR_USD GBP_USD USD_CAD USD_JPY XAU_USD 
+/root/pe-data/yf1m/ 6 items, 4.5M: CL_F.parquet ES_F.parquet EURUSD_X.parquet GBPUSD_X.parquet GC_F.parquet NQ_F.parquet 
+---- loader
+/root/pe-fin/:
+total 252
+drwxr-xr-x  6 root root  4096 Nov 16 11:06 .
+drwx------ 80 root root  4096 Dec  7 08:51 ..
+drwxr-xr-x  2 root root  4096 Dec  5 20:32 __pycache__
+-rw-r--r--  1 root root   481 Nov  4 13:10 alpaca_load.py
+-rw-r--r--  1 root root  2953 Nov  4 13:10 alpaca_pull.py
+-rw-r--r--  1 root root  3013 Nov  4 13:10 alpaca_stocks.py
+drwxr-xr-x  3 root root  4096 Nov 16 15:31 bot
+-rw-r--r--  1 root root 10899 Dec  7 00:15 crypto_pull.log
+-rw-r--r--  1 root root  2358 Nov 10 08:26 crypto_pull.py
+-rw-r--r--  1 root root  3675 Nov  4 13:10 duka_1m.py
+-rw-r--r--  1 root root  8666 Dec  6 20:23 duka_daemon.log
+-rw-r--r--  1 root root  3701 Nov  4 13:10 duka_daemon.py
+-rw-r--r--  1 root root   353 Nov  4 13:10 duka_load.py
+-rwxr-xr-x  1 root root   487 Oct 30 10:12 duka_loop.sh
+-rw-r--r--  1 root root  5205 Nov  4 13:10 fin_lib.py
+-rw-r--r--  1 root root  5656 Nov 13 23:40 fin_paper.log
+-rw-r--r--  1 root root  9115 Nov  4 13:10 fin_paper.py
+-rw-r--r--  1 root root  7495 Oct 26 17:09 fin_paper_v1.bak
+-rw-r--r--  1 root root  8825 Oct 27 11:30 fin_paper_v2.bak
+-rw-r--r--  1 root root  7063 Dec  7 08:00 fin_watchdog.log
+-rw-r--r--  1 root root  1407 Nov  4 13:10 fin_watchdog.py
+-rw-r--r--  1 root root   309 Nov  4 13:10 findb.py
+-rw-r--r--  1 root root  4833 Dec  5 20:32 fvt_nq.py
+-rw-r--r--  1 root root  5529 Nov  4 13:10 grammar_sweep.py
+-rw-r--r--  1 root root  4866 Nov  5 09:34 mechanisms.py
+drwxr-xr-x  6 root root  4096 Nov 16 15:56 mt5
+-rw-r--r--  1 root root   384 Nov 10 09:24 oanda_load.py
+-rw-r--r--  1 root root  8063 Dec  5 00:30 oanda_pull.log
+-rw-r--r--  1 root root  2681 Nov 14 16:10 oanda_pull.py
+-rw-r--r--  1 root root  3341 Nov  4 13:10 orb_mc.py
+-rw-r--r--  1 root root  4392 Dec  5 20:32 orb_nq.py
+-rw-r--r--  1 root root  4041 Nov  4 13:10 orb_qqq.py
+-rw-r--r--  1 root root  4175 Nov  4 13:10 orb_slices.py
+-rw-r--r--  1 root root  5178 Nov  4 13:10 orb_stocks.py
+drwxr-xr-x  5 root root  4096 Nov 16 14:33 team
+-rw-r--r--  1 root root  5498 Nov  4 13:10 tqqq_test.py
+-rw-r--r--  1 root root 16470 Dec  6 23:50 yf1m.log
+-rw-r--r--  1 root root   687 Nov  4 13:10 yf1m_collect.py
+
+/root/pe-fin/team:
+total 1608
+drwxr-xr-x  5 root root    4096 Nov 16 14:33 .
+drwxr-xr-x  6 root root    4096 Nov 16 11:06 ..
+drwxr-xr-x  2 root root    4096 Nov 16 13:57 __pycache__
+-rw-r--r--  1 root root     682 Nov 13 23:31 alpaca_daily.log
+-rw-r--r--  1 root root    1860 Nov  6 07:52 alpaca_daily.py
+-rw-r--r--  1 root root   17550 Nov 15 02:36 crumbs_pull.log
+-rw-r--r--  1 root root    3769 Nov 15 16:18 crumbs_pull.py
+-rwxr-xr-x  1 root root    1466 Nov 16 13:52 diag.sh
+-rw-r--r--  1 root root    3149 Nov  5 10:00 fade_spike.py
+-rw-r--r--  1 root root   10155 Nov 16 13:52 fin_team.py
+-rw-r--r--  1 root root    1592 Nov 16 13:52 fomc_dates.py
+-rw-r--r--  1 root root   73240 Nov 16 14:07 http.log
+-rw-r--r--  1 root root   67447 Nov 16 13:52 hypotheses.json
+-rw-r--r--  1 root root    3046 Nov 16 13:52 ig_client.py
+-rw-r--r--  1 root root    2395 Nov 16 13:52 ig_cost_probe.py
+-rw-r--r--  1 root root      64 Nov 16 14:38 ig_probe.log
+-rw-r--r--  1 root root    2834 Nov 14 16:45 mc_lucid.py
+import os, pandas as pd
+BASE='/root/pe-data/oanda'
+def load(inst):
+    d=f"{BASE}/{inst}"; fs=sorted(f for f in os.listdir(d) if f.endswith('.parquet')) if os.path.isdir(d) else []
+    if not fs: return pd.DataFrame(columns=['open','high','low','close','spread','ticks','volume'])
+    b=pd.concat(pd.read_parquet(f"{d}/{f}") for f in fs).sort_index(); return b[~b.index.duplicated()]
+---- instruments on the practice account
+loader names: ['BASE', 'load', 'os', 'pd']
+EUR_USD rows 2548054 2020-01-01 22:00:00+00:00 to 2026-12-04 21:58:00+00:00 ['open', 'high', 'low', 'close', 'spread', 'volume', 'ticks'] step 0 days 00:01:00
+/root/pe-fin/oanda_pull.py
+exit=0 secs=4
