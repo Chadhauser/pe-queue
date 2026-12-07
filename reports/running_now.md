@@ -43,3 +43,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 782 started 06:58 UTC 07 Dec: card session: 1 | other sessions: 2 | free memory 8 GB
 783 queued 07:46 UTC 07 Dec: watcher job waiting behind the card build: 1 | card session alive: 0
 784 queued (two-slot queue) 07:48 UTC 07 Dec: why-it-loses session alive: 0 | all sessions: 2
+785 queued (two-slot queue) 07:54 UTC 07 Dec: sport-signals session alive: 0 | why784 alive: 0 | watch783 alive: 1
