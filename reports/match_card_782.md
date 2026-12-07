@@ -15,7 +15,7 @@
 - "The market expected" uses the market's price turned into a goal chance on past games. The raw reading said 46% when goals came 22% of the time, so it is not shown.
 - Read only: own Linux user and own database login, network limited to this machine, no exchange login, key or order code. It writes only its notes table.
 - Link: free certificate on the server address; anything without the 48-character token gets a plain 404. Only ports 80/443 (the certificate server) are new outside; the card listens on localhost only; the server firewall is off, as before. Under 40 MB of memory.
-- Watched by the mechanic (process and heartbeat) and the asker (5-minute heartbeat). Restarts by itself.
+- Watched by the mechanic and the asker (5-minute heartbeat); restarts by itself.
 
 ## Replay proof (Part C): Athletic Bilbao v Real Madrid, 6 Dec, 1-1 (goals at 16:27:50 and 16:33:08)
 | moment (UTC) | top line | signal | Real Madrid back/lay (fair) | Over 2.5 back/lay, fair, gap per £100 | prices / signal age |
@@ -31,26 +31,17 @@
 Every price, fair price, gap, score and age was checked against the tape by separate queries and arithmetic: 64 PASS, 0 FAIL. The gaps shown are real but sit in splits where our fair price only ties the market, so the top line correctly says "Nothing here". A later row injected one second after the replay clock is not used (test 5).
 
 ## Demo game (invented teams and figures)
-States: gap, no gap, stale, no fair price, signal HIGH, NORMAL, LOW, final score. Two notes on over 2.5, final 2-1:
-- Win: back £10 at 4.20. Gross 10 x 3.20 = £32.00, commission 2% = £0.64, profit £31.36.
-- Loss: lay £10 at 4.30. Gross -10 x 3.30 = -£33.00, no commission on a loss, profit -£33.00. Together on one market the net is -£1.00, so no commission.
+States: gap, no gap, stale, no fair price, signal HIGH, NORMAL, LOW, final score. Two notes on over 2.5, final 2-1. Win: back £10 at 4.20. Gross 10 x 3.20 = £32.00, commission 2% = £0.64, profit £31.36. Loss: lay £10 at 4.30. Gross -10 x 3.30 = -£33.00, no commission on a loss, profit -£33.00. Together on one market the net is -£1.00, so no commission.
 
 ## Tests (all PASS; output in /root/pe-card/proof/test_run.txt)
 1 every write outside its notes refused (14 of 14) | 2 no order code, no login, no key | 3 token: with 200, without, wrong or short 404 | 4 rate limit | 5 no look-ahead | 6 no future clock | 7 fair price same as the existing engine | 8 gap and 9 settlement match hand answers | 10 note saved, edited, settled, soft-deleted | 11 refresh without reload | 12 stale turns red | 13 top-line rule, grey line read from the gate | 14 phone width 390 px rendered | 15 restart after a kill | 16 memory 35 MB | 17 token in no report or log.
-From outside the server, three checkers (France, Israel, Poland) reached the address over HTTPS (404 without the token, as designed).
+Outside the server, three checkers (France, Israel, Poland) reached the address over HTTPS (404 without the token, as designed).
 
 ## Faults found trying to break it, all fixed
-1. Just after a goal, a price taken before the goal gave a fake +71 per £100 gap. Now no pre-suspension price is used and fair prices pause 2 minutes after one.
-2. The test browser silently widened to 500 px and hid sideways overflow. Now rendered at a true 390 px and the layout narrowed.
-3. Saved page copies held the token (now scrubbed).
-4. Commission was worked per note, not per market (fixed).
-5. Five requests at once could fail (fixed).
-6. Demo notes entered real profit (fixed).
-7. The 4-second refresh wiped a half-typed note (fixed).
+(1) Just after a goal, a price taken before it gave a fake +71 per £100 gap: no pre-suspension price is used now and fair prices pause 2 minutes after one. (2) The test browser silently widened to 500 px and hid overflow: now a true 390 px, layout narrowed. (3) Saved page copies held the token: scrubbed. (4) Commission was per note, not per market: fixed. (5) Five requests at once could fail: fixed. (6) Demo notes entered real profit: fixed. (7) The 4-second refresh wiped a half-typed note: fixed.
 
 ## Honest limits
-- In play, only match odds and over/under 2.5 are recorded every second. Other markets come from the 2-minute book, so their age often shows red.
-- Games appear about 90 minutes before kick-off; later ones are listed without prices.
+- In play only match odds and over/under 2.5 are recorded every second; other markets come from the 2-minute book, so their age often shows red. Games appear about 90 minutes before kick-off; later ones are listed without prices.
 - Money: neither closer nor further. This is a screen; it records his own trades with Betfair's result. The nearest candidate to the gate is unchanged.
 
 What I need from you: one decision. The signal is written once a minute, so under the 30-second rule its age shows red for half of each minute. Keep 30 s, or allow 75 s for the signal only?
