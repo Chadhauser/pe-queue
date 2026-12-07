@@ -50,3 +50,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 789 started 15:18 UTC 07 Dec: fix session: 1 | signals785: 0 | clinic: 0 | queue: 2026-12-07 15:18:02 alive 0 queued 0 started 0 
 790 15:20 UTC 07 Dec: rule 790 in brief: 1
 791 started 18:02 UTC 07 Dec: pin session: 1
+792 started 19:48 UTC 07 Dec: reset session: 1 | pin 791 still running: 0
