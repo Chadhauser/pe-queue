@@ -1,4 +1,3 @@
-2026-12-03 15:50:07 K4 exit TOYO
 2026-12-03 15:50:08 K4 exit ONEW
 2026-12-03 15:50:09 K4 exit SPRY
 2026-12-03 15:50:10 K4 exit NMAX
@@ -58,3 +57,4 @@
 2026-12-07 09:35:08 POST /orders -> 403 {'available': '0', 'code': 40310000, 'existing_qty': '22', 'held_for_orders': '22', 'message': 'insufficient qty available for order (requested: 50, available: 
 2026-12-07 09:35:12 POST /orders -> 403 {'available': '0', 'code': 40310000, 'existing_qty': '12', 'held_for_orders': '12', 'message': 'insufficient qty available for order (requested: 50, available: 
 2026-12-07 09:38:23 ORB PROTECT fill 644.216842 risk 1.25x planned, kept 30 of 38 shares, stop/target order -> 200
+2026-12-07 15:00:05 M7B no signal -0.81%

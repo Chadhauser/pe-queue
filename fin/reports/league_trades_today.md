@@ -58,3 +58,13 @@
 | 2026-12-07 | OXY | buy | 45 | 54.86 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-07 | PLTR | buy | 14 | 176.267858 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-07 | PDD | buy | 28 | 86.87 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
+| 2026-12-07 | PFE | sell | 87 | 28.73 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | V | sell | 5 | 434.03 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | NFLX | sell | 42 | 58.91 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | RIOT | sell | 142 | 17.51 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | PG | sell | 14 |  | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | AMGN | sell | 5 | 479.93 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | AMC | sell | 764 | 3.27 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | TLT | sell | 31 | 80.59 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | WYNN | sell | 30 | 83.2 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | RCL | sell | 7 | 325.64 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
