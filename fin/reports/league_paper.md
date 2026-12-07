@@ -1,6 +1,6 @@
 # League rules on the practice account (paper only)
 
-updated 2026-12-07 11:40 New York
+updated 2026-12-07 12:30 New York
 
 | rule | in one sentence | settled trades | of 100 | profit $ | open now |
 |---|---|---|---|---|---|
@@ -16,7 +16,7 @@ updated 2026-12-07 11:40 New York
 | L23a968 | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold to the close. | 21 | 21% | +135.09 | 3 |
 | Lbff817 | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold to the close, stop at a quarter of a normal day's range. | 4 | 4% | -18.20 | 1 |
 | L416401 | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold two hours. | 0 | 0% | +0.00 | 0 |
-| Ld4a100 | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "gap up" and against the market is "much stronger than the market"; hold overnight to the next open. | 0 | 0% | +0.00 | 0 |
+| Ld4a100 | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "gap up" and against the market is "much stronger than the market"; hold overnight to the next open. | 0 | 0% | +0.00 | 1 |
 | L6d3cf8 | At 15:00 New York time, sell short any of the 105 big shares and funds where first five minutes is "tiny" and market so far (S&P 500 fund) is "market down"; hold overnight to the next open. | 0 | 0% | +0.00 | 0 |
 | L3a5384 | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold to the close, stop at a quarter and bank at half a normal day's range. | 0 | 0% | +0.00 | 0 |
 
