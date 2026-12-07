@@ -50,3 +50,6 @@
 | 2026-12-07 | CAT | sell | 4 | 566.97 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-07 | BAC | sell | 53 | 46.61 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-07 | JPM | sell | 7 | 316.0 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-07 | ARKK | buy | 35 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-07 | AFRM | buy | 39 | 63.47 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-07 | GE | buy | 7 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
