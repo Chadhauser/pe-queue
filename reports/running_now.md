@@ -38,3 +38,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 775 started 07:58 UTC 06 Dec: order 775 in brief: 1 | passers session: 1 | grid cron: 3 lines | last league run file: /root/pe-sports/grid/trial.log 
 776 started 09:06 UTC 06 Dec: disk guard on | map765 folder 92G | disk free 510G | football map session: 1 | passers session: 1
 779 started 05:14 UTC 07 Dec: rule 779 in brief: 1 | clinic session: 1 | other sessions: 2 | free memory 11 GB | disk free 478G
+780 started 05:16 UTC 07 Dec: rule 780 in brief: 1 | reliability session: 1 | disk free 478G
