@@ -5,25 +5,25 @@
 | time | share | side | shares | in | out | why | result $ | rule |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-04 | MGM | sell | 75 | 33.0 | 33.07 | time | -5.25 | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
-| 2026-12-04 | LUV | sell | 53 | 47.001887 | open | time |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-04 | VZ | sell | 51 | 48.61 | open | time |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-04 | LUV | sell | 53 | 47.001887 | 46.976038 | time | 1.37 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-04 | VZ | sell | 51 | 48.61 | 49.275098 | time | -33.92 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-04 | ABBV | sell | 8 | 289.22 | 291.67 | time | -19.6 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-04 | F | sell | 210 | 11.87 | open | time |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-07 | WMT | buy | 19 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-07 | GOOGL | buy | 8 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-07 | CRM | buy | 13 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-07 | PG | buy | 14 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-07 | COST | buy | 2 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-07 | MSFT | buy | 5 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-07 | PEP | buy | 17 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-07 | MCD | buy | 8 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-07 | V | buy | 5 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-07 | T | buy | 106 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-07 | SHOP | buy | 16 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-07 | JD | buy | 95 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-07 | BABA | buy | 28 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-07 | SQQQ | buy | 53 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-07 | KO | buy | 25 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-07 | MA | buy | 3 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-07 | META | buy | 3 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-07 | TMUS | buy | 14 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-04 | F | sell | 210 | 11.87 | 12.022857 | time | -32.1 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-07 | META | buy | 3 | 655.62 | 648.27 | stop | -22.05 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-07 | WMT | buy | 19 | 128.23 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-07 | GOOGL | buy | 8 | 289.955 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-07 | CRM | buy | 13 | 185.14 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-07 | PG | buy | 14 | 177.356428 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-07 | COST | buy | 2 | 1116.63 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-07 | MSFT | buy | 5 | 458.446 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-07 | PEP | buy | 17 | 139.16 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-07 | MCD | buy | 8 | 287.49875 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-07 | V | buy | 5 | 436.76 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-07 | T | buy | 106 | 23.441415 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-07 | SHOP | buy | 16 | 151.18 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-07 | JD | buy | 95 | 26.127895 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-07 | BABA | buy | 28 | 87.162143 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-07 | SQQQ | buy | 53 | 46.71 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-07 | KO | buy | 25 | 96.49 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-07 | MA | buy | 3 | 678.553333 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-07 | TMUS | buy | 14 | 172.73 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
