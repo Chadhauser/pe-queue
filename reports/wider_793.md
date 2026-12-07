@@ -1,28 +1,44 @@
-# 793: wider shortlist. Part C (the bench) is live; A, B, D follow in this file
+# 793: more rules (the bench), goal signal on the right lines, signal as a filter, a next-ten-minutes fair price (7 Dec, final)
 
-**Bottom line (7 Dec, 20:05 UTC):** there are now 11 more rules on forward paper, called the bench. They are all from the football map's 30 strongest hills. Each was positive on 2024-26 games the map never chose on, none is a lay at 5.0 or longer, and each passed the score-label check that caught FB2. They are frozen exactly as found and trade on the one-minute book's real best price through the repaired hourly forward loop. Real money: £0. Paper: FB1 is at 13 of 100. The bench starts at 0 tonight. Its first orders come from tomorrow's games.
-**Closer to real money?** Yes. Each bench rule is a separate route to the gate, and paper costs nothing. A bench rule moves up to the shortlist at 30 settled orders with both halves positive. At 5-80 orders a day for the busy ones (BENCH-03, -05, -10, -11 on the 6 Dec replay), that could happen by about 10-12 Dec.
+**Bottom line:** 11 more rules have been on forward paper since 19:57 UTC (the bench, part C), so 13 football rules are now trading on paper, up from 2. The goal signal and the new fair price were tested properly on every recorded signal day (21 Nov-6 Dec, 1,897 matches), across 1,578 versions in total. **None cleared its luck line on unseen days, so nothing new goes into the watcher (no WATCH-2) tonight.** The plain answer to Peter: the quiet-call gap is real, but the market has already priced it on the lines we can trade, and what is left is smaller than the gap between back and lay. Real money £0. Nearest to the gate: FB1, 13 of 100; the 11 bench rules, 0 of 30 each (first orders from 8 Dec games).
 
-## Which of the 30 went on the bench
-| Hills | Count | What happened |
-|---|---|---|
-| Negative on unseen 2024-26 | 14 | Not benched (condition i) |
-| Already on paper (FB1, FB3) | 2 | Stay on the shortlist |
-| FB2: score-label fault | 1 | Stopped on 7 Dec. The check re-flags it: its price band shows up in 2.3% of recorded-day minutes at its state, against 17% in history |
-| Same bet as another hill (under 1.5 back at 5-10 = over 1.5 lay at 1.11-1.25, same minutes, state and exit) | 2 | Merged into BENCH-02 and BENCH-06. I kept the lay side because it was stronger on unseen data and its gate is 100, not 1,000 |
-| **On the bench** | **11** | BENCH-01 to BENCH-11 (table in `reports/shortlist.md`, section "Bench") |
+## C. The bench (pushed 20:06 UTC, `shortlist.md` has the "Bench" table)
+| Of the map's 30 strongest hills | Count |
+|---|---|
+| Positive on unseen 2024-26 at real-book prices, not a lay at 5.0+, passed the FB2-kind score-label check | 13 → **11 bench rules** (2 pairs were the same bet from both sides, merged) |
+| Already on paper (FB1, FB3) / FB2 data fault (check re-flags it: 2.3% of recorded minutes v 17% of history) / negative on unseen | 2 / 1 / 14 |
+Caught on the way: bands are set on the mid price but filled at the real best lay, so BENCH-05 would have laid at up to 6.00. The forward program now refuses every lay at 5.0+ (`fwd_765.py`, backup kept). **This changes existing behaviour:** today's one FB2 order (lay at 8.40, -£10) breached the rule and is dropped. FB2 was already stopped.
 
-## Score-label check (the FB2 kind), recorded days 18 Nov-7 Dec
-| Rule | Recorded trades | Next line already at 1.10 or shorter (label missed a goal) | Share of state in band, recorded v history |
-|---|---|---|---|
-| BENCH-01..11 | 36-1,063 each | 0 in 10 rules; 3 of 81 (3.7%) in BENCH-02 | 0.86-1.45 of history's share (FB2: 0.13) |
-| Control FB1 / FB2 | 202 / 4 | 0 / 0 | 0.98 / **0.13 (flagged)** |
+## A. Signal state x the line just above the score (taken at the one-minute book's real best price)
+| What | Result |
+|---|---|
+| Tried | 3 states x full-time and first-half line x goals in x 6 minute bands x back/lay over/under x 6 exits: 1,730 cells, 1,304 with 30+ matches; 472,071 priced orders |
+| Luck line (best of 1,304 no-edge versions, same bets) | t 3.3 typical (5.5 worst). The best real cell reaches t 1.9. **0 finalists, 0 pass** |
+| Best on choose days → unseen | HIGH, first half at 0-0, minutes 15-30, lay over 0.5, out when the signal changes: +7.6 → **-4.7** on 259 unseen (halves -2.0 / -5.8) |
+| **Does LOW reach a price?** No. First-half line: over priced 21.5% at the best back, came 17.6%. But laying it is mostly at 5.0+ (barred), and backing the under pays 83.8% for 82.4% (**-2.5 per £100**). Full-time line: under priced 31.8%, came 31.4% (-2.6) | The "20% v 10%" compared the signal with the over 2.5 price turned into a ten-minute rate. On the line actually traded, the market is already close |
+790 line: lay/back over/under on every state → 1,304 cells, 6 exits, 3 states, 6 minute bands, 2 markets → best unseen -4.7 → **LEFT** (the price already holds what v3 knows; the spread eats the rest). **Offered orders could not be tested:** trades on these lines were first recorded today at 15:28 UTC. Test due 14 Dec, on 7 days of trades.
 
-## Tests
+## B. The signal as a filter on FB1 and the 30 hills
+| What | Result |
+|---|---|
+| FB1's 178 recorded-day orders by state at entry | HIGH 138 (+4.6), NORMAL 1, **LOW 0**, no call 39 (-9.9). Forward (live signal): HIGH 7 (+30.1), NORMAL 5 (-8.8). At 0-0 before half time v3 is never LOW, so **FB1-Q cannot trade and is not frozen** |
+| Every state filter on every hill, chosen on older days, judged on the newest third | 180 versions, 14 finalists, luck line +8.5 lift. 1 cleared: BENCH-05 only where the signal had **no call**: 90 unseen orders, +11.2 (halves +28.7 / +5.6), all 5 days positive |
+| Sceptic check on that one | "No call" meant "not on the one-second recorder". With the live signal (the one a forward rule would use), those orders lose **-23.9 on 28**. A coverage effect, not a signal. **LEFT**. Next door: test it as a money-matched filter on 2019-26 history, 9 Dec |
+
+## D. Fair price for "goal in the next 10 minutes" → fair price for the line above the score
+| Version (unseen 2-6 Dec, 46,000 calls, 636 matches) | Splits where it is closer to the result than the market |
+|---|---|
+| v3 calibrated, full override of the market's next ten minutes | **0 of 6** (LOW first half: market 13.0%, came 10.6%, fair 7.7%: right direction, overshoots) |
+| Repaired (rule 779): the signal's weight fitted on choose days (HIGH 0.25, LOW 0.10, NORMAL 0.05) | **1 of 6** (NORMAL full time; log-loss gain 0.0002, too small to trade) |
+| Used as a trade (back when fair x best back beats 0/2/5%, 4 exits) | 48 cells, best choose t 1.19 v luck line 2.21: **0 finalists** |
+Not put on the match card. Rule 755 says a fair price is not shown or used where it does not beat the market. The code is ready (`wide793/fair10.py`, model saved) if it later does.
+
+## Tests and sceptic pass
 | Check | Result | Evidence |
 |---|---|---|
-| Fault check flags FB2 and passes FB1 (known answers) | PASS | bench_check.csv: FB2 ratio 0.13, FB1 0.98 |
-| Bench rules fill and settle in the forward program | PASS | Sandbox replay of 6 Dec with the freeze moved back: 2-88 orders per rule, all settled by Betfair's result (wide793/bench_sandbox_0612.csv). These orders are not counted as forward orders |
-| No lay at 5.0 or longer | **FAIL found, then fixed** | The bands are chosen on the mid price but filled at the real best lay, so BENCH-05 laid up to 6.00 in the sandbox. `fwd_765.py` now refuses any lay at 5.0 or longer, for every rule (.bak_793 kept). After the fix the top price was 4.80. **Change to existing behaviour:** today's single FB2 order (Gardnersville, lay at 8.40, -£10) breached the rule and is dropped from forward.csv. FB2 was already stopped |
-| Live loop picks the bench up; shortlist shows the Bench table | PASS | fwd_765 run at 20:00: 11 BENCH rows written; shortlist.py compiles and prints the table |
-| Memory | PASS | Fault check peak 0.4 GB; forward run 1.2 GB (under 2.5 GB) |
+| 10 known-answer sums (back/lay held and closed, 2% commission, barred lay exit, exit lookup, fair = market when signal agrees) | PASS 10/10 | `wide793/test_793.py` |
+| One real order by hand (lay over 2.5 at 3.85, min 85, held) | PASS | +34.39 by hand, +34.386 by program |
+| Luck line sane | FAIL found, fixed | The first two lines redrew results on early exits, whose missing exit price is caused by the goal, and read t 12 for pure noise. Replaced with a resample of each cell's own returns (t 3.3) |
+| Later prices / suspension / wrong score label | PASS | Entry is always the next minute's book. Mid must be fresh; no exit in 5 min = held to result. 29,994 calls (22%) dropped where the score feed and price detector disagree, plus 234 where the next line was already decided (the gap rule skips the second check: at most 234 calls) |
+| One league / one day (B05 no-call) | PASS on both, failed live | Leave-one-day-out +8.6 to +15.0; holds within the minor-league tier; fails on the live signal |
+| Memory / disk | PASS | Peak 1.2 GB per process; scratch 362 MB, listed in scratch_done.list |
