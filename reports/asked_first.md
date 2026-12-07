@@ -1,10 +1,10 @@
-BROKEN NOW: golfrec (last output 5 h 50 min ago (limit 240 min while events are on)); honest_check (last output 9837 days ago (limit 1560 min))
-As of 07 Dec 03:25 UK. The asker checks 76 things every 5 min, plus 43 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+BROKEN NOW: golfrec (last output 6 h 10 min ago (limit 240 min while events are on)); honest_check (last output 9837 days ago (limit 1560 min))
+As of 07 Dec 03:45 UK. The asker checks 76 things every 5 min, plus 43 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 10.6 GB at 00:56Z; biggest process 2.0 GB (papertrader.py) at 00:15Z; kills: 0 server-wide, 0 inside a capped box; swap 1.8 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 7 breakdowns (0 critical, 7 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: league_py 3 h 35 min. Missed target: league_py (fixed after 215.0 min (target 60)); papertrader (fixed after 89.2 min (target 60)); h758_dl_py (still broken, 200 min); golfrec (still broken, 135 min).
+LAST 24 H: 7 breakdowns (0 critical, 7 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: league_py 3 h 35 min. Missed target: league_py (fixed after 215.0 min (target 60)); papertrader (fixed after 89.2 min (target 60)); h758_dl_py (still broken, 220 min); golfrec (still broken, 155 min).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, v3_recorder.
 Daily (the last line of each day; today updates every pass):
-- Mon 07 Dec: 7 breakdowns (0 critical, 7 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: league_py 3 h 35 min. Missed target: league_py (fixed after 215.0 min (target 60)); papertrader (fixed after 89.2 min (target 60)); h758_dl_py (still broken, 200 min); golfrec (still broken, 135 min).
+- Mon 07 Dec: 7 breakdowns (0 critical, 7 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: league_py 3 h 35 min. Missed target: league_py (fixed after 215.0 min (target 60)); papertrader (fixed after 89.2 min (target 60)); h758_dl_py (still broken, 220 min); golfrec (still broken, 155 min).
 - Sun 06 Dec: 7 breakdowns (0 critical, 7 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: league_py 3 h 35 min. Missed target: tennisscore (fixed after 60.1 min (target 60)); league_py (fixed after 215.0 min (target 60)).
 - Sat 05 Dec: 5 breakdowns (0 critical, 5 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 6, ESPN facts 0. Slowest fix: s755fbou 41 min. Missed target: h759_dl_py (still broken, 290 min).
 
@@ -23,13 +23,19 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- h758_dl_py [first seen 07 Dec 00:35, new]: last output 4 h 55 min ago (limit 120 min while events are on). Tried: nothing yet. Next: handed to the watchman's repair slot (rule 770 ledger).
-- golfrec [first seen 07 Dec 01:35, new]: last output 5 h 50 min ago (limit 240 min while events are on). Tried: fix_tried: stopped its python process [3320597] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 20 min after: stopped its python process [3320597] so its own wr / session_started: minor repair session started (pid 3169149, 60 min, brief /root/pe-asker/sessions / session_ended: repair session ended and the output is still not fresh: last output 4 h 34 min a. Next: two repairs failed today: escalated once to Peter (rule 770).
-- honest_check [first seen 07 Dec 03:05, new]: last output 9837 days ago (limit 1560 min). Tried: fix_tried: ran its restart command: cd /root/pe-sports/grid && nohup nice -n 10 python3 -W . Next: restarted, checking it came back.
+- h758_dl_py [first seen 07 Dec 00:35, new]: last output 5 h 15 min ago (limit 120 min while events are on). Tried: nothing yet. Next: handed to the watchman's repair slot (rule 770 ledger).
+- golfrec [first seen 07 Dec 01:35, new]: last output 6 h 10 min ago (limit 240 min while events are on). Tried: fix_tried: stopped its python process [3320597] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 20 min after: stopped its python process [3320597] so its own wr / session_started: minor repair session started (pid 3169149, 60 min, brief /root/pe-asker/sessions / session_ended: repair session ended and the output is still not fresh: last output 4 h 34 min a. Next: two repairs failed today: escalated once to Peter (rule 770).
+- honest_check [first seen 07 Dec 03:05, new]: last output 9837 days ago (limit 1560 min). Tried: fix_tried: ran its restart command: cd /root/pe-sports/grid && nohup nice -n 10 python3 -W  / fix_failed: still not fresh 20 min after: ran its restart command: cd /root/pe-sports/grid & / session_started: minor repair session started (pid 3318472, 60 min, brief /root/pe-asker/sessions. Next: a repair session is on it now.
+- input:795aea4857 [first seen 07 Dec 03:45, new]: breaks.md 2026-12-07T03:40: memory: research loop over 3 GB on 2026-12-06: run_league.sh 5.2 GB at 19:20Z (league.py). Tried: nothing yet. Next: a repair session starts in the next free slot.
+- input:38ff4f2a7b [first seen 07 Dec 03:45, new]: breaks.md 2026-12-07T03:40: run_speed_nightly.sh 3.6 GB at 07:33Z (xxall.py). Tried: nothing yet. Next: a repair session starts in the next free slot.
+- input:c30ba1362c [first seen 07 Dec 03:45, new]: breaks.md 2026-12-07T03:40: snapshot-bash-1796543894537-l0fky2.sh 3.6 GB at 08:32Z (cmp_cache.py). Tried: nothing yet. Next: a repair session starts in the next free slot.
+- input:3f6b59b5d3 [first seen 07 Dec 03:45, new]: breaks.md 2026-12-07T03:40: cal_chain_d6.sh 3.3 GB at 04:23Z (ignore). Tried: nothing yet. Next: a repair session starts in the next free slot.
+- input:f9632a26ad [first seen 07 Dec 03:45, new]: breaks.md 2026-12-07T03:40: run_grid_recorded.sh 3.1 GB at 15:32Z (grid_recorded.py). Tried: nothing yet. Next: a repair session starts in the next free slot.
+- input:46420c1f61 [first seen 07 Dec 03:45, new]: breaks.md 2026-12-07T03:40: guard.sh 3.0 GB at 06:27Z (crowd2.py) (order 741 nightly check). Tried: nothing yet. Next: a repair session starts in the next free slot.
 
 NEXT 3 HOURS
-- tennis: 6 events start (first 04:10). Recorded now, of those inside each feed's window: tennis prices 6/6
-- cricket: 2 events start (first 03:30). Recorded now, of those inside each feed's window: cricket prices 2/2
+- tennis: 8 events start (first 04:10). Recorded now, of those inside each feed's window: tennis prices 8/8
+- cricket: 1 events start (first 04:00). Recorded now, of those inside each feed's window: cricket prices 1/1
 - Kick-offs in the last 3 h: 2 of 2 football matches had a stream price at the off (2 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
@@ -46,5 +52,5 @@ FIRE DRILL 2026-W49 (three things frozen on purpose; targets critical: noticed 5
 - mbvol (minor): frozen 07:20:55, noticed +19.1 min, first fix +24.2 min, fixed +29.1 min: PASS
 - iptape (critical, re-test): frozen 07:51:03, noticed +3.0 min, first fix +4.1 min, fixed +6.0 min: PASS
 
-Checks: database 41/100 connections, up since 03 Dec 05:29; disk 512 GB free; memory 12.4 GB free; clock synced yes (+0.2 s v Betfair); Betfair login 02:45.
-Watchman/breaks lines read this pass: 1; ack
+Checks: database 42/100 connections, up since 03 Dec 05:29; disk 512 GB free; memory 12.6 GB free; clock synced yes (+0.2 s v Betfair); Betfair login 02:45.
+Watchman/breaks lines read this pass: 7; ack; open; open; open; open; open; open
