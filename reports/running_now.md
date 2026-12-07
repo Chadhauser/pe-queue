@@ -44,3 +44,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 783 queued 07:46 UTC 07 Dec: watcher job waiting behind the card build: 1 | card session alive: 0
 784 queued (two-slot queue) 07:48 UTC 07 Dec: why-it-loses session alive: 0 | all sessions: 2
 785 queued (two-slot queue) 07:54 UTC 07 Dec: sport-signals session alive: 0 | why784 alive: 0 | watch783 alive: 1
+786 status 09:30 UTC 07 Dec: why784 alive 0 | signals785 alive 0 | clinic alive 1 | all run_ sessions: run_clinic779.sh  | queue: done enqueue780 heartbeat log queue runner780.lock runner780.sh running status  | last sessions.log: card 782 session ended 2026-12-07 07:37 exit 0;watch 783 session ended 2026-12-07 09:20 exit 0;
