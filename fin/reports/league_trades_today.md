@@ -62,7 +62,7 @@
 | 2026-12-07 | V | sell | 5 | 434.03 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
 | 2026-12-07 | NFLX | sell | 42 | 58.91 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
 | 2026-12-07 | RIOT | sell | 142 | 17.51 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
-| 2026-12-07 | PG | sell | 14 |  | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | PG | sell | 14 | 176.941428 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
 | 2026-12-07 | AMGN | sell | 5 | 479.93 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
 | 2026-12-07 | AMC | sell | 764 | 3.27 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
 | 2026-12-07 | TLT | sell | 31 | 80.59 | open |  |  | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
