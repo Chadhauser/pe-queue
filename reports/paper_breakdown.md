@@ -1,4 +1,4 @@
-# Paper record: trades against bets - Mon 07 Dec 2026 19:15 UK
+# Paper record: trades against bets - Mon 07 Dec 2026 19:55 UK
 
 Counted from the restart (21 Nov 2026 18:40 UK) only. Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
 
@@ -8,12 +8,12 @@ Settled paper bets, each bet counted once (the same bet from several rules once)
 |---|---|---|---|
 | Sat 05 Dec | 82 bets, £2,451 staked, -£508, -20.7 per £100 | 36 bets, £1,146 staked, -£592, -51.7 per £100 | 0 |
 | Sun 06 Dec | 5,434 bets, £165,256 staked, +£2,297, +1.4 per £100 | 3,276 bets, £110,932 staked, -£6,431, -5.8 per £100 | 0 |
-| Mon 07 Dec | 1,114 bets, £31,451 staked, -£780, -2.5 per £100 | 867 bets, £25,060 staked, +£115, +0.5 per £100 | 414 |
-| All | 6,630 bets, £199,157 staked, +£1,009, +0.5 per £100 | 4,179 bets, £137,137 staked, -£6,907, -5.0 per £100 | 414 |
+| Mon 07 Dec | 1,124 bets, £31,729 staked, -£820, -2.6 per £100 | 867 bets, £25,060 staked, +£115, +0.5 per £100 | 469 |
+| All | 6,640 bets, £199,435 staked, +£968, +0.5 per £100 | 4,179 bets, £137,137 staked, -£6,907, -5.0 per £100 | 469 |
 
 | Sport | TRADES | BETS |
 |---|---|---|
-| football | 6,254 bets, £186,829 staked, -£607, -0.3 per £100 | 3,981 bets, £129,403 staked, -£6,503, -5.0 per £100 |
+| football | 6,264 bets, £187,106 staked, -£648, -0.3 per £100 | 3,981 bets, £129,403 staked, -£6,503, -5.0 per £100 |
 | cricket | 5 bets, £197 staked, -£2, -0.9 per £100 | 0 bets, £0 staked, £0, - per £100 |
 | tennis | 5 bets, £200 staked, -£126, -63.1 per £100 | 41 bets, £1,838 staked, +£267, +14.6 per £100 |
 | horse racing | 366 bets, £11,932 staked, +£1,744, +14.6 per £100 | 157 bets, £5,897 staked, -£672, -11.4 per £100 |
@@ -42,8 +42,8 @@ Ten rules that made most:
 - way 9042: In British and Irish horse racing win markets, one minute before the start, when a selection's price has shortened by 10% or more since five minutes before the start, back it (ride the crowd) and close it thirty seconds before the start. TRADE; 19 orders, £499 staked, +£1,198; league test -5.8 per £100.
 - way 4496: On Betfair, in football first-half goals over or under 0.5 markets, lay a selection rated a 70-80% chance 1 hour before and back it again in the first third of play. TRADE; 140 orders, £3,643 staked, +£1,139; league test +3.8 per £100.
 
-Of the total -£5,899: BETS -£6,907; outsiders (entry price 5.0 or longer, trades and bets) -£3,862; trades whose exit was missed -£1,040. (These overlap: an outsider can be a bet.)
-TRADES: 41% of 6,710 exits filled (1,007 only in part); a position was open 67 minutes on average (31 when the exit filled, 92 when it was held to the result).
+Of the total -£5,939: BETS -£6,907; outsiders (entry price 5.0 or longer, trades and bets) -£3,862; trades whose exit was missed -£1,014. (These overlap: an outsider can be a bet.)
+TRADES: 41% of 6,736 exits filled (1,020 only in part); a position was open 67 minutes on average (30 when the exit filled, 92 when it was held to the result).
 
-Bank book (£2,000, TRADES only, limits on), by day placed: Sat 05 +£40.91 (23 taken, 0 open, 61 skipped); Sun 06 -£62.96 (36 taken, 0 open, 5914 skipped); Mon 07 -£113.20 (38 taken, 0 open, 1476 skipped). Bank now £1,864.75.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£664.73 on 1,981 settled, £56,511 staked (-1.2 per £100), 414 open; since the restart (21 Nov 2026 18:40 UK) -£5,898.55 on 10,809 settled, £336,295 staked (-1.8 per £100).
+Bank book (£2,000, TRADES only, limits on), by day placed: Sat 05 +£40.91 (23 taken, 0 open, 61 skipped); Sun 06 -£62.96 (36 taken, 0 open, 5914 skipped); Mon 07 -£113.20 (38 taken, 0 open, 1500 skipped). Bank now £1,864.75.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£705.17 on 1,991 settled, £56,788 staked (-1.2 per £100), 469 open; since the restart (21 Nov 2026 18:40 UK) -£5,938.99 on 10,819 settled, £336,572 staked (-1.8 per £100).
