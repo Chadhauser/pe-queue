@@ -41,3 +41,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 780 started 05:16 UTC 07 Dec: rule 780 in brief: 1 | reliability session: 1 | disk free 478G
 781 started 05:20 UTC 07 Dec: scratch session: 1 | disk free 478G
 782 started 06:58 UTC 07 Dec: card session: 1 | other sessions: 2 | free memory 8 GB
+783 queued 07:46 UTC 07 Dec: watcher job waiting behind the card build: 1 | card session alive: 0
