@@ -1,4 +1,4 @@
-# Paper record: trades against bets - Mon 07 Dec 2026 15:28 UK
+# Paper record: trades against bets - Mon 07 Dec 2026 15:38 UK
 
 Counted from the restart (21 Nov 2026 18:40 UK) only. Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
 
@@ -8,12 +8,12 @@ Settled paper bets, each bet counted once (the same bet from several rules once)
 |---|---|---|---|
 | Sat 05 Dec | 82 bets, £2,451 staked, -£508, -20.7 per £100 | 36 bets, £1,146 staked, -£592, -51.7 per £100 | 0 |
 | Sun 06 Dec | 5,431 bets, £165,226 staked, +£2,279, +1.4 per £100 | 3,275 bets, £110,922 staked, -£6,435, -5.8 per £100 | 0 |
-| Mon 07 Dec | 496 bets, £13,085 staked, -£18, -0.1 per £100 | 398 bets, £11,584 staked, -£1,404, -12.1 per £100 | 289 |
-| All | 6,009 bets, £180,763 staked, +£1,753, +1.0 per £100 | 3,709 bets, £123,652 staked, -£8,432, -6.8 per £100 | 289 |
+| Mon 07 Dec | 499 bets, £13,122 staked, -£21, -0.2 per £100 | 398 bets, £11,584 staked, -£1,404, -12.1 per £100 | 305 |
+| All | 6,012 bets, £180,799 staked, +£1,750, +1.0 per £100 | 3,709 bets, £123,652 staked, -£8,432, -6.8 per £100 | 305 |
 
 | Sport | TRADES | BETS |
 |---|---|---|
-| football | 5,676 bets, £169,862 staked, +£176, +0.1 per £100 | 3,537 bets, £117,138 staked, -£6,965, -5.9 per £100 |
+| football | 5,679 bets, £169,898 staked, +£173, +0.1 per £100 | 3,537 bets, £117,138 staked, -£6,965, -5.9 per £100 |
 | tennis | 5 bets, £200 staked, -£126, -63.1 per £100 | 30 bets, £1,333 staked, +£122, +9.1 per £100 |
 | cricket | 5 bets, £197 staked, -£2, -0.9 per £100 | 0 bets, £0 staked, £0, - per £100 |
 | horse racing | 323 bets, £10,504 staked, +£1,705, +16.2 per £100 | 142 bets, £5,181 staked, -£1,588, -30.7 per £100 |
@@ -42,8 +42,8 @@ Ten rules that made most:
 - way 9042: In British and Irish horse racing win markets, one minute before the start, when a selection's price has shortened by 10% or more since five minutes before the start, back it (ride the crowd) and close it thirty seconds before the start. TRADE; 19 orders, £499 staked, +£1,198; league test -7.5 per £100.
 - way 4496: On Betfair, in football first-half goals over or under 0.5 markets, lay a selection rated a 70-80% chance 1 hour before and back it again in the first third of play. TRADE; 140 orders, £3,643 staked, +£1,139; league test +1.6 per £100.
 
-Of the total -£6,679: BETS -£8,432; outsiders (entry price 5.0 or longer, trades and bets) -£4,691; trades whose exit was missed +£630. (These overlap: an outsider can be a bet.)
-TRADES: 39% of 6,054 exits filled (845 only in part); a position was open 69 minutes on average (32 when the exit filled, 93 when it was held to the result).
+Of the total -£6,682: BETS -£8,432; outsiders (entry price 5.0 or longer, trades and bets) -£4,691; trades whose exit was missed +£627. (These overlap: an outsider can be a bet.)
+TRADES: 39% of 6,064 exits filled (850 only in part); a position was open 69 minutes on average (32 when the exit filled, 93 when it was held to the result).
 
-Bank book (£2,000, TRADES only, limits on), by day placed: Sat 05 +£40.91 (23 taken, 0 open, 61 skipped); Sun 06 -£62.96 (36 taken, 0 open, 5911 skipped); Mon 07 -£100.59 (37 taken, 0 open, 702 skipped). Bank now £1,877.37.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1,422.20 on 894 settled, £24,670 staked (-5.8 per £100), 289 open; since the restart (21 Nov 2026 18:40 UK) -£6,678.58 on 9,718 settled, £304,415 staked (-2.2 per £100).
+Bank book (£2,000, TRADES only, limits on), by day placed: Sat 05 +£40.91 (23 taken, 0 open, 61 skipped); Sun 06 -£62.96 (36 taken, 0 open, 5911 skipped); Mon 07 -£100.59 (37 taken, 0 open, 714 skipped). Bank now £1,877.37.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1,425.55 on 897 settled, £24,706 staked (-5.8 per £100), 305 open; since the restart (21 Nov 2026 18:40 UK) -£6,681.93 on 9,721 settled, £304,451 staked (-2.2 per £100).
