@@ -68,11 +68,11 @@
 | football | 01:07 | Guadalajara v Monterrey | Over 1.5 Goals | lay | taken | 1.33 | £91.11 | lost | -£15.07 | 65080 | trade |
 | football | 01:07 | Guadalajara v Monterrey | Draw or Away | back | taken | 2.12 | £50.00 | won | +£54.88 | 64683 | bet |
 | football | 01:07 | Guadalajara v Monterrey | Guadalajara | back | taken | 1.87 | £47.43 | lost | -£39.60 | 11363 | trade |
-| football | 01:07 | Guadalajara v Monterrey | Under 0.5 Goals | back | taken | 3.25 | £50.00 | lost | -£50.00 | 1978 | trade |
+| football | 01:07 | Guadalajara v Monterrey | Over 0.5 Goals | lay | taken | 1.44 | £113.64 | lost | -£50.00 | 2692 | trade |
 | football | 01:07 | Guadalajara v Monterrey | Guadalajara | lay | taken | 1.89 | £56.18 | won | +£55.06 | 3328 | bet |
 | football | 01:07 | Guadalajara v Monterrey | Under 2.5 Goals | back | taken | 1.12 | £50.00 | won | +£5.88 | 3273 | trade |
-| football | 01:07 | Guadalajara v Monterrey | Over 0.5 Goals | lay | taken | 1.44 | £113.64 | lost | -£50.00 | 2692 | trade |
 | football | 01:07 | Guadalajara v Monterrey | Yes | back | taken | 1.87 | £50.00 | won | +£42.63 | 3337 | trade |
+| football | 01:07 | Guadalajara v Monterrey | Under 0.5 Goals | back | taken | 3.25 | £50.00 | lost | -£50.00 | 1978 | trade |
 | football | 01:07 | Guadalajara v Monterrey | Yes | both sides | offered | 1.87 | £51.07 | lost | -£0.93 | 279 | trade |
 | football | 01:10 | Vancouver Whitecaps v San Jose Earthquakes | Any Other Home Win | back | taken | 1.98 | £7.31 | won | +£1.43 | 11067 | trade |
 | football | 01:10 | Vancouver Whitecaps v San Jose Earthquakes | Vancouver Whitecaps | back | taken | 1.17 | £50.00 | won | +£8.33 | 1081 | bet |
@@ -130,7 +130,8 @@
 | football | 03:59 | Guadalajara v Monterrey | Under 2.5 Goals | back | taken | 1.67 | £50.00 | won | +£24.31 | 11680 | trade |
 | tennis | 04:21 | S D  Dev v V Kamput | S D Prajwal Dev | back | taken | 1.22 | £50.00 | won | +£10.78 | 449 | bet |
 | tennis | 04:21 | Jo Simundza v Yan  Chen | Josip Simundza | back | taken | 1.17 | £50.00 | won | +£8.33 | 449 | bet |
+| tennis | 06:55 | Karan  Singh v Bouzige | Moerani Bouzige | back | taken | 1.33 | £50.00 | open | - | 627 | bet |
 
-Today's total: +£236.62 on 130 settled of 130 trades; running total since the restart (21 Nov 2026 18:40 UK), rules on paper only: -£2,053.94.
+Today's total: +£236.62 on 130 settled of 131 trades; running total since the restart (21 Nov 2026 18:40 UK), rules on paper only: -£2,053.94.
 Bank book (£2,000, trades only, limits on): today -£26.90, since the restart (21 Nov 2026 18:40 UK) -£48.95, bank now £1,951.05, skipped 5,987.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£236.62 on 130 settled, £4,998 staked (+4.7 per £100), 0 open; since the restart (21 Nov 2026 18:40 UK) -£4,972.25 on 8,945 settled, £284,556 staked (-1.7 per £100).
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£236.62 on 130 settled, £4,998 staked (+4.7 per £100), 1 open; since the restart (21 Nov 2026 18:40 UK) -£4,972.25 on 8,945 settled, £284,556 staked (-1.7 per £100).

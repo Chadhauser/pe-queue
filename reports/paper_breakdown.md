@@ -1,4 +1,4 @@
-# Paper record: trades against bets - Mon 07 Dec 2026 06:52 UK
+# Paper record: trades against bets - Mon 07 Dec 2026 07:02 UK
 
 Counted from the restart (21 Nov 2026 18:40 UK) only. Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
 
@@ -8,8 +8,8 @@ Settled paper bets, each bet counted once (the same bet from several rules once)
 |---|---|---|---|
 | Sat 05 Dec | 82 bets, £2,451 staked, -£508, -20.7 per £100 | 36 bets, £1,146 staked, -£592, -51.7 per £100 | 0 |
 | Sun 06 Dec | 5,422 bets, £165,030 staked, +£2,348, +1.4 per £100 | 3,275 bets, £110,932 staked, -£6,457, -5.8 per £100 | 0 |
-| Mon 07 Dec | 54 bets, £2,157 staked, +£255, +11.8 per £100 | 76 bets, £2,841 staked, -£19, -0.7 per £100 | 0 |
-| All | 5,558 bets, £169,638 staked, +£2,096, +1.2 per £100 | 3,387 bets, £114,918 staked, -£7,068, -6.2 per £100 | 0 |
+| Mon 07 Dec | 54 bets, £2,157 staked, +£255, +11.8 per £100 | 76 bets, £2,841 staked, -£19, -0.7 per £100 | 1 |
+| All | 5,558 bets, £169,638 staked, +£2,096, +1.2 per £100 | 3,387 bets, £114,918 staked, -£7,068, -6.2 per £100 | 1 |
 
 | Sport | TRADES | BETS |
 |---|---|---|
@@ -46,4 +46,4 @@ Of the total -£4,972: BETS -£7,068; outsiders (entry price 5.0 or longer, trad
 TRADES: 40% of 5,558 exits filled (771 only in part); a position was open 70 minutes on average (33 when the exit filled, 94 when it was held to the result).
 
 Bank book (£2,000, TRADES only, limits on), by day placed: Sat 05 +£40.91 (23 taken, 0 open, 61 skipped); Sun 06 -£62.96 (36 taken, 0 open, 5901 skipped); Mon 07 -£26.90 (35 taken, 0 open, 25 skipped). Bank now £1,951.05.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£236.62 on 130 settled, £4,998 staked (+4.7 per £100), 0 open; since the restart (21 Nov 2026 18:40 UK) -£4,972.25 on 8,945 settled, £284,556 staked (-1.7 per £100).
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£236.62 on 130 settled, £4,998 staked (+4.7 per £100), 1 open; since the restart (21 Nov 2026 18:40 UK) -£4,972.25 on 8,945 settled, £284,556 staked (-1.7 per £100).
