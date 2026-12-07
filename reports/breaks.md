@@ -631,3 +631,5 @@
 - 2026-12-07T08:25 fin: Peter 7 Dec "Yes, start them". League passers on paper widened from the 12 busiest to every distinct passer trading 40+ times a month (cap 24, 8 held overnight). New league universe F: same-day trades in seven markets with a futures twin, futures costs. Smoke test on random prices: 137,102 ways tested, 0 passing. Job fin 045.
 
 - 2026-12-07T08:45 fin: Peter 7 Dec asked for slower currency rules (own small account, not a prop firm) and the same test on commodities. New slow search (fin/league/slow.py): every market the currency practice account offers, one decision a day, held 1 to 20 days, spread plus nightly financing. Smoke test on random prices: 12,012 ways, 0 passing. Job fin 048.
+2026-12-07T11:58 BREAK: placer (dry) stopped for the UK day 2026-12-07: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+2026-12-07T15:22 HEALED:  committed stray edits and pulled;

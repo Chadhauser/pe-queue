@@ -1,4 +1,4 @@
-# 789 step 1: why the three football-map rules showed 0 forward trades (7 Dec 2026, ~16:45 UTC)
+# 789 step 1: why the three football-map rules showed 0 forward trades (7 Dec 2026, 15:20 UTC)
 
 **Bottom line: the forward loop never looked at a single match.** The rules were not starved of data. FB1 had **10 trades** after the freeze (9 on Sun 6 Dec, 1 so far on Mon 7 Dec) that the loop should have written. Two date bugs in `/root/pe-sports/map765/bin/fwd_765.py` threw them away. FB2 and FB3 had none, for their own reasons, set out below.
 
@@ -15,7 +15,7 @@
 | 6 Dec | FB1 lay FH o0.5 m35-39 | 258 (168) | 111 | 94 | 12 | 12 | **9**, +1.0 per £100 | 0 |
 | 6 Dec | FB2 lay FH o1.5 m40-44 | 258 (168) | 110 | 23 | 0 | 0 | 0 | 0 |
 | 6 Dec | FB3 back o1.5 m55-59 | 258 (168) | 142 | 52 | 36 | 0 | 0 | 0 |
-| 7 Dec (to 16:30) | FB1 | 52 | 15 | 13 | 1 | 1 | **1**, +69 | 0 |
+| 7 Dec (to 15:15 UTC) | FB1 | 52 | 15 | 13 | 1 | 1 | **1**, +69 | 0 |
 | 7 Dec | FB2 | 52 | 17 | 1 | 0 | 0 | 0 | 0 |
 | 7 Dec | FB3 | 52 | 20 | 5 | 3 | 0 | 0 | 0 |
 
