@@ -1,10 +1,3 @@
-2026-12-03 15:50:08 K4 exit ONEW
-2026-12-03 15:50:09 K4 exit SPRY
-2026-12-03 15:50:10 K4 exit NMAX
-2026-12-03 15:50:11 K4 exit TSSI
-2026-12-03 15:50:12 K4 exit FNKO
-2026-12-03 15:51:03 K4 new ['DLX', 'CD', 'CAL', 'LE', 'XXI', 'GRFS', 'ALVO', 'VLGEA', 'NAVI']
-2026-12-03 15:52:48 K7 new ['XERS', 'PEPG', 'VCEL', 'AZTA']
 2026-12-03 15:55:21 GET /positions/BLBD -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-03 15:55:21 GET /positions/TMS -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-03 15:55:26 GET /positions/SILC -> 404 {'code': 40410000, 'message': 'position does not exist'}
@@ -58,3 +51,10 @@
 2026-12-07 09:35:12 POST /orders -> 403 {'available': '0', 'code': 40310000, 'existing_qty': '12', 'held_for_orders': '12', 'message': 'insufficient qty available for order (requested: 50, available: 
 2026-12-07 09:38:23 ORB PROTECT fill 644.216842 risk 1.25x planned, kept 30 of 38 shares, stop/target order -> 200
 2026-12-07 15:00:05 M7B no signal -0.81%
+2026-12-07 15:50:03 K4 exit SHOE
+2026-12-07 15:50:04 K4 exit CENTA
+2026-12-07 15:50:05 K4 exit CENT
+2026-12-07 15:50:06 K4 exit NOAH
+2026-12-07 15:51:14 K4 new ['BKV', 'BBW', 'AGPU', 'IMUX', 'KRUS', 'ZUMZ', 'INBK', 'PHAT', 'CDZI', 'FIP']
+2026-12-07 15:52:00 K7 exit ATEN
+2026-12-07 15:52:01 K7 exit GRDN
