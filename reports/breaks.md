@@ -633,3 +633,4 @@
 - 2026-12-07T08:45 fin: Peter 7 Dec asked for slower currency rules (own small account, not a prop firm) and the same test on commodities. New slow search (fin/league/slow.py): every market the currency practice account offers, one decision a day, held 1 to 20 days, spread plus nightly financing. Smoke test on random prices: 12,012 ways, 0 passing. Job fin 048.
 2026-12-07T11:58 BREAK: placer (dry) stopped for the UK day 2026-12-07: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
 2026-12-07T15:22 HEALED:  committed stray edits and pulled;
+2026-12-07T15:57 BREAK: memory: cache.py (pid 369110) holds 5.2 GB, over the 5 GB line (order 741 memory guard)
