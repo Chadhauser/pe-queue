@@ -1,8 +1,3 @@
-2026-12-03 15:55:21 GET /positions/TMS -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-03 15:55:26 GET /positions/SILC -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-03 15:55:30 GET /positions/AOUT -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-03 15:55:31 GET /positions/ABTC -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-03 15:55:34 GET /positions/CBIO -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-03 15:55:35 GET /positions/WW -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-03 15:55:35 GET /positions/AYA -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-03 15:55:36 GET /positions/FWDI -> 404 {'code': 40410000, 'message': 'position does not exist'}
@@ -58,3 +53,8 @@
 2026-12-07 15:52:00 K7 exit ATEN
 2026-12-07 15:52:01 K7 exit GRDN
 2026-12-07 15:52:58 K7 new []
+2026-12-07 15:55:14 GET /positions/CHPT -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-07 15:55:17 GET /positions/ADTN -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-07 15:55:18 GET /positions/HNRG -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-07 15:55:21 GET /positions/FWDI -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-07 15:55:21 GET /positions/UNIT -> 404 {'code': 40410000, 'message': 'position does not exist'}
