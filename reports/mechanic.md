@@ -1,2 +1,3 @@
 - 2026-11-27T14:18Z stale: realchecks - checks.heartbeat was 29929810 min old (limit 130): stopped [none], restarted [1553071 ]
 - 2026-11-30T11:40Z stale: trial - trial_today.md was 49 min old (limit 45): stopped [4164081 ], restarted [3669299 ]
+- 2026-12-07T00:40Z stale: papertrader - trades_today.md was 49 min old (limit 45): stopped [406559 ], restarted [3038544 ]
