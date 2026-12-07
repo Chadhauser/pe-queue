@@ -1,0 +1,29 @@
+#!/bin/bash
+# 780 (Mon 7 Dec 2026 05:14, Peter): "why are things breaking down and not working still". Causes read off the asker page:
+# slow fixes that wait for things to come back, false alarms, too many research sessions at once, research files eating disk.
+B=/root/pe-builder; F=$B/BRIEF_league.md
+grep -q 'STANDING RULE 780' $F || cat >> $F <<'EOF'
+STANDING RULE 780 (Peter, 7 Dec 2026: "why are things breaking down and not working still"). (a) AT MOST TWO research sessions run at once; a third waits in a queue (/root/pe-builder/queue780) and starts when a slot frees; recorders, the league loop, paper trader, settling, the asker and repairs are not research and are never queued. (b) Every research session works in blocks under 2.5 GB a process and writes no working file set over 10 GB; when it ends it lists its scratch files in /root/pe-builder/scratch_done.list. (c) A new program that writes to the database or must keep running is registered with the mechanic and the asker by the session that creates it, in the same hour. (d) The fixer acts at first notice: a restart on the first failed check, a repair session on the second; "came back by itself" after the target time is a missed fix. (e) A check that cries wolf is a fault in the check and is fixed the day it is seen.
+EOF
+cat > $B/BRIEF_reliable780.md <<'EOF'
+You are a Builder on Peter Edwards' trading server, 7 Dec 2026. Read /root/pe-builder/BRIEF_league.md first (hard rules; rules 770 and 780). Paper only; never an order call; nothing in /root/pe-real touched; NOTHING DELETED (list scratch files, do not remove them); under 2 GB; do not disturb recorders or the running research sessions (clinic779 and whatever else is running). Report reports/reliable_780.md, bottom line first, one table: problem | cause | fix | proof; under 45 lines.
+Peter, 7 Dec 05:14: "why are things breaking down and not working still". reports/asked_first.md today shows 8 minor breakdowns in 24 h, 0 critical, no feed minutes lost, but: league 3 h 35 min, paper trader 89 min and golf 185 min to fix against a 60-minute target, each "came back by itself" or with no first fix; "honest_check last output 9837 days ago"; h758_dl_py and h759_dl_py listed for days; memory notes from breaks.md filed as breakdowns; breaks.md lines "motor_sport / darts / boxing / american_football silent 6 hours on ip_tape" and "no bot bets in 6 hours ... bot process not running" every hour; a memory kill inside the box most days; disk 515 GB free and about 80 GB a day going (6 days) on research working files.
+FIX EACH, with proof:
+1. SLOW FIXES: why did the asker wait on league_py, papertrader and golfrec (no fix command? "first fix -"?). Give every watched thing a working restart command; restart on the first failed check, repair session on the second; test by stopping a harmless watched thing in a fire drill and timing it. Also report the 05:00 UK fire drill of today: did it run, what did it find.
+2. FALSE ALARMS: honest_check (a missing or epoch-zero timestamp read as 9,837 days: fix the reader and the check, or retire it with the reason); h758_dl_py / h759_dl_py (finished one-off downloaders: retire, and stop one-off scripts in /root/pe-sports/history* and similar research folders being picked up as feeds); memory notes are not breakdowns (log them, do not open tickets); "silent 6 hours" only counts when that sport had open in-play markets in the window; "no bot bets ... bot process not running" refers to the old real bot that is off on purpose: retire the check, keep the one-placer check.
+3. TOO MUCH AT ONCE: build the two-slot research queue of rule 780(a): /root/pe-builder/queue780 with a small runner (cron every 2 min, flock) that starts the next queued run_*.sh when fewer than two research sessions are alive; a helper `enqueue780 <run script>`; document it in BRIEF_league.md in three lines so every future job uses it instead of nohup setsid. Do not stop anything running now.
+4. MEMORY: find what was killed in its box in the last 3 days and why (which script, what it loaded); fix the two worst so they work in blocks.
+5. DISK: table of research working folders (/root/pe-sports/map765, refine769, offer768, history758, history759, drip763, playbook764, golden766, passers775, clinic779, grid caches) with size, last write, whether its session has ended and whether any running program still reads it; mark which are regenerable scratch. DELETE NOTHING. Give the total that could be freed and the days of disk it buys; turn on compression where it costs nothing and deletes nothing (e.g. zstd of finished parquet/csv scratch, kept readable), and report days of disk left before and after. Did the 03:35 tape move run, and how much did it free?
+Commit and push: cd /root/pe-queue && git add reports && git commit -m "780: breakdowns - causes fixed, queue built, disk table" && git pull -q --no-rebase --no-edit; git push -q
+EOF
+cat > $B/run_reliable780.sh <<'SH'
+#!/bin/bash
+CL=$(cat /root/pe-watchman/claude_path); ts=$(date -u +%F_%H%M); mkdir -p /root/pe-sports/reliable780
+cd /root/pe-sports/reliable780 && timeout -k 60 10800 "$CL" -p "$(cat /root/pe-builder/BRIEF_reliable780.md)" --allowedTools "Bash,Read,Write,Edit,Glob,Grep" --max-turns 450 --output-format text > /root/pe-builder/runs/${ts}_reliable780.log 2>&1
+echo "reliable 780 session ended $(date -u '+%F %H:%M') exit $?" >> /root/pe-builder/sessions.log
+SH
+chmod +x $B/run_reliable780.sh
+nohup setsid $B/run_reliable780.sh > /dev/null 2>&1 < /dev/null &
+sleep 3
+echo "780 started $(date -u '+%H:%M UTC %d %b'): rule 780 in brief: $(grep -c 'STANDING RULE 780' $F) | reliability session: $(pgrep -fc "^/bin/bash $B/run_reliable780.sh") | disk free $(df -h / | awk 'NR==2{print $4}')" >> /root/pe-queue/reports/running_now.md
+cd /root/pe-queue && git add reports/running_now.md && git commit -q -m "780 started" && git pull -q --no-rebase --no-edit; git push -q
