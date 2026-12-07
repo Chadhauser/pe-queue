@@ -18,12 +18,12 @@
 | Rule | Unseen evidence | Forward settled | £ / per £100 | Halves | Days |
 |---|---|---|---|---|---|
 | FB1 lay FH over 0.5, 0-0, min 35-39, 2.00-3.00 | 4,875, +1.8 | 10 of 100 | +7.84 at £10 / +7.8 | -10.4 / +26.1 | 2 |
-| FB2 (stopped: data fault) | 894, +4.5 (false) | 0 | - | - | - |
 | FB3 back over 1.5, 0-0, min 55-59 | 148, +8.5 (weak) | 0 of 100 | - | - | - |
 | Way 3511 lay BTTS 40-50%, 10 min before | 2,546 league, +0.5 (2nd half -1.1) | 179 of 100 | +303 / +4.7 | +6.0 / +3.5 | 2 |
 | WATCH-1 | 379, +2.4 (below luck line) | 8 of 1,000 | -45 / -24.9 | -21.6 / -35.1 | 1 |
 | 784 draw offer | 128, +8.7 (below luck line) | judgement only, ~14 Dec | - | - | - |
-| Quiet-call trade | not built | - | - | - | - |
+
+Also listed: FB2 (stopped) and the quiet-call trade (not built yet).
 
 ## 4. Same family on history (`reports/family_789.md`)
 I searched 7,941 family cells in the existing cubes, out of 4.87 million in the whole map. 1,594 held on 2024-26 with more than 500 trades, and these merge into 84 groups. **Only 4 clear the luck line, and all 4 are FB1 or FB2 seen from one side of the book or the other.** Nothing new is frozen. The nearest miss, the same trade at minutes 25-29, is below its line (t 3.13 against 3.56).
@@ -36,8 +36,7 @@ I searched 7,941 family cells in the existing cubes, out of 4.87 million in the 
 | Re-running doesn't double orders | PASS | forward.csv had 15 lines before and after a second run |
 | Orders match Betfair's result | PASS, 4 of 4 | Ajax over 0.5 WINNER (our lay lost -100); Bilbao, Al-Wasl under WINNER (+47.8, +69); Bolivar over WINNER (-100) |
 | New recorder rows arriving, none dropped | PASS | 4 new market types in stream_ticks; no "left out" since 28 Nov |
-| Existing map765 tests | PASS | engine: 31 checks; real_eval: all |
-| Peak memory | PASS | forward run 1.2 GB; family search 390 MB |
+| Existing map765 tests; memory | PASS | engine 31 checks, real_eval all; peak 1.2 GB |
 
 **Things to know:** the recorder restart left a gap of about 100 seconds in all one-second data (around 15:28 UTC). The score feed gets the final score right only 79% of the time; it is the next item for the rule-752 work. FB1's 10 orders are far too few to judge yet.
 
