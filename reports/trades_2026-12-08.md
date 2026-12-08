@@ -9,7 +9,7 @@
 - 784 draw offer: forward 128 unseen recorded-day orders, +8.7 (luck line 14.2: NOT clear), judgement only, - per £100, halves -, - days
 - Quiet-call trade: not built; -
 
-Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80; 1 promoted to the shortlist so far.
+Search book: 272 rules on paper, 3,507 settled today, today's result -£5,649.84; 1 promoted to the shortlist so far.
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -897,7 +897,7 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 12:50 | Napoli U19 v Club Brugge U19 | Under 1.5 Goals | back | taken | 8.40 | £3.00 | won | +£1.72 | 65834 | trade |
 | football | 12:50 | Gokulam FC v Real Kashmir FC | Under 1.5 Goals | back | taken | 5.00 | £3.39 | won | +£13.29 | 65834 | trade |
 | football | 12:50 | Kigezi Homeboys FC v Ntugasaze FC | Under 3.5 Goals | back | taken | 1.37 | £5.00 | lost | -£1.38 | 65404 | trade |
-| football | 12:50 | SC Villa v NEC FC | Under 2.5 Goals | back | taken | 1.46 | £14.84 | won | +£6.69 | 58455 | bet |
+| horse racing | 12:50 | Punchestown 8th Dec | Cool Companion | back | taken | 2.84 | £10.96 | lost | -£6.24 | 56044 | trade |
 | football | 12:50 | Napoli U19 v Club Brugge U19 | Over 1.5 Goals | lay | taken | 1.14 | £65.00 | won | +£2.35 | 64100 | trade |
 | football | 12:50 | Roma U19 v Sporting CP U19 | Roma U19 | back | taken | 3.55 | £5.90 | lost | -£0.31 | 47 | trade |
 | football | 12:50 | SC Villa v NEC FC | NEC FC | back | taken | 3.30 | £2.96 | lost | -£0.21 | 47 | trade |
@@ -906,8 +906,8 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 12:50 | Kigezi Homeboys FC v Ntugasaze FC | No | lay | taken | 2.12 | £20.61 | won | +£20.20 | 3511 | bet |
 | football | 12:50 | Willem II U21 v Go Ahead Eagles U21 | Go Ahead Eagles U21 | back | taken | 6.60 | £2.00 | lost | -£0.11 | 47 | trade |
 | football | 12:50 | Napoli U19 v Club Brugge U19 | Home or Away | both sides | offered | 1.22 | £3.21 | lost | -£0.03 | 11223 | trade |
-| horse racing | 12:50 | Punchestown 8th Dec | Cool Companion | back | taken | 2.84 | £10.96 | lost | -£6.24 | 56044 | trade |
 | football | 12:50 | Roma U19 v Sporting CP U19 | Over 1.5 Goals | lay | taken | 1.22 | £47.00 | lost | -£10.18 | 64100 | trade |
+| football | 12:50 | SC Villa v NEC FC | Under 2.5 Goals | back | taken | 1.46 | £14.84 | won | +£6.69 | 58455 | bet |
 | football | 12:50 | SC Cambuur Leeuwarden U21 v FC Groningen U21 | Over 1.5 Goals | lay | taken | 1.14 | £21.00 | lost | -£2.94 | 64100 | trade |
 | football | 12:50 | Gokulam FC v Real Kashmir FC | Over 1.5 Goals | lay | taken | 1.26 | £192.31 | won | +£139.46 | 64100 | trade |
 | football | 12:50 | Gokulam FC v Real Kashmir FC | Yes | both sides | offered | 1.68 | £15.00 | won | +£1.46 | 11202 | trade |
@@ -1596,8 +1596,8 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 15:50 | Al Gharafa v Al Nassr | Al Nassr | back | taken | 1.08 | £50.00 | won | +£3.92 | 67498 | trade |
 | football | 15:50 | AL Shorta Baghdad v Quess East Bengal | Any Other Home Win | back | taken | 4.20 | £50.00 | lost | -£50.00 | 66035 | bet |
 | football | 15:50 | AL Shorta Baghdad v Quess East Bengal | Under 1.5 Goals | back | taken | 6.60 | £5.60 | won | +£0.67 | 65834 | trade |
-| football | 15:50 | AL Shorta Baghdad v Quess East Bengal | Over 2.5 Goals | back | taken | 1.48 | £2.08 | won | +£0.98 | 58455 | bet |
 | football | 15:50 | AL Shorta Baghdad v Quess East Bengal | Over 1.5 Goals | lay | taken | 1.19 | £199.64 | lost | -£22.93 | 64100 | trade |
+| football | 15:50 | AL Shorta Baghdad v Quess East Bengal | Over 2.5 Goals | back | taken | 1.48 | £2.08 | won | +£0.98 | 58455 | bet |
 | football | 15:50 | Al Gharafa v Al Nassr | Yes | both sides | offered | 1.68 | £50.00 | won | +£34.30 | 11202 | trade |
 | football | 15:50 | Al Gharafa v Al Nassr | Any Other Away Win | both sides | offered | 2.92 | £26.04 | lost | -£0.36 | 11190 | trade |
 | football | 15:50 | AL Shorta Baghdad v Quess East Bengal | No | lay | taken | 2.32 | £37.88 | lost | -£50.00 | 3511 | bet |
@@ -1619,11 +1619,11 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 15:56 | AL Shorta Baghdad v Quess East Bengal | The Draw | lay | offered | 3.10 | £2.77 | lost | -£5.81 | 70554 | bet |
 | football | 15:56 | National Bank v El Gounah | Over 2.5 Goals | back | taken | 1.34 | £50.00 | won | +£16.66 | 1167 | bet |
 | football | 15:57 | El Geish v Wadi Degla | Wadi degla | back | offered | 3.65 | £50.00 | lost | -£50.00 | 1123 | bet |
-| football | 15:58 | AL Shorta Baghdad v Quess East Bengal | AL Shorta Baghdad | back | taken | 1.40 | £50.00 | won | +£19.60 | 11932 | bet |
-| football | 15:58 | Al Gharafa v Al Nassr | Al Nassr | back | taken | 1.22 | £50.00 | won | +£10.78 | 11932 | bet |
-| football | 15:58 | Al Hussein v Al Seeb | Over 1.5 Goals | lay | taken | 3.10 | £23.81 | won | +£23.33 | 3584 | trade |
-| football | 15:58 | Al Hussein v Al Seeb | No | lay | taken | 2.10 | £45.45 | lost | -£32.50 | 3112 | trade |
 | football | 15:58 | Al Gharafa v Al Nassr | No | lay | taken | 2.42 | £35.21 | lost | -£14.79 | 3112 | trade |
+| football | 15:58 | Al Hussein v Al Seeb | No | lay | taken | 2.10 | £45.45 | lost | -£32.50 | 3112 | trade |
+| football | 15:58 | Al Hussein v Al Seeb | Over 1.5 Goals | lay | taken | 3.10 | £23.81 | won | +£23.33 | 3584 | trade |
+| football | 15:58 | Al Gharafa v Al Nassr | Al Nassr | back | taken | 1.22 | £50.00 | won | +£10.78 | 11932 | bet |
+| football | 15:58 | AL Shorta Baghdad v Quess East Bengal | AL Shorta Baghdad | back | taken | 1.40 | £50.00 | won | +£19.60 | 11932 | bet |
 | football | 15:58 | Al Gharafa v Al Nassr | 0 - 3 | back | offered | 11.50 | £4.19 | lost | -£4.19 | 4124 | bet |
 | football | 15:58 | Al Hussein v Al Seeb | 3 - 1 | back | offered | 17.00 | £2.89 | lost | -£2.89 | 4124 | bet |
 | football | 15:58 | AL Shorta Baghdad v Quess East Bengal | 2 - 0 | back | offered | 9.80 | £1.61 | lost | -£1.61 | 4124 | bet |
@@ -1632,17 +1632,17 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 15:58 | Rivers United FC v Doma United FC | Rivers United FC | back | taken | 1.15 | £13.05 | won | +£1.92 | 561 | bet |
 | football | 15:59 | Al Shabab v Al-Duhail SC | Under 1.5 Goals | back | taken | 2.66 | £50.00 | lost | -£50.00 | 11022 | trade |
 | football | 15:59 | Al Hussein v Al Seeb | Any Other Away Win | back | offered | 80.00 | £5.82 | lost | -£5.82 | 4124 | bet |
-| football | 16:00 | Nejmeh v Shabab Sahel | Over 1.5 Goals | lay | taken | 1.38 | £25.00 | lost | -£9.50 | 66004 | bet |
-| football | 16:00 | AZ Alkmaar U19 v Rangers U19 | Over 3.5 Goals | lay | taken | 2.08 | £29.19 | won | +£28.61 | 68809 | trade |
-| football | 16:00 | Nea Salamis v Karmiotissa Polemidion | Nea Salamis | back | taken | 1.69 | £50.00 | lost | -£0.58 | 11363 | trade |
 | football | 16:00 | AZ Alkmaar U19 v Rangers U19 | Under 5.5 Goals | back | taken | 1.16 | £23.00 | level | £0.00 | 69840 | trade |
-| football | 16:00 | Nea Salamis v Karmiotissa Polemidion | Over 1.5 Goals | lay | taken | 1.32 | £68.00 | won | +£66.64 | 66004 | bet |
 | football | 16:00 | AZ Alkmaar U19 v Rangers U19 | Over 1.5 Goals | lay | taken | 1.15 | £26.00 | lost | -£0.23 | 69405 | trade |
+| football | 16:00 | AZ Alkmaar U19 v Rangers U19 | Over 3.5 Goals | lay | taken | 2.08 | £29.19 | won | +£28.61 | 68809 | trade |
+| football | 16:00 | Nejmeh v Shabab Sahel | Over 1.5 Goals | lay | taken | 1.38 | £25.00 | lost | -£9.50 | 66004 | bet |
+| football | 16:00 | Nea Salamis v Karmiotissa Polemidion | Over 1.5 Goals | lay | taken | 1.32 | £68.00 | won | +£66.64 | 66004 | bet |
 | football | 16:00 | AZ Alkmaar U19 v Rangers U19 | Any Other Home Win | back | taken | 4.10 | £19.58 | lost | -£19.58 | 65049 | trade |
-| football | 16:00 | AZ Alkmaar U19 v Rangers U19 | Over 0.5 Goals | both sides | offered | 1.02 | £44.57 | won | +£1.31 | 11185 | trade |
-| football | 16:00 | Nea Salamis v Karmiotissa Polemidion | Under 1.5 Goals | back | taken | 4.10 | £22.00 | won | +£28.38 | 64048 | trade |
-| football | 16:00 | Nejmeh v Shabab Sahel | Under 1.5 Goals | back | taken | 3.65 | £7.00 | lost | -£7.00 | 64048 | trade |
 | football | 16:00 | Nea Salamis v Karmiotissa Polemidion | Draw or Away | back | taken | 2.40 | £50.00 | lost | -£50.00 | 64683 | bet |
+| football | 16:00 | Nea Salamis v Karmiotissa Polemidion | Nea Salamis | back | taken | 1.69 | £50.00 | lost | -£0.58 | 11363 | trade |
+| football | 16:00 | Nejmeh v Shabab Sahel | Under 1.5 Goals | back | taken | 3.65 | £7.00 | lost | -£7.00 | 64048 | trade |
+| football | 16:00 | Nea Salamis v Karmiotissa Polemidion | Under 1.5 Goals | back | taken | 4.10 | £22.00 | won | +£28.38 | 64048 | trade |
+| football | 16:00 | AZ Alkmaar U19 v Rangers U19 | Over 0.5 Goals | both sides | offered | 1.02 | £44.57 | won | +£1.31 | 11185 | trade |
 | football | 16:00 | Nea Salamis v Karmiotissa Polemidion | Nea Salamis | lay | taken | 1.71 | £70.42 | lost | -£50.00 | 3328 | bet |
 | football | 16:00 | Nea Salamis v Karmiotissa Polemidion | Yes | back | taken | 1.89 | £50.00 | lost | -£47.50 | 2219 | trade |
 | football | 16:00 | Nejmeh v Shabab Sahel | No | back | taken | 1.61 | £6.96 | lost | -£6.96 | 2219 | trade |
@@ -1679,12 +1679,12 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 16:13 | Ascoli v Juve Stabia | The Draw | lay | taken | 3.90 | £17.24 | lost | -£50.00 | 11924 | bet |
 | horse racing | 16:13 | win (1.266550142) | Pintatthepike | back | taken | 3.60 | £28.08 | lost | -£28.08 | 11520 | trade |
 | football | 16:13 | Ascoli v Juve Stabia | Ascoli | back | taken | 1.29 | £50.00 | void (non-runner) | £0.00 | 9360 | bet |
-| football | 16:13 | Ascoli v Juve Stabia | Over 1.5 Goals | lay | taken | 1.32 | £3.95 | lost | -£1.26 | 9098 | bet |
-| horse racing | 16:13 | win (1.266550142) | Askara | lay | taken | 4.20 | £15.62 | won | +£15.31 | 8996 | bet |
 | football | 16:13 | Ascoli v Juve Stabia | Over 1.5 Goals | lay | taken | 3.10 | £23.81 | lost | -£50.00 | 3584 | trade |
+| horse racing | 16:13 | win (1.266550142) | Askara | lay | taken | 4.20 | £15.62 | won | +£15.31 | 8996 | bet |
 | football | 16:13 | Ascoli v Juve Stabia | No | lay | taken | 2.18 | £42.37 | won | +£41.53 | 3112 | trade |
 | football | 16:13 | Ascoli v Juve Stabia | Over 2.5 Goals | lay | taken | 1.96 | £48.08 | lost | -£30.16 | 1938 | trade |
 | football | 16:13 | Ascoli v Juve Stabia | Over 0.5 Goals | lay | taken | 1.44 | £36.03 | lost | -£15.85 | 204 | trade |
+| football | 16:13 | Ascoli v Juve Stabia | Over 1.5 Goals | lay | taken | 1.32 | £3.95 | lost | -£1.26 | 9098 | bet |
 | football | 16:13 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | Over 1.5 Goals | lay | taken | 1.30 | £166.67 | won | +£114.33 | 10890 | trade |
 | football | 16:13 | Ascoli v Juve Stabia | 3 - 1 | back | offered | 17.50 | £34.74 | lost | -£34.74 | 4124 | bet |
 | horse racing | 16:14 | win (1.266550142) | Askara | lay | taken | 3.85 | £17.54 | won | +£17.19 | 9032 | bet |
@@ -1705,8 +1705,8 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | horse racing | 16:20 | win (1.266550177) | A Lott Of Kane | lay | taken | 2.42 | £35.21 | won | +£2.14 | 11712 | trade |
 | football | 16:21 | National Bank v El Gounah | 2 - 0 | back | taken | 3.45 | £50.00 | lost | -£50.00 | 11065 | trade |
 | football | 16:21 | Al Gharafa v Al Nassr | Over 0.5 Goals | lay | taken | 1.54 | £92.59 | won | +£41.74 | 11127 | trade |
-| football | 16:21 | Al Gharafa v Al Nassr | Under 2.5 Goals | lay | taken | 2.38 | £36.23 | lost | -£13.77 | 727 | trade |
 | football | 16:21 | Al Gharafa v Al Nassr | Over 2.5 Goals | back | taken | 1.73 | £50.00 | won | +£35.77 | 689 | bet |
+| football | 16:21 | Al Gharafa v Al Nassr | Under 2.5 Goals | lay | taken | 2.38 | £36.23 | lost | -£13.77 | 727 | trade |
 | football | 16:21 | AL Shorta Baghdad v Quess East Bengal | Over 0.5 Goals | lay | taken | 1.70 | £9.12 | won | +£1.97 | 11127 | trade |
 | football | 16:21 | AL Shorta Baghdad v Quess East Bengal | Over 2.5 Goals | back | taken | 1.92 | £9.99 | won | +£9.01 | 689 | bet |
 | football | 16:21 | AL Shorta Baghdad v Quess East Bengal | Under 2.5 Goals | lay | taken | 2.10 | £20.92 | lost | -£8.31 | 727 | trade |
@@ -1719,8 +1719,8 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 16:22 | Nuovo Campobasso v Spezia | Under 1.5 Goals | back | taken | 1.28 | £50.00 | lost | -£50.00 | 11037 | trade |
 | football | 16:23 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | Under 1.5 Goals | back | taken | 3.45 | £50.00 | won | +£104.91 | 11028 | trade |
 | football | 16:23 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | Over 1.5 Goals | lay | taken | 1.41 | £121.95 | won | +£116.85 | 10893 | trade |
-| football | 16:24 | Rivers United FC v Doma United FC | Under 1.5 Goals | back | taken | 2.58 | £50.00 | lost | -£33.87 | 11037 | trade |
 | football | 16:24 | Rivers United FC v Doma United FC | Over 1.5 Goals | lay | taken | 1.64 | £78.13 | lost | -£22.90 | 10902 | trade |
+| football | 16:24 | Rivers United FC v Doma United FC | Under 1.5 Goals | back | taken | 2.58 | £50.00 | lost | -£33.87 | 11037 | trade |
 | football | 16:24 | National Bank v El Gounah | Under 2.5 Goals | back | taken | 3.10 | £15.62 | won | +£0.62 | 11674 | trade |
 | football | 16:25 | National Bank v El Gounah | Over 2.5 Goals | back | taken | 1.48 | £5.00 | lost | -£0.16 | 11674 | trade |
 | football | 16:25 | El Geish v Wadi Degla | Over 2.5 Goals | back | taken | 2.02 | £50.00 | lost | -£3.70 | 11680 | trade |
@@ -1728,8 +1728,8 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | horse racing | 16:28 | win (1.266550177) | Cosmic Clarets | lay | taken | 3.85 | £17.54 | lost | -£50.00 | 8996 | bet |
 | horse racing | 16:28 | win (1.266550177) | Double Eagle | back | taken | 60.00 | £3.49 | lost | -£3.49 | 11520 | trade |
 | horse racing | 16:28 | win (1.266550177) | A Lott Of Kane | back | taken | 2.52 | £50.00 | lost | -£45.82 | 55651 | trade |
-| football | 16:30 | Siwelele FC v Durban City | No | back | taken | 1.80 | £50.00 | won | +£39.20 | 2219 | trade |
 | football | 16:30 | Siwelele FC v Durban City | Durban City | back | taken | 3.95 | £7.64 | lost | -£0.28 | 11363 | trade |
+| football | 16:30 | Siwelele FC v Durban City | No | back | taken | 1.80 | £50.00 | won | +£39.20 | 2219 | trade |
 | football | 16:30 | Atletico Madrid (W) v UDG Tenerife Sur (W) | Atletico Madrid (W) | back | taken | 1.13 | £50.00 | won | +£6.37 | 1081 | bet |
 | football | 16:30 | Al Hussein v Al Seeb | Under 1.5 Goals | back | taken | 2.68 | £50.00 | lost | -£44.47 | 11022 | trade |
 | football | 16:31 | Al Gharafa v Al Nassr | Under 1.5 Goals | back | taken | 4.10 | £50.00 | lost | -£29.02 | 11022 | trade |
@@ -1746,27 +1746,26 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 16:41 | Al Gharafa v Al Nassr | Over 1.5 Goals | lay | taken | 1.54 | £47.95 | won | +£3.66 | 10890 | trade |
 | football | 16:41 | AL Shorta Baghdad v Quess East Bengal | Over 1.5 Goals | lay | taken | 1.61 | £81.97 | lost | -£50.00 | 10890 | trade |
 | horse racing | 16:41 | Southwell 8th Dec | Wadi Gg | lay | taken | 4.00 | £16.67 | lost | -£50.00 | 11712 | trade |
-| horse racing | 16:42 | Southwell 8th Dec | Zabeel Express | lay | taken | 3.30 | £21.74 | won | +£21.30 | 11712 | trade |
 | horse racing | 16:42 | Southwell 8th Dec | Yatteem | back | taken | 4.50 | £50.00 | lost | -£50.00 | 11706 | trade |
+| horse racing | 16:42 | Southwell 8th Dec | Zabeel Express | lay | taken | 3.30 | £21.74 | won | +£21.30 | 11712 | trade |
 | horse racing | 16:43 | Southwell 8th Dec | Yatteem | lay | taken | 3.30 | £9.12 | won | +£8.94 | 8996 | bet |
 | horse racing | 16:43 | Southwell 8th Dec | Yatteem | back | taken | 3.25 | £49.22 | lost | -£46.94 | 55651 | trade |
 | horse racing | 16:44 | Southwell 8th Dec | Yatteem | lay | taken | 3.15 | £23.26 | won | +£22.79 | 9032 | bet |
-| football | 16:45 | Viking v Feyenoord | Over 1.5 Goals | lay | taken | 1.14 | £357.14 | lost | -£50.00 | 69405 | trade |
 | football | 16:45 | VVV Venlo v RKC Waalwijk | Under 5.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 69840 | trade |
 | football | 16:45 | Viking v Feyenoord | Under 5.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 69840 | trade |
 | football | 16:45 | VVV Venlo v RKC Waalwijk | Over 1.5 Goals | lay | taken | 1.17 | £96.00 | lost | -£8.82 | 69405 | trade |
+| football | 16:45 | Viking v Feyenoord | Over 1.5 Goals | lay | taken | 1.14 | £357.14 | lost | -£50.00 | 69405 | trade |
 | football | 16:45 | VVV Venlo v RKC Waalwijk | Over 3.5 Goals | lay | taken | 2.28 | £39.06 | won | +£38.28 | 68809 | trade |
 | football | 16:45 | Villarreal v FC Sabah | Under 3.5 Goals | lay | taken | 2.50 | £33.33 | won | +£32.67 | 68809 | trade |
-| football | 16:45 | Viking v Feyenoord | Under 3.5 Goals | lay | taken | 2.02 | £49.02 | won | +£48.04 | 68809 | trade |
 | football | 16:45 | VVV Venlo v RKC Waalwijk | VVV Venlo | lay | taken | 2.06 | £2.00 | won | +£1.96 | 66367 | trade |
 | football | 16:45 | Viking v Feyenoord | Feyenoord | lay | taken | 2.38 | £36.23 | won | +£22.70 | 66367 | trade |
 | football | 16:45 | Viking v Feyenoord | Feyenoord | back | taken | 3.10 | £50.00 | lost | -£26.74 | 11363 | trade |
 | football | 16:45 | Viking v Feyenoord | Viking | both sides | offered | 1.72 | £50.58 | won | +£0.57 | 11216 | trade |
 | football | 16:45 | Viking v Feyenoord | Over 0.5 Goals | both sides | offered | 1.02 | £50.00 | level | £0.00 | 11185 | trade |
 | football | 16:45 | Villarreal v FC Sabah | Yes | back | taken | 1.67 | £50.00 | won | +£32.83 | 2219 | trade |
+| football | 16:45 | Viking v Feyenoord | Under 3.5 Goals | lay | taken | 2.02 | £49.02 | won | +£48.04 | 68809 | trade |
 | football | 16:45 | Villarreal v FC Sabah | 1 - 1 | back | offered | 10.50 | £7.02 | lost | -£7.02 | 64853 | bet |
 | football | 16:47 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | Politehnica Timisoara | back | taken | 1.20 | £17.98 | won | +£3.52 | 1397 | bet |
-| football | 16:50 | Nejmeh v Shabab Sahel | Under 3.5 Goals | back | taken | 1.37 | £3.86 | won | +£1.40 | 65404 | trade |
 | football | 16:50 | AZ Alkmaar U19 v Rangers U19 | Under 1.5 Goals | back | taken | 6.60 | £6.00 | won | +£2.04 | 65834 | trade |
 | football | 16:50 | Nea Salamis v Karmiotissa Polemidion | Draw or Away | back | taken | 2.58 | £9.05 | won | +£0.21 | 69674 | trade |
 | football | 16:50 | Nea Salamis v Karmiotissa Polemidion | Under 3.5 Goals | back | taken | 1.39 | £50.00 | won | +£19.11 | 65404 | trade |
@@ -1774,13 +1773,14 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 16:50 | AZ Alkmaar U19 v Rangers U19 | Under 5.5 Goals | back | taken | 1.13 | £50.00 | lost | -£1.29 | 71130 | trade |
 | football | 16:50 | AZ Alkmaar U19 v Rangers U19 | Draw or Away | back | taken | 2.78 | £43.29 | won | +£26.52 | 69674 | trade |
 | football | 16:50 | AZ Alkmaar U19 v Rangers U19 | Over 1.5 Goals | lay | taken | 1.18 | £53.00 | won | +£2.90 | 64100 | trade |
-| football | 16:50 | Nejmeh v Shabab Sahel | Yes | lay | taken | 2.64 | £19.93 | lost | -£32.69 | 3511 | bet |
+| football | 16:50 | Nejmeh v Shabab Sahel | Under 3.5 Goals | back | taken | 1.37 | £3.86 | won | +£1.40 | 65404 | trade |
 | football | 16:50 | AZ Alkmaar U19 v Rangers U19 | Over 2.5 Goals | back | taken | 1.47 | £4.76 | lost | -£4.76 | 58455 | bet |
 | football | 16:50 | AZ Alkmaar U19 v Rangers U19 | Home or Away | both sides | offered | 1.21 | £14.80 | level | £0.00 | 11223 | trade |
+| horse racing | 16:50 | Wolverhampton 8th Dec | Savannah Smiles | back | taken | 14.50 | £8.11 | lost | -£8.11 | 63537 | bet |
 | football | 16:50 | AZ Alkmaar U19 v Rangers U19 | Rangers U19 | both sides | offered | 4.60 | £1.32 | void (non-runner) | £0.00 | 11219 | trade |
 | football | 16:50 | Nea Salamis v Karmiotissa Polemidion | No | both sides | offered | 1.94 | £1.00 | won | +£0.98 | 11203 | trade |
 | football | 16:50 | Nea Salamis v Karmiotissa Polemidion | Yes | lay | taken | 2.06 | £47.17 | won | +£46.23 | 3511 | bet |
-| horse racing | 16:50 | Wolverhampton 8th Dec | Savannah Smiles | back | taken | 14.50 | £8.11 | lost | -£8.11 | 63537 | bet |
+| football | 16:50 | Nejmeh v Shabab Sahel | Yes | lay | taken | 2.64 | £19.93 | lost | -£32.69 | 3511 | bet |
 | horse racing | 16:50 | Wolverhampton 8th Dec | Midnight Call | lay | taken | 4.90 | £12.82 | won | +£12.56 | 2413 | bet |
 | football | 16:50 | Villarreal v FC Sabah | 2 - 1 | back | offered | 15.00 | £12.90 | won | +£177.06 | 64853 | bet |
 | football | 16:50 | Erbil SC v Ajman Club | Over 1.5 Goals | lay | taken | 1.54 | £13.28 | lost | -£7.17 | 10902 | trade |
@@ -1809,13 +1809,13 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 16:58 | Nejmeh v Shabab Sahel | Under 5.5 Goals | back | taken | 1.04 | £50.00 | won | +£1.96 | 69770 | bet |
 | football | 16:58 | Nejmeh v Shabab Sahel | Under 1.5 Goals | back | taken | 3.90 | £5.00 | lost | -£5.00 | 65560 | trade |
 | football | 16:58 | Nejmeh v Shabab Sahel | Over 1.5 Goals | lay | taken | 1.35 | £24.00 | lost | -£8.40 | 9098 | bet |
-| football | 16:58 | Nejmeh v Shabab Sahel | Over 1.5 Goals | lay | taken | 3.10 | £7.00 | lost | -£14.70 | 3584 | trade |
+| football | 16:58 | AZ Alkmaar U19 v Rangers U19 | Over 0.5 Goals | lay | taken | 1.28 | £86.78 | won | +£32.05 | 204 | trade |
 | football | 16:58 | Nea Salamis v Karmiotissa Polemidion | Over 1.5 Goals | lay | taken | 1.33 | £66.00 | won | +£64.68 | 9098 | bet |
 | football | 16:58 | AZ Alkmaar U19 v Rangers U19 | Under 2.5 Goals | lay | taken | 3.10 | £4.29 | lost | -£9.01 | 9082 | bet |
+| football | 16:58 | Nejmeh v Shabab Sahel | Over 1.5 Goals | lay | taken | 3.10 | £7.00 | lost | -£14.70 | 3584 | trade |
 | football | 16:58 | Nea Salamis v Karmiotissa Polemidion | Over 1.5 Goals | lay | taken | 2.90 | £26.32 | won | +£25.79 | 3584 | trade |
 | football | 16:58 | Nejmeh v Shabab Sahel | Yes | lay | taken | 2.64 | £19.93 | lost | -£32.69 | 3112 | trade |
 | football | 16:58 | Nejmeh v Shabab Sahel | Over 2.5 Goals | lay | taken | 2.02 | £11.77 | lost | -£11.59 | 1938 | trade |
-| football | 16:58 | AZ Alkmaar U19 v Rangers U19 | Over 0.5 Goals | lay | taken | 1.28 | £86.78 | won | +£32.05 | 204 | trade |
 | football | 16:58 | Nejmeh v Shabab Sahel | Over 0.5 Goals | lay | taken | 1.43 | £18.86 | lost | -£8.11 | 204 | trade |
 | football | 16:58 | Nea Salamis v Karmiotissa Polemidion | Over 0.5 Goals | lay | taken | 1.42 | £92.59 | won | +£78.75 | 204 | trade |
 | football | 16:58 | AZ Alkmaar U19 v Rangers U19 | Over 1.5 Goals | lay | taken | 1.18 | £53.00 | lost | -£9.54 | 9098 | bet |
@@ -1823,8 +1823,8 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 17:00 | Real Madrid FC (W) v Madrid (W) | Under 3.5 Goals | lay | taken | 2.38 | £5.00 | won | +£4.90 | 68809 | trade |
 | football | 17:00 | Al Ittihad (EGY) v ENPPI | ENPPI | lay | taken | 2.32 | £27.57 | void (non-runner) | £0.00 | 66367 | trade |
 | football | 17:00 | Real Madrid FC (W) v Madrid (W) | Real Madrid FC (W) | back | taken | 1.20 | £33.20 | lost | -£0.27 | 11363 | trade |
-| football | 17:00 | Ceramica Cleopatra v Al Mokawloon | The Draw | back | taken | 3.05 | £11.68 | won | +£23.47 | 11363 | trade |
 | football | 17:00 | Al Ittihad (EGY) v ENPPI | No | back | taken | 1.80 | £18.39 | lost | -£18.39 | 2219 | trade |
+| football | 17:00 | Ceramica Cleopatra v Al Mokawloon | The Draw | back | taken | 3.05 | £11.68 | won | +£23.47 | 11363 | trade |
 | football | 17:00 | Al Ittihad (EGY) v ENPPI | ENPPI | back | taken | 3.25 | £2.00 | lost | -£0.09 | 11363 | trade |
 | football | 17:00 | Nea Salamis v Karmiotissa Polemidion | No | back | offered | 1.94 | £50.00 | won | +£46.06 | 69385 | bet |
 | football | 17:00 | AZ Alkmaar U19 v Rangers U19 | Yes | back | offered | 1.64 | £28.08 | won | +£17.61 | 69385 | bet |
@@ -1859,11 +1859,11 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | tennis | 17:16 | Luiza Fullana v Laetitia Pulchartova | Luiza Fullana | back | taken | 1.24 | £50.00 | won | +£11.76 | 627 | bet |
 | football | 17:16 | AL Shorta Baghdad v Quess East Bengal | Under 2.5 Goals | back | taken | 1.17 | £50.00 | lost | -£50.00 | 1401 | bet |
 | horse racing | 17:16 | Southwell 8th Dec | Bacha | back | taken | 2.28 | £5.02 | won | +£0.23 | 9797 | trade |
-| football | 17:20 | Siwelele FC v Durban City | Durban City | back | taken | 3.60 | £2.43 | lost | -£0.10 | 47 | trade |
-| football | 17:20 | Siwelele FC v Durban City | Yes | lay | taken | 2.16 | £43.10 | won | +£42.24 | 3511 | bet |
+| football | 17:20 | Siwelele FC v Durban City | Over 1.5 Goals | lay | taken | 1.57 | £7.44 | lost | -£4.24 | 66893 | trade |
 | horse racing | 17:20 | win (1.266550191) | Clarice Starling | back | taken | 2.70 | £10.45 | won | +£17.41 | 56044 | trade |
 | football | 17:20 | Siwelele FC v Durban City | Under 2.5 Goals | back | taken | 1.53 | £20.04 | won | +£10.41 | 58455 | bet |
-| football | 17:20 | Siwelele FC v Durban City | Over 1.5 Goals | lay | taken | 1.57 | £7.44 | lost | -£4.24 | 66893 | trade |
+| football | 17:20 | Siwelele FC v Durban City | Durban City | back | taken | 3.60 | £2.43 | lost | -£0.10 | 47 | trade |
+| football | 17:20 | Siwelele FC v Durban City | Yes | lay | taken | 2.16 | £43.10 | won | +£42.24 | 3511 | bet |
 | football | 17:20 | AZ Alkmaar U19 v Rangers U19 | Over 0.5 Goals | lay | taken | 1.60 | £5.00 | won | +£1.24 | 11127 | trade |
 | football | 17:20 | AZ Alkmaar U19 v Rangers U19 | Over 2.5 Goals | back | taken | 1.79 | £2.05 | lost | -£2.05 | 689 | bet |
 | football | 17:20 | AZ Alkmaar U19 v Rangers U19 | Under 2.5 Goals | lay | taken | 2.28 | £39.06 | lost | -£30.06 | 727 | trade |
@@ -1873,11 +1873,11 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 17:21 | Siwelele FC v Durban City | Under 2.5 Goals | back | offered | 1.54 | £12.74 | won | +£6.74 | 67525 | bet |
 | football | 17:23 | Nea Salamis v Karmiotissa Polemidion | Over 0.5 Goals | lay | taken | 1.95 | £3.01 | won | +£0.74 | 11127 | trade |
 | horse racing | 17:26 | win (1.266550191) | On The Queue Tee | lay | taken | 2.36 | £36.76 | won | +£36.03 | 11712 | trade |
-| horse racing | 17:28 | win (1.266550191) | Gizzakiss | back | taken | 18.50 | £5.79 | lost | -£3.57 | 43 | trade |
-| football | 17:28 | Siwelele FC v Durban City | Yes | lay | taken | 2.14 | £43.86 | won | +£42.98 | 3112 | trade |
-| horse racing | 17:28 | win (1.266550191) | Clarice Starling | lay | taken | 2.48 | £33.78 | lost | -£50.00 | 8996 | bet |
 | football | 17:28 | Siwelele FC v Durban City | The Draw | lay | taken | 2.88 | £15.77 | won | +£15.45 | 11811 | bet |
 | horse racing | 17:28 | win (1.266550191) | On The Queue Tee | back | taken | 2.54 | £50.00 | lost | -£39.04 | 55651 | trade |
+| horse racing | 17:28 | win (1.266550191) | Clarice Starling | lay | taken | 2.48 | £33.78 | lost | -£50.00 | 8996 | bet |
+| football | 17:28 | Siwelele FC v Durban City | Yes | lay | taken | 2.14 | £43.86 | won | +£42.98 | 3112 | trade |
+| horse racing | 17:28 | win (1.266550191) | Gizzakiss | back | taken | 18.50 | £5.79 | lost | -£3.57 | 43 | trade |
 | football | 17:28 | Siwelele FC v Durban City | 3 - 3 | back | offered | 150.00 | £3.40 | lost | -£3.40 | 4124 | bet |
 | horse racing | 17:28 | win (1.266550191) | Clarice Starling | back | offered | 2.58 | £50.00 | won | +£28.42 | 63513 | trade |
 | horse racing | 17:29 | win (1.266550191) | Clarice Starling | lay | taken | 2.60 | £31.25 | lost | -£50.00 | 9032 | bet |
@@ -1893,24 +1893,24 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 17:31 | Nejmeh v Shabab Sahel | Over 1.5 Goals | lay | taken | 3.35 | £17.28 | lost | -£40.61 | 11144 | bet |
 | football | 17:33 | Nea Salamis v Karmiotissa Polemidion | Under 1.5 Goals | back | taken | 2.30 | £50.00 | won | +£14.70 | 11022 | trade |
 | horse racing | 17:34 | win (1.266550191) | Clarice Starling | back | taken | 1.04 | £50.00 | won | +£1.96 | 11706 | trade |
+| football | 17:35 | VVV Venlo v RKC Waalwijk | RKC Waalwijk | back | taken | 2.68 | £49.57 | won | +£45.20 | 47 | trade |
 | football | 17:35 | VVV Venlo v RKC Waalwijk | Under 5.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 71130 | trade |
 | football | 17:35 | Viking v Feyenoord | Under 5.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 71130 | trade |
 | football | 17:35 | Villarreal v FC Sabah | Villarreal | back | taken | 1.07 | £50.00 | won | +£3.43 | 67498 | trade |
-| football | 17:35 | VVV Venlo v RKC Waalwijk | Under 1.5 Goals | back | taken | 6.80 | £34.94 | lost | -£19.79 | 65834 | trade |
 | football | 17:35 | Viking v Feyenoord | Under 1.5 Goals | back | taken | 8.40 | £50.00 | lost | -£50.00 | 65834 | trade |
 | football | 17:35 | Viking v Feyenoord | Erik Botheim | back | taken | 7.80 | £24.71 | lost | -£24.71 | 65152 | trade |
 | football | 17:35 | Villarreal v FC Sabah | Nicolas Pepe | back | taken | 8.00 | £17.12 | lost | -£17.12 | 65152 | trade |
 | football | 17:35 | VVV Venlo v RKC Waalwijk | Over 1.5 Goals | lay | taken | 1.17 | £51.47 | won | +£5.39 | 64100 | trade |
 | football | 17:35 | Viking v Feyenoord | Over 1.5 Goals | lay | taken | 1.14 | £357.14 | lost | -£50.00 | 64100 | trade |
-| football | 17:35 | VVV Venlo v RKC Waalwijk | RKC Waalwijk | back | taken | 2.68 | £49.57 | won | +£45.20 | 47 | trade |
+| football | 17:35 | VVV Venlo v RKC Waalwijk | Under 1.5 Goals | back | taken | 6.80 | £34.94 | lost | -£19.79 | 65834 | trade |
 | football | 17:35 | VVV Venlo v RKC Waalwijk | Over 2.5 Goals | back | taken | 1.49 | £3.55 | won | +£1.70 | 58455 | bet |
 | football | 17:35 | Viking v Feyenoord | Draw or Away | both sides | offered | 1.78 | £50.28 | won | +£0.28 | 11223 | trade |
 | football | 17:35 | VVV Venlo v RKC Waalwijk | Draw or Away | both sides | offered | 1.63 | £3.33 | won | +£2.12 | 11223 | trade |
 | football | 17:35 | Viking v Feyenoord | Viking | both sides | offered | 1.70 | £50.00 | lost | -£1.41 | 11219 | trade |
+| horse racing | 17:35 | win (1.266550170) | Blackjack | back | taken | 14.50 | £50.00 | lost | -£50.00 | 63537 | bet |
 | football | 17:35 | Viking v Feyenoord | No | both sides | offered | 3.45 | £20.41 | lost | -£0.93 | 11202 | trade |
 | football | 17:35 | Villarreal v FC Sabah | Any Other Home Win | both sides | offered | 2.60 | £30.55 | won | +£0.69 | 11190 | trade |
 | football | 17:35 | VVV Venlo v RKC Waalwijk | Over 4.5 Goals | both sides | offered | 3.85 | £17.10 | lost | -£0.97 | 274 | trade |
-| horse racing | 17:35 | win (1.266550170) | Blackjack | back | taken | 14.50 | £50.00 | lost | -£50.00 | 63537 | bet |
 | football | 17:35 | Viking v Feyenoord | The Draw | lay | offered | 2.86 | £26.88 | won | +£26.34 | 70554 | bet |
 | football | 17:36 | Ascoli v Juve Stabia | 1 - 2 | back | taken | 3.05 | £50.00 | lost | -£50.00 | 11065 | trade |
 | football | 17:37 | Viking v Feyenoord | Draw/Viking | back | offered | 7.60 | £14.29 | lost | -£14.29 | 65492 | bet |
@@ -1920,11 +1920,11 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 17:41 | Sampdoria v Modena | Over 2.5 Goals | back | offered | 2.28 | £50.00 | lost | -£50.00 | 57176 | bet |
 | football | 17:41 | Siwelele FC v Durban City | Under 2.5 Goals | back | taken | 1.46 | £50.00 | won | +£17.29 | 11674 | trade |
 | football | 17:41 | VVV Venlo v RKC Waalwijk | Over 0.5 Goals | lay | offered | 1.27 | £32.91 | lost | -£8.88 | 4506 | bet |
-| horse racing | 17:43 | win (1.266550170) | Iconic Times | back | taken | 21.00 | £10.67 | lost | -£8.29 | 43 | trade |
-| football | 17:43 | Villarreal v FC Sabah | The Draw | lay | taken | 3.65 | £18.87 | won | +£18.49 | 1823 | trade |
-| football | 17:43 | Viking v Feyenoord | Feyenoord | lay | taken | 3.55 | £19.61 | won | +£19.22 | 1823 | trade |
-| football | 17:43 | Viking v Feyenoord | The Draw | lay | taken | 4.10 | £16.13 | won | +£15.81 | 11811 | bet |
 | football | 17:43 | VVV Venlo v RKC Waalwijk | The Draw | lay | taken | 4.20 | £15.62 | won | +£15.31 | 11811 | bet |
+| football | 17:43 | Viking v Feyenoord | The Draw | lay | taken | 4.10 | £16.13 | won | +£15.81 | 11811 | bet |
+| football | 17:43 | Villarreal v FC Sabah | The Draw | lay | taken | 3.65 | £18.87 | won | +£18.49 | 1823 | trade |
+| horse racing | 17:43 | win (1.266550170) | Iconic Times | back | taken | 21.00 | £10.67 | lost | -£8.29 | 43 | trade |
+| football | 17:43 | Viking v Feyenoord | Feyenoord | lay | taken | 3.55 | £19.61 | won | +£19.22 | 1823 | trade |
 | football | 17:43 | Villarreal v FC Sabah | Any Other Draw | back | offered | 180.00 | £50.00 | lost | -£50.00 | 4124 | bet |
 | football | 17:43 | Nea Salamis v Karmiotissa Polemidion | Over 1.5 Goals | lay | taken | 2.00 | £11.38 | won | +£1.19 | 10890 | trade |
 | horse racing | 17:43 | win (1.266550170) | Lorrs Girl | back | offered | 16.50 | £49.85 | lost | -£46.28 | 63513 | trade |
@@ -1946,12 +1946,12 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 17:49 | Al Hussein v Al Seeb | Under 2.5 Goals | back | taken | 1.15 | £18.71 | won | +£0.32 | 11674 | trade |
 | football | 17:49 | VVV Venlo v RKC Waalwijk | Under 2.5 Goals | lay | taken | 3.05 | £24.39 | won | +£23.90 | 9442 | bet |
 | horse racing | 17:49 | win (1.266550163) | Cornichon | lay | taken | 2.06 | £47.17 | lost | -£2.83 | 11712 | trade |
-| football | 17:50 | Al Ittihad (EGY) v ENPPI | Over 1.5 Goals | lay | taken | 1.62 | £80.65 | lost | -£50.00 | 66893 | trade |
 | football | 17:50 | Ceramica Cleopatra v Al Mokawloon | Over 1.5 Goals | lay | taken | 1.57 | £87.72 | won | +£83.02 | 66893 | trade |
 | horse racing | 17:50 | win (1.266550163) | Bill The Bull | back | taken | 11.50 | £50.00 | lost | -£50.00 | 63537 | bet |
+| football | 17:50 | Real Madrid FC (W) v Madrid (W) | Real Madrid FC (W) | back | taken | 1.07 | £50.00 | won | +£3.43 | 67498 | trade |
+| football | 17:50 | Al Ittihad (EGY) v ENPPI | Over 1.5 Goals | lay | taken | 1.62 | £80.65 | lost | -£50.00 | 66893 | trade |
 | football | 17:50 | Al Ittihad (EGY) v ENPPI | Under 2.5 Goals | back | taken | 1.49 | £50.00 | lost | -£50.00 | 58455 | bet |
 | football | 17:50 | Ceramica Cleopatra v Al Mokawloon | Under 2.5 Goals | back | taken | 1.55 | £50.00 | won | +£26.95 | 58455 | bet |
-| football | 17:50 | Real Madrid FC (W) v Madrid (W) | Real Madrid FC (W) | back | taken | 1.07 | £50.00 | won | +£3.43 | 67498 | trade |
 | football | 17:50 | Real Madrid FC (W) v Madrid (W) | No | lay | taken | 2.28 | £39.06 | lost | -£50.00 | 3511 | bet |
 | football | 17:50 | Al Ittihad (EGY) v ENPPI | Yes | lay | taken | 2.22 | £40.98 | lost | -£50.00 | 3511 | bet |
 | football | 17:50 | Ceramica Cleopatra v Al Mokawloon | Yes | lay | taken | 2.24 | £40.32 | won | +£39.52 | 3511 | bet |
@@ -1962,8 +1962,8 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 17:50 | AZ Alkmaar U19 v Rangers U19 | Over 1.5 Goals | lay | taken | 1.16 | £117.83 | lost | -£11.35 | 10893 | trade |
 | football | 17:50 | AZ Alkmaar U19 v Rangers U19 | Under 1.5 Goals | back | taken | 7.20 | £45.58 | lost | -£38.23 | 11028 | trade |
 | football | 17:50 | Al Hussein v Al Seeb | Under 2.5 Goals | back | taken | 1.05 | £50.00 | won | +£0.47 | 11680 | trade |
-| football | 17:53 | Nea Salamis v Karmiotissa Polemidion | Under 1.5 Goals | back | taken | 1.79 | £50.00 | won | +£1.12 | 11028 | trade |
 | football | 17:53 | Nea Salamis v Karmiotissa Polemidion | Over 1.5 Goals | lay | taken | 2.26 | £39.68 | won | +£8.51 | 10893 | trade |
+| football | 17:53 | Nea Salamis v Karmiotissa Polemidion | Under 1.5 Goals | back | taken | 1.79 | £50.00 | won | +£1.12 | 11028 | trade |
 | horse racing | 17:53 | win (1.266550163) | Cornichon | back | taken | 2.00 | £50.00 | lost | -£50.00 | 11706 | trade |
 | football | 17:54 | AZ Alkmaar U19 v Rangers U19 | AZ Alkmaar U19 | back | taken | 1.16 | £33.59 | lost | -£33.59 | 561 | bet |
 | football | 17:54 | Ceramica Cleopatra v Al Mokawloon | Under 2.5 Goals | back | offered | 1.56 | £17.65 | won | +£9.69 | 67525 | bet |
@@ -1982,76 +1982,76 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 18:00 | Bolton U21 v Blackburn U21 | Under 3.5 Goals | lay | taken | 2.18 | £4.00 | won | +£2.34 | 68809 | trade |
 | football | 18:00 | Fulham U21 v Brøndby U21 | Under 3.5 Goals | lay | taken | 2.44 | £2.15 | won | +£2.11 | 68809 | trade |
 | football | 18:00 | Southampton U21 v Valencia U21 | Under 3.5 Goals | lay | taken | 2.18 | £3.00 | won | +£2.94 | 68809 | trade |
+| football | 18:00 | Fleetwood Town U21 v Wolves U21 | Over 3.5 Goals | lay | taken | 2.40 | £27.90 | lost | -£39.06 | 68809 | trade |
 | football | 18:00 | Oxford Utd v Brentford U21 | Over 3.5 Goals | lay | taken | 2.20 | £21.00 | lost | -£25.20 | 68809 | trade |
 | football | 18:00 | MK Dons v Chelsea U21 | Under 3.5 Goals | lay | taken | 2.20 | £36.68 | won | +£35.95 | 68809 | trade |
-| football | 18:00 | Fleetwood Town U21 v Wolves U21 | Over 3.5 Goals | lay | taken | 2.40 | £27.90 | lost | -£39.06 | 68809 | trade |
+| football | 18:00 | Everton U21 v FC Nordsjaelland U21 | Over 3.5 Goals | lay | taken | 2.40 | £3.00 | lost | -£4.20 | 68809 | trade |
+| football | 18:00 | Stevenage v Gillingham | Over 1.5 Goals | lay | taken | 1.27 | £78.75 | lost | -£21.26 | 66004 | bet |
 | football | 18:00 | Huddersfield v Newcastle U21 | Over 3.5 Goals | lay | taken | 2.04 | £32.53 | won | +£31.88 | 68809 | trade |
-| football | 18:00 | Boreham Wood v Sutton Utd | Over 3.5 Goals | lay | taken | 2.50 | £5.00 | lost | -£7.50 | 68809 | trade |
-| football | 18:00 | Stockport v Port Vale | Over 1.5 Goals | lay | taken | 1.23 | £79.00 | lost | -£6.65 | 69405 | trade |
 | football | 18:00 | Everton U21 v FC Nordsjaelland U21 | FC Nordsjaelland U21 | lay | taken | 2.28 | £19.84 | lost | -£25.40 | 66367 | trade |
-| football | 18:00 | Wigan v Doncaster | Doncaster | lay | taken | 2.22 | £14.57 | lost | -£17.78 | 66367 | trade |
 | football | 18:00 | Oxford Utd v Brentford U21 | Brentford U21 | lay | taken | 2.66 | £5.00 | won | +£4.90 | 66367 | trade |
 | football | 18:00 | Accrington v Tranmere | Tranmere | lay | taken | 2.20 | £15.41 | lost | -£18.49 | 66367 | trade |
-| football | 18:00 | Everton U21 v FC Nordsjaelland U21 | Over 3.5 Goals | lay | taken | 2.40 | £3.00 | lost | -£4.20 | 68809 | trade |
+| football | 18:00 | Wigan v Doncaster | Doncaster | lay | taken | 2.22 | £14.57 | lost | -£17.78 | 66367 | trade |
+| football | 18:00 | Stockport v Port Vale | Over 1.5 Goals | lay | taken | 1.23 | £79.00 | lost | -£6.65 | 69405 | trade |
+| football | 18:00 | Boreham Wood v Sutton Utd | Over 3.5 Goals | lay | taken | 2.50 | £5.00 | lost | -£7.50 | 68809 | trade |
 | football | 18:00 | Huddersfield v Newcastle U21 | Over 1.5 Goals | lay | taken | 1.15 | £80.00 | lost | -£3.00 | 69405 | trade |
 | football | 18:00 | Fleetwood Town U21 v Wolves U21 | Under 5.5 Goals | back | taken | 1.11 | £18.00 | won | +£1.94 | 69840 | trade |
 | football | 18:00 | Boreham Wood v Sutton Utd | Over 1.5 Goals | lay | taken | 1.21 | £30.00 | lost | -£0.50 | 69405 | trade |
-| football | 18:00 | Stevenage v Gillingham | Over 1.5 Goals | lay | taken | 1.27 | £78.75 | lost | -£21.26 | 66004 | bet |
-| football | 18:00 | Oxford Utd v Brentford U21 | Under 5.5 Goals | back | taken | 1.15 | £26.63 | lost | -£26.63 | 69840 | trade |
-| football | 18:00 | Bolton U21 v Blackburn U21 | Under 5.5 Goals | back | taken | 1.20 | £13.00 | lost | -£13.00 | 69840 | trade |
-| football | 18:00 | Everton U21 v FC Nordsjaelland U21 | Under 5.5 Goals | back | taken | 1.12 | £21.00 | won | +£2.47 | 69840 | trade |
-| football | 18:00 | Southampton U21 v Valencia U21 | Under 5.5 Goals | back | taken | 1.19 | £50.00 | lost | -£50.00 | 69840 | trade |
-| football | 18:00 | MK Dons v Chelsea U21 | Under 5.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 69840 | trade |
-| football | 18:00 | Chesterfield v Oldham | Over 1.5 Goals | lay | taken | 1.22 | £120.61 | won | +£69.20 | 69405 | trade |
-| football | 18:00 | Huddersfield v Newcastle U21 | Under 5.5 Goals | back | taken | 1.17 | £50.00 | won | +£8.33 | 69840 | trade |
-| football | 18:00 | Bolton U21 v Blackburn U21 | Over 1.5 Goals | lay | taken | 1.13 | £18.00 | lost | -£2.34 | 69405 | trade |
-| football | 18:00 | Fleetwood Town U21 v Wolves U21 | Over 1.5 Goals | lay | taken | 1.19 | £16.00 | lost | -£3.04 | 69405 | trade |
-| football | 18:00 | Everton U21 v FC Nordsjaelland U21 | Over 1.5 Goals | lay | taken | 1.19 | £15.00 | lost | -£2.85 | 69405 | trade |
-| football | 18:00 | Southampton U21 v Valencia U21 | Over 1.5 Goals | lay | taken | 1.13 | £23.00 | lost | -£2.99 | 69405 | trade |
-| football | 18:00 | Oxford Utd v Brentford U21 | Over 1.5 Goals | lay | taken | 1.17 | £218.68 | lost | -£37.18 | 69405 | trade |
 | football | 18:00 | MK Dons v Chelsea U21 | Over 1.5 Goals | lay | taken | 1.12 | £111.00 | lost | -£13.32 | 69405 | trade |
+| football | 18:00 | Oxford Utd v Brentford U21 | Over 1.5 Goals | lay | taken | 1.17 | £218.68 | lost | -£37.18 | 69405 | trade |
+| football | 18:00 | Southampton U21 v Valencia U21 | Over 1.5 Goals | lay | taken | 1.13 | £23.00 | lost | -£2.99 | 69405 | trade |
+| football | 18:00 | Everton U21 v FC Nordsjaelland U21 | Over 1.5 Goals | lay | taken | 1.19 | £15.00 | lost | -£2.85 | 69405 | trade |
+| football | 18:00 | Fleetwood Town U21 v Wolves U21 | Over 1.5 Goals | lay | taken | 1.19 | £16.00 | lost | -£3.04 | 69405 | trade |
+| football | 18:00 | Bolton U21 v Blackburn U21 | Over 1.5 Goals | lay | taken | 1.13 | £18.00 | lost | -£2.34 | 69405 | trade |
 | football | 18:00 | Boreham Wood v Sutton Utd | Under 5.5 Goals | back | taken | 1.12 | £50.00 | won | +£5.88 | 69840 | trade |
+| football | 18:00 | Huddersfield v Newcastle U21 | Under 5.5 Goals | back | taken | 1.17 | £50.00 | won | +£8.33 | 69840 | trade |
+| football | 18:00 | MK Dons v Chelsea U21 | Under 5.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 69840 | trade |
+| football | 18:00 | Southampton U21 v Valencia U21 | Under 5.5 Goals | back | taken | 1.19 | £50.00 | lost | -£50.00 | 69840 | trade |
+| football | 18:00 | Everton U21 v FC Nordsjaelland U21 | Under 5.5 Goals | back | taken | 1.12 | £21.00 | won | +£2.47 | 69840 | trade |
+| football | 18:00 | Bolton U21 v Blackburn U21 | Under 5.5 Goals | back | taken | 1.20 | £13.00 | lost | -£13.00 | 69840 | trade |
+| football | 18:00 | Oxford Utd v Brentford U21 | Under 5.5 Goals | back | taken | 1.15 | £26.63 | lost | -£26.63 | 69840 | trade |
+| football | 18:00 | Chesterfield v Oldham | Over 1.5 Goals | lay | taken | 1.22 | £120.61 | won | +£69.20 | 69405 | trade |
 | football | 18:00 | Cambridge Utd v Exeter | Over 1.5 Goals | lay | taken | 1.29 | £76.00 | won | +£74.48 | 66004 | bet |
-| football | 18:00 | Oxford Utd v Brentford U21 | The Draw | back | taken | 3.90 | £2.58 | lost | -£0.06 | 11363 | trade |
-| football | 18:00 | Wigan v Doncaster | Over 1.5 Goals | lay | taken | 1.27 | £21.66 | lost | -£5.85 | 66004 | bet |
-| football | 18:00 | Stevenage v Gillingham | Stevenage | back | taken | 1.87 | £14.92 | won | +£9.52 | 11363 | trade |
-| football | 18:00 | Accrington v Tranmere | Accrington | back | taken | 2.58 | £14.00 | lost | -£0.42 | 11363 | trade |
-| football | 18:00 | Boreham Wood v Sutton Utd | Boreham Wood | both sides | offered | 1.14 | £44.52 | void (non-runner) | £0.00 | 11216 | trade |
-| football | 18:00 | Chesterfield v Oldham | Chesterfield | lay | taken | 1.89 | £33.91 | won | +£33.23 | 3328 | bet |
-| football | 18:00 | Stevenage v Gillingham | Stevenage | lay | taken | 1.90 | £55.56 | lost | -£50.00 | 3328 | bet |
-| football | 18:00 | SC Telstar U21 v HHC Hardenberg U21 | SC Telstar U21 | lay | taken | 2.06 | £3.53 | lost | -£3.74 | 3328 | bet |
-| football | 18:00 | Huddersfield v Newcastle U21 | The Draw | back | taken | 5.00 | £9.21 | lost | -£0.18 | 11363 | trade |
-| football | 18:00 | Fleetwood Town U21 v Wolves U21 | Wolves U21 | lay | taken | 1.80 | £62.50 | won | +£61.25 | 3328 | bet |
-| football | 18:00 | Southampton U21 v Valencia U21 | Southampton U21 | lay | taken | 1.89 | £5.00 | won | +£4.90 | 3328 | bet |
-| football | 18:00 | Stevenage v Gillingham | Yes | back | taken | 1.71 | £50.00 | won | +£34.79 | 2219 | trade |
-| football | 18:00 | Boreham Wood v Sutton Utd | Yes | back | taken | 1.89 | £8.17 | won | +£7.13 | 2219 | trade |
-| football | 18:00 | Accrington v Tranmere | Yes | back | taken | 1.65 | £50.00 | lost | -£50.00 | 2219 | trade |
-| football | 18:00 | Stockport v Port Vale | Yes | back | taken | 1.77 | £50.00 | won | +£37.73 | 2219 | trade |
-| football | 18:00 | Cambridge Utd v Exeter | No | back | taken | 1.83 | £50.00 | won | +£40.67 | 2219 | trade |
-| football | 18:00 | Fulham U21 v Brøndby U21 | Brøndby U21 | lay | taken | 1.74 | £4.22 | won | +£4.14 | 3328 | bet |
 | football | 18:00 | MK Dons v Chelsea U21 | Chelsea U21 | back | taken | 4.90 | £2.77 | lost | -£0.11 | 11363 | trade |
+| football | 18:00 | Wigan v Doncaster | Over 1.5 Goals | lay | taken | 1.27 | £21.66 | lost | -£5.85 | 66004 | bet |
+| football | 18:00 | Cambridge Utd v Exeter | No | back | taken | 1.83 | £50.00 | won | +£40.67 | 2219 | trade |
+| football | 18:00 | Stockport v Port Vale | Yes | back | taken | 1.77 | £50.00 | won | +£37.73 | 2219 | trade |
+| football | 18:00 | Accrington v Tranmere | Yes | back | taken | 1.65 | £50.00 | lost | -£50.00 | 2219 | trade |
+| football | 18:00 | Boreham Wood v Sutton Utd | Yes | back | taken | 1.89 | £8.17 | won | +£7.13 | 2219 | trade |
+| football | 18:00 | Stevenage v Gillingham | Yes | back | taken | 1.71 | £50.00 | won | +£34.79 | 2219 | trade |
+| football | 18:00 | Southampton U21 v Valencia U21 | Southampton U21 | lay | taken | 1.89 | £5.00 | won | +£4.90 | 3328 | bet |
+| football | 18:00 | Fulham U21 v Brøndby U21 | Brøndby U21 | lay | taken | 1.74 | £4.22 | won | +£4.14 | 3328 | bet |
+| football | 18:00 | Fleetwood Town U21 v Wolves U21 | Wolves U21 | lay | taken | 1.80 | £62.50 | won | +£61.25 | 3328 | bet |
+| football | 18:00 | SC Telstar U21 v HHC Hardenberg U21 | SC Telstar U21 | lay | taken | 2.06 | £3.53 | lost | -£3.74 | 3328 | bet |
+| football | 18:00 | Stevenage v Gillingham | Stevenage | lay | taken | 1.90 | £55.56 | lost | -£50.00 | 3328 | bet |
+| football | 18:00 | Chesterfield v Oldham | Chesterfield | lay | taken | 1.89 | £33.91 | won | +£33.23 | 3328 | bet |
+| football | 18:00 | Boreham Wood v Sutton Utd | Boreham Wood | both sides | offered | 1.14 | £44.52 | void (non-runner) | £0.00 | 11216 | trade |
+| football | 18:00 | Accrington v Tranmere | Accrington | back | taken | 2.58 | £14.00 | lost | -£0.42 | 11363 | trade |
+| football | 18:00 | Stevenage v Gillingham | Stevenage | back | taken | 1.87 | £14.92 | won | +£9.52 | 11363 | trade |
+| football | 18:00 | Huddersfield v Newcastle U21 | The Draw | back | taken | 5.00 | £9.21 | lost | -£0.18 | 11363 | trade |
 | football | 18:00 | Accrington v Tranmere | Over 1.5 Goals | lay | taken | 1.28 | £24.77 | lost | -£6.94 | 66004 | bet |
-| football | 18:00 | Bolton U21 v Blackburn U21 | The Draw | back | taken | 4.40 | £2.10 | lost | -£0.29 | 11363 | trade |
-| football | 18:00 | Wigan v Doncaster | The Draw | back | taken | 3.75 | £11.75 | lost | -£0.45 | 11363 | trade |
-| football | 18:00 | Wigan v Doncaster | Under 1.5 Goals | back | taken | 4.60 | £14.91 | lost | -£14.91 | 64048 | trade |
-| football | 18:00 | Cambridge Utd v Exeter | Under 1.5 Goals | back | taken | 4.50 | £5.00 | won | +£6.89 | 64048 | trade |
-| football | 18:00 | Accrington v Tranmere | Under 1.5 Goals | back | taken | 4.50 | £29.24 | lost | -£29.24 | 64048 | trade |
-| football | 18:00 | Stevenage v Gillingham | Under 1.5 Goals | back | taken | 4.80 | £26.81 | lost | -£26.81 | 64048 | trade |
-| football | 18:00 | Stevenage v Gillingham | Draw or Away | back | taken | 2.04 | £39.10 | lost | -£39.10 | 64683 | bet |
-| football | 18:00 | Chesterfield v Oldham | Draw or Away | back | taken | 2.10 | £18.80 | won | +£20.27 | 64683 | bet |
-| football | 18:00 | Southampton U21 v Valencia U21 | Draw or Away | back | taken | 2.12 | £4.46 | won | +£4.90 | 64683 | bet |
-| football | 18:00 | Fulham U21 v Brøndby U21 | Home or Draw | back | taken | 2.34 | £3.13 | won | +£4.11 | 64683 | bet |
-| football | 18:00 | Fleetwood Town U21 v Wolves U21 | Home or Draw | back | taken | 2.24 | £50.00 | won | +£60.76 | 64683 | bet |
-| football | 18:00 | Boreham Wood v Sutton Utd | Any Other Home Win | back | taken | 4.70 | £9.06 | lost | -£9.06 | 65049 | trade |
-| football | 18:00 | Huddersfield v Newcastle U21 | Any Other Home Win | back | taken | 4.40 | £39.08 | lost | -£39.08 | 65049 | trade |
-| football | 18:00 | MK Dons v Chelsea U21 | Any Other Home Win | back | taken | 4.40 | £27.02 | won | +£90.03 | 65049 | trade |
 | football | 18:00 | Fulham U21 v Brøndby U21 | Any Other Away Win | back | taken | 4.00 | £4.29 | lost | -£4.29 | 65049 | trade |
+| football | 18:00 | MK Dons v Chelsea U21 | Any Other Home Win | back | taken | 4.40 | £27.02 | won | +£90.03 | 65049 | trade |
+| football | 18:00 | Huddersfield v Newcastle U21 | Any Other Home Win | back | taken | 4.40 | £39.08 | lost | -£39.08 | 65049 | trade |
+| football | 18:00 | Boreham Wood v Sutton Utd | Any Other Home Win | back | taken | 4.70 | £9.06 | lost | -£9.06 | 65049 | trade |
+| football | 18:00 | Fleetwood Town U21 v Wolves U21 | Home or Draw | back | taken | 2.24 | £50.00 | won | +£60.76 | 64683 | bet |
+| football | 18:00 | Southampton U21 v Valencia U21 | Draw or Away | back | taken | 2.12 | £4.46 | won | +£4.90 | 64683 | bet |
+| football | 18:00 | Chesterfield v Oldham | Draw or Away | back | taken | 2.10 | £18.80 | won | +£20.27 | 64683 | bet |
+| football | 18:00 | Fulham U21 v Brøndby U21 | Home or Draw | back | taken | 2.34 | £3.13 | won | +£4.11 | 64683 | bet |
+| football | 18:00 | Stevenage v Gillingham | Under 1.5 Goals | back | taken | 4.80 | £26.81 | lost | -£26.81 | 64048 | trade |
+| football | 18:00 | Accrington v Tranmere | Under 1.5 Goals | back | taken | 4.50 | £29.24 | lost | -£29.24 | 64048 | trade |
+| football | 18:00 | Cambridge Utd v Exeter | Under 1.5 Goals | back | taken | 4.50 | £5.00 | won | +£6.89 | 64048 | trade |
+| football | 18:00 | Wigan v Doncaster | Under 1.5 Goals | back | taken | 4.60 | £14.91 | lost | -£14.91 | 64048 | trade |
+| football | 18:00 | Wigan v Doncaster | The Draw | back | taken | 3.75 | £11.75 | lost | -£0.45 | 11363 | trade |
+| football | 18:00 | Bolton U21 v Blackburn U21 | The Draw | back | taken | 4.40 | £2.10 | lost | -£0.29 | 11363 | trade |
+| football | 18:00 | Stevenage v Gillingham | Draw or Away | back | taken | 2.04 | £39.10 | lost | -£39.10 | 64683 | bet |
+| football | 18:00 | Oxford Utd v Brentford U21 | The Draw | back | taken | 3.90 | £2.58 | lost | -£0.06 | 11363 | trade |
 | football | 18:00 | Cambridge Utd v Exeter | Over 3.5 Goals | lay | offered | 3.20 | £22.73 | won | +£22.27 | 66458 | bet |
 | football | 18:00 | Oxford Utd v Brentford U21 | Home or Draw | lay | offered | 1.43 | £116.28 | lost | -£50.00 | 69520 | bet |
 | football | 18:00 | Siwelele FC v Durban City | Over 1.5 Goals | lay | taken | 2.78 | £20.53 | lost | -£36.54 | 11144 | bet |
 | football | 18:00 | Fulham U21 v Brøndby U21 | Under 1.5 Goals | lay | offered | 2.20 | £10.81 | won | +£10.59 | 66825 | bet |
-| football | 18:00 | Stockport v Port Vale | Under 3.5 Goals | back | offered | 1.60 | £50.00 | lost | -£50.00 | 63937 | bet |
 | football | 18:00 | Stockport v Port Vale | Over 3.5 Goals | lay | offered | 2.68 | £29.76 | lost | -£50.00 | 66458 | bet |
+| football | 18:00 | Stockport v Port Vale | Under 3.5 Goals | back | offered | 1.60 | £50.00 | lost | -£50.00 | 63937 | bet |
 | football | 18:00 | Chesterfield v Oldham | Over 3.5 Goals | lay | offered | 2.62 | £30.86 | won | +£30.25 | 66458 | bet |
 | football | 18:00 | Wigan v Doncaster | Under 4.5 Goals | back | offered | 1.19 | £50.00 | won | +£9.31 | 68073 | bet |
 | football | 18:00 | Oxford Utd v Brentford U21 | Home or Away | lay | offered | 1.34 | £147.06 | lost | -£50.00 | 69520 | bet |
@@ -2111,8 +2111,8 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 18:26 | Siwelele FC v Durban City | Over 2.5 Goals | back | taken | 1.28 | £9.46 | lost | -£9.46 | 1167 | bet |
 | football | 18:26 | Al Ahli v Al Ahli (UAE) | Under 1.5 Goals | back | taken | 4.50 | £50.00 | lost | -£46.67 | 11016 | trade |
 | football | 18:26 | Wigan v Doncaster | Home or Away | lay | offered | 1.37 | £1.24 | lost | -£0.46 | 69520 | bet |
-| football | 18:28 | Sampdoria v Modena | Modena | back | taken | 2.32 | £50.00 | lost | -£50.00 | 11932 | bet |
 | football | 18:28 | Sampdoria v Modena | The Draw | lay | taken | 3.25 | £22.22 | won | +£21.78 | 11811 | bet |
+| football | 18:28 | Sampdoria v Modena | Modena | back | taken | 2.32 | £50.00 | lost | -£50.00 | 11932 | bet |
 | horse racing | 18:28 | win (1.266550212) | Printing Money | lay | taken | 3.60 | £19.23 | won | +£18.85 | 8996 | bet |
 | football | 18:28 | Sampdoria v Modena | No | lay | taken | 2.14 | £3.87 | lost | -£4.41 | 3112 | trade |
 | horse racing | 18:28 | win (1.266550212) | Printing Money | back | taken | 3.55 | £50.00 | lost | -£50.00 | 43 | trade |
@@ -2162,44 +2162,44 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 18:45 | Horsham FC v Torquay | Over 1.5 Goals | lay | taken | 1.31 | £27.97 | lost | -£8.67 | 66004 | bet |
 | football | 18:45 | Brackley Town v AFC Telford | Brackley Town | lay | taken | 2.34 | £12.21 | won | +£11.97 | 66367 | trade |
 | football | 18:45 | Horsham FC v Torquay | Torquay | lay | taken | 2.52 | £21.76 | lost | -£33.08 | 66367 | trade |
-| football | 18:45 | Maidenhead v Truro City | Over 1.5 Goals | lay | taken | 1.34 | £18.67 | lost | -£6.35 | 66004 | bet |
-| football | 18:45 | Millwall v Sheff Utd | Sheff Utd | lay | taken | 2.18 | £7.28 | open | - | 66367 | trade |
-| football | 18:45 | Aldershot v Altrincham | Aldershot | lay | taken | 2.36 | £18.14 | open | - | 66367 | trade |
-| football | 18:45 | Chesham Utd v Weston-super-Mare | Weston-super-Mare | lay | taken | 2.34 | £21.75 | open | - | 66367 | trade |
+| football | 18:45 | Chesham Utd v Weston-super-Mare | Over 1.5 Goals | lay | taken | 1.37 | £19.04 | lost | -£7.04 | 66004 | bet |
+| football | 18:45 | Eastleigh v Hornchurch | Hornchurch | lay | taken | 2.50 | £17.86 | won | +£17.50 | 66367 | trade |
+| football | 18:45 | Harborough Town v Kings Lynn | Kings Lynn | lay | taken | 2.24 | £11.79 | void (non-runner) | £0.00 | 66367 | trade |
+| football | 18:45 | Hartlepool v Forest Green | Hartlepool | lay | taken | 2.30 | £19.61 | void (non-runner) | £0.00 | 66367 | trade |
 | football | 18:45 | Brackley Town v AFC Telford | Over 1.5 Goals | lay | taken | 1.34 | £11.10 | lost | -£3.77 | 66004 | bet |
 | football | 18:45 | Blackburn v Norwich | Over 1.5 Goals | lay | taken | 1.27 | £185.19 | lost | -£50.00 | 66004 | bet |
 | football | 18:45 | Ebbsfleet Utd v Slough Town | Any Other Home Win | back | taken | 3.55 | £2.56 | lost | -£2.56 | 65049 | trade |
-| football | 18:45 | South Shields v Scarborough Athletic | Any Other Home Win | back | taken | 4.70 | £35.51 | open | - | 65049 | trade |
-| football | 18:45 | Harborough Town v Kings Lynn | Kings Lynn | lay | taken | 2.24 | £11.79 | open | - | 66367 | trade |
+| football | 18:45 | South Shields v Scarborough Athletic | Any Other Home Win | back | taken | 4.70 | £35.51 | lost | -£35.51 | 65049 | trade |
+| football | 18:45 | Solihull Moors v Worthing | Worthing | lay | taken | 2.26 | £19.45 | won | +£19.06 | 66367 | trade |
 | football | 18:45 | Southend v Boston Utd | Any Other Home Win | back | taken | 4.80 | £31.78 | lost | -£31.78 | 65049 | trade |
 | football | 18:45 | Brackley Town v AFC Telford | Under 1.5 Goals | back | taken | 3.85 | £6.71 | lost | -£6.71 | 64048 | trade |
-| football | 18:45 | Macclesfield v Marine FC | Draw or Away | back | taken | 1.97 | £15.18 | open | - | 64683 | bet |
+| football | 18:45 | Macclesfield v Marine FC | Draw or Away | back | taken | 1.97 | £15.18 | lost | -£15.18 | 64683 | bet |
+| football | 18:45 | Hednesford Town v Merthyr Town | Draw or Away | back | taken | 2.12 | £13.90 | lost | -£13.90 | 64683 | bet |
 | football | 18:45 | Maidenhead v Truro City | Home or Draw | back | taken | 2.20 | £7.11 | lost | -£7.11 | 64683 | bet |
 | football | 18:45 | Tonbridge Angels v Braintree | Draw or Away | back | taken | 2.08 | £50.00 | lost | -£50.00 | 64683 | bet |
 | football | 18:45 | Wrexham v Charlton | Draw or Away | back | taken | 2.32 | £50.00 | lost | -£50.00 | 64683 | bet |
 | football | 18:45 | Kidderminster v Carlisle | Home or Draw | back | taken | 2.20 | £50.00 | lost | -£50.00 | 64683 | bet |
-| football | 18:45 | Hednesford Town v Merthyr Town | Draw or Away | back | taken | 2.12 | £13.90 | open | - | 64683 | bet |
 | football | 18:45 | Spennymoor Town v Morecambe | Home or Draw | back | taken | 2.00 | £50.00 | lost | -£50.00 | 64683 | bet |
 | football | 18:45 | Worksop Town v Darlington | Draw or Away | back | taken | 2.04 | £50.00 | won | +£50.96 | 64683 | bet |
 | football | 18:45 | Hereford FC v Buxton | Draw or Away | back | taken | 2.26 | £13.25 | won | +£16.36 | 64683 | bet |
 | football | 18:45 | Kidderminster v Carlisle | Over 1.5 Goals | lay | taken | 1.28 | £22.22 | lost | -£6.22 | 66004 | bet |
-| football | 18:45 | Eastleigh v Hornchurch | Hornchurch | lay | taken | 2.50 | £17.86 | won | +£17.50 | 66367 | trade |
+| football | 18:45 | Aldershot v Altrincham | Aldershot | lay | taken | 2.36 | £18.14 | lost | -£24.67 | 66367 | trade |
 | football | 18:45 | Spalding Utd v Radcliffe Borough | Over 1.5 Goals | lay | taken | 1.21 | £23.00 | lost | -£4.83 | 69405 | trade |
-| football | 18:45 | Solihull Moors v Worthing | Worthing | lay | taken | 2.26 | £19.45 | won | +£19.06 | 66367 | trade |
+| football | 18:45 | Millwall v Sheff Utd | Sheff Utd | lay | taken | 2.18 | £7.28 | void (non-runner) | £0.00 | 66367 | trade |
 | football | 18:45 | Horsham FC v Torquay | Under 1.5 Goals | back | taken | 4.20 | £7.56 | lost | -£7.56 | 64048 | trade |
+| football | 18:45 | South Shields v Scarborough Athletic | Under 5.5 Goals | back | taken | 1.12 | £29.00 | won | +£3.41 | 69840 | trade |
+| football | 18:45 | West Brom v Cardiff | Under 5.5 Goals | back | taken | 1.11 | £50.00 | won | +£5.39 | 69840 | trade |
 | football | 18:45 | Spalding Utd v Radcliffe Borough | Under 5.5 Goals | back | taken | 1.10 | £33.25 | won | +£3.26 | 69840 | trade |
 | football | 18:45 | Ebbsfleet Utd v Slough Town | Under 5.5 Goals | back | taken | 1.14 | £28.55 | won | +£3.92 | 69840 | trade |
 | football | 18:45 | Southend v Boston Utd | Under 5.5 Goals | back | taken | 1.14 | £3.50 | won | +£0.48 | 69840 | trade |
-| football | 18:45 | South Shields v Scarborough Athletic | Under 5.5 Goals | back | taken | 1.12 | £29.00 | open | - | 69840 | trade |
-| football | 18:45 | West Brom v Cardiff | Under 5.5 Goals | back | taken | 1.11 | £50.00 | open | - | 69840 | trade |
-| football | 18:45 | Hednesford Town v Merthyr Town | Over 1.5 Goals | lay | taken | 1.22 | £23.00 | closed at 1.19, waiting for the result | - | 69405 | trade |
-| football | 18:45 | South Shields v Scarborough Athletic | Over 1.5 Goals | lay | taken | 1.19 | £27.00 | open | - | 69405 | trade |
-| football | 18:45 | Aldershot v Altrincham | Over 1.5 Goals | lay | taken | 1.22 | £30.00 | open | - | 69405 | trade |
+| football | 18:45 | South Shields v Scarborough Athletic | Over 1.5 Goals | lay | taken | 1.19 | £27.00 | won | +£26.46 | 69405 | trade |
+| football | 18:45 | Hednesford Town v Merthyr Town | Over 1.5 Goals | lay | taken | 1.22 | £23.00 | won | +£12.59 | 69405 | trade |
+| football | 18:45 | Aldershot v Altrincham | Over 1.5 Goals | lay | taken | 1.22 | £30.00 | won | +£29.40 | 69405 | trade |
 | football | 18:45 | West Brom v Cardiff | Over 1.5 Goals | lay | taken | 1.20 | £250.00 | lost | -£50.00 | 69405 | trade |
 | football | 18:45 | Hartlepool v Forest Green | Over 1.5 Goals | lay | taken | 1.24 | £59.00 | lost | -£14.16 | 69405 | trade |
 | football | 18:45 | Swansea v Bolton | Over 1.5 Goals | lay | taken | 1.24 | £208.33 | lost | -£50.00 | 69405 | trade |
 | football | 18:45 | Macclesfield v Marine FC | Over 1.5 Goals | lay | taken | 1.24 | £25.00 | lost | -£2.20 | 69405 | trade |
-| football | 18:45 | Hartlepool v Forest Green | Hartlepool | lay | taken | 2.30 | £19.61 | void (non-runner) | £0.00 | 66367 | trade |
+| football | 18:45 | Chesham Utd v Weston-super-Mare | Weston-super-Mare | lay | taken | 2.34 | £21.75 | won | +£21.32 | 66367 | trade |
 | football | 18:45 | Hereford FC v Buxton | Over 1.5 Goals | lay | taken | 1.27 | £24.24 | won | +£18.86 | 69405 | trade |
 | football | 18:45 | Walton & Hersham v Folkestone Invicta | Over 1.5 Goals | lay | taken | 1.24 | £22.00 | lost | -£3.32 | 69405 | trade |
 | football | 18:45 | Southend v Boston Utd | Over 1.5 Goals | lay | taken | 1.17 | £35.05 | lost | -£0.30 | 69405 | trade |
@@ -2210,15 +2210,15 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 18:45 | Dag and Red v Dorking Wanderers | Over 1.5 Goals | lay | taken | 1.25 | £27.00 | lost | -£6.75 | 69405 | trade |
 | football | 18:45 | Solihull Moors v Worthing | Over 1.5 Goals | lay | taken | 1.20 | £2.51 | lost | -£0.50 | 69405 | trade |
 | football | 18:45 | Harrogate Town v Woking | Over 1.5 Goals | lay | taken | 1.22 | £29.00 | lost | -£6.38 | 69405 | trade |
+| football | 18:45 | South Shields v Scarborough Athletic | Over 3.5 Goals | lay | taken | 2.40 | £35.71 | won | +£31.08 | 68809 | trade |
 | football | 18:45 | Solihull Moors v Worthing | Over 3.5 Goals | lay | taken | 2.46 | £2.25 | won | +£0.72 | 68809 | trade |
-| football | 18:45 | South Shields v Scarborough Athletic | Over 3.5 Goals | lay | taken | 2.40 | £35.71 | closed at 3.05, waiting for the result | - | 68809 | trade |
-| football | 18:45 | West Brom v Cardiff | Over 3.5 Goals | lay | taken | 2.42 | £35.21 | open | - | 68809 | trade |
+| football | 18:45 | West Brom v Cardiff | Over 3.5 Goals | lay | taken | 2.42 | £35.21 | won | +£34.51 | 68809 | trade |
 | football | 18:45 | Ebbsfleet Utd v Slough Town | Over 3.5 Goals | lay | taken | 2.24 | £10.04 | won | +£9.84 | 68809 | trade |
 | football | 18:45 | Bedford Town v Oxford City | Over 1.5 Goals | lay | taken | 1.26 | £22.83 | lost | -£4.84 | 69405 | trade |
 | football | 18:45 | Eastleigh v Hornchurch | Under 1.5 Goals | back | taken | 4.40 | £5.28 | lost | -£0.44 | 64048 | trade |
-| football | 18:45 | Chesham Utd v Weston-super-Mare | Over 1.5 Goals | lay | taken | 1.37 | £19.04 | lost | -£7.04 | 66004 | bet |
+| football | 18:45 | Maidenhead v Truro City | Over 1.5 Goals | lay | taken | 1.34 | £18.67 | lost | -£6.35 | 66004 | bet |
 | football | 18:45 | QPR v Wolves | Under 1.5 Goals | back | taken | 3.95 | £50.00 | won | +£95.55 | 64048 | trade |
-| football | 18:45 | Wrexham v Charlton | Wrexham | both sides | offered | 1.30 | £51.15 | open | - | 11216 | trade |
+| football | 18:45 | Wrexham v Charlton | Wrexham | both sides | offered | 1.30 | £51.15 | lost | -£15.35 | 11216 | trade |
 | football | 18:45 | West Brom v Cardiff | Over 0.5 Goals | both sides | offered | 1.04 | £50.48 | lost | -£2.02 | 11185 | trade |
 | football | 18:45 | Wrexham v Charlton | Over 0.5 Goals | both sides | offered | 1.08 | £50.00 | won | +£4.41 | 11185 | trade |
 | football | 18:45 | Maidenhead v Truro City | Truro City | lay | taken | 1.84 | £59.52 | lost | -£50.00 | 3328 | bet |
@@ -2228,24 +2228,24 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 18:45 | Tonbridge Angels v Braintree | Tonbridge Angels | lay | taken | 1.92 | £54.35 | lost | -£50.00 | 3328 | bet |
 | football | 18:45 | Wrexham v Charlton | Wrexham | lay | taken | 1.75 | £66.67 | lost | -£50.00 | 3328 | bet |
 | football | 18:45 | Kidderminster v Carlisle | Carlisle | lay | taken | 1.82 | £14.51 | lost | -£11.90 | 3328 | bet |
-| football | 18:45 | Macclesfield v Marine FC | Macclesfield | lay | taken | 1.95 | £11.10 | open | - | 3328 | bet |
-| football | 18:45 | Hednesford Town v Merthyr Town | Hednesford Town | lay | taken | 1.82 | £14.00 | open | - | 3328 | bet |
+| football | 18:45 | Macclesfield v Marine FC | Macclesfield | lay | taken | 1.95 | £11.10 | lost | -£10.55 | 3328 | bet |
+| football | 18:45 | Hednesford Town v Merthyr Town | Hednesford Town | lay | taken | 1.82 | £14.00 | lost | -£11.48 | 3328 | bet |
 | football | 18:45 | Brackley Town v AFC Telford | Yes | back | taken | 1.76 | £50.00 | won | +£37.24 | 2219 | trade |
 | football | 18:45 | Horsham FC v Torquay | Yes | back | taken | 1.70 | £50.00 | won | +£34.30 | 2219 | trade |
 | football | 18:45 | Spalding Utd v Radcliffe Borough | Yes | back | taken | 1.66 | £45.89 | won | +£29.68 | 2219 | trade |
 | football | 18:45 | Harborough Town v Kings Lynn | Yes | back | taken | 1.66 | £50.00 | won | +£32.34 | 2219 | trade |
 | football | 18:45 | Hereford FC v Buxton | Yes | back | taken | 1.75 | £50.00 | lost | -£50.00 | 2219 | trade |
-| football | 18:45 | Chesham Utd v Weston-super-Mare | Yes | back | taken | 1.77 | £50.00 | open | - | 2219 | trade |
+| football | 18:45 | Chesham Utd v Weston-super-Mare | Yes | back | taken | 1.77 | £50.00 | lost | -£50.00 | 2219 | trade |
 | football | 18:45 | Tonbridge Angels v Braintree | Yes | back | taken | 1.66 | £50.00 | lost | -£50.00 | 2219 | trade |
 | football | 18:45 | Ebbsfleet Utd v Slough Town | Yes | back | taken | 1.91 | £50.00 | lost | -£50.00 | 2219 | trade |
 | football | 18:45 | Millwall v Sheff Utd | Yes | back | taken | 1.86 | £50.00 | won | +£42.14 | 2219 | trade |
+| football | 18:45 | South Shields v Scarborough Athletic | Yes | back | taken | 1.72 | £50.00 | lost | -£50.00 | 2219 | trade |
 | football | 18:45 | Bedford Town v Oxford City | Yes | back | taken | 1.66 | £50.00 | won | +£32.34 | 2219 | trade |
 | football | 18:45 | Eastleigh v Hornchurch | Yes | back | taken | 1.69 | £50.00 | lost | -£50.00 | 2219 | trade |
 | football | 18:45 | Wrexham v Charlton | No | back | taken | 1.90 | £50.00 | won | +£44.10 | 2219 | trade |
 | football | 18:45 | Blackburn v Norwich | Yes | back | taken | 1.67 | £50.00 | won | +£32.83 | 2219 | trade |
 | football | 18:45 | Maidenhead v Truro City | Yes | back | taken | 1.85 | £50.00 | won | +£41.65 | 2219 | trade |
-| football | 18:45 | South Shields v Scarborough Athletic | Yes | back | taken | 1.72 | £50.00 | open | - | 2219 | trade |
-| football | 18:45 | Millwall v Sheff Utd | Sheff Utd | both sides | offered | 2.16 | £28.73 | open | - | 11216 | trade |
+| football | 18:45 | Millwall v Sheff Utd | Sheff Utd | both sides | offered | 2.16 | £28.73 | void (non-runner) | £0.00 | 11216 | trade |
 | football | 18:45 | Blackburn v Norwich | Norwich | back | taken | 2.06 | £27.73 | lost | -£0.53 | 11363 | trade |
 | football | 18:45 | Wrexham v Charlton | The Draw | back | taken | 3.90 | £50.00 | lost | -£33.87 | 11363 | trade |
 | football | 18:45 | Harrogate Town v Woking | Harrogate Town | back | taken | 1.59 | £10.00 | lost | -£0.30 | 11363 | trade |
@@ -2256,15 +2256,14 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 18:45 | Kidderminster v Carlisle | Under 1.5 Goals | back | taken | 4.50 | £8.17 | lost | -£8.17 | 64048 | trade |
 | football | 18:45 | Harrogate Town v Woking | The Draw | back | taken | 4.60 | £10.06 | lost | -£0.42 | 11374 | trade |
 | football | 18:45 | Hartlepool v Forest Green | Hartlepool | back | taken | 2.84 | £2.85 | lost | -£0.06 | 11363 | trade |
-| football | 18:45 | South Shields v Scarborough Athletic | Scarborough Athletic | back | taken | 7.00 | £27.50 | closed at 7.80, waiting for the result | - | 11363 | trade |
-| football | 18:45 | Macclesfield v Marine FC | The Draw | back | taken | 4.10 | £9.82 | closed at 4.30, waiting for the result | - | 11363 | trade |
-| football | 18:45 | West Brom v Cardiff | West Brom | back | taken | 1.59 | £50.00 | closed at 1.60, waiting for the result | - | 11363 | trade |
+| football | 18:45 | Macclesfield v Marine FC | The Draw | back | taken | 4.10 | £9.82 | lost | -£0.46 | 11363 | trade |
+| football | 18:45 | West Brom v Cardiff | West Brom | back | taken | 1.59 | £50.00 | lost | -£0.31 | 11363 | trade |
+| football | 18:45 | Bedford Town v Oxford City | The Draw | back | taken | 4.00 | £4.04 | lost | -£4.04 | 11363 | trade |
 | football | 18:45 | Spennymoor Town v Morecambe | Morecambe | back | taken | 1.97 | £50.00 | won | +£47.53 | 11363 | trade |
 | football | 18:45 | Worksop Town v Darlington | The Draw | back | taken | 4.20 | £6.32 | lost | -£6.32 | 11363 | trade |
 | football | 18:45 | Hereford FC v Buxton | The Draw | back | taken | 4.30 | £8.16 | lost | -£8.16 | 11363 | trade |
 | football | 18:45 | Harrogate Town v Woking | Yes | back | taken | 1.71 | £50.00 | won | +£34.79 | 2219 | trade |
 | football | 18:45 | Horsham FC v Torquay | Torquay | back | taken | 3.10 | £13.91 | won | +£28.63 | 11363 | trade |
-| football | 18:45 | Bedford Town v Oxford City | The Draw | back | taken | 4.00 | £4.04 | open | - | 11363 | trade |
 | football | 18:45 | Walton & Hersham v Folkestone Invicta | Folkestone Invicta | back | taken | 2.16 | £9.49 | lost | -£9.49 | 11363 | trade |
 | football | 18:45 | Millwall v Sheff Utd | Under 1.5 Goals | back | taken | 3.70 | £42.00 | lost | -£26.38 | 64048 | trade |
 | football | 18:45 | Ebbsfleet Utd v Slough Town | Slough Town | back | taken | 11.50 | £16.77 | lost | -£16.77 | 11363 | trade |
@@ -2272,9 +2271,10 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 18:45 | Solihull Moors v Worthing | Worthing | back | taken | 2.88 | £3.00 | lost | -£3.00 | 11363 | trade |
 | football | 18:45 | Swansea v Bolton | Swansea | back | taken | 1.65 | £38.91 | lost | -£38.91 | 11363 | trade |
 | football | 18:45 | Kidderminster v Carlisle | Carlisle | back | taken | 1.81 | £6.13 | won | +£4.87 | 11363 | trade |
-| football | 18:45 | Harborough Town v Kings Lynn | Kings Lynn | back | taken | 2.88 | £4.50 | open | - | 11363 | trade |
-| football | 18:45 | Hednesford Town v Merthyr Town | Hednesford Town | back | taken | 1.78 | £3.52 | open | - | 11363 | trade |
-| football | 18:45 | Chesham Utd v Weston-super-Mare | The Draw | back | taken | 3.40 | £4.37 | open | - | 11363 | trade |
+| football | 18:45 | Harborough Town v Kings Lynn | Kings Lynn | back | taken | 2.88 | £4.50 | lost | -£4.50 | 11363 | trade |
+| football | 18:45 | Hednesford Town v Merthyr Town | Hednesford Town | back | taken | 1.78 | £3.52 | won | +£2.69 | 11363 | trade |
+| football | 18:45 | Chesham Utd v Weston-super-Mare | The Draw | back | taken | 3.40 | £4.37 | lost | -£4.37 | 11363 | trade |
+| football | 18:45 | South Shields v Scarborough Athletic | Scarborough Athletic | back | taken | 7.00 | £27.50 | won | +£112.70 | 11363 | trade |
 | football | 18:45 | Tonbridge Angels v Braintree | The Draw | back | taken | 4.20 | £4.36 | lost | -£0.20 | 11363 | trade |
 | football | 18:45 | Eastleigh v Hornchurch | The Draw | back | taken | 3.65 | £11.29 | lost | -£0.15 | 11363 | trade |
 | football | 18:45 | Maidenhead v Truro City | The Draw | back | taken | 4.00 | £3.91 | lost | -£3.91 | 11363 | trade |
@@ -2291,7 +2291,7 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 18:45 | Spennymoor Town v Morecambe | Over 3.5 Goals | lay | offered | 2.70 | £12.00 | won | +£11.76 | 66458 | bet |
 | football | 18:45 | Spennymoor Town v Morecambe | Under 4.5 Goals | back | offered | 1.25 | £4.05 | won | +£0.99 | 68073 | bet |
 | football | 18:45 | Spalding Utd v Radcliffe Borough | Under 3.5 Goals | back | offered | 1.65 | £3.23 | won | +£2.06 | 63937 | bet |
-| football | 18:45 | Aldershot v Altrincham | Over 3.5 Goals | lay | offered | 2.60 | £27.84 | open | - | 66458 | bet |
+| football | 18:45 | Aldershot v Altrincham | Over 3.5 Goals | lay | offered | 2.60 | £27.84 | won | +£27.28 | 66458 | bet |
 | football | 18:46 | Al Ahli v Al Ahli (UAE) | Over 1.5 Goals | lay | taken | 2.26 | £39.68 | won | +£38.89 | 11144 | bet |
 | football | 18:46 | Al Ahli v Al Ahli (UAE) | Under 1.5 Goals | back | taken | 9.60 | £2.51 | won | +£0.73 | 11022 | trade |
 | football | 18:47 | Wrexham v Charlton | Over 2.5 Goals | back | offered | 2.18 | £50.00 | lost | -£50.00 | 57176 | bet |
@@ -2303,7 +2303,7 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 18:48 | Swansea v Bolton | Under 4.5 Goals | back | offered | 1.23 | £48.39 | won | +£10.91 | 68073 | bet |
 | football | 18:49 | Stevenage v Gillingham | Over 1.5 Goals | lay | offered | 2.74 | £4.75 | lost | -£8.27 | 66251 | bet |
 | football | 18:49 | Maidenhead v Truro City | Under 2.5 Goals | back | offered | 2.04 | £40.85 | lost | -£40.85 | 57176 | bet |
-| football | 18:49 | Chesham Utd v Weston-super-Mare | Over 2.5 Goals | back | offered | 2.02 | £50.00 | open | - | 57176 | bet |
+| football | 18:49 | Chesham Utd v Weston-super-Mare | Over 2.5 Goals | back | offered | 2.02 | £50.00 | lost | -£50.00 | 57176 | bet |
 | football | 18:49 | Swansea v Bolton | Under 2.5 Goals | back | offered | 2.44 | £50.00 | lost | -£50.00 | 57176 | bet |
 | football | 18:49 | Kidderminster v Carlisle | Under 3.5 Goals | back | offered | 1.47 | £50.00 | lost | -£50.00 | 63937 | bet |
 | football | 18:49 | Kidderminster v Carlisle | Over 3.5 Goals | lay | offered | 3.10 | £23.81 | lost | -£50.00 | 66458 | bet |
@@ -2435,52 +2435,52 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 18:58 | Stockport v Port Vale | Over 3.5 Goals | lay | offered | 2.76 | £28.41 | lost | -£50.00 | 65769 | bet |
 | football | 18:58 | Stockport v Port Vale | 1 - 1 | back | offered | 9.80 | £2.89 | lost | -£2.89 | 4124 | bet |
 | horse racing | 18:58 | Wolverhampton 8th Dec | Skewsby | back | offered | 34.00 | £50.00 | lost | -£48.65 | 63513 | trade |
-| football | 18:58 | Harborough Town v Kings Lynn | Under 3.5 Goals | back | offered | 1.45 | £17.43 | open | - | 63937 | bet |
+| football | 18:58 | Harborough Town v Kings Lynn | Under 3.5 Goals | back | offered | 1.45 | £17.43 | lost | -£17.43 | 63937 | bet |
 | football | 18:59 | Oxford Utd v Brentford U21 | 2 - 1 | back | offered | 11.50 | £1.08 | lost | -£1.08 | 4124 | bet |
 | football | 18:59 | Stockport v Port Vale | 2 - 0 | back | offered | 10.50 | £1.50 | lost | -£1.50 | 4124 | bet |
 | football | 18:59 | Eastleigh v Hornchurch | Under 3.5 Goals | back | offered | 1.44 | £10.50 | won | +£4.53 | 63937 | bet |
-| football | 18:59 | Harborough Town v Kings Lynn | Over 3.5 Goals | lay | offered | 3.20 | £7.43 | open | - | 66458 | bet |
-| football | 18:59 | Harborough Town v Kings Lynn | Under 4.5 Goals | back | offered | 1.18 | £39.29 | open | - | 68073 | bet |
+| football | 18:59 | Harborough Town v Kings Lynn | Over 3.5 Goals | lay | offered | 3.20 | £7.43 | lost | -£16.35 | 66458 | bet |
+| football | 18:59 | Harborough Town v Kings Lynn | Under 4.5 Goals | back | offered | 1.18 | £39.29 | won | +£6.93 | 68073 | bet |
 | football | 18:59 | Villarreal v FC Sabah | Villarreal | back | taken | 1.14 | £50.00 | won | +£6.86 | 1397 | bet |
 | football | 19:00 | Birmingham v Watford | Over 1.5 Goals | lay | taken | 1.26 | £188.74 | lost | -£49.07 | 66004 | bet |
 | football | 19:00 | West Ham v Middlesbrough | Over 1.5 Goals | lay | taken | 1.28 | £178.57 | lost | -£50.00 | 66004 | bet |
-| football | 19:00 | Aston Villa v Paris St-G | Under 5.5 Goals | back | taken | 1.14 | £50.00 | closed at 1.17, waiting for the result | - | 69840 | trade |
-| football | 19:00 | AEK Athens v Galatasaray | Galatasaray | lay | taken | 2.18 | £42.37 | closed at 1.84, waiting for the result | - | 66367 | trade |
-| football | 19:00 | West Ham v Middlesbrough | Middlesbrough | lay | taken | 2.28 | £39.06 | closed at 1.26, waiting for the result | - | 66367 | trade |
+| football | 19:00 | Aston Villa v Paris St-G | Under 5.5 Goals | back | taken | 1.14 | £50.00 | lost | -£1.28 | 69840 | trade |
+| football | 19:00 | West Ham v Middlesbrough | Middlesbrough | lay | taken | 2.28 | £39.06 | lost | -£37.00 | 66367 | trade |
+| football | 19:00 | AEK Athens v Galatasaray | Galatasaray | lay | taken | 2.18 | £42.37 | void (non-runner) | £0.00 | 66367 | trade |
 | football | 19:00 | Bayern Munich v Slavia Prague | Under 3.5 Goals | lay | taken | 2.50 | £33.33 | won | +£32.67 | 68809 | trade |
-| football | 19:00 | Barcelona v Man City | Under 3.5 Goals | lay | taken | 2.16 | £43.10 | open | - | 68809 | trade |
-| football | 19:00 | Man Utd v RB Leipzig | Under 3.5 Goals | lay | taken | 2.36 | £28.56 | open | - | 68809 | trade |
+| football | 19:00 | Barcelona v Man City | Under 3.5 Goals | lay | taken | 2.16 | £43.10 | lost | -£50.00 | 68809 | trade |
+| football | 19:00 | Napoli v Club Brugge | Under 3.5 Goals | lay | taken | 2.12 | £38.36 | lost | -£42.96 | 68809 | trade |
 | football | 19:00 | Napoli v Club Brugge | Over 1.5 Goals | lay | taken | 1.12 | £365.01 | lost | -£43.80 | 69405 | trade |
-| football | 19:00 | Aston Villa v Paris St-G | Over 3.5 Goals | lay | taken | 2.22 | £22.15 | open | - | 68809 | trade |
+| football | 19:00 | Aston Villa v Paris St-G | Over 3.5 Goals | lay | taken | 2.22 | £22.15 | won | +£21.71 | 68809 | trade |
 | football | 19:00 | AEK Athens v Galatasaray | Over 1.5 Goals | lay | taken | 1.26 | £192.31 | lost | -£50.00 | 66004 | bet |
-| football | 19:00 | Roma v Sporting Lisbon | Over 1.5 Goals | lay | taken | 1.15 | £333.33 | closed at 1.79, waiting for the result | - | 69405 | trade |
-| football | 19:00 | Aston Villa v Paris St-G | Over 1.5 Goals | lay | taken | 1.17 | £294.12 | closed at 1.12, waiting for the result | - | 69405 | trade |
+| football | 19:00 | Roma v Sporting Lisbon | Over 1.5 Goals | lay | taken | 1.15 | £333.33 | won | +£277.67 | 69405 | trade |
+| football | 19:00 | Aston Villa v Paris St-G | Over 1.5 Goals | lay | taken | 1.17 | £294.12 | lost | -£44.00 | 69405 | trade |
 | football | 19:00 | Barcelona v Man City | Over 1.5 Goals | lay | taken | 1.12 | £416.67 | lost | -£45.00 | 69405 | trade |
-| football | 19:00 | Barcelona v Man City | Under 5.5 Goals | back | taken | 1.22 | £50.00 | closed at 1.24, waiting for the result | - | 69840 | trade |
-| football | 19:00 | Roma v Sporting Lisbon | Under 5.5 Goals | back | taken | 1.16 | £50.00 | closed at 1.17, waiting for the result | - | 69840 | trade |
-| football | 19:00 | Napoli v Club Brugge | Under 5.5 Goals | back | taken | 1.21 | £50.00 | closed at 1.22, waiting for the result | - | 69840 | trade |
-| football | 19:00 | Napoli v Club Brugge | Under 3.5 Goals | lay | taken | 2.12 | £38.36 | open | - | 68809 | trade |
-| football | 19:00 | Roma v Sporting Lisbon | Any Other Home Win | back | taken | 4.90 | £50.00 | open | - | 65049 | trade |
-| football | 19:00 | Napoli v Club Brugge | The Draw | back | taken | 4.50 | £50.00 | closed at 4.50, waiting for the result | - | 11363 | trade |
+| football | 19:00 | Barcelona v Man City | Under 5.5 Goals | back | taken | 1.22 | £50.00 | lost | -£0.81 | 69840 | trade |
+| football | 19:00 | Roma v Sporting Lisbon | Under 5.5 Goals | back | taken | 1.16 | £50.00 | lost | -£0.43 | 69840 | trade |
+| football | 19:00 | Napoli v Club Brugge | Under 5.5 Goals | back | taken | 1.21 | £50.00 | lost | -£0.41 | 69840 | trade |
+| football | 19:00 | Man Utd v RB Leipzig | Under 3.5 Goals | lay | taken | 2.36 | £28.56 | lost | -£38.84 | 68809 | trade |
+| football | 19:00 | Roma v Sporting Lisbon | Any Other Home Win | back | taken | 4.90 | £50.00 | lost | -£50.00 | 65049 | trade |
+| football | 19:00 | West Ham v Middlesbrough | West Ham | back | taken | 2.52 | £50.00 | lost | -£18.35 | 11363 | trade |
 | football | 19:00 | West Ham v Middlesbrough | Under 1.5 Goals | back | taken | 4.60 | £50.00 | lost | -£40.38 | 64048 | trade |
-| football | 19:00 | Napoli v Club Brugge | Draw or Away | back | taken | 2.14 | £50.00 | open | - | 64683 | bet |
+| football | 19:00 | Napoli v Club Brugge | Draw or Away | back | taken | 2.14 | £50.00 | lost | -£50.00 | 64683 | bet |
 | football | 19:00 | Bayern Munich v Slavia Prague | Yes | back | taken | 1.82 | £50.00 | won | +£40.18 | 2219 | trade |
 | football | 19:00 | Birmingham v Watford | No | back | taken | 1.95 | £50.00 | lost | -£50.00 | 2219 | trade |
-| football | 19:00 | Napoli v Club Brugge | Napoli | lay | taken | 1.87 | £57.47 | open | - | 3328 | bet |
+| football | 19:00 | Napoli v Club Brugge | Napoli | lay | taken | 1.87 | £57.47 | lost | -£50.00 | 3328 | bet |
 | football | 19:00 | West Ham v Middlesbrough | Over 0.5 Goals | both sides | offered | 1.06 | £50.47 | lost | -£3.03 | 11185 | trade |
-| football | 19:00 | Bayern Munich v Slavia Prague | Bayern Munich | both sides | offered | 1.06 | £50.47 | open | - | 11216 | trade |
-| football | 19:00 | Roma v Sporting Lisbon | Roma | both sides | offered | 1.24 | £51.21 | open | - | 11216 | trade |
-| football | 19:00 | Napoli v Club Brugge | Club Brugge | both sides | offered | 3.05 | £23.25 | open | - | 11216 | trade |
-| football | 19:00 | Barcelona v Man City | Barcelona | both sides | offered | 1.60 | £50.00 | open | - | 11216 | trade |
-| football | 19:00 | Bayern Munich v Slavia Prague | Slavia Prague | back | taken | 18.50 | £5.35 | open | - | 11363 | trade |
-| football | 19:00 | Birmingham v Watford | Birmingham | both sides | offered | 1.15 | £50.00 | open | - | 11216 | trade |
+| football | 19:00 | Bayern Munich v Slavia Prague | Bayern Munich | both sides | offered | 1.06 | £50.47 | won | +£49.46 | 11216 | trade |
+| football | 19:00 | Napoli v Club Brugge | Club Brugge | both sides | offered | 3.05 | £23.25 | lost | -£23.25 | 11216 | trade |
+| football | 19:00 | Roma v Sporting Lisbon | Roma | both sides | offered | 1.24 | £51.21 | void (non-runner) | £0.00 | 11216 | trade |
+| football | 19:00 | Barcelona v Man City | Barcelona | both sides | offered | 1.60 | £50.00 | won | +£30.38 | 11216 | trade |
+| football | 19:00 | Roma v Sporting Lisbon | Roma | back | taken | 1.51 | £50.00 | lost | -£0.33 | 11363 | trade |
+| football | 19:00 | Birmingham v Watford | Birmingham | both sides | offered | 1.15 | £50.00 | void (non-runner) | £0.00 | 11216 | trade |
 | football | 19:00 | AEK Athens v Galatasaray | Under 1.5 Goals | back | taken | 4.90 | £50.00 | lost | -£50.00 | 64048 | trade |
-| football | 19:00 | West Ham v Middlesbrough | West Ham | back | taken | 2.52 | £50.00 | closed at 2.58, waiting for the result | - | 11363 | trade |
-| football | 19:00 | Man Utd v RB Leipzig | Man Utd | back | taken | 2.06 | £50.00 | closed at 2.08, waiting for the result | - | 11363 | trade |
+| football | 19:00 | Bayern Munich v Slavia Prague | Slavia Prague | back | taken | 18.50 | £5.35 | won | +£91.75 | 11363 | trade |
+| football | 19:00 | Napoli v Club Brugge | The Draw | back | taken | 4.50 | £50.00 | lost | -£35.71 | 11363 | trade |
 | football | 19:00 | Birmingham v Watford | Under 1.5 Goals | back | taken | 4.90 | £18.13 | lost | -£18.13 | 64048 | trade |
-| football | 19:00 | Barcelona v Man City | Man City | back | taken | 3.40 | £50.00 | closed at 3.40, waiting for the result | - | 11363 | trade |
-| football | 19:00 | AEK Athens v Galatasaray | The Draw | back | taken | 3.60 | £50.00 | closed at 3.65, waiting for the result | - | 11363 | trade |
-| football | 19:00 | Roma v Sporting Lisbon | Roma | back | taken | 1.51 | £50.00 | closed at 1.52, waiting for the result | - | 11363 | trade |
+| football | 19:00 | Barcelona v Man City | Man City | back | taken | 3.40 | £50.00 | lost | -£29.17 | 11363 | trade |
+| football | 19:00 | AEK Athens v Galatasaray | The Draw | back | taken | 3.60 | £50.00 | won | +£78.40 | 11363 | trade |
+| football | 19:00 | Man Utd v RB Leipzig | Man Utd | back | taken | 2.06 | £50.00 | lost | -£3.70 | 11363 | trade |
 | football | 19:00 | Barcelona v Man City | Under 1.5 Goals | lay | offered | 2.08 | £46.30 | lost | -£50.00 | 66825 | bet |
 | football | 19:00 | AEK Athens v Galatasaray | Any Unquoted  | back | offered | 18.00 | £13.89 | lost | -£13.89 | 64853 | bet |
 | football | 19:00 | Roma v Sporting Lisbon | 2 - 1 | back | offered | 16.00 | £19.54 | lost | -£19.54 | 64853 | bet |
@@ -2490,9 +2490,9 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:00 | Napoli v Club Brugge | 2 - 1 | back | offered | 15.50 | £25.10 | lost | -£25.10 | 64853 | bet |
 | football | 19:00 | West Ham v Middlesbrough | Over 1.5 Goals | lay | offered | 2.68 | £29.76 | won | +£29.17 | 66251 | bet |
 | football | 19:00 | West Ham v Middlesbrough | Under 1.5 Goals | back | offered | 1.59 | £50.00 | won | +£28.91 | 68630 | bet |
-| football | 19:00 | West Ham v Middlesbrough | Over 3.5 Goals | lay | offered | 2.88 | £26.60 | open | - | 66458 | bet |
+| football | 19:00 | West Ham v Middlesbrough | Over 3.5 Goals | lay | offered | 2.88 | £26.60 | won | +£26.06 | 66458 | bet |
 | horse racing | 19:00 | Wolverhampton 8th Dec | Ridger | back | taken | 2.94 | £2.69 | lost | -£2.69 | 11706 | trade |
-| football | 19:00 | West Ham v Middlesbrough | Under 3.5 Goals | back | offered | 1.54 | £50.00 | open | - | 63937 | bet |
+| football | 19:00 | West Ham v Middlesbrough | Under 3.5 Goals | back | offered | 1.54 | £50.00 | won | +£26.46 | 63937 | bet |
 | football | 19:00 | Southampton U21 v Valencia U21 | Draw or Away | back | taken | 2.28 | £50.00 | won | +£62.72 | 9748 | bet |
 | football | 19:00 | Wigan v Doncaster | Home or Draw | back | taken | 1.50 | £50.00 | lost | -£50.00 | 9748 | bet |
 | football | 19:01 | Oxford Utd v Brentford U21 | Draw or Away | back | taken | 1.84 | £26.83 | lost | -£26.83 | 9748 | bet |
@@ -2512,7 +2512,7 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:02 | Bolton U21 v Blackburn U21 | Under 2.5 Goals | lay | taken | 3.65 | £18.87 | won | +£18.49 | 9442 | bet |
 | football | 19:02 | Oxford Utd v Brentford U21 | Under 2.5 Goals | lay | taken | 3.35 | £21.28 | won | +£20.85 | 9442 | bet |
 | football | 19:02 | MK Dons v Chelsea U21 | Draw or Away | back | taken | 2.26 | £15.12 | lost | -£15.12 | 9748 | bet |
-| football | 19:02 | West Ham v Middlesbrough | Home or Away | lay | offered | 1.38 | £17.20 | open | - | 69520 | bet |
+| football | 19:02 | West Ham v Middlesbrough | Home or Away | lay | offered | 1.38 | £17.20 | lost | -£6.53 | 69520 | bet |
 | football | 19:02 | VVV Venlo v RKC Waalwijk | RKC Waalwijk | back | taken | 1.13 | £50.00 | won | +£6.37 | 1397 | bet |
 | football | 19:02 | Al Ittihad (EGY) v ENPPI | Under 2.5 Goals | back | taken | 1.53 | £50.00 | lost | -£0.32 | 11674 | trade |
 | football | 19:03 | MK Dons v Chelsea U21 | Under 2.5 Goals | lay | taken | 3.55 | £19.61 | won | +£19.22 | 9442 | bet |
@@ -2527,7 +2527,7 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:06 | Al Ahli v Al Ahli (UAE) | Over 1.5 Goals | lay | taken | 1.22 | £227.27 | lost | -£50.00 | 10893 | trade |
 | football | 19:06 | Al Ahli v Al Ahli (UAE) | Under 1.5 Goals | back | taken | 5.70 | £50.00 | lost | -£50.00 | 11028 | trade |
 | football | 19:06 | Cambridge Utd v Exeter | Over 2.5 Goals | back | taken | 1.84 | £50.00 | lost | -£12.00 | 11674 | trade |
-| football | 19:06 | Napoli v Club Brugge | Home or Draw | lay | offered | 1.32 | £39.96 | open | - | 69520 | bet |
+| football | 19:06 | Napoli v Club Brugge | Home or Draw | lay | offered | 1.32 | £39.96 | lost | -£12.79 | 69520 | bet |
 | football | 19:08 | VVV Venlo v RKC Waalwijk | Over 1.5 Goals | lay | taken | 1.36 | £138.89 | lost | -£46.47 | 10902 | trade |
 | football | 19:08 | VVV Venlo v RKC Waalwijk | Under 1.5 Goals | back | taken | 3.80 | £50.00 | lost | -£20.24 | 11037 | trade |
 | football | 19:08 | Swansea v Bolton | 2 - 1 | back | offered | 20.00 | £1.91 | lost | -£1.91 | 64853 | bet |
@@ -2595,11 +2595,11 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:21 | Ceramica Cleopatra v Al Mokawloon | Under 1.5 Goals | back | taken | 1.30 | £50.00 | won | +£3.64 | 11037 | trade |
 | football | 19:21 | Roma v Sporting Lisbon | 0 - 2 | back | offered | 38.00 | £7.66 | lost | -£7.66 | 64853 | bet |
 | tennis | 19:22 | G Voelzke v Hollender | Nicolas Hollender | back | taken | 1.37 | £50.00 | won | +£18.13 | 627 | bet |
-| football | 19:22 | AEK Athens v Galatasaray | Home or Away | lay | offered | 1.38 | £34.18 | open | - | 69520 | bet |
+| football | 19:22 | AEK Athens v Galatasaray | Home or Away | lay | offered | 1.38 | £34.18 | won | +£33.50 | 69520 | bet |
 | football | 19:23 | AEK Athens v Galatasaray | Under 1.5 Goals | back | offered | 1.60 | £50.00 | lost | -£50.00 | 68630 | bet |
 | football | 19:24 | Sampdoria v Modena | Over 1.5 Goals | lay | taken | 2.70 | £29.41 | lost | -£0.22 | 10893 | trade |
 | football | 19:24 | Sampdoria v Modena | Under 1.5 Goals | back | taken | 1.58 | £50.00 | lost | -£0.62 | 11028 | trade |
-| football | 19:25 | West Brom v Cardiff | Home or Away | lay | offered | 1.27 | £185.19 | open | - | 69520 | bet |
+| football | 19:25 | West Brom v Cardiff | Home or Away | lay | offered | 1.27 | £185.19 | won | +£181.48 | 69520 | bet |
 | football | 19:25 | AEK Athens v Galatasaray | Over 1.5 Goals | lay | offered | 2.68 | £29.76 | lost | -£50.00 | 66251 | bet |
 | football | 19:26 | Blackburn v Norwich | Under 1.5 Goals | back | offered | 1.58 | £10.00 | won | +£5.68 | 68630 | bet |
 | football | 19:27 | Blackburn v Norwich | Home or Away | lay | offered | 1.35 | £24.04 | won | +£23.56 | 69520 | bet |
@@ -2639,19 +2639,19 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:35 | Tonbridge Angels v Braintree | Under 1.5 Goals | back | taken | 5.00 | £5.65 | lost | -£3.56 | 65834 | trade |
 | football | 19:35 | Dag and Red v Dorking Wanderers | Under 1.5 Goals | back | taken | 5.10 | £50.00 | lost | -£43.89 | 65834 | trade |
 | football | 19:35 | Harrogate Town v Woking | Under 1.5 Goals | back | taken | 5.60 | £6.89 | lost | -£4.48 | 65834 | trade |
-| football | 19:35 | Chesham Utd v Weston-super-Mare | Under 3.5 Goals | back | taken | 1.35 | £50.00 | closed at 1.26, waiting for the result | - | 65404 | trade |
+| football | 19:35 | Chesham Utd v Weston-super-Mare | Under 3.5 Goals | back | taken | 1.35 | £50.00 | won | +£16.22 | 65404 | trade |
 | football | 19:35 | Eastleigh v Hornchurch | Under 3.5 Goals | back | taken | 1.41 | £3.03 | won | +£1.22 | 65404 | trade |
 | football | 19:35 | Millwall v Sheff Utd | Under 3.5 Goals | back | taken | 1.38 | £50.00 | lost | -£50.00 | 65404 | trade |
 | football | 19:35 | Brackley Town v AFC Telford | Under 3.5 Goals | back | taken | 1.38 | £50.00 | lost | -£50.00 | 65404 | trade |
 | football | 19:35 | Maidenhead v Truro City | Under 3.5 Goals | back | taken | 1.40 | £23.00 | lost | -£23.00 | 65404 | trade |
 | football | 19:35 | Wrexham v Charlton | Under 3.5 Goals | back | taken | 1.27 | £10.89 | won | +£2.88 | 65404 | trade |
+| football | 19:35 | South Shields v Scarborough Athletic | Over 1.5 Goals | lay | taken | 1.18 | £79.00 | won | +£70.17 | 64100 | trade |
 | football | 19:35 | Spennymoor Town v Morecambe | Over 1.5 Goals | lay | taken | 1.23 | £22.00 | won | +£2.20 | 64100 | trade |
 | football | 19:35 | Macclesfield v Marine FC | Over 1.5 Goals | lay | taken | 1.24 | £25.00 | won | +£2.49 | 64100 | trade |
-| football | 19:35 | South Shields v Scarborough Athletic | Over 1.5 Goals | lay | taken | 1.18 | £79.00 | closed at 1.27, waiting for the result | - | 64100 | trade |
-| football | 19:35 | Ebbsfleet Utd v Slough Town | Over 1.5 Goals | lay | taken | 1.17 | £29.05 | lost | -£3.32 | 64100 | trade |
+| football | 19:35 | Hednesford Town v Merthyr Town | Over 1.5 Goals | lay | taken | 1.21 | £68.00 | won | +£17.64 | 64100 | trade |
 | football | 19:35 | Walton & Hersham v Folkestone Invicta | Over 1.5 Goals | lay | taken | 1.22 | £69.00 | won | +£1.35 | 64100 | trade |
-| football | 19:35 | Hednesford Town v Merthyr Town | Over 1.5 Goals | lay | taken | 1.21 | £68.00 | closed at 1.06, waiting for the result | - | 64100 | trade |
-| football | 19:35 | Aldershot v Altrincham | Over 1.5 Goals | lay | taken | 1.22 | £34.37 | closed at 1.37, waiting for the result | - | 64100 | trade |
+| football | 19:35 | Ebbsfleet Utd v Slough Town | Over 1.5 Goals | lay | taken | 1.17 | £29.05 | lost | -£3.32 | 64100 | trade |
+| football | 19:35 | West Brom v Cardiff | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | lost | -£46.50 | 64100 | trade |
 | football | 19:35 | Spalding Utd v Radcliffe Borough | Over 1.5 Goals | lay | taken | 1.21 | £23.00 | lost | -£4.83 | 64100 | trade |
 | football | 19:35 | Hereford FC v Buxton | Over 1.5 Goals | lay | taken | 1.26 | £52.00 | won | +£6.68 | 64100 | trade |
 | football | 19:35 | Bedford Town v Oxford City | Over 1.5 Goals | lay | taken | 1.26 | £22.83 | lost | -£3.80 | 64100 | trade |
@@ -2663,104 +2663,104 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:35 | Tonbridge Angels v Braintree | Over 1.5 Goals | lay | taken | 1.25 | £20.00 | lost | -£3.15 | 64100 | trade |
 | football | 19:35 | Dag and Red v Dorking Wanderers | Over 1.5 Goals | lay | taken | 1.25 | £27.00 | lost | -£0.65 | 64100 | trade |
 | football | 19:35 | Solihull Moors v Worthing | Over 1.5 Goals | lay | taken | 1.20 | £2.50 | won | +£0.24 | 64100 | trade |
-| football | 19:35 | West Brom v Cardiff | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | lost | -£46.50 | 64100 | trade |
+| football | 19:35 | Aldershot v Altrincham | Over 1.5 Goals | lay | taken | 1.22 | £34.37 | won | +£3.69 | 64100 | trade |
 | football | 19:35 | Hereford FC v Buxton | Under 1.5 Goals | back | taken | 4.90 | £4.34 | won | +£2.26 | 65834 | trade |
 | football | 19:35 | Spalding Utd v Radcliffe Borough | Under 5.5 Goals | back | taken | 1.10 | £33.25 | won | +£3.26 | 71130 | trade |
 | football | 19:35 | Spennymoor Town v Morecambe | Under 1.5 Goals | back | taken | 5.40 | £3.00 | won | +£1.35 | 65834 | trade |
-| football | 19:35 | West Brom v Cardiff | Under 5.5 Goals | back | taken | 1.12 | £50.00 | open | - | 71130 | trade |
+| football | 19:35 | West Brom v Cardiff | Under 5.5 Goals | back | taken | 1.12 | £50.00 | won | +£5.88 | 71130 | trade |
 | football | 19:35 | Harrogate Town v Woking | Over 1.5 Goals | lay | taken | 1.22 | £33.40 | lost | -£5.04 | 64100 | trade |
 | football | 19:35 | Ebbsfleet Utd v Slough Town | Under 5.5 Goals | back | taken | 1.14 | £28.55 | won | +£3.92 | 71130 | trade |
 | football | 19:35 | Southend v Boston Utd | Under 5.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 71130 | trade |
 | football | 19:35 | Southend v Boston Utd | Southend | back | taken | 1.21 | £50.00 | won | +£10.29 | 70646 | trade |
-| football | 19:35 | South Shields v Scarborough Athletic | South Shields | back | taken | 1.18 | £50.00 | open | - | 70646 | trade |
+| football | 19:35 | South Shields v Scarborough Athletic | South Shields | back | taken | 1.18 | £50.00 | lost | -£50.00 | 70646 | trade |
+| football | 19:35 | South Shields v Scarborough Athletic | Draw or Away | back | taken | 3.10 | £50.00 | won | +£102.90 | 69674 | trade |
+| football | 19:35 | West Brom v Cardiff | Draw or Away | back | taken | 2.68 | £50.00 | won | +£82.32 | 69674 | trade |
 | football | 19:35 | Southend v Boston Utd | Draw or Away | back | taken | 2.96 | £7.97 | lost | -£7.97 | 69674 | trade |
 | football | 19:35 | Harrogate Town v Woking | Draw or Away | back | taken | 2.60 | £6.25 | won | +£9.80 | 69674 | trade |
-| football | 19:35 | South Shields v Scarborough Athletic | Draw or Away | back | taken | 3.10 | £50.00 | open | - | 69674 | trade |
-| football | 19:35 | West Brom v Cardiff | Draw or Away | back | taken | 2.68 | £50.00 | open | - | 69674 | trade |
 | football | 19:35 | Spalding Utd v Radcliffe Borough | Draw or Away | back | taken | 2.50 | £50.00 | won | +£73.50 | 69674 | trade |
 | football | 19:35 | Ebbsfleet Utd v Slough Town | Ebbsfleet Utd | back | taken | 1.08 | £50.00 | won | +£3.92 | 67498 | trade |
-| football | 19:35 | South Shields v Scarborough Athletic | Under 5.5 Goals | back | taken | 1.12 | £29.00 | open | - | 71130 | trade |
 | football | 19:35 | Wrexham v Charlton | Over 1.5 Goals | lay | taken | 1.46 | £108.70 | won | +£10.23 | 66893 | trade |
+| football | 19:35 | South Shields v Scarborough Athletic | Any Other Home Win | back | taken | 4.70 | £23.79 | lost | -£23.79 | 66035 | bet |
 | football | 19:35 | Ebbsfleet Utd v Slough Town | Any Other Home Win | back | taken | 3.55 | £50.00 | lost | -£50.00 | 66035 | bet |
-| football | 19:35 | South Shields v Scarborough Athletic | Any Other Home Win | back | taken | 4.70 | £23.79 | open | - | 66035 | bet |
 | football | 19:35 | Southend v Boston Utd | Any Other Home Win | back | taken | 4.70 | £12.51 | lost | -£12.51 | 66035 | bet |
+| football | 19:35 | South Shields v Scarborough Athletic | Under 1.5 Goals | back | taken | 6.40 | £4.00 | won | +£13.92 | 65834 | trade |
+| football | 19:35 | Hednesford Town v Merthyr Town | Under 1.5 Goals | back | taken | 5.70 | £8.06 | lost | -£5.43 | 65834 | trade |
+| football | 19:35 | Aldershot v Altrincham | Under 1.5 Goals | back | taken | 5.70 | £2.60 | won | +£1.43 | 65834 | trade |
 | football | 19:35 | Bedford Town v Oxford City | Under 1.5 Goals | back | taken | 4.90 | £4.77 | lost | -£2.97 | 65834 | trade |
+| football | 19:35 | South Shields v Scarborough Athletic | Under 5.5 Goals | back | taken | 1.12 | £29.00 | won | +£3.41 | 71130 | trade |
 | football | 19:35 | Walton & Hersham v Folkestone Invicta | Under 1.5 Goals | back | taken | 5.50 | £2.00 | won | +£1.26 | 65834 | trade |
 | football | 19:35 | Southend v Boston Utd | Under 1.5 Goals | back | taken | 7.00 | £9.60 | won | +£9.14 | 65834 | trade |
 | football | 19:35 | Swansea v Bolton | Under 1.5 Goals | back | taken | 5.00 | £50.00 | lost | -£30.39 | 65834 | trade |
 | football | 19:35 | West Brom v Cardiff | Under 1.5 Goals | back | taken | 6.40 | £29.57 | lost | -£26.00 | 65834 | trade |
-| football | 19:35 | South Shields v Scarborough Athletic | Under 1.5 Goals | back | taken | 6.40 | £4.00 | closed at 4.70, waiting for the result | - | 65834 | trade |
-| football | 19:35 | Hednesford Town v Merthyr Town | Under 1.5 Goals | back | taken | 5.70 | £8.06 | closed at 17.50, waiting for the result | - | 65834 | trade |
-| football | 19:35 | Aldershot v Altrincham | Under 1.5 Goals | back | taken | 5.70 | £2.60 | closed at 3.65, waiting for the result | - | 65834 | trade |
 | football | 19:35 | Spalding Utd v Radcliffe Borough | Under 1.5 Goals | back | taken | 5.90 | £2.00 | lost | -£2.00 | 65834 | trade |
 | football | 19:35 | Hartlepool v Forest Green | Under 1.5 Goals | back | taken | 5.30 | £2.81 | lost | -£2.81 | 65834 | trade |
 | football | 19:35 | Macclesfield v Marine FC | Under 1.5 Goals | back | taken | 5.20 | £11.00 | won | +£4.58 | 65834 | trade |
 | football | 19:35 | Worksop Town v Darlington | Over 2.5 Goals | back | taken | 1.63 | £50.00 | won | +£30.87 | 58455 | bet |
-| football | 19:35 | Chesham Utd v Weston-super-Mare | The Draw | back | taken | 3.40 | £16.46 | closed at 3.55, waiting for the result | - | 47 | trade |
-| football | 19:35 | Spalding Utd v Radcliffe Borough | Over 2.5 Goals | back | taken | 1.58 | £5.58 | lost | -£5.58 | 58455 | bet |
-| football | 19:35 | QPR v Wolves | No | lay | taken | 2.42 | £6.36 | lost | -£9.03 | 3511 | bet |
+| football | 19:35 | Bedford Town v Oxford City | No | lay | taken | 2.50 | £33.33 | won | +£32.67 | 3511 | bet |
+| football | 19:35 | Spennymoor Town v Morecambe | Over 2.5 Goals | back | taken | 1.63 | £6.80 | lost | -£6.80 | 58455 | bet |
+| football | 19:35 | Swansea v Bolton | No | lay | taken | 2.30 | £2.05 | won | +£2.01 | 3511 | bet |
 | football | 19:35 | Harborough Town v Kings Lynn | No | lay | taken | 2.50 | £33.33 | won | +£32.67 | 3511 | bet |
 | football | 19:35 | Kidderminster v Carlisle | No | lay | taken | 2.32 | £37.88 | won | +£37.12 | 3511 | bet |
-| football | 19:35 | Chesham Utd v Weston-super-Mare | No | lay | taken | 2.30 | £38.46 | open | - | 3511 | bet |
+| football | 19:35 | South Shields v Scarborough Athletic | No | lay | taken | 2.34 | £37.31 | lost | -£50.00 | 3511 | bet |
 | football | 19:35 | Blackburn v Norwich | No | lay | taken | 2.46 | £3.67 | won | +£3.60 | 3511 | bet |
 | football | 19:35 | Maidenhead v Truro City | No | lay | taken | 2.08 | £46.30 | won | +£45.37 | 3511 | bet |
-| football | 19:35 | South Shields v Scarborough Athletic | No | lay | taken | 2.34 | £37.31 | open | - | 3511 | bet |
-| football | 19:35 | Bedford Town v Oxford City | No | lay | taken | 2.50 | £33.33 | won | +£32.67 | 3511 | bet |
 | football | 19:35 | Eastleigh v Hornchurch | No | lay | taken | 2.34 | £2.79 | lost | -£3.74 | 3511 | bet |
 | football | 19:35 | Wrexham v Charlton | Yes | lay | taken | 2.26 | £3.54 | won | +£3.47 | 3511 | bet |
 | football | 19:35 | Harrogate Town v Woking | No | lay | taken | 2.44 | £34.72 | won | +£34.03 | 3511 | bet |
-| football | 19:35 | Solihull Moors v Worthing | Over 4.5 Goals | both sides | offered | 4.40 | £7.00 | open | - | 274 | trade |
+| football | 19:35 | Solihull Moors v Worthing | Over 4.5 Goals | both sides | offered | 4.40 | £7.00 | lost | -£23.80 | 274 | trade |
+| football | 19:35 | Bedford Town v Oxford City | Oxford City | back | taken | 2.00 | £3.10 | lost | -£0.06 | 47 | trade |
 | football | 19:35 | Horsham FC v Torquay | Torquay | back | taken | 3.05 | £30.01 | won | +£11.29 | 47 | trade |
-| football | 19:35 | Bedford Town v Oxford City | Oxford City | back | taken | 2.00 | £3.10 | closed at 2.04, waiting for the result | - | 47 | trade |
+| football | 19:35 | Chesham Utd v Weston-super-Mare | The Draw | back | taken | 3.40 | £16.46 | lost | -£0.70 | 47 | trade |
 | football | 19:35 | Tonbridge Angels v Braintree | The Draw | back | taken | 4.20 | £5.43 | lost | -£0.25 | 47 | trade |
+| football | 19:35 | Aldershot v Altrincham | The Draw | back | taken | 3.90 | £2.42 | lost | -£0.03 | 47 | trade |
+| football | 19:35 | West Brom v Cardiff | Cardiff | back | taken | 6.20 | £50.00 | lost | -£40.74 | 47 | trade |
 | football | 19:35 | Ebbsfleet Utd v Slough Town | The Draw | back | taken | 7.00 | £8.97 | lost | -£1.16 | 47 | trade |
 | football | 19:35 | Southend v Boston Utd | The Draw | back | taken | 5.50 | £4.78 | lost | -£0.17 | 47 | trade |
 | football | 19:35 | Solihull Moors v Worthing | The Draw | back | taken | 4.00 | £2.00 | lost | -£0.10 | 47 | trade |
+| football | 19:35 | Harrogate Town v Woking | Woking | back | taken | 6.00 | £4.53 | lost | -£0.15 | 47 | trade |
 | football | 19:35 | Kidderminster v Carlisle | The Draw | back | taken | 4.20 | £16.16 | lost | -£1.45 | 47 | trade |
-| football | 19:35 | Aldershot v Altrincham | The Draw | back | taken | 3.90 | £2.42 | closed at 3.95, waiting for the result | - | 47 | trade |
-| football | 19:35 | West Brom v Cardiff | Cardiff | back | taken | 6.20 | £50.00 | closed at 6.40, waiting for the result | - | 47 | trade |
-| football | 19:35 | Harborough Town v Kings Lynn | Kings Lynn | back | taken | 2.94 | £9.04 | open | - | 47 | trade |
+| football | 19:35 | Harborough Town v Kings Lynn | Kings Lynn | back | taken | 2.94 | £9.04 | lost | -£9.04 | 47 | trade |
 | football | 19:35 | Spennymoor Town v Morecambe | Spennymoor Town | back | taken | 3.65 | £8.27 | lost | -£8.27 | 47 | trade |
 | football | 19:35 | Spalding Utd v Radcliffe Borough | Spalding Utd | back | taken | 1.64 | £4.15 | lost | -£4.15 | 47 | trade |
 | football | 19:35 | Hartlepool v Forest Green | The Draw | back | taken | 4.00 | £10.83 | lost | -£0.26 | 47 | trade |
 | football | 19:35 | Hereford FC v Buxton | The Draw | back | taken | 4.20 | £3.69 | lost | -£0.25 | 47 | trade |
-| football | 19:35 | Spennymoor Town v Morecambe | Over 2.5 Goals | back | taken | 1.63 | £6.80 | lost | -£6.80 | 58455 | bet |
-| football | 19:35 | Swansea v Bolton | No | lay | taken | 2.30 | £2.05 | won | +£2.01 | 3511 | bet |
+| football | 19:35 | South Shields v Scarborough Athletic | Over 2.5 Goals | back | taken | 1.52 | £5.41 | lost | -£5.41 | 58455 | bet |
 | football | 19:35 | Millwall v Sheff Utd | No | lay | taken | 2.28 | £2.83 | won | +£2.77 | 3511 | bet |
-| football | 19:35 | Harrogate Town v Woking | Woking | back | taken | 6.00 | £4.53 | lost | -£0.15 | 47 | trade |
-| football | 19:35 | Hereford FC v Buxton | No | lay | taken | 2.32 | £17.37 | lost | -£22.93 | 3511 | bet |
-| football | 19:35 | South Shields v Scarborough Athletic | Over 2.5 Goals | back | taken | 1.52 | £5.41 | open | - | 58455 | bet |
+| football | 19:35 | Tonbridge Angels v Braintree | No | lay | taken | 2.50 | £33.33 | lost | -£50.00 | 3511 | bet |
+| football | 19:35 | QPR v Wolves | No | lay | taken | 2.42 | £6.36 | lost | -£9.03 | 3511 | bet |
+| football | 19:35 | Spalding Utd v Radcliffe Borough | No | lay | taken | 2.52 | £32.89 | won | +£32.24 | 3511 | bet |
+| football | 19:35 | Spalding Utd v Radcliffe Borough | Over 2.5 Goals | back | taken | 1.58 | £5.58 | lost | -£5.58 | 58455 | bet |
+| football | 19:35 | Hednesford Town v Merthyr Town | Over 2.5 Goals | back | taken | 1.58 | £9.52 | lost | -£9.52 | 58455 | bet |
+| football | 19:35 | Aldershot v Altrincham | Over 2.5 Goals | back | taken | 1.62 | £13.72 | lost | -£13.72 | 58455 | bet |
+| football | 19:35 | West Brom v Cardiff | Over 2.5 Goals | back | taken | 1.53 | £50.00 | lost | -£50.00 | 58455 | bet |
 | football | 19:35 | Solihull Moors v Worthing | Over 2.5 Goals | back | taken | 1.56 | £20.57 | won | +£11.29 | 58455 | bet |
-| football | 19:35 | Hednesford Town v Merthyr Town | Over 2.5 Goals | back | taken | 1.58 | £9.52 | open | - | 58455 | bet |
-| football | 19:35 | Aldershot v Altrincham | Over 2.5 Goals | back | taken | 1.62 | £13.72 | open | - | 58455 | bet |
-| football | 19:35 | West Brom v Cardiff | Over 2.5 Goals | back | taken | 1.53 | £50.00 | open | - | 58455 | bet |
 | football | 19:35 | Walton & Hersham v Folkestone Invicta | Over 2.5 Goals | back | taken | 1.60 | £9.00 | lost | -£9.00 | 58455 | bet |
 | football | 19:35 | Ebbsfleet Utd v Slough Town | Over 2.5 Goals | back | taken | 1.45 | £21.59 | lost | -£21.59 | 58455 | bet |
 | football | 19:35 | Southend v Boston Utd | Over 2.5 Goals | back | taken | 1.49 | £50.00 | won | +£24.01 | 58455 | bet |
 | football | 19:35 | Harrogate Town v Woking | Over 2.5 Goals | back | taken | 1.64 | £50.00 | won | +£31.36 | 58455 | bet |
-| football | 19:35 | Tonbridge Angels v Braintree | No | lay | taken | 2.50 | £33.33 | lost | -£50.00 | 3511 | bet |
 | football | 19:35 | QPR v Wolves | The Draw | back | taken | 3.70 | £50.00 | lost | -£31.48 | 11410 | trade |
-| football | 19:35 | Ebbsfleet Utd v Slough Town | Home or Away | both sides | offered | 1.16 | £1.73 | closed at 1.15, waiting for the result | - | 11223 | trade |
-| football | 19:35 | Wrexham v Charlton | Home or Draw | both sides | offered | 1.19 | £15.13 | closed at 1.21, waiting for the result | - | 11223 | trade |
 | football | 19:35 | Wrexham v Charlton | Charlton | back | taken | 6.00 | £50.00 | lost | -£40.38 | 11410 | trade |
+| football | 19:35 | Hereford FC v Buxton | No | lay | taken | 2.32 | £17.37 | lost | -£22.93 | 3511 | bet |
+| football | 19:35 | Ebbsfleet Utd v Slough Town | Home or Away | both sides | offered | 1.16 | £1.73 | lost | -£0.02 | 11223 | trade |
+| football | 19:35 | Wrexham v Charlton | Charlton | both sides | offered | 4.40 | £14.71 | won | +£14.41 | 11219 | trade |
+| football | 19:35 | Wrexham v Charlton | Home or Draw | both sides | offered | 1.19 | £15.13 | lost | -£0.13 | 11223 | trade |
 | football | 19:35 | Harborough Town v Kings Lynn | No | both sides | offered | 2.42 | £33.22 | lost | -£1.43 | 11203 | trade |
-| football | 19:35 | Spalding Utd v Radcliffe Borough | No | lay | taken | 2.52 | £32.89 | won | +£32.24 | 3511 | bet |
+| football | 19:35 | Chesham Utd v Weston-super-Mare | No | lay | taken | 2.30 | £38.46 | lost | -£50.00 | 3511 | bet |
 | football | 19:35 | Brackley Town v AFC Telford | No | lay | taken | 2.36 | £36.76 | won | +£36.03 | 3511 | bet |
-| football | 19:35 | Southend v Boston Utd | Any Other Home Win | both sides | offered | 4.70 | £13.51 | closed at 4.50, waiting for the result | - | 11190 | trade |
-| football | 19:35 | Blackburn v Norwich | No | both sides | offered | 2.40 | £34.84 | closed at 2.48, waiting for the result | - | 11202 | trade |
-| football | 19:35 | Wrexham v Charlton | Charlton | both sides | offered | 4.40 | £14.71 | open | - | 11219 | trade |
+| football | 19:35 | Spalding Utd v Radcliffe Borough | No | both sides | offered | 2.42 | £35.21 | lost | -£0.59 | 11203 | trade |
 | football | 19:35 | Solihull Moors v Worthing | No | both sides | offered | 2.78 | £28.09 | lost | -£0.41 | 11202 | trade |
-| football | 19:35 | Eastleigh v Hornchurch | No | both sides | offered | 2.32 | £37.88 | closed at 2.28, waiting for the result | - | 11202 | trade |
-| football | 19:35 | Swansea v Bolton | No | both sides | offered | 2.28 | £1.40 | closed at 2.28, waiting for the result | - | 11202 | trade |
-| football | 19:35 | Southend v Boston Utd | Yes | both sides | offered | 1.68 | £45.95 | closed at 1.67, waiting for the result | - | 11202 | trade |
+| football | 19:35 | Blackburn v Norwich | No | both sides | offered | 2.40 | £34.84 | lost | -£1.06 | 11202 | trade |
+| football | 19:35 | Southend v Boston Utd | Any Other Home Win | both sides | offered | 4.70 | £13.51 | lost | -£0.60 | 11190 | trade |
+| football | 19:35 | QPR v Wolves | Yes | both sides | offered | 1.70 | £19.00 | lost | -£0.11 | 11202 | trade |
+| football | 19:35 | Swansea v Bolton | No | both sides | offered | 2.28 | £1.40 | level | £0.00 | 11202 | trade |
+| football | 19:35 | Southend v Boston Utd | Yes | both sides | offered | 1.68 | £45.95 | lost | -£0.28 | 11202 | trade |
 | football | 19:35 | Brackley Town v AFC Telford | No | both sides | offered | 2.30 | £38.46 | won | +£27.16 | 11202 | trade |
-| football | 19:35 | South Shields v Scarborough Athletic | No | both sides | offered | 2.24 | £38.60 | open | - | 11203 | trade |
-| football | 19:35 | Spalding Utd v Radcliffe Borough | No | both sides | offered | 2.42 | £35.21 | closed at 2.38, waiting for the result | - | 11203 | trade |
-| football | 19:35 | QPR v Wolves | Yes | both sides | offered | 1.70 | £19.00 | closed at 1.69, waiting for the result | - | 11202 | trade |
-| football | 19:35 | Chesham Utd v Weston-super-Mare | Over 3.5 Goals | lay | offered | 3.80 | £17.86 | open | - | 70078 | bet |
+| football | 19:35 | South Shields v Scarborough Athletic | No | both sides | offered | 2.24 | £38.60 | won | +£50.69 | 11203 | trade |
+| football | 19:35 | Eastleigh v Hornchurch | No | both sides | offered | 2.32 | £37.88 | lost | -£34.93 | 11202 | trade |
+| football | 19:35 | Chesham Utd v Weston-super-Mare | Over 3.5 Goals | lay | offered | 3.80 | £17.86 | won | +£17.50 | 70078 | bet |
 | football | 19:36 | Solihull Moors v Worthing | Over 2.5 Goals | back | offered | 1.57 | £1.00 | won | +£0.56 | 67525 | bet |
 | football | 19:36 | Worksop Town v Darlington | Over 2.5 Goals | back | offered | 1.64 | £16.70 | won | +£10.47 | 67525 | bet |
-| football | 19:36 | Millwall v Sheff Utd | Sheff Utd/Sheff Utd | back | offered | 5.60 | £28.28 | open | - | 65492 | bet |
+| football | 19:36 | Millwall v Sheff Utd | Sheff Utd/Sheff Utd | back | offered | 5.60 | £28.28 | lost | -£28.28 | 65492 | bet |
 | football | 19:36 | Wrexham v Charlton | Over 2.5 Goals | back | offered | 2.34 | £50.00 | lost | -£50.00 | 64449 | bet |
 | football | 19:36 | Spennymoor Town v Morecambe | Over 2.5 Goals | back | offered | 1.64 | £10.88 | lost | -£10.88 | 67525 | bet |
 | football | 19:36 | AEK Athens v Galatasaray | Over 3.5 Goals | lay | offered | 2.90 | £26.32 | lost | -£50.00 | 66458 | bet |
@@ -2773,8 +2773,8 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:40 | Wigan v Doncaster | Over 1.5 Goals | lay | taken | 1.99 | £50.51 | lost | -£38.00 | 10890 | trade |
 | football | 19:40 | Huddersfield v Newcastle U21 | Over 1.5 Goals | lay | taken | 1.14 | £27.52 | won | +£0.91 | 10890 | trade |
 | football | 19:40 | Brackley Town v AFC Telford | Over 1.5 Goals | lay | offered | 1.33 | £1.55 | lost | -£0.51 | 66305 | bet |
-| football | 19:40 | QPR v Wolves | Over 0.5 Goals | lay | offered | 1.41 | £121.95 | won | +£119.51 | 4506 | bet |
 | football | 19:40 | QPR v Wolves | Under 0.5 Goals | back | offered | 3.45 | £50.00 | won | +£120.05 | 65297 | bet |
+| football | 19:40 | QPR v Wolves | Over 0.5 Goals | lay | offered | 1.41 | £121.95 | won | +£119.51 | 4506 | bet |
 | football | 19:40 | Solihull Moors v Worthing | Over 0.5 Goals | lay | offered | 1.31 | £4.67 | lost | -£1.45 | 4506 | bet |
 | football | 19:40 | Southend v Boston Utd | Over 0.5 Goals | lay | offered | 1.26 | £4.67 | lost | -£1.21 | 4506 | bet |
 | football | 19:40 | Maidenhead v Truro City | Under 2.5 Goals | back | offered | 2.06 | £11.59 | lost | -£11.59 | 64449 | bet |
@@ -2786,7 +2786,7 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:40 | Swansea v Bolton | Draw/Draw | back | offered | 7.40 | £2.39 | lost | -£2.39 | 65492 | bet |
 | football | 19:40 | South Shields v Scarborough Athletic | Over 0.5 Goals | lay | offered | 1.28 | £4.67 | lost | -£1.31 | 4506 | bet |
 | football | 19:40 | South Shields v Scarborough Athletic | Under 0.5 Goals | back | offered | 4.60 | £4.67 | lost | -£4.67 | 65297 | bet |
-| football | 19:40 | West Brom v Cardiff | Draw/West Brom | back | offered | 5.40 | £2.53 | open | - | 65492 | bet |
+| football | 19:40 | West Brom v Cardiff | Draw/West Brom | back | offered | 5.40 | £2.53 | lost | -£2.53 | 65492 | bet |
 | football | 19:40 | Blackburn v Norwich | Over 1.5 Goals | lay | offered | 1.26 | £129.18 | lost | -£33.59 | 66305 | bet |
 | football | 19:40 | Blackburn v Norwich | Under 0.5 Goals | back | offered | 3.65 | £50.00 | lost | -£50.00 | 65297 | bet |
 | football | 19:40 | West Brom v Cardiff | Over 0.5 Goals | lay | offered | 1.29 | £107.62 | lost | -£31.21 | 4506 | bet |
@@ -2796,45 +2796,46 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:41 | Chesterfield v Oldham | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | won | +£223.22 | 10890 | trade |
 | football | 19:41 | Accrington v Tranmere | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | lost | -£50.00 | 10890 | trade |
 | football | 19:41 | Stockport v Port Vale | Over 1.5 Goals | lay | taken | 1.25 | £200.00 | lost | -£50.00 | 10890 | trade |
-| football | 19:42 | Hednesford Town v Merthyr Town | Over 2.5 Goals | back | offered | 1.59 | £1.00 | open | - | 67525 | bet |
-| football | 19:42 | Millwall v Sheff Utd | Draw/Draw | back | offered | 5.70 | £18.02 | open | - | 65492 | bet |
-| football | 19:42 | West Brom v Cardiff | Draw/Draw | back | offered | 9.20 | £1.50 | open | - | 65492 | bet |
+| football | 19:42 | Hednesford Town v Merthyr Town | Over 2.5 Goals | back | offered | 1.59 | £1.00 | lost | -£1.00 | 67525 | bet |
+| football | 19:42 | Millwall v Sheff Utd | Draw/Draw | back | offered | 5.70 | £18.02 | lost | -£18.02 | 65492 | bet |
+| football | 19:42 | West Brom v Cardiff | Draw/Draw | back | offered | 9.20 | £1.50 | lost | -£1.50 | 65492 | bet |
 | football | 19:42 | Birmingham v Watford | Any Unquoted  | back | offered | 13.00 | £1.31 | lost | -£1.31 | 64853 | bet |
-| football | 19:43 | Blackburn v Norwich | Blackburn | lay | taken | 4.50 | £14.29 | won | +£14.00 | 1823 | trade |
 | football | 19:43 | Maidenhead v Truro City | Over 1.5 Goals | lay | taken | 2.98 | £25.25 | lost | -£50.00 | 3584 | trade |
 | football | 19:43 | Bedford Town v Oxford City | Over 1.5 Goals | lay | taken | 2.62 | £30.86 | won | +£30.25 | 3584 | trade |
 | football | 19:43 | Hereford FC v Buxton | Over 1.5 Goals | lay | taken | 2.68 | £13.35 | won | +£13.08 | 3584 | trade |
 | football | 19:43 | Spennymoor Town v Morecambe | Over 1.5 Goals | lay | taken | 2.54 | £32.47 | won | +£31.82 | 3584 | trade |
 | football | 19:43 | Worksop Town v Darlington | The Draw | lay | taken | 4.50 | £14.29 | won | +£14.00 | 11811 | bet |
-| football | 19:43 | Millwall v Sheff Utd | The Draw | lay | taken | 3.50 | £20.00 | open | - | 11811 | bet |
-| football | 19:43 | West Brom v Cardiff | The Draw | lay | taken | 4.90 | £12.82 | open | - | 11811 | bet |
-| football | 19:43 | Aldershot v Altrincham | The Draw | lay | taken | 3.95 | £10.99 | open | - | 11811 | bet |
-| football | 19:43 | Chesham Utd v Weston-super-Mare | The Draw | lay | taken | 3.55 | £19.61 | open | - | 11811 | bet |
-| football | 19:43 | Hednesford Town v Merthyr Town | The Draw | lay | taken | 4.50 | £7.13 | open | - | 11811 | bet |
-| football | 19:43 | Harborough Town v Kings Lynn | The Draw | lay | taken | 3.85 | £17.54 | open | - | 11811 | bet |
-| football | 19:43 | Macclesfield v Marine FC | The Draw | lay | taken | 4.40 | £14.71 | open | - | 11811 | bet |
+| football | 19:43 | Aldershot v Altrincham | The Draw | lay | taken | 3.95 | £10.99 | won | +£10.77 | 11811 | bet |
+| football | 19:43 | Harborough Town v Kings Lynn | The Draw | lay | taken | 3.85 | £17.54 | lost | -£50.00 | 11811 | bet |
 | football | 19:43 | Kidderminster v Carlisle | The Draw | lay | taken | 4.40 | £14.71 | won | +£14.41 | 11811 | bet |
 | football | 19:43 | Blackburn v Norwich | The Draw | lay | taken | 4.00 | £12.38 | lost | -£37.14 | 11811 | bet |
 | football | 19:43 | Wrexham v Charlton | The Draw | lay | taken | 3.85 | £17.54 | won | +£17.19 | 11811 | bet |
+| football | 19:43 | Swansea v Bolton | The Draw | lay | taken | 4.50 | £14.29 | won | +£14.00 | 11811 | bet |
 | football | 19:43 | Harrogate Town v Woking | The Draw | lay | taken | 4.80 | £13.16 | won | +£12.89 | 11811 | bet |
 | football | 19:43 | Solihull Moors v Worthing | The Draw | lay | taken | 4.10 | £14.76 | won | +£14.46 | 11811 | bet |
 | football | 19:43 | Tonbridge Angels v Braintree | The Draw | lay | taken | 4.40 | £14.71 | won | +£14.41 | 11811 | bet |
+| football | 19:43 | Tonbridge Angels v Braintree | Over 1.5 Goals | lay | taken | 2.60 | £17.32 | lost | -£27.71 | 3584 | trade |
 | football | 19:43 | Walton & Hersham v Folkestone Invicta | The Draw | lay | taken | 4.30 | £15.15 | lost | -£50.00 | 11811 | bet |
-| football | 19:43 | Dag and Red v Dorking Wanderers | The Draw | lay | taken | 3.95 | £16.95 | open | - | 11811 | bet |
+| football | 19:43 | West Brom v Cardiff | The Draw | lay | taken | 4.90 | £12.82 | lost | -£50.00 | 11811 | bet |
+| football | 19:43 | Chesham Utd v Weston-super-Mare | The Draw | lay | taken | 3.55 | £19.61 | won | +£19.22 | 11811 | bet |
+| football | 19:43 | Hednesford Town v Merthyr Town | The Draw | lay | taken | 4.50 | £7.13 | won | +£6.99 | 11811 | bet |
+| football | 19:43 | Macclesfield v Marine FC | The Draw | lay | taken | 4.40 | £14.71 | won | +£14.41 | 11811 | bet |
 | football | 19:43 | Hartlepool v Forest Green | The Draw | lay | taken | 4.10 | £16.13 | lost | -£50.00 | 11811 | bet |
 | football | 19:43 | Maidenhead v Truro City | The Draw | lay | taken | 4.40 | £5.63 | won | +£5.52 | 11811 | bet |
 | football | 19:43 | Horsham FC v Torquay | The Draw | lay | taken | 3.90 | £17.24 | won | +£16.90 | 11811 | bet |
 | football | 19:43 | Brackley Town v AFC Telford | The Draw | lay | taken | 3.55 | £19.61 | won | +£19.22 | 11811 | bet |
 | football | 19:43 | Hereford FC v Buxton | The Draw | lay | taken | 4.40 | £2.27 | won | +£2.22 | 11811 | bet |
+| football | 19:43 | Dag and Red v Dorking Wanderers | The Draw | lay | taken | 3.95 | £16.95 | won | +£16.61 | 11811 | bet |
 | football | 19:43 | Southend v Boston Utd | Southend | back | taken | 1.48 | £50.00 | won | +£23.52 | 11932 | bet |
-| football | 19:43 | Millwall v Sheff Utd | Millwall | back | taken | 2.48 | £50.00 | open | - | 11932 | bet |
+| football | 19:43 | Millwall v Sheff Utd | Millwall | back | taken | 2.48 | £50.00 | lost | -£50.00 | 11932 | bet |
 | football | 19:43 | QPR v Wolves | Wolves | back | taken | 2.20 | £11.39 | won | +£13.39 | 11932 | bet |
 | football | 19:43 | Swansea v Bolton | Swansea | back | taken | 1.68 | £50.00 | lost | -£50.00 | 11932 | bet |
-| football | 19:43 | Tonbridge Angels v Braintree | Over 1.5 Goals | lay | taken | 2.60 | £17.32 | lost | -£27.71 | 3584 | trade |
+| football | 19:43 | Millwall v Sheff Utd | The Draw | lay | taken | 3.50 | £20.00 | lost | -£50.00 | 11811 | bet |
 | football | 19:43 | Dag and Red v Dorking Wanderers | Over 1.5 Goals | lay | taken | 2.62 | £30.86 | lost | -£50.00 | 3584 | trade |
-| football | 19:43 | Swansea v Bolton | The Draw | lay | taken | 4.50 | £14.29 | won | +£14.00 | 11811 | bet |
-| football | 19:43 | Eastleigh v Hornchurch | Over 1.5 Goals | lay | taken | 3.00 | £25.00 | won | +£24.50 | 3584 | trade |
 | football | 19:43 | QPR v Wolves | QPR | lay | taken | 4.30 | £15.15 | won | +£14.85 | 1823 | trade |
+| football | 19:43 | Eastleigh v Hornchurch | Over 1.5 Goals | lay | taken | 3.00 | £25.00 | won | +£24.50 | 3584 | trade |
+| football | 19:43 | Blackburn v Norwich | Blackburn | lay | taken | 4.50 | £14.29 | won | +£14.00 | 1823 | trade |
+| football | 19:43 | Hartlepool v Forest Green | Over 1.5 Goals | lay | taken | 2.58 | £21.23 | won | +£20.81 | 3584 | trade |
 | football | 19:43 | Millwall v Sheff Utd | Sheff Utd | lay | taken | 3.90 | £17.24 | won | +£16.90 | 1823 | trade |
 | football | 19:43 | Eastleigh v Hornchurch | Hornchurch | lay | taken | 3.90 | £17.24 | won | +£16.90 | 1823 | trade |
 | football | 19:43 | Solihull Moors v Worthing | Worthing | lay | taken | 3.70 | £18.52 | lost | -£50.00 | 1823 | trade |
@@ -2845,18 +2846,17 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:43 | Spennymoor Town v Morecambe | Spennymoor Town | lay | taken | 4.30 | £15.15 | won | +£14.85 | 1823 | trade |
 | football | 19:43 | Kidderminster v Carlisle | No | lay | taken | 2.32 | £37.88 | won | +£37.12 | 3112 | trade |
 | football | 19:43 | Harrogate Town v Woking | No | lay | taken | 2.36 | £3.18 | won | +£3.12 | 3112 | trade |
-| football | 19:43 | South Shields v Scarborough Athletic | No | lay | taken | 2.34 | £6.95 | open | - | 3112 | trade |
 | football | 19:43 | Maidenhead v Truro City | No | lay | taken | 2.08 | £46.30 | won | +£45.37 | 3112 | trade |
-| football | 19:43 | Blackburn v Norwich | No | lay | taken | 2.48 | £2.04 | won | +£2.00 | 3112 | trade |
-| football | 19:43 | Hartlepool v Forest Green | Over 1.5 Goals | lay | taken | 2.58 | £21.23 | won | +£20.81 | 3584 | trade |
+| football | 19:43 | South Shields v Scarborough Athletic | No | lay | taken | 2.34 | £6.95 | lost | -£9.31 | 3112 | trade |
 | football | 19:43 | Wrexham v Charlton | Yes | lay | taken | 2.24 | £20.00 | won | +£19.60 | 3112 | trade |
-| football | 19:43 | Eastleigh v Hornchurch | No | lay | taken | 2.34 | £2.05 | lost | -£2.75 | 3112 | trade |
+| football | 19:43 | Blackburn v Norwich | No | lay | taken | 2.48 | £2.04 | won | +£2.00 | 3112 | trade |
+| football | 19:43 | Hereford FC v Buxton | No | lay | taken | 2.34 | £19.16 | lost | -£25.67 | 3112 | trade |
 | football | 19:43 | Millwall v Sheff Utd | Over 1.5 Goals | lay | taken | 3.15 | £23.26 | won | +£22.79 | 3584 | trade |
 | football | 19:43 | Swansea v Bolton | Over 1.5 Goals | lay | taken | 2.62 | £30.86 | won | +£30.25 | 3584 | trade |
 | football | 19:43 | QPR v Wolves | Over 1.5 Goals | lay | taken | 2.86 | £26.88 | won | +£26.34 | 3584 | trade |
 | football | 19:43 | Blackburn v Norwich | Over 1.5 Goals | lay | taken | 2.74 | £28.74 | won | +£28.16 | 3584 | trade |
 | football | 19:43 | Spalding Utd v Radcliffe Borough | No | lay | taken | 2.48 | £11.64 | won | +£11.41 | 3112 | trade |
-| football | 19:43 | Hereford FC v Buxton | No | lay | taken | 2.34 | £19.16 | lost | -£25.67 | 3112 | trade |
+| football | 19:43 | Eastleigh v Hornchurch | No | lay | taken | 2.34 | £2.05 | lost | -£2.75 | 3112 | trade |
 | football | 19:43 | Tonbridge Angels v Braintree | No | lay | taken | 2.46 | £2.49 | lost | -£3.64 | 3112 | trade |
 | football | 19:43 | Southend v Boston Utd | No | lay | taken | 2.48 | £33.78 | won | +£33.11 | 3112 | trade |
 | football | 19:43 | Millwall v Sheff Utd | No | lay | taken | 2.28 | £4.12 | won | +£4.04 | 3112 | trade |
@@ -2865,7 +2865,7 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:43 | Harborough Town v Kings Lynn | No | lay | taken | 2.40 | £8.56 | won | +£8.39 | 3112 | trade |
 | football | 19:43 | Bedford Town v Oxford City | No | lay | taken | 2.50 | £33.33 | won | +£32.67 | 3112 | trade |
 | football | 19:43 | Ebbsfleet Utd v Slough Town | No | lay | taken | 2.08 | £2.87 | lost | -£3.10 | 3112 | trade |
-| football | 19:43 | Millwall v Sheff Utd | 0 - 1 | back | offered | 12.00 | £32.97 | open | - | 4124 | bet |
+| football | 19:43 | Millwall v Sheff Utd | 0 - 1 | back | offered | 12.00 | £32.97 | lost | -£32.97 | 4124 | bet |
 | football | 19:43 | QPR v Wolves | Over 3.5 Goals | lay | offered | 3.20 | £22.73 | won | +£22.27 | 65769 | bet |
 | football | 19:43 | Swansea v Bolton | Over 3.5 Goals | lay | offered | 2.90 | £26.32 | won | +£25.79 | 65769 | bet |
 | football | 19:43 | Horsham FC v Torquay | Over 3.5 Goals | lay | offered | 2.96 | £25.51 | lost | -£50.00 | 65769 | bet |
@@ -2873,10 +2873,10 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:43 | Spennymoor Town v Morecambe | Over 3.5 Goals | lay | offered | 2.70 | £29.41 | won | +£28.82 | 65769 | bet |
 | football | 19:43 | Swansea v Bolton | Any Other Draw | back | offered | 360.00 | £50.00 | lost | -£50.00 | 4124 | bet |
 | football | 19:43 | Wrexham v Charlton | 3 - 3 | back | offered | 170.00 | £12.43 | lost | -£12.43 | 4124 | bet |
-| football | 19:43 | Millwall v Sheff Utd | 2 - 0 | back | offered | 15.50 | £23.46 | open | - | 4124 | bet |
-| football | 19:44 | Millwall v Sheff Utd | 1 - 2 | back | offered | 12.50 | £20.01 | open | - | 4124 | bet |
+| football | 19:43 | Millwall v Sheff Utd | 2 - 0 | back | offered | 15.50 | £23.46 | lost | -£23.46 | 4124 | bet |
+| football | 19:44 | Millwall v Sheff Utd | 1 - 2 | back | offered | 12.50 | £20.01 | lost | -£20.01 | 4124 | bet |
 | football | 19:44 | Hereford FC v Buxton | No | lay | offered | 2.32 | £37.88 | lost | -£50.00 | 57377 | bet |
-| football | 19:44 | Millwall v Sheff Utd | 0 - 3 | back | offered | 50.00 | £27.80 | open | - | 4124 | bet |
+| football | 19:44 | Millwall v Sheff Utd | 0 - 3 | back | offered | 50.00 | £27.80 | lost | -£27.80 | 4124 | bet |
 | football | 19:44 | Kidderminster v Carlisle | No | lay | offered | 2.30 | £8.34 | won | +£8.18 | 57377 | bet |
 | football | 19:44 | Southend v Boston Utd | 1 - 0 | back | offered | 13.00 | £2.21 | lost | -£2.21 | 4124 | bet |
 | football | 19:44 | Ebbsfleet Utd v Slough Town | No | lay | offered | 2.06 | £31.34 | lost | -£33.22 | 57377 | bet |
@@ -2886,7 +2886,7 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:45 | Wrexham v Charlton | 0 - 0 | back | offered | 11.00 | £26.92 | lost | -£26.92 | 4124 | bet |
 | football | 19:45 | Bedford Town v Oxford City | No | lay | offered | 2.48 | £2.47 | won | +£2.42 | 57377 | bet |
 | football | 19:45 | Spalding Utd v Radcliffe Borough | Over 3.5 Goals | lay | offered | 2.54 | £1.16 | won | +£1.13 | 65769 | bet |
-| football | 19:45 | Macclesfield v Marine FC | Draw or Away | back | taken | 1.97 | £31.05 | open | - | 9748 | bet |
+| football | 19:45 | Macclesfield v Marine FC | Draw or Away | back | taken | 1.97 | £31.05 | lost | -£31.05 | 9748 | bet |
 | football | 19:45 | Walton & Hersham v Folkestone Invicta | Home or Draw | back | taken | 1.77 | £26.37 | won | +£19.90 | 9748 | bet |
 | football | 19:46 | Eastleigh v Hornchurch | Draw or Away | back | taken | 1.66 | £28.35 | lost | -£28.35 | 9748 | bet |
 | football | 19:46 | Swansea v Bolton | Draw or Away | back | taken | 2.38 | £50.00 | won | +£67.62 | 9748 | bet |
@@ -2894,86 +2894,86 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:46 | Solihull Moors v Worthing | Over 4.5 Goals | lay | taken | 4.70 | £3.48 | lost | -£12.88 | 9518 | bet |
 | football | 19:46 | Kidderminster v Carlisle | Home or Draw | back | taken | 2.30 | £4.66 | lost | -£4.66 | 9748 | bet |
 | football | 19:46 | QPR v Wolves | Home or Draw | back | taken | 1.81 | £50.00 | lost | -£50.00 | 9748 | bet |
-| football | 19:46 | Chesham Utd v Weston-super-Mare | Draw or Away | back | taken | 1.57 | £41.03 | open | - | 9748 | bet |
-| football | 19:46 | Bedford Town v Oxford City | Home or Draw | back | taken | 1.92 | £50.00 | open | - | 9748 | bet |
+| football | 19:46 | Chesham Utd v Weston-super-Mare | Draw or Away | back | taken | 1.57 | £41.03 | lost | -£41.03 | 9748 | bet |
+| football | 19:46 | Bedford Town v Oxford City | Home or Draw | back | taken | 1.92 | £50.00 | lost | -£50.00 | 9748 | bet |
 | football | 19:46 | Blackburn v Norwich | Home or Draw | back | taken | 1.94 | £50.00 | won | +£46.06 | 9748 | bet |
 | football | 19:46 | Wrexham v Charlton | Draw or Away | back | taken | 2.28 | £50.00 | lost | -£50.00 | 9748 | bet |
 | football | 19:46 | Hartlepool v Forest Green | Home or Draw | back | taken | 1.59 | £3.77 | won | +£2.18 | 9748 | bet |
-| football | 19:46 | Millwall v Sheff Utd | Draw or Away | back | taken | 1.64 | £50.00 | open | - | 9748 | bet |
+| football | 19:46 | Millwall v Sheff Utd | Draw or Away | back | taken | 1.64 | £50.00 | won | +£31.36 | 9748 | bet |
 | football | 19:46 | Brackley Town v AFC Telford | Home or Draw | back | taken | 1.62 | £6.16 | lost | -£6.16 | 9748 | bet |
 | football | 19:46 | Roma v Sporting Lisbon | 1 - 2 | back | offered | 34.00 | £3.37 | lost | -£3.37 | 64853 | bet |
 | football | 19:46 | Hereford FC v Buxton | Draw or Away | back | taken | 2.24 | £13.11 | won | +£15.93 | 9748 | bet |
 | football | 19:46 | Aston Villa v Paris St-G | 2 - 2 | back | offered | 55.00 | £8.69 | lost | -£8.69 | 64853 | bet |
-| football | 19:46 | Hednesford Town v Merthyr Town | Draw or Away | back | taken | 2.20 | £50.00 | open | - | 9748 | bet |
-| football | 19:46 | Harborough Town v Kings Lynn | Home or Draw | back | taken | 1.48 | £50.00 | open | - | 9748 | bet |
-| football | 19:46 | West Brom v Cardiff | Over 4.5 Goals | lay | taken | 4.60 | £13.89 | open | - | 9518 | bet |
+| football | 19:46 | Hednesford Town v Merthyr Town | Draw or Away | back | taken | 2.20 | £50.00 | lost | -£50.00 | 9748 | bet |
+| football | 19:46 | Harborough Town v Kings Lynn | Home or Draw | back | taken | 1.48 | £50.00 | won | +£23.52 | 9748 | bet |
+| football | 19:46 | West Brom v Cardiff | Over 4.5 Goals | lay | taken | 4.60 | £13.89 | won | +£13.61 | 9518 | bet |
 | football | 19:46 | Spalding Utd v Radcliffe Borough | Over 4.5 Goals | lay | taken | 4.90 | £12.82 | won | +£12.56 | 9518 | bet |
 | football | 19:47 | Blackburn v Norwich | Over 2.5 Goals | back | taken | 1.80 | £50.00 | lost | -£1.09 | 11674 | trade |
-| football | 19:47 | South Shields v Scarborough Athletic | Over 4.5 Goals | lay | taken | 4.50 | £14.29 | open | - | 9518 | bet |
+| football | 19:47 | South Shields v Scarborough Athletic | Over 4.5 Goals | lay | taken | 4.50 | £14.29 | won | +£14.00 | 9518 | bet |
 | football | 19:47 | Tonbridge Angels v Braintree | Draw or Away | back | taken | 2.04 | £37.84 | lost | -£37.84 | 9748 | bet |
 | football | 19:49 | Bayern Munich v Slavia Prague | 0 - 2 | back | offered | 95.00 | £1.84 | lost | -£1.84 | 64853 | bet |
 | football | 19:49 | Worksop Town v Darlington | Draw or Away | back | taken | 1.96 | £37.68 | won | +£35.45 | 9748 | bet |
-| football | 19:50 | Aston Villa v Paris St-G | Under 1.5 Goals | back | taken | 7.60 | £50.00 | closed at 5.00, waiting for the result | - | 65834 | trade |
+| football | 19:50 | Man Utd v RB Leipzig | Under 1.5 Goals | back | taken | 9.60 | £50.00 | lost | -£39.13 | 65834 | trade |
 | football | 19:50 | Bayern Munich v Slavia Prague | Luis Diaz | back | taken | 5.10 | £50.00 | lost | -£38.89 | 65152 | trade |
-| football | 19:50 | Roma v Sporting Lisbon | Luis Suarez | back | taken | 7.80 | £29.17 | closed at 8.80, waiting for the result | - | 65152 | trade |
+| football | 19:50 | Roma v Sporting Lisbon | Luis Suarez | back | taken | 7.80 | £29.17 | lost | -£22.76 | 65152 | trade |
 | football | 19:50 | West Ham v Middlesbrough | Valentin Castellanos | back | taken | 7.20 | £22.74 | lost | -£22.74 | 65152 | trade |
 | football | 19:50 | AEK Athens v Galatasaray | Aleksey Batrakov | back | taken | 9.00 | £5.00 | lost | -£1.25 | 65152 | trade |
-| football | 19:50 | Man Utd v RB Leipzig | Over 1.5 Goals | lay | taken | 1.12 | £416.67 | lost | -£39.00 | 64100 | trade |
-| football | 19:50 | Napoli v Club Brugge | Scott McTominay | back | taken | 7.40 | £10.46 | lost | -£7.32 | 65152 | trade |
 | football | 19:50 | Man Utd v RB Leipzig | Joshua Zirkzee | back | taken | 9.40 | £25.62 | lost | -£20.06 | 65152 | trade |
+| football | 19:50 | Napoli v Club Brugge | Scott McTominay | back | taken | 7.40 | £10.46 | lost | -£7.32 | 65152 | trade |
+| football | 19:50 | Roma v Sporting Lisbon | Under 1.5 Goals | back | taken | 7.60 | £50.00 | won | +£283.48 | 65834 | trade |
 | football | 19:50 | Barcelona v Man City | Erling Haaland | back | taken | 5.40 | £32.44 | lost | -£21.08 | 65152 | trade |
-| football | 19:50 | Man Utd v RB Leipzig | Under 1.5 Goals | back | taken | 9.60 | £50.00 | lost | -£39.13 | 65834 | trade |
-| football | 19:50 | Roma v Sporting Lisbon | Over 1.5 Goals | lay | taken | 1.15 | £333.33 | closed at 1.26, waiting for the result | - | 64100 | trade |
+| football | 19:50 | Roma v Sporting Lisbon | Over 1.5 Goals | lay | taken | 1.15 | £333.33 | won | +£277.67 | 64100 | trade |
+| football | 19:50 | Man Utd v RB Leipzig | Over 1.5 Goals | lay | taken | 1.12 | £416.67 | lost | -£39.00 | 64100 | trade |
 | football | 19:50 | Aston Villa v Paris St-G | Ousmane Dembele | back | taken | 5.70 | £3.96 | lost | -£0.07 | 65152 | trade |
 | football | 19:50 | Napoli v Club Brugge | Under 1.5 Goals | back | taken | 9.40 | £26.00 | lost | -£24.21 | 65834 | trade |
-| football | 19:50 | Roma v Sporting Lisbon | Draw or Away | back | taken | 3.00 | £50.00 | open | - | 69674 | trade |
 | football | 19:50 | West Ham v Middlesbrough | Under 1.5 Goals | back | taken | 5.20 | £8.28 | won | +£3.61 | 65834 | trade |
-| football | 19:50 | Roma v Sporting Lisbon | Any Other Home Win | back | taken | 4.60 | £50.00 | open | - | 66035 | bet |
-| football | 19:50 | Bayern Munich v Slavia Prague | Bayern Munich | back | taken | 1.05 | £50.00 | open | - | 67498 | trade |
 | football | 19:50 | AEK Athens v Galatasaray | Over 1.5 Goals | lay | taken | 1.25 | £200.00 | lost | -£30.50 | 64100 | trade |
-| football | 19:50 | Birmingham v Watford | Draw or Away | back | taken | 2.80 | £31.99 | closed at 7.40, waiting for the result | - | 69674 | trade |
-| football | 19:50 | Roma v Sporting Lisbon | Roma | back | taken | 1.20 | £50.00 | open | - | 70646 | trade |
-| football | 19:50 | Birmingham v Watford | Birmingham | back | taken | 1.22 | £50.00 | open | - | 70646 | trade |
-| football | 19:50 | Barcelona v Man City | Under 5.5 Goals | back | taken | 1.23 | £50.00 | closed at 1.24, waiting for the result | - | 71130 | trade |
-| football | 19:50 | Roma v Sporting Lisbon | Under 5.5 Goals | back | taken | 1.16 | £50.00 | closed at 1.17, waiting for the result | - | 71130 | trade |
-| football | 19:50 | Man Utd v RB Leipzig | Under 5.5 Goals | back | taken | 1.21 | £50.00 | closed at 1.22, waiting for the result | - | 71130 | trade |
-| football | 19:50 | Napoli v Club Brugge | Under 5.5 Goals | back | taken | 1.21 | £50.00 | closed at 1.22, waiting for the result | - | 71130 | trade |
-| football | 19:50 | Aston Villa v Paris St-G | Under 5.5 Goals | back | taken | 1.15 | £50.00 | closed at 1.17, waiting for the result | - | 71130 | trade |
+| football | 19:50 | Aston Villa v Paris St-G | Under 1.5 Goals | back | taken | 7.60 | £50.00 | lost | -£37.50 | 65834 | trade |
+| football | 19:50 | Bayern Munich v Slavia Prague | Bayern Munich | back | taken | 1.05 | £50.00 | lost | -£50.00 | 67498 | trade |
+| football | 19:50 | Roma v Sporting Lisbon | Draw or Away | back | taken | 3.00 | £50.00 | won | +£98.00 | 69674 | trade |
+| football | 19:50 | Birmingham v Watford | Draw or Away | back | taken | 2.80 | £31.99 | won | +£7.43 | 69674 | trade |
+| football | 19:50 | Roma v Sporting Lisbon | Roma | back | taken | 1.20 | £50.00 | void (non-runner) | £0.00 | 70646 | trade |
+| football | 19:50 | Birmingham v Watford | Birmingham | back | taken | 1.22 | £50.00 | void (non-runner) | £0.00 | 70646 | trade |
+| football | 19:50 | Barcelona v Man City | Under 5.5 Goals | back | taken | 1.23 | £50.00 | lost | -£0.40 | 71130 | trade |
+| football | 19:50 | Roma v Sporting Lisbon | Under 5.5 Goals | back | taken | 1.16 | £50.00 | lost | -£0.43 | 71130 | trade |
+| football | 19:50 | Man Utd v RB Leipzig | Under 5.5 Goals | back | taken | 1.21 | £50.00 | lost | -£0.41 | 71130 | trade |
+| football | 19:50 | Napoli v Club Brugge | Under 5.5 Goals | back | taken | 1.21 | £50.00 | lost | -£0.41 | 71130 | trade |
+| football | 19:50 | Aston Villa v Paris St-G | Under 5.5 Goals | back | taken | 1.15 | £50.00 | lost | -£0.85 | 71130 | trade |
 | football | 19:50 | AEK Athens v Galatasaray | Under 1.5 Goals | back | taken | 5.00 | £50.00 | lost | -£30.77 | 65834 | trade |
 | football | 19:50 | Napoli v Club Brugge | Over 1.5 Goals | lay | taken | 1.12 | £223.07 | lost | -£25.27 | 64100 | trade |
-| football | 19:50 | Roma v Sporting Lisbon | Under 1.5 Goals | back | taken | 7.60 | £50.00 | closed at 4.80, waiting for the result | - | 65834 | trade |
-| football | 19:50 | Aston Villa v Paris St-G | Over 1.5 Goals | lay | taken | 1.15 | £333.33 | closed at 1.25, waiting for the result | - | 64100 | trade |
-| football | 19:50 | Roma v Sporting Lisbon | Sporting Lisbon | back | taken | 7.00 | £50.00 | closed at 7.20, waiting for the result | - | 47 | trade |
+| football | 19:50 | Roma v Sporting Lisbon | Any Other Home Win | back | taken | 4.60 | £50.00 | lost | -£50.00 | 66035 | bet |
+| football | 19:50 | West Ham v Middlesbrough | Over 1.5 Goals | lay | taken | 1.24 | £208.33 | lost | -£31.00 | 64100 | trade |
+| football | 19:50 | Roma v Sporting Lisbon | Sporting Lisbon | back | taken | 7.00 | £50.00 | lost | -£41.94 | 47 | trade |
 | horse racing | 19:50 | win (1.266550205) | Sports Coach | lay | taken | 3.65 | £18.87 | won | +£18.49 | 2413 | bet |
 | football | 19:50 | Bayern Munich v Slavia Prague | No | lay | taken | 2.24 | £40.32 | won | +£39.52 | 3511 | bet |
 | football | 19:50 | Birmingham v Watford | No | lay | taken | 2.08 | £4.93 | won | +£4.83 | 3511 | bet |
-| football | 19:50 | Bayern Munich v Slavia Prague | Any Other Home Win | both sides | offered | 2.26 | £39.68 | closed at 2.24, waiting for the result | - | 11190 | trade |
+| football | 19:50 | Bayern Munich v Slavia Prague | Any Other Home Win | both sides | offered | 2.26 | £39.68 | lost | -£0.35 | 11190 | trade |
+| football | 19:50 | Aston Villa v Paris St-G | No | both sides | offered | 3.15 | £23.26 | lost | -£0.38 | 11202 | trade |
+| football | 19:50 | Barcelona v Man City | Yes | both sides | offered | 1.34 | £50.00 | won | +£0.37 | 11202 | trade |
+| football | 19:50 | Man Utd v RB Leipzig | No | both sides | offered | 3.55 | £19.61 | level | £0.00 | 11202 | trade |
+| football | 19:50 | West Ham v Middlesbrough | Yes | both sides | offered | 1.59 | £18.94 | level | £0.00 | 11202 | trade |
 | football | 19:50 | Bayern Munich v Slavia Prague | Yes | both sides | offered | 1.81 | £50.00 | lost | -£0.27 | 11202 | trade |
-| football | 19:50 | Barcelona v Man City | Yes | both sides | offered | 1.34 | £50.00 | closed at 1.34, waiting for the result | - | 11202 | trade |
-| football | 19:50 | Roma v Sporting Lisbon | Yes | both sides | offered | 1.60 | £50.31 | closed at 1.59, waiting for the result | - | 11202 | trade |
-| football | 19:50 | Man Utd v RB Leipzig | No | both sides | offered | 3.55 | £19.61 | closed at 3.55, waiting for the result | - | 11202 | trade |
-| football | 19:50 | Aston Villa v Paris St-G | No | both sides | offered | 3.15 | £23.26 | closed at 3.10, waiting for the result | - | 11202 | trade |
-| football | 19:50 | West Ham v Middlesbrough | Yes | both sides | offered | 1.59 | £18.94 | closed at 1.59, waiting for the result | - | 11202 | trade |
+| football | 19:50 | Aston Villa v Paris St-G | Over 1.5 Goals | lay | taken | 1.15 | £333.33 | lost | -£37.50 | 64100 | trade |
+| football | 19:50 | Roma v Sporting Lisbon | Yes | both sides | offered | 1.60 | £50.31 | won | +£27.56 | 11202 | trade |
+| football | 19:50 | Barcelona v Man City | Man City | both sides | offered | 2.64 | £30.49 | won | +£29.88 | 11219 | trade |
 | football | 19:50 | Napoli v Club Brugge | No | both sides | offered | 3.40 | £20.83 | lost | -£0.63 | 11202 | trade |
-| football | 19:50 | Barcelona v Man City | Man City | both sides | offered | 2.64 | £30.49 | open | - | 11219 | trade |
-| football | 19:50 | Napoli v Club Brugge | Club Brugge | both sides | offered | 3.40 | £20.24 | open | - | 11219 | trade |
-| football | 19:50 | Aston Villa v Paris St-G | Paris St-G | both sides | offered | 1.52 | £50.66 | open | - | 11219 | trade |
-| football | 19:50 | West Ham v Middlesbrough | Middlesbrough | both sides | offered | 2.18 | £42.37 | open | - | 11219 | trade |
-| football | 19:50 | West Ham v Middlesbrough | Over 1.5 Goals | lay | taken | 1.24 | £208.33 | lost | -£31.00 | 64100 | trade |
-| football | 19:50 | Barcelona v Man City | Home or Draw | both sides | offered | 1.40 | £50.00 | closed at 1.44, waiting for the result | - | 11223 | trade |
-| football | 19:50 | Aston Villa v Paris St-G | Home or Draw | both sides | offered | 1.96 | £50.00 | closed at 2.02, waiting for the result | - | 11223 | trade |
-| football | 19:50 | Bayern Munich v Slavia Prague | Home or Draw | both sides | offered | 1.05 | £50.48 | closed at 1.05, waiting for the result | - | 11223 | trade |
-| football | 19:50 | Roma v Sporting Lisbon | Draw or Away | both sides | offered | 3.00 | £25.00 | closed at 2.96, waiting for the result | - | 11223 | trade |
-| football | 19:50 | Napoli v Club Brugge | Home or Draw | both sides | offered | 1.28 | £30.57 | closed at 1.27, waiting for the result | - | 11223 | trade |
-| football | 19:50 | AEK Athens v Galatasaray | AEK Athens | back | taken | 2.62 | £50.00 | closed at 2.64, waiting for the result | - | 11410 | trade |
-| football | 19:50 | Man Utd v RB Leipzig | The Draw | back | taken | 4.30 | £50.00 | closed at 4.40, waiting for the result | - | 11410 | trade |
-| football | 19:50 | Roma v Sporting Lisbon | Over 2.5 Goals | back | taken | 1.44 | £50.00 | open | - | 58455 | bet |
-| football | 19:50 | Aston Villa v Paris St-G | Over 2.5 Goals | back | taken | 1.46 | £50.00 | open | - | 58455 | bet |
+| football | 19:50 | West Ham v Middlesbrough | Middlesbrough | both sides | offered | 2.18 | £42.37 | lost | -£50.00 | 11219 | trade |
 | horse racing | 19:50 | win (1.266550205) | Alondra | back | taken | 11.00 | £50.00 | lost | -£50.00 | 63537 | bet |
+| football | 19:50 | Aston Villa v Paris St-G | Over 2.5 Goals | back | taken | 1.46 | £50.00 | lost | -£50.00 | 58455 | bet |
+| football | 19:50 | Roma v Sporting Lisbon | Over 2.5 Goals | back | taken | 1.44 | £50.00 | lost | -£50.00 | 58455 | bet |
+| football | 19:50 | Napoli v Club Brugge | Club Brugge | both sides | offered | 3.40 | £20.24 | lost | -£20.24 | 11219 | trade |
+| football | 19:50 | AEK Athens v Galatasaray | AEK Athens | back | taken | 2.62 | £50.00 | lost | -£19.51 | 11410 | trade |
+| football | 19:50 | Barcelona v Man City | Home or Draw | both sides | offered | 1.40 | £50.00 | won | +£15.70 | 11223 | trade |
+| football | 19:50 | Man Utd v RB Leipzig | The Draw | back | taken | 4.30 | £50.00 | won | +£112.70 | 11410 | trade |
+| football | 19:50 | Aston Villa v Paris St-G | Home or Draw | both sides | offered | 1.96 | £50.00 | lost | -£1.24 | 11223 | trade |
+| football | 19:50 | Napoli v Club Brugge | Home or Draw | both sides | offered | 1.28 | £30.57 | lost | -£0.24 | 11223 | trade |
+| football | 19:50 | Bayern Munich v Slavia Prague | Home or Draw | both sides | offered | 1.05 | £50.48 | won | +£0.47 | 11223 | trade |
+| football | 19:50 | Aston Villa v Paris St-G | Paris St-G | both sides | offered | 1.52 | £50.66 | void (non-runner) | £0.00 | 11219 | trade |
+| football | 19:50 | Roma v Sporting Lisbon | Draw or Away | both sides | offered | 3.00 | £25.00 | lost | -£0.34 | 11223 | trade |
 | football | 19:50 | Roma v Sporting Lisbon | The Draw | lay | offered | 3.00 | £25.00 | lost | -£50.00 | 70554 | bet |
 | football | 19:50 | Man Utd v RB Leipzig | The Draw | lay | offered | 2.96 | £25.51 | won | +£25.00 | 70554 | bet |
-| football | 19:50 | Cambridge Utd v Exeter | Under 1.5 Goals | back | taken | 1.84 | £50.00 | lost | -£0.80 | 11028 | trade |
 | football | 19:50 | Cambridge Utd v Exeter | Over 1.5 Goals | lay | taken | 2.18 | £42.37 | lost | -£0.79 | 10893 | trade |
+| football | 19:50 | Cambridge Utd v Exeter | Under 1.5 Goals | back | taken | 1.84 | £50.00 | lost | -£0.80 | 11028 | trade |
 | football | 19:50 | Wigan v Doncaster | Over 1.5 Goals | lay | taken | 1.25 | £200.00 | lost | -£38.00 | 10893 | trade |
 | football | 19:50 | Wigan v Doncaster | Under 1.5 Goals | back | taken | 5.00 | £50.00 | lost | -£38.10 | 11028 | trade |
 | football | 19:50 | Huddersfield v Newcastle U21 | Under 1.5 Goals | back | taken | 6.20 | £28.16 | lost | -£18.90 | 11028 | trade |
@@ -2985,33 +2985,33 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:51 | Chesterfield v Oldham | Over 1.5 Goals | lay | taken | 1.21 | £16.70 | lost | -£0.14 | 10893 | trade |
 | football | 19:51 | Chesterfield v Oldham | Under 1.5 Goals | back | taken | 5.70 | £50.00 | won | +£181.30 | 11028 | trade |
 | football | 19:51 | Man Utd v RB Leipzig | Man Utd | lay | offered | 2.58 | £31.65 | lost | -£50.00 | 70554 | bet |
-| football | 19:51 | Roma v Sporting Lisbon | Draw/Roma | back | offered | 5.50 | £2.57 | open | - | 65492 | bet |
-| football | 19:51 | AEK Athens v Galatasaray | Draw/Galatasaray | back | offered | 8.20 | £33.12 | open | - | 65492 | bet |
+| football | 19:51 | Roma v Sporting Lisbon | Draw/Roma | back | offered | 5.50 | £2.57 | lost | -£2.57 | 65492 | bet |
+| football | 19:51 | AEK Athens v Galatasaray | Draw/Galatasaray | back | offered | 8.20 | £33.12 | lost | -£33.12 | 65492 | bet |
 | football | 19:51 | AEK Athens v Galatasaray | The Draw | lay | offered | 2.54 | £9.81 | lost | -£15.10 | 70554 | bet |
 | football | 19:51 | Birmingham v Watford | Over 0.5 Goals | lay | offered | 1.36 | £138.89 | lost | -£50.00 | 4506 | bet |
-| football | 19:51 | West Ham v Middlesbrough | Middlesbrough/Middlesbrough | back | offered | 5.30 | £2.30 | open | - | 65492 | bet |
-| football | 19:51 | Man Utd v RB Leipzig | Draw/Draw | back | offered | 9.20 | £37.15 | open | - | 65492 | bet |
-| football | 19:51 | Napoli v Club Brugge | Draw/Napoli | back | offered | 6.40 | £6.71 | open | - | 65492 | bet |
+| football | 19:51 | West Ham v Middlesbrough | Middlesbrough/Middlesbrough | back | offered | 5.30 | £2.30 | won | +£9.71 | 65492 | bet |
+| football | 19:51 | Man Utd v RB Leipzig | Draw/Draw | back | offered | 9.20 | £37.15 | lost | -£37.15 | 65492 | bet |
+| football | 19:51 | Napoli v Club Brugge | Draw/Napoli | back | offered | 6.40 | £6.71 | won | +£35.49 | 65492 | bet |
 | football | 19:51 | Napoli v Club Brugge | The Draw | lay | offered | 3.00 | £25.00 | lost | -£50.00 | 70554 | bet |
 | football | 19:51 | Aston Villa v Paris St-G | Paris St-G | lay | offered | 2.58 | £31.65 | won | +£31.01 | 70554 | bet |
 | football | 19:53 | AEK Athens v Galatasaray | Over 0.5 Goals | lay | offered | 1.35 | £56.17 | lost | -£19.66 | 4506 | bet |
 | football | 19:53 | Aston Villa v Paris St-G | Over 0.5 Goals | lay | offered | 1.27 | £97.39 | lost | -£26.29 | 4506 | bet |
 | football | 19:53 | Birmingham v Watford | Under 0.5 Goals | back | offered | 3.75 | £50.00 | lost | -£50.00 | 65297 | bet |
-| football | 19:53 | Birmingham v Watford | Draw/Draw | back | offered | 8.00 | £1.12 | open | - | 65492 | bet |
-| football | 19:53 | Man Utd v RB Leipzig | Draw/Man Utd | back | offered | 7.20 | £9.01 | open | - | 65492 | bet |
+| football | 19:53 | Birmingham v Watford | Draw/Draw | back | offered | 8.00 | £1.12 | lost | -£1.12 | 65492 | bet |
+| football | 19:53 | Man Utd v RB Leipzig | Draw/Man Utd | back | offered | 7.20 | £9.01 | lost | -£9.01 | 65492 | bet |
 | football | 19:54 | Sampdoria v Modena | Over 1.5 Goals | lay | taken | 1.68 | £3.61 | won | +£0.57 | 10902 | trade |
 | football | 19:54 | Sampdoria v Modena | Under 1.5 Goals | back | taken | 2.48 | £2.44 | won | +£0.59 | 11037 | trade |
 | football | 19:55 | Chesterfield v Oldham | Oldham | back | taken | 1.43 | £50.00 | won | +£21.07 | 501 | bet |
 | football | 19:55 | Stockport v Port Vale | Port Vale | both sides | offered | 1.82 | £49.16 | lost | -£0.55 | 311 | trade |
-| football | 19:55 | Boreham Wood v Sutton Utd | Boreham Wood | both sides | offered | 1.15 | £50.43 | won | +£0.43 | 311 | trade |
 | football | 19:55 | Boreham Wood v Sutton Utd | Boreham Wood | back | taken | 1.15 | £50.00 | lost | -£50.00 | 561 | bet |
+| football | 19:55 | Boreham Wood v Sutton Utd | Boreham Wood | both sides | offered | 1.15 | £50.43 | won | +£0.43 | 311 | trade |
 | football | 19:55 | Fulham U21 v Brøndby U21 | Brøndby U21 | back | taken | 1.15 | £40.95 | lost | -£40.95 | 561 | bet |
 | football | 19:55 | Eastleigh v Hornchurch | Under 1.5 Goals | back | taken | 3.15 | £50.00 | won | +£105.35 | 11016 | trade |
 | football | 19:55 | Bedford Town v Oxford City | Under 1.5 Goals | back | taken | 13.50 | £17.00 | lost | -£12.83 | 11016 | trade |
-| football | 19:55 | Barcelona v Man City | Draw/Draw | back | offered | 9.60 | £50.00 | open | - | 65492 | bet |
+| football | 19:55 | Barcelona v Man City | Draw/Draw | back | offered | 9.60 | £50.00 | lost | -£50.00 | 65492 | bet |
 | football | 19:55 | West Ham v Middlesbrough | Over 0.5 Goals | lay | offered | 1.35 | £94.38 | lost | -£33.03 | 4506 | bet |
 | football | 19:55 | West Ham v Middlesbrough | Under 0.5 Goals | back | offered | 3.85 | £50.00 | lost | -£50.00 | 65297 | bet |
-| football | 19:55 | West Ham v Middlesbrough | Under 2.5 Goals | back | offered | 2.40 | £50.00 | open | - | 64449 | bet |
+| football | 19:55 | West Ham v Middlesbrough | Under 2.5 Goals | back | offered | 2.40 | £50.00 | won | +£68.60 | 64449 | bet |
 | football | 19:55 | QPR v Wolves | Under 1.5 Goals | back | taken | 3.85 | £50.00 | won | +£90.65 | 11016 | trade |
 | football | 19:55 | Solihull Moors v Worthing | Under 1.5 Goals | back | taken | 4.60 | £50.00 | lost | -£33.33 | 11016 | trade |
 | football | 19:55 | Kidderminster v Carlisle | Under 1.5 Goals | back | taken | 3.85 | £50.00 | lost | -£46.47 | 11016 | trade |
@@ -3021,7 +3021,7 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:55 | Walton & Hersham v Folkestone Invicta | Under 1.5 Goals | back | taken | 4.20 | £50.00 | lost | -£39.44 | 11016 | trade |
 | football | 19:55 | Chesham Utd v Weston-super-Mare | Under 1.5 Goals | back | taken | 3.10 | £50.00 | lost | -£47.16 | 11016 | trade |
 | football | 19:55 | Millwall v Sheff Utd | Under 1.5 Goals | back | taken | 3.00 | £50.00 | lost | -£43.24 | 11016 | trade |
-| football | 19:55 | Aldershot v Altrincham | Under 1.5 Goals | back | taken | 4.40 | £50.00 | closed at 3.65, waiting for the result | - | 11016 | trade |
+| football | 19:55 | Aldershot v Altrincham | Under 1.5 Goals | back | taken | 4.40 | £50.00 | won | +£152.58 | 11016 | trade |
 | football | 19:55 | Swansea v Bolton | Under 1.5 Goals | back | taken | 4.40 | £5.56 | won | +£1.30 | 11016 | trade |
 | football | 19:55 | Macclesfield v Marine FC | Under 1.5 Goals | back | taken | 4.10 | £50.00 | lost | -£31.13 | 11016 | trade |
 | football | 19:55 | Wrexham v Charlton | Under 1.5 Goals | back | taken | 2.70 | £50.00 | lost | -£30.46 | 11016 | trade |
@@ -3030,44 +3030,43 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:56 | Stevenage v Gillingham | Over 2.5 Goals | back | taken | 1.25 | £50.00 | won | +£12.25 | 1167 | bet |
 | football | 19:56 | Harrogate Town v Woking | Under 1.5 Goals | back | taken | 17.50 | £12.31 | lost | -£8.98 | 11016 | trade |
 | football | 19:56 | Hartlepool v Forest Green | Under 1.5 Goals | back | taken | 17.00 | £13.51 | lost | -£9.94 | 11016 | trade |
-| football | 19:56 | Hednesford Town v Merthyr Town | Under 1.5 Goals | back | taken | 4.70 | £50.00 | closed at 17.50, waiting for the result | - | 11016 | trade |
+| football | 19:56 | Hednesford Town v Merthyr Town | Under 1.5 Goals | back | taken | 4.70 | £50.00 | won | +£132.30 | 11016 | trade |
 | football | 19:56 | Hereford FC v Buxton | Under 1.5 Goals | back | taken | 3.75 | £50.00 | won | +£85.75 | 11016 | trade |
 | football | 19:56 | Harborough Town v Kings Lynn | Under 1.5 Goals | back | taken | 3.30 | £50.00 | lost | -£44.51 | 11016 | trade |
 | football | 19:56 | West Brom v Cardiff | Under 1.5 Goals | back | taken | 4.80 | £50.00 | lost | -£46.43 | 11016 | trade |
-| football | 19:56 | South Shields v Scarborough Athletic | Under 1.5 Goals | back | taken | 6.00 | £50.00 | closed at 4.70, waiting for the result | - | 11016 | trade |
+| football | 19:56 | South Shields v Scarborough Athletic | Under 1.5 Goals | back | taken | 6.00 | £50.00 | won | +£237.75 | 11016 | trade |
 | football | 19:56 | Spalding Utd v Radcliffe Borough | Under 1.5 Goals | back | taken | 4.30 | £50.00 | lost | -£50.00 | 11016 | trade |
 | football | 19:57 | AEK Athens v Galatasaray | Under 2.5 Goals | back | offered | 2.36 | £50.00 | lost | -£50.00 | 64449 | bet |
 | football | 19:57 | Aston Villa v Paris St-G | Under 0.5 Goals | back | offered | 4.60 | £7.39 | lost | -£7.39 | 65297 | bet |
 | football | 19:57 | Ebbsfleet Utd v Slough Town | Under 1.5 Goals | back | taken | 22.00 | £9.29 | lost | -£6.51 | 11016 | trade |
 | football | 19:57 | Spennymoor Town v Morecambe | Under 1.5 Goals | back | taken | 4.50 | £50.00 | won | +£150.52 | 11016 | trade |
-| football | 19:58 | Napoli v Club Brugge | Under 2.5 Goals | lay | taken | 3.70 | £18.52 | won | +£18.15 | 9082 | bet |
 | football | 19:58 | AEK Athens v Galatasaray | Over 1.5 Goals | lay | taken | 1.25 | £4.17 | lost | -£1.04 | 9098 | bet |
 | football | 19:58 | Bayern Munich v Slavia Prague | Over 1.5 Goals | lay | taken | 1.08 | £625.00 | lost | -£50.00 | 9098 | bet |
 | football | 19:58 | Napoli v Club Brugge | Over 1.5 Goals | lay | taken | 1.12 | £350.00 | lost | -£42.00 | 9098 | bet |
 | football | 19:58 | Birmingham v Watford | Over 1.5 Goals | lay | taken | 1.27 | £185.19 | lost | -£50.00 | 9098 | bet |
-| football | 19:58 | Roma v Sporting Lisbon | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | open | - | 9098 | bet |
-| football | 19:58 | Aston Villa v Paris St-G | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | open | - | 9098 | bet |
+| football | 19:58 | Roma v Sporting Lisbon | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | won | +£306.25 | 9098 | bet |
+| football | 19:58 | Aston Villa v Paris St-G | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | lost | -£50.00 | 9098 | bet |
 | football | 19:58 | Barcelona v Man City | Over 1.5 Goals | lay | taken | 1.11 | £454.55 | lost | -£50.00 | 9098 | bet |
 | football | 19:58 | Man Utd v RB Leipzig | Over 1.5 Goals | lay | taken | 1.13 | £384.62 | lost | -£50.00 | 9098 | bet |
 | football | 19:58 | West Ham v Middlesbrough | Over 1.5 Goals | lay | taken | 1.24 | £59.41 | lost | -£14.26 | 9098 | bet |
-| football | 19:58 | Bayern Munich v Slavia Prague | Bayern Munich | back | taken | 1.05 | £50.00 | open | - | 9360 | bet |
-| football | 19:58 | Napoli v Club Brugge | Napoli | back | taken | 1.38 | £50.00 | open | - | 9360 | bet |
-| football | 19:58 | Barcelona v Man City | Under 2.5 Goals | lay | taken | 3.95 | £2.45 | won | +£2.40 | 9082 | bet |
-| football | 19:58 | Birmingham v Watford | Birmingham | back | taken | 1.22 | £50.00 | open | - | 9360 | bet |
+| football | 19:58 | Bayern Munich v Slavia Prague | Bayern Munich | back | taken | 1.05 | £50.00 | lost | -£50.00 | 9360 | bet |
+| football | 19:58 | Napoli v Club Brugge | Napoli | back | taken | 1.38 | £50.00 | won | +£18.62 | 9360 | bet |
+| football | 19:58 | Roma v Sporting Lisbon | Roma | back | taken | 1.20 | £50.00 | void (non-runner) | £0.00 | 9360 | bet |
+| football | 19:58 | Birmingham v Watford | Birmingham | back | taken | 1.22 | £50.00 | void (non-runner) | £0.00 | 9360 | bet |
 | horse racing | 19:58 | win (1.266550205) | Alligator Alley | back | taken | 9.20 | £12.84 | lost | -£12.84 | 11532 | trade |
-| football | 19:58 | Birmingham v Watford | The Draw | lay | taken | 4.90 | £4.26 | open | - | 11924 | bet |
-| football | 19:58 | Birmingham v Watford | Birmingham | back | taken | 1.54 | £50.00 | open | - | 11932 | bet |
+| football | 19:58 | Birmingham v Watford | The Draw | lay | taken | 4.90 | £4.26 | lost | -£16.61 | 11924 | bet |
+| football | 19:58 | Birmingham v Watford | Birmingham | back | taken | 1.54 | £50.00 | lost | -£50.00 | 11932 | bet |
 | football | 19:58 | AEK Athens v Galatasaray | Under 1.5 Goals | back | taken | 4.90 | £50.00 | lost | -£30.77 | 65560 | trade |
 | football | 19:58 | Birmingham v Watford | Under 1.5 Goals | back | taken | 4.70 | £50.00 | lost | -£44.32 | 65560 | trade |
-| football | 19:58 | AEK Athens v Galatasaray | Under 5.5 Goals | back | taken | 1.08 | £50.00 | open | - | 69770 | bet |
-| football | 19:58 | West Ham v Middlesbrough | Under 5.5 Goals | back | taken | 1.08 | £50.00 | open | - | 69770 | bet |
+| football | 19:58 | AEK Athens v Galatasaray | Under 5.5 Goals | back | taken | 1.08 | £50.00 | lost | -£50.00 | 69770 | bet |
+| football | 19:58 | West Ham v Middlesbrough | Under 5.5 Goals | back | taken | 1.08 | £50.00 | won | +£3.92 | 69770 | bet |
 | football | 19:58 | Birmingham v Watford | Under 5.5 Goals | back | taken | 1.07 | £50.00 | lost | -£50.00 | 69770 | bet |
-| football | 19:58 | Roma v Sporting Lisbon | Roma | back | taken | 1.20 | £50.00 | open | - | 9360 | bet |
-| football | 19:58 | Aston Villa v Paris St-G | Under 2.5 Goals | lay | taken | 3.20 | £22.73 | open | - | 9082 | bet |
-| football | 19:58 | AEK Athens v Galatasaray | Over 2.5 Goals | lay | taken | 1.74 | £67.57 | lost | -£40.00 | 1938 | trade |
-| football | 19:58 | Roma v Sporting Lisbon | Under 2.5 Goals | lay | taken | 3.25 | £22.22 | open | - | 9082 | bet |
+| football | 19:58 | Napoli v Club Brugge | Under 2.5 Goals | lay | taken | 3.70 | £18.52 | won | +£18.15 | 9082 | bet |
+| football | 19:58 | Aston Villa v Paris St-G | Under 2.5 Goals | lay | taken | 3.20 | £22.73 | lost | -£50.00 | 9082 | bet |
+| football | 19:58 | Barcelona v Man City | Under 2.5 Goals | lay | taken | 3.95 | £2.45 | won | +£2.40 | 9082 | bet |
+| football | 19:58 | Roma v Sporting Lisbon | Under 2.5 Goals | lay | taken | 3.25 | £22.22 | lost | -£50.00 | 9082 | bet |
 | horse racing | 19:58 | win (1.266550205) | Lipsink | back | taken | 36.00 | £5.72 | lost | -£4.20 | 43 | trade |
-| football | 19:58 | Man Utd v RB Leipzig | Under 2.5 Goals | lay | taken | 3.75 | £18.18 | open | - | 9082 | bet |
+| football | 19:58 | Barcelona v Man City | Over 0.5 Goals | lay | taken | 1.22 | £227.27 | won | +£1.96 | 204 | trade |
 | football | 19:58 | Roma v Sporting Lisbon | Over 0.5 Goals | lay | taken | 1.26 | £192.31 | won | +£139.46 | 204 | trade |
 | football | 19:58 | Man Utd v RB Leipzig | Over 0.5 Goals | lay | taken | 1.23 | £26.91 | won | +£9.82 | 204 | trade |
 | football | 19:58 | Aston Villa v Paris St-G | Over 0.5 Goals | lay | taken | 1.28 | £178.57 | won | +£7.84 | 204 | trade |
@@ -3077,64 +3076,65 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 19:58 | Bayern Munich v Slavia Prague | Over 0.5 Goals | lay | taken | 1.16 | £14.90 | lost | -£2.38 | 204 | trade |
 | football | 19:58 | Birmingham v Watford | Over 0.5 Goals | lay | taken | 1.37 | £135.14 | lost | -£50.00 | 204 | trade |
 | football | 19:58 | AEK Athens v Galatasaray | Galatasaray | lay | taken | 3.55 | £19.61 | won | +£19.22 | 1823 | trade |
-| football | 19:58 | Barcelona v Man City | Over 0.5 Goals | lay | taken | 1.22 | £227.27 | won | +£1.96 | 204 | trade |
+| football | 19:58 | Barcelona v Man City | Man City | lay | taken | 3.65 | £18.87 | won | +£18.49 | 1823 | trade |
 | football | 19:58 | Bayern Munich v Slavia Prague | The Draw | lay | taken | 4.40 | £14.71 | won | +£14.41 | 1823 | trade |
 | football | 19:58 | Napoli v Club Brugge | Club Brugge | lay | taken | 4.60 | £13.89 | won | +£13.61 | 1823 | trade |
 | football | 19:58 | West Ham v Middlesbrough | Middlesbrough | lay | taken | 3.65 | £18.87 | lost | -£50.00 | 1823 | trade |
-| football | 19:58 | West Ham v Middlesbrough | Over 2.5 Goals | lay | taken | 1.72 | £69.44 | closed at 1.90, waiting for the result | - | 1938 | trade |
+| football | 19:58 | West Ham v Middlesbrough | Over 2.5 Goals | lay | taken | 1.72 | £69.44 | won | +£31.94 | 1938 | trade |
 | football | 19:58 | Birmingham v Watford | Over 2.5 Goals | lay | taken | 1.79 | £48.75 | lost | -£27.01 | 1938 | trade |
-| football | 19:58 | Barcelona v Man City | Man City | lay | taken | 3.65 | £18.87 | won | +£18.49 | 1823 | trade |
+| football | 19:58 | AEK Athens v Galatasaray | Over 2.5 Goals | lay | taken | 1.74 | £67.57 | lost | -£40.00 | 1938 | trade |
 | football | 19:58 | Bayern Munich v Slavia Prague | No | lay | taken | 2.24 | £40.32 | won | +£39.52 | 3112 | trade |
 | football | 19:58 | Birmingham v Watford | No | lay | taken | 2.10 | £45.45 | won | +£44.55 | 3112 | trade |
 | football | 19:58 | Birmingham v Watford | Over 1.5 Goals | lay | taken | 2.72 | £29.07 | lost | -£50.00 | 3584 | trade |
 | football | 19:58 | West Ham v Middlesbrough | Over 1.5 Goals | lay | taken | 2.60 | £31.25 | won | +£30.62 | 3584 | trade |
-| football | 19:58 | Man Utd v RB Leipzig | 1 - 3 | back | offered | 27.00 | £50.00 | open | - | 4124 | bet |
-| football | 19:58 | Barcelona v Man City | 1 - 0 | back | offered | 25.00 | £37.58 | open | - | 4124 | bet |
-| football | 19:58 | Bayern Munich v Slavia Prague | Any Other Draw | back | offered | 440.00 | £50.00 | open | - | 4124 | bet |
-| football | 19:58 | Bayern Munich v Slavia Prague | 1 - 1 | back | offered | 24.00 | £50.00 | open | - | 4124 | bet |
+| football | 19:58 | Man Utd v RB Leipzig | Under 2.5 Goals | lay | taken | 3.75 | £18.18 | lost | -£50.00 | 9082 | bet |
+| football | 19:58 | Man Utd v RB Leipzig | 1 - 3 | back | offered | 27.00 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 19:58 | Barcelona v Man City | 1 - 0 | back | offered | 25.00 | £37.58 | lost | -£37.58 | 4124 | bet |
+| football | 19:58 | Bayern Munich v Slavia Prague | Any Other Draw | back | offered | 440.00 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 19:58 | Bayern Munich v Slavia Prague | 1 - 1 | back | offered | 24.00 | £50.00 | lost | -£50.00 | 4124 | bet |
 | football | 19:58 | Worksop Town v Darlington | Under 1.5 Goals | back | taken | 4.10 | £50.00 | lost | -£46.43 | 11016 | trade |
-| football | 19:59 | Bayern Munich v Slavia Prague | 2 - 1 | back | offered | 14.00 | £50.00 | open | - | 4124 | bet |
-| football | 19:59 | Bayern Munich v Slavia Prague | 2 - 3 | back | offered | 140.00 | £50.00 | open | - | 4124 | bet |
-| football | 19:59 | AEK Athens v Galatasaray | Any Other Away Win | back | offered | 19.00 | £50.00 | open | - | 4124 | bet |
-| football | 19:59 | Barcelona v Man City | 1 - 1 | back | offered | 11.50 | £50.00 | open | - | 4124 | bet |
-| football | 19:59 | Aston Villa v Paris St-G | Any Other Draw | back | offered | 190.00 | £50.00 | open | - | 4124 | bet |
-| football | 19:59 | Roma v Sporting Lisbon | 3 - 2 | back | offered | 21.00 | £50.00 | open | - | 4124 | bet |
-| football | 19:59 | Roma v Sporting Lisbon | 0 - 3 | back | offered | 170.00 | £50.00 | open | - | 4124 | bet |
-| football | 19:59 | Barcelona v Man City | 0 - 3 | back | offered | 60.00 | £4.40 | open | - | 4124 | bet |
-| football | 19:59 | Aston Villa v Paris St-G | 1 - 3 | back | offered | 17.00 | £50.00 | open | - | 4124 | bet |
-| football | 19:59 | Napoli v Club Brugge | 1 - 2 | back | offered | 18.00 | £50.00 | open | - | 4124 | bet |
-| football | 19:59 | Napoli v Club Brugge | 3 - 0 | back | offered | 22.00 | £46.86 | open | - | 4124 | bet |
-| football | 19:59 | Bayern Munich v Slavia Prague | 3 - 3 | back | offered | 120.00 | £50.00 | open | - | 4124 | bet |
-| football | 19:59 | Bayern Munich v Slavia Prague | 0 - 0 | back | offered | 70.00 | £50.00 | open | - | 4124 | bet |
-| football | 19:59 | Man Utd v RB Leipzig | 2 - 0 | back | offered | 20.00 | £50.00 | open | - | 4124 | bet |
-| football | 19:59 | Birmingham v Watford | 0 - 3 | back | offered | 170.00 | £41.45 | open | - | 4124 | bet |
-| football | 19:59 | Bayern Munich v Slavia Prague | 2 - 0 | back | offered | 11.50 | £50.00 | open | - | 4124 | bet |
-| football | 20:00 | Bayern Munich v Slavia Prague | Any Other Away Win | back | offered | 210.00 | £2.00 | open | - | 4124 | bet |
+| football | 19:59 | Bayern Munich v Slavia Prague | 2 - 1 | back | offered | 14.00 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 19:59 | Bayern Munich v Slavia Prague | 2 - 3 | back | offered | 140.00 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 19:59 | AEK Athens v Galatasaray | Any Other Away Win | back | offered | 19.00 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 19:59 | Barcelona v Man City | 1 - 1 | back | offered | 11.50 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 19:59 | Aston Villa v Paris St-G | Any Other Draw | back | offered | 190.00 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 19:59 | Roma v Sporting Lisbon | 3 - 2 | back | offered | 21.00 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 19:59 | Roma v Sporting Lisbon | 0 - 3 | back | offered | 170.00 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 19:59 | Barcelona v Man City | 0 - 3 | back | offered | 60.00 | £4.40 | lost | -£4.40 | 4124 | bet |
+| football | 19:59 | Aston Villa v Paris St-G | 1 - 3 | back | offered | 17.00 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 19:59 | Napoli v Club Brugge | 1 - 2 | back | offered | 18.00 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 19:59 | Napoli v Club Brugge | 3 - 0 | back | offered | 22.00 | £46.86 | lost | -£46.86 | 4124 | bet |
+| football | 19:59 | Bayern Munich v Slavia Prague | 3 - 3 | back | offered | 120.00 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 19:59 | Bayern Munich v Slavia Prague | 0 - 0 | back | offered | 70.00 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 19:59 | Man Utd v RB Leipzig | 2 - 0 | back | offered | 20.00 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 19:59 | Birmingham v Watford | 0 - 3 | back | offered | 170.00 | £41.45 | lost | -£41.45 | 4124 | bet |
+| football | 19:59 | Bayern Munich v Slavia Prague | 2 - 0 | back | offered | 11.50 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 20:00 | Bayern Munich v Slavia Prague | Any Other Away Win | back | offered | 210.00 | £2.00 | won | +£409.64 | 4124 | bet |
 | football | 20:00 | Bayern Munich v Slavia Prague | No | lay | offered | 2.22 | £40.98 | won | +£40.16 | 57377 | bet |
 | football | 20:00 | Bradford v Nottingham Forest U21 | Over 1.5 Goals | lay | taken | 2.04 | £48.08 | lost | -£50.00 | 11144 | bet |
-| football | 20:00 | West Brom v Cardiff | Over 2.5 Goals | back | taken | 1.86 | £50.00 | closed at 1.90, waiting for the result | - | 11674 | trade |
+| football | 20:00 | West Brom v Cardiff | Over 2.5 Goals | back | taken | 1.86 | £50.00 | lost | -£1.05 | 11674 | trade |
 | football | 20:00 | Bradford v Nottingham Forest U21 | Under 1.5 Goals | back | taken | 16.50 | £12.06 | lost | -£12.06 | 11022 | trade |
-| football | 20:00 | Man Utd v RB Leipzig | Any Other Away Win | back | offered | 13.50 | £10.99 | open | - | 4124 | bet |
+| football | 20:00 | Man Utd v RB Leipzig | Any Other Away Win | back | offered | 13.50 | £10.99 | lost | -£10.99 | 4124 | bet |
 | horse racing | 20:00 | win (1.266550205) | Sports Coach | lay | taken | 3.50 | £20.00 | won | +£19.60 | 11712 | trade |
-| football | 20:00 | Napoli v Club Brugge | Any Other Away Win | back | offered | 22.00 | £14.34 | open | - | 4124 | bet |
-| football | 20:00 | West Ham v Middlesbrough | Over 3.5 Goals | lay | offered | 2.82 | £27.47 | open | - | 65769 | bet |
+| football | 20:00 | Napoli v Club Brugge | Any Other Away Win | back | offered | 22.00 | £14.34 | lost | -£14.34 | 4124 | bet |
+| football | 20:00 | West Ham v Middlesbrough | Over 3.5 Goals | lay | offered | 2.82 | £27.47 | won | +£26.92 | 65769 | bet |
 | horse racing | 20:00 | win (1.266550205) | Rubys Profit | back | taken | 4.20 | £50.00 | lost | -£50.00 | 11706 | trade |
-| football | 20:00 | Man Utd v RB Leipzig | 0 - 0 | back | offered | 40.00 | £50.00 | open | - | 4124 | bet |
-| football | 20:01 | West Ham v Middlesbrough | Draw or Away | back | taken | 1.67 | £50.00 | open | - | 9748 | bet |
-| football | 20:01 | AEK Athens v Galatasaray | Home or Draw | back | taken | 1.53 | £50.00 | open | - | 9748 | bet |
-| football | 20:01 | Barcelona v Man City | Draw or Away | back | taken | 1.83 | £50.00 | open | - | 9748 | bet |
+| football | 20:00 | Man Utd v RB Leipzig | 0 - 0 | back | offered | 40.00 | £50.00 | lost | -£50.00 | 4124 | bet |
+| football | 20:01 | West Ham v Middlesbrough | Draw or Away | back | taken | 1.67 | £50.00 | won | +£32.83 | 9748 | bet |
+| football | 20:01 | AEK Athens v Galatasaray | Home or Draw | back | taken | 1.53 | £50.00 | won | +£25.97 | 9748 | bet |
+| football | 20:01 | Barcelona v Man City | Draw or Away | back | taken | 1.83 | £50.00 | lost | -£50.00 | 9748 | bet |
 | football | 20:02 | Bayern Munich v Slavia Prague | Over 2.5 Goals | back | taken | 1.27 | £50.00 | lost | -£0.39 | 11674 | trade |
 | football | 20:02 | Stevenage v Gillingham | Gillingham | back | offered | 4.40 | £50.00 | lost | -£50.00 | 1123 | bet |
-| football | 20:02 | Man Utd v RB Leipzig | 3 - 0 | back | offered | 27.00 | £6.00 | open | - | 4124 | bet |
-| football | 20:02 | Napoli v Club Brugge | Draw or Away | back | taken | 2.16 | £50.00 | open | - | 9748 | bet |
-| football | 20:02 | Man Utd v RB Leipzig | Draw or Away | back | taken | 1.89 | £50.00 | open | - | 9748 | bet |
+| football | 20:02 | Man Utd v RB Leipzig | 3 - 0 | back | offered | 27.00 | £6.00 | lost | -£6.00 | 4124 | bet |
+| football | 20:02 | Napoli v Club Brugge | Draw or Away | back | taken | 2.16 | £50.00 | lost | -£50.00 | 9748 | bet |
+| football | 20:02 | Man Utd v RB Leipzig | Draw or Away | back | taken | 1.89 | £50.00 | won | +£43.61 | 9748 | bet |
 | football | 20:03 | Napoli v Club Brugge | Over 2.5 Goals | back | taken | 1.38 | £50.00 | lost | -£0.71 | 11674 | trade |
 | football | 20:03 | Stockport v Port Vale | The Draw | back | offered | 3.45 | £6.78 | lost | -£6.78 | 1123 | bet |
 | football | 20:04 | Millwall v Sheff Utd | Under 2.5 Goals | back | taken | 2.70 | £25.52 | level | £0.00 | 11674 | trade |
 | football | 20:04 | Bayern Munich v Slavia Prague | Under 2.5 Goals | back | taken | 4.60 | £50.00 | lost | -£50.00 | 11674 | trade |
 | football | 20:04 | Sampdoria v Modena | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet |
-| football | 20:04 | Macclesfield v Marine FC | Macclesfield | back | taken | 1.99 | £50.00 | open | - | 670 | bet |
-| football | 20:04 | Dag and Red v Dorking Wanderers | Dag and Red | back | taken | 2.24 | £50.00 | open | - | 670 | bet |
+| football | 20:04 | Macclesfield v Marine FC | Macclesfield | back | taken | 1.99 | £50.00 | won | +£48.51 | 670 | bet |
+| football | 20:04 | Dag and Red v Dorking Wanderers | Dag and Red | back | taken | 2.24 | £50.00 | lost | -£50.00 | 670 | bet |
 | football | 20:04 | Barcelona v Man City | Under 2.5 Goals | back | taken | 3.60 | £50.00 | lost | -£30.77 | 11674 | trade |
 | football | 20:05 | Solihull Moors v Worthing | Solihull Moors | back | taken | 2.16 | £50.00 | won | +£56.84 | 670 | bet |
 | football | 20:05 | QPR v Wolves | Wolves | back | taken | 2.18 | £50.00 | won | +£57.82 | 670 | bet |
@@ -3145,8 +3145,8 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 20:05 | QPR v Wolves | Over 2.5 Goals | lay | taken | 2.38 | £36.23 | won | +£17.53 | 727 | trade |
 | football | 20:05 | Solihull Moors v Worthing | Over 0.5 Goals | lay | taken | 1.74 | £5.32 | won | +£1.43 | 11127 | trade |
 | football | 20:05 | Maidenhead v Truro City | Over 0.5 Goals | lay | taken | 2.02 | £49.02 | lost | -£0.90 | 11127 | trade |
-| football | 20:05 | Solihull Moors v Worthing | Over 2.5 Goals | lay | taken | 2.10 | £45.45 | lost | -£50.00 | 727 | trade |
 | football | 20:05 | Solihull Moors v Worthing | Under 2.5 Goals | back | taken | 1.91 | £50.00 | lost | -£50.00 | 689 | bet |
+| football | 20:05 | Solihull Moors v Worthing | Over 2.5 Goals | lay | taken | 2.10 | £45.45 | lost | -£50.00 | 727 | trade |
 | football | 20:05 | Southend v Boston Utd | Under 2.5 Goals | back | taken | 1.76 | £50.00 | lost | -£50.00 | 689 | bet |
 | football | 20:05 | Southend v Boston Utd | Over 2.5 Goals | lay | taken | 2.30 | £38.46 | lost | -£50.00 | 727 | trade |
 | football | 20:05 | Dag and Red v Dorking Wanderers | Under 2.5 Goals | back | taken | 1.78 | £17.47 | lost | -£17.47 | 689 | bet |
@@ -3157,10 +3157,10 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 20:05 | Chesham Utd v Weston-super-Mare | Over 0.5 Goals | lay | taken | 2.16 | £27.75 | lost | -£26.18 | 11127 | trade |
 | football | 20:05 | Aldershot v Altrincham | Over 0.5 Goals | lay | taken | 1.82 | £35.00 | lost | -£22.54 | 11127 | trade |
 | football | 20:05 | Dag and Red v Dorking Wanderers | Over 0.5 Goals | lay | taken | 1.80 | £26.00 | lost | -£20.80 | 11127 | trade |
-| football | 20:05 | Aldershot v Altrincham | Under 2.5 Goals | back | taken | 1.81 | £50.00 | open | - | 689 | bet |
-| football | 20:05 | Aldershot v Altrincham | Over 2.5 Goals | lay | taken | 2.24 | £40.32 | open | - | 727 | trade |
-| football | 20:05 | Swansea v Bolton | Over 2.5 Goals | lay | taken | 2.20 | £41.67 | lost | -£5.83 | 727 | trade |
+| football | 20:05 | Aldershot v Altrincham | Over 2.5 Goals | lay | taken | 2.24 | £40.32 | won | +£39.52 | 727 | trade |
+| football | 20:05 | Aldershot v Altrincham | Under 2.5 Goals | back | taken | 1.81 | £50.00 | won | +£39.69 | 689 | bet |
 | football | 20:05 | Swansea v Bolton | Under 2.5 Goals | back | taken | 1.83 | £50.00 | lost | -£50.00 | 689 | bet |
+| football | 20:05 | Swansea v Bolton | Over 2.5 Goals | lay | taken | 2.20 | £41.67 | lost | -£5.83 | 727 | trade |
 | football | 20:05 | Swansea v Bolton | Over 0.5 Goals | lay | taken | 1.79 | £2.62 | lost | -£2.07 | 11127 | trade |
 | football | 20:05 | Macclesfield v Marine FC | Under 2.5 Goals | back | taken | 1.80 | £50.00 | lost | -£50.00 | 689 | bet |
 | football | 20:05 | Macclesfield v Marine FC | Over 2.5 Goals | lay | taken | 2.26 | £39.68 | won | +£17.96 | 727 | trade |
@@ -3170,28 +3170,28 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 20:06 | Hereford FC v Buxton | Over 2.5 Goals | lay | taken | 2.50 | £33.33 | won | +£16.65 | 727 | trade |
 | football | 20:06 | Hereford FC v Buxton | Over 0.5 Goals | lay | taken | 1.91 | £54.95 | won | +£46.19 | 11127 | trade |
 | football | 20:06 | Harborough Town v Kings Lynn | Over 0.5 Goals | lay | taken | 2.10 | £45.45 | won | +£16.30 | 11127 | trade |
-| football | 20:06 | Spalding Utd v Radcliffe Borough | Under 2.5 Goals | back | taken | 1.87 | £50.00 | won | +£42.63 | 689 | bet |
 | football | 20:06 | Spalding Utd v Radcliffe Borough | Over 2.5 Goals | lay | taken | 2.14 | £43.86 | lost | -£4.03 | 727 | trade |
+| football | 20:06 | Spalding Utd v Radcliffe Borough | Under 2.5 Goals | back | taken | 1.87 | £50.00 | won | +£42.63 | 689 | bet |
 | football | 20:06 | Spalding Utd v Radcliffe Borough | Over 0.5 Goals | lay | taken | 1.82 | £10.28 | won | +£2.50 | 11127 | trade |
-| football | 20:06 | South Shields v Scarborough Athletic | Over 2.5 Goals | back | taken | 1.82 | £50.00 | open | - | 689 | bet |
-| football | 20:06 | South Shields v Scarborough Athletic | Under 2.5 Goals | lay | taken | 2.22 | £40.98 | closed at 2.50, waiting for the result | - | 727 | trade |
+| football | 20:06 | South Shields v Scarborough Athletic | Over 2.5 Goals | back | taken | 1.82 | £50.00 | lost | -£50.00 | 689 | bet |
+| football | 20:06 | South Shields v Scarborough Athletic | Under 2.5 Goals | lay | taken | 2.22 | £40.98 | won | +£4.50 | 727 | trade |
 | football | 20:06 | South Shields v Scarborough Athletic | Over 0.5 Goals | lay | taken | 1.64 | £36.29 | lost | -£23.23 | 11127 | trade |
 | football | 20:06 | Cambridge Utd v Exeter | Under 2.5 Goals | back | taken | 1.20 | £50.00 | level | £0.00 | 11674 | trade |
 | football | 20:07 | Spennymoor Town v Morecambe | Morecambe | back | taken | 2.28 | £50.00 | won | +£62.72 | 670 | bet |
 | football | 20:07 | Spennymoor Town v Morecambe | Under 2.5 Goals | back | taken | 1.82 | £50.00 | won | +£40.18 | 689 | bet |
 | football | 20:07 | Spennymoor Town v Morecambe | Over 2.5 Goals | lay | taken | 2.22 | £40.98 | won | +£19.90 | 727 | trade |
 | football | 20:07 | Spennymoor Town v Morecambe | Over 0.5 Goals | lay | taken | 1.80 | £25.00 | won | +£6.57 | 11127 | trade |
-| football | 20:09 | Roma v Sporting Lisbon | Over 2.5 Goals | back | taken | 1.55 | £50.00 | closed at 1.58, waiting for the result | - | 11674 | trade |
+| football | 20:09 | Roma v Sporting Lisbon | Over 2.5 Goals | back | taken | 1.55 | £50.00 | lost | -£0.95 | 11674 | trade |
 | football | 20:10 | Barcelona v Man City | Under 1.5 Goals | back | taken | 8.60 | £50.00 | lost | -£39.58 | 11016 | trade |
 | football | 20:10 | Bayern Munich v Slavia Prague | Under 1.5 Goals | back | taken | 42.00 | £34.57 | lost | -£34.57 | 11016 | trade |
-| football | 20:10 | Aston Villa v Paris St-G | Under 1.5 Goals | back | taken | 6.60 | £30.88 | closed at 5.00, waiting for the result | - | 11016 | trade |
+| football | 20:10 | Aston Villa v Paris St-G | Under 1.5 Goals | back | taken | 6.60 | £30.88 | lost | -£18.38 | 11016 | trade |
 | football | 20:10 | Birmingham v Watford | Under 1.5 Goals | back | taken | 13.50 | £2.95 | won | +£1.09 | 11016 | trade |
 | football | 20:10 | West Ham v Middlesbrough | Under 1.5 Goals | back | taken | 4.30 | £36.15 | lost | -£16.92 | 11016 | trade |
-| football | 20:11 | Roma v Sporting Lisbon | Under 1.5 Goals | back | taken | 5.90 | £19.17 | closed at 4.80, waiting for the result | - | 11016 | trade |
+| football | 20:11 | Roma v Sporting Lisbon | Under 1.5 Goals | back | taken | 5.90 | £19.17 | won | +£52.13 | 11016 | trade |
 | football | 20:11 | Napoli v Club Brugge | Under 1.5 Goals | back | taken | 29.00 | £50.00 | lost | -£48.21 | 11016 | trade |
 | football | 20:11 | Man Utd v RB Leipzig | Under 1.5 Goals | back | taken | 7.60 | £50.00 | lost | -£39.13 | 11016 | trade |
-| football | 20:12 | Aston Villa v Paris St-G | Under 2.5 Goals | back | taken | 2.74 | £50.00 | closed at 2.66, waiting for the result | - | 11674 | trade |
-| football | 20:12 | Aston Villa v Paris St-G | Over 2.5 Goals | back | taken | 1.59 | £50.00 | closed at 1.61, waiting for the result | - | 11674 | trade |
+| football | 20:12 | Aston Villa v Paris St-G | Under 2.5 Goals | back | taken | 2.74 | £50.00 | won | +£36.26 | 11674 | trade |
+| football | 20:12 | Aston Villa v Paris St-G | Over 2.5 Goals | back | taken | 1.59 | £50.00 | lost | -£0.62 | 11674 | trade |
 | football | 20:12 | Millwall v Sheff Utd | Under 2.5 Goals | back | taken | 2.28 | £50.00 | lost | -£11.54 | 11680 | trade |
 | football | 20:13 | Accrington v Tranmere | Over 2.5 Goals | back | taken | 1.29 | £50.00 | won | +£12.74 | 11674 | trade |
 | football | 20:13 | Fleetwood Town U21 v Wolves U21 | Wolves U21 | back | taken | 1.30 | £50.00 | lost | -£50.00 | 1397 | bet |
@@ -3204,7 +3204,7 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 20:15 | Eastleigh v Hornchurch | Over 1.5 Goals | lay | taken | 2.58 | £29.43 | won | +£28.84 | 11144 | bet |
 | football | 20:15 | Chesterfield v Oldham | Oldham | back | taken | 1.36 | £50.00 | won | +£17.64 | 1397 | bet |
 | football | 20:15 | Swansea v Bolton | Over 1.5 Goals | lay | taken | 2.40 | £2.35 | won | +£2.30 | 11144 | bet |
-| football | 20:15 | Man Utd v RB Leipzig | Under 2.5 Goals | back | taken | 2.92 | £50.00 | closed at 2.94, waiting for the result | - | 11674 | trade |
+| football | 20:15 | Man Utd v RB Leipzig | Under 2.5 Goals | back | taken | 2.92 | £50.00 | won | +£45.08 | 11674 | trade |
 | football | 20:15 | Kidderminster v Carlisle | Over 1.5 Goals | lay | taken | 2.46 | £34.25 | won | +£33.56 | 11144 | bet |
 | football | 20:15 | Fulham U21 v Brøndby U21 | Brøndby U21 | back | taken | 1.12 | £50.00 | lost | -£50.00 | 1397 | bet |
 | football | 20:15 | Eastleigh v Hornchurch | Under 1.5 Goals | back | taken | 7.40 | £11.25 | won | +£21.56 | 11022 | trade |
@@ -3221,7 +3221,7 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 20:15 | Walton & Hersham v Folkestone Invicta | Under 1.5 Goals | back | taken | 9.20 | £26.00 | lost | -£18.42 | 11022 | trade |
 | football | 20:15 | Chesham Utd v Weston-super-Mare | Under 1.5 Goals | back | taken | 2.12 | £50.00 | lost | -£50.00 | 11022 | trade |
 | football | 20:15 | Millwall v Sheff Utd | Under 1.5 Goals | back | taken | 6.20 | £50.00 | lost | -£37.80 | 11022 | trade |
-| football | 20:15 | Aldershot v Altrincham | Under 1.5 Goals | back | taken | 2.92 | £50.00 | closed at 8.60, waiting for the result | - | 11022 | trade |
+| football | 20:15 | Aldershot v Altrincham | Under 1.5 Goals | back | taken | 2.92 | £50.00 | won | +£45.08 | 11022 | trade |
 | football | 20:15 | Swansea v Bolton | Under 1.5 Goals | back | taken | 9.80 | £2.51 | won | +£0.80 | 11022 | trade |
 | football | 20:15 | Macclesfield v Marine FC | Under 1.5 Goals | back | taken | 2.76 | £50.00 | lost | -£10.32 | 11022 | trade |
 | football | 20:15 | Wrexham v Charlton | Under 1.5 Goals | back | taken | 1.92 | £50.00 | won | +£8.02 | 11022 | trade |
@@ -3237,52 +3237,52 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 20:16 | Kidderminster v Carlisle | Over 2.5 Goals | back | taken | 1.55 | £50.00 | won | +£19.61 | 11674 | trade |
 | football | 20:16 | Tonbridge Angels v Braintree | Over 1.5 Goals | lay | taken | 2.38 | £36.23 | lost | -£50.00 | 11144 | bet |
 | football | 20:16 | Hartlepool v Forest Green | Under 1.5 Goals | back | taken | 9.80 | £35.47 | lost | -£28.53 | 11022 | trade |
-| football | 20:16 | Hednesford Town v Merthyr Town | Under 1.5 Goals | back | taken | 11.00 | £50.00 | closed at 8.60, waiting for the result | - | 11022 | trade |
+| football | 20:16 | Hednesford Town v Merthyr Town | Under 1.5 Goals | back | taken | 11.00 | £50.00 | won | +£463.26 | 11022 | trade |
 | football | 20:16 | Hereford FC v Buxton | Under 1.5 Goals | back | taken | 2.44 | £50.00 | won | +£21.56 | 11022 | trade |
 | football | 20:16 | Tonbridge Angels v Braintree | Under 1.5 Goals | back | taken | 10.00 | £50.00 | lost | -£50.00 | 11022 | trade |
 | football | 20:16 | Harborough Town v Kings Lynn | Under 1.5 Goals | back | taken | 2.14 | £50.00 | won | +£9.26 | 11022 | trade |
 | football | 20:16 | West Brom v Cardiff | Under 1.5 Goals | back | taken | 11.50 | £2.51 | won | +£1.17 | 11022 | trade |
-| football | 20:16 | South Shields v Scarborough Athletic | Under 1.5 Goals | back | taken | 13.50 | £17.84 | closed at 11.50, waiting for the result | - | 11022 | trade |
+| football | 20:16 | South Shields v Scarborough Athletic | Under 1.5 Goals | back | taken | 13.50 | £17.84 | won | +£169.54 | 11022 | trade |
 | football | 20:16 | Spalding Utd v Radcliffe Borough | Under 1.5 Goals | back | taken | 2.86 | £50.00 | lost | -£43.24 | 11022 | trade |
 | football | 20:17 | Napoli v Club Brugge | Under 2.5 Goals | back | taken | 7.80 | £50.00 | lost | -£42.42 | 11674 | trade |
 | football | 20:17 | Ebbsfleet Utd v Slough Town | Over 1.5 Goals | lay | taken | 2.20 | £41.67 | won | +£40.83 | 11144 | bet |
-| football | 20:17 | Man Utd v RB Leipzig | Over 2.5 Goals | back | taken | 1.54 | £50.00 | closed at 1.57, waiting for the result | - | 11674 | trade |
+| football | 20:17 | Man Utd v RB Leipzig | Over 2.5 Goals | back | taken | 1.54 | £50.00 | lost | -£37.78 | 11674 | trade |
 | football | 20:17 | Ebbsfleet Utd v Slough Town | Under 1.5 Goals | back | taken | 12.50 | £21.07 | lost | -£15.81 | 11022 | trade |
 | football | 20:17 | Spennymoor Town v Morecambe | Under 1.5 Goals | back | taken | 2.76 | £50.00 | won | +£74.76 | 11022 | trade |
-| football | 20:18 | Roma v Sporting Lisbon | Under 2.5 Goals | back | taken | 2.32 | £50.00 | closed at 2.34, waiting for the result | - | 11674 | trade |
+| football | 20:18 | Roma v Sporting Lisbon | Under 2.5 Goals | back | taken | 2.32 | £50.00 | won | +£15.68 | 11674 | trade |
 | football | 20:19 | Sampdoria v Modena | Under 2.5 Goals | back | taken | 1.01 | £50.00 | level | £0.00 | 11680 | trade |
-| horse racing | 20:20 | Wolverhampton 8th Dec | Sea Of Charm | back | taken | 10.00 | £50.00 | lost | -£50.00 | 63537 | bet |
 | horse racing | 20:20 | Wolverhampton 8th Dec | Currumbin | lay | taken | 3.85 | £16.13 | won | +£15.81 | 2413 | bet |
+| horse racing | 20:20 | Wolverhampton 8th Dec | Sea Of Charm | back | taken | 10.00 | £50.00 | lost | -£50.00 | 63537 | bet |
 | football | 20:20 | Cambridge Utd v Exeter | Over 1.5 Goals | lay | taken | 3.50 | £20.00 | won | +£7.97 | 10902 | trade |
 | football | 20:20 | Cambridge Utd v Exeter | Under 1.5 Goals | back | taken | 1.40 | £50.00 | won | +£7.69 | 11037 | trade |
 | football | 20:20 | Huddersfield v Newcastle U21 | Over 1.5 Goals | lay | taken | 1.41 | £121.95 | lost | -£22.32 | 10902 | trade |
 | football | 20:20 | Huddersfield v Newcastle U21 | Under 1.5 Goals | back | taken | 3.45 | £50.00 | lost | -£18.75 | 11037 | trade |
 | football | 20:20 | AEK Athens v Galatasaray | Under 2.5 Goals | back | taken | 1.84 | £50.00 | lost | -£44.22 | 11674 | trade |
-| football | 20:20 | Aston Villa v Paris St-G | Paris St-G | back | taken | 2.20 | £50.00 | open | - | 670 | bet |
+| football | 20:20 | Aston Villa v Paris St-G | Paris St-G | back | taken | 2.20 | £50.00 | lost | -£50.00 | 670 | bet |
 | football | 20:20 | Bolton U21 v Blackburn U21 | Any Other Home Win | back | taken | 2.16 | £7.18 | lost | -£7.18 | 11065 | trade |
-| football | 20:20 | West Ham v Middlesbrough | West Ham | back | taken | 2.36 | £39.59 | open | - | 670 | bet |
-| football | 20:20 | Barcelona v Man City | Barcelona | back | taken | 2.20 | £50.00 | open | - | 670 | bet |
+| football | 20:20 | West Ham v Middlesbrough | West Ham | back | taken | 2.36 | £39.59 | lost | -£39.59 | 670 | bet |
+| football | 20:20 | Barcelona v Man City | Barcelona | back | taken | 2.20 | £50.00 | won | +£58.80 | 670 | bet |
 | football | 20:20 | Barcelona v Man City | Over 0.5 Goals | lay | taken | 1.53 | £94.34 | won | +£1.96 | 11127 | trade |
 | football | 20:20 | AEK Athens v Galatasaray | Over 0.5 Goals | lay | taken | 1.74 | £67.57 | lost | -£50.00 | 11127 | trade |
 | football | 20:20 | AEK Athens v Galatasaray | Over 2.5 Goals | lay | taken | 2.20 | £41.67 | lost | -£40.00 | 727 | trade |
-| football | 20:20 | Aston Villa v Paris St-G | Over 2.5 Goals | back | taken | 1.78 | £50.00 | open | - | 689 | bet |
-| football | 20:20 | Aston Villa v Paris St-G | Under 2.5 Goals | lay | taken | 2.30 | £38.46 | closed at 2.70, waiting for the result | - | 727 | trade |
+| football | 20:20 | Aston Villa v Paris St-G | Over 2.5 Goals | back | taken | 1.78 | £50.00 | lost | -£50.00 | 689 | bet |
+| football | 20:20 | Aston Villa v Paris St-G | Under 2.5 Goals | lay | taken | 2.30 | £38.46 | lost | -£24.87 | 727 | trade |
 | football | 20:20 | Aston Villa v Paris St-G | Over 0.5 Goals | lay | taken | 1.63 | £12.79 | won | +£3.08 | 11127 | trade |
 | football | 20:20 | West Ham v Middlesbrough | Over 0.5 Goals | lay | taken | 1.81 | £61.73 | won | +£16.34 | 11127 | trade |
-| football | 20:20 | West Ham v Middlesbrough | Under 2.5 Goals | back | taken | 1.81 | £50.00 | open | - | 689 | bet |
-| football | 20:20 | West Ham v Middlesbrough | Over 2.5 Goals | lay | taken | 2.24 | £40.32 | closed at 1.90, waiting for the result | - | 727 | trade |
+| football | 20:20 | West Ham v Middlesbrough | Under 2.5 Goals | back | taken | 1.81 | £50.00 | won | +£39.69 | 689 | bet |
+| football | 20:20 | West Ham v Middlesbrough | Over 2.5 Goals | lay | taken | 2.24 | £40.32 | won | +£3.40 | 727 | trade |
 | football | 20:21 | Chesterfield v Oldham | Over 1.5 Goals | lay | taken | 1.48 | £104.17 | won | +£102.08 | 10902 | trade |
 | football | 20:21 | Chesterfield v Oldham | Under 1.5 Goals | back | taken | 3.10 | £50.00 | won | +£53.90 | 11037 | trade |
 | football | 20:21 | Stockport v Port Vale | Over 1.5 Goals | lay | taken | 1.40 | £125.00 | lost | -£16.00 | 10902 | trade |
 | football | 20:21 | Stockport v Port Vale | Under 1.5 Goals | back | taken | 3.50 | £50.00 | lost | -£16.22 | 11037 | trade |
-| football | 20:21 | Roma v Sporting Lisbon | Over 2.5 Goals | back | taken | 1.80 | £25.39 | open | - | 689 | bet |
-| football | 20:21 | Roma v Sporting Lisbon | Under 2.5 Goals | lay | taken | 2.26 | £38.16 | closed at 1.37, waiting for the result | - | 727 | trade |
+| football | 20:21 | Roma v Sporting Lisbon | Over 2.5 Goals | back | taken | 1.80 | £25.39 | lost | -£25.39 | 689 | bet |
+| football | 20:21 | Roma v Sporting Lisbon | Under 2.5 Goals | lay | taken | 2.26 | £38.16 | lost | -£29.58 | 727 | trade |
 | football | 20:21 | Roma v Sporting Lisbon | Over 0.5 Goals | lay | taken | 1.65 | £76.92 | won | +£26.38 | 11127 | trade |
 | football | 20:21 | Man Utd v RB Leipzig | Over 0.5 Goals | lay | taken | 1.53 | £94.34 | lost | -£2.00 | 11127 | trade |
-| football | 20:21 | Man Utd v RB Leipzig | Over 2.5 Goals | back | taken | 1.69 | £50.00 | open | - | 689 | bet |
-| football | 20:21 | Man Utd v RB Leipzig | Under 2.5 Goals | lay | taken | 2.44 | £34.72 | closed at 2.76, waiting for the result | - | 727 | trade |
-| football | 20:23 | Aston Villa v Paris St-G | Under 2.5 Goals | back | taken | 2.26 | £50.00 | closed at 2.24, waiting for the result | - | 11680 | trade |
-| football | 20:24 | Roma v Sporting Lisbon | Under 2.5 Goals | back | taken | 2.06 | £50.00 | closed at 2.06, waiting for the result | - | 11680 | trade |
+| football | 20:21 | Man Utd v RB Leipzig | Over 2.5 Goals | back | taken | 1.69 | £50.00 | lost | -£50.00 | 689 | bet |
+| football | 20:21 | Man Utd v RB Leipzig | Under 2.5 Goals | lay | taken | 2.44 | £34.72 | won | +£3.95 | 727 | trade |
+| football | 20:23 | Aston Villa v Paris St-G | Under 2.5 Goals | back | taken | 2.26 | £50.00 | won | +£12.74 | 11680 | trade |
+| football | 20:24 | Roma v Sporting Lisbon | Under 2.5 Goals | back | taken | 2.06 | £50.00 | won | +£2.94 | 11680 | trade |
 | football | 20:25 | Eastleigh v Hornchurch | Over 1.5 Goals | lay | taken | 1.21 | £230.18 | won | +£220.77 | 10890 | trade |
 | football | 20:25 | Bedford Town v Oxford City | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | lost | -£46.24 | 10890 | trade |
 | football | 20:25 | QPR v Wolves | Over 1.5 Goals | lay | taken | 1.84 | £52.72 | won | +£6.40 | 10890 | trade |
@@ -3291,18 +3291,18 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 20:25 | Walton & Hersham v Folkestone Invicta | Over 1.5 Goals | lay | taken | 1.17 | £294.12 | lost | -£48.04 | 10890 | trade |
 | football | 20:25 | Chesham Utd v Weston-super-Mare | Over 1.5 Goals | lay | taken | 2.28 | £4.45 | lost | -£3.42 | 10890 | trade |
 | football | 20:25 | Millwall v Sheff Utd | Over 1.5 Goals | lay | taken | 1.25 | £200.00 | lost | -£42.00 | 10890 | trade |
-| football | 20:25 | Aldershot v Altrincham | Over 1.5 Goals | lay | taken | 1.14 | £27.21 | open | - | 10890 | trade |
+| football | 20:25 | Aldershot v Altrincham | Over 1.5 Goals | lay | taken | 1.14 | £27.21 | won | +£26.67 | 10890 | trade |
 | football | 20:25 | Swansea v Bolton | Over 1.5 Goals | lay | taken | 1.17 | £294.12 | lost | -£40.50 | 10890 | trade |
 | football | 20:25 | Macclesfield v Marine FC | Over 1.5 Goals | lay | taken | 1.84 | £59.52 | lost | -£46.20 | 10890 | trade |
 | football | 20:25 | Wrexham v Charlton | Over 1.5 Goals | lay | taken | 2.56 | £32.05 | won | +£4.61 | 10890 | trade |
 | football | 20:25 | Blackburn v Norwich | Over 1.5 Goals | lay | taken | 1.20 | £250.00 | lost | -£37.50 | 10890 | trade |
 | football | 20:26 | Harrogate Town v Woking | Over 1.5 Goals | lay | taken | 1.17 | £294.12 | lost | -£40.00 | 10890 | trade |
 | football | 20:26 | Hartlepool v Forest Green | Over 1.5 Goals | lay | taken | 1.16 | £255.41 | lost | -£30.87 | 10890 | trade |
-| football | 20:26 | Hednesford Town v Merthyr Town | Over 1.5 Goals | lay | taken | 1.15 | £333.33 | closed at 1.19, waiting for the result | - | 10890 | trade |
+| football | 20:26 | Hednesford Town v Merthyr Town | Over 1.5 Goals | lay | taken | 1.15 | £333.33 | won | +£277.67 | 10890 | trade |
 | football | 20:26 | Hereford FC v Buxton | Over 1.5 Goals | lay | taken | 1.95 | £52.63 | won | +£46.68 | 10890 | trade |
 | football | 20:26 | Harborough Town v Kings Lynn | Over 1.5 Goals | lay | taken | 2.34 | £37.31 | won | +£3.40 | 10890 | trade |
 | football | 20:26 | West Brom v Cardiff | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | lost | -£50.00 | 10890 | trade |
-| football | 20:26 | South Shields v Scarborough Athletic | Over 1.5 Goals | lay | taken | 1.10 | £200.00 | closed at 1.13, waiting for the result | - | 10890 | trade |
+| football | 20:26 | South Shields v Scarborough Athletic | Over 1.5 Goals | lay | taken | 1.10 | £200.00 | won | +£188.42 | 10890 | trade |
 | football | 20:26 | Spalding Utd v Radcliffe Borough | Over 1.5 Goals | lay | taken | 1.17 | £231.90 | lost | -£39.00 | 10890 | trade |
 | football | 20:27 | Ebbsfleet Utd v Slough Town | Over 1.5 Goals | lay | taken | 1.12 | £364.77 | lost | -£35.77 | 10890 | trade |
 | football | 20:27 | Spennymoor Town v Morecambe | Over 1.5 Goals | lay | taken | 1.82 | £60.98 | won | +£10.76 | 10890 | trade |
@@ -3320,17 +3320,17 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 20:30 | AEK Athens v Galatasaray | Over 1.5 Goals | lay | taken | 2.10 | £3.79 | lost | -£4.17 | 11144 | bet |
 | football | 20:30 | Barcelona v Man City | Under 1.5 Goals | back | taken | 4.50 | £50.00 | lost | -£46.00 | 11022 | trade |
 | football | 20:30 | AEK Athens v Galatasaray | Under 1.5 Goals | back | taken | 11.50 | £3.99 | lost | -£3.99 | 11022 | trade |
-| football | 20:30 | Aston Villa v Paris St-G | Under 1.5 Goals | back | taken | 3.85 | £50.00 | closed at 11.50, waiting for the result | - | 11022 | trade |
+| football | 20:30 | Aston Villa v Paris St-G | Under 1.5 Goals | back | taken | 3.85 | £50.00 | lost | -£45.24 | 11022 | trade |
 | football | 20:30 | Birmingham v Watford | Under 1.5 Goals | back | taken | 7.00 | £14.18 | lost | -£14.18 | 11022 | trade |
 | football | 20:30 | West Ham v Middlesbrough | Under 1.5 Goals | back | taken | 2.76 | £7.19 | lost | -£3.52 | 11022 | trade |
 | football | 20:31 | Napoli v Club Brugge | Over 1.5 Goals | lay | taken | 1.99 | £50.51 | lost | -£50.00 | 11144 | bet |
 | football | 20:31 | Chesterfield v Oldham | Under 2.5 Goals | back | taken | 1.22 | £50.00 | won | +£10.78 | 924 | bet |
 | football | 20:31 | Barcelona v Man City | Over 2.5 Goals | back | taken | 1.87 | £50.00 | lost | -£0.53 | 11674 | trade |
-| football | 20:31 | Roma v Sporting Lisbon | Under 1.5 Goals | back | taken | 3.25 | £50.00 | closed at 2.62, waiting for the result | - | 11022 | trade |
+| football | 20:31 | Roma v Sporting Lisbon | Under 1.5 Goals | back | taken | 3.25 | £50.00 | won | +£61.25 | 11022 | trade |
 | football | 20:31 | Napoli v Club Brugge | Under 1.5 Goals | back | taken | 16.00 | £23.90 | lost | -£23.90 | 11022 | trade |
 | football | 20:31 | Man Utd v RB Leipzig | Under 1.5 Goals | back | taken | 4.70 | £50.00 | lost | -£45.83 | 11022 | trade |
-| football | 20:35 | Eastleigh v Hornchurch | Over 1.5 Goals | lay | taken | 1.29 | £172.41 | won | +£119.97 | 10893 | trade |
 | football | 20:35 | Eastleigh v Hornchurch | Under 1.5 Goals | back | taken | 4.50 | £50.00 | won | +£122.50 | 11028 | trade |
+| football | 20:35 | Eastleigh v Hornchurch | Over 1.5 Goals | lay | taken | 1.29 | £172.41 | won | +£119.97 | 10893 | trade |
 | football | 20:35 | Bedford Town v Oxford City | Over 1.5 Goals | lay | taken | 1.24 | £201.21 | lost | -£47.19 | 10893 | trade |
 | football | 20:35 | Bedford Town v Oxford City | Under 1.5 Goals | back | taken | 5.20 | £47.98 | lost | -£44.89 | 11028 | trade |
 | football | 20:35 | QPR v Wolves | Over 1.5 Goals | lay | taken | 2.16 | £43.10 | lost | -£1.23 | 10893 | trade |
@@ -3340,10 +3340,10 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 20:35 | Southend v Boston Utd | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | lost | -£42.00 | 10893 | trade |
 | football | 20:35 | Walton & Hersham v Folkestone Invicta | Over 1.5 Goals | lay | taken | 1.24 | £208.33 | lost | -£48.05 | 10893 | trade |
 | football | 20:35 | Walton & Hersham v Folkestone Invicta | Under 1.5 Goals | back | taken | 5.40 | £12.73 | lost | -£12.73 | 11028 | trade |
-| football | 20:35 | Chesham Utd v Weston-super-Mare | Under 1.5 Goals | back | taken | 4.20 | £8.92 | lost | -£8.92 | 11028 | trade |
 | football | 20:35 | Chesham Utd v Weston-super-Mare | Over 1.5 Goals | lay | taken | 1.31 | £18.76 | lost | -£5.82 | 10893 | trade |
-| football | 20:35 | Millwall v Sheff Utd | Over 1.5 Goals | lay | taken | 1.33 | £2.04 | lost | -£0.03 | 10893 | trade |
+| football | 20:35 | Chesham Utd v Weston-super-Mare | Under 1.5 Goals | back | taken | 4.20 | £8.92 | lost | -£8.92 | 11028 | trade |
 | football | 20:35 | Millwall v Sheff Utd | Under 1.5 Goals | back | taken | 4.00 | £50.00 | lost | -£34.38 | 11028 | trade |
+| football | 20:35 | Millwall v Sheff Utd | Over 1.5 Goals | lay | taken | 1.33 | £2.04 | lost | -£0.03 | 10893 | trade |
 | football | 20:35 | Swansea v Bolton | Over 1.5 Goals | lay | taken | 1.20 | £250.00 | lost | -£40.50 | 10893 | trade |
 | football | 20:35 | Swansea v Bolton | Under 1.5 Goals | back | taken | 6.00 | £50.00 | lost | -£40.38 | 11028 | trade |
 | football | 20:35 | Macclesfield v Marine FC | Over 1.5 Goals | lay | taken | 1.99 | £50.51 | lost | -£50.00 | 10893 | trade |
@@ -3352,46 +3352,46 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 20:35 | Wrexham v Charlton | Under 1.5 Goals | back | taken | 1.49 | £50.00 | lost | -£30.93 | 11028 | trade |
 | football | 20:35 | Blackburn v Norwich | Over 1.5 Goals | lay | taken | 1.26 | £192.31 | lost | -£50.00 | 10893 | trade |
 | football | 20:35 | Blackburn v Norwich | Under 1.5 Goals | back | taken | 4.90 | £50.00 | lost | -£50.00 | 11028 | trade |
-| football | 20:36 | Harrogate Town v Woking | Under 1.5 Goals | back | taken | 5.50 | £16.56 | lost | -£16.56 | 11028 | trade |
 | football | 20:36 | Harrogate Town v Woking | Over 1.5 Goals | lay | taken | 1.22 | £227.27 | lost | -£50.00 | 10893 | trade |
-| football | 20:36 | Hartlepool v Forest Green | Over 1.5 Goals | lay | taken | 1.22 | £227.27 | lost | -£39.76 | 10893 | trade |
+| football | 20:36 | Harrogate Town v Woking | Under 1.5 Goals | back | taken | 5.50 | £16.56 | lost | -£16.56 | 11028 | trade |
 | football | 20:36 | Hartlepool v Forest Green | Under 1.5 Goals | back | taken | 5.50 | £50.00 | lost | -£39.83 | 11028 | trade |
-| football | 20:36 | Hednesford Town v Merthyr Town | Over 1.5 Goals | lay | taken | 1.21 | £238.10 | open | - | 10893 | trade |
-| football | 20:36 | Hednesford Town v Merthyr Town | Under 1.5 Goals | back | taken | 5.80 | £50.00 | open | - | 11028 | trade |
+| football | 20:36 | Hartlepool v Forest Green | Over 1.5 Goals | lay | taken | 1.22 | £227.27 | lost | -£39.76 | 10893 | trade |
+| football | 20:36 | Hednesford Town v Merthyr Town | Under 1.5 Goals | back | taken | 5.80 | £50.00 | won | +£235.20 | 11028 | trade |
+| football | 20:36 | Hednesford Town v Merthyr Town | Over 1.5 Goals | lay | taken | 1.21 | £238.10 | won | +£233.33 | 10893 | trade |
 | football | 20:36 | Hereford FC v Buxton | Over 1.5 Goals | lay | taken | 2.20 | £27.56 | lost | -£0.51 | 10893 | trade |
 | football | 20:36 | Hereford FC v Buxton | Under 1.5 Goals | back | taken | 1.83 | £33.13 | lost | -£0.71 | 11028 | trade |
 | football | 20:36 | Harborough Town v Kings Lynn | Over 1.5 Goals | lay | taken | 2.64 | £16.00 | lost | -£0.25 | 10893 | trade |
 | football | 20:36 | Harborough Town v Kings Lynn | Under 1.5 Goals | back | taken | 1.60 | £50.00 | lost | -£0.92 | 11028 | trade |
-| football | 20:36 | South Shields v Scarborough Athletic | Over 1.5 Goals | lay | taken | 1.14 | £197.75 | closed at 1.13, waiting for the result | - | 10893 | trade |
-| football | 20:36 | South Shields v Scarborough Athletic | Under 1.5 Goals | back | taken | 8.00 | £28.18 | closed at 9.00, waiting for the result | - | 11028 | trade |
+| football | 20:36 | South Shields v Scarborough Athletic | Over 1.5 Goals | lay | taken | 1.14 | £197.75 | won | +£186.22 | 10893 | trade |
+| football | 20:36 | South Shields v Scarborough Athletic | Under 1.5 Goals | back | taken | 8.00 | £28.18 | won | +£144.31 | 11028 | trade |
 | football | 20:36 | Spalding Utd v Radcliffe Borough | Over 1.5 Goals | lay | taken | 1.24 | £208.33 | lost | -£39.50 | 10893 | trade |
 | football | 20:36 | Spalding Utd v Radcliffe Borough | Under 1.5 Goals | back | taken | 5.10 | £50.00 | lost | -£39.58 | 11028 | trade |
-| football | 20:37 | Ebbsfleet Utd v Slough Town | Under 1.5 Goals | back | taken | 6.80 | £29.95 | lost | -£21.89 | 11028 | trade |
 | football | 20:37 | Ebbsfleet Utd v Slough Town | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | lost | -£42.00 | 10893 | trade |
-| football | 20:37 | Spennymoor Town v Morecambe | Over 1.5 Goals | lay | taken | 2.10 | £45.45 | won | +£28.87 | 10893 | trade |
+| football | 20:37 | Ebbsfleet Utd v Slough Town | Under 1.5 Goals | back | taken | 6.80 | £29.95 | lost | -£21.89 | 11028 | trade |
 | football | 20:37 | Spennymoor Town v Morecambe | Under 1.5 Goals | back | taken | 1.91 | £50.00 | lost | -£2.01 | 11028 | trade |
+| football | 20:37 | Spennymoor Town v Morecambe | Over 1.5 Goals | lay | taken | 2.10 | £45.45 | won | +£28.87 | 10893 | trade |
 | football | 20:38 | Wigan v Doncaster | Under 2.5 Goals | back | taken | 1.66 | £4.00 | won | +£0.72 | 11674 | trade |
 | football | 20:39 | AEK Athens v Galatasaray | Over 2.5 Goals | back | taken | 1.57 | £50.00 | lost | -£0.32 | 11674 | trade |
 | football | 20:39 | Chesterfield v Oldham | Under 2.5 Goals | back | taken | 1.08 | £50.00 | lost | -£0.46 | 11674 | trade |
-| football | 20:40 | Swansea v Bolton | Bolton | both sides | offered | 2.26 | £39.33 | closed at 2.30, waiting for the result | - | 311 | trade |
-| football | 20:40 | QPR v Wolves | Wolves | both sides | offered | 2.74 | £10.04 | closed at 2.72, waiting for the result | - | 311 | trade |
-| football | 20:40 | Chesham Utd v Weston-super-Mare | Chesham Utd | back | taken | 1.55 | £50.00 | open | - | 501 | bet |
-| football | 20:40 | Bedford Town v Oxford City | Bedford Town | back | taken | 1.62 | £50.00 | open | - | 501 | bet |
-| football | 20:40 | Southend v Boston Utd | Boston Utd | both sides | offered | 2.70 | £29.41 | open | - | 311 | trade |
-| football | 20:40 | Wrexham v Charlton | The Draw | both sides | offered | 2.44 | £34.44 | closed at 2.48, waiting for the result | - | 311 | trade |
+| football | 20:40 | Swansea v Bolton | Bolton | both sides | offered | 2.26 | £39.33 | won | +£0.34 | 311 | trade |
+| football | 20:40 | QPR v Wolves | Wolves | both sides | offered | 2.74 | £10.04 | lost | -£0.07 | 311 | trade |
+| football | 20:40 | Chesham Utd v Weston-super-Mare | Chesham Utd | back | taken | 1.55 | £50.00 | won | +£26.95 | 501 | bet |
+| football | 20:40 | Bedford Town v Oxford City | Bedford Town | back | taken | 1.62 | £50.00 | lost | -£50.00 | 501 | bet |
+| football | 20:40 | Southend v Boston Utd | Boston Utd | both sides | offered | 2.70 | £29.41 | won | +£28.82 | 311 | trade |
+| football | 20:40 | Wrexham v Charlton | The Draw | both sides | offered | 2.44 | £34.44 | lost | -£0.66 | 311 | trade |
 | football | 20:40 | Hartlepool v Forest Green | Forest Green | back | taken | 1.55 | £50.00 | lost | -£50.00 | 501 | bet |
-| football | 20:40 | Millwall v Sheff Utd | Millwall | both sides | offered | 1.59 | £50.00 | closed at 1.61, waiting for the result | - | 311 | trade |
-| football | 20:40 | Millwall v Sheff Utd | Millwall | back | taken | 1.59 | £50.00 | open | - | 501 | bet |
+| football | 20:40 | Millwall v Sheff Utd | Millwall | both sides | offered | 1.59 | £50.00 | lost | -£0.31 | 311 | trade |
+| football | 20:40 | Millwall v Sheff Utd | Millwall | back | taken | 1.59 | £50.00 | lost | -£50.00 | 501 | bet |
 | football | 20:40 | QPR v Wolves | Under 2.5 Goals | back | taken | 1.26 | £50.00 | won | +£12.74 | 1167 | bet |
 | football | 20:40 | Maidenhead v Truro City | Over 2.5 Goals | back | taken | 1.27 | £50.00 | won | +£13.23 | 1167 | bet |
 | football | 20:40 | Macclesfield v Marine FC | Under 2.5 Goals | back | taken | 1.30 | £50.00 | lost | -£50.00 | 1167 | bet |
 | football | 20:40 | Brackley Town v AFC Telford | Brackley Town | back | taken | 1.63 | £19.92 | lost | -£19.92 | 501 | bet |
 | football | 20:40 | Barcelona v Man City | Over 1.5 Goals | lay | taken | 1.09 | £555.56 | lost | -£45.00 | 10890 | trade |
 | football | 20:40 | AEK Athens v Galatasaray | Over 1.5 Goals | lay | taken | 1.13 | £214.21 | lost | -£27.85 | 10890 | trade |
-| football | 20:40 | Aston Villa v Paris St-G | Over 1.5 Goals | lay | taken | 1.11 | £454.55 | closed at 1.12, waiting for the result | - | 10890 | trade |
+| football | 20:40 | Aston Villa v Paris St-G | Over 1.5 Goals | lay | taken | 1.11 | £454.55 | lost | -£44.00 | 10890 | trade |
 | football | 20:40 | Birmingham v Watford | Over 1.5 Goals | lay | taken | 1.22 | £150.83 | lost | -£33.18 | 10890 | trade |
 | football | 20:40 | West Ham v Middlesbrough | Over 1.5 Goals | lay | taken | 1.36 | £116.94 | lost | -£32.60 | 10890 | trade |
-| football | 20:41 | Roma v Sporting Lisbon | Over 1.5 Goals | lay | taken | 1.64 | £78.10 | closed at 1.82, waiting for the result | - | 10890 | trade |
+| football | 20:41 | Roma v Sporting Lisbon | Over 1.5 Goals | lay | taken | 1.64 | £78.10 | won | +£31.14 | 10890 | trade |
 | football | 20:41 | Man Utd v RB Leipzig | Over 1.5 Goals | lay | taken | 1.09 | £555.56 | lost | -£50.00 | 10890 | trade |
 | football | 20:42 | Swansea v Bolton | Swansea | back | offered | 3.95 | £50.00 | lost | -£50.00 | 1123 | bet |
 | football | 20:42 | Spennymoor Town v Morecambe | Under 2.5 Goals | back | taken | 1.27 | £50.00 | won | +£13.23 | 1167 | bet |
@@ -3401,27 +3401,27 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 20:45 | Kidderminster v Carlisle | Carlisle | back | offered | 4.00 | £50.00 | won | +£147.00 | 1123 | bet |
 | football | 20:46 | Birmingham v Watford | Over 2.5 Goals | back | taken | 1.23 | £50.00 | lost | -£0.40 | 11674 | trade |
 | football | 20:47 | Eastleigh v Hornchurch | The Draw | back | offered | 4.80 | £50.00 | lost | -£50.00 | 1123 | bet |
-| football | 20:50 | West Ham v Middlesbrough | Over 2.5 Goals | back | taken | 1.92 | £5.00 | closed at 1.91, waiting for the result | - | 11674 | trade |
+| football | 20:50 | West Ham v Middlesbrough | Over 2.5 Goals | back | taken | 1.92 | £5.00 | won | +£0.03 | 11674 | trade |
 | football | 20:50 | Barcelona v Man City | Over 1.5 Goals | lay | taken | 1.11 | £454.55 | lost | -£45.00 | 10893 | trade |
 | football | 20:50 | Barcelona v Man City | Under 1.5 Goals | back | taken | 10.00 | £50.00 | lost | -£44.74 | 11028 | trade |
-| football | 20:50 | Aston Villa v Paris St-G | Under 1.5 Goals | back | taken | 8.60 | £50.00 | closed at 8.80, waiting for the result | - | 11028 | trade |
-| football | 20:50 | Aston Villa v Paris St-G | Over 1.5 Goals | lay | taken | 1.13 | £206.19 | closed at 1.13, waiting for the result | - | 10893 | trade |
+| football | 20:50 | Aston Villa v Paris St-G | Over 1.5 Goals | lay | taken | 1.13 | £206.19 | lost | -£20.30 | 10893 | trade |
+| football | 20:50 | Aston Villa v Paris St-G | Under 1.5 Goals | back | taken | 8.60 | £50.00 | lost | -£43.59 | 11028 | trade |
 | football | 20:50 | West Ham v Middlesbrough | Over 1.5 Goals | lay | taken | 1.21 | £238.10 | lost | -£40.50 | 10893 | trade |
 | football | 20:50 | West Ham v Middlesbrough | Under 1.5 Goals | back | taken | 5.80 | £50.00 | lost | -£40.38 | 11028 | trade |
 | football | 20:51 | QPR v Wolves | Under 2.5 Goals | back | taken | 1.22 | £50.00 | lost | -£0.41 | 11674 | trade |
-| football | 20:51 | Roma v Sporting Lisbon | Over 1.5 Goals | lay | taken | 1.83 | £60.24 | closed at 1.78, waiting for the result | - | 10893 | trade |
-| football | 20:51 | Roma v Sporting Lisbon | Under 1.5 Goals | back | taken | 2.20 | £50.00 | closed at 2.28, waiting for the result | - | 11028 | trade |
-| football | 20:55 | Bayern Munich v Slavia Prague | Slavia Prague | both sides | offered | 2.44 | £34.72 | closed at 2.38, waiting for the result | - | 311 | trade |
-| football | 20:55 | Aston Villa v Paris St-G | Paris St-G | both sides | offered | 4.60 | £13.89 | closed at 4.60, waiting for the result | - | 311 | trade |
-| football | 20:55 | West Ham v Middlesbrough | The Draw | both sides | offered | 3.75 | £18.18 | closed at 3.70, waiting for the result | - | 311 | trade |
-| football | 20:55 | Barcelona v Man City | Barcelona | both sides | offered | 1.46 | £50.34 | closed at 1.47, waiting for the result | - | 311 | trade |
-| football | 20:55 | Barcelona v Man City | Barcelona | back | taken | 1.46 | £50.00 | open | - | 501 | bet |
-| football | 20:56 | Napoli v Club Brugge | Napoli | both sides | offered | 2.18 | £41.99 | closed at 2.22, waiting for the result | - | 311 | trade |
-| tennis | 20:56 | Pr Brown v Br Fernandez | Bruno Fernandez | back | taken | 1.28 | £50.00 | open | - | 627 | bet |
-| football | 20:56 | Man Utd v RB Leipzig | Man Utd | both sides | offered | 1.70 | £50.00 | closed at 1.73, waiting for the result | - | 311 | trade |
-| football | 20:56 | Roma v Sporting Lisbon | Under 2.5 Goals | back | taken | 1.37 | £50.00 | open | - | 1167 | bet |
+| football | 20:51 | Roma v Sporting Lisbon | Over 1.5 Goals | lay | taken | 1.83 | £60.24 | won | +£10.04 | 10893 | trade |
+| football | 20:51 | Roma v Sporting Lisbon | Under 1.5 Goals | back | taken | 2.20 | £50.00 | won | +£9.80 | 11028 | trade |
+| football | 20:55 | Bayern Munich v Slavia Prague | Slavia Prague | both sides | offered | 2.44 | £34.72 | lost | -£0.88 | 311 | trade |
+| football | 20:55 | Aston Villa v Paris St-G | Paris St-G | both sides | offered | 4.60 | £13.89 | level | £0.00 | 311 | trade |
+| football | 20:55 | West Ham v Middlesbrough | The Draw | both sides | offered | 3.75 | £18.18 | lost | -£0.25 | 311 | trade |
+| football | 20:55 | Barcelona v Man City | Barcelona | both sides | offered | 1.46 | £50.34 | lost | -£15.32 | 311 | trade |
+| football | 20:55 | Barcelona v Man City | Barcelona | back | taken | 1.46 | £50.00 | won | +£22.54 | 501 | bet |
+| football | 20:56 | Napoli v Club Brugge | Napoli | both sides | offered | 2.18 | £41.99 | won | +£0.38 | 311 | trade |
+| tennis | 20:56 | Pr Brown v Br Fernandez | Bruno Fernandez | back | taken | 1.28 | £50.00 | won | +£13.72 | 627 | bet |
+| football | 20:56 | Man Utd v RB Leipzig | Man Utd | both sides | offered | 1.70 | £50.00 | lost | -£0.58 | 311 | trade |
+| football | 20:56 | Roma v Sporting Lisbon | Under 2.5 Goals | back | taken | 1.37 | £50.00 | won | +£18.13 | 1167 | bet |
 | football | 20:59 | Swansea v Bolton | Under 2.5 Goals | back | taken | 1.64 | £50.00 | lost | -£0.60 | 11674 | trade |
-| football | 20:59 | Dag and Red v Dorking Wanderers | Dorking Wanderers | back | taken | 1.16 | £50.00 | open | - | 1397 | bet |
+| football | 20:59 | Dag and Red v Dorking Wanderers | Dorking Wanderers | back | taken | 1.16 | £50.00 | won | +£7.84 | 1397 | bet |
 | football | 21:00 | CA Talleres de Cordoba (R v Boca Juniors Reserves | Yes | back | taken | 1.91 | £18.96 | open | - | 2219 | trade |
 | football | 21:00 | CA Talleres de Cordoba (R v Boca Juniors Reserves | The Draw | back | taken | 3.10 | £6.85 | open | - | 11363 | trade |
 | football | 21:00 | CA Talleres de Cordoba (R v Boca Juniors Reserves | Talleres (Res) | lay | taken | 2.16 | £19.97 | open | - | 66367 | trade |
@@ -3429,25 +3429,25 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 21:00 | QPR v Wolves | Under 2.5 Goals | back | taken | 1.11 | £7.79 | won | +£0.84 | 1401 | bet |
 | football | 21:00 | Dag and Red v Dorking Wanderers | Over 2.5 Goals | back | taken | 1.27 | £50.00 | won | +£13.23 | 1401 | bet |
 | football | 21:00 | Wrexham v Charlton | Under 2.5 Goals | back | taken | 1.06 | £50.00 | won | +£2.94 | 1401 | bet |
-| football | 21:00 | Hednesford Town v Merthyr Town | Hednesford Town | back | taken | 1.20 | £50.00 | open | - | 1397 | bet |
+| football | 21:00 | Hednesford Town v Merthyr Town | Hednesford Town | back | taken | 1.20 | £50.00 | won | +£9.80 | 1397 | bet |
 | football | 21:00 | Spalding Utd v Radcliffe Borough | Spalding Utd | back | taken | 1.22 | £50.00 | lost | -£50.00 | 1397 | bet |
 | football | 21:01 | Swansea v Bolton | Under 2.5 Goals | back | taken | 1.58 | £50.00 | lost | -£36.76 | 11680 | trade |
 | football | 21:01 | Harborough Town v Kings Lynn | Under 2.5 Goals | back | taken | 1.07 | £50.00 | lost | -£50.00 | 1401 | bet |
 | football | 21:02 | Ebbsfleet Utd v Slough Town | Ebbsfleet Utd | back | taken | 1.12 | £50.00 | won | +£5.88 | 1397 | bet |
 | football | 21:02 | Spennymoor Town v Morecambe | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 1401 | bet |
-| football | 21:03 | Napoli v Club Brugge | Club Brugge | back | offered | 3.95 | £33.88 | open | - | 1123 | bet |
+| football | 21:03 | Napoli v Club Brugge | Club Brugge | back | offered | 3.95 | £33.88 | lost | -£33.88 | 1123 | bet |
 | football | 21:05 | Swansea v Bolton | 0 - 1 | back | taken | 3.00 | £50.00 | lost | -£50.00 | 11065 | trade |
 | football | 21:05 | Eastleigh v Hornchurch | 1 - 0 | back | taken | 2.66 | £50.00 | won | +£81.34 | 11065 | trade |
 | football | 21:05 | Horsham FC v Torquay | 1 - 1 | back | taken | 3.05 | £50.00 | lost | -£50.00 | 11065 | trade |
 | football | 21:05 | Solihull Moors v Worthing | 2 - 2 | back | taken | 3.40 | £50.00 | lost | -£50.00 | 11065 | trade |
-| football | 21:05 | Chesham Utd v Weston-super-Mare | 1 - 0 | back | taken | 3.05 | £50.00 | open | - | 11065 | trade |
+| football | 21:05 | Chesham Utd v Weston-super-Mare | 1 - 0 | back | taken | 3.05 | £50.00 | lost | -£50.00 | 11065 | trade |
 | football | 21:05 | Eastleigh v Hornchurch | Over 1.5 Goals | lay | taken | 1.61 | £81.97 | won | +£76.55 | 10902 | trade |
 | football | 21:05 | Eastleigh v Hornchurch | Under 1.5 Goals | back | taken | 2.66 | £50.00 | won | +£39.98 | 11037 | trade |
 | football | 21:05 | Blackburn v Norwich | Over 2.5 Goals | back | taken | 1.69 | £6.19 | lost | -£0.07 | 11680 | trade |
-| football | 21:05 | Bedford Town v Oxford City | Under 1.5 Goals | back | taken | 3.30 | £4.57 | lost | -£1.05 | 11037 | trade |
 | football | 21:05 | Bedford Town v Oxford City | Over 1.5 Goals | lay | taken | 1.43 | £10.54 | lost | -£1.85 | 10902 | trade |
-| football | 21:05 | QPR v Wolves | Over 1.5 Goals | lay | taken | 3.90 | £17.24 | won | +£7.74 | 10902 | trade |
+| football | 21:05 | Bedford Town v Oxford City | Under 1.5 Goals | back | taken | 3.30 | £4.57 | lost | -£1.05 | 11037 | trade |
 | football | 21:05 | QPR v Wolves | Under 1.5 Goals | back | taken | 1.34 | £50.00 | won | +£7.60 | 11037 | trade |
+| football | 21:05 | QPR v Wolves | Over 1.5 Goals | lay | taken | 3.90 | £17.24 | won | +£7.74 | 10902 | trade |
 | football | 21:05 | Southend v Boston Utd | Over 1.5 Goals | lay | taken | 1.36 | £3.50 | lost | -£1.26 | 10902 | trade |
 | football | 21:05 | Southend v Boston Utd | Under 1.5 Goals | back | taken | 3.75 | £8.34 | lost | -£8.34 | 11037 | trade |
 | football | 21:05 | Walton & Hersham v Folkestone Invicta | Over 1.5 Goals | lay | taken | 1.48 | £104.17 | lost | -£46.80 | 10902 | trade |
@@ -3456,75 +3456,92 @@ Search book: 272 rules on paper, 3,189 settled today, today's result -£8,247.80
 | football | 21:05 | Chesham Utd v Weston-super-Mare | Under 1.5 Goals | back | taken | 3.05 | £50.00 | lost | -£50.00 | 11037 | trade |
 | football | 21:05 | Millwall v Sheff Utd | Over 1.5 Goals | lay | taken | 1.63 | £79.37 | won | +£3.92 | 10902 | trade |
 | football | 21:05 | Millwall v Sheff Utd | Under 1.5 Goals | back | taken | 2.60 | £15.38 | won | +£5.23 | 11037 | trade |
-| football | 21:05 | Aldershot v Altrincham | Under 1.5 Goals | back | taken | 3.50 | £50.00 | closed at 2.58, waiting for the result | - | 11037 | trade |
-| football | 21:05 | Aldershot v Altrincham | Over 1.5 Goals | lay | taken | 1.40 | £125.00 | closed at 1.64, waiting for the result | - | 10902 | trade |
-| football | 21:05 | Swansea v Bolton | Under 1.5 Goals | back | taken | 2.98 | £50.00 | lost | -£8.33 | 11037 | trade |
+| football | 21:05 | Aldershot v Altrincham | Over 1.5 Goals | lay | taken | 1.40 | £125.00 | won | +£73.50 | 10902 | trade |
+| football | 21:05 | Aldershot v Altrincham | Under 1.5 Goals | back | taken | 3.50 | £50.00 | won | +£73.50 | 11037 | trade |
 | football | 21:05 | Swansea v Bolton | Over 1.5 Goals | lay | taken | 1.51 | £98.04 | lost | -£8.50 | 10902 | trade |
-| football | 21:05 | Macclesfield v Marine FC | Over 1.5 Goals | lay | taken | 1.39 | £128.21 | lost | -£47.11 | 10902 | trade |
+| football | 21:05 | Swansea v Bolton | Under 1.5 Goals | back | taken | 2.98 | £50.00 | lost | -£8.33 | 11037 | trade |
 | football | 21:05 | Macclesfield v Marine FC | Under 1.5 Goals | back | taken | 3.55 | £50.00 | lost | -£21.26 | 11037 | trade |
+| football | 21:05 | Macclesfield v Marine FC | Over 1.5 Goals | lay | taken | 1.39 | £128.21 | lost | -£47.11 | 10902 | trade |
 | football | 21:05 | Wrexham v Charlton | Over 1.5 Goals | lay | taken | 1.77 | £64.94 | won | +£10.23 | 10902 | trade |
 | football | 21:05 | Wrexham v Charlton | Under 1.5 Goals | back | taken | 2.30 | £50.00 | lost | -£39.62 | 11037 | trade |
 | football | 21:06 | Hartlepool v Forest Green | Over 1.5 Goals | lay | taken | 1.50 | £14.69 | won | +£2.47 | 10902 | trade |
 | football | 21:06 | Hartlepool v Forest Green | Under 1.5 Goals | back | taken | 3.00 | £7.34 | won | +£2.44 | 11037 | trade |
-| football | 21:06 | Hednesford Town v Merthyr Town | Over 1.5 Goals | lay | taken | 1.39 | £128.21 | closed at 1.60, waiting for the result | - | 10902 | trade |
-| football | 21:06 | Hednesford Town v Merthyr Town | Under 1.5 Goals | back | taken | 3.55 | £50.00 | closed at 2.68, waiting for the result | - | 11037 | trade |
+| football | 21:06 | Hednesford Town v Merthyr Town | Over 1.5 Goals | lay | taken | 1.39 | £128.21 | won | +£108.79 | 10902 | trade |
+| football | 21:06 | Hednesford Town v Merthyr Town | Under 1.5 Goals | back | taken | 3.55 | £50.00 | won | +£99.71 | 11037 | trade |
 | football | 21:06 | Hereford FC v Buxton | Over 1.5 Goals | lay | taken | 1.55 | £90.91 | won | +£85.89 | 10902 | trade |
 | football | 21:06 | Hereford FC v Buxton | Under 1.5 Goals | back | taken | 2.84 | £50.00 | won | +£90.16 | 11037 | trade |
-| football | 21:06 | Man Utd v RB Leipzig | Over 2.5 Goals | back | taken | 1.63 | £50.00 | closed at 1.61, waiting for the result | - | 11680 | trade |
-| football | 21:06 | South Shields v Scarborough Athletic | Under 1.5 Goals | back | taken | 4.40 | £50.00 | closed at 3.20, waiting for the result | - | 11037 | trade |
-| football | 21:06 | South Shields v Scarborough Athletic | Over 1.5 Goals | lay | taken | 1.29 | £172.41 | closed at 1.46, waiting for the result | - | 10902 | trade |
-| football | 21:06 | Spalding Utd v Radcliffe Borough | Over 1.5 Goals | lay | taken | 1.48 | £104.17 | lost | -£10.00 | 10902 | trade |
+| football | 21:06 | Man Utd v RB Leipzig | Over 2.5 Goals | back | taken | 1.63 | £50.00 | won | +£0.61 | 11680 | trade |
+| football | 21:06 | South Shields v Scarborough Athletic | Under 1.5 Goals | back | taken | 4.40 | £50.00 | won | +£117.60 | 11037 | trade |
+| football | 21:06 | South Shields v Scarborough Athletic | Over 1.5 Goals | lay | taken | 1.29 | £172.41 | won | +£119.97 | 10902 | trade |
 | football | 21:06 | Spalding Utd v Radcliffe Borough | Under 1.5 Goals | back | taken | 3.10 | £50.00 | lost | -£10.32 | 11037 | trade |
+| football | 21:06 | Spalding Utd v Radcliffe Borough | Over 1.5 Goals | lay | taken | 1.48 | £104.17 | lost | -£10.00 | 10902 | trade |
 | football | 21:07 | Ebbsfleet Utd v Slough Town | 2 - 0 | back | taken | 3.55 | £50.00 | won | +£124.95 | 11065 | trade |
 | football | 21:07 | Ebbsfleet Utd v Slough Town | Over 1.5 Goals | lay | taken | 1.36 | £138.89 | lost | -£50.00 | 10902 | trade |
 | football | 21:07 | Ebbsfleet Utd v Slough Town | Under 1.5 Goals | back | taken | 3.80 | £50.00 | lost | -£50.00 | 11037 | trade |
 | football | 21:07 | Spennymoor Town v Morecambe | Over 1.5 Goals | lay | taken | 3.35 | £21.28 | won | +£7.67 | 10902 | trade |
 | football | 21:07 | Spennymoor Town v Morecambe | Under 1.5 Goals | back | taken | 1.43 | £50.00 | won | +£21.07 | 11037 | trade |
-| football | 21:14 | Dag and Red v Dorking Wanderers | Dorking Wanderers | back | taken | 1.11 | £50.00 | open | - | 1081 | bet |
+| football | 21:14 | Dag and Red v Dorking Wanderers | Dorking Wanderers | back | taken | 1.11 | £50.00 | won | +£5.39 | 1081 | bet |
 | football | 21:15 | Eastleigh v Hornchurch | Eastleigh | back | taken | 1.23 | £25.39 | won | +£5.72 | 1081 | bet |
 | football | 21:15 | Kidderminster v Carlisle | Carlisle | back | taken | 1.19 | £31.13 | won | +£5.80 | 1081 | bet |
-| football | 21:15 | Chesham Utd v Weston-super-Mare | Chesham Utd | back | taken | 1.07 | £50.00 | open | - | 1395 | bet |
+| football | 21:15 | Chesham Utd v Weston-super-Mare | Chesham Utd | back | taken | 1.07 | £50.00 | won | +£3.43 | 1395 | bet |
 | football | 21:15 | Eastleigh v Hornchurch | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet |
 | football | 21:15 | Wrexham v Charlton | Wrexham | back | taken | 1.15 | £50.00 | won | +£7.35 | 1081 | bet |
-| football | 21:15 | Birmingham v Watford | Birmingham | back | taken | 1.21 | £50.00 | open | - | 1397 | bet |
+| football | 21:15 | Birmingham v Watford | Birmingham | back | taken | 1.21 | £50.00 | lost | -£50.00 | 1397 | bet |
 | football | 21:15 | QPR v Wolves | Under 2.5 Goals | back | taken | 1.02 | £50.00 | won | +£0.98 | 972 | bet |
 | football | 21:15 | Walton & Hersham v Folkestone Invicta | Under 2.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 924 | bet |
 | football | 21:15 | Millwall v Sheff Utd | Under 2.5 Goals | back | taken | 1.15 | £50.00 | lost | -£50.00 | 924 | bet |
 | football | 21:15 | Swansea v Bolton | Under 2.5 Goals | back | taken | 1.20 | £50.00 | lost | -£50.00 | 924 | bet |
 | football | 21:15 | Wrexham v Charlton | Under 2.5 Goals | back | taken | 1.10 | £50.00 | won | +£4.90 | 972 | bet |
 | football | 21:15 | Brackley Town v AFC Telford | AFC Telford | back | taken | 1.02 | £8.91 | won | +£0.17 | 1395 | bet |
-| football | 21:15 | Hednesford Town v Merthyr Town | Hednesford Town | back | taken | 1.21 | £50.00 | open | - | 1081 | bet |
-| football | 21:15 | Harborough Town v Kings Lynn | Harborough Town | back | taken | 1.24 | £50.00 | open | - | 1081 | bet |
+| football | 21:15 | Hednesford Town v Merthyr Town | Hednesford Town | back | taken | 1.21 | £50.00 | won | +£10.29 | 1081 | bet |
+| football | 21:15 | Harborough Town v Kings Lynn | Harborough Town | back | taken | 1.24 | £50.00 | lost | -£50.00 | 1081 | bet |
 | football | 21:15 | Spalding Utd v Radcliffe Borough | Spalding Utd | back | taken | 1.17 | £50.00 | lost | -£50.00 | 1081 | bet |
 | football | 21:16 | Hartlepool v Forest Green | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet |
 | football | 21:16 | Hereford FC v Buxton | Under 2.5 Goals | back | taken | 1.18 | £14.46 | won | +£2.55 | 924 | bet |
 | football | 21:16 | Spalding Utd v Radcliffe Borough | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 924 | bet |
-| football | 21:16 | Roma v Sporting Lisbon | Under 2.5 Goals | back | taken | 1.21 | £50.00 | open | - | 1401 | bet |
+| football | 21:16 | Roma v Sporting Lisbon | Under 2.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 1401 | bet |
 | football | 21:16 | Napoli v Club Brugge | Over 2.5 Goals | back | taken | 1.25 | £50.00 | won | +£12.25 | 1401 | bet |
-| football | 21:17 | West Brom v Cardiff | Under 2.5 Goals | back | taken | 2.18 | £50.00 | closed at 2.14, waiting for the result | - | 11674 | trade |
-| football | 21:17 | South Shields v Scarborough Athletic | Under 2.5 Goals | back | taken | 1.36 | £50.00 | closed at 1.36, waiting for the result | - | 11674 | trade |
+| football | 21:17 | West Brom v Cardiff | Under 2.5 Goals | back | taken | 2.18 | £50.00 | won | +£8.82 | 11674 | trade |
+| football | 21:17 | South Shields v Scarborough Athletic | Under 2.5 Goals | back | taken | 1.36 | £50.00 | level | £0.00 | 11674 | trade |
 | football | 21:17 | Spennymoor Town v Morecambe | Under 2.5 Goals | back | taken | 1.03 | £50.00 | won | +£1.47 | 972 | bet |
-| football | 21:20 | Bayern Munich v Slavia Prague | Any Other Home Win | back | taken | 2.34 | £14.35 | open | - | 11065 | trade |
-| football | 21:20 | Aldershot v Altrincham | Under 2.5 Goals | back | taken | 1.18 | £50.00 | closed at 1.18, waiting for the result | - | 11674 | trade |
+| football | 21:20 | Bayern Munich v Slavia Prague | Any Other Home Win | back | taken | 2.34 | £14.35 | lost | -£14.35 | 11065 | trade |
+| football | 21:20 | Aldershot v Altrincham | Under 2.5 Goals | back | taken | 1.18 | £50.00 | level | £0.00 | 11674 | trade |
 | football | 21:20 | Barcelona v Man City | Over 1.5 Goals | lay | taken | 1.33 | £151.52 | lost | -£50.00 | 10902 | trade |
 | football | 21:20 | Barcelona v Man City | Under 1.5 Goals | back | taken | 4.10 | £21.47 | lost | -£21.47 | 11037 | trade |
-| football | 21:20 | Aston Villa v Paris St-G | Over 1.5 Goals | lay | taken | 1.36 | £138.89 | closed at 1.63, waiting for the result | - | 10902 | trade |
-| football | 21:20 | Aston Villa v Paris St-G | Under 1.5 Goals | back | taken | 3.80 | £4.17 | closed at 2.60, waiting for the result | - | 11037 | trade |
-| football | 21:21 | Napoli v Club Brugge | 1 - 1 | back | taken | 4.00 | £30.27 | open | - | 11065 | trade |
+| football | 21:20 | Aston Villa v Paris St-G | Over 1.5 Goals | lay | taken | 1.36 | £138.89 | lost | -£18.50 | 10902 | trade |
+| football | 21:20 | Aston Villa v Paris St-G | Under 1.5 Goals | back | taken | 3.80 | £4.17 | won | +£1.89 | 11037 | trade |
+| football | 21:21 | Napoli v Club Brugge | 1 - 1 | back | taken | 4.00 | £30.27 | lost | -£30.27 | 11065 | trade |
 | football | 21:21 | Barcelona v Man City | Under 2.5 Goals | back | taken | 1.59 | £50.00 | level | £0.00 | 11680 | trade |
-| football | 21:21 | Roma v Sporting Lisbon | Over 1.5 Goals | lay | taken | 2.80 | £27.78 | closed at 4.40, waiting for the result | - | 10902 | trade |
-| football | 21:21 | Roma v Sporting Lisbon | Under 1.5 Goals | back | taken | 1.55 | £50.00 | closed at 1.29, waiting for the result | - | 11037 | trade |
+| football | 21:21 | Roma v Sporting Lisbon | Under 1.5 Goals | back | taken | 1.55 | £50.00 | won | +£13.00 | 11037 | trade |
+| football | 21:21 | Roma v Sporting Lisbon | Over 1.5 Goals | lay | taken | 2.80 | £27.78 | won | +£9.90 | 10902 | trade |
 | football | 21:25 | Hartlepool v Forest Green | Under 2.5 Goals | back | taken | 1.06 | £50.00 | lost | -£0.47 | 11674 | trade |
-| tennis | 21:26 | Ke Chopra v Bo Arias | Keshav Chopra | back | taken | 1.13 | £50.00 | open | - | 449 | bet |
+| tennis | 21:26 | Ke Chopra v Bo Arias | Keshav Chopra | back | taken | 1.13 | £50.00 | won | +£6.37 | 449 | bet |
 | football | 21:26 | Eastleigh v Hornchurch | Under 2.5 Goals | back | taken | 1.03 | £50.00 | lost | -£0.48 | 11674 | trade |
-| football | 21:30 | Birmingham v Watford | Birmingham | back | taken | 1.21 | £50.00 | open | - | 1081 | bet |
-| football | 21:30 | West Ham v Middlesbrough | Middlesbrough | back | taken | 1.07 | £50.00 | open | - | 1395 | bet |
-| football | 21:31 | Roma v Sporting Lisbon | Under 2.5 Goals | back | taken | 1.05 | £50.00 | open | - | 972 | bet |
-| football | 21:35 | Man Utd v RB Leipzig | Under 2.5 Goals | back | taken | 2.22 | £50.00 | closed at 2.20, waiting for the result | - | 11680 | trade |
-| football | 21:35 | West Ham v Middlesbrough | Under 2.5 Goals | back | taken | 2.02 | £47.01 | closed at 1.90, waiting for the result | - | 11674 | trade |
+| football | 21:30 | Birmingham v Watford | Birmingham | back | taken | 1.21 | £50.00 | lost | -£50.00 | 1081 | bet |
+| football | 21:30 | West Ham v Middlesbrough | Middlesbrough | back | taken | 1.07 | £50.00 | won | +£3.43 | 1395 | bet |
+| football | 21:31 | Roma v Sporting Lisbon | Under 2.5 Goals | back | taken | 1.05 | £50.00 | won | +£2.45 | 972 | bet |
+| football | 21:35 | Man Utd v RB Leipzig | Under 2.5 Goals | back | taken | 2.22 | £50.00 | won | +£10.78 | 11680 | trade |
+| football | 21:35 | West Ham v Middlesbrough | Under 2.5 Goals | back | taken | 2.02 | £47.01 | won | +£2.91 | 11674 | trade |
 | tennis | 21:38 | Magadan v Gomez | Juan Sebastian Gomez | lay | taken | 4.80 | £13.16 | open | - | 9830 | bet |
+| football | 21:45 | Real Cartagena v Envigado | Draw or Away | back | taken | 2.40 | £50.00 | open | - | 64683 | bet |
+| football | 21:45 | Real Cartagena v Envigado | Real Cartagena | back | taken | 1.70 | £24.27 | closed at 1.72, waiting for the result | - | 11363 | trade |
+| football | 21:45 | Real Cartagena v Envigado | No | back | taken | 1.79 | £47.89 | open | - | 2219 | trade |
+| football | 21:45 | Real Cartagena v Envigado | Real Cartagena | lay | taken | 1.71 | £70.42 | open | - | 3328 | bet |
+| football | 21:50 | CA Talleres de Cordoba (R v Boca Juniors Reserves | No | lay | taken | 2.10 | £32.45 | open | - | 3511 | bet |
+| football | 21:50 | CA Talleres de Cordoba (R v Boca Juniors Reserves | Under 3.5 Goals | back | taken | 1.27 | £50.00 | open | - | 65404 | trade |
+| football | 21:50 | CA Talleres de Cordoba (R v Boca Juniors Reserves | Over 1.5 Goals | lay | taken | 1.46 | £59.35 | open | - | 66893 | trade |
+| football | 21:51 | Real Cartagena v Envigado | Home or Away | lay | offered | 1.36 | £1.33 | open | - | 69520 | bet |
+| football | 21:52 | CA Talleres de Cordoba (R v Boca Juniors Reserves | Over 2.5 Goals | back | offered | 2.34 | £5.28 | open | - | 64449 | bet |
+| football | 21:54 | CA Talleres de Cordoba (R v Boca Juniors Reserves | Over 3.5 Goals | lay | offered | 4.60 | £13.89 | open | - | 70078 | bet |
+| football | 21:58 | CA Talleres de Cordoba (R v Boca Juniors Reserves | No | lay | taken | 2.12 | £29.91 | open | - | 3112 | trade |
+| football | 21:58 | CA Talleres de Cordoba (R v Boca Juniors Reserves | 3 - 0 | back | offered | 42.00 | £4.92 | open | - | 4124 | bet |
+| football | 21:58 | CA Talleres de Cordoba (R v Boca Juniors Reserves | 0 - 0 | back | offered | 10.00 | £16.50 | open | - | 4124 | bet |
+| football | 22:00 | Universitario de Deportes v Alianza Lima | No | back | taken | 1.84 | £50.00 | open | - | 2219 | trade |
+| football | 22:00 | Universitario de Deportes v Alianza Lima | Alianza Lima | back | taken | 4.20 | £8.44 | closed at 4.40, waiting for the result | - | 11363 | trade |
+| football | 22:01 | CA Talleres de Cordoba (R v Boca Juniors Reserves | Home or Draw | back | taken | 1.50 | £16.58 | open | - | 9748 | bet |
+| football | 22:05 | Real Cartagena v Envigado | Over 2.5 Goals | back | offered | 2.36 | £2.00 | open | - | 57176 | bet |
 
-Today's total: -£8,250.35 on 3188 settled of 3510 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£246.14, bank now £1,725.64, skipped 2,119.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£8,247.80 on 3,189 settled, £93,311 staked (-8.8 per £100), 322 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,030.58 on 3,503 settled, £103,454 staked (-7.8 per £100).
-**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 92 paper trades on 2026-12-08, +£482.51 settled; since start 127, +£576.39; gate 118 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves +£317.64 / +£258.75).
+Today's total: -£5,652.39 on 3506 settled of 3527 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£246.14, bank now £1,725.64, skipped 2,128.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£5,649.84 on 3,507 settled, £105,549 staked (-5.4 per £100), 21 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£5,432.61 on 3,821 settled, £115,691 staked (-4.7 per £100).
+**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 92 paper trades on 2026-12-08, +£73.92 settled; since start 127, +£167.80; gate 127 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves +£321.39 / -£153.59).
