@@ -1,11 +1,11 @@
-# Forward paper - Tuesday 08 December 2026, 10:12 UTC
+# Forward paper - Tuesday 08 December 2026, 10:42 UTC
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-08 09:34 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-08 10:34 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - M765-FB1: forward 18 of 100, +20.41, +11.3 per £100, halves +1.0 / +21.6, 2 days
 - M765-FB2: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
 - M765-FB3: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
 - Way 3511: forward 244 of 100 (count met, but on 3 days only: halves not yet a fair test), +580.90, +6.8 per £100, halves +4.0 / +9.7, 3 days
-- WATCH-1: forward 36 of 1000, +118.38, +11.1 per £100, halves -8.3 / +31.4, 2 days
+- WATCH-1: forward 37 of 1000, +132.15, +11.8 per £100, halves -8.3 / +31.3, 2 days
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 

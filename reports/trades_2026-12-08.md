@@ -1,11 +1,11 @@
 # Paper trades 2026-12-08 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-08 09:34 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-08 10:34 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - M765-FB1: forward 18 of 100, +20.41, +11.3 per £100, halves +1.0 / +21.6, 2 days
 - M765-FB2: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
 - M765-FB3: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
 - Way 3511: forward 244 of 100 (count met, but on 3 days only: halves not yet a fair test), +580.90, +6.8 per £100, halves +4.0 / +9.7, 3 days
-- WATCH-1: forward 36 of 1000, +118.38, +11.1 per £100, halves -8.3 / +31.4, 2 days
+- WATCH-1: forward 37 of 1000, +132.15, +11.8 per £100, halves -8.3 / +31.3, 2 days
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
@@ -359,6 +359,6 @@ Search book: 272 rules on paper, 129 settled today, today's result -£258.81; 1 
 | football | 10:05 | Barcelona U19 v Man City U19 | Under 1.5 Goals | lay | offered | 2.26 | £39.68 | open | - | 66825 | bet |
 
 Today's total: -£261.36 on 128 settled of 344 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£111.04, bank now £1,860.74, skipped 281.
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£111.04, bank now £1,860.74, skipped 280.
 Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£258.81 on 129 settled, £2,945 staked (-8.8 per £100), 216 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£41.58 on 443 settled, £13,087 staked (-0.3 per £100).
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 5 paper trades on 2026-12-08, +£38.27 settled; since start 40, +£132.15; gate 37 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves -£45.47 / +£177.62).

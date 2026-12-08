@@ -1,11 +1,11 @@
-# Paper record: trades against bets - Tue 08 Dec 2026 10:12 UK
+# Paper record: trades against bets - Tue 08 Dec 2026 10:42 UK
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-08 09:34 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-08 10:34 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - M765-FB1: forward 18 of 100, +20.41, +11.3 per £100, halves +1.0 / +21.6, 2 days
 - M765-FB2: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
 - M765-FB3: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
 - Way 3511: forward 244 of 100 (count met, but on 3 days only: halves not yet a fair test), +580.90, +6.8 per £100, halves +4.0 / +9.7, 3 days
-- WATCH-1: forward 36 of 1000, +118.38, +11.1 per £100, halves -8.3 / +31.4, 2 days
+- WATCH-1: forward 37 of 1000, +132.15, +11.8 per £100, halves -8.3 / +31.3, 2 days
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
@@ -54,5 +54,5 @@ Ten rules that made most:
 Of the total -£42: BETS +£280; outsiders (entry price 5.0 or longer, trades and bets) -£126; trades whose exit was missed -£786. (These overlap: an outsider can be a bet.)
 TRADES: 68% of 311 exits filled (83 only in part); a position was open 33 minutes on average (15 when the exit filled, 74 when it was held to the result).
 
-Bank book (£2,000, TRADES only, limits on), by day placed: Mon 07 -£28.22 (41 taken, 0 open, 161 skipped); Tue 08 -£111.04 (105 taken, 58 open, 120 skipped). Bank now £1,860.74.
+Bank book (£2,000, TRADES only, limits on), by day placed: Mon 07 -£28.22 (41 taken, 0 open, 161 skipped); Tue 08 -£111.04 (106 taken, 59 open, 119 skipped). Bank now £1,860.74.
 Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£258.81 on 129 settled, £2,945 staked (-8.8 per £100), 216 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£41.58 on 443 settled, £13,087 staked (-0.3 per £100).
