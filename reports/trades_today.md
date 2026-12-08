@@ -1,6 +1,6 @@
 # Paper trades 2026-12-08 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-08 06:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-08 07:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - M765-FB1: forward 18 of 100, +20.41, +11.3 per £100, halves +1.0 / +21.6, 2 days
 - M765-FB2: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
 - M765-FB3: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 272 rules on paper, 67 settled today, today's result +£108.68; 1 promoted to the shortlist so far.
+Search book: 272 rules on paper, 68 settled today, today's result +£98.94; 1 promoted to the shortlist so far.
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -27,9 +27,9 @@ Search book: 272 rules on paper, 67 settled today, today's result +£108.68; 1 p
 | football | 00:12 | Blooming Santa Cruz v Real Potosi | Under 2.5 Goals | back | taken | 1.21 | £50.00 | level | £0.00 | 11674 | trade |
 | football | 00:12 | SV La Fama v SV Britannia | Over 1.5 Goals | lay | offered | 2.56 | £32.05 | won | +£31.41 | 66825 | bet |
 | football | 00:18 | Blooming Santa Cruz v Real Potosi | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 1401 | bet |
+| football | 00:20 | SV La Fama v SV Britannia | Over 2.5 Goals | back | taken | 1.47 | £15.25 | lost | -£15.25 | 58455 | bet |
 | football | 00:20 | SV La Fama v SV Britannia | Over 1.5 Goals | lay | taken | 1.21 | £2.00 | won | +£0.23 | 64100 | trade |
 | football | 00:20 | SV La Fama v SV Britannia | Under 1.5 Goals | back | taken | 5.40 | £2.21 | won | +£0.95 | 65834 | trade |
-| football | 00:20 | SV La Fama v SV Britannia | Over 2.5 Goals | back | taken | 1.47 | £15.25 | lost | -£15.25 | 58455 | bet |
 | football | 00:21 | Nacional Potosi v San Antonio Bulo Bulo | Nacional Potosi | back | taken | 1.10 | £50.00 | won | +£4.90 | 1397 | bet |
 | football | 00:22 | Blooming Santa Cruz v Real Potosi | 0 - 0 | back | taken | 3.05 | £5.71 | lost | -£5.71 | 11065 | trade |
 | football | 00:23 | Blooming Santa Cruz v Real Potosi | Over 1.5 Goals | lay | taken | 3.20 | £4.50 | won | +£1.75 | 10902 | trade |
@@ -46,9 +46,9 @@ Search book: 272 rules on paper, 67 settled today, today's result +£108.68; 1 p
 | football | 00:51 | SV La Fama v SV Britannia | Under 2.5 Goals | back | taken | 1.90 | £4.14 | won | +£3.65 | 689 | bet |
 | football | 00:51 | SV La Fama v SV Britannia | Over 2.5 Goals | lay | taken | 2.10 | £3.75 | won | +£2.03 | 727 | trade |
 | football | 00:51 | SV La Fama v SV Britannia | Over 0.5 Goals | lay | taken | 1.80 | £4.18 | won | +£1.12 | 11127 | trade |
-| football | 00:58 | Racing United FC v Cavalier | Over 1.5 Goals | lay | taken | 2.94 | £6.51 | won | +£6.38 | 3584 | trade |
 | football | 00:58 | Racing United FC v Cavalier | Cavalier | lay | taken | 3.55 | £14.55 | won | +£14.26 | 1823 | trade |
 | football | 00:58 | Racing United FC v Cavalier | No | lay | taken | 2.50 | £28.34 | lost | -£42.51 | 3112 | trade |
+| football | 00:58 | Racing United FC v Cavalier | Over 1.5 Goals | lay | taken | 2.94 | £6.51 | won | +£6.38 | 3584 | trade |
 | football | 00:58 | Racing United FC v Cavalier | Over 3.5 Goals | lay | offered | 3.15 | £23.26 | won | +£22.79 | 65769 | bet |
 | football | 00:58 | Racing United FC v Cavalier | Any Other Away Win | back | offered | 20.00 | £1.14 | lost | -£1.14 | 4124 | bet |
 | football | 01:01 | Racing United FC v Cavalier | Home or Draw | back | taken | 1.54 | £9.22 | won | +£4.88 | 9748 | bet |
@@ -61,10 +61,10 @@ Search book: 272 rules on paper, 67 settled today, today's result +£108.68; 1 p
 | football | 01:31 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 1.88 | £27.58 | won | +£3.04 | 11022 | trade |
 | football | 01:41 | Racing United FC v Cavalier | Over 1.5 Goals | lay | taken | 2.56 | £32.05 | won | +£17.27 | 10890 | trade |
 | football | 01:46 | SV La Fama v SV Britannia | Under 2.5 Goals | back | taken | 1.10 | £44.30 | won | +£4.34 | 1401 | bet |
-| football | 01:51 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 1.52 | £50.00 | level | £0.00 | 11028 | trade |
 | football | 01:51 | Racing United FC v Cavalier | Over 1.5 Goals | lay | taken | 2.90 | £26.32 | won | +£0.35 | 10893 | trade |
-| football | 01:51 | SV La Fama v SV Britannia | Under 1.5 Goals | back | taken | 1.32 | £23.67 | lost | -£23.67 | 11037 | trade |
+| football | 01:51 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 1.52 | £50.00 | level | £0.00 | 11028 | trade |
 | football | 01:51 | SV La Fama v SV Britannia | Over 1.5 Goals | lay | taken | 4.10 | £7.62 | lost | -£23.62 | 10902 | trade |
+| football | 01:51 | SV La Fama v SV Britannia | Under 1.5 Goals | back | taken | 1.32 | £23.67 | lost | -£23.67 | 11037 | trade |
 | football | 02:16 | Racing United FC v Cavalier | Under 2.5 Goals | back | taken | 1.04 | £50.00 | won | +£1.96 | 1401 | bet |
 | football | 02:18 | Racing United FC v Cavalier | Under 2.5 Goals | back | taken | 1.05 | £50.00 | level | £0.00 | 11674 | trade |
 | football | 02:21 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 1.19 | £50.00 | won | +£4.99 | 11037 | trade |
@@ -74,15 +74,52 @@ Search book: 272 rules on paper, 67 settled today, today's result +£108.68; 1 p
 | tennis | 04:10 | Delaney v Seongc Hong | Seongchan Hong | back | taken | 1.16 | £6.21 | won | +£0.97 | 449 | bet |
 | tennis | 05:26 | Olga Danilova v Mio Mushika | Olga Danilova | back | taken | 1.32 | £43.01 | lost | -£43.01 | 627 | bet |
 | football | 05:30 | The Dream Team v National United SC | Over 0.5 Goals | both sides | offered | 1.03 | £6.99 | won | +£0.27 | 11185 | trade |
-| football | 05:30 | The Dream Team v National United SC | Over 3.5 Goals | lay | taken | 2.38 | £7.06 | open | - | 68809 | trade |
+| football | 05:30 | The Dream Team v National United SC | Over 3.5 Goals | lay | taken | 2.38 | £7.06 | lost | -£9.74 | 68809 | trade |
 | football | 05:30 | The Dream Team v National United SC | Over 1.5 Goals | lay | taken | 1.16 | £73.89 | lost | -£11.82 | 69405 | trade |
 | tennis | 06:06 | Spe Johnson v Ma Sharipov | Marat Sharipov | back | taken | 1.17 | £50.00 | won | +£8.33 | 449 | bet |
+| football | 06:20 | The Dream Team v National United SC | Over 2.5 Goals | back | taken | 1.51 | £2.80 | won | +£1.40 | 58455 | bet |
 | football | 06:20 | The Dream Team v National United SC | Over 1.5 Goals | lay | taken | 1.16 | £19.62 | lost | -£3.14 | 64100 | trade |
 | football | 06:20 | The Dream Team v National United SC | Under 1.5 Goals | back | taken | 5.60 | £6.06 | lost | -£6.06 | 65834 | trade |
-| football | 06:20 | The Dream Team v National United SC | Over 2.5 Goals | back | taken | 1.51 | £2.80 | won | +£1.40 | 58455 | bet |
 | tennis | 06:59 | Purcell v Jame Trotter | Max Purcell | back | taken | 1.18 | £50.00 | open | - | 449 | bet |
+| football | 07:30 | Persiba Balikpapan v Persis Solo | Home or Draw | back | taken | 2.24 | £38.19 | open | - | 64683 | bet |
+| football | 07:30 | PSM Makassar v Persik Kediri | Over 1.5 Goals | lay | taken | 1.29 | £20.00 | open | - | 66004 | bet |
+| football | 07:30 | Persiba Balikpapan v Persis Solo | Over 1.5 Goals | lay | taken | 1.32 | £6.00 | open | - | 66004 | bet |
+| football | 07:30 | Persipa Pati v Persibangga Purbalingga | Over 1.5 Goals | lay | taken | 1.30 | £9.00 | open | - | 66004 | bet |
+| football | 07:30 | Batavia FC v Persekat Kabupaten Tegal | Over 1.5 Goals | lay | taken | 1.43 | £2.00 | open | - | 66004 | bet |
+| football | 07:30 | Persiba Bantul v Tri Brata Rafflesia FC | Over 1.5 Goals | lay | taken | 1.59 | £2.19 | open | - | 66004 | bet |
+| football | 07:30 | PSM Makassar v Persik Kediri | Persik Kediri | lay | taken | 2.32 | £25.78 | open | - | 66367 | trade |
+| football | 07:30 | Chattogram City v Fortis FC Limited | Under 5.5 Goals | back | taken | 1.18 | £50.00 | open | - | 69840 | trade |
+| football | 07:30 | Persikotas Nusantara v Persikota Tangerang | Persikota Tangerang | lay | taken | 2.20 | £2.34 | open | - | 66367 | trade |
+| football | 07:30 | Bojonegoro FC v Persika Karanganyar | Persika Karanganyar | lay | taken | 2.24 | £2.38 | open | - | 66367 | trade |
+| football | 07:30 | Chattogram City v Fortis FC Limited | Over 3.5 Goals | lay | taken | 2.22 | £20.50 | open | - | 68809 | trade |
+| football | 07:30 | Persikotas Nusantara v Persikota Tangerang | Over 1.5 Goals | lay | taken | 1.28 | £99.84 | open | - | 69405 | trade |
+| football | 07:30 | Chattogram City v Fortis FC Limited | Over 1.5 Goals | lay | taken | 1.14 | £118.75 | open | - | 69405 | trade |
+| football | 07:30 | Brothers Union v Dhaka Abahani | Over 1.5 Goals | lay | taken | 1.25 | £15.00 | open | - | 69405 | trade |
+| football | 07:30 | Batavia FC v Persekat Kabupaten Tegal | Under 1.5 Goals | back | taken | 3.30 | £2.00 | open | - | 64048 | trade |
+| football | 07:30 | Batavia FC v Persekat Kabupaten Tegal | Persekat Kabupaten Tegal | lay | taken | 2.34 | £2.06 | open | - | 66367 | trade |
+| football | 07:30 | Persipa Pati v Persibangga Purbalingga | Under 1.5 Goals | back | taken | 4.30 | £2.00 | open | - | 64048 | trade |
+| football | 07:30 | Bojonegoro FC v Persika Karanganyar | The Draw | back | taken | 3.00 | £2.00 | open | - | 11363 | trade |
+| football | 07:30 | PSM Makassar v Persik Kediri | Under 1.5 Goals | back | taken | 4.50 | £5.44 | open | - | 64048 | trade |
+| football | 07:30 | PSM Makassar v Persik Kediri | Yes | back | taken | 1.67 | £21.02 | open | - | 2219 | trade |
+| football | 07:30 | Persiba Balikpapan v Persis Solo | Yes | back | taken | 1.81 | £22.41 | open | - | 2219 | trade |
+| football | 07:30 | Batavia FC v Persekat Kabupaten Tegal | Yes | back | taken | 1.84 | £13.87 | open | - | 2219 | trade |
+| football | 07:30 | Bojonegoro FC v Persika Karanganyar | No | back | taken | 1.86 | £11.38 | open | - | 2219 | trade |
+| football | 07:30 | Chattogram City v Fortis FC Limited | No | back | taken | 1.62 | £50.00 | open | - | 2219 | trade |
+| football | 07:30 | Brothers Union v Dhaka Abahani | Yes | back | taken | 1.83 | £8.69 | open | - | 2219 | trade |
+| football | 07:30 | Persiba Balikpapan v Persis Solo | Under 1.5 Goals | back | taken | 4.20 | £3.00 | open | - | 64048 | trade |
+| football | 07:30 | Persiba Bantul v Tri Brata Rafflesia FC | Yes | back | taken | 1.80 | £6.52 | open | - | 2219 | trade |
+| football | 07:30 | PSM Makassar v Persik Kediri | The Draw | back | taken | 3.60 | £5.10 | open | - | 11363 | trade |
+| football | 07:30 | Batavia FC v Persekat Kabupaten Tegal | The Draw | back | taken | 3.25 | £2.65 | open | - | 11363 | trade |
+| football | 07:30 | Brothers Union v Dhaka Abahani | Dhaka Abahani | back | taken | 1.51 | £2.00 | open | - | 11363 | trade |
+| football | 07:30 | Persiba Bantul v Tri Brata Rafflesia FC | Tri Brata Rafflesia FC | back | taken | 2.68 | £2.10 | open | - | 11363 | trade |
+| football | 07:30 | Persikotas Nusantara v Persikota Tangerang | Persikota Tangerang | back | taken | 2.68 | £2.00 | closed at 3.05, waiting for the result | - | 11363 | trade |
+| football | 07:30 | Chattogram City v Fortis FC Limited | Fortis FC Limited | back | taken | 1.17 | £9.63 | closed at 1.19, waiting for the result | - | 11363 | trade |
+| football | 07:30 | Persiba Balikpapan v Persis Solo | Persis Solo | lay | taken | 1.80 | £40.42 | open | - | 3328 | bet |
+| football | 07:30 | Persikotas Nusantara v Persikota Tangerang | Under 2.5 Goals | back | offered | 2.30 | £4.89 | open | - | 57176 | bet |
+| football | 07:32 | PSM Makassar v Persik Kediri | Under 3.5 Goals | back | offered | 1.47 | £5.71 | open | - | 63937 | bet |
+| football | 07:36 | PSM Makassar v Persik Kediri | Over 1.5 Goals | lay | offered | 2.88 | £7.19 | open | - | 66251 | bet |
 
-Today's total: +£106.13 on 66 settled of 68 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£53.74, bank now £1,918.04, skipped 168.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£108.68 on 67 settled, £1,696 staked (+6.4 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£325.91 on 381 settled, £11,839 staked (+2.8 per £100).
+Today's total: +£96.39 on 67 settled of 105 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£63.49, bank now £1,908.29, skipped 171.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£98.94 on 68 settled, £1,706 staked (+5.8 per £100), 38 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£316.17 on 382 settled, £11,849 staked (+2.7 per £100).
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 1 paper trades on 2026-12-08, +£24.50 settled; since start 36, +£118.38; gate 36 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves -£45.47 / +£163.85).
