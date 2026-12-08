@@ -66,8 +66,8 @@
 | 2026-12-08 | PLTR | buy | 13 | 183.828462 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
 | 2026-12-08 | CSCO | buy | 21 | 118.12 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
 | 2026-12-08 | SNOW | buy | 8 | 299.96 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
-| 2026-12-08 | TSLA | sell | 6 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-08 | KO | sell | 25 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-08 | ORCL | sell | 25 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-08 | GME | sell | 98 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-08 | XOM | sell | 15 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-08 | TSLA | sell | 6 | 364.89 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-08 | KO | sell | 25 | 96.9408 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-08 | ORCL | sell | 25 | 97.37 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-08 | GME | sell | 98 | 25.469183 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-08 | XOM | sell | 15 | 163.202667 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
