@@ -1,4 +1,4 @@
-# Paper record: trades against bets - Tue 08 Dec 2026 19:47 UK
+# Paper record: trades against bets - Tue 08 Dec 2026 20:09 UK
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-08 19:38 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - WATCH-1: forward 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear), 71 of 1000, +418.32 per £100, halves +18.5, +9.2 / +26.2 days
