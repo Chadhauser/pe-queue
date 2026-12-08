@@ -1,4 +1,4 @@
-# Paper record: trades against bets - Tue 08 Dec 2026 07:11 UK
+# Paper record: trades against bets - Tue 08 Dec 2026 07:21 UK
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-08 06:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - M765-FB1: forward 18 of 100, +20.41, +11.3 per £100, halves +1.0 / +21.6, 2 days
