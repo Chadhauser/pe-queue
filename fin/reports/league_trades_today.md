@@ -25,4 +25,4 @@
 | 2026-12-07 | ORCL | sell | 26 | 93.691154 | 96.92 | time | -83.95 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-07 | RIVN | sell | 208 | 11.98 | 11.69 | time | 60.32 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-07 | ARM | sell | 16 | 153.353125 | 154.60625 | time | -20.05 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-08 | TLT | buy | 30 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-08 | TLT | buy | 30 | 80.937 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
