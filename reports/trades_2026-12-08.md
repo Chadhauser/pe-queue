@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 272 rules on paper, 57 settled today, today's result +£131.85; 1 promoted to the shortlist so far.
+Search book: 272 rules on paper, 58 settled today, today's result +£144.59; 1 promoted to the shortlist so far.
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -69,11 +69,11 @@ Search book: 272 rules on paper, 57 settled today, today's result +£131.85; 1 p
 | football | 02:18 | Racing United FC v Cavalier | Under 2.5 Goals | back | taken | 1.05 | £50.00 | level | £0.00 | 11674 | trade |
 | football | 02:21 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 1.19 | £50.00 | won | +£4.99 | 11037 | trade |
 | tennis | 02:35 | Yingqun Sun v Nanari Katsumi | Yingqun Sun | back | taken | 1.12 | £50.00 | won | +£5.88 | 449 | bet |
-| tennis | 03:35 | Dellavedova v Vales | Matthew Dellavedova | back | taken | 1.26 | £50.00 | open | - | 627 | bet |
+| tennis | 03:35 | Dellavedova v Vales | Matthew Dellavedova | back | taken | 1.26 | £50.00 | won | +£12.74 | 627 | bet |
 | tennis | 03:40 | Delaney v Seongc Hong | Seongchan Hong | back | taken | 1.35 | £50.00 | open | - | 627 | bet |
 | tennis | 04:10 | Delaney v Seongc Hong | Seongchan Hong | back | taken | 1.16 | £6.21 | open | - | 449 | bet |
 
-Today's total: +£129.30 on 56 settled of 59 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£142.04 on 57 settled of 59 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£32.99, bank now £1,938.79, skipped 168.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£131.85 on 57 settled, £1,466 staked (+9.0 per £100), 3 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£349.07 on 371 settled, £11,609 staked (+3.0 per £100).
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£144.59 on 58 settled, £1,516 staked (+9.5 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£361.81 on 372 settled, £11,659 staked (+3.1 per £100).
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 1 paper trades on 2026-12-08, +£24.50 settled; since start 36, +£118.38; gate 36 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves -£45.47 / +£163.85).
