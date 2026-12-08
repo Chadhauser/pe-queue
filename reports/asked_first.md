@@ -1,6 +1,6 @@
 ALL RECORDING, nothing needs you
-As of 08 Dec 07:47 UK. The asker checks 82 things every 5 min, plus 44 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 6.5 GB at 00:05Z; biggest process 5.3 GB (cache.py) at 00:05Z; kills: 0 server-wide, 0 inside a capped box; swap 2.3 GB. Research is capped at 10 GB (order 741).
+As of 08 Dec 08:07 UK. The asker checks 82 things every 5 min, plus 44 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 6.5 GB at 00:05Z; biggest process 5.3 GB (cache.py) at 00:05Z; kills: 0 server-wide, 0 inside a capped box; swap 2.2 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 11 breakdowns (0 critical, 11 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: s755fbou 3 h 22 min. Missed target: s755fbou (noticed after 182.9 min (target 30); fixed after 202.7 min (target 60)).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): afevents, brain_stats, espn, gs2b, v3_recorder, xgstats.
 Daily (the last line of each day; today updates every pass):
@@ -29,16 +29,16 @@ COULD NOT FIX
 - none
 
 NEXT 3 HOURS
-- football: 14 events start (first 08:30). Recorded now, of those inside each feed's window: fast stream 10/10; order book 14/14; extra market types 9/9
-- tennis: 13 events start (first 07:50). Recorded now, of those inside each feed's window: tennis prices 13/13
-- cricket: 1 events start (first 08:00). Recorded now, of those inside each feed's window: cricket prices 1/1
+- football: 28 events start (first 08:30). Recorded now, of those inside each feed's window: fast stream 12/12; order book 14/14; extra market types 9/9
+- tennis: 11 events start (first 09:00). Recorded now, of those inside each feed's window: tennis prices 11/11
+- cricket: 1 events start (first 11:00). Recorded now, of those inside each feed's window: cricket prices 1/1
 - In play now (football match odds): fast stream 1/1; order book 1/1
-- For information (they do not list every match): Smarkets 0/14; Matchbook 4/14; live facts 9/9
+- For information (they do not list every match): Smarkets 0/28; Matchbook 4/28; live facts 9/9
 - Kick-offs in the last 3 h: 1 of 1 football matches had a stream price at the off (1 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
-- 05 Dec: 330 on time, 0 late, 1 MISSED (0 of them T1 picks); worst start +0.1 s past due; stops and restarts 0
+- 05 Dec: 328 on time, 0 late, 1 MISSED (0 of them T1 picks); worst start +0.1 s past due; stops and restarts 0
 - 06 Dec: 260 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 07 Dec: 108 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 08 Dec: 3 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
@@ -49,4 +49,4 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 47/100 connections, up since 03 Dec 05:29; disk 587 GB free; memory 13.9 GB free; clock synced yes (+0.0 s v Betfair); Betfair login 07:37.
+Checks: database 47/100 connections, up since 03 Dec 05:29; disk 587 GB free; memory 11.7 GB free; clock synced yes (+0.0 s v Betfair); Betfair login 07:37.
