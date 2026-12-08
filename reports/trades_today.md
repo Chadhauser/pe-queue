@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 272 rules on paper, 60 settled today, today's result +£162.71; 1 promoted to the shortlist so far.
+Search book: 272 rules on paper, 67 settled today, today's result +£108.68; 1 promoted to the shortlist so far.
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -72,16 +72,17 @@ Search book: 272 rules on paper, 60 settled today, today's result +£162.71; 1 p
 | tennis | 03:35 | Dellavedova v Vales | Matthew Dellavedova | back | taken | 1.26 | £50.00 | won | +£12.74 | 627 | bet |
 | tennis | 03:40 | Delaney v Seongc Hong | Seongchan Hong | back | taken | 1.35 | £50.00 | won | +£17.15 | 627 | bet |
 | tennis | 04:10 | Delaney v Seongc Hong | Seongchan Hong | back | taken | 1.16 | £6.21 | won | +£0.97 | 449 | bet |
-| tennis | 05:26 | Olga Danilova v Mio Mushika | Olga Danilova | back | taken | 1.32 | £43.01 | open | - | 627 | bet |
-| football | 05:30 | The Dream Team v National United SC | Over 0.5 Goals | both sides | offered | 1.03 | £6.99 | open | - | 11185 | trade |
+| tennis | 05:26 | Olga Danilova v Mio Mushika | Olga Danilova | back | taken | 1.32 | £43.01 | lost | -£43.01 | 627 | bet |
+| football | 05:30 | The Dream Team v National United SC | Over 0.5 Goals | both sides | offered | 1.03 | £6.99 | won | +£0.27 | 11185 | trade |
 | football | 05:30 | The Dream Team v National United SC | Over 3.5 Goals | lay | taken | 2.38 | £7.06 | open | - | 68809 | trade |
-| football | 05:30 | The Dream Team v National United SC | Over 1.5 Goals | lay | taken | 1.16 | £73.89 | open | - | 69405 | trade |
-| tennis | 06:06 | Spe Johnson v Ma Sharipov | Marat Sharipov | back | taken | 1.17 | £50.00 | open | - | 449 | bet |
-| football | 06:20 | The Dream Team v National United SC | Over 1.5 Goals | lay | taken | 1.16 | £19.62 | open | - | 64100 | trade |
-| football | 06:20 | The Dream Team v National United SC | Over 2.5 Goals | back | taken | 1.51 | £2.80 | open | - | 58455 | bet |
-| football | 06:20 | The Dream Team v National United SC | Under 1.5 Goals | back | taken | 5.60 | £6.06 | open | - | 65834 | trade |
+| football | 05:30 | The Dream Team v National United SC | Over 1.5 Goals | lay | taken | 1.16 | £73.89 | lost | -£11.82 | 69405 | trade |
+| tennis | 06:06 | Spe Johnson v Ma Sharipov | Marat Sharipov | back | taken | 1.17 | £50.00 | won | +£8.33 | 449 | bet |
+| football | 06:20 | The Dream Team v National United SC | Over 1.5 Goals | lay | taken | 1.16 | £19.62 | lost | -£3.14 | 64100 | trade |
+| football | 06:20 | The Dream Team v National United SC | Under 1.5 Goals | back | taken | 5.60 | £6.06 | lost | -£6.06 | 65834 | trade |
+| football | 06:20 | The Dream Team v National United SC | Over 2.5 Goals | back | taken | 1.51 | £2.80 | won | +£1.40 | 58455 | bet |
+| tennis | 06:59 | Purcell v Jame Trotter | Max Purcell | back | taken | 1.18 | £50.00 | open | - | 449 | bet |
 
-Today's total: +£160.16 on 59 settled of 67 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£32.99, bank now £1,938.79, skipped 168.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£162.71 on 60 settled, £1,573 staked (+10.3 per £100), 8 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£379.94 on 374 settled, £11,715 staked (+3.2 per £100).
+Today's total: +£106.13 on 66 settled of 68 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£53.74, bank now £1,918.04, skipped 168.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£108.68 on 67 settled, £1,696 staked (+6.4 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£325.91 on 381 settled, £11,839 staked (+2.8 per £100).
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 1 paper trades on 2026-12-08, +£24.50 settled; since start 36, +£118.38; gate 36 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves -£45.47 / +£163.85).
