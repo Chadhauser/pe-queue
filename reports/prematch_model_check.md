@@ -1,6 +1,6 @@
 # The fair-price model before the start: accuracy on eight seasons (accuracy only, never money)
 
-Built 08 Dec 2026 00:09 UTC by /root/pe-sports/grid/prematch.py. Data: api-football results, 29 leagues, 104,238 matches; expected goals from 2023.
+Built 08 Dec 2026 06:05 UTC by /root/pe-sports/grid/prematch.py. Data: api-football results, 29 leagues, 104,238 matches; expected goals from 2023.
 Coefficients fitted on 2017-2021 only, so 2022-2025 are out of sample. Lower 'miss score' (log loss) is better; 'base' = always the average home/draw/away split.
 
 | Year | Matches | Result miss score: model | base | Over 2.5 miss score: model | base | Most likely result right | |
