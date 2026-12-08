@@ -1,9 +1,9 @@
-# Forward paper - Tuesday 08 December 2026, 14:22 UTC
+# Forward paper - Tuesday 08 December 2026, 14:40 UTC
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-08 11:44 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- WATCH-1: forward 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear), 40 of 1000, +94.30 per £100, halves +7.9, -13.0 / +27.6 days
-- Way 3511: forward 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1), 250 of 100 (count met, but on 3 days only: halves not yet a fair test), +628.80 per £100, halves +7.3, +4.4 / +10.2 days
-- M765-FB1: forward 4,875 matches 2024-26, +1.8, 18 of 100, +20.41 per £100, halves +11.3, +1.0 / +21.6 days
+**Shortlist first** (reports/shortlist.md, updated 2026-12-08 14:36 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- WATCH-1: forward 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear), 53 of 1000, +459.75 per £100, halves +27.5, -11.2 / +56.3 days
+- Way 3511: forward 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1), 269 of 100 (count met, but on 3 days only: halves not yet a fair test), +875.48 per £100, halves +9.4, +3.3 / +15.7 days
+- M765-FB1: forward 4,875 matches 2024-26, +1.8, 19 of 100, +10.41 per £100, halves +5.5, +1.0 / +9.5 days
 - M765-FB3: forward 148 matches 2024-26, +8.5, 0 of 100, +0.00 per £100, halves -, - / - days
 - M765-FB2: forward 894 matches 2024-26, +4.5, 0 of 100, +0.00 per £100, halves -, - / - days
 - 784 draw offer: forward 128 unseen recorded-day orders, +8.7 (luck line 14.2: NOT clear), judgement only, - per £100, halves -, - days
@@ -17,7 +17,7 @@ Wide book restarted 07 Dec 2026 19:50 UK (order 792); trades and totals count fr
 
 Counted from the paper trades (grid.paper_trades), written every 10 minutes from the day's recorded prices by the same one test. Proof gate: the way's bar of settled paper orders (1,000 for a way that backs selections priced 5.0 or longer, 100 for every other way), profit after commission overall and in each half, in line with the test, then Peter's yes. The same bet given by two ways is counted for each way. Paper only.
 
-**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 22 paper trades on 2026-12-08, +£365.87 settled; since start 57, +£459.75; gate 53 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves -£79.73 / +£539.48).
+**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 23 paper trades on 2026-12-08, +£365.87 settled; since start 58, +£459.75; gate 53 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves -£79.73 / +£539.48).
 
 **272 ways on forward paper as candidates** (156 distinct effects). Columns: way | label | who pays | bar | orders | settled | profit | first half | second half.
 
