@@ -1,6 +1,6 @@
-# Forward paper - Tuesday 08 December 2026, 04:09 UTC
+# Forward paper - Tuesday 08 December 2026, 05:02 UTC
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-08 03:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-08 04:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - M765-FB1: forward 18 of 100, +20.41, +11.3 per £100, halves +1.0 / +21.6, 2 days
 - M765-FB2: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
 - M765-FB3: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 272 rules on paper, 56 settled today, today's result +£125.97; 1 promoted to the shortlist so far.
+Search book: 272 rules on paper, 57 settled today, today's result +£131.85; 1 promoted to the shortlist so far.
 
 **ORDER 775 (Peter, 6 Dec 2026): forward paper is never empty.** Every way that passes the league's test (300+ filled orders, profit after commission in both halves) is on forward paper the same day as a CANDIDATE, with one line saying who pays. A way whose trade is a lay at 5.0 or longer is barred (listed below, not traded), and no single lay at 5.0 or longer is ever placed on paper. The 21 Nov entry rule (three slices, fluke bar) now decides what a way is CALLED, not whether it is papered: no way here has passed it, so every one is a candidate, and nothing is proven. The gate to real money is unchanged.
 
@@ -112,6 +112,7 @@ Counted from the paper trades (grid.paper_trades), written every 10 minutes from
 | 69840: On Betfair, in football over under 55 markets, back a selection rated a 80-90% chance 1 hour before and lay it again 2 minutes before. | candidate | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 100 | 3 | 3 | -£97.47 | +£2.53 | -£100.00 |
 | 70359: On Betfair, in football over or under 3.5 goals markets, lay every selection rated a 40-50% chance 1 hour before and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 3 | 3 | -£47.82 | -£11.49 | -£36.33 |
 | 47: In football match result markets, ten minutes before the start, when at least 80% of the money waiting at the best prices wants to back a selection, back it and lay it back thirty seconds before the start. | candidate - outsider backs, needs 1,000 | Late layers stand against the side informed money is queuing to back and are slow to move their price. | 1,000 | 2 | 2 | +£36.59 | +£36.71 | -£0.12 |
+| 449: On Betfair, in tennis match result markets, back every selection rated a 80-90% chance in the middle third of play and hold it to the result. | candidate | In-play tennis punters over-react to a single break, so the price of the player behind swings too far. | 100 | 3 | 2 | +£12.74 | +£6.86 | +£5.88 |
 | 501: On Betfair, in football match result markets, back every selection rated a 60-70% chance in the middle third of play and hold it to the result. | candidate | Match-result punters over-react to early play and to big names, so prices in this band are a little wrong. | 100 | 2 | 2 | +£48.51 | +£24.99 | +£23.52 |
 | 670: On Betfair, in football match result markets, back every selection rated a 40-50% chance in the first third of play and hold it to the result. | candidate | Match-result punters over-react to early play and to big names, so prices in this band are a little wrong. | 100 | 2 | 2 | +£87.45 | +£69.58 | +£17.87 |
 | 972: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 90-100% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 2 | 2 | -£30.47 | -£31.94 | +£1.47 |
@@ -147,7 +148,6 @@ Counted from the paper trades (grid.paper_trades), written every 10 minutes from
 | 72098: On Betfair, in football correct score markets, back every selection rated a 20-30% chance 1 hour before and hold it to the result. | candidate | Correct-score layers price the common scores loosely when the market is thin, so these selections start too long. | 100 | 2 | 2 | -£16.10 | +£33.90 | -£50.00 |
 | 43: In British and Irish horse racing win markets, two minutes before the start, when at least 80% of the money waiting at the best prices wants to back a selection, back it and lay it back thirty seconds before the start. | candidate - outsider backs, needs 1,000 | Late layers stand against the side informed money is queuing to back and are slow to move their price. | 1,000 | 1 | 1 | -£3.45 | - | - |
 | 274: In football over or under 4.5 goals markets with under £2,000 matched, ten minutes before the start, offer to back and to lay the same selection when the gap is up to 2 ticks, and clear what is left one minute before the start. | candidate | Impatient correct-score traders who cross the gap rather than wait pay it to whoever rests both sides. | 100 | 1 | 1 | -£21.28 | - | - |
-| 449: On Betfair, in tennis match result markets, back every selection rated a 80-90% chance in the middle third of play and hold it to the result. | candidate | In-play tennis punters over-react to a single break, so the price of the player behind swings too far. | 100 | 2 | 1 | +£6.86 | - | - |
 | 627: On Betfair, in tennis match result markets, back every selection rated a 70-80% chance in the first third of play and hold it to the result. | candidate | In-play tennis punters over-react to a single break, so the price of the player behind swings too far. | 100 | 3 | 1 | -£50.00 | - | - |
 | 1938: On Betfair, in football over or under 2.5 goals markets, lay a selection rated a 50-60% chance 2 minutes before and back it again in the middle third of play. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 1 | 1 | +£1.57 | - | - |
 | 2413: On Betfair, in British and Irish horse racing win markets, lay every selection rated a 20-30% chance 10 minutes before and hold it to the result. | candidate | Racing backers over-pay for long shots and under-pay for short prices (the favourite-long-shot bias), and the late market overshoots. | 100 | 1 | 1 | +£14.41 | - | - |
@@ -381,4 +381,4 @@ Taken off paper since the restart:
 - way 69696: On Betfair, in football over or under 1.5 goals markets, back a selection rated a 20-30% chance 1 hour before and lay it again 2 minutes before. Off paper since 08 Dec 2026: failed on forward paper: 152 settled, £49.52.
 
 341 earlier rules went off paper before the wide book's restart (07 Dec 2026 19:50 UK); their record is archived in paper_archive.*_to_21nov and paper_archive.*_21nov_to_7dec, not shown.
-Since the wide book's restart (07 Dec 2026 19:50 UK), each distinct bet once: +£343.19 on 370 settled (pinned ways' earlier orders not included).
+Since the wide book's restart (07 Dec 2026 19:50 UK), each distinct bet once: +£349.07 on 371 settled (pinned ways' earlier orders not included).

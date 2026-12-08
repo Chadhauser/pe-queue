@@ -1,6 +1,6 @@
 # Paper trades 2026-12-08 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-08 03:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-08 04:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - M765-FB1: forward 18 of 100, +20.41, +11.3 per £100, halves +1.0 / +21.6, 2 days
 - M765-FB2: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
 - M765-FB3: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 272 rules on paper, 56 settled today, today's result +£125.97; 1 promoted to the shortlist so far.
+Search book: 272 rules on paper, 57 settled today, today's result +£131.85; 1 promoted to the shortlist so far.
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -27,9 +27,9 @@ Search book: 272 rules on paper, 56 settled today, today's result +£125.97; 1 p
 | football | 00:12 | Blooming Santa Cruz v Real Potosi | Under 2.5 Goals | back | taken | 1.21 | £50.00 | level | £0.00 | 11674 | trade |
 | football | 00:12 | SV La Fama v SV Britannia | Over 1.5 Goals | lay | offered | 2.56 | £32.05 | won | +£31.41 | 66825 | bet |
 | football | 00:18 | Blooming Santa Cruz v Real Potosi | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 1401 | bet |
+| football | 00:20 | SV La Fama v SV Britannia | Under 1.5 Goals | back | taken | 5.40 | £2.21 | won | +£0.95 | 65834 | trade |
 | football | 00:20 | SV La Fama v SV Britannia | Over 2.5 Goals | back | taken | 1.47 | £15.25 | lost | -£15.25 | 58455 | bet |
 | football | 00:20 | SV La Fama v SV Britannia | Over 1.5 Goals | lay | taken | 1.21 | £2.00 | won | +£0.23 | 64100 | trade |
-| football | 00:20 | SV La Fama v SV Britannia | Under 1.5 Goals | back | taken | 5.40 | £2.21 | won | +£0.95 | 65834 | trade |
 | football | 00:21 | Nacional Potosi v San Antonio Bulo Bulo | Nacional Potosi | back | taken | 1.10 | £50.00 | won | +£4.90 | 1397 | bet |
 | football | 00:22 | Blooming Santa Cruz v Real Potosi | 0 - 0 | back | taken | 3.05 | £5.71 | lost | -£5.71 | 11065 | trade |
 | football | 00:23 | Blooming Santa Cruz v Real Potosi | Over 1.5 Goals | lay | taken | 3.20 | £4.50 | won | +£1.75 | 10902 | trade |
@@ -55,8 +55,8 @@ Search book: 272 rules on paper, 56 settled today, today's result +£125.97; 1 p
 | football | 01:11 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 2.42 | £28.98 | won | +£14.50 | 11016 | trade |
 | football | 01:11 | SV La Fama v SV Britannia | Over 1.5 Goals | lay | taken | 1.99 | £17.10 | won | +£0.20 | 10890 | trade |
 | football | 01:21 | Racing United FC v Cavalier | Over 0.5 Goals | lay | taken | 2.22 | £5.77 | won | +£1.54 | 11127 | trade |
-| football | 01:21 | SV La Fama v SV Britannia | Under 1.5 Goals | back | taken | 1.87 | £12.21 | lost | -£7.66 | 11028 | trade |
 | football | 01:21 | SV La Fama v SV Britannia | Over 1.5 Goals | lay | taken | 2.14 | £10.67 | lost | -£7.60 | 10893 | trade |
+| football | 01:21 | SV La Fama v SV Britannia | Under 1.5 Goals | back | taken | 1.87 | £12.21 | lost | -£7.66 | 11028 | trade |
 | football | 01:26 | SV La Fama v SV Britannia | Under 2.5 Goals | back | taken | 1.26 | £50.00 | won | +£12.74 | 1167 | bet |
 | football | 01:31 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 1.88 | £27.58 | won | +£3.04 | 11022 | trade |
 | football | 01:41 | Racing United FC v Cavalier | Over 1.5 Goals | lay | taken | 2.56 | £32.05 | won | +£17.27 | 10890 | trade |
@@ -68,11 +68,12 @@ Search book: 272 rules on paper, 56 settled today, today's result +£125.97; 1 p
 | football | 02:16 | Racing United FC v Cavalier | Under 2.5 Goals | back | taken | 1.04 | £50.00 | won | +£1.96 | 1401 | bet |
 | football | 02:18 | Racing United FC v Cavalier | Under 2.5 Goals | back | taken | 1.05 | £50.00 | level | £0.00 | 11674 | trade |
 | football | 02:21 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 1.19 | £50.00 | won | +£4.99 | 11037 | trade |
-| tennis | 02:35 | Yingqun Sun v Nanari Katsumi | Yingqun Sun | back | taken | 1.12 | £50.00 | open | - | 449 | bet |
+| tennis | 02:35 | Yingqun Sun v Nanari Katsumi | Yingqun Sun | back | taken | 1.12 | £50.00 | won | +£5.88 | 449 | bet |
 | tennis | 03:35 | Dellavedova v Vales | Matthew Dellavedova | back | taken | 1.26 | £50.00 | open | - | 627 | bet |
 | tennis | 03:40 | Delaney v Seongc Hong | Seongchan Hong | back | taken | 1.35 | £50.00 | open | - | 627 | bet |
+| tennis | 04:10 | Delaney v Seongc Hong | Seongchan Hong | back | taken | 1.16 | £6.21 | open | - | 449 | bet |
 
-Today's total: +£123.42 on 55 settled of 58 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£129.30 on 56 settled of 59 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£32.99, bank now £1,938.79, skipped 168.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£125.97 on 56 settled, £1,416 staked (+8.9 per £100), 3 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£343.19 on 370 settled, £11,559 staked (+3.0 per £100).
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£131.85 on 57 settled, £1,466 staked (+9.0 per £100), 3 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£349.07 on 371 settled, £11,609 staked (+3.0 per £100).
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 1 paper trades on 2026-12-08, +£24.50 settled; since start 36, +£118.38; gate 36 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves -£45.47 / +£163.85).
