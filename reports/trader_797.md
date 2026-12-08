@@ -1,0 +1,59 @@
+# Trader 797: what every rule is worth a month, and six trader lanes
+
+**Bottom line.** The rules on the shortlist itself are worth about **£220 a month at £50 a trade (£225 uncapped by us)**. Every shortlist and bench rule added together, if every one held, comes to **£6,700 a month (£7,092 uncapped)**, but more than half of that is one rule (GRY-FP2) whose profit comes from 16 outsider placings and turns negative when the 5 best winners are removed. Without it: **£2,631 (£2,999)**. Peter was right: this is a pathetic amount, and **lifting the £50 cap would hardly change it.** The limit is the market, not the cap: a typical order can take only about £8 at risk (10% of the money on offer at that price, at that moment) in the thin first-half goals and both-teams-to-score books the grid found. The £10,000 target needs markets with money in them. That is what the six lanes below are for, worked in order of money in the market.
+
+**Paper only.** No order call anywhere; nothing in /root/pe-real; no lay at 5.0 or longer. All money below is paper.
+
+## Part 1: pounds a month on every rule (counted 2026-12-08T11:44 UTC; 21 sized, 1 not)
+
+| Rule | Orders a month | £ at risk per order: £50 cap / uncapped | Edge per £100 (unseen) | £ a month at £50 | Uncapped |
+|---|---|---|---|---|---|
+| GRY-FP2 | 9,125 | £5.2 / £5.2 | +8.57 | £4,069 | £4,093 |
+| RAC-FP2 | 2,090 | £15.2 / £18.0 | +3.31 | £1,053 | £1,244 |
+| RAC-FP1 | 1,006 | £25.5 / £33.9 | +1.44 | £369 | £491 |
+| BENCH-10 | 1,617 | £5.5 / £5.5 | +3.12 | £276 | £278 |
+| BENCH-05 | 1,169 | £14.5 / £17.2 | +0.80 | £136 | £162 |
+| BENCH-03 | 1,081 | £7.7 / £7.8 | +1.67 | £138 | £141 |
+| BENCH-04 | 544 | £6.0 / £6.2 | +4.00 | £131 | £134 |
+| BENCH-11 | 1,447 | £8.6 / £8.9 | +0.86 | £106 | £110 |
+| WATCH-1 | 654 | £6.1 / £6.1 | +2.40 | £96 | £96 |
+| the other 12 (Way 3511, M765-FB1, BENCH-06, XX-RC1, BENCH-02, BENCH-01, XX-RC2, BENCH-07, M765-FB3, GRY-FP1, BENCH-09, BENCH-08) | 4,162 | - | - | £324 | £342 |
+| 784 draw offer | 778 | not sized: an offer fills only through traded volume, not recorded per order | +8.70 | - | - |
+| **All 21 sized rules, if every one held** | **22,895** | | | **£6,700** | **£7,092** |
+
+**How proven the big three are (read before believing the total):** GRY-FP2 is NOT clear of its luck line (z 1.59 v 2.95) and is -18.2 per £100 on its first 79 forward orders; RAC-FP2 sits at its luck line and is -7.0 on its first 34 forward orders; RAC-FP1 is NOT clear (z 1.87 v 3.30). None of the 21 has passed the gate. Every rule's own row, with this column, is in [shortlist.md](shortlist.md), sorted by pounds a month.
+
+## Part 2: the trader's lanes (each a separate session, two at a time; rows fill in as they land)
+
+| Lane | Who pays | Versions tried | Best on unseen (n, per £100, halves, luck line) | £ a month £50 / uncapped | Verdict |
+|---|---|---|---|---|---|
+| L1 Cross-exchange lag | - | - | running or queued (queue780) | - | pending |
+| L2 After a goal | - | - | running or queued (queue780) | - | pending |
+| L3 Racing, the big pool | - | - | running or queued (queue780) | - | pending |
+| L4 Selling time in liquid goals markets | - | - | running or queued (queue780) | - | pending |
+| L5 Where the crowd is | - | - | running or queued (queue780) | - | pending |
+| L6 Tennis point swings | - | - | running or queued (queue780) | - | pending |
+
+## Part 3: sceptic checks on part 1 (what could make these pounds wrong)
+
+| Check | Result | Evidence |
+|---|---|---|
+| Sum is overstated: FB1, BENCH-03/04/05/10 all lay first-half over 0.5 at 0-0 in the same matches | PASS with caveat: they use different minutes (20-24 to 35-39) or price bands, so different quotes; but they stack risk on the same goal. Treat the total as a ceiling | frozen_rules.json minute/price fields |
+| Money counted only at the best price, 10% of it | conservative by design (rule 797a); deeper levels ignored | pounds797.py risk_of() |
+| Edge = history/unseen figure, not forward paper | forward samples are 0-34 orders, too few to price; the unseen edge is the honest number | shortlist.md evidence column |
+| Money sized from the wrong moment | FOUND and FIXED: the first run sized each football order from the minute-column snapshot; a hand check (Western Sydney v Adelaide, 20 Nov, FB1 lay at 2.72) showed the rule took the next snapshot (£85 on offer, not £251). Now each order is sized from the snapshot showing its exact price: FB1 204 of 204 matched; FB3, BENCH-02/06/07/08 (priced off mid) use the nearest snapshot and say so | book_snap query in the log; pounds797.py |
+| Arithmetic | PASS, 15 hand-worked checks (stake, liability, £50 cap, nothing shown, negative edge) | `python3 test_pounds797.py` -> `15 checks PASS` |
+
+## Acceptance checklist (job 797)
+
+| # | Criterion | Result | Evidence |
+|---|---|---|---|
+| 1 | Every shortlist and bench rule has orders a month, money at its price, edge, £ a month at £50 and uncapped | PASS for 21 of 23; FB2 is stopped; 784 draw offer not sized (offers fill only through traded volume, not recorded per order) | pounds.json, pounds797.out |
+| 2 | shortlist.md carries the column permanently, sorted by it | PASS: shortlist.py v797 (backup shortlist.py.bak_797) reads pounds.json every hour | reports/shortlist.md header and 2nd column |
+| 3 | Whole shortlist worth a month stated plainly | PASS | bottom line above |
+| 4 | Lanes L1-L6 run as their own sessions, two at a time | RUNNING: queued 11:20 via enqueue780; L1 started first | queue780/status |
+| 5 | Part 3 sceptic pass on lane results | PENDING per lane: each lane session runs its own checks and lists them in its report | trader_797_L*.md |
+
+**What Peter must check:** nothing; paper only. The pounds count is redone once a day: the hourly shortlist starts pounds797.py in the background when pounds.json is over 24 hours old.
+
+_Rebuilt 2026-12-08 11:45 UTC by /root/pe-sports/trader797/build_report.py._
