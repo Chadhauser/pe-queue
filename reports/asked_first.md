@@ -1,14 +1,15 @@
-BROKEN NOW: s755fbou (last output 3 h 14 min ago (limit 30 min while events are on))
-As of 08 Dec 06:07 UK. The asker checks 82 things every 5 min, plus 44 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+ALL RECORDING, nothing needs you
+As of 08 Dec 06:27 UK. The asker checks 82 things every 5 min, plus 44 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 6.5 GB at 00:05Z; biggest process 5.3 GB (cache.py) at 00:05Z; kills: 0 server-wide, 0 inside a capped box; swap 2.1 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 13 breakdowns (0 critical, 13 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 6, live events 0, ESPN facts 0. Slowest fix: tennisscore 45 min. Missed target: s755fbou (still broken, 189 min).
+LAST 24 H: 13 breakdowns (0 critical, 13 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 6, live events 0, ESPN facts 0. Slowest fix: s755fbou 3 h 22 min. Missed target: s755fbou (noticed after 182.9 min (target 30); fixed after 202.7 min (target 60)).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): afevents, brain_stats, espn, gs2, gs2b, gs3, v3_recorder, xgstats.
 Daily (the last line of each day; today updates every pass):
-- Tue 08 Dec: 13 breakdowns (0 critical, 13 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 6, live events 0, ESPN facts 0. Slowest fix: tennisscore 45 min. Missed target: s755fbou (still broken, 189 min).
+- Tue 08 Dec: 13 breakdowns (0 critical, 13 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 6, live events 0, ESPN facts 0. Slowest fix: s755fbou 3 h 22 min. Missed target: s755fbou (noticed after 182.9 min (target 30); fixed after 202.7 min (target 60)).
 - Mon 07 Dec: 17 breakdowns (0 critical, 17 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 3, Smarkets 0, Matchbook 0, order book 67, live events 93, ESPN facts 0. Slowest fix: s755fbou 4 h 17 min. Missed target: papertrader (fixed after 89.2 min (target 60)); golfrec (fixed after 185.1 min (target 60)); s755fbou (noticed after 222.9 min (target 30); fixed after 257.9 min (target 60)). Fire drill: 3 freezes on purpose (0 missed a target); their minutes are inside the lost counts.
 - Sun 06 Dec: 7 breakdowns (0 critical, 7 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: league_py 3 h 35 min. Missed target: tennisscore (fixed after 60.1 min (target 60)); league_py (fixed after 215.0 min (target 60)).
 
 FIXED WITHOUT YOU (last 24 h)
+- Rule 755 football in-play over/under 0.5-4.5 lines on the 1- [minor]: broke 02:57, noticed 06:00, first fix 06:00, fixed 06:20 by a restart. MISSED: noticed after 182.9 min (target 30); fixed after 202.7 min (target 60).
 - WATCH-1: the machine watches every in-play football game wit [minor]: broke 23:00, noticed 23:07, first fix -, fixed 23:35 by came back by itself. On target.
 - Tennis live scores [minor]: broke 21:22, noticed 21:47, first fix -, fixed 22:07 by came back by itself. On target.
 - Tennis live scores [minor]: broke 20:50, noticed 21:15, first fix 21:15, fixed 21:17 by a restart. On target.
@@ -16,7 +17,6 @@ FIXED WITHOUT YOU (last 24 h)
 - WATCH-1: the machine watches every in-play football game wit [minor]: broke 19:45, noticed 19:55, first fix 19:55, fixed 19:57 by a restart. On target.
 - WATCH-1: the machine watches every in-play football game wit [minor]: broke 18:15, noticed 18:25, first fix 18:25, fixed 18:27 by a restart. On target.
 - WATCH-1: the machine watches every in-play football game wit [minor]: broke 17:30, noticed 17:37, first fix 17:37, fixed 17:40 by a restart. On target.
-- WATCH-1: the machine watches every in-play football game wit [minor]: broke 15:00, noticed 15:07, first fix 15:07, fixed 15:10 by a restart. On target.
 - 1 alarms were a recorder with nothing to record (idle), closed with no action and no data lost (not listed).
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 - 762 (05 Dec): desk was shown broken 37 h. It was running (heartbeat fresh); its only live rule, FADE, was stopped on 3 Dec by rule 755.
@@ -26,11 +26,12 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- s755fbou [first seen 08 Dec 06:00, new]: last output 3 h 14 min ago (limit 30 min while events are on). Tried: fix_tried: stopped its python process [898562, 1965752] so its own wrapper starts it fresh  / fix_failed: still not fresh 20 min after: stopped its python process [898562, 1965752] so it / fix_tried: stopped its python process [3813547, 3813548] so its own wrapper starts it fresh. Next: restarted, checking it came back.
+- none
+- Warnings, output still flowing (a repair session starts after 2 h): league_py repeat "#-# #:#:# #-#-# block ('football', 'MATCH_ODD"
 
 NEXT 3 HOURS
 - football: 10 events start (first 06:30). Recorded now, of those inside each feed's window: fast stream 1/1; order book 10/10; extra market types 1/1
-- tennis: 6 events start (first 06:30). Recorded now, of those inside each feed's window: tennis prices 6/6
+- tennis: 6 events start (first 07:05). Recorded now, of those inside each feed's window: tennis prices 6/6
 - cricket: 2 events start (first 07:30). Recorded now, of those inside each feed's window: cricket prices 2/2
 - For information (they do not list every match): Smarkets 0/10; Matchbook 3/10; live facts 1/1
 - Next 3 hours all covered on our feeds: yes
@@ -47,4 +48,4 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 48/100 connections, up since 03 Dec 05:29; disk 587 GB free; memory 14.0 GB free; clock synced yes (+0.4 s v Betfair); Betfair login 03:36.
+Checks: database 49/100 connections, up since 03 Dec 05:29; disk 587 GB free; memory 12.5 GB free; clock synced yes (+0.4 s v Betfair); Betfair login 03:36.
