@@ -1,6 +1,6 @@
 # Paper trades 2026-12-08 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-08 01:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-08 02:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - M765-FB1: forward 18 of 100, +20.41, +11.3 per £100, halves +1.0 / +21.6, 2 days
 - M765-FB2: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
 - M765-FB3: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
@@ -15,7 +15,7 @@ Search book: 272 rules on paper, 17 settled today, today's result +£54.73; 1 pr
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | football | 00:00 | Racing United FC v Cavalier | Yes | back | taken | 1.65 | £29.14 | open | - | 2219 | trade |
 | football | 00:00 | Racing United FC v Cavalier | Over 0.5 Goals | both sides | offered | 1.05 | £3.53 | open | - | 11185 | trade |
-| football | 00:00 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 4.70 | £5.00 | open | - | 64048 | trade |
+| football | 00:00 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 4.70 | £5.00 | closed at 1.54, waiting for the result | - | 64048 | trade |
 | football | 00:00 | Racing United FC v Cavalier | Over 1.5 Goals | lay | taken | 1.27 | £26.00 | open | - | 66004 | bet |
 | football | 00:00 | Racing United FC v Cavalier | Racing United FC | lay | taken | 2.26 | £6.20 | open | - | 66367 | trade |
 | football | 00:01 | Nacional Potosi v San Antonio Bulo Bulo | Nacional Potosi | both sides | offered | 1.48 | £50.34 | lost | -£2.66 | 311 | trade |
@@ -46,9 +46,9 @@ Search book: 272 rules on paper, 17 settled today, today's result +£54.73; 1 pr
 | football | 00:51 | SV La Fama v SV Britannia | Under 2.5 Goals | back | taken | 1.90 | £4.14 | open | - | 689 | bet |
 | football | 00:51 | SV La Fama v SV Britannia | Over 2.5 Goals | lay | taken | 2.10 | £3.75 | closed at 4.70, waiting for the result | - | 727 | trade |
 | football | 00:51 | SV La Fama v SV Britannia | Over 0.5 Goals | lay | taken | 1.80 | £4.18 | won | +£1.12 | 11127 | trade |
+| football | 00:58 | Racing United FC v Cavalier | Cavalier | lay | taken | 3.55 | £14.55 | won | +£14.26 | 1823 | trade |
 | football | 00:58 | Racing United FC v Cavalier | No | lay | taken | 2.50 | £28.34 | open | - | 3112 | trade |
 | football | 00:58 | Racing United FC v Cavalier | Over 1.5 Goals | lay | taken | 2.94 | £6.51 | won | +£6.38 | 3584 | trade |
-| football | 00:58 | Racing United FC v Cavalier | Cavalier | lay | taken | 3.55 | £14.55 | won | +£14.26 | 1823 | trade |
 | football | 00:58 | Racing United FC v Cavalier | Over 3.5 Goals | lay | offered | 3.15 | £23.26 | open | - | 65769 | bet |
 | football | 00:58 | Racing United FC v Cavalier | Any Other Away Win | back | offered | 20.00 | £1.14 | open | - | 4124 | bet |
 | football | 01:01 | Racing United FC v Cavalier | Home or Draw | back | taken | 1.54 | £9.22 | open | - | 9748 | bet |
@@ -59,10 +59,16 @@ Search book: 272 rules on paper, 17 settled today, today's result +£54.73; 1 pr
 | football | 01:21 | SV La Fama v SV Britannia | Under 1.5 Goals | back | taken | 1.87 | £12.21 | closed at 1.88, waiting for the result | - | 11028 | trade |
 | football | 01:26 | SV La Fama v SV Britannia | Under 2.5 Goals | back | taken | 1.26 | £50.00 | open | - | 1167 | bet |
 | football | 01:31 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 1.88 | £27.58 | closed at 1.69, waiting for the result | - | 11022 | trade |
-| football | 01:41 | Racing United FC v Cavalier | Over 1.5 Goals | lay | taken | 2.56 | £32.05 | open | - | 10890 | trade |
+| football | 01:41 | Racing United FC v Cavalier | Over 1.5 Goals | lay | taken | 2.56 | £32.05 | closed at 2.84, waiting for the result | - | 10890 | trade |
 | football | 01:46 | SV La Fama v SV Britannia | Under 2.5 Goals | back | taken | 1.10 | £44.30 | open | - | 1401 | bet |
+| football | 01:51 | Racing United FC v Cavalier | Over 1.5 Goals | lay | taken | 2.90 | £26.32 | closed at 2.94, waiting for the result | - | 10893 | trade |
+| football | 01:51 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 1.52 | £50.00 | closed at 1.52, waiting for the result | - | 11028 | trade |
+| football | 01:51 | SV La Fama v SV Britannia | Over 1.5 Goals | lay | taken | 4.10 | £7.62 | open | - | 10902 | trade |
+| football | 01:51 | SV La Fama v SV Britannia | Under 1.5 Goals | back | taken | 1.32 | £23.67 | open | - | 11037 | trade |
+| football | 02:16 | Racing United FC v Cavalier | Under 2.5 Goals | back | taken | 1.04 | £50.00 | open | - | 1401 | bet |
+| football | 02:18 | Racing United FC v Cavalier | Under 2.5 Goals | back | taken | 1.05 | £50.00 | closed at 1.05, waiting for the result | - | 11674 | trade |
 
-Today's total: +£54.73 on 17 settled of 48 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£14.97, bank now £1,986.75, skipped 167.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£54.73 on 17 settled, £555 staked (+9.9 per £100), 32 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£253.04 on 329 settled, £10,662 staked (+2.4 per £100).
+Today's total: +£54.73 on 17 settled of 54 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£14.97, bank now £1,986.75, skipped 168.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£54.73 on 17 settled, £555 staked (+9.9 per £100), 38 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£253.04 on 329 settled, £10,662 staked (+2.4 per £100).
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 1 paper trades on 2026-12-08, +£24.50 settled; since start 36, +£118.38; gate 36 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves -£45.47 / +£163.85).
