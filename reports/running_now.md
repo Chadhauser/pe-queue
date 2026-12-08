@@ -53,3 +53,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 792 started 19:48 UTC 07 Dec: reset session: 1 | pin 791 still running: 0
 793 queued (two-slot queue) 19:54 UTC 07 Dec: wide session alive: 2 | queue: 2026-12-07 19:52:01 alive 1 queued 0 started 0 
 794 started 19:58 UTC 07 Dec: chaser session: 1 | reset 792 running: 1 | wide 793: 2
+795 started 05:34 UTC 08 Dec: mismatch session: 1 | other sessions: 1796707814134_run_chaser_asset_fair_racing.job.rc run_chaser_asset_fair_racing.sh run_improver.sh run_mm795.sh signal  | last ended: chaser job zero_M765_FB3 session ended 2026-12-07 20:39 exit 0;chaser job bare_losers session ended 2026-12-07 20:58 exit 0;chaser job thin_rules session ended 2026-12-07 21:22 exit 0;
