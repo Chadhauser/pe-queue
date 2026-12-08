@@ -1,0 +1,23 @@
+2026-12-07 09:30:06 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-07 09:30:06 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-07 09:30:07 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-07 09:30:07 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-07 09:31:00 K2 entry started
+2026-12-07 09:31:08 K2 gap source: official open; 34 first-pass names, 5 qualify
+2026-12-07 09:31:10 K2 scanned 1627 legs [('CHPT', 'sell'), ('ADTN', 'sell'), ('FWDI', 'buy'), ('HNRG', 'buy'), ('UNIT', 'sell')]
+2026-12-07 09:35:05 ORB sell 38 QQQ ~644.86 stop 647.49 target 618.61 -> 200
+2026-12-07 09:35:08 POST /orders -> 403 {'available': '0', 'code': 40310000, 'existing_qty': '22', 'held_for_orders': '22', 'message': 'insufficient qty available for order (requested: 50, available: 
+2026-12-07 09:35:12 POST /orders -> 403 {'available': '0', 'code': 40310000, 'existing_qty': '12', 'held_for_orders': '12', 'message': 'insufficient qty available for order (requested: 50, available: 
+2026-12-07 09:38:23 ORB PROTECT fill 644.216842 risk 1.25x planned, kept 30 of 38 shares, stop/target order -> 200
+2026-12-07 15:58:02 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-07 15:59:02 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
+14:35:11 sell 38 market  filled filled 38 @ 644.216842 stop None limit None orb-QQQ-20261207
+14:38:23 buy 8 market  filled filled 8 @ 643.9375 stop None limit None orbtrim-QQQ-20261207
+14:38:23 buy 30 limit oco canceled filled 0 @ None stop None limit 618.61 orboco-QQQ-20261207-093823
+     leg buy 30 stop filled filled 30 @ 647.517 stop 647.49 limit None
+2026-06-17
+2026-07-29
+2026-09-16
+2026-10-28
+{'side': 'sell', 'qty': 38, 'ref': 644.86, 'range': [642.255, 647.485], 'R': 2.625, 'stop': 647.49, 'target': 618.61, 'status': 200, 'order_id': 'fbc64bc0-5e82-4cfe-b5bf-d797034781b2', 'protected': True, 'sym': 'QQQ', 'fill': 644.2168, 'qty_left': 30, 'trim': 8, 'oco_id': '4b292055-b3f4-4a75-ad0a-e3af83af3ee7'}
+exit=0 secs=1
