@@ -9,7 +9,7 @@
 - 784 draw offer: forward 128 unseen recorded-day orders, +8.7 (luck line 14.2: NOT clear), judgement only, - per £100, halves -, - days
 - Quiet-call trade: not built; -
 
-Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 1 promoted to the shortlist so far.
+Search book: 272 rules on paper, 1,023 settled today, today's result -£2,017.71; 1 promoted to the shortlist so far.
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -32,8 +32,8 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 00:20 | SV La Fama v SV Britannia | Under 1.5 Goals | back | taken | 5.40 | £2.21 | won | +£0.95 | 65834 | trade |
 | football | 00:21 | Nacional Potosi v San Antonio Bulo Bulo | Nacional Potosi | back | taken | 1.10 | £50.00 | won | +£4.90 | 1397 | bet |
 | football | 00:22 | Blooming Santa Cruz v Real Potosi | 0 - 0 | back | taken | 3.05 | £5.71 | lost | -£5.71 | 11065 | trade |
-| football | 00:23 | Blooming Santa Cruz v Real Potosi | Over 1.5 Goals | lay | taken | 3.20 | £4.50 | won | +£1.75 | 10902 | trade |
 | football | 00:23 | Blooming Santa Cruz v Real Potosi | Under 1.5 Goals | back | taken | 1.45 | £9.93 | won | +£1.74 | 11037 | trade |
+| football | 00:23 | Blooming Santa Cruz v Real Potosi | Over 1.5 Goals | lay | taken | 3.20 | £4.50 | won | +£1.75 | 10902 | trade |
 | football | 00:30 | Club Independiente Petrolero v The Strongest | The Strongest | back | taken | 1.13 | £50.00 | won | +£6.37 | 1081 | bet |
 | football | 00:32 | SV La Fama v SV Britannia | Under 2.5 Goals | lay | taken | 2.70 | £5.10 | lost | -£8.67 | 9442 | bet |
 | football | 00:33 | Blooming Santa Cruz v Real Potosi | Under 2.5 Goals | back | taken | 1.03 | £50.00 | won | +£1.47 | 972 | bet |
@@ -43,8 +43,8 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 00:46 | Racing United FC v Cavalier | Under 3.5 Goals | back | offered | 1.49 | £5.00 | won | +£2.40 | 63937 | bet |
 | football | 00:50 | Racing United FC v Cavalier | Cavalier | back | taken | 2.84 | £16.48 | lost | -£0.12 | 47 | trade |
 | football | 00:50 | Racing United FC v Cavalier | Over 1.5 Goals | lay | offered | 1.26 | £15.79 | won | +£15.47 | 66305 | bet |
-| football | 00:51 | SV La Fama v SV Britannia | Under 2.5 Goals | back | taken | 1.90 | £4.14 | won | +£3.65 | 689 | bet |
 | football | 00:51 | SV La Fama v SV Britannia | Over 2.5 Goals | lay | taken | 2.10 | £3.75 | won | +£2.03 | 727 | trade |
+| football | 00:51 | SV La Fama v SV Britannia | Under 2.5 Goals | back | taken | 1.90 | £4.14 | won | +£3.65 | 689 | bet |
 | football | 00:51 | SV La Fama v SV Britannia | Over 0.5 Goals | lay | taken | 1.80 | £4.18 | won | +£1.12 | 11127 | trade |
 | football | 00:58 | Racing United FC v Cavalier | Cavalier | lay | taken | 3.55 | £14.55 | won | +£14.26 | 1823 | trade |
 | football | 00:58 | Racing United FC v Cavalier | No | lay | taken | 2.50 | £28.34 | lost | -£42.51 | 3112 | trade |
@@ -55,16 +55,16 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 01:11 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 2.42 | £28.98 | won | +£14.50 | 11016 | trade |
 | football | 01:11 | SV La Fama v SV Britannia | Over 1.5 Goals | lay | taken | 1.99 | £17.10 | won | +£0.20 | 10890 | trade |
 | football | 01:21 | Racing United FC v Cavalier | Over 0.5 Goals | lay | taken | 2.22 | £5.77 | won | +£1.54 | 11127 | trade |
-| football | 01:21 | SV La Fama v SV Britannia | Under 1.5 Goals | back | taken | 1.87 | £12.21 | lost | -£7.66 | 11028 | trade |
 | football | 01:21 | SV La Fama v SV Britannia | Over 1.5 Goals | lay | taken | 2.14 | £10.67 | lost | -£7.60 | 10893 | trade |
+| football | 01:21 | SV La Fama v SV Britannia | Under 1.5 Goals | back | taken | 1.87 | £12.21 | lost | -£7.66 | 11028 | trade |
 | football | 01:26 | SV La Fama v SV Britannia | Under 2.5 Goals | back | taken | 1.26 | £50.00 | won | +£12.74 | 1167 | bet |
 | football | 01:31 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 1.88 | £27.58 | won | +£3.04 | 11022 | trade |
 | football | 01:41 | Racing United FC v Cavalier | Over 1.5 Goals | lay | taken | 2.56 | £32.05 | won | +£17.27 | 10890 | trade |
 | football | 01:46 | SV La Fama v SV Britannia | Under 2.5 Goals | back | taken | 1.10 | £44.30 | won | +£4.34 | 1401 | bet |
 | football | 01:51 | Racing United FC v Cavalier | Over 1.5 Goals | lay | taken | 2.90 | £26.32 | won | +£0.35 | 10893 | trade |
 | football | 01:51 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 1.52 | £50.00 | level | £0.00 | 11028 | trade |
-| football | 01:51 | SV La Fama v SV Britannia | Over 1.5 Goals | lay | taken | 4.10 | £7.62 | lost | -£23.62 | 10902 | trade |
 | football | 01:51 | SV La Fama v SV Britannia | Under 1.5 Goals | back | taken | 1.32 | £23.67 | lost | -£23.67 | 11037 | trade |
+| football | 01:51 | SV La Fama v SV Britannia | Over 1.5 Goals | lay | taken | 4.10 | £7.62 | lost | -£23.62 | 10902 | trade |
 | football | 02:16 | Racing United FC v Cavalier | Under 2.5 Goals | back | taken | 1.04 | £50.00 | won | +£1.96 | 1401 | bet |
 | football | 02:18 | Racing United FC v Cavalier | Under 2.5 Goals | back | taken | 1.05 | £50.00 | level | £0.00 | 11674 | trade |
 | football | 02:21 | Racing United FC v Cavalier | Under 1.5 Goals | back | taken | 1.19 | £50.00 | won | +£4.99 | 11037 | trade |
@@ -73,15 +73,14 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | tennis | 03:40 | Delaney v Seongc Hong | Seongchan Hong | back | taken | 1.35 | £50.00 | won | +£17.15 | 627 | bet |
 | tennis | 04:10 | Delaney v Seongc Hong | Seongchan Hong | back | taken | 1.16 | £6.21 | won | +£0.97 | 449 | bet |
 | tennis | 05:26 | Olga Danilova v Mio Mushika | Olga Danilova | back | taken | 1.32 | £43.01 | lost | -£43.01 | 627 | bet |
-| football | 05:30 | The Dream Team v National United SC | Over 0.5 Goals | both sides | offered | 1.03 | £6.99 | won | +£0.27 | 11185 | trade |
 | football | 05:30 | The Dream Team v National United SC | Over 3.5 Goals | lay | taken | 2.38 | £7.06 | lost | -£9.74 | 68809 | trade |
 | football | 05:30 | The Dream Team v National United SC | Over 1.5 Goals | lay | taken | 1.16 | £73.89 | lost | -£11.82 | 69405 | trade |
+| football | 05:30 | The Dream Team v National United SC | Over 0.5 Goals | both sides | offered | 1.03 | £6.99 | won | +£0.27 | 11185 | trade |
 | tennis | 06:06 | Spe Johnson v Ma Sharipov | Marat Sharipov | back | taken | 1.17 | £50.00 | won | +£8.33 | 449 | bet |
-| football | 06:20 | The Dream Team v National United SC | Under 1.5 Goals | back | taken | 5.60 | £6.06 | lost | -£6.06 | 65834 | trade |
 | football | 06:20 | The Dream Team v National United SC | Over 2.5 Goals | back | taken | 1.51 | £2.80 | won | +£1.40 | 58455 | bet |
 | football | 06:20 | The Dream Team v National United SC | Over 1.5 Goals | lay | taken | 1.16 | £19.62 | lost | -£3.14 | 64100 | trade |
+| football | 06:20 | The Dream Team v National United SC | Under 1.5 Goals | back | taken | 5.60 | £6.06 | lost | -£6.06 | 65834 | trade |
 | tennis | 06:59 | Purcell v Jame Trotter | Max Purcell | back | taken | 1.18 | £50.00 | won | +£8.82 | 449 | bet |
-| football | 07:30 | Persipa Pati v Persibangga Purbalingga | Under 1.5 Goals | back | taken | 4.30 | £2.00 | won | +£6.47 | 64048 | trade |
 | football | 07:30 | Persiba Balikpapan v Persis Solo | Home or Draw | back | taken | 2.24 | £38.19 | lost | -£38.19 | 64683 | bet |
 | football | 07:30 | Persiba Balikpapan v Persis Solo | Over 1.5 Goals | lay | taken | 1.32 | £6.00 | lost | -£1.92 | 66004 | bet |
 | football | 07:30 | Persiba Bantul v Tri Brata Rafflesia FC | Over 1.5 Goals | lay | taken | 1.59 | £2.19 | lost | -£1.29 | 66004 | bet |
@@ -89,32 +88,33 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 07:30 | PSM Makassar v Persik Kediri | Over 1.5 Goals | lay | taken | 1.29 | £20.00 | lost | -£5.80 | 66004 | bet |
 | football | 07:30 | Persipa Pati v Persibangga Purbalingga | Over 1.5 Goals | lay | taken | 1.30 | £9.00 | won | +£8.82 | 66004 | bet |
 | football | 07:30 | PSM Makassar v Persik Kediri | Persik Kediri | lay | taken | 2.32 | £25.78 | won | +£25.26 | 66367 | trade |
-| football | 07:30 | Batavia FC v Persekat Kabupaten Tegal | Persekat Kabupaten Tegal | lay | taken | 2.34 | £2.06 | lost | -£2.76 | 66367 | trade |
-| football | 07:30 | Persikotas Nusantara v Persikota Tangerang | Persikota Tangerang | lay | taken | 2.20 | £2.34 | void (non-runner) | £0.00 | 66367 | trade |
 | football | 07:30 | Chattogram City v Fortis FC Limited | Over 3.5 Goals | lay | taken | 2.22 | £20.50 | lost | -£25.01 | 68809 | trade |
+| football | 07:30 | Bojonegoro FC v Persika Karanganyar | Persika Karanganyar | lay | taken | 2.24 | £2.38 | lost | -£2.95 | 66367 | trade |
+| football | 07:30 | Persikotas Nusantara v Persikota Tangerang | Persikota Tangerang | lay | taken | 2.20 | £2.34 | void (non-runner) | £0.00 | 66367 | trade |
 | football | 07:30 | Chattogram City v Fortis FC Limited | Over 1.5 Goals | lay | taken | 1.14 | £118.75 | lost | -£16.62 | 69405 | trade |
 | football | 07:30 | Brothers Union v Dhaka Abahani | Over 1.5 Goals | lay | taken | 1.25 | £15.00 | lost | -£3.75 | 69405 | trade |
 | football | 07:30 | Persikotas Nusantara v Persikota Tangerang | Over 1.5 Goals | lay | taken | 1.28 | £99.84 | won | +£35.32 | 69405 | trade |
 | football | 07:30 | Chattogram City v Fortis FC Limited | Under 5.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 69840 | trade |
-| football | 07:30 | Bojonegoro FC v Persika Karanganyar | Persika Karanganyar | lay | taken | 2.24 | £2.38 | lost | -£2.95 | 66367 | trade |
+| football | 07:30 | Batavia FC v Persekat Kabupaten Tegal | Persekat Kabupaten Tegal | lay | taken | 2.34 | £2.06 | lost | -£2.76 | 66367 | trade |
+| football | 07:30 | Persipa Pati v Persibangga Purbalingga | Under 1.5 Goals | back | taken | 4.30 | £2.00 | won | +£6.47 | 64048 | trade |
 | football | 07:30 | PSM Makassar v Persik Kediri | Under 1.5 Goals | back | taken | 4.50 | £5.44 | won | +£8.78 | 64048 | trade |
-| football | 07:30 | Persiba Bantul v Tri Brata Rafflesia FC | Yes | back | taken | 1.80 | £6.52 | won | +£5.11 | 2219 | trade |
-| football | 07:30 | Persiba Balikpapan v Persis Solo | Under 1.5 Goals | back | taken | 4.20 | £3.00 | lost | -£3.00 | 64048 | trade |
+| football | 07:30 | PSM Makassar v Persik Kediri | Yes | back | taken | 1.67 | £21.02 | won | +£13.80 | 2219 | trade |
 | football | 07:30 | Persiba Balikpapan v Persis Solo | Yes | back | taken | 1.81 | £22.41 | won | +£17.79 | 2219 | trade |
 | football | 07:30 | Chattogram City v Fortis FC Limited | No | back | taken | 1.62 | £50.00 | lost | -£50.00 | 2219 | trade |
-| football | 07:30 | PSM Makassar v Persik Kediri | Yes | back | taken | 1.67 | £21.02 | won | +£13.80 | 2219 | trade |
+| football | 07:30 | Persiba Bantul v Tri Brata Rafflesia FC | Yes | back | taken | 1.80 | £6.52 | won | +£5.11 | 2219 | trade |
+| football | 07:30 | Batavia FC v Persekat Kabupaten Tegal | Under 1.5 Goals | back | taken | 3.30 | £2.00 | won | +£1.84 | 64048 | trade |
 | football | 07:30 | Batavia FC v Persekat Kabupaten Tegal | Yes | back | taken | 1.84 | £13.87 | won | +£11.42 | 2219 | trade |
 | football | 07:30 | Bojonegoro FC v Persika Karanganyar | No | back | taken | 1.86 | £11.38 | won | +£9.59 | 2219 | trade |
-| football | 07:30 | Brothers Union v Dhaka Abahani | Yes | back | taken | 1.83 | £8.69 | lost | -£8.69 | 2219 | trade |
 | football | 07:30 | Persiba Balikpapan v Persis Solo | Persis Solo | lay | taken | 1.80 | £40.42 | lost | -£32.34 | 3328 | bet |
-| football | 07:30 | Batavia FC v Persekat Kabupaten Tegal | Under 1.5 Goals | back | taken | 3.30 | £2.00 | won | +£1.84 | 64048 | trade |
+| football | 07:30 | Brothers Union v Dhaka Abahani | Yes | back | taken | 1.83 | £8.69 | lost | -£8.69 | 2219 | trade |
 | football | 07:30 | Batavia FC v Persekat Kabupaten Tegal | The Draw | back | taken | 3.25 | £2.65 | lost | -£2.65 | 11363 | trade |
 | football | 07:30 | Chattogram City v Fortis FC Limited | Fortis FC Limited | back | taken | 1.17 | £9.63 | lost | -£0.16 | 11363 | trade |
 | football | 07:30 | Persikotas Nusantara v Persikota Tangerang | Persikota Tangerang | back | taken | 2.68 | £2.00 | lost | -£0.24 | 11363 | trade |
 | football | 07:30 | Bojonegoro FC v Persika Karanganyar | The Draw | back | taken | 3.00 | £2.00 | lost | -£2.00 | 11363 | trade |
-| football | 07:30 | PSM Makassar v Persik Kediri | The Draw | back | taken | 3.60 | £5.10 | lost | -£5.10 | 11363 | trade |
 | football | 07:30 | Brothers Union v Dhaka Abahani | Dhaka Abahani | back | taken | 1.51 | £2.00 | won | +£1.00 | 11363 | trade |
 | football | 07:30 | Persiba Bantul v Tri Brata Rafflesia FC | Tri Brata Rafflesia FC | back | taken | 2.68 | £2.10 | lost | -£2.10 | 11363 | trade |
+| football | 07:30 | Persiba Balikpapan v Persis Solo | Under 1.5 Goals | back | taken | 4.20 | £3.00 | lost | -£3.00 | 64048 | trade |
+| football | 07:30 | PSM Makassar v Persik Kediri | The Draw | back | taken | 3.60 | £5.10 | lost | -£5.10 | 11363 | trade |
 | football | 07:30 | Persikotas Nusantara v Persikota Tangerang | Under 2.5 Goals | back | offered | 2.30 | £4.89 | won | +£8.13 | 57176 | bet |
 | football | 07:32 | PSM Makassar v Persik Kediri | Under 3.5 Goals | back | offered | 1.47 | £5.71 | won | +£23.03 | 63937 | bet |
 | football | 07:34 | Persiba Bantul v Tri Brata Rafflesia FC | Home or Away | lay | offered | 1.45 | £2.23 | lost | -£1.00 | 69520 | bet |
@@ -136,43 +136,43 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 08:14 | Persiba Bantul v Tri Brata Rafflesia FC | Under 1.5 Goals | back | offered | 1.40 | £3.76 | lost | -£3.76 | 68630 | bet |
 | football | 08:18 | Persipa Pati v Persibangga Purbalingga | Under 1.5 Goals | back | offered | 1.54 | £2.85 | won | +£1.51 | 68630 | bet |
 | football | 08:19 | Persikotas Nusantara v Persikota Tangerang | Under 1.5 Goals | back | offered | 1.60 | £5.70 | won | +£3.35 | 68630 | bet |
-| football | 08:20 | Chattogram City v Fortis FC Limited | Over 2.5 Goals | back | taken | 1.42 | £8.00 | won | +£3.29 | 58455 | bet |
-| football | 08:20 | Persikotas Nusantara v Persikota Tangerang | Over 1.5 Goals | lay | taken | 1.26 | £108.75 | lost | -£3.28 | 64100 | trade |
 | football | 08:20 | Brothers Union v Dhaka Abahani | Over 1.5 Goals | lay | taken | 1.21 | £22.79 | lost | -£3.27 | 64100 | trade |
 | football | 08:20 | Chattogram City v Fortis FC Limited | Over 1.5 Goals | lay | taken | 1.16 | £17.00 | lost | -£2.15 | 64100 | trade |
 | football | 08:20 | Persiba Bantul v Tri Brata Rafflesia FC | Under 3.5 Goals | back | taken | 1.28 | £11.78 | lost | -£11.78 | 65404 | trade |
 | football | 08:20 | Batavia FC v Persekat Kabupaten Tegal | Under 3.5 Goals | back | taken | 1.29 | £22.97 | won | +£6.53 | 65404 | trade |
-| football | 08:20 | Bojonegoro FC v Persika Karanganyar | Under 3.5 Goals | back | taken | 1.23 | £15.09 | won | +£0.76 | 65404 | trade |
 | football | 08:20 | Brothers Union v Dhaka Abahani | Under 1.5 Goals | back | taken | 5.20 | £6.64 | lost | -£6.64 | 65834 | trade |
-| football | 08:20 | Persiba Balikpapan v Persis Solo | Home or Draw | back | taken | 2.68 | £50.00 | lost | -£50.00 | 69674 | trade |
-| football | 08:20 | Persikotas Nusantara v Persikota Tangerang | Under 1.5 Goals | back | taken | 4.80 | £26.86 | lost | -£15.02 | 65834 | trade |
+| football | 08:20 | Bojonegoro FC v Persika Karanganyar | Under 3.5 Goals | back | taken | 1.23 | £15.09 | won | +£0.76 | 65404 | trade |
+| football | 08:20 | Persikotas Nusantara v Persikota Tangerang | Over 1.5 Goals | lay | taken | 1.26 | £108.75 | lost | -£3.28 | 64100 | trade |
+| football | 08:20 | Chattogram City v Fortis FC Limited | Under 1.5 Goals | back | taken | 7.80 | £5.13 | lost | -£4.02 | 65834 | trade |
+| football | 08:20 | Brothers Union v Dhaka Abahani | Dhaka Abahani | back | taken | 1.57 | £2.38 | level | £0.00 | 47 | trade |
 | football | 08:20 | Bojonegoro FC v Persika Karanganyar | Over 1.5 Goals | lay | taken | 1.50 | £5.00 | won | +£0.84 | 66893 | trade |
-| football | 08:20 | Bojonegoro FC v Persika Karanganyar | Under 2.5 Goals | back | taken | 1.63 | £15.73 | won | +£9.71 | 58455 | bet |
+| football | 08:20 | Chattogram City v Fortis FC Limited | Fortis FC Limited | back | taken | 1.06 | £50.00 | won | +£2.94 | 67498 | trade |
+| football | 08:20 | Persiba Balikpapan v Persis Solo | Home or Draw | back | taken | 2.68 | £50.00 | lost | -£50.00 | 69674 | trade |
 | football | 08:20 | Brothers Union v Dhaka Abahani | Home or Draw | back | taken | 2.68 | £23.60 | lost | -£23.60 | 69674 | trade |
 | football | 08:20 | Persiba Balikpapan v Persis Solo | Persis Solo | back | taken | 1.22 | £22.31 | won | +£4.81 | 70646 | trade |
 | football | 08:20 | Brothers Union v Dhaka Abahani | Dhaka Abahani | back | taken | 1.19 | £6.85 | won | +£1.28 | 70646 | trade |
 | football | 08:20 | Chattogram City v Fortis FC Limited | Under 5.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 71130 | trade |
-| football | 08:20 | Chattogram City v Fortis FC Limited | Under 1.5 Goals | back | taken | 7.80 | £5.13 | lost | -£4.02 | 65834 | trade |
-| football | 08:20 | Brothers Union v Dhaka Abahani | Draw or Away | both sides | offered | 1.16 | £10.00 | won | +£0.08 | 11223 | trade |
-| football | 08:20 | Chattogram City v Fortis FC Limited | Fortis FC Limited | back | taken | 1.06 | £50.00 | won | +£2.94 | 67498 | trade |
-| football | 08:20 | Persiba Balikpapan v Persis Solo | Home or Away | both sides | offered | 1.26 | £23.16 | lost | -£0.18 | 11223 | trade |
+| football | 08:20 | Chattogram City v Fortis FC Limited | Over 2.5 Goals | back | taken | 1.42 | £8.00 | won | +£3.29 | 58455 | bet |
+| football | 08:20 | Persikotas Nusantara v Persikota Tangerang | Under 1.5 Goals | back | taken | 4.80 | £26.86 | lost | -£15.02 | 65834 | trade |
+| football | 08:20 | Bojonegoro FC v Persika Karanganyar | Under 2.5 Goals | back | taken | 1.63 | £15.73 | won | +£9.71 | 58455 | bet |
+| football | 08:20 | Bojonegoro FC v Persika Karanganyar | Bojonegoro FC | back | taken | 2.66 | £2.00 | lost | -£0.20 | 47 | trade |
+| football | 08:20 | Persikotas Nusantara v Persikota Tangerang | Draw or Away | both sides | offered | 1.47 | £1.05 | level | £0.00 | 11223 | trade |
 | football | 08:20 | PSM Makassar v Persik Kediri | PSM Makassar | back | taken | 2.54 | £7.64 | lost | -£0.18 | 47 | trade |
 | football | 08:20 | Batavia FC v Persekat Kabupaten Tegal | Persekat Kabupaten Tegal | back | taken | 2.72 | £2.40 | lost | -£0.18 | 47 | trade |
 | football | 08:20 | Persikotas Nusantara v Persikota Tangerang | Persikotas Nusantara | back | taken | 2.84 | £14.17 | lost | -£9.85 | 47 | trade |
-| football | 08:20 | Bojonegoro FC v Persika Karanganyar | Bojonegoro FC | back | taken | 2.66 | £2.00 | lost | -£0.20 | 47 | trade |
-| football | 08:20 | Brothers Union v Dhaka Abahani | Dhaka Abahani | back | taken | 1.57 | £2.38 | level | £0.00 | 47 | trade |
-| football | 08:20 | Persikotas Nusantara v Persikota Tangerang | Draw or Away | both sides | offered | 1.47 | £1.05 | level | £0.00 | 11223 | trade |
-| football | 08:20 | PSM Makassar v Persik Kediri | No | lay | taken | 2.52 | £32.89 | won | +£32.24 | 3511 | bet |
-| football | 08:20 | Batavia FC v Persekat Kabupaten Tegal | No | lay | taken | 2.22 | £3.07 | won | +£3.01 | 3511 | bet |
+| football | 08:20 | Brothers Union v Dhaka Abahani | Draw or Away | both sides | offered | 1.16 | £10.00 | won | +£0.08 | 11223 | trade |
 | football | 08:20 | Persipa Pati v Persibangga Purbalingga | No | lay | taken | 2.44 | £12.60 | lost | -£18.14 | 3511 | bet |
-| football | 08:20 | Persiba Bantul v Tri Brata Rafflesia FC | No | lay | taken | 2.24 | £2.27 | won | +£2.22 | 3511 | bet |
+| football | 08:20 | Batavia FC v Persekat Kabupaten Tegal | No | lay | taken | 2.22 | £3.07 | won | +£3.01 | 3511 | bet |
+| football | 08:20 | Bojonegoro FC v Persika Karanganyar | Yes | lay | taken | 2.16 | £19.89 | won | +£19.49 | 3511 | bet |
+| football | 08:20 | PSM Makassar v Persik Kediri | No | lay | taken | 2.52 | £32.89 | won | +£32.24 | 3511 | bet |
 | football | 08:20 | Brothers Union v Dhaka Abahani | No | lay | taken | 2.28 | £11.79 | lost | -£15.09 | 3511 | bet |
 | football | 08:20 | Persiba Balikpapan v Persis Solo | No | lay | taken | 2.16 | £43.10 | won | +£42.24 | 3511 | bet |
 | football | 08:20 | Chattogram City v Fortis FC Limited | Yes | lay | taken | 2.10 | £22.39 | lost | -£24.63 | 3511 | bet |
 | football | 08:20 | Chattogram City v Fortis FC Limited | Any Other Away Win | both sides | offered | 3.15 | £23.26 | won | +£17.57 | 11190 | trade |
 | football | 08:20 | Brothers Union v Dhaka Abahani | No | both sides | offered | 2.18 | £1.04 | lost | -£0.03 | 11203 | trade |
 | football | 08:20 | PSM Makassar v Persik Kediri | Home or Away | both sides | offered | 1.37 | £6.50 | won | +£0.05 | 11223 | trade |
-| football | 08:20 | Bojonegoro FC v Persika Karanganyar | Yes | lay | taken | 2.16 | £19.89 | won | +£19.49 | 3511 | bet |
+| football | 08:20 | Persiba Balikpapan v Persis Solo | Home or Away | both sides | offered | 1.26 | £23.16 | lost | -£0.18 | 11223 | trade |
+| football | 08:20 | Persiba Bantul v Tri Brata Rafflesia FC | No | lay | taken | 2.24 | £2.27 | won | +£2.22 | 3511 | bet |
 | football | 08:20 | Persiba Balikpapan v Persis Solo | Over 0.5 Goals | lay | offered | 1.36 | £3.04 | lost | -£1.09 | 4506 | bet |
 | football | 08:20 | Brothers Union v Dhaka Abahani | Under 0.5 Goals | back | offered | 4.10 | £10.49 | lost | -£10.49 | 65297 | bet |
 | football | 08:20 | Bojonegoro FC v Persika Karanganyar | Over 2.5 Goals | back | offered | 2.38 | £20.62 | lost | -£20.62 | 64449 | bet |
@@ -181,12 +181,12 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 08:22 | Persiba Bantul v Tri Brata Rafflesia FC | Over 3.5 Goals | lay | offered | 4.50 | £14.29 | lost | -£50.00 | 70078 | bet |
 | football | 08:22 | Persipa Pati v Persibangga Purbalingga | Over 1.5 Goals | lay | offered | 1.29 | £2.10 | won | +£2.05 | 66305 | bet |
 | football | 08:26 | Persiba Balikpapan v Persis Solo | Under 0.5 Goals | back | offered | 3.80 | £50.00 | lost | -£50.00 | 65297 | bet |
-| football | 08:28 | Brothers Union v Dhaka Abahani | No | lay | taken | 2.30 | £11.74 | lost | -£14.99 | 3112 | trade |
-| football | 08:28 | Persiba Balikpapan v Persis Solo | No | lay | taken | 2.24 | £40.32 | won | +£39.52 | 3112 | trade |
-| football | 08:28 | Chattogram City v Fortis FC Limited | Yes | lay | taken | 2.14 | £13.19 | lost | -£15.04 | 3112 | trade |
-| football | 08:28 | PSM Makassar v Persik Kediri | Over 1.5 Goals | lay | taken | 2.90 | £21.10 | won | +£20.68 | 3584 | trade |
 | football | 08:28 | Persiba Balikpapan v Persis Solo | Over 1.5 Goals | lay | taken | 2.74 | £9.00 | lost | -£15.66 | 3584 | trade |
 | football | 08:28 | Persikotas Nusantara v Persikota Tangerang | Over 1.5 Goals | lay | taken | 2.58 | £2.85 | won | +£2.79 | 3584 | trade |
+| football | 08:28 | PSM Makassar v Persik Kediri | Over 1.5 Goals | lay | taken | 2.90 | £21.10 | won | +£20.68 | 3584 | trade |
+| football | 08:28 | Chattogram City v Fortis FC Limited | Yes | lay | taken | 2.14 | £13.19 | lost | -£15.04 | 3112 | trade |
+| football | 08:28 | Persiba Balikpapan v Persis Solo | No | lay | taken | 2.24 | £40.32 | won | +£39.52 | 3112 | trade |
+| football | 08:28 | Brothers Union v Dhaka Abahani | No | lay | taken | 2.30 | £11.74 | lost | -£14.99 | 3112 | trade |
 | football | 08:28 | Chattogram City v Fortis FC Limited | 1 - 1 | back | offered | 17.00 | £34.56 | lost | -£34.56 | 4124 | bet |
 | football | 08:28 | Chattogram City v Fortis FC Limited | 2 - 3 | back | offered | 32.00 | £15.20 | lost | -£15.20 | 4124 | bet |
 | football | 08:28 | PSM Makassar v Persik Kediri | Over 3.5 Goals | lay | offered | 3.10 | £23.81 | won | +£23.33 | 65769 | bet |
@@ -196,11 +196,11 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 08:28 | Chattogram City v Fortis FC Limited | 3 - 1 | back | offered | 170.00 | £13.56 | lost | -£13.56 | 4124 | bet |
 | football | 08:28 | Persiba Balikpapan v Persis Solo | 2 - 1 | back | offered | 22.00 | £2.05 | lost | -£2.05 | 4124 | bet |
 | football | 08:28 | PSM Makassar v Persik Kediri | Any Other Home Win | back | offered | 17.00 | £1.69 | lost | -£1.69 | 4124 | bet |
-| football | 08:30 | Royal Rangers FC v Noida City FC | Under 5.5 Goals | back | taken | 1.11 | £50.00 | won | +£5.39 | 69840 | trade |
-| football | 08:30 | Royal Rangers FC v Noida City FC | Over 1.5 Goals | lay | taken | 1.21 | £99.93 | won | +£97.93 | 69405 | trade |
 | football | 08:30 | Royal Rangers FC v Noida City FC | Royal Rangers FC | lay | taken | 1.80 | £20.76 | won | +£20.34 | 3328 | bet |
 | football | 08:30 | Royal Rangers FC v Noida City FC | Royal Rangers FC | back | taken | 1.68 | £2.00 | lost | -£2.00 | 11363 | trade |
 | football | 08:30 | Royal Rangers FC v Noida City FC | Over 3.5 Goals | lay | taken | 2.42 | £9.75 | won | +£9.55 | 68809 | trade |
+| football | 08:30 | Royal Rangers FC v Noida City FC | Over 1.5 Goals | lay | taken | 1.21 | £99.93 | won | +£97.93 | 69405 | trade |
+| football | 08:30 | Royal Rangers FC v Noida City FC | Under 5.5 Goals | back | taken | 1.11 | £50.00 | won | +£5.39 | 69840 | trade |
 | football | 08:30 | Persiba Balikpapan v Persis Solo | Any Other Home Win | back | offered | 65.00 | £2.01 | lost | -£2.01 | 4124 | bet |
 | football | 08:31 | Persikotas Nusantara v Persikota Tangerang | Home or Draw | back | taken | 1.59 | £42.39 | won | +£24.51 | 9748 | bet |
 | football | 08:31 | PSM Makassar v Persik Kediri | Home or Draw | back | taken | 1.51 | £6.73 | won | +£3.36 | 9748 | bet |
@@ -222,14 +222,14 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | tennis | 08:55 | S D  Dev v Ji Cui | Jie Cui | back | taken | 1.14 | £50.00 | won | +£6.86 | 449 | bet |
 | football | 08:59 | Persiba Balikpapan v Persis Solo | Over 2.5 Goals | back | taken | 1.12 | £50.00 | lost | -£0.88 | 11674 | trade |
 | football | 09:00 | Burapha United v Rasi Salai United FC | Under 5.5 Goals | back | taken | 1.17 | £50.00 | lost | -£50.00 | 69840 | trade |
+| football | 09:00 | Burapha United v Rasi Salai United FC | Over 1.5 Goals | lay | taken | 1.16 | £13.97 | lost | -£2.24 | 69405 | trade |
 | football | 09:00 | Burapha United v Rasi Salai United FC | Under 3.5 Goals | lay | taken | 2.22 | £12.93 | won | +£12.67 | 68809 | trade |
 | football | 09:00 | Baku Sporting v Zaqatala | Over 1.5 Goals | lay | taken | 1.38 | £3.68 | won | +£3.61 | 66004 | bet |
 | football | 09:00 | Baku Sporting v Zaqatala | Draw or Away | back | taken | 1.95 | £5.77 | lost | -£5.77 | 64683 | bet |
-| football | 09:00 | Burapha United v Rasi Salai United FC | Over 1.5 Goals | lay | taken | 1.16 | £13.97 | lost | -£2.24 | 69405 | trade |
+| football | 09:00 | Baku Sporting v Zaqatala | Under 1.5 Goals | back | taken | 4.20 | £2.00 | won | +£6.27 | 64048 | trade |
 | football | 09:00 | Baku Sporting v Zaqatala | The Draw | back | taken | 3.75 | £2.00 | lost | -£0.12 | 11363 | trade |
 | football | 09:00 | Baku Sporting v Zaqatala | Baku Sporting | lay | taken | 2.06 | £19.11 | lost | -£20.26 | 3328 | bet |
 | football | 09:00 | Burapha United v Rasi Salai United FC | Yes | back | taken | 1.69 | £27.01 | won | +£18.26 | 2219 | trade |
-| football | 09:00 | Baku Sporting v Zaqatala | Under 1.5 Goals | back | taken | 4.20 | £2.00 | won | +£6.27 | 64048 | trade |
 | football | 09:00 | Baku Sporting v Zaqatala | Over 1.5 Goals | lay | offered | 2.50 | £33.33 | won | +£32.67 | 66825 | bet |
 | football | 09:00 | Persipa Pati v Persibangga Purbalingga | Over 1.5 Goals | lay | taken | 2.64 | £14.51 | won | +£14.22 | 11144 | bet |
 | football | 09:01 | Persikotas Nusantara v Persikota Tangerang | Under 1.5 Goals | back | taken | 2.38 | £13.02 | won | +£2.13 | 11022 | trade |
@@ -247,17 +247,17 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 09:11 | Royal Rangers FC v Noida City FC | Home or Draw | lay | offered | 1.79 | £5.77 | won | +£5.66 | 69520 | bet |
 | football | 09:15 | Chattogram City v Fortis FC Limited | Over 2.5 Goals | back | taken | 1.06 | £50.00 | lost | -£3.10 | 11674 | trade |
 | football | 09:16 | PSM Makassar v Persik Kediri | Under 2.5 Goals | back | taken | 1.21 | £50.00 | level | £0.00 | 11674 | trade |
-| football | 09:20 | Royal Rangers FC v Noida City FC | Under 5.5 Goals | back | taken | 1.10 | £20.39 | won | +£2.00 | 71130 | trade |
-| football | 09:20 | Royal Rangers FC v Noida City FC | Under 1.5 Goals | back | taken | 6.20 | £5.36 | won | +£27.31 | 65834 | trade |
-| football | 09:20 | Royal Rangers FC v Noida City FC | Over 1.5 Goals | lay | taken | 1.26 | £99.75 | won | +£93.52 | 64100 | trade |
-| football | 09:20 | Royal Rangers FC v Noida City FC | Over 2.5 Goals | back | taken | 1.51 | £6.43 | lost | -£6.43 | 58455 | bet |
 | football | 09:20 | Royal Rangers FC v Noida City FC | Home or Draw | both sides | offered | 1.21 | £16.59 | lost | -£0.64 | 11223 | trade |
+| football | 09:20 | Royal Rangers FC v Noida City FC | Over 2.5 Goals | back | taken | 1.51 | £6.43 | lost | -£6.43 | 58455 | bet |
+| football | 09:20 | Royal Rangers FC v Noida City FC | Over 1.5 Goals | lay | taken | 1.26 | £99.75 | won | +£93.52 | 64100 | trade |
+| football | 09:20 | Royal Rangers FC v Noida City FC | Under 1.5 Goals | back | taken | 6.20 | £5.36 | won | +£27.31 | 65834 | trade |
+| football | 09:20 | Royal Rangers FC v Noida City FC | Under 5.5 Goals | back | taken | 1.10 | £20.39 | won | +£2.00 | 71130 | trade |
 | football | 09:21 | Persikotas Nusantara v Persikota Tangerang | Over 1.5 Goals | lay | taken | 2.36 | £36.76 | lost | -£31.44 | 10893 | trade |
 | football | 09:21 | Persikotas Nusantara v Persikota Tangerang | Under 1.5 Goals | back | taken | 1.74 | £50.00 | lost | -£13.09 | 11028 | trade |
 | football | 09:21 | Batavia FC v Persekat Kabupaten Tegal | Over 1.5 Goals | lay | taken | 2.54 | £6.43 | lost | -£0.32 | 10893 | trade |
 | football | 09:21 | Batavia FC v Persekat Kabupaten Tegal | Under 1.5 Goals | back | taken | 1.64 | £33.37 | lost | -£1.37 | 11028 | trade |
-| football | 09:21 | Persipa Pati v Persibangga Purbalingga | Over 1.5 Goals | lay | taken | 1.26 | £188.00 | won | +£135.24 | 10893 | trade |
 | football | 09:21 | Persipa Pati v Persibangga Purbalingga | Under 1.5 Goals | back | taken | 4.90 | £22.54 | won | +£37.15 | 11028 | trade |
+| football | 09:21 | Persipa Pati v Persibangga Purbalingga | Over 1.5 Goals | lay | taken | 1.26 | £188.00 | won | +£135.24 | 10893 | trade |
 | football | 09:21 | Bojonegoro FC v Persika Karanganyar | Over 1.5 Goals | lay | taken | 1.29 | £21.25 | won | +£15.25 | 10893 | trade |
 | football | 09:25 | PSM Makassar v Persik Kediri | The Draw | both sides | offered | 2.54 | £32.47 | won | +£31.82 | 311 | trade |
 | football | 09:25 | Royal Rangers FC v Noida City FC | Over 0.5 Goals | lay | offered | 1.33 | £3.82 | lost | -£1.26 | 4506 | bet |
@@ -266,10 +266,10 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 09:26 | Persiba Balikpapan v Persis Solo | Over 2.5 Goals | back | taken | 1.27 | £50.00 | won | +£13.23 | 1167 | bet |
 | football | 09:28 | Batavia FC v Persekat Kabupaten Tegal | Batavia FC | back | offered | 3.40 | £25.52 | lost | -£25.52 | 1123 | bet |
 | football | 09:29 | Royal Rangers FC v Noida City FC | 2 - 0 | back | offered | 12.50 | £1.77 | lost | -£1.77 | 4124 | bet |
-| football | 09:30 | Dempo v Rajasthan United Football Club | Over 0.5 Goals | both sides | offered | 1.05 | £3.46 | won | +£0.27 | 11185 | trade |
-| football | 09:30 | Atletico Malagueno v UD Torre del Mar | UD Torre del Mar | back | taken | 6.40 | £2.00 | lost | -£0.17 | 11363 | trade |
 | football | 09:30 | Atletico Malagueno v UD Torre del Mar | Under 1.5 Goals | back | taken | 3.70 | £2.00 | won | +£2.63 | 64048 | trade |
 | football | 09:30 | Atletico Malagueno v UD Torre del Mar | Over 1.5 Goals | lay | taken | 1.37 | £10.00 | lost | -£3.70 | 66004 | bet |
+| football | 09:30 | Dempo v Rajasthan United Football Club | Over 0.5 Goals | both sides | offered | 1.05 | £3.46 | won | +£0.27 | 11185 | trade |
+| football | 09:30 | Atletico Malagueno v UD Torre del Mar | UD Torre del Mar | back | taken | 6.40 | £2.00 | lost | -£0.17 | 11363 | trade |
 | football | 09:31 | Royal Rangers FC v Noida City FC | Under 2.5 Goals | lay | taken | 3.20 | £12.00 | lost | -£26.40 | 9442 | bet |
 | football | 09:35 | Persiba Balikpapan v Persis Solo | Over 2.5 Goals | back | taken | 1.29 | £50.00 | lost | -£0.38 | 11680 | trade |
 | tennis | 09:35 | R Pieleanu v Inchauspe | Paul Inchauspe | back | taken | 1.39 | £2.71 | lost | -£2.71 | 627 | bet |
@@ -282,36 +282,36 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 09:50 | Burapha United v Rasi Salai United FC | Burapha United | back | taken | 1.08 | £11.73 | won | +£0.92 | 67498 | trade |
 | football | 09:50 | Baku Sporting v Zaqatala | Under 1.5 Goals | back | taken | 4.60 | £3.77 | won | +£13.30 | 65834 | trade |
 | football | 09:50 | Burapha United v Rasi Salai United FC | Over 1.5 Goals | lay | taken | 1.13 | £63.31 | lost | -£8.23 | 64100 | trade |
+| football | 09:50 | Baku Sporting v Zaqatala | No | lay | taken | 2.60 | £13.36 | lost | -£21.38 | 3511 | bet |
 | football | 09:50 | Burapha United v Rasi Salai United FC | No | lay | taken | 2.24 | £26.94 | won | +£26.40 | 3511 | bet |
 | football | 09:50 | Baku Sporting v Zaqatala | Under 4.5 Goals | both sides | offered | 1.18 | £50.85 | lost | -£5.34 | 274 | trade |
 | football | 09:50 | Baku Sporting v Zaqatala | The Draw | back | taken | 3.85 | £2.00 | won | +£0.08 | 47 | trade |
-| football | 09:50 | Baku Sporting v Zaqatala | No | lay | taken | 2.60 | £13.36 | lost | -£21.38 | 3511 | bet |
 | football | 09:51 | PSM Makassar v Persik Kediri | Over 1.5 Goals | lay | taken | 4.20 | £15.62 | lost | -£17.52 | 10902 | trade |
 | football | 09:51 | PSM Makassar v Persik Kediri | Under 1.5 Goals | back | taken | 1.31 | £50.00 | lost | -£20.06 | 11037 | trade |
 | football | 09:51 | Persikotas Nusantara v Persikota Tangerang | Over 1.5 Goals | lay | taken | 4.60 | £5.36 | lost | -£7.83 | 10902 | trade |
 | football | 09:51 | Persikotas Nusantara v Persikota Tangerang | Under 1.5 Goals | back | taken | 1.28 | £3.76 | lost | -£1.53 | 11037 | trade |
 | football | 09:51 | Persipa Pati v Persibangga Purbalingga | Over 1.5 Goals | lay | taken | 1.50 | £55.13 | won | +£7.45 | 10902 | trade |
 | football | 09:51 | Persipa Pati v Persibangga Purbalingga | Under 1.5 Goals | back | taken | 3.00 | £27.57 | won | +£25.49 | 11037 | trade |
-| football | 09:51 | Bojonegoro FC v Persika Karanganyar | Under 1.5 Goals | back | taken | 3.05 | £5.38 | won | +£1.91 | 11037 | trade |
 | football | 09:51 | Bojonegoro FC v Persika Karanganyar | Over 1.5 Goals | lay | taken | 1.49 | £11.02 | won | +£1.91 | 10902 | trade |
+| football | 09:51 | Bojonegoro FC v Persika Karanganyar | Under 1.5 Goals | back | taken | 3.05 | £5.38 | won | +£1.91 | 11037 | trade |
 | football | 09:51 | Baku Sporting v Zaqatala | Over 1.5 Goals | lay | offered | 1.27 | £15.87 | won | +£15.55 | 66305 | bet |
 | football | 09:51 | Baku Sporting v Zaqatala | Over 0.5 Goals | lay | offered | 1.37 | £2.19 | won | +£2.15 | 4506 | bet |
-| football | 09:58 | Baku Sporting v Zaqatala | No | lay | taken | 2.18 | £16.78 | lost | -£19.80 | 3112 | trade |
 | football | 09:58 | Burapha United v Rasi Salai United FC | The Draw | lay | taken | 3.90 | £4.34 | won | +£4.25 | 1823 | trade |
 | football | 09:58 | Burapha United v Rasi Salai United FC | No | lay | taken | 2.18 | £42.37 | won | +£41.53 | 3112 | trade |
+| football | 09:58 | Baku Sporting v Zaqatala | No | lay | taken | 2.18 | £16.78 | lost | -£19.80 | 3112 | trade |
 | football | 09:59 | Royal Rangers FC v Noida City FC | Over 1.5 Goals | lay | taken | 2.20 | £3.84 | won | +£3.76 | 11144 | bet |
-| football | 10:00 | Linense v Xerez Deportivo FC | Linense | lay | taken | 2.22 | £23.95 | void (non-runner) | £0.00 | 66367 | trade |
-| football | 10:00 | AEK Athens FC U19 v Galatasaray U19 | Galatasaray U19 | lay | taken | 2.54 | £3.88 | void (non-runner) | £0.00 | 66367 | trade |
-| football | 10:00 | Cordoba B v Real Betis III | Cordoba B | lay | taken | 2.40 | £4.20 | won | +£4.12 | 66367 | trade |
-| football | 10:00 | CD Utrera v CD Egabrense | CD Egabrense | lay | taken | 2.64 | £3.56 | won | +£3.49 | 66367 | trade |
-| football | 10:00 | Khonkaen v Sukhothai | Over 1.5 Goals | lay | taken | 1.29 | £12.89 | lost | -£3.74 | 66004 | bet |
-| football | 10:00 | Athletic Bilbao (W) v Deportivo Alaves (W) | Over 1.5 Goals | lay | taken | 1.32 | £2.00 | lost | -£0.64 | 66004 | bet |
-| football | 10:00 | Cadiz B v San Roque | Over 1.5 Goals | lay | taken | 1.41 | £10.00 | lost | -£4.10 | 66004 | bet |
 | football | 10:00 | Recreativo Huelva II v Dos Hermanas | Over 1.5 Goals | lay | taken | 1.28 | £10.00 | lost | -£2.80 | 66004 | bet |
-| football | 10:00 | Pozoblanco v Chiclana CF | Chiclana CF | lay | taken | 2.54 | £2.21 | void (non-runner) | £0.00 | 66367 | trade |
+| football | 10:00 | Cadiz B v San Roque | Over 1.5 Goals | lay | taken | 1.41 | £10.00 | lost | -£4.10 | 66004 | bet |
+| football | 10:00 | Athletic Bilbao (W) v Deportivo Alaves (W) | Over 1.5 Goals | lay | taken | 1.32 | £2.00 | lost | -£0.64 | 66004 | bet |
 | football | 10:00 | Barcelona U19 v Man City U19 | Barcelona U19 | lay | taken | 2.26 | £4.24 | won | +£4.16 | 66367 | trade |
+| football | 10:00 | CD Utrera v CD Egabrense | CD Egabrense | lay | taken | 2.64 | £3.56 | won | +£3.49 | 66367 | trade |
+| football | 10:00 | Cordoba B v Real Betis III | Cordoba B | lay | taken | 2.40 | £4.20 | won | +£4.12 | 66367 | trade |
+| football | 10:00 | AEK Athens FC U19 v Galatasaray U19 | Galatasaray U19 | lay | taken | 2.54 | £3.88 | void (non-runner) | £0.00 | 66367 | trade |
+| football | 10:00 | Linense v Xerez Deportivo FC | Linense | lay | taken | 2.22 | £23.95 | void (non-runner) | £0.00 | 66367 | trade |
+| football | 10:00 | Pozoblanco v Chiclana CF | Chiclana CF | lay | taken | 2.54 | £2.21 | void (non-runner) | £0.00 | 66367 | trade |
 | football | 10:00 | AEK Athens FC U19 v Galatasaray U19 | Over 3.5 Goals | lay | taken | 2.10 | £38.32 | lost | -£42.15 | 68809 | trade |
-| football | 10:00 | AEK Athens FC U19 v Galatasaray U19 | Under 5.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 69840 | trade |
+| football | 10:00 | Barcelona U19 v Man City U19 | Under 3.5 Goals | lay | taken | 2.48 | £25.32 | won | +£24.81 | 68809 | trade |
+| football | 10:00 | Pozoblanco v Chiclana CF | Over 1.5 Goals | lay | taken | 1.35 | £9.00 | lost | -£3.15 | 66004 | bet |
 | football | 10:00 | Thap Luang United v Bangkok Utd | Over 3.5 Goals | lay | taken | 2.24 | £9.11 | lost | -£3.81 | 68809 | trade |
 | football | 10:00 | Viking FK U19 v Feyenoord Youth | Under 3.5 Goals | lay | taken | 2.22 | £24.11 | lost | -£23.86 | 68809 | trade |
 | football | 10:00 | CD Utrera v CD Egabrense | Over 1.5 Goals | lay | taken | 1.27 | £13.00 | lost | -£0.31 | 69405 | trade |
@@ -319,34 +319,34 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 10:00 | AEK Athens FC U19 v Galatasaray U19 | Over 1.5 Goals | lay | taken | 1.15 | £31.00 | lost | -£4.65 | 69405 | trade |
 | football | 10:00 | Cordoba B v Real Betis III | Over 1.5 Goals | lay | taken | 1.25 | £13.00 | lost | -£3.25 | 69405 | trade |
 | football | 10:00 | Moreirense FC U23 v Farense U23 | Over 1.5 Goals | lay | taken | 1.25 | £24.00 | lost | -£1.64 | 69405 | trade |
+| football | 10:00 | AEK Athens FC U19 v Galatasaray U19 | Under 5.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 69840 | trade |
 | football | 10:00 | Viking FK U19 v Feyenoord Youth | Under 5.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 69840 | trade |
 | football | 10:00 | Thap Luang United v Bangkok Utd | Under 5.5 Goals | back | taken | 1.14 | £12.25 | lost | -£12.25 | 69840 | trade |
-| football | 10:00 | Barcelona U19 v Man City U19 | Under 3.5 Goals | lay | taken | 2.48 | £25.32 | won | +£24.81 | 68809 | trade |
-| football | 10:00 | Viking FK U19 v Feyenoord Youth | Home or Draw | back | taken | 2.20 | £32.16 | won | +£37.82 | 64683 | bet |
-| football | 10:00 | Pozoblanco v Chiclana CF | Over 1.5 Goals | lay | taken | 1.35 | £9.00 | lost | -£3.15 | 66004 | bet |
-| football | 10:00 | Athletic Bilbao (W) v Deportivo Alaves (W) | Under 1.5 Goals | back | taken | 4.00 | £3.00 | won | +£3.35 | 64048 | trade |
+| football | 10:00 | Khonkaen v Sukhothai | Over 1.5 Goals | lay | taken | 1.29 | £12.89 | lost | -£3.74 | 66004 | bet |
+| football | 10:00 | Khonkaen v Sukhothai | Khonkaen | back | taken | 3.40 | £3.80 | lost | -£3.80 | 11363 | trade |
+| football | 10:00 | Athletic Bilbao (W) v Deportivo Alaves (W) | Draw or Away | back | taken | 2.40 | £33.62 | won | +£46.13 | 64683 | bet |
 | football | 10:00 | Recreativo Huelva II v Dos Hermanas | No | back | taken | 1.75 | £20.39 | lost | -£20.39 | 2219 | trade |
 | football | 10:00 | Cadiz B v San Roque | Yes | back | taken | 1.83 | £19.48 | won | +£15.85 | 2219 | trade |
 | football | 10:00 | Thap Luang United v Bangkok Utd | No | back | taken | 1.71 | £7.98 | lost | -£7.98 | 2219 | trade |
 | football | 10:00 | Athletic Bilbao (W) v Deportivo Alaves (W) | Yes | back | taken | 1.87 | £50.00 | won | +£42.63 | 2219 | trade |
+| football | 10:00 | Moreirense FC U23 v Farense U23 | Yes | back | taken | 1.76 | £29.23 | won | +£21.77 | 2219 | trade |
 | football | 10:00 | Linense v Xerez Deportivo FC | Yes | back | taken | 1.94 | £17.59 | won | +£16.20 | 2219 | trade |
 | football | 10:00 | Athletic Bilbao (W) v Deportivo Alaves (W) | Athletic Bilbao (W) | lay | taken | 1.71 | £47.18 | won | +£46.24 | 3328 | bet |
-| football | 10:00 | Viking FK U19 v Feyenoord Youth | Feyenoord Youth | lay | taken | 1.83 | £38.66 | won | +£37.89 | 3328 | bet |
+| football | 10:00 | Viking FK U19 v Feyenoord Youth | Home or Draw | back | taken | 2.20 | £32.16 | won | +£37.82 | 64683 | bet |
 | football | 10:00 | Recreativo Huelva II v Dos Hermanas | Over 0.5 Goals | both sides | offered | 1.05 | £8.18 | lost | -£0.08 | 11185 | trade |
 | football | 10:00 | Cordoba B v Real Betis III | Real Betis III | back | taken | 2.28 | £4.00 | won | +£5.02 | 11363 | trade |
-| football | 10:00 | Khonkaen v Sukhothai | Khonkaen | back | taken | 3.40 | £3.80 | lost | -£3.80 | 11363 | trade |
-| football | 10:00 | Moreirense FC U23 v Farense U23 | Yes | back | taken | 1.76 | £29.23 | won | +£21.77 | 2219 | trade |
+| football | 10:00 | Viking FK U19 v Feyenoord Youth | Feyenoord Youth | lay | taken | 1.83 | £38.66 | won | +£37.89 | 3328 | bet |
 | football | 10:00 | Athletic Bilbao (W) v Deportivo Alaves (W) | The Draw | back | taken | 4.20 | £47.05 | won | +£98.55 | 11363 | trade |
-| football | 10:00 | Thap Luang United v Bangkok Utd | Bangkok Utd | back | taken | 1.17 | £11.17 | won | +£0.09 | 11363 | trade |
-| football | 10:00 | Barcelona U19 v Man City U19 | The Draw | back | taken | 4.40 | £3.38 | lost | -£3.38 | 11363 | trade |
-| football | 10:00 | Viking FK U19 v Feyenoord Youth | Feyenoord Youth | back | taken | 1.77 | £4.23 | lost | -£4.23 | 11363 | trade |
-| football | 10:00 | Cordoba B v Real Betis III | Cordoba B | back | taken | 3.05 | £4.30 | lost | -£0.26 | 11374 | trade |
-| football | 10:00 | CD Utrera v CD Egabrense | Under 1.5 Goals | back | taken | 4.70 | £2.00 | lost | -£0.19 | 64048 | trade |
+| football | 10:00 | Athletic Bilbao (W) v Deportivo Alaves (W) | Under 1.5 Goals | back | taken | 4.00 | £3.00 | won | +£3.35 | 64048 | trade |
 | football | 10:00 | Almeria II v Ciudad de Torredonjimeno | The Draw | back | taken | 3.10 | £2.41 | lost | -£2.41 | 11363 | trade |
-| football | 10:00 | Khonkaen v Sukhothai | Under 1.5 Goals | back | taken | 4.30 | £9.20 | lost | -£9.20 | 64048 | trade |
 | football | 10:00 | Cadiz B v San Roque | Under 1.5 Goals | back | taken | 3.45 | £3.00 | lost | -£3.00 | 64048 | trade |
+| football | 10:00 | Khonkaen v Sukhothai | Under 1.5 Goals | back | taken | 4.30 | £9.20 | lost | -£9.20 | 64048 | trade |
 | football | 10:00 | Pozoblanco v Chiclana CF | Under 1.5 Goals | back | taken | 3.85 | £2.00 | lost | -£2.00 | 64048 | trade |
-| football | 10:00 | Athletic Bilbao (W) v Deportivo Alaves (W) | Draw or Away | back | taken | 2.40 | £33.62 | won | +£46.13 | 64683 | bet |
+| football | 10:00 | Cordoba B v Real Betis III | Cordoba B | back | taken | 3.05 | £4.30 | lost | -£0.26 | 11374 | trade |
+| football | 10:00 | Viking FK U19 v Feyenoord Youth | Feyenoord Youth | back | taken | 1.77 | £4.23 | lost | -£4.23 | 11363 | trade |
+| football | 10:00 | Barcelona U19 v Man City U19 | The Draw | back | taken | 4.40 | £3.38 | lost | -£3.38 | 11363 | trade |
+| football | 10:00 | Thap Luang United v Bangkok Utd | Bangkok Utd | back | taken | 1.17 | £11.17 | won | +£0.09 | 11363 | trade |
+| football | 10:00 | CD Utrera v CD Egabrense | Under 1.5 Goals | back | taken | 4.70 | £2.00 | lost | -£0.19 | 64048 | trade |
 | football | 10:00 | Persiba Balikpapan v Persis Solo | Persis Solo | back | taken | 1.21 | £50.00 | won | +£10.29 | 1081 | bet |
 | football | 10:00 | Persipa Pati v Persibangga Purbalingga | Persipa Pati | back | taken | 1.20 | £50.00 | won | +£9.80 | 1081 | bet |
 | football | 10:01 | PSM Makassar v Persik Kediri | Under 2.5 Goals | back | taken | 1.16 | £50.00 | lost | -£50.00 | 924 | bet |
@@ -367,12 +367,12 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 10:13 | Dempo v Rajasthan United Football Club | Over 1.5 Goals | lay | offered | 3.20 | £14.00 | lost | -£30.80 | 66251 | bet |
 | football | 10:15 | CD Utrera v CD Egabrense | Under 2.5 Goals | back | offered | 2.26 | £6.32 | lost | -£6.32 | 57176 | bet |
 | football | 10:17 | Viking FK U19 v Feyenoord Youth | Draw or Away | lay | offered | 1.34 | £99.02 | won | +£97.04 | 69520 | bet |
-| football | 10:20 | Atletico Malagueno v UD Torre del Mar | Atletico Malagueno | back | taken | 1.19 | £50.00 | won | +£9.31 | 70646 | trade |
+| football | 10:20 | Atletico Malagueno v UD Torre del Mar | Yes | lay | taken | 2.20 | £31.87 | won | +£31.23 | 3511 | bet |
+| football | 10:20 | Dempo v Rajasthan United Football Club | No | lay | taken | 2.52 | £6.44 | lost | -£9.79 | 3511 | bet |
+| football | 10:20 | Atletico Malagueno v UD Torre del Mar | Under 3.5 Goals | back | taken | 1.34 | £11.00 | won | +£3.67 | 65404 | trade |
 | football | 10:20 | Dempo v Rajasthan United Football Club | Under 3.5 Goals | back | taken | 1.38 | £50.00 | won | +£18.62 | 65404 | trade |
 | football | 10:20 | Atletico Malagueno v UD Torre del Mar | Draw or Away | back | taken | 2.36 | £5.66 | lost | -£5.66 | 69674 | trade |
-| football | 10:20 | Dempo v Rajasthan United Football Club | No | lay | taken | 2.52 | £6.44 | lost | -£9.79 | 3511 | bet |
-| football | 10:20 | Atletico Malagueno v UD Torre del Mar | Yes | lay | taken | 2.20 | £31.87 | won | +£31.23 | 3511 | bet |
-| football | 10:20 | Atletico Malagueno v UD Torre del Mar | Under 3.5 Goals | back | taken | 1.34 | £11.00 | won | +£3.67 | 65404 | trade |
+| football | 10:20 | Atletico Malagueno v UD Torre del Mar | Atletico Malagueno | back | taken | 1.19 | £50.00 | won | +£9.31 | 70646 | trade |
 | football | 10:20 | Atletico Malagueno v UD Torre del Mar | Over 3.5 Goals | lay | offered | 3.85 | £17.54 | won | +£17.19 | 70078 | bet |
 | football | 10:21 | Atletico Malagueno v UD Torre del Mar | Over 2.5 Goals | back | offered | 1.98 | £50.00 | won | +£48.02 | 64449 | bet |
 | football | 10:21 | Dempo v Rajasthan United Football Club | Over 3.5 Goals | lay | offered | 3.60 | £15.03 | won | +£14.73 | 70078 | bet |
@@ -380,21 +380,21 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 10:24 | Dempo v Rajasthan United Football Club | Under 2.5 Goals | back | offered | 1.93 | £27.86 | lost | -£27.86 | 64449 | bet |
 | football | 10:24 | Royal Rangers FC v Noida City FC | Royal Rangers FC | back | offered | 3.20 | £50.00 | lost | -£50.00 | 1123 | bet |
 | football | 10:25 | Royal Rangers FC v Noida City FC | Over 2.5 Goals | back | taken | 1.08 | £50.00 | lost | -£50.00 | 1167 | bet |
-| football | 10:28 | Atletico Malagueno v UD Torre del Mar | Over 1.5 Goals | lay | taken | 3.10 | £6.43 | won | +£6.30 | 3584 | trade |
 | football | 10:28 | Dempo v Rajasthan United Football Club | Over 1.5 Goals | lay | taken | 3.15 | £23.26 | lost | -£50.00 | 3584 | trade |
+| football | 10:28 | Atletico Malagueno v UD Torre del Mar | Over 1.5 Goals | lay | taken | 3.10 | £6.43 | won | +£6.30 | 3584 | trade |
 | football | 10:28 | Dempo v Rajasthan United Football Club | Rajasthan United Football Club | lay | taken | 3.90 | £6.19 | won | +£6.07 | 1823 | trade |
 | football | 10:28 | Atletico Malagueno v UD Torre del Mar | Yes | lay | taken | 2.18 | £42.37 | won | +£41.53 | 3112 | trade |
 | football | 10:28 | Cordoba B v Real Betis III | Home or Away | lay | offered | 1.37 | £44.76 | lost | -£16.56 | 69520 | bet |
 | football | 10:29 | Atletico Malagueno v UD Torre del Mar | Yes | lay | offered | 2.16 | £25.05 | won | +£24.55 | 57377 | bet |
 | football | 10:29 | Royal Rangers FC v Noida City FC | The Draw | back | offered | 3.40 | £35.65 | lost | -£35.65 | 1123 | bet |
-| football | 10:30 | Benevento v Padova | Under 1.5 Goals | back | taken | 4.40 | £17.96 | lost | -£17.96 | 64048 | trade |
+| football | 10:30 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Over 3.5 Goals | lay | taken | 2.22 | £22.96 | lost | -£28.01 | 68809 | trade |
+| football | 10:30 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Under 5.5 Goals | back | taken | 1.15 | £50.00 | lost | -£1.27 | 69840 | trade |
 | football | 10:30 | Phichit United v Chonburi | Under 5.5 Goals | back | taken | 1.13 | £50.00 | won | +£5.05 | 69840 | trade |
 | football | 10:30 | Phichit United v Chonburi | Over 1.5 Goals | lay | taken | 1.17 | £5.00 | lost | -£0.04 | 69405 | trade |
 | football | 10:30 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Over 1.5 Goals | lay | taken | 1.17 | £3.00 | lost | -£0.51 | 69405 | trade |
-| football | 10:30 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Over 3.5 Goals | lay | taken | 2.22 | £22.96 | lost | -£28.01 | 68809 | trade |
 | football | 10:30 | Phichit United v Chonburi | Over 3.5 Goals | lay | taken | 2.24 | £9.74 | won | +£9.55 | 68809 | trade |
+| football | 10:30 | Benevento v Padova | Under 1.5 Goals | back | taken | 4.40 | £17.96 | lost | -£17.96 | 64048 | trade |
 | football | 10:30 | Benevento v Padova | Benevento | back | taken | 1.59 | £50.00 | lost | -£0.62 | 11363 | trade |
-| football | 10:30 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Under 5.5 Goals | back | taken | 1.15 | £50.00 | lost | -£1.27 | 69840 | trade |
 | football | 10:30 | Churriana de la Vega v Atletico Mancha Real | Atletico Mancha Real | back | taken | 3.90 | £2.00 | lost | -£2.00 | 11363 | trade |
 | football | 10:30 | Benevento v Padova | Yes | back | taken | 1.96 | £2.04 | won | +£1.92 | 2219 | trade |
 | football | 10:30 | Churriana de la Vega v Atletico Mancha Real | No | back | taken | 1.89 | £19.72 | won | +£17.20 | 2219 | trade |
@@ -418,17 +418,17 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 10:50 | Cadiz B v San Roque | Under 3.5 Goals | back | taken | 1.31 | £34.49 | won | +£10.48 | 65404 | trade |
 | football | 10:50 | Cordoba B v Real Betis III | Under 1.5 Goals | back | taken | 5.00 | £2.00 | lost | -£2.00 | 65834 | trade |
 | football | 10:50 | CD Utrera v CD Egabrense | Under 1.5 Goals | back | taken | 4.80 | £7.00 | lost | -£3.95 | 65834 | trade |
-| football | 10:50 | Viking FK U19 v Feyenoord Youth | Home or Draw | back | taken | 2.52 | £50.00 | won | +£74.48 | 69674 | trade |
-| football | 10:50 | Viking FK U19 v Feyenoord Youth | Any Other Away Win | back | taken | 3.90 | £25.64 | lost | -£25.64 | 66035 | bet |
-| football | 10:50 | Linense v Xerez Deportivo FC | Over 1.5 Goals | lay | taken | 1.51 | £6.00 | lost | -£3.06 | 66893 | trade |
 | football | 10:50 | Thap Luang United v Bangkok Utd | Over 1.5 Goals | lay | taken | 1.17 | £9.00 | lost | -£1.12 | 64100 | trade |
+| football | 10:50 | Linense v Xerez Deportivo FC | Over 1.5 Goals | lay | taken | 1.51 | £6.00 | lost | -£3.06 | 66893 | trade |
+| football | 10:50 | Moreirense FC U23 v Farense U23 | Draw or Away | back | taken | 2.58 | £50.00 | won | +£77.42 | 69674 | trade |
+| football | 10:50 | Viking FK U19 v Feyenoord Youth | Home or Draw | back | taken | 2.52 | £50.00 | won | +£74.48 | 69674 | trade |
 | football | 10:50 | Recreativo Huelva II v Dos Hermanas | Dos Hermanas | back | taken | 1.09 | £13.18 | lost | -£5.41 | 70646 | trade |
 | football | 10:50 | AEK Athens FC U19 v Galatasaray U19 | Under 5.5 Goals | back | taken | 1.15 | £26.00 | won | +£3.82 | 71130 | trade |
 | football | 10:50 | Viking FK U19 v Feyenoord Youth | Under 5.5 Goals | back | taken | 1.23 | £41.00 | won | +£9.24 | 71130 | trade |
 | football | 10:50 | Thap Luang United v Bangkok Utd | Under 5.5 Goals | back | taken | 1.15 | £6.39 | lost | -£6.39 | 71130 | trade |
 | football | 10:50 | Moreirense FC U23 v Farense U23 | Under 1.5 Goals | back | taken | 5.20 | £16.23 | won | +£1.59 | 65834 | trade |
 | football | 10:50 | AEK Athens FC U19 v Galatasaray U19 | Over 1.5 Goals | lay | taken | 1.16 | £28.00 | won | +£1.13 | 64100 | trade |
-| football | 10:50 | Moreirense FC U23 v Farense U23 | Draw or Away | back | taken | 2.58 | £50.00 | won | +£77.42 | 69674 | trade |
+| football | 10:50 | Viking FK U19 v Feyenoord Youth | Any Other Away Win | back | taken | 3.90 | £25.64 | lost | -£25.64 | 66035 | bet |
 | football | 10:50 | Khonkaen v Sukhothai | Over 1.5 Goals | lay | taken | 1.27 | £8.81 | lost | -£2.38 | 64100 | trade |
 | football | 10:50 | Khonkaen v Sukhothai | The Draw | back | taken | 3.75 | £2.00 | lost | -£0.05 | 47 | trade |
 | football | 10:50 | Moreirense FC U23 v Farense U23 | Moreirense FC U23 | back | taken | 1.59 | £12.85 | lost | -£0.32 | 47 | trade |
@@ -436,9 +436,9 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 10:50 | Almeria II v Ciudad de Torredonjimeno | Ciudad de Torredonjimeno | back | taken | 3.25 | £2.28 | lost | -£0.28 | 47 | trade |
 | football | 10:50 | Cadiz B v San Roque | San Roque | back | taken | 2.18 | £2.50 | lost | -£0.19 | 47 | trade |
 | football | 10:50 | Barcelona U19 v Man City U19 | Over 4.5 Goals | both sides | offered | 2.12 | £43.82 | lost | -£4.13 | 274 | trade |
-| football | 10:50 | Cadiz B v San Roque | No | lay | taken | 2.12 | £44.64 | won | +£43.75 | 3511 | bet |
-| football | 10:50 | Athletic Bilbao (W) v Deportivo Alaves (W) | No | lay | taken | 2.10 | £6.24 | won | +£6.12 | 3511 | bet |
 | football | 10:50 | CD Utrera v CD Egabrense | Over 1.5 Goals | lay | taken | 1.27 | £13.00 | lost | -£2.01 | 64100 | trade |
+| football | 10:50 | Athletic Bilbao (W) v Deportivo Alaves (W) | No | lay | taken | 2.10 | £6.24 | won | +£6.12 | 3511 | bet |
+| football | 10:50 | Cadiz B v San Roque | No | lay | taken | 2.12 | £44.64 | won | +£43.75 | 3511 | bet |
 | football | 10:50 | Linense v Xerez Deportivo FC | No | lay | taken | 2.10 | £45.45 | won | +£44.55 | 3511 | bet |
 | football | 10:50 | Pozoblanco v Chiclana CF | No | lay | taken | 2.42 | £35.21 | won | +£34.51 | 3511 | bet |
 | football | 10:50 | Barcelona U19 v Man City U19 | Yes | both sides | offered | 1.24 | £13.67 | lost | -£0.21 | 11203 | trade |
@@ -449,8 +449,8 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 10:50 | Moreirense FC U23 v Farense U23 | No | lay | taken | 2.30 | £38.46 | won | +£37.69 | 3511 | bet |
 | football | 10:50 | Atletico Malagueno v UD Torre del Mar | Over 0.5 Goals | lay | taken | 2.08 | £17.50 | won | +£4.50 | 11127 | trade |
 | football | 10:50 | Athletic Bilbao (W) v Deportivo Alaves (W) | Over 3.5 Goals | lay | offered | 3.55 | £19.61 | lost | -£50.00 | 70078 | bet |
-| football | 10:50 | Royal Rangers FC v Noida City FC | Over 1.5 Goals | lay | taken | 1.42 | £2.57 | won | +£0.40 | 10902 | trade |
 | football | 10:50 | Royal Rangers FC v Noida City FC | Under 1.5 Goals | back | taken | 3.00 | £48.88 | won | +£46.80 | 11037 | trade |
+| football | 10:50 | Royal Rangers FC v Noida City FC | Over 1.5 Goals | lay | taken | 1.42 | £2.57 | won | +£0.40 | 10902 | trade |
 | football | 10:50 | Athletic Bilbao (W) v Deportivo Alaves (W) | Over 1.5 Goals | lay | offered | 1.31 | £161.29 | lost | -£50.00 | 66305 | bet |
 | football | 10:50 | Cadiz B v San Roque | Over 2.5 Goals | back | offered | 2.14 | £6.54 | won | +£7.31 | 64449 | bet |
 | football | 10:52 | Khonkaen v Sukhothai | Under 2.5 Goals | back | offered | 2.32 | £5.58 | lost | -£5.58 | 64449 | bet |
@@ -463,16 +463,16 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 10:56 | Barcelona U19 v Man City U19 | Draw/Man City U19 | back | offered | 8.00 | £1.49 | lost | -£1.49 | 65492 | bet |
 | football | 10:56 | Barcelona U19 v Man City U19 | The Draw | lay | offered | 3.25 | £4.25 | won | +£4.17 | 70554 | bet |
 | football | 10:57 | Benevento v Padova | Over 1.5 Goals | lay | offered | 2.88 | £25.05 | lost | -£50.00 | 66251 | bet |
-| football | 10:58 | Pozoblanco v Chiclana CF | Over 1.5 Goals | lay | taken | 3.10 | £6.25 | won | +£6.12 | 3584 | trade |
 | football | 10:58 | CD Utrera v CD Egabrense | Over 1.5 Goals | lay | taken | 2.70 | £12.13 | won | +£11.89 | 3584 | trade |
 | football | 10:58 | Athletic Bilbao (W) v Deportivo Alaves (W) | Over 1.5 Goals | lay | taken | 3.10 | £23.81 | won | +£23.33 | 3584 | trade |
 | football | 10:58 | Cadiz B v San Roque | Over 1.5 Goals | lay | taken | 3.35 | £7.46 | lost | -£17.53 | 3584 | trade |
 | football | 10:58 | Cordoba B v Real Betis III | Over 1.5 Goals | lay | taken | 2.64 | £9.85 | lost | -£16.15 | 3584 | trade |
 | football | 10:58 | Thap Luang United v Bangkok Utd | Yes | lay | taken | 2.50 | £12.64 | lost | -£18.96 | 3112 | trade |
+| football | 10:58 | Khonkaen v Sukhothai | Khonkaen | lay | taken | 3.80 | £4.00 | won | +£3.92 | 1823 | trade |
 | football | 10:58 | Moreirense FC U23 v Farense U23 | No | lay | taken | 2.32 | £19.32 | won | +£18.93 | 3112 | trade |
 | football | 10:58 | Athletic Bilbao (W) v Deportivo Alaves (W) | No | lay | taken | 2.14 | £10.48 | won | +£10.27 | 3112 | trade |
 | football | 10:58 | Cadiz B v San Roque | No | lay | taken | 2.10 | £45.45 | won | +£44.55 | 3112 | trade |
-| football | 10:58 | Khonkaen v Sukhothai | Khonkaen | lay | taken | 3.80 | £4.00 | won | +£3.92 | 1823 | trade |
+| football | 10:58 | Pozoblanco v Chiclana CF | Over 1.5 Goals | lay | taken | 3.10 | £6.25 | won | +£6.12 | 3584 | trade |
 | football | 10:58 | Cordoba B v Real Betis III | Cordoba B | lay | taken | 3.85 | £3.31 | won | +£3.24 | 1823 | trade |
 | football | 10:58 | Cordoba B v Real Betis III | No | lay | taken | 2.58 | £8.69 | lost | -£13.73 | 3112 | trade |
 | football | 10:58 | Barcelona U19 v Man City U19 | 2 - 3 | back | offered | 18.50 | £3.25 | lost | -£3.25 | 4124 | bet |
@@ -488,19 +488,19 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 10:59 | Cadiz B v San Roque | Home or Draw | back | taken | 1.78 | £50.00 | won | +£38.22 | 9748 | bet |
 | football | 10:59 | Thap Luang United v Bangkok Utd | No | back | offered | 1.68 | £6.30 | lost | -£6.30 | 69385 | bet |
 | football | 11:00 | Adhyaksa FC v Persija Jakarta | Under 5.5 Goals | back | taken | 1.11 | £3.42 | open | - | 69840 | trade |
-| football | 11:00 | Adhyaksa FC v Persija Jakarta | Over 1.5 Goals | lay | taken | 1.20 | £2.98 | closed at 1.95, waiting for the result | - | 69405 | trade |
 | football | 11:00 | FK Mladost Donja Gorica v FK Otrant | FK Mladost Donja Gorica | lay | taken | 2.16 | £6.71 | void (non-runner) | £0.00 | 66367 | trade |
+| football | 11:00 | FK Mladost Donja Gorica v FK Otrant | Over 1.5 Goals | lay | taken | 1.35 | £11.00 | lost | -£3.85 | 66004 | bet |
 | football | 11:00 | Rudar Pljevlja v FK Grbalj | Over 1.5 Goals | lay | taken | 1.46 | £6.00 | won | +£5.88 | 66004 | bet |
 | football | 11:00 | NK Uskok v NK Jarun | Over 1.5 Goals | lay | taken | 1.29 | £15.00 | lost | -£4.35 | 66004 | bet |
 | football | 11:00 | FC Badalona (W) v Valencia (W) | Draw or Away | back | taken | 2.18 | £19.25 | lost | -£19.25 | 64683 | bet |
 | football | 11:00 | NK Uskok v NK Jarun | Under 1.5 Goals | back | taken | 4.50 | £2.00 | won | +£3.11 | 64048 | trade |
-| football | 11:00 | FK Mladost Donja Gorica v FK Otrant | Over 1.5 Goals | lay | taken | 1.35 | £11.00 | lost | -£3.85 | 66004 | bet |
+| football | 11:00 | Adhyaksa FC v Persija Jakarta | Over 1.5 Goals | lay | taken | 1.20 | £2.98 | closed at 1.95, waiting for the result | - | 69405 | trade |
 | football | 11:00 | Rudar Pljevlja v FK Grbalj | Under 1.5 Goals | back | taken | 3.20 | £2.00 | won | +£4.31 | 64048 | trade |
 | football | 11:00 | Adhyaksa FC v Persija Jakarta | Adhyaksa FC | back | taken | 9.80 | £2.00 | closed at 9.80, waiting for the result | - | 11363 | trade |
 | football | 11:00 | Rudar Pljevlja v FK Grbalj | FK Grbalj | back | taken | 2.44 | £3.00 | lost | -£3.00 | 11363 | trade |
-| football | 11:00 | FK Mladost Donja Gorica v FK Otrant | Under 1.5 Goals | back | taken | 3.90 | £2.00 | lost | -£0.44 | 64048 | trade |
 | football | 11:00 | FC Badalona (W) v Valencia (W) | FC Badalona (W) | lay | taken | 1.84 | £5.50 | lost | -£4.62 | 3328 | bet |
 | football | 11:00 | NK Uskok v NK Jarun | Yes | back | taken | 1.84 | £9.81 | lost | -£9.81 | 2219 | trade |
+| football | 11:00 | FK Mladost Donja Gorica v FK Otrant | Under 1.5 Goals | back | taken | 3.90 | £2.00 | lost | -£0.44 | 64048 | trade |
 | football | 11:00 | Rudar Pljevlja v FK Grbalj | Yes | back | taken | 1.86 | £8.11 | lost | -£8.11 | 2219 | trade |
 | football | 11:00 | Atletico Malagueno v UD Torre del Mar | Under 1.5 Goals | back | taken | 2.06 | £50.00 | won | +£6.16 | 11022 | trade |
 | football | 11:00 | Thap Luang United v Bangkok Utd | Yes | lay | offered | 2.48 | £2.10 | lost | -£3.11 | 57377 | bet |
@@ -530,37 +530,37 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 11:11 | CD Utrera v CD Egabrense | Under 1.5 Goals | back | taken | 11.00 | £19.80 | lost | -£14.80 | 11016 | trade |
 | football | 11:11 | AEK Athens FC U19 v Galatasaray U19 | Under 1.5 Goals | back | taken | 8.00 | £12.49 | lost | -£2.07 | 11016 | trade |
 | football | 11:12 | Athletic Bilbao (W) v Deportivo Alaves (W) | Under 1.5 Goals | back | taken | 3.60 | £50.00 | lost | -£50.00 | 11016 | trade |
-| football | 11:15 | Al-Raed (KSA) v Al Bukayriyah | Over 1.5 Goals | lay | taken | 1.37 | £10.00 | lost | -£3.70 | 66004 | bet |
-| football | 11:15 | Al-Raed (KSA) v Al Bukayriyah | Draw or Away | back | taken | 2.20 | £50.00 | lost | -£50.00 | 64683 | bet |
-| football | 11:15 | Al-Raed (KSA) v Al Bukayriyah | Under 1.5 Goals | back | taken | 3.75 | £2.00 | lost | -£2.00 | 64048 | trade |
-| football | 11:15 | Safa Sc v Shabab Al-Ghazieh | Safa SC | back | taken | 1.29 | £2.28 | won | +£0.65 | 11363 | trade |
-| football | 11:15 | Safa Sc v Shabab Al-Ghazieh | Safa SC | lay | taken | 2.50 | £33.33 | lost | -£50.00 | 3328 | bet |
-| football | 11:15 | Al-Raed (KSA) v Al Bukayriyah | Al-Raed (KSA) | lay | taken | 1.83 | £12.40 | lost | -£10.29 | 3328 | bet |
 | football | 11:15 | Al-Raed (KSA) v Al Bukayriyah | Yes | back | taken | 1.95 | £50.00 | won | +£46.55 | 2219 | trade |
+| football | 11:15 | Al-Raed (KSA) v Al Bukayriyah | Al-Raed (KSA) | lay | taken | 1.83 | £12.40 | lost | -£10.29 | 3328 | bet |
+| football | 11:15 | Safa Sc v Shabab Al-Ghazieh | Safa SC | lay | taken | 2.50 | £33.33 | lost | -£50.00 | 3328 | bet |
+| football | 11:15 | Safa Sc v Shabab Al-Ghazieh | Safa SC | back | taken | 1.29 | £2.28 | won | +£0.65 | 11363 | trade |
+| football | 11:15 | Al-Raed (KSA) v Al Bukayriyah | Under 1.5 Goals | back | taken | 3.75 | £2.00 | lost | -£2.00 | 64048 | trade |
+| football | 11:15 | Al-Raed (KSA) v Al Bukayriyah | Draw or Away | back | taken | 2.20 | £50.00 | lost | -£50.00 | 64683 | bet |
+| football | 11:15 | Al-Raed (KSA) v Al Bukayriyah | Over 1.5 Goals | lay | taken | 1.37 | £10.00 | lost | -£3.70 | 66004 | bet |
 | football | 11:15 | Moreirense FC U23 v Farense U23 | Under 1.5 Goals | back | taken | 4.40 | £50.00 | lost | -£32.14 | 11016 | trade |
 | football | 11:17 | Al-Raed (KSA) v Al Bukayriyah | Over 2.5 Goals | back | offered | 2.02 | £5.20 | won | +£36.59 | 57176 | bet |
-| football | 11:20 | Churriana de la Vega v Atletico Mancha Real | Under 3.5 Goals | back | taken | 1.23 | £50.00 | lost | -£50.00 | 65404 | trade |
-| football | 11:20 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Under 1.5 Goals | back | taken | 7.20 | £3.00 | won | +£1.66 | 65834 | trade |
-| football | 11:20 | Phichit United v Chonburi | Under 1.5 Goals | back | taken | 7.00 | £2.26 | lost | -£2.26 | 65834 | trade |
-| football | 11:20 | Al Jabalain v Al-Jndal | Over 1.5 Goals | lay | taken | 1.30 | £39.87 | lost | -£11.96 | 66004 | bet |
-| football | 11:20 | Churriana de la Vega v Atletico Mancha Real | Over 1.5 Goals | lay | taken | 1.51 | £2.00 | lost | -£1.02 | 66893 | trade |
-| football | 11:20 | Phichit United v Chonburi | Home or Draw | back | taken | 2.60 | £5.28 | won | +£3.56 | 69674 | trade |
-| football | 11:20 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Over 1.5 Goals | lay | taken | 1.16 | £47.07 | lost | -£0.58 | 64100 | trade |
-| football | 11:20 | Benevento v Padova | Benevento | back | taken | 1.22 | £50.00 | lost | -£0.81 | 70646 | trade |
-| football | 11:20 | Phichit United v Chonburi | Under 5.5 Goals | back | taken | 1.12 | £12.60 | won | +£0.16 | 71130 | trade |
 | football | 11:20 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Under 5.5 Goals | back | taken | 1.15 | £50.00 | lost | -£1.27 | 71130 | trade |
-| football | 11:20 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | FK Austria Wien (W) | back | taken | 1.04 | £50.00 | lost | -£0.94 | 67498 | trade |
-| football | 11:20 | Phichit United v Chonburi | Over 1.5 Goals | lay | taken | 1.19 | £6.15 | lost | -£0.99 | 64100 | trade |
+| football | 11:20 | Benevento v Padova | Benevento | back | taken | 1.22 | £50.00 | lost | -£0.81 | 70646 | trade |
+| football | 11:20 | Phichit United v Chonburi | Home or Draw | back | taken | 2.60 | £5.28 | won | +£3.56 | 69674 | trade |
 | football | 11:20 | Benevento v Padova | Draw or Away | back | taken | 2.68 | £5.93 | lost | -£5.93 | 69674 | trade |
+| football | 11:20 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | FK Austria Wien (W) | back | taken | 1.04 | £50.00 | lost | -£0.94 | 67498 | trade |
+| football | 11:20 | Churriana de la Vega v Atletico Mancha Real | Over 1.5 Goals | lay | taken | 1.51 | £2.00 | lost | -£1.02 | 66893 | trade |
+| football | 11:20 | Al Jabalain v Al-Jndal | Over 1.5 Goals | lay | taken | 1.30 | £39.87 | lost | -£11.96 | 66004 | bet |
+| football | 11:20 | Phichit United v Chonburi | Under 1.5 Goals | back | taken | 7.00 | £2.26 | lost | -£2.26 | 65834 | trade |
+| football | 11:20 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Under 1.5 Goals | back | taken | 7.20 | £3.00 | won | +£1.66 | 65834 | trade |
+| football | 11:20 | Churriana de la Vega v Atletico Mancha Real | Under 3.5 Goals | back | taken | 1.23 | £50.00 | lost | -£50.00 | 65404 | trade |
+| football | 11:20 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Over 1.5 Goals | lay | taken | 1.16 | £47.07 | lost | -£0.58 | 64100 | trade |
+| football | 11:20 | Phichit United v Chonburi | Over 1.5 Goals | lay | taken | 1.19 | £6.15 | lost | -£0.99 | 64100 | trade |
+| football | 11:20 | Phichit United v Chonburi | Under 5.5 Goals | back | taken | 1.12 | £12.60 | won | +£0.16 | 71130 | trade |
 | horse racing | 11:20 | Punchestown 8th Dec | Tip Of The Wings | back | taken | 13.50 | £23.34 | lost | -£23.34 | 63537 | bet |
 | football | 11:20 | Phichit United v Chonburi | Phichit United | back | taken | 5.70 | £2.41 | won | +£11.10 | 47 | trade |
+| football | 11:20 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Cashpoint SCR Altach (W) | back | taken | 21.00 | £2.00 | lost | -£0.38 | 47 | trade |
 | football | 11:20 | Al Jabalain v Al-Jndal | No | back | taken | 1.86 | £45.24 | lost | -£45.24 | 2219 | trade |
 | horse racing | 11:20 | Punchestown 8th Dec | Begorra Man | lay | taken | 3.95 | £2.71 | won | +£2.66 | 2413 | bet |
-| football | 11:20 | Al Jabalain v Al-Jndal | Under 1.5 Goals | back | taken | 4.40 | £12.49 | won | +£18.36 | 64048 | trade |
 | football | 11:20 | Churriana de la Vega v Atletico Mancha Real | Yes | lay | taken | 2.18 | £42.37 | won | +£41.53 | 3511 | bet |
-| football | 11:20 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Cashpoint SCR Altach (W) | back | taken | 21.00 | £2.00 | lost | -£0.38 | 47 | trade |
+| football | 11:20 | Al Jabalain v Al-Jndal | Under 1.5 Goals | back | taken | 4.40 | £12.49 | won | +£18.36 | 64048 | trade |
 | football | 11:20 | Benevento v Padova | Yes | both sides | offered | 1.96 | £7.31 | lost | -£0.04 | 11203 | trade |
-| football | 11:20 | Al Jabalain v Al-Jndal | The Draw | back | taken | 5.20 | £10.19 | open | - | 11363 | trade |
+| football | 11:20 | Al Jabalain v Al-Jndal | The Draw | back | taken | 5.20 | £10.19 | lost | -£10.19 | 11363 | trade |
 | football | 11:20 | Churriana de la Vega v Atletico Mancha Real | The Draw | back | taken | 3.30 | £3.00 | lost | -£0.09 | 11410 | trade |
 | football | 11:20 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Over 2.5 Goals | back | taken | 1.42 | £8.41 | won | +£3.46 | 58455 | bet |
 | football | 11:20 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Yes | lay | taken | 2.58 | £28.46 | won | +£27.89 | 3511 | bet |
@@ -568,9 +568,9 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 11:20 | Atletico Malagueno v UD Torre del Mar | Under 1.5 Goals | back | taken | 1.59 | £50.00 | lost | -£46.53 | 11028 | trade |
 | football | 11:20 | Recreativo Huelva II v Dos Hermanas | Dos Hermanas | back | taken | 2.30 | £18.04 | won | +£22.98 | 670 | bet |
 | football | 11:20 | Pozoblanco v Chiclana CF | Over 0.5 Goals | lay | taken | 2.10 | £13.38 | lost | -£14.72 | 11127 | trade |
-| football | 11:20 | Al Jabalain v Al-Jndal | Under 3.5 Goals | back | offered | 1.46 | £50.00 | open | - | 63937 | bet |
-| football | 11:20 | Al Jabalain v Al-Jndal | Over 3.5 Goals | lay | offered | 3.20 | £22.73 | open | - | 66458 | bet |
-| football | 11:20 | Al Jabalain v Al-Jndal | Under 4.5 Goals | back | offered | 1.18 | £50.00 | open | - | 68073 | bet |
+| football | 11:20 | Al Jabalain v Al-Jndal | Under 3.5 Goals | back | offered | 1.46 | £50.00 | won | +£22.54 | 63937 | bet |
+| football | 11:20 | Al Jabalain v Al-Jndal | Over 3.5 Goals | lay | offered | 3.20 | £22.73 | won | +£22.27 | 66458 | bet |
+| football | 11:20 | Al Jabalain v Al-Jndal | Under 4.5 Goals | back | offered | 1.18 | £50.00 | won | +£8.82 | 68073 | bet |
 | football | 11:20 | AEK Athens FC U19 v Galatasaray U19 | AEK Athens FC U19 | back | taken | 2.04 | £50.00 | lost | -£50.00 | 670 | bet |
 | football | 11:21 | Linense v Xerez Deportivo FC | Over 2.5 Goals | back | taken | 1.68 | £50.00 | lost | -£50.00 | 689 | bet |
 | football | 11:21 | Linense v Xerez Deportivo FC | Under 2.5 Goals | lay | taken | 2.46 | £34.25 | lost | -£43.11 | 727 | trade |
@@ -590,31 +590,31 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 11:27 | Viking FK U19 v Feyenoord Youth | Under 1.5 Goals | back | taken | 3.00 | £15.07 | lost | -£3.48 | 11016 | trade |
 | football | 11:27 | Benevento v Padova | Over 0.5 Goals | lay | offered | 1.41 | £3.81 | lost | -£1.56 | 4506 | bet |
 | football | 11:27 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Over 2.5 Goals | back | offered | 1.43 | £7.80 | won | +£3.29 | 67525 | bet |
-| football | 11:28 | Benevento v Padova | Under 5.5 Goals | back | taken | 1.06 | £50.00 | won | +£2.94 | 69770 | bet |
-| football | 11:28 | Benevento v Padova | Under 1.5 Goals | back | taken | 4.30 | £20.55 | won | +£5.12 | 65560 | trade |
-| football | 11:28 | Benevento v Padova | Benevento | back | taken | 1.59 | £50.00 | won | +£28.91 | 11932 | bet |
-| football | 11:28 | Benevento v Padova | The Draw | lay | taken | 4.50 | £14.29 | won | +£14.00 | 11924 | bet |
-| football | 11:28 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | FK Austria Wien (W) | back | taken | 1.04 | £50.00 | won | +£1.96 | 9360 | bet |
-| football | 11:28 | Churriana de la Vega v Atletico Mancha Real | Under 5.5 Goals | back | taken | 1.01 | £50.00 | won | +£0.49 | 69770 | bet |
-| football | 11:28 | Benevento v Padova | Benevento | back | taken | 1.22 | £50.00 | won | +£10.78 | 9360 | bet |
-| football | 11:28 | Phichit United v Chonburi | Chonburi | back | taken | 1.23 | £11.65 | lost | -£11.65 | 9360 | bet |
-| football | 11:28 | Phichit United v Chonburi | Over 1.5 Goals | lay | taken | 1.19 | £6.15 | lost | -£1.17 | 9098 | bet |
-| football | 11:28 | Churriana de la Vega v Atletico Mancha Real | Over 1.5 Goals | lay | taken | 1.51 | £2.00 | lost | -£1.02 | 9098 | bet |
 | football | 11:28 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Over 1.5 Goals | lay | taken | 1.16 | £47.07 | lost | -£7.53 | 9098 | bet |
+| football | 11:28 | Churriana de la Vega v Atletico Mancha Real | Over 1.5 Goals | lay | taken | 1.51 | £2.00 | lost | -£1.02 | 9098 | bet |
+| football | 11:28 | Phichit United v Chonburi | Over 1.5 Goals | lay | taken | 1.19 | £6.15 | lost | -£1.17 | 9098 | bet |
+| football | 11:28 | Phichit United v Chonburi | Chonburi | back | taken | 1.23 | £11.65 | lost | -£11.65 | 9360 | bet |
+| football | 11:28 | Benevento v Padova | Benevento | back | taken | 1.22 | £50.00 | won | +£10.78 | 9360 | bet |
 | football | 11:28 | Benevento v Padova | Over 1.5 Goals | lay | taken | 1.31 | £154.64 | lost | -£47.94 | 9098 | bet |
-| football | 11:28 | Benevento v Padova | Over 2.5 Goals | lay | taken | 1.91 | £12.90 | lost | -£6.81 | 1938 | trade |
-| football | 11:28 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Under 2.5 Goals | lay | taken | 3.35 | £2.00 | won | +£1.96 | 9082 | bet |
+| football | 11:28 | Benevento v Padova | Benevento | back | taken | 1.59 | £50.00 | won | +£28.91 | 11932 | bet |
+| football | 11:28 | Benevento v Padova | Under 1.5 Goals | back | taken | 4.30 | £20.55 | won | +£5.12 | 65560 | trade |
+| football | 11:28 | Benevento v Padova | Under 5.5 Goals | back | taken | 1.06 | £50.00 | won | +£2.94 | 69770 | bet |
+| football | 11:28 | Churriana de la Vega v Atletico Mancha Real | Under 5.5 Goals | back | taken | 1.01 | £50.00 | won | +£0.49 | 69770 | bet |
+| football | 11:28 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | FK Austria Wien (W) | back | taken | 1.04 | £50.00 | won | +£1.96 | 9360 | bet |
 | football | 11:28 | Phichit United v Chonburi | Under 2.5 Goals | lay | taken | 3.05 | £6.58 | won | +£6.45 | 9082 | bet |
+| football | 11:28 | Benevento v Padova | The Draw | lay | taken | 4.50 | £14.29 | won | +£14.00 | 11924 | bet |
+| horse racing | 11:28 | Punchestown 8th Dec | Generous Risk | lay | taken | 1.68 | £22.92 | lost | -£15.59 | 8996 | bet |
 | horse racing | 11:28 | Punchestown 8th Dec | Tip Of The Wings | back | taken | 15.00 | £3.50 | lost | -£0.11 | 43 | trade |
-| football | 11:28 | Benevento v Padova | Over 0.5 Goals | lay | taken | 1.42 | £119.05 | lost | -£50.00 | 204 | trade |
-| football | 11:28 | Phichit United v Chonburi | Over 0.5 Goals | lay | taken | 1.29 | £13.18 | lost | -£3.82 | 204 | trade |
-| football | 11:28 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Over 0.5 Goals | lay | taken | 1.24 | £14.79 | won | +£5.94 | 204 | trade |
 | football | 11:28 | Churriana de la Vega v Atletico Mancha Real | Over 0.5 Goals | lay | taken | 1.57 | £17.28 | lost | -£9.85 | 204 | trade |
+| football | 11:28 | Phichit United v Chonburi | Over 0.5 Goals | lay | taken | 1.29 | £13.18 | lost | -£3.82 | 204 | trade |
+| football | 11:28 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Under 2.5 Goals | lay | taken | 3.35 | £2.00 | won | +£1.96 | 9082 | bet |
+| football | 11:28 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Over 0.5 Goals | lay | taken | 1.24 | £14.79 | won | +£5.94 | 204 | trade |
+| football | 11:28 | Benevento v Padova | Over 0.5 Goals | lay | taken | 1.42 | £119.05 | lost | -£50.00 | 204 | trade |
+| football | 11:28 | Churriana de la Vega v Atletico Mancha Real | Yes | lay | taken | 2.18 | £42.37 | won | +£41.53 | 3112 | trade |
 | football | 11:28 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Yes | lay | taken | 2.58 | £28.46 | won | +£27.89 | 3112 | trade |
 | football | 11:28 | Benevento v Padova | No | lay | taken | 2.06 | £47.17 | won | +£46.23 | 3112 | trade |
 | football | 11:28 | Benevento v Padova | Over 1.5 Goals | lay | taken | 2.92 | £3.63 | lost | -£6.97 | 3584 | trade |
-| horse racing | 11:28 | Punchestown 8th Dec | Generous Risk | lay | taken | 1.68 | £22.92 | lost | -£15.59 | 8996 | bet |
-| football | 11:28 | Churriana de la Vega v Atletico Mancha Real | Yes | lay | taken | 2.18 | £42.37 | won | +£41.53 | 3112 | trade |
+| football | 11:28 | Benevento v Padova | Over 2.5 Goals | lay | taken | 1.91 | £12.90 | lost | -£6.81 | 1938 | trade |
 | football | 11:28 | FC Badalona (W) v Valencia (W) | Over 1.5 Goals | lay | offered | 2.98 | £10.33 | lost | -£50.00 | 66251 | bet |
 | football | 11:28 | Cadiz B v San Roque | Over 1.5 Goals | lay | taken | 2.66 | £5.76 | lost | -£9.56 | 11144 | bet |
 | football | 11:28 | Cadiz B v San Roque | Under 1.5 Goals | back | taken | 7.60 | £22.20 | lost | -£22.20 | 11022 | trade |
@@ -637,8 +637,8 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 11:35 | Moreirense FC U23 v Farense U23 | Under 1.5 Goals | back | taken | 2.90 | £50.00 | lost | -£46.50 | 11022 | trade |
 | football | 11:36 | NK Uskok v NK Jarun | Under 3.5 Goals | back | offered | 1.48 | £13.73 | won | +£23.52 | 63937 | bet |
 | football | 11:37 | Viking FK U19 v Feyenoord Youth | Over 0.5 Goals | lay | taken | 2.72 | £9.16 | won | +£8.98 | 11127 | trade |
-| football | 11:37 | Viking FK U19 v Feyenoord Youth | Under 2.5 Goals | back | taken | 1.84 | £50.00 | won | +£41.16 | 689 | bet |
 | football | 11:37 | Viking FK U19 v Feyenoord Youth | Over 2.5 Goals | lay | taken | 2.18 | £42.37 | won | +£32.21 | 727 | trade |
+| football | 11:37 | Viking FK U19 v Feyenoord Youth | Under 2.5 Goals | back | taken | 1.84 | £50.00 | won | +£41.16 | 689 | bet |
 | football | 11:38 | NK Uskok v NK Jarun | Over 3.5 Goals | lay | offered | 3.10 | £23.81 | won | +£23.33 | 66458 | bet |
 | football | 11:40 | Pozoblanco v Chiclana CF | Over 1.5 Goals | lay | taken | 1.40 | £5.00 | lost | -£1.52 | 10890 | trade |
 | football | 11:40 | Thap Luang United v Bangkok Utd | Over 1.5 Goals | lay | taken | 1.10 | £388.64 | lost | -£38.86 | 10890 | trade |
@@ -650,32 +650,32 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | tennis | 11:41 | Sperle v Brunclik | John Sperle | lay | taken | 4.80 | £13.16 | won | +£12.89 | 9830 | bet |
 | football | 11:42 | Athletic Bilbao (W) v Deportivo Alaves (W) | Over 1.5 Goals | lay | taken | 1.98 | £51.02 | lost | -£44.20 | 10890 | trade |
 | football | 11:44 | Benevento v Padova | Under 1.5 Goals | back | taken | 3.40 | £7.48 | won | +£1.15 | 11016 | trade |
-| football | 11:45 | Al-Ansar v Al-Ahed | Over 1.5 Goals | lay | taken | 1.36 | £2.00 | lost | -£0.72 | 66004 | bet |
-| football | 11:45 | Al-Ansar v Al-Ahed | Under 1.5 Goals | back | taken | 3.55 | £3.20 | lost | -£3.20 | 64048 | trade |
-| football | 11:45 | Al-Ansar v Al-Ahed | Draw or Away | back | taken | 2.30 | £2.30 | open | - | 64683 | bet |
 | football | 11:45 | Al-Ansar v Al-Ahed | Yes | back | taken | 1.83 | £13.17 | won | +£10.71 | 2219 | trade |
-| football | 11:45 | Al-Ansar v Al-Ahed | Al-Ansar | lay | taken | 1.76 | £3.00 | open | - | 3328 | bet |
+| football | 11:45 | Al-Ansar v Al-Ahed | Al-Ansar | lay | taken | 1.76 | £3.00 | lost | -£2.28 | 3328 | bet |
+| football | 11:45 | Al-Ansar v Al-Ahed | Under 1.5 Goals | back | taken | 3.55 | £3.20 | lost | -£3.20 | 64048 | trade |
+| football | 11:45 | Al-Ansar v Al-Ahed | Draw or Away | back | taken | 2.30 | £2.30 | lost | -£2.30 | 64683 | bet |
+| football | 11:45 | Al-Ansar v Al-Ahed | Over 1.5 Goals | lay | taken | 1.36 | £2.00 | lost | -£0.72 | 66004 | bet |
 | football | 11:45 | Atletico Malagueno v UD Torre del Mar | Under 2.5 Goals | back | taken | 1.05 | £50.00 | lost | -£50.00 | 1401 | bet |
 | football | 11:45 | Moreirense FC U23 v Farense U23 | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | lost | -£42.56 | 10890 | trade |
 | football | 11:47 | Viking FK U19 v Feyenoord Youth | Under 1.5 Goals | back | taken | 2.44 | £17.59 | won | +£10.04 | 11022 | trade |
-| football | 11:50 | Adhyaksa FC v Persija Jakarta | Over 2.5 Goals | back | taken | 1.65 | £50.00 | open | - | 58455 | bet |
 | football | 11:50 | NK Uskok v NK Jarun | NK Uskok | back | taken | 1.17 | £6.12 | won | +£1.02 | 70646 | trade |
 | football | 11:50 | Adhyaksa FC v Persija Jakarta | Persija Jakarta | back | taken | 1.09 | £50.00 | open | - | 70646 | trade |
 | football | 11:50 | NK Uskok v NK Jarun | Draw or Away | back | taken | 2.88 | £31.88 | lost | -£31.88 | 69674 | trade |
-| football | 11:50 | Adhyaksa FC v Persija Jakarta | Home or Draw | back | taken | 3.20 | £50.00 | open | - | 69674 | trade |
 | football | 11:50 | FK Mladost Donja Gorica v FK Otrant | Under 3.5 Goals | back | taken | 1.37 | £50.00 | won | +£18.13 | 65404 | trade |
 | football | 11:50 | Rudar Pljevlja v FK Grbalj | Under 3.5 Goals | back | taken | 1.28 | £19.49 | won | +£5.35 | 65404 | trade |
 | football | 11:50 | Adhyaksa FC v Persija Jakarta | Over 1.5 Goals | lay | taken | 1.22 | £3.01 | closed at 1.34, waiting for the result | - | 64100 | trade |
+| football | 11:50 | Adhyaksa FC v Persija Jakarta | Over 2.5 Goals | back | taken | 1.65 | £50.00 | open | - | 58455 | bet |
 | horse racing | 11:50 | Punchestown 8th Dec | You Proof | back | taken | 3.00 | £50.00 | lost | -£26.74 | 56044 | trade |
-| football | 11:50 | NK Uskok v NK Jarun | Under 4.5 Goals | both sides | offered | 1.20 | £14.60 | won | +£0.24 | 274 | trade |
+| football | 11:50 | Adhyaksa FC v Persija Jakarta | Home or Draw | back | taken | 3.20 | £50.00 | open | - | 69674 | trade |
 | football | 11:50 | NK Uskok v NK Jarun | No | lay | taken | 2.20 | £11.73 | lost | -£14.08 | 3511 | bet |
 | football | 11:50 | FK Mladost Donja Gorica v FK Otrant | No | lay | taken | 2.36 | £31.86 | won | +£31.22 | 3511 | bet |
 | football | 11:50 | Rudar Pljevlja v FK Grbalj | No | lay | taken | 2.08 | £11.65 | lost | -£12.58 | 3511 | bet |
 | football | 11:50 | FC Badalona (W) v Valencia (W) | No | lay | taken | 2.22 | £40.98 | won | +£40.16 | 3511 | bet |
+| football | 11:50 | NK Uskok v NK Jarun | Under 4.5 Goals | both sides | offered | 1.20 | £14.60 | won | +£0.24 | 274 | trade |
+| football | 11:50 | NK Uskok v NK Jarun | Draw or Away | both sides | offered | 2.88 | £1.72 | lost | -£0.09 | 11223 | trade |
 | football | 11:50 | FC Badalona (W) v Valencia (W) | The Draw | back | taken | 4.20 | £3.15 | lost | -£0.14 | 47 | trade |
 | football | 11:50 | FK Mladost Donja Gorica v FK Otrant | FK Mladost Donja Gorica | back | taken | 2.84 | £6.00 | lost | -£3.55 | 47 | trade |
 | football | 11:50 | Adhyaksa FC v Persija Jakarta | The Draw | back | taken | 5.20 | £2.00 | closed at 5.30, waiting for the result | - | 47 | trade |
-| football | 11:50 | NK Uskok v NK Jarun | Draw or Away | both sides | offered | 2.88 | £1.72 | lost | -£0.09 | 11223 | trade |
 | football | 11:50 | Atletico Malagueno v UD Torre del Mar | Over 1.5 Goals | lay | taken | 1.80 | £40.59 | won | +£9.69 | 10902 | trade |
 | football | 11:50 | Atletico Malagueno v UD Torre del Mar | Under 1.5 Goals | back | taken | 2.24 | £32.62 | won | +£9.42 | 11037 | trade |
 | football | 11:50 | FK Mladost Donja Gorica v FK Otrant | Over 3.5 Goals | lay | offered | 3.65 | £18.87 | won | +£18.49 | 70078 | bet |
@@ -683,8 +683,8 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 11:50 | Rudar Pljevlja v FK Grbalj | Over 2.5 Goals | back | offered | 2.14 | £10.01 | lost | -£10.01 | 64449 | bet |
 | football | 11:50 | FK Mladost Donja Gorica v FK Otrant | Under 2.5 Goals | back | offered | 1.98 | £21.64 | won | +£20.78 | 64449 | bet |
 | football | 11:51 | Churriana de la Vega v Atletico Mancha Real | Over 0.5 Goals | lay | taken | 2.42 | £18.18 | lost | -£25.82 | 11127 | trade |
-| football | 11:51 | Linense v Xerez Deportivo FC | Under 1.5 Goals | back | taken | 3.45 | £44.73 | lost | -£26.21 | 11028 | trade |
 | football | 11:51 | Linense v Xerez Deportivo FC | Over 1.5 Goals | lay | taken | 1.41 | £121.95 | lost | -£31.50 | 10893 | trade |
+| football | 11:51 | Linense v Xerez Deportivo FC | Under 1.5 Goals | back | taken | 3.45 | £44.73 | lost | -£26.21 | 11028 | trade |
 | football | 11:51 | CD Utrera v CD Egabrense | Over 1.5 Goals | lay | taken | 1.26 | £125.30 | lost | -£28.91 | 10893 | trade |
 | football | 11:51 | CD Utrera v CD Egabrense | Under 1.5 Goals | back | taken | 4.90 | £32.22 | lost | -£20.32 | 11028 | trade |
 | football | 11:52 | Athletic Bilbao (W) v Deportivo Alaves (W) | Over 1.5 Goals | lay | taken | 2.22 | £40.98 | lost | -£1.53 | 10893 | trade |
@@ -700,13 +700,13 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 11:55 | Moreirense FC U23 v Farense U23 | Over 1.5 Goals | lay | taken | 1.19 | £151.15 | lost | -£19.22 | 10893 | trade |
 | football | 11:55 | Moreirense FC U23 v Farense U23 | Under 1.5 Goals | back | taken | 6.20 | £50.00 | lost | -£41.07 | 11028 | trade |
 | football | 11:57 | Viking FK U19 v Feyenoord Youth | Over 1.5 Goals | lay | taken | 1.59 | £31.63 | lost | -£1.24 | 10890 | trade |
-| horse racing | 11:58 | Punchestown 8th Dec | You Proof | back | taken | 3.25 | £32.13 | lost | -£4.35 | 55651 | trade |
-| football | 11:58 | NK Uskok v NK Jarun | No | lay | taken | 2.18 | £16.72 | lost | -£19.73 | 3112 | trade |
-| football | 11:58 | FK Mladost Donja Gorica v FK Otrant | No | lay | taken | 2.30 | £38.46 | won | +£37.69 | 3112 | trade |
-| football | 11:58 | NK Uskok v NK Jarun | Over 1.5 Goals | lay | taken | 2.76 | £12.47 | won | +£12.22 | 3584 | trade |
-| football | 11:58 | FC Badalona (W) v Valencia (W) | No | lay | taken | 2.20 | £41.67 | won | +£40.83 | 3112 | trade |
 | football | 11:58 | Rudar Pljevlja v FK Grbalj | Rudar Pljevlja | lay | taken | 4.10 | £5.74 | lost | -£17.79 | 1823 | trade |
+| football | 11:58 | FC Badalona (W) v Valencia (W) | No | lay | taken | 2.20 | £41.67 | won | +£40.83 | 3112 | trade |
 | football | 11:58 | Rudar Pljevlja v FK Grbalj | No | lay | taken | 2.10 | £22.04 | lost | -£24.24 | 3112 | trade |
+| football | 11:58 | FK Mladost Donja Gorica v FK Otrant | No | lay | taken | 2.30 | £38.46 | won | +£37.69 | 3112 | trade |
+| football | 11:58 | NK Uskok v NK Jarun | No | lay | taken | 2.18 | £16.72 | lost | -£19.73 | 3112 | trade |
+| football | 11:58 | NK Uskok v NK Jarun | Over 1.5 Goals | lay | taken | 2.76 | £12.47 | won | +£12.22 | 3584 | trade |
+| horse racing | 11:58 | Punchestown 8th Dec | You Proof | back | taken | 3.25 | £32.13 | lost | -£4.35 | 55651 | trade |
 | horse racing | 11:58 | Punchestown 8th Dec | Apache Tribe | lay | taken | 2.34 | £37.31 | lost | -£50.00 | 11712 | trade |
 | football | 11:58 | Adhyaksa FC v Persija Jakarta | Yes | back | offered | 1.47 | £50.00 | open | - | 69385 | bet |
 | football | 11:58 | Adhyaksa FC v Persija Jakarta | 3 - 3 | back | offered | 100.00 | £1.09 | open | - | 4124 | bet |
@@ -714,33 +714,33 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 11:58 | Adhyaksa FC v Persija Jakarta | Over 3.5 Goals | lay | offered | 2.70 | £29.41 | open | - | 65769 | bet |
 | horse racing | 11:59 | Punchestown 8th Dec | Apache Tribe | lay | taken | 2.36 | £36.76 | lost | -£50.00 | 9032 | bet |
 | football | 11:59 | Moreirense FC U23 v Farense U23 | Moreirense FC U23 | both sides | offered | 3.85 | £17.32 | lost | -£0.37 | 311 | trade |
-| football | 12:00 | SC Villa v NEC FC | NEC FC | lay | taken | 2.38 | £2.98 | open | - | 66367 | trade |
-| football | 12:00 | Wigan Athletic U21 v Peterborough United U21 | Peterborough United U21 | lay | taken | 2.22 | £25.84 | open | - | 66367 | trade |
-| football | 12:00 | Napoli U19 v Club Brugge U19 | Over 3.5 Goals | lay | taken | 2.08 | £38.61 | open | - | 68809 | trade |
-| football | 12:00 | Willem II U21 v Go Ahead Eagles U21 | Under 3.5 Goals | lay | taken | 2.38 | £14.90 | closed at 3.75, waiting for the result | - | 68809 | trade |
-| football | 12:00 | SC Cambuur Leeuwarden U21 v FC Groningen U21 | Under 3.5 Goals | lay | taken | 2.28 | £9.84 | won | +£9.64 | 68809 | trade |
-| football | 12:00 | SC Cambuur Leeuwarden U21 v FC Groningen U21 | Under 5.5 Goals | back | taken | 1.16 | £50.00 | closed at 1.28, waiting for the result | - | 69840 | trade |
-| football | 12:00 | Napoli U19 v Club Brugge U19 | Over 1.5 Goals | lay | taken | 1.15 | £24.00 | open | - | 69405 | trade |
-| football | 12:00 | Roma U19 v Sporting CP U19 | Over 1.5 Goals | lay | taken | 1.24 | £16.00 | open | - | 69405 | trade |
-| football | 12:00 | SC Cambuur Leeuwarden U21 v FC Groningen U21 | Over 1.5 Goals | lay | taken | 1.15 | £9.90 | lost | -£1.48 | 69405 | trade |
+| football | 12:00 | SC Cambuur Leeuwarden U21 v FC Groningen U21 | Under 5.5 Goals | back | taken | 1.16 | £50.00 | lost | -£20.32 | 69840 | trade |
 | football | 12:00 | Napoli U19 v Club Brugge U19 | Under 5.5 Goals | back | taken | 1.16 | £50.00 | closed at 1.23, waiting for the result | - | 69840 | trade |
-| football | 12:00 | Roma U19 v Sporting CP U19 | Roma U19 | lay | taken | 2.30 | £4.24 | open | - | 66367 | trade |
+| football | 12:00 | Roma U19 v Sporting CP U19 | Over 1.5 Goals | lay | taken | 1.24 | £16.00 | lost | -£3.84 | 69405 | trade |
+| football | 12:00 | Napoli U19 v Club Brugge U19 | Over 1.5 Goals | lay | taken | 1.15 | £24.00 | lost | -£3.60 | 69405 | trade |
 | football | 12:00 | Gokulam FC v Real Kashmir FC | Over 1.5 Goals | lay | taken | 1.27 | £185.19 | open | - | 69405 | trade |
+| football | 12:00 | SC Cambuur Leeuwarden U21 v FC Groningen U21 | Under 3.5 Goals | lay | taken | 2.28 | £9.84 | won | +£9.64 | 68809 | trade |
+| football | 12:00 | Willem II U21 v Go Ahead Eagles U21 | Under 3.5 Goals | lay | taken | 2.38 | £14.90 | closed at 3.75, waiting for the result | - | 68809 | trade |
+| football | 12:00 | Napoli U19 v Club Brugge U19 | Over 3.5 Goals | lay | taken | 2.08 | £38.61 | open | - | 68809 | trade |
+| football | 12:00 | Wigan Athletic U21 v Peterborough United U21 | Peterborough United U21 | lay | taken | 2.22 | £25.84 | open | - | 66367 | trade |
+| football | 12:00 | SC Villa v NEC FC | NEC FC | lay | taken | 2.38 | £2.98 | open | - | 66367 | trade |
+| football | 12:00 | Roma U19 v Sporting CP U19 | Roma U19 | lay | taken | 2.30 | £4.24 | open | - | 66367 | trade |
 | football | 12:00 | SC Cambuur Leeuwarden U21 v FC Groningen U21 | FC Groningen U21 | lay | taken | 2.66 | £2.27 | open | - | 66367 | trade |
-| football | 12:00 | SC Villa v NEC FC | Over 0.5 Goals | both sides | offered | 1.15 | £1.00 | lost | -£0.15 | 11185 | trade |
-| football | 12:00 | Napoli U19 v Club Brugge U19 | Any Other Away Win | back | taken | 4.20 | £17.26 | open | - | 65049 | trade |
-| football | 12:00 | Willem II U21 v Go Ahead Eagles U21 | Any Other Home Win | back | taken | 3.15 | £50.00 | open | - | 65049 | trade |
-| football | 12:00 | Gokulam FC v Real Kashmir FC | Draw or Away | back | taken | 2.06 | £45.82 | open | - | 64683 | bet |
-| football | 12:00 | Kigezi Homeboys FC v Ntugasaze FC | Under 1.5 Goals | back | taken | 3.80 | £3.48 | lost | -£3.48 | 64048 | trade |
-| football | 12:00 | Roma U19 v Sporting CP U19 | The Draw | back | taken | 3.75 | £3.00 | closed at 4.00, waiting for the result | - | 11363 | trade |
-| football | 12:00 | Napoli U19 v Club Brugge U19 | Club Brugge U19 | back | taken | 1.50 | £20.39 | closed at 1.54, waiting for the result | - | 11363 | trade |
-| football | 12:00 | Gokulam FC v Real Kashmir FC | The Draw | back | taken | 3.90 | £29.71 | closed at 4.40, waiting for the result | - | 11363 | trade |
-| football | 12:00 | Willem II U21 v Go Ahead Eagles U21 | Go Ahead Eagles U21 | back | taken | 6.40 | £4.00 | open | - | 11363 | trade |
-| football | 12:00 | Gokulam FC v Real Kashmir FC | Over 0.5 Goals | both sides | offered | 1.05 | £5.36 | lost | -£0.27 | 11185 | trade |
-| football | 12:00 | Kigezi Homeboys FC v Ntugasaze FC | Over 0.5 Goals | both sides | offered | 1.07 | £3.90 | won | +£0.31 | 11185 | trade |
 | football | 12:00 | Kigezi Homeboys FC v Ntugasaze FC | Over 1.5 Goals | lay | taken | 1.39 | £9.86 | lost | -£3.85 | 66004 | bet |
+| football | 12:00 | SC Cambuur Leeuwarden U21 v FC Groningen U21 | Over 1.5 Goals | lay | taken | 1.15 | £9.90 | lost | -£1.48 | 69405 | trade |
+| football | 12:00 | Napoli U19 v Club Brugge U19 | Any Other Away Win | back | taken | 4.20 | £17.26 | open | - | 65049 | trade |
 | football | 12:00 | Kigezi Homeboys FC v Ntugasaze FC | Kigezi Homeboys FC | lay | taken | 1.80 | £4.75 | open | - | 3328 | bet |
+| football | 12:00 | Willem II U21 v Go Ahead Eagles U21 | Any Other Home Win | back | taken | 3.15 | £50.00 | closed at 3.20, waiting for the result | - | 65049 | trade |
+| football | 12:00 | SC Villa v NEC FC | Over 0.5 Goals | both sides | offered | 1.15 | £1.00 | lost | -£0.15 | 11185 | trade |
+| football | 12:00 | Kigezi Homeboys FC v Ntugasaze FC | Over 0.5 Goals | both sides | offered | 1.07 | £3.90 | won | +£0.31 | 11185 | trade |
+| football | 12:00 | Gokulam FC v Real Kashmir FC | Over 0.5 Goals | both sides | offered | 1.05 | £5.36 | lost | -£0.27 | 11185 | trade |
 | football | 12:00 | Gokulam FC v Real Kashmir FC | Gokulam FC | lay | taken | 1.94 | £48.65 | open | - | 3328 | bet |
+| football | 12:00 | Gokulam FC v Real Kashmir FC | The Draw | back | taken | 3.90 | £29.71 | closed at 4.40, waiting for the result | - | 11363 | trade |
+| football | 12:00 | Napoli U19 v Club Brugge U19 | Club Brugge U19 | back | taken | 1.50 | £20.39 | closed at 1.54, waiting for the result | - | 11363 | trade |
+| football | 12:00 | Roma U19 v Sporting CP U19 | The Draw | back | taken | 3.75 | £3.00 | closed at 4.00, waiting for the result | - | 11363 | trade |
+| football | 12:00 | Kigezi Homeboys FC v Ntugasaze FC | Under 1.5 Goals | back | taken | 3.80 | £3.48 | lost | -£3.48 | 64048 | trade |
+| football | 12:00 | Gokulam FC v Real Kashmir FC | Draw or Away | back | taken | 2.06 | £45.82 | open | - | 64683 | bet |
+| football | 12:00 | Willem II U21 v Go Ahead Eagles U21 | Go Ahead Eagles U21 | back | taken | 6.40 | £4.00 | open | - | 11363 | trade |
 | football | 12:00 | Atletico Malagueno v UD Torre del Mar | Under 2.5 Goals | back | taken | 1.10 | £50.00 | lost | -£50.00 | 972 | bet |
 | football | 12:00 | Gokulam FC v Real Kashmir FC | Over 1.5 Goals | lay | offered | 2.66 | £6.25 | won | +£9.07 | 66251 | bet |
 | football | 12:00 | Rudar Pljevlja v FK Grbalj | 3 - 0 | back | offered | 46.00 | £2.38 | lost | -£2.38 | 4124 | bet |
@@ -756,15 +756,15 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 12:04 | Benevento v Padova | Under 1.5 Goals | back | taken | 8.80 | £50.00 | lost | -£50.00 | 11022 | trade |
 | football | 12:04 | Napoli U19 v Club Brugge U19 | Over 1.5 Goals | lay | offered | 2.04 | £48.08 | won | +£47.12 | 66825 | bet |
 | football | 12:05 | Al-Raed (KSA) v Al Bukayriyah | Yes | lay | taken | 2.06 | £47.17 | lost | -£50.00 | 3511 | bet |
-| football | 12:05 | Al-Raed (KSA) v Al Bukayriyah | Home or Draw | both sides | offered | 1.22 | £3.43 | closed at 1.20, waiting for the result | - | 11223 | trade |
+| football | 12:05 | Al-Raed (KSA) v Al Bukayriyah | Home or Draw | both sides | offered | 1.22 | £3.43 | lost | -£0.06 | 11223 | trade |
 | football | 12:05 | Safa Sc v Shabab Al-Ghazieh | Safa SC | back | taken | 1.38 | £2.49 | won | +£0.93 | 11410 | trade |
 | football | 12:05 | Al-Raed (KSA) v Al Bukayriyah | Under 3.5 Goals | back | taken | 1.34 | £50.00 | lost | -£50.00 | 65404 | trade |
-| football | 12:07 | Viking FK U19 v Feyenoord Youth | Under 1.5 Goals | back | taken | 2.68 | £50.00 | won | +£82.32 | 11028 | trade |
 | football | 12:07 | Viking FK U19 v Feyenoord Youth | Over 1.5 Goals | lay | taken | 1.60 | £83.33 | won | +£71.56 | 10893 | trade |
-| football | 12:10 | Al Jabalain v Al-Jndal | Al-Jndal | back | taken | 9.60 | £3.00 | closed at 10.50, waiting for the result | - | 47 | trade |
+| football | 12:07 | Viking FK U19 v Feyenoord Youth | Under 1.5 Goals | back | taken | 2.68 | £50.00 | won | +£82.32 | 11028 | trade |
+| football | 12:10 | Al Jabalain v Al-Jndal | Al-Jndal | back | taken | 9.60 | £3.00 | lost | -£0.26 | 47 | trade |
 | football | 12:10 | Al Jabalain v Al-Jndal | Yes | lay | taken | 2.14 | £43.86 | lost | -£50.00 | 3511 | bet |
-| football | 12:10 | Al Jabalain v Al-Jndal | Draw or Away | back | taken | 3.25 | £15.25 | open | - | 69674 | trade |
-| football | 12:10 | Al Jabalain v Al-Jndal | Al Jabalain | back | taken | 1.13 | £50.00 | open | - | 70646 | trade |
+| football | 12:10 | Al Jabalain v Al-Jndal | Draw or Away | back | taken | 3.25 | £15.25 | lost | -£15.25 | 69674 | trade |
+| football | 12:10 | Al Jabalain v Al-Jndal | Al Jabalain | back | taken | 1.13 | £50.00 | won | +£6.37 | 70646 | trade |
 | football | 12:10 | Adhyaksa FC v Persija Jakarta | Under 1.5 Goals | back | taken | 4.50 | £4.48 | closed at 3.95, waiting for the result | - | 11016 | trade |
 | football | 12:10 | Al Jabalain v Al-Jndal | Over 0.5 Goals | lay | offered | 1.38 | £4.25 | won | +£4.17 | 4506 | bet |
 | football | 12:11 | Churriana de la Vega v Atletico Mancha Real | Over 1.5 Goals | lay | taken | 1.47 | £95.33 | lost | -£44.81 | 10890 | trade |
@@ -790,29 +790,29 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 12:16 | Al-Raed (KSA) v Al Bukayriyah | Draw or Away | back | taken | 2.28 | £23.48 | lost | -£23.48 | 9748 | bet |
 | football | 12:17 | Athletic Bilbao (W) v Deportivo Alaves (W) | Under 2.5 Goals | back | taken | 1.11 | £50.00 | lost | -£50.00 | 1401 | bet |
 | football | 12:17 | Gokulam FC v Real Kashmir FC | Under 2.5 Goals | back | offered | 2.34 | £3.21 | open | - | 57176 | bet |
-| football | 12:18 | Al Jabalain v Al-Jndal | Yes | lay | taken | 2.16 | £3.24 | lost | -£3.76 | 3112 | trade |
 | football | 12:18 | Al Jabalain v Al-Jndal | Over 1.5 Goals | lay | taken | 2.82 | £27.47 | won | +£26.92 | 3584 | trade |
-| football | 12:18 | Al Jabalain v Al-Jndal | 0 - 0 | back | offered | 17.00 | £2.95 | open | - | 4124 | bet |
-| football | 12:18 | Al Jabalain v Al-Jndal | 3 - 3 | back | offered | 140.00 | £2.96 | open | - | 4124 | bet |
-| football | 12:19 | Al Jabalain v Al-Jndal | 1 - 3 | back | offered | 140.00 | £2.92 | open | - | 4124 | bet |
+| football | 12:18 | Al Jabalain v Al-Jndal | Yes | lay | taken | 2.16 | £3.24 | lost | -£3.76 | 3112 | trade |
+| football | 12:18 | Al Jabalain v Al-Jndal | 0 - 0 | back | offered | 17.00 | £2.95 | lost | -£2.95 | 4124 | bet |
+| football | 12:18 | Al Jabalain v Al-Jndal | 3 - 3 | back | offered | 140.00 | £2.96 | lost | -£2.96 | 4124 | bet |
+| football | 12:19 | Al Jabalain v Al-Jndal | 1 - 3 | back | offered | 140.00 | £2.92 | lost | -£2.92 | 4124 | bet |
 | horse racing | 12:20 | Punchestown 8th Dec | Moonverrin | lay | taken | 4.70 | £13.51 | won | +£13.24 | 2413 | bet |
 | horse racing | 12:20 | Punchestown 8th Dec | Ash Hobbs | back | taken | 3.00 | £42.54 | won | +£42.65 | 56044 | trade |
 | horse racing | 12:20 | Punchestown 8th Dec | Brosna Queen | back | taken | 10.00 | £7.04 | lost | -£7.04 | 63537 | bet |
-| football | 12:20 | Pozoblanco v Chiclana CF | Over 1.5 Goals | lay | taken | 1.78 | £22.64 | lost | -£17.66 | 10902 | trade |
 | football | 12:20 | Pozoblanco v Chiclana CF | Under 1.5 Goals | back | taken | 2.28 | £24.19 | lost | -£24.19 | 11037 | trade |
+| football | 12:20 | Pozoblanco v Chiclana CF | Over 1.5 Goals | lay | taken | 1.78 | £22.64 | lost | -£17.66 | 10902 | trade |
 | football | 12:20 | Almeria II v Ciudad de Torredonjimeno | Over 1.5 Goals | lay | taken | 1.65 | £4.17 | lost | -£2.71 | 10902 | trade |
-| football | 12:20 | Adhyaksa FC v Persija Jakarta | Under 2.5 Goals | back | taken | 1.90 | £10.78 | open | - | 689 | bet |
 | football | 12:20 | Adhyaksa FC v Persija Jakarta | Over 2.5 Goals | lay | taken | 2.10 | £6.60 | closed at 4.00, waiting for the result | - | 727 | trade |
+| football | 12:20 | Adhyaksa FC v Persija Jakarta | Under 2.5 Goals | back | taken | 1.90 | £10.78 | open | - | 689 | bet |
 | football | 12:20 | Adhyaksa FC v Persija Jakarta | Over 0.5 Goals | lay | taken | 1.70 | £10.80 | won | +£2.83 | 11127 | trade |
 | football | 12:20 | Cordoba B v Real Betis III | 0 - 2 | back | taken | 4.10 | £50.00 | won | +£151.90 | 11065 | trade |
-| tennis | 12:20 | Ser Perez Contri v John Echeverria | John Echeverria | back | taken | 1.24 | £50.00 | open | - | 449 | bet |
+| tennis | 12:20 | Ser Perez Contri v John Echeverria | John Echeverria | back | taken | 1.24 | £50.00 | lost | -£50.00 | 449 | bet |
 | football | 12:20 | Gokulam FC v Real Kashmir FC | Under 4.5 Goals | back | offered | 1.22 | £50.00 | open | - | 68073 | bet |
 | football | 12:21 | FC Badalona (W) v Valencia (W) | Valencia (W) | back | taken | 2.18 | £4.21 | lost | -£4.21 | 670 | bet |
 | football | 12:21 | Churriana de la Vega v Atletico Mancha Real | Over 1.5 Goals | lay | taken | 1.54 | £25.74 | lost | -£13.64 | 10893 | trade |
 | football | 12:21 | Phichit United v Chonburi | Over 1.5 Goals | lay | taken | 1.19 | £85.32 | lost | -£7.71 | 10893 | trade |
 | football | 12:21 | Phichit United v Chonburi | Under 1.5 Goals | back | taken | 6.20 | £32.89 | lost | -£30.84 | 11028 | trade |
-| football | 12:21 | Linense v Xerez Deportivo FC | Over 1.5 Goals | lay | taken | 1.74 | £67.57 | lost | -£50.00 | 10902 | trade |
 | football | 12:21 | Linense v Xerez Deportivo FC | Under 1.5 Goals | back | taken | 2.36 | £50.00 | lost | -£47.73 | 11037 | trade |
+| football | 12:21 | Linense v Xerez Deportivo FC | Over 1.5 Goals | lay | taken | 1.74 | £67.57 | lost | -£50.00 | 10902 | trade |
 | football | 12:21 | NK Uskok v NK Jarun | Over 0.5 Goals | lay | taken | 1.89 | £3.92 | won | +£1.11 | 11127 | trade |
 | football | 12:21 | NK Uskok v NK Jarun | Under 2.5 Goals | back | taken | 1.69 | £20.72 | lost | -£20.72 | 689 | bet |
 | football | 12:21 | NK Uskok v NK Jarun | Over 2.5 Goals | lay | taken | 2.44 | £14.35 | won | +£8.04 | 727 | trade |
@@ -828,18 +828,18 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 12:27 | Kigezi Homeboys FC v Ntugasaze FC | Under 2.5 Goals | back | offered | 2.00 | £2.18 | lost | -£2.18 | 57176 | bet |
 | horse racing | 12:28 | Punchestown 8th Dec | Wicked Pleasure | lay | taken | 4.40 | £14.71 | won | +£14.41 | 8996 | bet |
 | horse racing | 12:28 | Punchestown 8th Dec | Ash Hobbs | back | taken | 3.05 | £50.00 | won | +£77.87 | 55651 | trade |
-| football | 12:28 | Kigezi Homeboys FC v Ntugasaze FC | Under 3.5 Goals | back | offered | 1.39 | £4.34 | open | - | 63937 | bet |
-| football | 12:28 | Al-Ansar v Al-Ahed | Under 3.5 Goals | back | offered | 1.39 | £3.59 | open | - | 63937 | bet |
+| football | 12:28 | Kigezi Homeboys FC v Ntugasaze FC | Under 3.5 Goals | back | offered | 1.39 | £4.34 | lost | -£6.51 | 63937 | bet |
+| football | 12:28 | Al-Ansar v Al-Ahed | Under 3.5 Goals | back | offered | 1.39 | £3.59 | lost | -£23.37 | 63937 | bet |
 | football | 12:29 | Benevento v Padova | Over 2.5 Goals | back | taken | 1.25 | £50.00 | won | +£12.25 | 1167 | bet |
 | horse racing | 12:29 | Punchestown 8th Dec | Wicked Pleasure | lay | taken | 4.90 | £12.82 | won | +£12.56 | 11712 | trade |
 | football | 12:30 | Floridsdorfer AC v Voitsberg | Floridsdorfer Ac | lay | taken | 2.44 | £14.22 | open | - | 66367 | trade |
-| football | 12:30 | Floridsdorfer AC v Voitsberg | Under 1.5 Goals | back | taken | 3.90 | £6.07 | lost | -£6.07 | 64048 | trade |
 | football | 12:30 | Floridsdorfer AC v Voitsberg | Over 1.5 Goals | lay | taken | 1.35 | £17.91 | lost | -£6.27 | 66004 | bet |
+| football | 12:30 | Floridsdorfer AC v Voitsberg | Under 1.5 Goals | back | taken | 3.90 | £6.07 | lost | -£6.07 | 64048 | trade |
 | football | 12:30 | Khonkaen v Sukhothai | Sukhothai | back | taken | 1.04 | £50.00 | lost | -£50.00 | 1395 | bet |
 | football | 12:30 | Recreativo Huelva II v Dos Hermanas | Dos Hermanas | back | taken | 1.02 | £6.00 | won | +£0.12 | 1081 | bet |
 | horse racing | 12:30 | Punchestown 8th Dec | Ash Hobbs | lay | taken | 3.30 | £21.74 | lost | -£50.00 | 11712 | trade |
 | football | 12:30 | Wigan Athletic U21 v Peterborough United U21 | Under 1.5 Goals | lay | offered | 2.48 | £20.00 | won | +£33.11 | 66825 | bet |
-| football | 12:30 | Kigezi Homeboys FC v Ntugasaze FC | Over 3.5 Goals | lay | offered | 3.60 | £2.17 | open | - | 66458 | bet |
+| football | 12:30 | Kigezi Homeboys FC v Ntugasaze FC | Over 3.5 Goals | lay | offered | 3.60 | £2.17 | lost | -£5.64 | 66458 | bet |
 | football | 12:30 | Adhyaksa FC v Persija Jakarta | Under 1.5 Goals | back | taken | 2.98 | £3.63 | closed at 2.54, waiting for the result | - | 11022 | trade |
 | football | 12:30 | Cashpoint SCR Altach (W) v FK Austria Wien (W) | Over 2.5 Goals | back | taken | 1.12 | £7.48 | lost | -£0.13 | 11674 | trade |
 | football | 12:30 | Al Jabalain v Al-Jndal | Under 1.5 Goals | back | taken | 3.75 | £24.00 | lost | -£0.19 | 11016 | trade |
@@ -860,7 +860,7 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 12:34 | Moreirense FC U23 v Farense U23 | Farense U23 | back | taken | 1.13 | £50.00 | won | +£6.37 | 1081 | bet |
 | horse racing | 12:35 | Fontwell 8th Dec | Koenigsstern | lay | taken | 3.80 | £17.86 | won | +£17.50 | 2413 | bet |
 | football | 12:35 | Al-Ansar v Al-Ahed | No | lay | taken | 2.16 | £11.38 | won | +£11.15 | 3511 | bet |
-| football | 12:35 | Al-Ansar v Al-Ahed | Under 3.5 Goals | back | taken | 1.38 | £14.78 | open | - | 65404 | trade |
+| football | 12:35 | Al-Ansar v Al-Ahed | Under 3.5 Goals | back | taken | 1.38 | £14.78 | lost | -£14.78 | 65404 | trade |
 | football | 12:36 | Al-Raed (KSA) v Al Bukayriyah | Over 0.5 Goals | lay | taken | 1.99 | £31.87 | won | +£7.51 | 11127 | trade |
 | football | 12:37 | Viking FK U19 v Feyenoord Youth | Over 1.5 Goals | lay | taken | 1.85 | £40.28 | won | +£37.20 | 10902 | trade |
 | football | 12:37 | Viking FK U19 v Feyenoord Youth | Under 1.5 Goals | back | taken | 2.18 | £34.18 | won | +£25.62 | 11037 | trade |
@@ -870,9 +870,9 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 12:42 | Rudar Pljevlja v FK Grbalj | Over 1.5 Goals | lay | taken | 1.24 | £109.16 | won | +£57.98 | 10890 | trade |
 | football | 12:42 | FK Mladost Donja Gorica v FK Otrant | Over 1.5 Goals | lay | taken | 1.20 | £144.45 | lost | -£16.39 | 10890 | trade |
 | horse racing | 12:42 | Fontwell 8th Dec | Just Call Me Buzz | lay | taken | 4.10 | £16.13 | won | +£15.81 | 11712 | trade |
+| football | 12:43 | Al-Ansar v Al-Ahed | No | lay | taken | 2.14 | £11.50 | won | +£11.27 | 3112 | trade |
 | football | 12:43 | Al-Ansar v Al-Ahed | Over 1.5 Goals | lay | taken | 3.10 | £2.76 | lost | -£5.80 | 3584 | trade |
 | horse racing | 12:43 | Fontwell 8th Dec | Kalif Dairy | lay | taken | 4.50 | £14.29 | won | +£14.00 | 8996 | bet |
-| football | 12:43 | Al-Ansar v Al-Ahed | No | lay | taken | 2.14 | £11.50 | won | +£11.27 | 3112 | trade |
 | horse racing | 12:43 | Fontwell 8th Dec | Killarney | back | offered | 10.00 | £50.00 | won | +£392.00 | 63513 | trade |
 | horse racing | 12:43 | Fontwell 8th Dec | Romany King | back | offered | 10.50 | £50.00 | lost | -£44.74 | 63513 | trade |
 | horse racing | 12:44 | Fontwell 8th Dec | Kalif Dairy | lay | taken | 4.50 | £14.29 | won | +£14.00 | 9032 | bet |
@@ -884,42 +884,42 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 12:47 | Viking FK U19 v Feyenoord Youth | Under 2.5 Goals | back | taken | 1.05 | £3.00 | won | +£0.15 | 972 | bet |
 | football | 12:48 | Benevento v Padova | Benevento | back | taken | 1.19 | £50.00 | won | +£9.31 | 1397 | bet |
 | football | 12:49 | Viking FK U19 v Feyenoord Youth | Under 2.5 Goals | back | taken | 1.03 | £6.16 | won | +£0.12 | 11674 | trade |
-| football | 12:50 | Gokulam FC v Real Kashmir FC | Under 1.5 Goals | back | taken | 5.00 | £3.39 | open | - | 65834 | trade |
-| football | 12:50 | Napoli U19 v Club Brugge U19 | Under 1.5 Goals | back | taken | 8.40 | £3.00 | closed at 5.30, waiting for the result | - | 65834 | trade |
-| football | 12:50 | Roma U19 v Sporting CP U19 | Under 1.5 Goals | back | taken | 5.50 | £6.00 | closed at 18.00, waiting for the result | - | 65834 | trade |
-| football | 12:50 | Willem II U21 v Go Ahead Eagles U21 | Any Other Home Win | back | taken | 3.40 | £20.23 | open | - | 66035 | bet |
-| football | 12:50 | Napoli U19 v Club Brugge U19 | Any Other Away Win | back | taken | 4.00 | £2.50 | open | - | 66035 | bet |
 | football | 12:50 | Napoli U19 v Club Brugge U19 | Under 5.5 Goals | back | taken | 1.18 | £44.00 | closed at 1.23, waiting for the result | - | 71130 | trade |
-| football | 12:50 | Napoli U19 v Club Brugge U19 | Home or Draw | back | taken | 2.84 | £29.35 | open | - | 69674 | trade |
+| football | 12:50 | SC Cambuur Leeuwarden U21 v FC Groningen U21 | Under 5.5 Goals | back | taken | 1.18 | £15.00 | lost | -£1.17 | 71130 | trade |
 | football | 12:50 | Willem II U21 v Go Ahead Eagles U21 | Willem II U21 | back | taken | 1.18 | £10.07 | open | - | 70646 | trade |
-| football | 12:50 | Napoli U19 v Club Brugge U19 | Club Brugge U19 | back | taken | 1.22 | £50.00 | open | - | 70646 | trade |
-| football | 12:50 | SC Cambuur Leeuwarden U21 v FC Groningen U21 | Under 5.5 Goals | back | taken | 1.18 | £15.00 | closed at 1.28, waiting for the result | - | 71130 | trade |
-| football | 12:50 | Kigezi Homeboys FC v Ntugasaze FC | Under 3.5 Goals | back | taken | 1.37 | £5.00 | closed at 1.89, waiting for the result | - | 65404 | trade |
-| football | 12:50 | SC Villa v NEC FC | Over 1.5 Goals | lay | taken | 1.68 | £2.00 | open | - | 66893 | trade |
-| football | 12:50 | Roma U19 v Sporting CP U19 | Over 1.5 Goals | lay | taken | 1.22 | £47.00 | closed at 1.07, waiting for the result | - | 64100 | trade |
+| football | 12:50 | Napoli U19 v Club Brugge U19 | Home or Draw | back | taken | 2.84 | £29.35 | open | - | 69674 | trade |
 | football | 12:50 | Willem II U21 v Go Ahead Eagles U21 | Draw or Away | back | taken | 2.80 | £2.69 | open | - | 69674 | trade |
+| football | 12:50 | SC Villa v NEC FC | Over 1.5 Goals | lay | taken | 1.68 | £2.00 | closed at 2.24, waiting for the result | - | 66893 | trade |
+| football | 12:50 | Napoli U19 v Club Brugge U19 | Any Other Away Win | back | taken | 4.00 | £2.50 | open | - | 66035 | bet |
+| football | 12:50 | Willem II U21 v Go Ahead Eagles U21 | Any Other Home Win | back | taken | 3.40 | £20.23 | open | - | 66035 | bet |
+| football | 12:50 | Roma U19 v Sporting CP U19 | Under 1.5 Goals | back | taken | 5.50 | £6.00 | lost | -£4.17 | 65834 | trade |
+| football | 12:50 | Napoli U19 v Club Brugge U19 | Under 1.5 Goals | back | taken | 8.40 | £3.00 | won | +£1.72 | 65834 | trade |
+| football | 12:50 | Gokulam FC v Real Kashmir FC | Under 1.5 Goals | back | taken | 5.00 | £3.39 | open | - | 65834 | trade |
+| football | 12:50 | Kigezi Homeboys FC v Ntugasaze FC | Under 3.5 Goals | back | taken | 1.37 | £5.00 | lost | -£1.38 | 65404 | trade |
+| football | 12:50 | Roma U19 v Sporting CP U19 | Over 1.5 Goals | lay | taken | 1.22 | £47.00 | lost | -£10.18 | 64100 | trade |
+| football | 12:50 | Napoli U19 v Club Brugge U19 | Club Brugge U19 | back | taken | 1.22 | £50.00 | open | - | 70646 | trade |
 | football | 12:50 | SC Cambuur Leeuwarden U21 v FC Groningen U21 | Over 1.5 Goals | lay | taken | 1.14 | £21.00 | lost | -£2.94 | 64100 | trade |
-| football | 12:50 | Willem II U21 v Go Ahead Eagles U21 | Go Ahead Eagles U21 | back | taken | 6.60 | £2.00 | closed at 7.00, waiting for the result | - | 47 | trade |
 | football | 12:50 | Roma U19 v Sporting CP U19 | Roma U19 | back | taken | 3.55 | £5.90 | closed at 3.75, waiting for the result | - | 47 | trade |
+| football | 12:50 | Napoli U19 v Club Brugge U19 | Over 1.5 Goals | lay | taken | 1.14 | £65.00 | won | +£2.35 | 64100 | trade |
+| football | 12:50 | SC Villa v NEC FC | NEC FC | back | taken | 3.30 | £2.96 | closed at 3.55, waiting for the result | - | 47 | trade |
 | football | 12:50 | Gokulam FC v Real Kashmir FC | No | lay | taken | 2.56 | £32.05 | open | - | 3511 | bet |
 | football | 12:50 | SC Villa v NEC FC | Yes | lay | taken | 2.32 | £21.52 | open | - | 3511 | bet |
-| football | 12:50 | Kigezi Homeboys FC v Ntugasaze FC | No | lay | taken | 2.12 | £20.61 | won | +£20.20 | 3511 | bet |
-| football | 12:50 | SC Villa v NEC FC | NEC FC | back | taken | 3.30 | £2.96 | closed at 3.55, waiting for the result | - | 47 | trade |
+| football | 12:50 | Willem II U21 v Go Ahead Eagles U21 | Go Ahead Eagles U21 | back | taken | 6.60 | £2.00 | closed at 7.00, waiting for the result | - | 47 | trade |
+| football | 12:50 | Gokulam FC v Real Kashmir FC | Yes | both sides | offered | 1.68 | £15.00 | closed at 1.66, waiting for the result | - | 11202 | trade |
 | football | 12:50 | Napoli U19 v Club Brugge U19 | Home or Away | both sides | offered | 1.22 | £3.21 | closed at 1.21, waiting for the result | - | 11223 | trade |
 | horse racing | 12:50 | Punchestown 8th Dec | Cool Companion | back | taken | 2.84 | £10.96 | lost | -£6.24 | 56044 | trade |
 | football | 12:50 | SC Villa v NEC FC | Under 2.5 Goals | back | taken | 1.46 | £14.84 | open | - | 58455 | bet |
 | football | 12:50 | Gokulam FC v Real Kashmir FC | Over 1.5 Goals | lay | taken | 1.26 | £192.31 | closed at 1.06, waiting for the result | - | 64100 | trade |
-| football | 12:50 | Gokulam FC v Real Kashmir FC | Yes | both sides | offered | 1.68 | £15.00 | closed at 1.66, waiting for the result | - | 11202 | trade |
-| football | 12:50 | Napoli U19 v Club Brugge U19 | Over 1.5 Goals | lay | taken | 1.14 | £65.00 | closed at 1.23, waiting for the result | - | 64100 | trade |
+| football | 12:50 | Kigezi Homeboys FC v Ntugasaze FC | No | lay | taken | 2.12 | £20.61 | won | +£20.20 | 3511 | bet |
 | football | 12:50 | Adhyaksa FC v Persija Jakarta | Over 1.5 Goals | lay | taken | 1.98 | £10.43 | closed at 1.92, waiting for the result | - | 10893 | trade |
 | football | 12:50 | Adhyaksa FC v Persija Jakarta | Under 1.5 Goals | back | taken | 2.02 | £10.23 | closed at 2.10, waiting for the result | - | 11028 | trade |
-| football | 12:51 | Phichit United v Chonburi | Over 1.5 Goals | lay | taken | 1.45 | £84.75 | lost | -£38.14 | 10902 | trade |
 | football | 12:51 | Phichit United v Chonburi | Under 1.5 Goals | back | taken | 3.25 | £37.81 | lost | -£37.81 | 11037 | trade |
+| football | 12:51 | Phichit United v Chonburi | Over 1.5 Goals | lay | taken | 1.45 | £84.75 | lost | -£38.14 | 10902 | trade |
 | football | 12:51 | Wigan Athletic U21 v Peterborough United U21 | The Draw | lay | offered | 3.30 | £2.67 | won | +£2.61 | 70554 | bet |
-| football | 12:51 | NK Uskok v NK Jarun | Under 1.5 Goals | back | taken | 1.72 | £15.09 | lost | -£0.17 | 11028 | trade |
 | football | 12:51 | NK Uskok v NK Jarun | Over 1.5 Goals | lay | taken | 2.40 | £10.82 | lost | -£0.18 | 10893 | trade |
-| football | 12:52 | Rudar Pljevlja v FK Grbalj | Under 1.5 Goals | back | taken | 4.10 | £45.35 | won | +£137.77 | 11028 | trade |
+| football | 12:51 | NK Uskok v NK Jarun | Under 1.5 Goals | back | taken | 1.72 | £15.09 | lost | -£0.17 | 11028 | trade |
 | football | 12:52 | Rudar Pljevlja v FK Grbalj | Over 1.5 Goals | lay | taken | 1.33 | £151.52 | won | +£148.48 | 10893 | trade |
+| football | 12:52 | Rudar Pljevlja v FK Grbalj | Under 1.5 Goals | back | taken | 4.10 | £45.35 | won | +£137.77 | 11028 | trade |
 | football | 12:52 | FK Mladost Donja Gorica v FK Otrant | Over 1.5 Goals | lay | taken | 1.27 | £46.95 | lost | -£0.75 | 10893 | trade |
 | football | 12:52 | FK Mladost Donja Gorica v FK Otrant | Under 1.5 Goals | back | taken | 4.80 | £12.42 | lost | -£0.50 | 11028 | trade |
 | football | 12:53 | FC Badalona (W) v Valencia (W) | Over 2.5 Goals | back | taken | 1.27 | £50.00 | lost | -£1.15 | 11674 | trade |
@@ -932,42 +932,42 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 12:57 | Rudar Pljevlja v FK Grbalj | Rudar Pljevlja | back | taken | 1.58 | £5.20 | won | +£2.96 | 501 | bet |
 | horse racing | 12:57 | Punchestown 8th Dec | Cool Companion | lay | taken | 2.92 | £14.99 | lost | -£28.78 | 11712 | trade |
 | football | 12:57 | Roma U19 v Sporting CP U19 | Sporting CP U19 | lay | offered | 2.80 | £13.11 | won | +£12.84 | 70554 | bet |
-| football | 12:58 | Gokulam FC v Real Kashmir FC | Under 2.5 Goals | lay | taken | 2.64 | £8.49 | open | - | 9082 | bet |
+| football | 12:58 | Napoli U19 v Club Brugge U19 | Under 2.5 Goals | lay | taken | 3.70 | £3.00 | open | - | 9082 | bet |
 | football | 12:58 | Roma U19 v Sporting CP U19 | Under 2.5 Goals | lay | taken | 2.70 | £29.41 | open | - | 9082 | bet |
 | football | 12:58 | SC Villa v NEC FC | Over 2.5 Goals | lay | taken | 3.20 | £19.78 | open | - | 9082 | bet |
 | football | 12:58 | Gokulam FC v Real Kashmir FC | Over 1.5 Goals | lay | taken | 1.26 | £192.31 | open | - | 9098 | bet |
-| football | 12:58 | Napoli U19 v Club Brugge U19 | Over 1.5 Goals | lay | taken | 1.13 | £66.33 | open | - | 9098 | bet |
-| football | 12:58 | Roma U19 v Sporting CP U19 | Over 1.5 Goals | lay | taken | 1.21 | £238.10 | open | - | 9098 | bet |
+| football | 12:58 | Napoli U19 v Club Brugge U19 | Over 1.5 Goals | lay | taken | 1.13 | £66.33 | lost | -£8.62 | 9098 | bet |
+| football | 12:58 | Roma U19 v Sporting CP U19 | Over 1.5 Goals | lay | taken | 1.21 | £238.10 | lost | -£50.00 | 9098 | bet |
 | football | 12:58 | SC Cambuur Leeuwarden U21 v FC Groningen U21 | Over 1.5 Goals | lay | taken | 1.11 | £24.00 | lost | -£2.64 | 9098 | bet |
 | football | 12:58 | Wigan Athletic U21 v Peterborough United U21 | Over 1.5 Goals | lay | taken | 1.07 | £130.64 | lost | -£9.14 | 9098 | bet |
-| horse racing | 12:58 | Punchestown 8th Dec | Lultimatom | lay | taken | 2.18 | £42.37 | won | +£41.53 | 8996 | bet |
+| football | 12:58 | Napoli U19 v Club Brugge U19 | Club Brugge U19 | back | taken | 1.22 | £15.09 | open | - | 9360 | bet |
 | football | 12:58 | Gokulam FC v Real Kashmir FC | Gokulam FC | back | taken | 1.35 | £21.06 | open | - | 9360 | bet |
 | football | 12:58 | Willem II U21 v Go Ahead Eagles U21 | Willem II U21 | back | taken | 1.18 | £10.07 | open | - | 9360 | bet |
-| football | 12:58 | Napoli U19 v Club Brugge U19 | Club Brugge U19 | back | taken | 1.22 | £15.09 | open | - | 9360 | bet |
+| football | 12:58 | Gokulam FC v Real Kashmir FC | Under 2.5 Goals | lay | taken | 2.64 | £8.49 | open | - | 9082 | bet |
 | football | 12:58 | Kigezi Homeboys FC v Ntugasaze FC | Kigezi Homeboys FC | back | taken | 1.24 | £9.82 | open | - | 9360 | bet |
 | football | 12:58 | Gokulam FC v Real Kashmir FC | Under 5.5 Goals | back | taken | 1.08 | £50.00 | open | - | 69770 | bet |
 | football | 12:58 | Roma U19 v Sporting CP U19 | Under 5.5 Goals | back | taken | 1.10 | £50.00 | open | - | 69770 | bet |
 | football | 12:58 | SC Villa v NEC FC | Under 5.5 Goals | back | taken | 1.01 | £50.00 | open | - | 69770 | bet |
 | football | 12:58 | Willem II U21 v Go Ahead Eagles U21 | Over 1.5 Goals | lay | taken | 1.11 | £160.00 | lost | -£17.60 | 9098 | bet |
 | football | 12:58 | Kigezi Homeboys FC v Ntugasaze FC | Over 1.5 Goals | lay | taken | 2.76 | £2.14 | lost | -£3.77 | 3584 | trade |
-| football | 12:58 | Napoli U19 v Club Brugge U19 | Under 2.5 Goals | lay | taken | 3.70 | £3.00 | open | - | 9082 | bet |
-| football | 12:58 | Kigezi Homeboys FC v Ntugasaze FC | No | lay | taken | 2.22 | £40.98 | won | +£40.16 | 3112 | trade |
+| horse racing | 12:58 | Punchestown 8th Dec | Lultimatom | lay | taken | 2.18 | £42.37 | won | +£41.53 | 8996 | bet |
 | horse racing | 12:58 | Punchestown 8th Dec | Cool Companion | back | taken | 2.88 | £17.78 | lost | -£0.24 | 43 | trade |
+| football | 12:58 | Gokulam FC v Real Kashmir FC | Over 1.5 Goals | lay | taken | 2.62 | £9.86 | won | +£9.66 | 3584 | trade |
 | football | 12:58 | Gokulam FC v Real Kashmir FC | Over 0.5 Goals | lay | taken | 1.37 | £71.10 | lost | -£26.31 | 204 | trade |
 | football | 12:58 | Willem II U21 v Go Ahead Eagles U21 | Over 0.5 Goals | lay | taken | 1.21 | £89.81 | lost | -£18.86 | 204 | trade |
 | football | 12:58 | Napoli U19 v Club Brugge U19 | Over 0.5 Goals | lay | taken | 1.23 | £135.99 | won | +£84.27 | 204 | trade |
 | football | 12:58 | Roma U19 v Sporting CP U19 | Over 0.5 Goals | lay | taken | 1.32 | £10.05 | lost | -£3.22 | 204 | trade |
 | football | 12:58 | SC Cambuur Leeuwarden U21 v FC Groningen U21 | Over 0.5 Goals | lay | taken | 1.21 | £19.89 | lost | -£4.18 | 204 | trade |
-| football | 12:58 | Kigezi Homeboys FC v Ntugasaze FC | Over 0.5 Goals | lay | taken | 1.45 | £7.46 | lost | -£3.36 | 204 | trade |
-| football | 12:58 | Wigan Athletic U21 v Peterborough United U21 | Over 0.5 Goals | lay | taken | 1.16 | £150.97 | lost | -£24.16 | 204 | trade |
 | football | 12:58 | SC Villa v NEC FC | Over 0.5 Goals | lay | taken | 1.69 | £12.73 | lost | -£8.78 | 204 | trade |
+| football | 12:58 | Wigan Athletic U21 v Peterborough United U21 | Over 0.5 Goals | lay | taken | 1.16 | £150.97 | lost | -£24.16 | 204 | trade |
+| football | 12:58 | Kigezi Homeboys FC v Ntugasaze FC | Over 0.5 Goals | lay | taken | 1.45 | £7.46 | lost | -£3.36 | 204 | trade |
 | football | 12:58 | Roma U19 v Sporting CP U19 | Roma U19 | lay | taken | 4.10 | £16.13 | lost | -£50.00 | 1823 | trade |
 | football | 12:58 | SC Villa v NEC FC | NEC FC | lay | taken | 4.50 | £5.52 | won | +£5.41 | 1823 | trade |
 | football | 12:58 | Gokulam FC v Real Kashmir FC | Over 2.5 Goals | lay | taken | 1.74 | £67.57 | closed at 1.70, waiting for the result | - | 1938 | trade |
 | football | 12:58 | Kigezi Homeboys FC v Ntugasaze FC | Over 2.5 Goals | lay | taken | 2.02 | £2.89 | lost | -£2.95 | 1938 | trade |
 | football | 12:58 | Gokulam FC v Real Kashmir FC | No | lay | taken | 2.50 | £8.97 | open | - | 3112 | trade |
-| football | 12:58 | Gokulam FC v Real Kashmir FC | Over 1.5 Goals | lay | taken | 2.62 | £9.86 | won | +£9.66 | 3584 | trade |
 | football | 12:58 | SC Villa v NEC FC | Yes | lay | taken | 2.42 | £20.51 | open | - | 3112 | trade |
+| football | 12:58 | Kigezi Homeboys FC v Ntugasaze FC | No | lay | taken | 2.22 | £40.98 | won | +£40.16 | 3112 | trade |
 | football | 12:58 | SC Cambuur Leeuwarden U21 v FC Groningen U21 | FC Groningen U21 | lay | taken | 3.75 | £2.90 | won | +£2.84 | 1823 | trade |
 | horse racing | 12:58 | Punchestown 8th Dec | Lultimatom | back | offered | 2.28 | £50.00 | lost | -£12.69 | 63513 | trade |
 | football | 12:58 | Wigan Athletic U21 v Peterborough United U21 | Under 3.5 Goals | lay | offered | 2.92 | £3.01 | open | - | 65769 | bet |
@@ -977,47 +977,47 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 12:59 | Napoli U19 v Club Brugge U19 | 2 - 3 | back | offered | 22.00 | £9.89 | open | - | 4124 | bet |
 | football | 12:59 | Napoli U19 v Club Brugge U19 | 3 - 0 | back | offered | 130.00 | £5.88 | open | - | 4124 | bet |
 | football | 12:59 | Roma U19 v Sporting CP U19 | 0 - 0 | back | offered | 21.00 | £2.33 | open | - | 4124 | bet |
-| football | 13:00 | Famalicao U23 v Vizela U23 | Draw or Away | back | taken | 2.12 | £50.00 | open | - | 64683 | bet |
 | football | 13:00 | Man Utd U19 v RB Leipzig U19 | Any Other Home Win | back | taken | 3.65 | £17.31 | open | - | 65049 | trade |
-| football | 13:00 | LR Vicenza Virtus v Mantova | Over 1.5 Goals | lay | taken | 1.32 | £110.00 | open | - | 66004 | bet |
+| football | 13:00 | Samtredia v FC Spaeri | Over 1.5 Goals | lay | taken | 1.35 | £17.00 | lost | -£5.95 | 66004 | bet |
 | football | 13:00 | Carrarese v Pisa | Over 1.5 Goals | lay | taken | 1.38 | £131.32 | open | - | 66004 | bet |
 | football | 13:00 | Amarante v AVS Futebol SAD | Over 1.5 Goals | lay | taken | 1.37 | £4.17 | open | - | 66004 | bet |
-| football | 13:00 | Carpi v Cittadella | Over 1.5 Goals | lay | taken | 1.37 | £16.48 | open | - | 66004 | bet |
-| football | 13:00 | Kazma Sc v Al-Ettifaq | Over 1.5 Goals | lay | taken | 1.31 | £14.55 | open | - | 66004 | bet |
-| football | 13:00 | Samtredia v FC Spaeri | Over 1.5 Goals | lay | taken | 1.35 | £17.00 | open | - | 66004 | bet |
+| football | 13:00 | LR Vicenza Virtus v Mantova | Over 1.5 Goals | lay | taken | 1.32 | £110.00 | lost | -£35.20 | 66004 | bet |
+| football | 13:00 | Carpi v Cittadella | Over 1.5 Goals | lay | taken | 1.37 | £16.48 | lost | -£6.10 | 66004 | bet |
+| football | 13:00 | Kazma Sc v Al-Ettifaq | Over 1.5 Goals | lay | taken | 1.31 | £14.55 | lost | -£4.51 | 66004 | bet |
+| football | 13:00 | Famalicao U23 v Vizela U23 | Draw or Away | back | taken | 2.12 | £50.00 | open | - | 64683 | bet |
 | football | 13:00 | Carrarese v Pisa | Carrarese | lay | taken | 2.20 | £41.67 | open | - | 66367 | trade |
-| football | 13:00 | Carpi v Cittadella | Carpi | lay | taken | 2.64 | £25.97 | open | - | 66367 | trade |
+| football | 13:00 | Carrarese v Pisa | Under 1.5 Goals | back | taken | 3.80 | £33.08 | open | - | 64048 | trade |
 | football | 13:00 | Aston Villa U19 v Paris St-G U19 | Aston Villa U19 | lay | taken | 2.48 | £3.79 | open | - | 66367 | trade |
 | football | 13:00 | Potenza v US Savoia 1908 | Over 3.5 Goals | lay | taken | 2.52 | £24.53 | open | - | 68809 | trade |
-| football | 13:00 | Man Utd U19 v RB Leipzig U19 | Under 3.5 Goals | lay | taken | 2.40 | £18.77 | open | - | 68809 | trade |
+| football | 13:00 | Man Utd U19 v RB Leipzig U19 | Under 3.5 Goals | lay | taken | 2.40 | £18.77 | closed at 1.91, waiting for the result | - | 68809 | trade |
 | football | 13:00 | Potenza v US Savoia 1908 | Over 1.5 Goals | lay | taken | 1.20 | £8.51 | open | - | 69405 | trade |
 | football | 13:00 | Famalicao U23 v Vizela U23 | Over 1.5 Goals | lay | taken | 1.23 | £52.00 | open | - | 69405 | trade |
-| football | 13:00 | Aston Villa U19 v Paris St-G U19 | Over 1.5 Goals | lay | taken | 1.13 | £131.81 | open | - | 69405 | trade |
+| football | 13:00 | Aston Villa U19 v Paris St-G U19 | Over 1.5 Goals | lay | taken | 1.13 | £131.81 | lost | -£17.14 | 69405 | trade |
 | football | 13:00 | Potenza v US Savoia 1908 | Under 5.5 Goals | back | taken | 1.11 | £10.38 | open | - | 69840 | trade |
 | football | 13:00 | Aston Villa U19 v Paris St-G U19 | Under 5.5 Goals | back | taken | 1.20 | £21.00 | open | - | 69840 | trade |
 | football | 13:00 | Potenza v US Savoia 1908 | Draw or Away | back | taken | 2.18 | £11.19 | open | - | 64683 | bet |
-| football | 13:00 | Samtredia v FC Spaeri | Under 1.5 Goals | back | taken | 3.90 | £2.00 | open | - | 64048 | trade |
-| football | 13:00 | Potenza v US Savoia 1908 | Potenza | back | taken | 1.78 | £2.00 | closed at 1.80, waiting for the result | - | 11363 | trade |
-| football | 13:00 | Carpi v Cittadella | Under 1.5 Goals | back | taken | 3.70 | £7.72 | open | - | 64048 | trade |
+| football | 13:00 | Carpi v Cittadella | Carpi | lay | taken | 2.64 | £25.97 | open | - | 66367 | trade |
+| football | 13:00 | Samtredia v FC Spaeri | Under 1.5 Goals | back | taken | 3.90 | £2.00 | lost | -£2.00 | 64048 | trade |
+| football | 13:00 | Man Utd U19 v RB Leipzig U19 | RB Leipzig U19 | back | taken | 4.70 | £16.04 | closed at 5.10, waiting for the result | - | 11363 | trade |
+| football | 13:00 | Carpi v Cittadella | Under 1.5 Goals | back | taken | 3.70 | £7.72 | lost | -£7.72 | 64048 | trade |
 | football | 13:00 | Amarante v AVS Futebol SAD | Yes | back | taken | 1.86 | £2.25 | open | - | 2219 | trade |
-| football | 13:00 | Carpi v Cittadella | Yes | back | taken | 1.78 | £46.45 | open | - | 2219 | trade |
+| football | 13:00 | Kazma Sc v Al-Ettifaq | Under 1.5 Goals | back | taken | 4.20 | £10.80 | lost | -£10.80 | 64048 | trade |
 | football | 13:00 | Kazma Sc v Al-Ettifaq | Yes | back | taken | 1.88 | £11.96 | open | - | 2219 | trade |
-| football | 13:00 | Samtredia v FC Spaeri | Yes | back | taken | 1.74 | £30.40 | open | - | 2219 | trade |
-| football | 13:00 | Kazma Sc v Al-Ettifaq | Under 1.5 Goals | back | taken | 4.20 | £10.80 | open | - | 64048 | trade |
-| football | 13:00 | Famalicao U23 v Vizela U23 | Famalicao U23 | lay | taken | 1.88 | £56.82 | open | - | 3328 | bet |
-| football | 13:00 | Carpi v Cittadella | Over 0.5 Goals | both sides | offered | 1.08 | £3.20 | closed at 1.08, waiting for the result | - | 11185 | trade |
-| football | 13:00 | LR Vicenza Virtus v Mantova | Over 0.5 Goals | both sides | offered | 1.07 | £50.47 | closed at 1.07, waiting for the result | - | 11185 | trade |
-| football | 13:00 | Carrarese v Pisa | Over 0.5 Goals | both sides | offered | 1.08 | £4.69 | closed at 1.10, waiting for the result | - | 11185 | trade |
+| football | 13:00 | Samtredia v FC Spaeri | Yes | back | taken | 1.74 | £30.40 | won | +£22.05 | 2219 | trade |
 | football | 13:00 | Potenza v US Savoia 1908 | Potenza | lay | taken | 1.80 | £11.20 | open | - | 3328 | bet |
+| football | 13:00 | Famalicao U23 v Vizela U23 | Famalicao U23 | lay | taken | 1.88 | £56.82 | open | - | 3328 | bet |
+| football | 13:00 | Carpi v Cittadella | Over 0.5 Goals | both sides | offered | 1.08 | £3.20 | level | £0.00 | 11185 | trade |
+| football | 13:00 | Carrarese v Pisa | Over 0.5 Goals | both sides | offered | 1.08 | £4.69 | closed at 1.10, waiting for the result | - | 11185 | trade |
+| football | 13:00 | LR Vicenza Virtus v Mantova | Over 0.5 Goals | both sides | offered | 1.07 | £50.47 | lost | -£0.03 | 11185 | trade |
+| football | 13:00 | Carpi v Cittadella | Yes | back | taken | 1.78 | £46.45 | open | - | 2219 | trade |
 | football | 13:00 | Samtredia v FC Spaeri | Samtredia | back | taken | 2.22 | £11.79 | open | - | 11363 | trade |
 | football | 13:00 | LR Vicenza Virtus v Mantova | LR Vicenza Virtus | back | taken | 3.80 | £12.99 | closed at 3.95, waiting for the result | - | 11363 | trade |
-| football | 13:00 | Amarante v AVS Futebol SAD | The Draw | back | taken | 3.60 | £31.27 | open | - | 11363 | trade |
+| football | 13:00 | Potenza v US Savoia 1908 | Potenza | back | taken | 1.78 | £2.00 | closed at 1.80, waiting for the result | - | 11363 | trade |
 | football | 13:00 | Carpi v Cittadella | Cittadella | back | taken | 2.30 | £6.00 | closed at 2.38, waiting for the result | - | 11363 | trade |
 | football | 13:00 | Famalicao U23 v Vizela U23 | Famalicao U23 | back | taken | 1.83 | £2.00 | closed at 1.88, waiting for the result | - | 11363 | trade |
-| football | 13:00 | Man Utd U19 v RB Leipzig U19 | RB Leipzig U19 | back | taken | 4.70 | £16.04 | closed at 5.10, waiting for the result | - | 11363 | trade |
-| football | 13:00 | LR Vicenza Virtus v Mantova | Under 1.5 Goals | back | taken | 4.10 | £50.00 | open | - | 64048 | trade |
-| football | 13:00 | Carrarese v Pisa | Under 1.5 Goals | back | taken | 3.80 | £33.08 | open | - | 64048 | trade |
+| football | 13:00 | Amarante v AVS Futebol SAD | The Draw | back | taken | 3.60 | £31.27 | open | - | 11363 | trade |
 | football | 13:00 | Amarante v AVS Futebol SAD | Under 1.5 Goals | back | taken | 3.70 | £7.11 | open | - | 64048 | trade |
+| football | 13:00 | LR Vicenza Virtus v Mantova | Under 1.5 Goals | back | taken | 4.10 | £50.00 | lost | -£50.00 | 64048 | trade |
 | football | 13:00 | Carrarese v Pisa | Over 2.5 Goals | back | offered | 2.08 | £18.51 | open | - | 57176 | bet |
 | football | 13:00 | Amarante v AVS Futebol SAD | Over 2.5 Goals | back | offered | 2.08 | £7.71 | open | - | 57176 | bet |
 | football | 13:00 | Al Jabalain v Al-Jndal | Over 1.5 Goals | lay | taken | 1.92 | £54.35 | won | +£7.20 | 10890 | trade |
@@ -1041,13 +1041,13 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 13:10 | Al Jabalain v Al-Jndal | Over 1.5 Goals | lay | taken | 2.42 | £35.21 | lost | -£2.16 | 10893 | trade |
 | football | 13:10 | Wigan Athletic U21 v Peterborough United U21 | Under 1.5 Goals | back | taken | 50.00 | £2.45 | lost | -£2.45 | 11016 | trade |
 | football | 13:10 | Gokulam FC v Real Kashmir FC | Under 1.5 Goals | back | taken | 4.00 | £6.67 | closed at 18.00, waiting for the result | - | 11016 | trade |
-| football | 13:10 | Napoli U19 v Club Brugge U19 | Under 1.5 Goals | back | taken | 7.40 | £29.57 | closed at 5.30, waiting for the result | - | 11016 | trade |
+| football | 13:10 | Napoli U19 v Club Brugge U19 | Under 1.5 Goals | back | taken | 7.40 | £29.57 | lost | -£21.57 | 11016 | trade |
 | football | 13:10 | SC Villa v NEC FC | Under 1.5 Goals | back | taken | 2.14 | £50.00 | open | - | 11016 | trade |
-| football | 13:11 | Roma U19 v Sporting CP U19 | Under 1.5 Goals | back | taken | 4.60 | £39.36 | closed at 18.00, waiting for the result | - | 11016 | trade |
+| football | 13:11 | Roma U19 v Sporting CP U19 | Under 1.5 Goals | back | taken | 4.60 | £39.36 | lost | -£36.42 | 11016 | trade |
 | football | 13:12 | LR Vicenza Virtus v Mantova | Draw or Away | lay | offered | 1.35 | £10.71 | open | - | 69520 | bet |
 | football | 13:12 | Potenza v US Savoia 1908 | Home or Draw | lay | offered | 1.30 | £5.62 | open | - | 69520 | bet |
-| horse racing | 13:13 | Fontwell 8th Dec | Yo Soy | lay | taken | 2.98 | £25.25 | won | +£24.75 | 8996 | bet |
 | horse racing | 13:13 | Fontwell 8th Dec | Yo Soy | back | taken | 2.96 | £50.00 | lost | -£34.38 | 55651 | trade |
+| horse racing | 13:13 | Fontwell 8th Dec | Yo Soy | lay | taken | 2.98 | £25.25 | won | +£24.75 | 8996 | bet |
 | horse racing | 13:15 | Fontwell 8th Dec | Yo Soy | lay | taken | 3.90 | £17.24 | won | +£16.90 | 11712 | trade |
 | football | 13:15 | NK Uskok v NK Jarun | NK Uskok | back | taken | 1.17 | £50.00 | won | +£8.33 | 1397 | bet |
 | football | 13:16 | Man Utd U19 v RB Leipzig U19 | Home or Draw | lay | offered | 1.27 | £130.36 | open | - | 69520 | bet |
@@ -1062,12 +1062,12 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 13:20 | Adhyaksa FC v Persija Jakarta | Over 1.5 Goals | lay | taken | 2.36 | £2.92 | closed at 2.48, waiting for the result | - | 10902 | trade |
 | football | 13:20 | Adhyaksa FC v Persija Jakarta | Under 1.5 Goals | back | taken | 1.73 | £3.99 | closed at 1.68, waiting for the result | - | 11037 | trade |
 | horse racing | 13:20 | Southwell 8th Dec | Mehmar | lay | taken | 2.18 | £42.37 | lost | -£50.00 | 11712 | trade |
-| football | 13:20 | LR Vicenza Virtus v Mantova | Over 1.5 Goals | lay | offered | 2.96 | £6.00 | open | - | 66251 | bet |
+| football | 13:20 | LR Vicenza Virtus v Mantova | Over 1.5 Goals | lay | offered | 2.96 | £6.00 | lost | -£11.76 | 66251 | bet |
 | football | 13:20 | Napoli U19 v Club Brugge U19 | Over 0.5 Goals | lay | taken | 1.55 | £15.74 | won | +£4.04 | 11127 | trade |
 | football | 13:20 | Napoli U19 v Club Brugge U19 | Over 2.5 Goals | back | taken | 1.69 | £50.00 | open | - | 689 | bet |
 | football | 13:20 | Napoli U19 v Club Brugge U19 | Under 2.5 Goals | lay | taken | 2.44 | £34.72 | closed at 1.47, waiting for the result | - | 727 | trade |
-| football | 13:20 | SC Villa v NEC FC | Over 2.5 Goals | back | taken | 1.80 | £4.49 | open | - | 689 | bet |
 | football | 13:20 | SC Villa v NEC FC | Under 2.5 Goals | lay | taken | 2.24 | £2.00 | closed at 1.51, waiting for the result | - | 727 | trade |
+| football | 13:20 | SC Villa v NEC FC | Over 2.5 Goals | back | taken | 1.80 | £4.49 | open | - | 689 | bet |
 | football | 13:20 | Floridsdorfer AC v Voitsberg | Under 2.5 Goals | back | offered | 2.08 | £50.00 | lost | -£50.00 | 64449 | bet |
 | football | 13:21 | FC Badalona (W) v Valencia (W) | 1 - 2 | back | taken | 3.35 | £50.00 | lost | -£50.00 | 11065 | trade |
 | football | 13:21 | Roma U19 v Sporting CP U19 | Sporting CP U19 | back | taken | 2.22 | £50.00 | open | - | 670 | bet |
@@ -1093,13 +1093,13 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 13:30 | Al-Raed (KSA) v Al Bukayriyah | Al-Raed (KSA) | back | taken | 1.26 | £50.00 | won | +£12.74 | 1397 | bet |
 | football | 13:30 | Wigan Athletic U21 v Peterborough United U21 | Under 1.5 Goals | back | taken | 21.00 | £12.23 | lost | -£8.06 | 11022 | trade |
 | football | 13:30 | Gokulam FC v Real Kashmir FC | Under 1.5 Goals | back | taken | 11.00 | £26.42 | closed at 9.40, waiting for the result | - | 11022 | trade |
-| football | 13:30 | Napoli U19 v Club Brugge U19 | Under 1.5 Goals | back | taken | 3.75 | £50.00 | closed at 3.10, waiting for the result | - | 11022 | trade |
+| football | 13:30 | Napoli U19 v Club Brugge U19 | Under 1.5 Goals | back | taken | 3.75 | £50.00 | lost | -£26.19 | 11022 | trade |
 | football | 13:30 | SC Villa v NEC FC | Under 1.5 Goals | back | taken | 5.00 | £36.56 | closed at 4.40, waiting for the result | - | 11022 | trade |
 | football | 13:30 | NK Uskok v NK Jarun | NK Uskok | back | taken | 1.14 | £50.00 | won | +£6.86 | 1081 | bet |
 | football | 13:31 | Roma U19 v Sporting CP U19 | Over 1.5 Goals | lay | taken | 2.30 | £38.46 | won | +£37.69 | 11144 | bet |
 | football | 13:31 | NK Uskok v NK Jarun | Under 2.5 Goals | back | taken | 1.15 | £50.00 | lost | -£50.00 | 924 | bet |
-| football | 13:31 | Aston Villa U19 v Paris St-G U19 | Under 1.5 Goals | lay | offered | 2.14 | £3.57 | open | - | 66825 | bet |
-| football | 13:31 | Roma U19 v Sporting CP U19 | Under 1.5 Goals | back | taken | 10.50 | £6.84 | closed at 8.00, waiting for the result | - | 11022 | trade |
+| football | 13:31 | Aston Villa U19 v Paris St-G U19 | Under 1.5 Goals | lay | offered | 2.14 | £3.57 | won | +£3.50 | 66825 | bet |
+| football | 13:31 | Roma U19 v Sporting CP U19 | Under 1.5 Goals | back | taken | 10.50 | £6.84 | won | +£0.30 | 11022 | trade |
 | football | 13:31 | Floridsdorfer AC v Voitsberg | Home or Draw | back | taken | 1.66 | £50.00 | open | - | 9748 | bet |
 | football | 13:32 | Rudar Pljevlja v FK Grbalj | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet |
 | horse racing | 13:34 | Punchestown 8th Dec | Majolique | back | taken | 2.02 | £33.12 | won | +£33.11 | 9797 | trade |
@@ -1110,11 +1110,11 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 13:38 | Willem II U21 v Go Ahead Eagles U21 | Under 1.5 Goals | back | taken | 26.00 | £10.61 | lost | -£7.98 | 11022 | trade |
 | tennis | 13:38 | Leite v Saraiva Dos Santos | Paulo Andre Saraiva Dos | back | taken | 1.40 | £50.00 | open | - | 627 | bet |
 | football | 13:40 | Carrarese v Pisa | Over 1.5 Goals | lay | offered | 3.20 | £6.24 | open | - | 66251 | bet |
-| football | 13:40 | Al Jabalain v Al-Jndal | Over 1.5 Goals | lay | taken | 1.43 | £116.28 | lost | -£19.50 | 10902 | trade |
 | football | 13:40 | Al Jabalain v Al-Jndal | Under 1.5 Goals | back | taken | 3.30 | £50.00 | lost | -£19.14 | 11037 | trade |
+| football | 13:40 | Al Jabalain v Al-Jndal | Over 1.5 Goals | lay | taken | 1.43 | £116.28 | lost | -£19.50 | 10902 | trade |
 | football | 13:40 | Wigan Athletic U21 v Peterborough United U21 | Over 1.5 Goals | lay | taken | 1.09 | £140.84 | lost | -£12.68 | 10890 | trade |
 | football | 13:40 | Gokulam FC v Real Kashmir FC | Over 1.5 Goals | lay | taken | 1.14 | £314.14 | closed at 1.14, waiting for the result | - | 10890 | trade |
-| football | 13:40 | Napoli U19 v Club Brugge U19 | Over 1.5 Goals | lay | taken | 1.50 | £10.00 | closed at 1.62, waiting for the result | - | 10890 | trade |
+| football | 13:40 | Napoli U19 v Club Brugge U19 | Over 1.5 Goals | lay | taken | 1.50 | £10.00 | won | +£0.73 | 10890 | trade |
 | football | 13:40 | SC Villa v NEC FC | Over 1.5 Goals | lay | taken | 1.33 | £148.63 | open | - | 10890 | trade |
 | football | 13:41 | Floridsdorfer AC v Voitsberg | Under 1.5 Goals | back | taken | 3.75 | £2.62 | won | +£0.59 | 11016 | trade |
 | horse racing | 13:43 | Fontwell 8th Dec | Gowitdflow | back | offered | 28.00 | £50.00 | lost | -£48.39 | 63513 | trade |
@@ -1126,77 +1126,77 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | horse racing | 13:45 | Fontwell 8th Dec | Rosie Mahler | back | taken | 2.44 | £15.85 | won | +£22.37 | 9797 | trade |
 | football | 13:48 | Willem II U21 v Go Ahead Eagles U21 | Over 1.5 Goals | lay | taken | 1.06 | £290.13 | lost | -£14.41 | 10890 | trade |
 | horse racing | 13:48 | win (1.266550128) | Cayman Tai | lay | taken | 2.56 | £26.08 | lost | -£40.68 | 11712 | trade |
-| football | 13:50 | Potenza v US Savoia 1908 | Under 5.5 Goals | back | taken | 1.11 | £10.38 | open | - | 71130 | trade |
-| football | 13:50 | Man Utd U19 v RB Leipzig U19 | Draw or Away | back | taken | 2.50 | £19.38 | open | - | 69674 | trade |
-| football | 13:50 | Man Utd U19 v RB Leipzig U19 | Any Other Home Win | back | taken | 3.95 | £6.83 | open | - | 66035 | bet |
-| football | 13:50 | Al Najma Club v Al-Adalh | Over 1.5 Goals | lay | taken | 1.27 | £34.00 | open | - | 66004 | bet |
-| football | 13:50 | Famalicao U23 v Vizela U23 | Under 1.5 Goals | back | taken | 5.00 | £10.00 | open | - | 65834 | trade |
-| football | 13:50 | Potenza v US Savoia 1908 | Under 1.5 Goals | back | taken | 5.90 | £7.44 | open | - | 65834 | trade |
-| football | 13:50 | Samtredia v FC Spaeri | Under 3.5 Goals | back | taken | 1.37 | £50.00 | open | - | 65404 | trade |
-| football | 13:50 | Amarante v AVS Futebol SAD | Under 3.5 Goals | back | taken | 1.35 | £50.00 | open | - | 65404 | trade |
-| football | 13:50 | Carrarese v Pisa | Under 3.5 Goals | back | taken | 1.36 | £50.00 | open | - | 65404 | trade |
+| football | 13:50 | Famalicao U23 v Vizela U23 | Over 1.5 Goals | lay | taken | 1.25 | £100.00 | closed at 1.08, waiting for the result | - | 64100 | trade |
 | football | 13:50 | LR Vicenza Virtus v Mantova | Under 3.5 Goals | back | taken | 1.40 | £50.00 | open | - | 65404 | trade |
-| football | 13:50 | Famalicao U23 v Vizela U23 | Over 1.5 Goals | lay | taken | 1.25 | £100.00 | open | - | 64100 | trade |
-| football | 13:50 | Potenza v US Savoia 1908 | Over 1.5 Goals | lay | taken | 1.21 | £51.73 | open | - | 64100 | trade |
+| football | 13:50 | Carrarese v Pisa | Under 3.5 Goals | back | taken | 1.36 | £50.00 | open | - | 65404 | trade |
+| football | 13:50 | Amarante v AVS Futebol SAD | Under 3.5 Goals | back | taken | 1.35 | £50.00 | open | - | 65404 | trade |
+| football | 13:50 | Carpi v Cittadella | Under 3.5 Goals | back | taken | 1.35 | £50.00 | open | - | 65404 | trade |
+| football | 13:50 | Samtredia v FC Spaeri | Under 3.5 Goals | back | taken | 1.37 | £50.00 | open | - | 65404 | trade |
+| football | 13:50 | Potenza v US Savoia 1908 | Under 1.5 Goals | back | taken | 5.90 | £7.44 | closed at 4.20, waiting for the result | - | 65834 | trade |
+| football | 13:50 | Famalicao U23 v Vizela U23 | Under 1.5 Goals | back | taken | 5.00 | £10.00 | closed at 13.50, waiting for the result | - | 65834 | trade |
+| football | 13:50 | Al Najma Club v Al-Adalh | Over 1.5 Goals | lay | taken | 1.27 | £34.00 | open | - | 66004 | bet |
+| football | 13:50 | Man Utd U19 v RB Leipzig U19 | Any Other Home Win | back | taken | 3.95 | £6.83 | open | - | 66035 | bet |
+| football | 13:50 | Man Utd U19 v RB Leipzig U19 | Draw or Away | back | taken | 2.50 | £19.38 | open | - | 69674 | trade |
+| football | 13:50 | Potenza v US Savoia 1908 | Under 5.5 Goals | back | taken | 1.11 | £10.38 | open | - | 71130 | trade |
 | football | 13:50 | Al Najma Club v Al-Adalh | Under 1.5 Goals | back | taken | 4.80 | £8.00 | open | - | 64048 | trade |
 | football | 13:50 | Potenza v US Savoia 1908 | Over 2.5 Goals | back | taken | 1.58 | £50.00 | open | - | 58455 | bet |
-| football | 13:50 | Carpi v Cittadella | Under 3.5 Goals | back | taken | 1.35 | £50.00 | open | - | 65404 | trade |
+| football | 13:50 | Potenza v US Savoia 1908 | Over 1.5 Goals | lay | taken | 1.21 | £51.73 | closed at 1.32, waiting for the result | - | 64100 | trade |
 | football | 13:50 | Potenza v US Savoia 1908 | Home or Away | both sides | offered | 1.32 | £44.67 | closed at 1.30, waiting for the result | - | 11223 | trade |
 | football | 13:50 | Famalicao U23 v Vizela U23 | The Draw | back | taken | 4.30 | £2.00 | open | - | 47 | trade |
 | football | 13:50 | Carrarese v Pisa | Pisa | back | taken | 2.72 | £5.40 | closed at 2.72, waiting for the result | - | 47 | trade |
 | football | 13:50 | Carpi v Cittadella | Carpi | back | taken | 2.58 | £13.87 | closed at 2.62, waiting for the result | - | 47 | trade |
+| football | 13:50 | Amarante v AVS Futebol SAD | Amarante | back | taken | 2.04 | £50.00 | closed at 2.06, waiting for the result | - | 11410 | trade |
 | football | 13:50 | Al Najma Club v Al-Adalh | Yes | back | taken | 1.82 | £49.10 | open | - | 2219 | trade |
 | football | 13:50 | LR Vicenza Virtus v Mantova | No | lay | taken | 2.32 | £37.88 | open | - | 3511 | bet |
 | football | 13:50 | Carpi v Cittadella | No | lay | taken | 2.28 | £39.06 | open | - | 3511 | bet |
 | football | 13:50 | Man Utd U19 v RB Leipzig U19 | The Draw | back | taken | 5.10 | £6.76 | closed at 5.50, waiting for the result | - | 47 | trade |
-| football | 13:50 | Famalicao U23 v Vizela U23 | No | lay | taken | 2.38 | £9.42 | open | - | 3511 | bet |
 | football | 13:50 | Kazma Sc v Al-Ettifaq | No | lay | taken | 2.32 | £21.31 | open | - | 3511 | bet |
-| football | 13:50 | Samtredia v FC Spaeri | No | lay | taken | 2.28 | £39.06 | open | - | 3511 | bet |
+| football | 13:50 | Samtredia v FC Spaeri | No | lay | taken | 2.28 | £39.06 | won | +£38.28 | 3511 | bet |
 | football | 13:50 | LR Vicenza Virtus v Mantova | No | both sides | offered | 2.28 | £39.06 | closed at 2.26, waiting for the result | - | 11202 | trade |
 | football | 13:50 | Potenza v US Savoia 1908 | No | both sides | offered | 2.68 | £29.76 | closed at 2.62, waiting for the result | - | 11203 | trade |
 | football | 13:50 | Famalicao U23 v Vizela U23 | No | both sides | offered | 2.26 | £37.68 | closed at 2.44, waiting for the result | - | 11203 | trade |
-| football | 13:50 | Amarante v AVS Futebol SAD | Amarante | back | taken | 2.04 | £50.00 | closed at 2.06, waiting for the result | - | 11410 | trade |
+| football | 13:50 | Famalicao U23 v Vizela U23 | No | lay | taken | 2.38 | £9.42 | open | - | 3511 | bet |
 | football | 13:50 | Carrarese v Pisa | Over 3.5 Goals | lay | offered | 3.75 | £4.85 | open | - | 70078 | bet |
 | football | 13:50 | LR Vicenza Virtus v Mantova | Over 3.5 Goals | lay | offered | 3.45 | £4.62 | open | - | 70078 | bet |
 | football | 13:50 | Amarante v AVS Futebol SAD | Over 3.5 Goals | lay | offered | 3.85 | £4.98 | open | - | 70078 | bet |
 | football | 13:50 | Amarante v AVS Futebol SAD | Over 2.5 Goals | back | offered | 2.06 | £44.62 | open | - | 64449 | bet |
 | football | 13:50 | Man Utd U19 v RB Leipzig U19 | The Draw | lay | offered | 3.20 | £22.73 | open | - | 70554 | bet |
 | football | 13:50 | Carrarese v Pisa | Over 1.5 Goals | lay | offered | 1.36 | £22.03 | open | - | 66305 | bet |
-| football | 13:50 | Gokulam FC v Real Kashmir FC | Under 1.5 Goals | back | taken | 7.00 | £21.65 | closed at 7.60, waiting for the result | - | 11028 | trade |
 | football | 13:50 | Gokulam FC v Real Kashmir FC | Over 1.5 Goals | lay | taken | 1.17 | £129.53 | closed at 1.16, waiting for the result | - | 10893 | trade |
-| football | 13:50 | Napoli U19 v Club Brugge U19 | Under 1.5 Goals | back | taken | 2.52 | £50.00 | closed at 2.56, waiting for the result | - | 11028 | trade |
-| football | 13:50 | Napoli U19 v Club Brugge U19 | Over 1.5 Goals | lay | taken | 1.66 | £75.76 | closed at 1.64, waiting for the result | - | 10893 | trade |
+| football | 13:50 | Gokulam FC v Real Kashmir FC | Under 1.5 Goals | back | taken | 7.00 | £21.65 | closed at 7.60, waiting for the result | - | 11028 | trade |
+| football | 13:50 | Napoli U19 v Club Brugge U19 | Under 1.5 Goals | back | taken | 2.52 | £50.00 | lost | -£17.95 | 11028 | trade |
+| football | 13:50 | Napoli U19 v Club Brugge U19 | Over 1.5 Goals | lay | taken | 1.66 | £75.76 | lost | -£18.00 | 10893 | trade |
 | horse racing | 13:51 | win (1.266550128) | Cayman Tai | back | taken | 2.72 | £50.00 | won | +£84.28 | 11706 | trade |
 | football | 13:51 | Floridsdorfer AC v Voitsberg | Over 0.5 Goals | lay | taken | 1.90 | £7.41 | lost | -£6.67 | 11127 | trade |
 | football | 13:52 | Al Jabalain v Al-Jndal | Under 2.5 Goals | back | taken | 1.26 | £50.00 | lost | -£34.14 | 11674 | trade |
-| football | 13:52 | LR Vicenza Virtus v Mantova | Over 1.5 Goals | lay | offered | 1.32 | £29.60 | open | - | 66305 | bet |
+| football | 13:52 | LR Vicenza Virtus v Mantova | Over 1.5 Goals | lay | offered | 1.32 | £29.60 | lost | -£9.47 | 66305 | bet |
 | football | 13:52 | Kazma Sc v Al-Ettifaq | Under 2.5 Goals | back | offered | 2.22 | £7.61 | open | - | 64449 | bet |
 | football | 13:52 | Man Utd U19 v RB Leipzig U19 | RB Leipzig U19/RB Leipzig U19 | back | offered | 7.80 | £6.00 | open | - | 65492 | bet |
-| horse racing | 13:53 | win (1.266550128) | Managing Director | lay | taken | 3.80 | £17.86 | won | +£17.50 | 8996 | bet |
 | horse racing | 13:53 | win (1.266550128) | Komorkis | back | taken | 42.00 | £3.32 | lost | -£3.32 | 11520 | trade |
+| horse racing | 13:53 | win (1.266550128) | Managing Director | lay | taken | 3.80 | £17.86 | won | +£17.50 | 8996 | bet |
 | horse racing | 13:53 | win (1.266550128) | Cayman Tai | back | taken | 2.82 | £18.02 | won | +£31.65 | 55651 | trade |
 | horse racing | 13:53 | win (1.266550128) | Truly Glamorous | back | offered | 8.20 | £50.00 | lost | -£43.90 | 63513 | trade |
 | football | 13:54 | Aston Villa U19 v Paris St-G U19 | Paris St-G U19 | lay | offered | 2.72 | £6.67 | open | - | 70554 | bet |
-| horse racing | 13:55 | Punchestown 8th Dec | Payslip | back | taken | 9.80 | £22.09 | lost | -£22.09 | 63537 | bet |
 | horse racing | 13:55 | Punchestown 8th Dec | She Was The One | lay | taken | 3.40 | £20.83 | lost | -£50.00 | 2413 | bet |
+| horse racing | 13:55 | Punchestown 8th Dec | Payslip | back | taken | 9.80 | £22.09 | lost | -£22.09 | 63537 | bet |
 | football | 13:55 | Wigan Athletic U21 v Peterborough United U21 | Wigan Athletic U21 | back | taken | 1.14 | £50.00 | open | - | 561 | bet |
 | football | 13:56 | Roma U19 v Sporting CP U19 | Roma U19 | back | taken | 1.63 | £12.76 | open | - | 501 | bet |
-| football | 13:58 | Amarante v AVS Futebol SAD | Amarante | back | taken | 2.04 | £6.86 | open | - | 11932 | bet |
-| football | 13:58 | Carrarese v Pisa | Pisa | back | taken | 2.70 | £50.00 | open | - | 11932 | bet |
-| football | 13:58 | LR Vicenza Virtus v Mantova | Mantova | back | taken | 2.20 | £50.00 | open | - | 11932 | bet |
-| football | 13:58 | Amarante v AVS Futebol SAD | The Draw | lay | taken | 3.70 | £18.52 | open | - | 11924 | bet |
 | football | 13:58 | Carrarese v Pisa | The Draw | lay | taken | 3.15 | £23.26 | open | - | 11924 | bet |
+| football | 13:58 | Amarante v AVS Futebol SAD | The Draw | lay | taken | 3.70 | £18.52 | open | - | 11924 | bet |
+| football | 13:58 | Famalicao U23 v Vizela U23 | No | lay | taken | 2.42 | £3.25 | open | - | 3112 | trade |
+| football | 13:58 | Carrarese v Pisa | Pisa | back | taken | 2.70 | £50.00 | open | - | 11932 | bet |
+| football | 13:58 | Amarante v AVS Futebol SAD | Amarante | back | taken | 2.04 | £6.86 | open | - | 11932 | bet |
 | football | 13:58 | LR Vicenza Virtus v Mantova | The Draw | lay | taken | 3.50 | £20.00 | open | - | 11924 | bet |
-| football | 13:58 | Amarante v AVS Futebol SAD | Over 1.5 Goals | lay | taken | 3.20 | £5.79 | open | - | 3584 | trade |
+| football | 13:58 | LR Vicenza Virtus v Mantova | Mantova | back | taken | 2.20 | £50.00 | open | - | 11932 | bet |
+| football | 13:58 | LR Vicenza Virtus v Mantova | Over 1.5 Goals | lay | taken | 3.00 | £9.95 | lost | -£19.90 | 3584 | trade |
+| football | 13:58 | Carpi v Cittadella | No | lay | taken | 2.28 | £39.06 | open | - | 3112 | trade |
 | football | 13:58 | Carrarese v Pisa | Over 1.5 Goals | lay | taken | 3.25 | £22.22 | open | - | 3584 | trade |
 | football | 13:58 | Kazma Sc v Al-Ettifaq | No | lay | taken | 2.38 | £20.86 | open | - | 3112 | trade |
-| football | 13:58 | LR Vicenza Virtus v Mantova | Over 1.5 Goals | lay | taken | 3.00 | £9.95 | open | - | 3584 | trade |
-| football | 13:58 | Famalicao U23 v Vizela U23 | No | lay | taken | 2.42 | £3.25 | open | - | 3112 | trade |
-| football | 13:58 | Carpi v Cittadella | No | lay | taken | 2.28 | £39.06 | open | - | 3112 | trade |
 | football | 13:58 | Carrarese v Pisa | No | lay | taken | 2.32 | £37.88 | open | - | 3112 | trade |
 | football | 13:58 | Amarante v AVS Futebol SAD | AVS Futebol SAD | lay | taken | 4.90 | £12.82 | open | - | 1823 | trade |
 | football | 13:58 | Carrarese v Pisa | Pisa | lay | taken | 3.45 | £4.02 | open | - | 1823 | trade |
 | football | 13:58 | LR Vicenza Virtus v Mantova | LR Vicenza Virtus | lay | taken | 4.40 | £14.71 | open | - | 1823 | trade |
+| football | 13:58 | Amarante v AVS Futebol SAD | Over 1.5 Goals | lay | taken | 3.20 | £5.79 | open | - | 3584 | trade |
 | football | 13:58 | Carrarese v Pisa | 0 - 3 | back | offered | 38.00 | £14.73 | open | - | 4124 | bet |
 | football | 13:58 | Carrarese v Pisa | Any Other Away Win | back | offered | 24.00 | £32.24 | open | - | 4124 | bet |
 | football | 13:58 | Willem II U21 v Go Ahead Eagles U21 | Over 1.5 Goals | lay | taken | 1.08 | £625.00 | lost | -£47.00 | 10893 | trade |
@@ -1214,7 +1214,7 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 13:59 | Potenza v US Savoia 1908 | 2 - 3 | back | offered | 36.00 | £2.56 | open | - | 4124 | bet |
 | football | 13:59 | Amarante v AVS Futebol SAD | 3 - 0 | back | offered | 23.00 | £1.58 | open | - | 4124 | bet |
 | football | 13:59 | LR Vicenza Virtus v Mantova | 0 - 0 | back | offered | 14.00 | £50.00 | open | - | 4124 | bet |
-| football | 13:59 | Willem II U21 v Go Ahead Eagles U21 | Over 2.5 Goals | back | taken | 1.30 | £50.00 | closed at 1.31, waiting for the result | - | 11674 | trade |
+| football | 13:59 | Willem II U21 v Go Ahead Eagles U21 | Over 2.5 Goals | back | taken | 1.30 | £50.00 | lost | -£0.38 | 11674 | trade |
 | football | 13:59 | Kigezi Homeboys FC v Ntugasaze FC | The Draw | back | offered | 3.85 | £8.24 | open | - | 1123 | bet |
 | football | 14:00 | Atletico Madrid (W) v UDG Tenerife Sur (W) | Any Other Home Win | back | taken | 4.30 | £34.23 | open | - | 65049 | trade |
 | football | 14:00 | Bayern Munich U19 v SK Slavia Praha U19 | Any Other Home Win | back | taken | 4.00 | £14.17 | open | - | 65049 | trade |
@@ -1229,17 +1229,19 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | football | 14:00 | El Geish v Wadi Degla | El Geish | lay | taken | 2.52 | £22.95 | open | - | 66367 | trade |
 | football | 14:00 | Nuovo Campobasso v Spezia | Home or Draw | back | taken | 2.00 | £30.26 | open | - | 64683 | bet |
 | football | 14:00 | National Bank v El Gounah | Draw or Away | back | taken | 2.38 | £3.45 | open | - | 64683 | bet |
-| football | 14:00 | Rivers United FC v Doma United FC | Under 1.5 Goals | back | taken | 3.65 | £2.00 | open | - | 64048 | trade |
+| football | 14:00 | Portimonense SC U23 v União de Leiria U23 | Yes | back | taken | 1.68 | £28.54 | open | - | 2219 | trade |
 | football | 14:00 | Nuovo Campobasso v Spezia | Yes | back | taken | 1.87 | £40.79 | open | - | 2219 | trade |
 | football | 14:00 | Atletico Madrid (W) v UDG Tenerife Sur (W) | Yes | back | taken | 1.81 | £50.00 | open | - | 2219 | trade |
-| football | 14:00 | National Bank v El Gounah | National Bank | lay | taken | 1.72 | £4.78 | open | - | 3328 | bet |
+| football | 14:00 | Rivers United FC v Doma United FC | Under 1.5 Goals | back | taken | 3.65 | £2.00 | open | - | 64048 | trade |
 | football | 14:00 | Nuovo Campobasso v Spezia | Spezia | lay | taken | 1.97 | £17.29 | open | - | 3328 | bet |
-| football | 14:00 | Portimonense SC U23 v União de Leiria U23 | Yes | back | taken | 1.68 | £28.54 | open | - | 2219 | trade |
+| football | 14:00 | Bayern Munich U19 v SK Slavia Praha U19 | Bayern Munich U19 | lay | taken | 1.76 | £42.56 | open | - | 3328 | bet |
+| football | 14:00 | National Bank v El Gounah | National Bank | lay | taken | 1.72 | £4.78 | open | - | 3328 | bet |
+| football | 14:00 | Rivers United FC v Doma United FC | Rivers United FC | both sides | offered | 1.06 | £5.96 | open | - | 11216 | trade |
 | football | 14:00 | Atletico Madrid (W) v UDG Tenerife Sur (W) | The Draw | back | taken | 5.70 | £31.25 | open | - | 11363 | trade |
 | football | 14:00 | Rivers United FC v Doma United FC | The Draw | back | taken | 5.10 | £2.00 | open | - | 11363 | trade |
 | football | 14:00 | Nuovo Campobasso v Spezia | Under 1.5 Goals | back | taken | 3.75 | £2.96 | open | - | 64048 | trade |
 | football | 14:00 | Portimonense SC U23 v União de Leiria U23 | Under 1.5 Goals | back | taken | 4.30 | £8.00 | open | - | 64048 | trade |
-| football | 14:00 | Bayern Munich U19 v SK Slavia Praha U19 | Bayern Munich U19 | lay | taken | 1.76 | £42.56 | open | - | 3328 | bet |
+| football | 14:00 | Nuovo Campobasso v Spezia | Over 0.5 Goals | both sides | offered | 1.07 | £4.33 | open | - | 11185 | trade |
 | football | 14:00 | Carrarese v Pisa | Yes | back | offered | 1.77 | £25.65 | open | - | 69385 | bet |
 | football | 14:00 | Bayern Munich U19 v SK Slavia Praha U19 | Home or Draw | lay | offered | 1.31 | £5.25 | open | - | 69520 | bet |
 | football | 14:00 | Al Najma Club v Al-Adalh | Under 2.5 Goals | back | offered | 2.28 | £7.00 | open | - | 57176 | bet |
@@ -1255,20 +1257,131 @@ Search book: 272 rules on paper, 932 settled today, today's result -£1,004.42; 
 | horse racing | 14:03 | Punchestown 8th Dec | She Was The One | lay | taken | 2.46 | £34.25 | lost | -£50.00 | 8996 | bet |
 | horse racing | 14:03 | Punchestown 8th Dec | Dawn Cassidy | back | taken | 3.15 | £35.51 | lost | -£11.70 | 55651 | trade |
 | football | 14:03 | Aston Villa U19 v Paris St-G U19 | Home or Draw | back | taken | 1.82 | £24.66 | open | - | 9748 | bet |
-| football | 14:03 | Willem II U21 v Go Ahead Eagles U21 | Over 2.5 Goals | back | taken | 1.29 | £50.00 | open | - | 1167 | bet |
+| football | 14:03 | Willem II U21 v Go Ahead Eagles U21 | Over 2.5 Goals | back | taken | 1.29 | £50.00 | won | +£14.21 | 1167 | bet |
 | horse racing | 14:04 | Punchestown 8th Dec | She Was The One | lay | taken | 2.42 | £35.21 | lost | -£50.00 | 9032 | bet |
+| football | 14:04 | Nuovo Campobasso v Spezia | Over 2.5 Goals | back | offered | 2.06 | £14.47 | open | - | 57176 | bet |
 | football | 14:04 | Bayern Munich U19 v SK Slavia Praha U19 | Under 3.5 Goals | lay | offered | 2.60 | £3.01 | open | - | 66458 | bet |
-| football | 14:04 | Al-Ansar v Al-Ahed | Al-Ansar | back | taken | 1.25 | £50.00 | open | - | 1397 | bet |
+| football | 14:04 | Al-Ansar v Al-Ahed | Al-Ansar | back | taken | 1.25 | £50.00 | won | +£12.25 | 1397 | bet |
 | football | 14:04 | Famalicao U23 v Vizela U23 | Draw or Away | back | taken | 2.28 | £50.00 | open | - | 9748 | bet |
 | horse racing | 14:04 | Punchestown 8th Dec | Dawn Cassidy | lay | taken | 3.25 | £22.22 | won | +£21.78 | 11712 | trade |
 | football | 14:05 | Famalicao U23 v Vizela U23 | Under 2.5 Goals | lay | taken | 2.60 | £31.25 | open | - | 9442 | bet |
 | horse racing | 14:05 | Punchestown 8th Dec | She Was The One | back | taken | 2.22 | £26.21 | won | +£31.34 | 9797 | trade |
 | football | 14:06 | Nuovo Campobasso v Spezia | Draw or Away | lay | offered | 1.28 | £4.37 | open | - | 69520 | bet |
 | football | 14:06 | Samtredia v FC Spaeri | Draw or Away | back | taken | 1.79 | £36.94 | open | - | 9748 | bet |
-| horse racing | 14:07 | win (1.266549435) | County Champs | lay | taken | 4.30 | £15.15 | open | - | 2413 | bet |
+| horse racing | 14:07 | Fontwell 8th Dec | County Champs | lay | taken | 4.30 | £15.15 | won | +£14.85 | 2413 | bet |
 | football | 14:07 | Bayern Munich U19 v SK Slavia Praha U19 | Under 1.5 Goals | lay | offered | 2.34 | £37.31 | open | - | 66825 | bet |
+| horse racing | 14:09 | Fontwell 8th Dec | Hillwalk | lay | taken | 2.00 | £50.00 | won | +£49.00 | 11712 | trade |
+| football | 14:10 | Kazma Sc v Al-Ettifaq | Under 1.5 Goals | back | taken | 3.80 | £30.00 | lost | -£22.74 | 11016 | trade |
+| tennis | 14:10 | Geerts v Joh Monday | Johannus Monday | back | taken | 1.42 | £18.11 | open | - | 627 | bet |
+| tennis | 14:10 | Sofia Johnson v Daria Yesypchuk | Sofia Johnson | back | taken | 1.15 | £17.39 | won | +£2.56 | 449 | bet |
+| football | 14:11 | LR Vicenza Virtus v Mantova | Under 1.5 Goals | back | taken | 3.30 | £50.00 | lost | -£44.32 | 11016 | trade |
+| football | 14:11 | Man Utd U19 v RB Leipzig U19 | Under 1.5 Goals | back | taken | 9.60 | £22.49 | lost | -£15.91 | 11016 | trade |
+| football | 14:12 | Potenza v US Savoia 1908 | Under 1.5 Goals | back | taken | 4.90 | £31.00 | closed at 4.20, waiting for the result | - | 11016 | trade |
+| football | 14:12 | Carpi v Cittadella | Under 1.5 Goals | back | taken | 10.50 | £30.15 | lost | -£24.47 | 11016 | trade |
+| football | 14:12 | Carrarese v Pisa | Under 1.5 Goals | back | taken | 3.20 | £5.00 | closed at 2.74, waiting for the result | - | 11016 | trade |
+| football | 14:13 | Aston Villa U19 v Paris St-G U19 | Under 1.5 Goals | back | taken | 7.00 | £15.00 | lost | -£5.00 | 11016 | trade |
+| football | 14:14 | Famalicao U23 v Vizela U23 | Under 1.5 Goals | back | taken | 3.95 | £50.00 | closed at 13.50, waiting for the result | - | 11016 | trade |
+| football | 14:14 | El Geish v Wadi Degla | Draw or Away | lay | offered | 1.39 | £38.22 | open | - | 69520 | bet |
+| horse racing | 14:14 | Fontwell 8th Dec | Hillwalk | back | taken | 2.02 | £50.00 | lost | -£50.00 | 11706 | trade |
+| horse racing | 14:15 | Fontwell 8th Dec | Shengai Enki | back | taken | 11.00 | £2.54 | won | +£0.12 | 43 | trade |
+| football | 14:15 | Napoli U19 v Club Brugge U19 | Club Brugge U19 | back | taken | 1.17 | £25.64 | open | - | 1397 | bet |
+| football | 14:15 | Wigan Athletic U21 v Peterborough United U21 | Wigan Athletic U21 | back | taken | 1.33 | £50.00 | open | - | 1397 | bet |
+| horse racing | 14:15 | Fontwell 8th Dec | Mutley Crew | back | offered | 19.50 | £9.05 | lost | -£6.55 | 63513 | trade |
+| football | 14:16 | Samtredia v FC Spaeri | Under 1.5 Goals | back | taken | 12.50 | £11.37 | lost | -£11.37 | 11016 | trade |
+| football | 14:19 | Al-Ansar v Al-Ahed | Al-Ansar | back | taken | 1.20 | £50.00 | won | +£9.80 | 1081 | bet |
+| horse racing | 14:20 | Southwell 8th Dec | Cavalry Call | lay | taken | 4.50 | £14.29 | lost | -£50.00 | 2413 | bet |
+| horse racing | 14:20 | Southwell 8th Dec | Little Tiger | back | taken | 10.50 | £50.00 | lost | -£50.00 | 63537 | bet |
+| football | 14:20 | Kazma Sc v Al-Ettifaq | Al-Ettifaq | back | taken | 2.06 | £11.95 | open | - | 670 | bet |
+| football | 14:20 | Kazma Sc v Al-Ettifaq | Over 0.5 Goals | lay | taken | 1.85 | £30.26 | lost | -£19.37 | 11127 | trade |
+| football | 14:20 | Kazma Sc v Al-Ettifaq | Over 2.5 Goals | lay | taken | 2.38 | £2.68 | open | - | 727 | trade |
+| football | 14:20 | Kazma Sc v Al-Ettifaq | Under 2.5 Goals | back | taken | 1.72 | £7.62 | open | - | 689 | bet |
+| football | 14:20 | Gokulam FC v Real Kashmir FC | Over 1.5 Goals | lay | taken | 1.39 | £128.21 | closed at 1.64, waiting for the result | - | 10902 | trade |
+| football | 14:20 | Gokulam FC v Real Kashmir FC | Under 1.5 Goals | back | taken | 3.60 | £2.28 | closed at 2.58, waiting for the result | - | 11037 | trade |
+| football | 14:20 | Napoli U19 v Club Brugge U19 | Over 1.5 Goals | lay | taken | 1.40 | £125.00 | lost | -£11.00 | 10902 | trade |
+| football | 14:20 | Napoli U19 v Club Brugge U19 | Under 1.5 Goals | back | taken | 3.55 | £13.79 | lost | -£13.79 | 11037 | trade |
+| football | 14:20 | SC Villa v NEC FC | Over 1.5 Goals | lay | taken | 1.80 | £62.50 | closed at 2.24, waiting for the result | - | 10902 | trade |
+| football | 14:20 | SC Villa v NEC FC | Under 1.5 Goals | back | taken | 2.24 | £50.00 | closed at 1.81, waiting for the result | - | 11037 | trade |
+| football | 14:21 | Man Utd U19 v RB Leipzig U19 | Over 0.5 Goals | lay | taken | 1.45 | £111.11 | lost | -£50.00 | 11127 | trade |
+| football | 14:21 | Roma U19 v Sporting CP U19 | Over 1.5 Goals | lay | taken | 1.44 | £113.64 | lost | -£14.00 | 10902 | trade |
+| football | 14:21 | Roma U19 v Sporting CP U19 | Under 1.5 Goals | back | taken | 3.25 | £50.00 | lost | -£14.29 | 11037 | trade |
+| football | 14:22 | Potenza v US Savoia 1908 | Over 0.5 Goals | lay | taken | 1.73 | £26.13 | lost | -£13.17 | 11127 | trade |
+| football | 14:22 | Potenza v US Savoia 1908 | Under 2.5 Goals | lay | taken | 2.06 | £47.17 | open | - | 727 | trade |
+| football | 14:22 | Carrarese v Pisa | Over 0.5 Goals | lay | taken | 2.04 | £3.08 | closed at 2.78, waiting for the result | - | 11127 | trade |
+| football | 14:22 | Aston Villa U19 v Paris St-G U19 | Paris St-G U19 | back | taken | 2.26 | £50.00 | open | - | 670 | bet |
+| football | 14:22 | Willem II U21 v Go Ahead Eagles U21 | Willem II U21 | back | taken | 1.30 | £50.00 | open | - | 1397 | bet |
+| football | 14:23 | Aston Villa U19 v Paris St-G U19 | Over 0.5 Goals | lay | taken | 1.55 | £58.52 | won | +£14.61 | 11127 | trade |
+| football | 14:23 | Willem II U21 v Go Ahead Eagles U21 | Over 2.5 Goals | back | taken | 1.09 | £50.00 | won | +£4.41 | 1401 | bet |
+| football | 14:23 | Famalicao U23 v Vizela U23 | Vizela U23 | back | taken | 1.91 | £27.51 | open | - | 670 | bet |
+| football | 14:23 | Al Najma Club v Al-Adalh | Over 1.5 Goals | lay | offered | 2.68 | £2.00 | open | - | 66251 | bet |
+| football | 14:25 | Rivers United FC v Doma United FC | Over 2.5 Goals | back | offered | 2.04 | £50.00 | open | - | 57176 | bet |
+| horse racing | 14:27 | Southwell 8th Dec | Cavalry Call | lay | taken | 4.40 | £14.71 | lost | -£50.00 | 11712 | trade |
+| football | 14:27 | Roma U19 v Sporting CP U19 | Under 2.5 Goals | back | taken | 1.31 | £50.00 | closed at 1.32, waiting for the result | - | 11674 | trade |
+| football | 14:27 | Floridsdorfer AC v Voitsberg | Floridsdorfer Ac | back | offered | 3.50 | £22.97 | open | - | 1123 | bet |
+| horse racing | 14:28 | Southwell 8th Dec | Moon Over The Sea | back | taken | 7.20 | £50.00 | lost | -£47.89 | 43 | trade |
+| horse racing | 14:28 | Southwell 8th Dec | Cavalry Call | lay | taken | 4.30 | £15.15 | lost | -£50.00 | 8996 | bet |
+| horse racing | 14:28 | Southwell 8th Dec | Cavalry Call | back | offered | 4.80 | £12.86 | won | +£1.15 | 63513 | trade |
+| horse racing | 14:29 | Southwell 8th Dec | Masego | lay | taken | 4.70 | £13.51 | won | +£13.24 | 9032 | bet |
+| football | 14:30 | Al Shabab v Al-Duhail SC | Over 1.5 Goals | lay | taken | 1.24 | £20.00 | open | - | 69405 | trade |
+| football | 14:30 | Erbil SC v Ajman Club | Over 1.5 Goals | lay | taken | 1.27 | £3.00 | open | - | 69405 | trade |
+| football | 14:30 | Team Altamura v Desenzano Calvina | Over 1.5 Goals | lay | taken | 1.44 | £14.00 | open | - | 66004 | bet |
+| football | 14:30 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | Over 1.5 Goals | lay | taken | 1.37 | £22.00 | open | - | 66004 | bet |
+| football | 14:30 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | Home or Draw | back | taken | 2.22 | £5.77 | open | - | 64683 | bet |
+| football | 14:30 | Team Altamura v Desenzano Calvina | Under 1.5 Goals | back | taken | 3.30 | £9.00 | open | - | 64048 | trade |
+| horse racing | 14:30 | Punchestown 8th Dec | Beeverstown Boy | back | taken | 13.50 | £16.68 | open | - | 63537 | bet |
+| football | 14:30 | Erbil SC v Ajman Club | Ajman Club | back | taken | 2.92 | £12.98 | closed at 3.10, waiting for the result | - | 11363 | trade |
+| football | 14:30 | Al Shabab v Al-Duhail SC | Al Shabab | back | taken | 3.60 | £6.54 | open | - | 11363 | trade |
+| football | 14:30 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | Politehnica Timisoara | lay | taken | 1.82 | £7.04 | open | - | 3328 | bet |
+| horse racing | 14:30 | Punchestown 8th Dec | Welcome Aboard | lay | taken | 3.50 | £20.00 | open | - | 2413 | bet |
+| football | 14:30 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | No | back | taken | 1.88 | £24.17 | open | - | 2219 | trade |
+| football | 14:30 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | Under 1.5 Goals | back | taken | 3.70 | £5.00 | open | - | 64048 | trade |
+| football | 14:30 | Kazma Sc v Al-Ettifaq | Under 1.5 Goals | back | taken | 2.60 | £50.00 | lost | -£41.07 | 11022 | trade |
+| football | 14:30 | Napoli U19 v Club Brugge U19 | Club Brugge U19 | back | taken | 1.13 | £50.00 | open | - | 1081 | bet |
+| football | 14:30 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | Under 1.5 Goals | back | offered | 1.42 | £46.91 | open | - | 68630 | bet |
+| football | 14:30 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | Over 1.5 Goals | lay | offered | 3.40 | £20.83 | open | - | 66251 | bet |
+| football | 14:30 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | Over 2.5 Goals | back | offered | 2.08 | £38.78 | open | - | 57176 | bet |
+| football | 14:30 | Man Utd U19 v RB Leipzig U19 | Over 1.5 Goals | lay | taken | 1.84 | £22.25 | lost | -£18.69 | 11144 | bet |
+| football | 14:30 | SC Villa v NEC FC | SC Villa | back | taken | 1.09 | £50.00 | open | - | 1081 | bet |
+| football | 14:30 | Napoli U19 v Club Brugge U19 | Under 2.5 Goals | back | taken | 1.22 | £50.00 | open | - | 924 | bet |
+| football | 14:30 | SC Villa v NEC FC | Under 2.5 Goals | back | taken | 1.12 | £50.00 | open | - | 924 | bet |
+| football | 14:31 | Roma U19 v Sporting CP U19 | Under 2.5 Goals | back | taken | 1.23 | £50.00 | open | - | 924 | bet |
+| football | 14:31 | Amarante v AVS Futebol SAD | Over 1.5 Goals | lay | taken | 2.50 | £33.33 | open | - | 11144 | bet |
+| football | 14:32 | Potenza v US Savoia 1908 | Under 1.5 Goals | back | taken | 3.15 | £50.00 | open | - | 11022 | trade |
+| football | 14:32 | Amarante v AVS Futebol SAD | Under 1.5 Goals | back | taken | 8.40 | £50.00 | closed at 7.60, waiting for the result | - | 11022 | trade |
+| football | 14:32 | Carrarese v Pisa | Under 1.5 Goals | back | taken | 2.24 | £50.00 | closed at 1.87, waiting for the result | - | 11022 | trade |
+| football | 14:33 | Aston Villa U19 v Paris St-G U19 | Under 1.5 Goals | back | taken | 4.40 | £50.00 | lost | -£45.83 | 11022 | trade |
+| football | 14:33 | Famalicao U23 v Vizela U23 | Over 1.5 Goals | lay | taken | 2.36 | £19.05 | open | - | 11144 | bet |
+| football | 14:34 | Famalicao U23 v Vizela U23 | Under 1.5 Goals | back | taken | 8.80 | £28.01 | closed at 6.60, waiting for the result | - | 11022 | trade |
+| tennis | 14:34 | Marie Mettraux v Ilinca Amariei | Ilinca Amariei | back | taken | 1.34 | £25.75 | open | - | 627 | bet |
+| horse racing | 14:37 | Punchestown 8th Dec | Welcome Aboard | lay | taken | 4.40 | £14.71 | open | - | 11712 | trade |
+| football | 14:37 | Willem II U21 v Go Ahead Eagles U21 | Willem II U21 | back | taken | 1.11 | £50.00 | open | - | 1081 | bet |
+| horse racing | 14:38 | Punchestown 8th Dec | Lummi Island | back | taken | 15.00 | £3.99 | closed at 17.50, waiting for the result | - | 43 | trade |
+| horse racing | 14:38 | Punchestown 8th Dec | Welcome Aboard | back | taken | 4.80 | £16.45 | open | - | 11520 | trade |
+| horse racing | 14:38 | Punchestown 8th Dec | Orinoco Walk | back | taken | 28.00 | £9.78 | open | - | 11532 | trade |
+| horse racing | 14:38 | Punchestown 8th Dec | Jacenry | back | offered | 28.00 | £5.72 | closed at 25.00, waiting for the result | - | 63513 | trade |
+| horse racing | 14:38 | Punchestown 8th Dec | Allroadsleadtorome | back | offered | 13.50 | £50.00 | closed at 15.50, waiting for the result | - | 63513 | trade |
+| football | 14:39 | Erbil SC v Ajman Club | Under 3.5 Goals | back | offered | 1.53 | £50.00 | open | - | 63937 | bet |
+| football | 14:39 | Aston Villa U19 v Paris St-G U19 | Under 2.5 Goals | back | taken | 1.86 | £50.00 | closed at 3.80, waiting for the result | - | 11674 | trade |
+| football | 14:40 | Al Najma Club v Al-Adalh | The Draw | back | taken | 4.30 | £16.38 | open | - | 47 | trade |
+| football | 14:40 | Al Najma Club v Al-Adalh | Under 4.5 Goals | both sides | offered | 1.20 | £5.00 | open | - | 274 | trade |
+| football | 14:40 | Al Najma Club v Al-Adalh | No | lay | taken | 2.20 | £41.67 | open | - | 3511 | bet |
+| football | 14:40 | Kazma Sc v Al-Ettifaq | Over 1.5 Goals | lay | taken | 1.20 | £88.17 | lost | -£17.63 | 10890 | trade |
+| football | 14:40 | Erbil SC v Ajman Club | Over 3.5 Goals | lay | offered | 2.92 | £26.04 | open | - | 66458 | bet |
+| tennis | 14:40 | Geerts v Joh Monday | Johannus Monday | back | taken | 1.18 | £5.42 | open | - | 449 | bet |
+| horse racing | 14:42 | win (1.266549457) | Atlantic Power | back | taken | 12.00 | £50.00 | open | - | 63537 | bet |
+| horse racing | 14:42 | win (1.266549457) | My Own Lovely Lee | lay | taken | 4.60 | £13.89 | open | - | 2413 | bet |
+| football | 14:42 | Potenza v US Savoia 1908 | Over 1.5 Goals | lay | taken | 1.14 | £169.84 | open | - | 10890 | trade |
+| football | 14:42 | Amarante v AVS Futebol SAD | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | open | - | 10890 | trade |
+| football | 14:42 | Carpi v Cittadella | Over 1.5 Goals | lay | taken | 1.21 | £110.69 | lost | -£23.24 | 10890 | trade |
+| football | 14:42 | Carrarese v Pisa | Over 1.5 Goals | lay | taken | 2.18 | £5.60 | open | - | 10890 | trade |
+| football | 14:42 | Al Najma Club v Al-Adalh | Under 2.5 Goals | back | offered | 2.26 | £28.14 | open | - | 64449 | bet |
+| football | 14:43 | Aston Villa U19 v Paris St-G U19 | Over 1.5 Goals | lay | taken | 1.09 | £269.35 | lost | -£24.24 | 10890 | trade |
+| football | 14:44 | Famalicao U23 v Vizela U23 | Over 1.5 Goals | lay | taken | 1.19 | £141.55 | open | - | 10890 | trade |
+| football | 14:44 | Al Najma Club v Al-Adalh | Over 1.5 Goals | lay | offered | 1.27 | £5.00 | open | - | 66305 | bet |
+| football | 14:47 | Portimonense SC U23 v União de Leiria U23 | Under 1.5 Goals | back | offered | 1.54 | £11.27 | open | - | 68630 | bet |
+| football | 14:48 | Al Najma Club v Al-Adalh | No | lay | taken | 2.22 | £40.98 | open | - | 3112 | trade |
+| football | 14:48 | Al Najma Club v Al-Adalh | Over 1.5 Goals | lay | taken | 2.72 | £20.11 | open | - | 3584 | trade |
 
-Today's total: -£1,006.97 on 931 settled of 1254 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£140.46, bank now £1,831.32, skipped 700.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1,004.42 on 932 settled, £22,886 staked (-4.4 per £100), 323 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£787.20 on 1,246 settled, £33,028 staked (-2.4 per £100).
+Today's total: -£2,020.26 on 1022 settled of 1367 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£240.37, bank now £1,731.41, skipped 772.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£2,017.71 on 1,023 settled, £25,246 staked (-8.0 per £100), 345 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£1,800.48 on 1,337 settled, £35,389 staked (-5.1 per £100).
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 23 paper trades on 2026-12-08, +£365.87 settled; since start 58, +£459.75; gate 53 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves -£79.73 / +£539.48).
