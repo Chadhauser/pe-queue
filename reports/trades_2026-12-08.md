@@ -1,6 +1,6 @@
 # Paper trades 2026-12-08 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-08 04:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-08 05:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - M765-FB1: forward 18 of 100, +20.41, +11.3 per £100, halves +1.0 / +21.6, 2 days
 - M765-FB2: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
 - M765-FB3: forward 0 of 100, +0.00, - per £100, halves - / -, 0 days
@@ -28,8 +28,8 @@ Search book: 272 rules on paper, 58 settled today, today's result +£144.59; 1 p
 | football | 00:12 | SV La Fama v SV Britannia | Over 1.5 Goals | lay | offered | 2.56 | £32.05 | won | +£31.41 | 66825 | bet |
 | football | 00:18 | Blooming Santa Cruz v Real Potosi | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 1401 | bet |
 | football | 00:20 | SV La Fama v SV Britannia | Under 1.5 Goals | back | taken | 5.40 | £2.21 | won | +£0.95 | 65834 | trade |
-| football | 00:20 | SV La Fama v SV Britannia | Over 2.5 Goals | back | taken | 1.47 | £15.25 | lost | -£15.25 | 58455 | bet |
 | football | 00:20 | SV La Fama v SV Britannia | Over 1.5 Goals | lay | taken | 1.21 | £2.00 | won | +£0.23 | 64100 | trade |
+| football | 00:20 | SV La Fama v SV Britannia | Over 2.5 Goals | back | taken | 1.47 | £15.25 | lost | -£15.25 | 58455 | bet |
 | football | 00:21 | Nacional Potosi v San Antonio Bulo Bulo | Nacional Potosi | back | taken | 1.10 | £50.00 | won | +£4.90 | 1397 | bet |
 | football | 00:22 | Blooming Santa Cruz v Real Potosi | 0 - 0 | back | taken | 3.05 | £5.71 | lost | -£5.71 | 11065 | trade |
 | football | 00:23 | Blooming Santa Cruz v Real Potosi | Over 1.5 Goals | lay | taken | 3.20 | £4.50 | won | +£1.75 | 10902 | trade |
@@ -43,8 +43,8 @@ Search book: 272 rules on paper, 58 settled today, today's result +£144.59; 1 p
 | football | 00:46 | Racing United FC v Cavalier | Under 3.5 Goals | back | offered | 1.49 | £5.00 | won | +£2.40 | 63937 | bet |
 | football | 00:50 | Racing United FC v Cavalier | Cavalier | back | taken | 2.84 | £16.48 | lost | -£0.12 | 47 | trade |
 | football | 00:50 | Racing United FC v Cavalier | Over 1.5 Goals | lay | offered | 1.26 | £15.79 | won | +£15.47 | 66305 | bet |
-| football | 00:51 | SV La Fama v SV Britannia | Under 2.5 Goals | back | taken | 1.90 | £4.14 | won | +£3.65 | 689 | bet |
 | football | 00:51 | SV La Fama v SV Britannia | Over 2.5 Goals | lay | taken | 2.10 | £3.75 | won | +£2.03 | 727 | trade |
+| football | 00:51 | SV La Fama v SV Britannia | Under 2.5 Goals | back | taken | 1.90 | £4.14 | won | +£3.65 | 689 | bet |
 | football | 00:51 | SV La Fama v SV Britannia | Over 0.5 Goals | lay | taken | 1.80 | £4.18 | won | +£1.12 | 11127 | trade |
 | football | 00:58 | Racing United FC v Cavalier | Cavalier | lay | taken | 3.55 | £14.55 | won | +£14.26 | 1823 | trade |
 | football | 00:58 | Racing United FC v Cavalier | No | lay | taken | 2.50 | £28.34 | lost | -£42.51 | 3112 | trade |
@@ -72,8 +72,11 @@ Search book: 272 rules on paper, 58 settled today, today's result +£144.59; 1 p
 | tennis | 03:35 | Dellavedova v Vales | Matthew Dellavedova | back | taken | 1.26 | £50.00 | won | +£12.74 | 627 | bet |
 | tennis | 03:40 | Delaney v Seongc Hong | Seongchan Hong | back | taken | 1.35 | £50.00 | open | - | 627 | bet |
 | tennis | 04:10 | Delaney v Seongc Hong | Seongchan Hong | back | taken | 1.16 | £6.21 | open | - | 449 | bet |
+| tennis | 05:26 | Olga Danilova v Mio Mushika | Olga Danilova | back | taken | 1.32 | £43.01 | open | - | 627 | bet |
+| football | 05:30 | The Dream Team v National United SC | Over 3.5 Goals | lay | taken | 2.38 | £7.06 | open | - | 68809 | trade |
+| football | 05:30 | The Dream Team v National United SC | Over 1.5 Goals | lay | taken | 1.16 | £73.89 | open | - | 69405 | trade |
 
-Today's total: +£142.04 on 57 settled of 59 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£142.04 on 57 settled of 62 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£32.99, bank now £1,938.79, skipped 168.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£144.59 on 58 settled, £1,516 staked (+9.5 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£361.81 on 372 settled, £11,659 staked (+3.1 per £100).
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£144.59 on 58 settled, £1,516 staked (+9.5 per £100), 5 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£361.81 on 372 settled, £11,659 staked (+3.1 per £100).
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 1 paper trades on 2026-12-08, +£24.50 settled; since start 36, +£118.38; gate 36 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves -£45.47 / +£163.85).

@@ -634,3 +634,5 @@
 2026-12-07T11:58 BREAK: placer (dry) stopped for the UK day 2026-12-07: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
 2026-12-07T15:22 HEALED:  committed stray edits and pulled;
 2026-12-07T15:57 BREAK: memory: cache.py (pid 369110) holds 5.2 GB, over the 5 GB line (order 741 memory guard)
+2026-12-08T00:03 BREAK: memory: cache.py (pid 1191308) holds 5.3 GB, over the 5 GB line (order 741 memory guard)
+2026-12-08T03:40 BREAK: memory: research loop over 3 GB on 2026-12-07: run_league.sh 6.1 GB at 15:55Z (cache.py); snapshot-bash-1796635328229-y1wdfi.sh 3.7 GB at 09:27Z (x_ou25.py); run_grid_recorded.sh 3.1 GB at 11:55Z (grid_recorded.py); clinic.py 3.0 GB at 19:26Z (clinic.py) (order 741 nightly check)
