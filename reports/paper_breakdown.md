@@ -1,4 +1,4 @@
-# Paper record: trades against bets - Tue 08 Dec 2026 01:42 UK
+# Paper record: trades against bets - Tue 08 Dec 2026 02:13 UK
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-08 01:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - M765-FB1: forward 18 of 100, +20.41, +11.3 per £100, halves +1.0 / +21.6, 2 days
@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 278 rules on paper, 12 settled today, today's result +£0.02; 1 promoted to the shortlist so far.
+Search book: 272 rules on paper, 17 settled today, today's result +£54.73; 1 promoted to the shortlist so far.
 
 Counted from the wide book's restart (07 Dec 2026 19:50 UK) only. Wide book restarted 7 Dec 2026 19:50 UK (order 792); the 21 Nov-7 Dec record is archived (paper_archive.*_21nov_to_7dec), not shown. Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
 
@@ -18,14 +18,14 @@ Settled paper bets, each bet counted once (the same bet from several rules once)
 | Day | TRADES | BETS | open now |
 |---|---|---|---|
 | Mon 07 Dec | 186 bets, £5,468 staked, -£140, -2.6 per £100 | 126 bets, £4,639 staked, +£338, +7.3 per £100 | 2 |
-| Tue 08 Dec | 6 bets, £144 staked, +£7, +5.1 per £100 | 6 bets, £300 staked, -£7, -2.5 per £100 | 30 |
-| All | 192 bets, £5,612 staked, -£132, -2.4 per £100 | 132 bets, £4,939 staked, +£331, +6.7 per £100 | 32 |
+| Tue 08 Dec | 10 bets, £205 staked, +£31, +15.0 per £100 | 7 bets, £350 staked, +£24, +6.9 per £100 | 32 |
+| All | 196 bets, £5,672 staked, -£109, -1.9 per £100 | 133 bets, £4,989 staked, +£362, +7.3 per £100 | 34 |
 
 | Sport | TRADES | BETS |
 |---|---|---|
 | tennis | 0 bets, £0 staked, £0, - per £100 | 3 bets, £150 staked, -£93, -62.1 per £100 |
 | horse racing | 9 bets, £332 staked, -£55, -16.6 per £100 | 3 bets, £150 staked, -£19, -12.5 per £100 |
-| football | 183 bets, £5,280 staked, -£77, -1.5 per £100 | 126 bets, £4,639 staked, +£442, +9.5 per £100 |
+| football | 187 bets, £5,340 staked, -£54, -1.0 per £100 | 127 bets, £4,689 staked, +£474, +10.1 per £100 |
 
 Ten rules that lost most (each rule's own orders, settled):
 - way 11018: In football over or under 1.5 goals markets, back under 1.5 goals 10 minutes after it starts and hold it to the result. BET; 11 orders, £380 staked, -£183; league test +28.4 per £100.
@@ -51,8 +51,8 @@ Ten rules that made most:
 - way 11037: In football over or under 1.5 goals markets, back under 1.5 goals 80 minutes after it starts and close it 10 minutes later. TRADE; 8 orders, £146 staked, +£101; league test +13.5 per £100.
 - way 3112: On Betfair, in football both teams to score markets, lay a selection rated a 40-50% chance 2 minutes before and back it again in the last third of play. TRADE; 5 orders, £170 staked, +£88; league test +2.5 per £100.
 
-Of the total +£198: BETS +£331; outsiders (entry price 5.0 or longer, trades and bets) -£104; trades whose exit was missed -£582. (These overlap: an outsider can be a bet.)
-TRADES: 64% of 197 exits filled (56 only in part); a position was open 34 minutes on average (12 when the exit filled, 74 when it was held to the result).
+Of the total +£253: BETS +£362; outsiders (entry price 5.0 or longer, trades and bets) -£104; trades whose exit was missed -£562. (These overlap: an outsider can be a bet.)
+TRADES: 65% of 208 exits filled (61 only in part); a position was open 34 minutes on average (12 when the exit filled, 73 when it was held to the result).
 
-Bank book (£2,000, TRADES only, limits on), by day placed: Mon 07 -£28.22 (41 taken, 0 open, 161 skipped); Tue 08 +£5.93 (20 taken, 14 open, 4 skipped). Bank now £1,977.71.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£0.02 on 12 settled, £444 staked (+0.0 per £100), 30 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£198.33 on 324 settled, £10,552 staked (+1.9 per £100).
+Bank book (£2,000, TRADES only, limits on), by day placed: Mon 07 -£28.22 (41 taken, 0 open, 161 skipped); Tue 08 +£14.97 (23 taken, 14 open, 6 skipped). Bank now £1,986.75.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£54.73 on 17 settled, £555 staked (+9.9 per £100), 32 open; since the wide book's restart (07 Dec 2026 19:50 UK) +£253.04 on 329 settled, £10,662 staked (+2.4 per £100).
