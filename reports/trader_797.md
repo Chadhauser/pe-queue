@@ -28,7 +28,7 @@
 | Lane | Who pays | Versions tried | Best on unseen (n, per £100, halves, luck line) | £ a month £50 / uncapped | Verdict |
 |---|---|---|---|---|---|
 | L1 Cross-exchange lag | - | - | running or queued (queue780) | - | pending |
-| L2 After a goal | - | - | running or queued (queue780) | - | pending |
+| L2 After a goal | traders backing Under 2.5 in a hurry after the first goal to lock in profit (greening); the goal-chasers do not overpay by enough to cover costs | 25055 | Lay Under 2.5 by offering 3 min after a goal that puts a team one up, hold: unseen n 192, +31.2 per £100, halves +36.0/+27.1 (top-5 removed +15.3) | £1,320 / £1,808 | **ON PAPER** Post-goal fade -> 25,055 versions -> fade -3.5/-5.3 unseen; overshoot real (~0.8 pts, peaks 30 s) but under one tick + 5 s delay + 2% -> LEFT; became L2-U25-LAYOFFER ON PAPER ([trader_797_L2.md](trader_797_L2.md)) |
 | L3 Racing, the big pool | - | - | running or queued (queue780) | - | pending |
 | L4 Selling time in liquid goals markets | - | - | running or queued (queue780) | - | pending |
 | L5 Where the crowd is | - | - | running or queued (queue780) | - | pending |
@@ -56,4 +56,4 @@
 
 **What Peter must check:** nothing; paper only. The pounds count is redone once a day: the hourly shortlist starts pounds797.py in the background when pounds.json is over 24 hours old.
 
-_Rebuilt 2026-12-08 11:45 UTC by /root/pe-sports/trader797/build_report.py._
+_Rebuilt 2026-12-08 14:32 UTC by /root/pe-sports/trader797/build_report.py._
