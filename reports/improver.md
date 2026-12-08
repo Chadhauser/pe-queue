@@ -1,5 +1,46 @@
 # Daily improver: fair price and goal signal (newest first, 14 days kept)
 
+## 8 Dec 2026 - day 7 (rule 755 order)
+**Money: real £0. Paper -£1,738.72 forward (GV3-OU25-BACK, 3-7 Dec: taken -£1,562.87 on 698, offered -£175.85 on 126; trades_755.md). 7 Dec alone: -£16.60 on 65.** Tier one; paper only; no order call.
+**Nightly refine (order 769): ran clean, done 02:58 UTC.** Every step present: calibration to 7 Dec (24 days), fair value 93 of 93 months, offer map 26 months from 2024-08, racing 25 of 25 DONE months, tennis 19 of 19 (the loader has not finished Apr 2026 on), report dated today. **Improvement KEPT: exit offers now use the activity-band fill haircut too.** Yesterday's haircut covered entries only. On the cells exits use (1-3 ticks, 5 or 10 minutes, back and lay) it cuts fill error 8.8% on unseen days 30 Nov-7 Dec (range -10.2% to -7.5%). Both halves (-7.6%, -10.0%), backs (-8.5%) and lays (-9.4%) hold; shuffled activity gives -0.07%. (These are the same recorded offers that judged yesterday's entry change, cut to the exit cells, plus 7 Dec, so it confirms more than it discovers.) With the switch off, the map comes out identical to the old one, and the omap tests pass. Map rebuilt 05:32: 797 hills (was 793), 0 clear of luck, 0 confirmed, so nothing is frozen and the watch card is unchanged. The old map is kept (out/omap_preexit_20261208).
+
+**Recording gaps: none.** s755 stream 04:51 (53 markets), results 04:48, over/under stream connected. Every sport's 7 Dec markets are fully settled (greyhounds 482/482, over/under 439/439, racing place 294/294, basketball 31/31, cricket 9/9). The asker shows nothing broken; the next 3 hours are covered.
+
+**Calibration, every sport re-run to 7 Dec (BEATS / LEVEL / WORSE):**
+| sport | 8 Dec | 7 Dec | 3 Dec (day 1) |
+|---|---|---|---|
+| football fair price | 0 / 48 / 13 | 0 / 48 / 13 | 0 / 51 / 7 |
+| football goal signal | 38 / 18 / 0 | 38 / 18 / 0 | 31 / 11 / 0 |
+| tennis | 1 / 65 / 7 | 1 / 65 / 6 | 0 / 51 / 6 |
+| horse racing | 1 / 67 / 42 | 1 / 66 / 43 | 1 / 66 / 33 |
+| cricket | 1 / 18 / 18 (v2 rows added) | 0 / 4 / 18 | 0 / 3 / 19 |
+| golf | 0 / 4 / 12 | 0 / 4 / 12 | 0 / 4 / 12 |
+| greyhounds | 0 / 29 / 41 | 1 / 28 / 41 | 2 / 35 / 32 |
+| basketball | 0 / 35 / 1 | 0 / 35 / 1 | 0 / 29 / 2 |
+Greyhound odds 30+ fell from BEATS to LEVEL with 8 more races (91, -0.0001), so yesterday's row was chance. Tennis's one BEATS is now a break-test row (tiebreaks, 102 matches): chance-sized.
+
+**Tried today: 7 (65 since 2 Dec; about 1-2 false passes expected by luck). 2 kept.**
+1. Refine exit haircut (above): KEPT.
+2-4. Cricket, the first sport with no BEATS split. Its fair price was form alone, 0.086 worse than the market. Three walk-forward tries (fit on every earlier month, judge the next; 2,598 unseen matches Mar-Dec 2026): C1 market + form blend: level (-0.0002). **C2 market recalibrated by format: level (-0.0017, range -0.0038 to +0.0006), KEPT as cricket fair price v2**, because it beats the old version by 0.087, far past the range. C3 blend by format: level (+0.0001). Break tests: shuffled outcomes take all three back to WORSE (+0.09 to +0.10); halves and best-five-removed stay level. Plainly: v2 is the market cleaned of its favourite-longshot bias, not new information. Its one BEATS row (home price 5-10, 74 matches) is 1 of 39 and chance-sized. The 328 recorded Nov-Dec matches use form_pred's looser quote (up to 2x spread), not cal_cricket's tighter mid.
+5-6. GV3 the other side (rule 708): lay Over 2.5 on v3 calls, declared before looking (L1 LOW calls only, L2 every band). On the find days 21 Nov-2 Dec it loses: taken -9.8 and -4.5 per £100, offered -8.6 and -10.6, both halves down. On 3-7 Dec it wins: offered L1 +23.9 per £100 on 63 (luck line +18.4), L2 +13.4 on 220 (line +9.9); luck lines draw outcomes at the price taken (gv3_lay_luck_d8.json). The periods disagree, and the win falls on the same days the Over backs lost (fewer goals than priced). Not kept.
+7. Tennis on another exchange (rule 708c): Matchbook's in-play mid as a fair price is level with Betfair's 1-second mid (118 matches, 17,188 moments). Matchbook quotes beyond Betfair's best are rare: 31 in 7 days, +£73.81, luck lines +114 (backs) and +44.5 (lays). Too few. Who would pay: Matchbook quoters slow to move in play.
+**Own fault, found and fixed:** yesterday's racing 1-second "6+7 Dec" result silently dropped 6 Dec: the script merged only the last day's results. The single-day results stand. Fixed (copy kept: racing_1s_d7.py.bak_v2_20261208) and re-running now.
+
+**Signals:** v3 BEATS on 1,170 unseen matches (-0.0066, range -0.0087 to -0.0043). Every break test holds except the price read 60 s late (level): shuffled outcomes go WORSE, each week alone, the other half, live calls only, best five removed and 30 s early or late all still BEAT. v3 NORMAL calls are now level. v3.1 BEATS on 2-7 Dec (793 matches, -0.0099); LOW calls are strongest (-0.038).
+
+**Trades:** GV3-OU25-BACK forward 3-7 Dec: taken -£1,562.87 on 698 (halves -£320.75 / -£1,242.12); offered -£175.85 on 126 (halves -£160.52 / -£15.33). It fails the gate. No lay at 5.0+.
+
+**Rules:** none stopped, none restarted (STOPPED_755.txt unchanged, 25 lines; 0 trial trades since 3 Dec). GV3-OU25-BACK runs on because its split still BEATS (rule 755), though its own orders lose -21 per £100 and the clinic lists it as NO EDGE ANYWHERE. No rule was built on greyhound 30+, so its fall stops nothing.
+**Clinic (rule 779):** its auto intake reads league ways and grid paper only, not the improver's tries. Today's failures (lay Over, Matchbook takes) are written here with numbers and in improver/d8/*.json.
+
+**Next three, 9 Dec:**
+1. Cricket in play (step 3 signal): wickets and run rate against the 1-second match odds; fit on older days, judge on unseen.
+2. Refine: exits still borrow the ENTRY's phase and price band for the haircut. Judge the exit's own minute and price band on the recorded fill cells.
+3. GV3 lay Over offered: re-judge on 8-10 Dec, new unseen days, before anything else (no rule; 11 Dec).
+
+**Racing 1 s, fixed re-run (6+7 Dec):** 11 two-place races (was shown as 6), too few to judge (first moment -0.008, range -0.025 to +0.012). At 3%: offered -£108.17 on 41, taken +£36.71 on 12.
+**Running now:** improver/d8/racing_1s_wait_d8.sh re-runs it on 6+7+8 Dec after 23:30 UTC tonight. Output: improver/d7/racing_1s_2026-12-06_2026-12-07_2026-12-08.json. The refine nightly runs after 02:30 UTC with the exit haircut on (refine769/logs/nightly.log). GV3-OU25-BACK replays 8 Dec after 07:00 UTC 9 Dec (brief755/logs/fwd755.log).
+
 ## 7 Dec 2026 - day 6 (rule 755 order)
 **Money: real £0. Paper -£1,722.12 forward (GV3-OU25-BACK, 3-6 Dec: taken -£1,498.85 on 645, offered -£223.27 on 114; trades_755.md). 6 Dec alone: -£568.99 on 211.** Tier one; paper only; no order call.
 **Nightly refine (order 769): ran clean, done 02:56 UTC.** Every step present: calibration to 6 Dec (23 days), fair value 93 of 93 months, offer map 26 months from 2024-08, racing 25 of 25 DONE months, tennis 19 of 19, report dated today. **Improvement KEPT: a finer fill cell.** The offer map's fill haircut ignored how busy the market was. Adding market activity (prints in the 10 minutes before the offer) cuts the fill error by 7.0% on unseen days 30 Nov-6 Dec (range -7.9% to -6.0%). Break tests: the other half -6.5%; shuffled activity +0.3% (worse, as it should be). The old haircut over-counted fills in quiet markets by 8.5% and under-counted busy ones by 8.1%. The map was rebuilt at 06:02 with it: 729 hills (was 773), 0 clear of luck, 0 confirmed. So nothing is frozen and the watch card is unchanged. The old map is kept beside it (out/omap_pooled_20261207).

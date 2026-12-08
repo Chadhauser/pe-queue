@@ -1,5 +1,19 @@
 # Table of sports (rule 755, deliverable 1), 3 Dec 2026, read 19:12-19:14 UTC; updated 19:58 UTC (bold = changed by the rule 755 session); **cells in bold with "4 Dec" updated by the daily improver 4 Dec 04:10-05:00 UTC (last rows, results, calibration, signal); market counts and 24-h row counts are still 3 Dec's**
 
+## 8 Dec 2026 update (daily improver, read 04:10-05:00 UTC): the seven sports in rule 755 order
+
+| sport | recorded now? (last row, UTC) | results stored? | fair price built? | calibrated 8 Dec (BEATS / LEVEL / WORSE / TOO FEW) | signal? |
+|---|---|---|---|---|---|
+| Football | yes: s755 heartbeat 04:51 (53 markets), fbou connected 04:51 (0 in play at that hour) | yes, book_result (7 Dec O/U: 439 of 439 settled) | yes (+ history fair value in play; offer map: activity-band fill haircut on entries and, from 8 Dec, exits) | fair price 0 / 48 / 13 / 5 | goal signal v3 BEATS (1,170 matches, -0.0066); v3.1 BEATS 2-7 Dec (793, -0.0099) |
+| Tennis | yes: fast stream, tennis.score, Matchbook and Smarkets polls (asker: 9 of 9 starts recorded) | yes, tennis.result | yes, point-on-serve model + set betting v2 | 1 / 65 / 7 / 8: the one BEATS is a break-test row (tiebreak, 102 matches), likely chance. Matchbook mid as fair price: level | break point: level |
+| Horse racing | yes: racing.snap, racing60, s755 1 s WIN and PLACE | yes, s755.result (7 Dec place: 294 of 294) | yes, place from win | 1 / 67 / 42 / 5: in-play 2-place BEATS (52 races, -0.0117) | none |
+| Cricket | yes: s755 1 s | yes, cricket.result / s755.result (7 Dec: 9 of 9) | **yes: fair price v2 (8 Dec) = market recalibrated by format, replaces form alone as the best version (form row kept)** | 1 / 18 / 18 / 8 (with v2 rows): v2 level overall (2,598 matches, -0.0017) | none |
+| Golf | yes: golf.bf 04:51 (2027 majors' outrights) | yes, golf.bf_res | yes, player form | 0 / 4 / 12 / 24 | G2 stopped |
+| Greyhounds | yes: s755 1 s (34 markets in the next day at 04:51) | yes, s755.result (7 Dec: 482 of 482) | yes, place from win | 0 / 29 / 41 / 3: odds 30+ fell to LEVEL (91 races) | none |
+| Basketball | yes: s755 1 s | yes, s755.result (7 Dec: 31 of 31) | yes, other exchanges' prices | 0 / 35 / 1 / 10 | none |
+
+Small sports: recorded on the s755 stream and settled by s755.result (7 Dec: ice hockey 5 of 5, American football 1 of 1); nothing built on them (order 756). No gaps today.
+
 ## 7 Dec 2026 update (daily improver, read 04:10-06:10 UTC): the seven sports in rule 755 order
 
 | sport | recorded now? (last row, UTC) | results stored? | fair price built? | calibrated 7 Dec (BEATS / LEVEL / WORSE / TOO FEW) | signal? |
