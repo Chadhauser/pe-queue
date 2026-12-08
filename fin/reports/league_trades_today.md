@@ -4,3 +4,25 @@
 
 | time | share | side | shares | in | out | why | result $ | rule |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-07 | LUV | sell | 54 | 46.2 | 45.9 | time | 16.2 | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-07 | TSLA | sell | 6 | 360.893333 | 353.12 | time | 46.64 | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-07 | MARA | sell | 533 | 4.623153 | 4.66 | time | -19.64 | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-07 | PDD | buy | 28 | 86.87 | 87.603571 | time | 20.54 | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
+| 2026-12-07 | PFE | sell | 87 | 28.73 | 28.946437 | time | -18.83 | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | V | sell | 5 | 434.03 | 433.55 | time | 2.4 | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | NFLX | sell | 42 | 58.91 | 59.728571 | time | -34.38 | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | RIOT | sell | 142 | 17.51 | 17.278169 | time | 32.92 | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | PG | sell | 14 | 176.941428 | 176.366428 | time | 8.05 | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | AMGN | sell | 5 | 479.93 | 480.81 | time | -4.4 | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | AMC | sell | 764 | 3.27 | 3.23 | time | 30.56 | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | TLT | sell | 31 | 80.59 | 80.973548 | time | -11.89 | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | WYNN | sell | 30 | 83.2 | 83.5 | time | -9.0 | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | RCL | sell | 7 | 325.64 | 329.055714 | time | -23.91 | At 15:00 New York time, sell short any of the 105 big shares and funds where first five mi |
+| 2026-12-07 | HOOD | sell | 36 | 68.565556 | 69.487778 | time | -33.2 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-07 | NIO | sell | 1048 | 2.37 | 2.31 | time | 62.88 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-07 | GS | sell | 3 | 803.54 | 805.72 | time | -6.54 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-07 | MGM | sell | 76 | 32.76 | 32.708026 | time | 3.95 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-07 | ORCL | sell | 26 | 93.691154 | 96.92 | time | -83.95 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-07 | RIVN | sell | 208 | 11.98 | 11.69 | time | 60.32 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-07 | ARM | sell | 16 | 153.353125 | 154.60625 | time | -20.05 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-08 | TLT | buy | 30 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
