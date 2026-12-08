@@ -1,10 +1,10 @@
-ALL RECORDING, nothing needs you
-As of 08 Dec 05:57 UK. The asker checks 82 things every 5 min, plus 44 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+BROKEN NOW: s755fbou (last output 3 h 14 min ago (limit 30 min while events are on))
+As of 08 Dec 06:07 UK. The asker checks 82 things every 5 min, plus 44 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 6.5 GB at 00:05Z; biggest process 5.3 GB (cache.py) at 00:05Z; kills: 0 server-wide, 0 inside a capped box; swap 2.1 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 12 breakdowns (0 critical, 12 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 6, live events 0, ESPN facts 0. Slowest fix: tennisscore 45 min. Missed target: none.
-TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): afevents, espn.
+LAST 24 H: 13 breakdowns (0 critical, 13 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 6, live events 0, ESPN facts 0. Slowest fix: tennisscore 45 min. Missed target: s755fbou (still broken, 189 min).
+TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): afevents, brain_stats, espn, gs2, gs2b, gs3, v3_recorder, xgstats.
 Daily (the last line of each day; today updates every pass):
-- Tue 08 Dec: 12 breakdowns (0 critical, 12 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 6, live events 0, ESPN facts 0. Slowest fix: tennisscore 45 min. Missed target: none.
+- Tue 08 Dec: 13 breakdowns (0 critical, 13 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 6, live events 0, ESPN facts 0. Slowest fix: tennisscore 45 min. Missed target: s755fbou (still broken, 189 min).
 - Mon 07 Dec: 17 breakdowns (0 critical, 17 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 3, Smarkets 0, Matchbook 0, order book 67, live events 93, ESPN facts 0. Slowest fix: s755fbou 4 h 17 min. Missed target: papertrader (fixed after 89.2 min (target 60)); golfrec (fixed after 185.1 min (target 60)); s755fbou (noticed after 222.9 min (target 30); fixed after 257.9 min (target 60)). Fire drill: 3 freezes on purpose (0 missed a target); their minutes are inside the lost counts.
 - Sun 06 Dec: 7 breakdowns (0 critical, 7 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: league_py 3 h 35 min. Missed target: tennisscore (fixed after 60.1 min (target 60)); league_py (fixed after 215.0 min (target 60)).
 
@@ -26,17 +26,17 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- none
+- s755fbou [first seen 08 Dec 06:00, new]: last output 3 h 14 min ago (limit 30 min while events are on). Tried: fix_tried: stopped its python process [898562, 1965752] so its own wrapper starts it fresh  / fix_failed: still not fresh 20 min after: stopped its python process [898562, 1965752] so it / fix_tried: stopped its python process [3813547, 3813548] so its own wrapper starts it fresh. Next: restarted, checking it came back.
 
 NEXT 3 HOURS
 - football: 10 events start (first 06:30). Recorded now, of those inside each feed's window: fast stream 1/1; order book 10/10; extra market types 1/1
-- tennis: 4 events start (first 06:30). Recorded now, of those inside each feed's window: tennis prices 4/4
+- tennis: 6 events start (first 06:30). Recorded now, of those inside each feed's window: tennis prices 6/6
 - cricket: 2 events start (first 07:30). Recorded now, of those inside each feed's window: cricket prices 2/2
 - For information (they do not list every match): Smarkets 0/10; Matchbook 3/10; live facts 1/1
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
-- 05 Dec: 337 on time, 0 late, 1 MISSED (0 of them T1 picks); worst start +0.1 s past due; stops and restarts 0
+- 05 Dec: 334 on time, 0 late, 1 MISSED (0 of them T1 picks); worst start +0.1 s past due; stops and restarts 0
 - 06 Dec: 260 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 07 Dec: 108 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 08 Dec: 2 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
@@ -47,4 +47,4 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 48/100 connections, up since 03 Dec 05:29; disk 587 GB free; memory 12.0 GB free; clock synced yes (+0.4 s v Betfair); Betfair login 03:36.
+Checks: database 48/100 connections, up since 03 Dec 05:29; disk 587 GB free; memory 14.0 GB free; clock synced yes (+0.4 s v Betfair); Betfair login 03:36.
