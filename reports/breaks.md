@@ -636,3 +636,5 @@
 2026-12-07T15:57 BREAK: memory: cache.py (pid 369110) holds 5.2 GB, over the 5 GB line (order 741 memory guard)
 2026-12-08T00:03 BREAK: memory: cache.py (pid 1191308) holds 5.3 GB, over the 5 GB line (order 741 memory guard)
 2026-12-08T03:40 BREAK: memory: research loop over 3 GB on 2026-12-07: run_league.sh 6.1 GB at 15:55Z (cache.py); snapshot-bash-1796635328229-y1wdfi.sh 3.7 GB at 09:27Z (x_ou25.py); run_grid_recorded.sh 3.1 GB at 11:55Z (grid_recorded.py); clinic.py 3.0 GB at 19:26Z (clinic.py) (order 741 nightly check)
+
+- 2026-12-08T14:10 fin: Fed dates for 2027 corrected against the Fed calendar (last meeting is 16-17 Nov, not 8 Dec; October 2027 is a strategy-only meeting with no rate decision, removed). Monday opening-break: entry filled 09:35:11, stop and target not placed until 09:38:23 (three minutes unprotected); loss -96.77 was the planned size; cause of the delay not yet found.
