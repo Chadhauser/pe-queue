@@ -53,3 +53,10 @@
 | 2026-12-08 | RCL | sell | 7 | 323.71 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-08 | GOOGL | sell | 8 | 287.66375 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-08 | CCL | sell | 87 | 28.43 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-08 | PG | buy | 14 | 177.07 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-08 | DKNG | buy | 140 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-08 | ABBV | buy | 8 | 289.5 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-08 | MA | buy | 3 | 675.216667 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-08 | V | buy | 5 | 435.76 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-08 | WMT | buy | 19 | 126.560526 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-08 | HD | buy | 7 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
