@@ -1,19 +1,19 @@
-# 763 forward paper: the drip and the mirror, forward days only (from 5 Dec 2026), updated 07 Dec 06:31 UTC
+# 763 forward paper: the drip and the mirror, forward days only (from 5 Dec 2026), updated 08 Dec 06:31 UTC
 Paper only. Real best back/lay on offer from our recorded books (bin/rec_books.py), Betfair's result, 2% commission.
 Both rules lost on history/recorded books (reports/drip_763.md); this is the forward log, not a gate candidate.
 
 ```
-drip   take exit lay at reopening   bets  328 (unsettled   5) staked £  7168 profit £ -755.88 = -10.54 per £100 | 2026-12-05..2026-12-06: 190 bets -7.96 | 2026-12-06..2026-12-06: 138 bets -13.83
-drip   take exit lay at snapshot 2  bets  322 (unsettled  11) staked £  7048 profit £ -711.58 = -10.10 per £100 | 2026-12-05..2026-12-06: 184 bets -7.76 | 2026-12-06..2026-12-06: 138 bets -12.98
-drip   take exit lay at snapshot 3  bets  313 (unsettled  20) staked £  6852 profit £ -590.24 = -8.61 per £100 | 2026-12-05..2026-12-06: 179 bets -6.94 | 2026-12-06..2026-12-06: 134 bets -10.68
-drip   take exit hold               bets  124 (unsettled 209) staked £  2889 profit £-2889.44 = -100.00 per £100 | 2026-12-05..2026-12-06: 69 bets -100.00 | 2026-12-06..2026-12-06: 55 bets -100.00
-drip   hist exit lay at reopening   bets  325 (unsettled   5) staked £  7920 profit £-2798.78 = -35.34 per £100 | 2026-12-05..2026-12-06: 188 bets -26.97 | 2026-12-06..2026-12-06: 137 bets -45.80
-mirror take exit lay at reopening   bets  163 (unsettled  43) staked £  3679 profit £-1195.85 = -32.50 per £100 | 2026-12-05..2026-12-06: 82 bets -41.12 | 2026-12-06..2026-12-06: 81 bets -23.43
-mirror take exit lay at snapshot 2  bets  162 (unsettled  44) staked £  3649 profit £-1080.57 = -29.61 per £100 | 2026-12-05..2026-12-06: 81 bets -38.67 | 2026-12-06..2026-12-06: 81 bets -20.23
-mirror take exit lay at snapshot 3  bets  160 (unsettled  46) staked £  3592 profit £ -971.47 = -27.04 per £100 | 2026-12-05..2026-12-06: 79 bets -37.80 | 2026-12-06..2026-12-06: 81 bets -16.26
-mirror take exit hold               bets  100 (unsettled 106) staked £  2264 profit £-2263.66 = -100.00 per £100 | 2026-12-05..2026-12-06: 55 bets -100.00 | 2026-12-06..2026-12-06: 45 bets -100.00
-mirror hist exit lay at reopening   bets  162 (unsettled  43) staked £  4185 profit £ +268.86 = +6.42 per £100 | 2026-12-05..2026-12-06: 82 bets +5.75 | 2026-12-06..2026-12-06: 80 bets +7.12
-days 2 2026-12-05 2026-12-06 matches 618 in play 603
+drip   take exit lay at reopening   bets  387 (unsettled   7) staked £  8351 profit £ -759.38 = -9.09 per £100 | 2026-12-05..2026-12-06: 190 bets -7.96 | 2026-12-06..2026-12-07: 197 bets -10.14
+drip   take exit lay at snapshot 2  bets  381 (unsettled  13) staked £  8230 profit £ -669.05 = -8.13 per £100 | 2026-12-05..2026-12-06: 184 bets -7.76 | 2026-12-06..2026-12-07: 197 bets -8.46
+drip   take exit lay at snapshot 3  bets  368 (unsettled  26) staked £  7945 profit £ -526.89 = -6.63 per £100 | 2026-12-05..2026-12-06: 179 bets -6.94 | 2026-12-06..2026-12-07: 189 bets -6.35
+drip   take exit hold               bets  139 (unsettled 255) staked £  3246 profit £-3246.41 = -100.00 per £100 | 2026-12-05..2026-12-06: 69 bets -100.00 | 2026-12-06..2026-12-07: 70 bets -100.00
+drip   hist exit lay at reopening   bets  384 (unsettled   7) staked £  9290 profit £-3143.25 = -33.83 per £100 | 2026-12-05..2026-12-06: 188 bets -26.97 | 2026-12-06..2026-12-07: 196 bets -40.02
+mirror take exit lay at reopening   bets  195 (unsettled  47) staked £  4375 profit £-1216.01 = -27.80 per £100 | 2026-12-05..2026-12-06: 82 bets -41.12 | 2026-12-06..2026-12-07: 113 bets -17.69
+mirror take exit lay at snapshot 2  bets  194 (unsettled  48) staked £  4345 profit £-1096.19 = -25.23 per £100 | 2026-12-05..2026-12-06: 81 bets -38.67 | 2026-12-06..2026-12-07: 113 bets -15.21
+mirror take exit lay at snapshot 3  bets  190 (unsettled  52) staked £  4227 profit £ -972.85 = -23.01 per £100 | 2026-12-05..2026-12-06: 79 bets -37.80 | 2026-12-06..2026-12-07: 111 bets -12.06
+mirror take exit hold               bets  116 (unsettled 126) staked £  2607 profit £-2606.94 = -100.00 per £100 | 2026-12-05..2026-12-06: 55 bets -100.00 | 2026-12-06..2026-12-07: 61 bets -100.00
+mirror hist exit lay at reopening   bets  194 (unsettled  47) staked £  4995 profit £ +469.52 = +9.40 per £100 | 2026-12-05..2026-12-06: 82 bets +5.75 | 2026-12-06..2026-12-07: 112 bets +12.11
+days 3 2026-12-05 2026-12-07 matches 730 in play 712
 ```
 
 Logged example matches (real books polled every 15 s):
