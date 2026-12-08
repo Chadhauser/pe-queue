@@ -241,4 +241,73 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
+<!-- 765-FOOTBALL START -->
+## 765 football map rules — today's plan (built 08 Dec 2026 14:55 UTC; PAPER rules on forward replay, not money yet)
 
+**M765-FB1** — lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0 (sides relative to the pre-match favourite), first-half over 0.5 goals is priced 2.00-3.00, out stop 40%. History (2019-26, real-book prices): +1.8 per £100 on 4,875 confirm trades.
+
+Cost if wrong: the whole liability when held to the result (per £10 liability: £10); with a target/stop exit, the move from entry to exit price.
+
+| kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
+|---|---|---|---|---|---|---|
+| 14:50 | Al Najma Club v Al-Adalh | Saudi 1st Division | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 15:00 | El Geish v Wadi Degla | Egyptian Premier | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 15:00 | Nuovo Campobasso v Spezia | Italian Serie C Cup | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 15:00 | Bayern Munich U19 v SK Slavia Praha U19 | UEFA Youth League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 15:00 | National Bank v El Gounah | Egyptian Premier | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 15:00 | Rivers United FC v Doma United FC | Nigerian Premier League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 15:00 | Portimonense SC U23 v União de Leiria U23 | Portuguese U23 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 15:00 | Atletico Madrid (W) v UDG Tenerife Sur (W) | Spanish Liga F | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 15:30 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | Romanian Liga II | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 15:30 | Erbil SC v Ajman Club | Other Competitions Soccer | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 15:30 | Al Shabab v Al-Duhail SC | Other Competitions Soccer | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 15:30 | Team Altamura v Desenzano Calvina | Italian Serie C Cup | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 16:00 | Al Gharafa v Al Nassr | AFC Champions League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 16:00 | Al Hussein v Al Seeb | AFC Champions League Two | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 16:00 | AL Shorta Baghdad v Quess East Bengal | AFC Champions League Two | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+
+**M765-FB2** — lay first-half over 1.5 goals in play, minutes 40-44 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was no pre-match price, first-half over 1.5 goals is priced 3.00-5.00, out at minute 45. History (2019-26, real-book prices): +4.5 per £100 on 894 confirm trades.
+
+Cost if wrong: the whole liability when held to the result (per £10 liability: £10); with a target/stop exit, the move from entry to exit price.
+
+| kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
+|---|---|---|---|---|---|---|
+| 14:50 | Al Najma Club v Al-Adalh | Saudi 1st Division | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 15:00 | El Geish v Wadi Degla | Egyptian Premier | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 15:00 | Nuovo Campobasso v Spezia | Italian Serie C Cup | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 15:00 | Bayern Munich U19 v SK Slavia Praha U19 | UEFA Youth League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 15:00 | National Bank v El Gounah | Egyptian Premier | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 15:00 | Rivers United FC v Doma United FC | Nigerian Premier League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 15:00 | Portimonense SC U23 v União de Leiria U23 | Portuguese U23 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 15:00 | Atletico Madrid (W) v UDG Tenerife Sur (W) | Spanish Liga F | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 15:30 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | Romanian Liga II | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 15:30 | Erbil SC v Ajman Club | Other Competitions Soccer | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 15:30 | Al Shabab v Al-Duhail SC | Other Competitions Soccer | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 15:30 | Team Altamura v Desenzano Calvina | Italian Serie C Cup | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 16:00 | Al Gharafa v Al Nassr | AFC Champions League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 16:00 | Al Hussein v Al Seeb | AFC Champions League Two | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 16:00 | AL Shorta Baghdad v Quess East Bengal | AFC Champions League Two | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+
+**M765-FB3** — back over 1.5 goals in play, minutes 55-59 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was fav 2.60+, over2.5 2.40+, over 1.5 goals is priced 3.00-5.00, out stop 40%. History (2019-26, real-book prices): +8.5 per £100 on 148 confirm trades.
+
+Cost if wrong: the whole stake when held to the result (per £10 stake: £10); with a target/stop exit, the move from entry to exit price.
+
+| kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
+|---|---|---|---|---|---|---|
+| 14:50 | Al Najma Club v Al-Adalh | Saudi 1st Division | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 15:00 | El Geish v Wadi Degla | Egyptian Premier | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 15:00 | Nuovo Campobasso v Spezia | Italian Serie C Cup | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 15:00 | Bayern Munich U19 v SK Slavia Praha U19 | UEFA Youth League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 15:00 | National Bank v El Gounah | Egyptian Premier | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 15:00 | Rivers United FC v Doma United FC | Nigerian Premier League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 15:00 | Portimonense SC U23 v União de Leiria U23 | Portuguese U23 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 15:00 | Atletico Madrid (W) v UDG Tenerife Sur (W) | Spanish Liga F | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 15:30 | CS Gloria 2018 Bistrita-N v Politehnica Timisoara | Romanian Liga II | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 15:30 | Erbil SC v Ajman Club | Other Competitions Soccer | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 15:30 | Al Shabab v Al-Duhail SC | Other Competitions Soccer | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 15:30 | Team Altamura v Desenzano Calvina | Italian Serie C Cup | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 16:00 | Al Gharafa v Al Nassr | AFC Champions League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 16:00 | Al Hussein v Al Seeb | AFC Champions League Two | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 16:00 | AL Shorta Baghdad v Quess East Bengal | AFC Champions League Two | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+
+<!-- 765-FOOTBALL END -->
