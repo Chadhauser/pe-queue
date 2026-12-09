@@ -1,4 +1,4 @@
-# Paper record: trades against bets - Wed 09 Dec 2026 08:02 UK
+# Paper record: trades against bets - Wed 09 Dec 2026 08:22 UK
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-09 07:44 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - WATCH-1: forward 127 of 1000, +£167.80, +3.8 per £100, halves +16.1 / -6.4, 2 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear)
@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 225 rules on paper, 66 settled today, today's result -£461.69; 1 promoted to the shortlist so far.
+Search book: 225 rules on paper, 66 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 Counted from the wide book's restart (07 Dec 2026 19:50 UK) only. Wide book restarted 7 Dec 2026 19:50 UK (order 792); the 21 Nov-7 Dec record is archived (paper_archive.*_21nov_to_7dec), not shown. Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
 
