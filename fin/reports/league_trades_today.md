@@ -25,3 +25,10 @@
 | 2026-12-09 | RIVN | buy | 213 | 11.64 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-09 | COIN | buy | 23 | 106.56 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-09 | MSTR | buy | 36 | 68.48 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-09 | MSFT | sell | 5 | 464.326 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-09 | SBUX | sell | 23 | 108.44 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-09 | BABA | sell | 28 | 87.87 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-09 | AMZN | sell | 9 | 259.54 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-09 | ADBE | sell | 11 | 212.112727 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
+| 2026-12-09 | PDD | sell | 27 | 90.15 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
+| 2026-12-09 | AAPL | sell | 7 | 351.62 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
