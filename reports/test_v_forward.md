@@ -1,8 +1,8 @@
 # Test v forward (rule 799b) and golden orders (799a)
-_Run 2026-12-09 07:57 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders)._
+_Run 2026-12-09 08:00 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders). Trigger: a research session ended._
 
 **4 of 265 rules on paper are TEST SUSPECT** (forward more than 3 standard errors below what the test promised, on 30+ orders and 10+ matches), in 1 test families. 73 OK, 188 too few orders to judge, 0 with no test number.
-DRY RUN: would stop 0 rules; nothing written.
+Stopped this run: 0 rules (no new paper orders; records kept; un-stop: python3 /root/pe-chaser/tvf.py unstop --family '...' --why '...').
 Stopped now in total: 18 rules.
 Search book since 7 Dec 19:50 UK, each bet once: -£8,820 on 4,349 bets; bets placed by ways in TEST SUSPECT families: -£1,756 on 600 bets.
 
@@ -326,8 +326,8 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | map_765_tennis.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | match_card_782.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | offer_map.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
-| paper_breakdown.md | UNVERIFIED: no golden orders shown | run_gate800.sh (queue) |
-| paper_forward.md | UNVERIFIED: no golden orders shown | run_gate800.sh (queue) |
+| paper_breakdown.md | UNVERIFIED: no golden orders shown | run_gate800.sh (running) |
+| paper_forward.md | UNVERIFIED: no golden orders shown | run_gate800.sh (running) |
 | passers_775.md | UNVERIFIED: no golden orders shown | run_test798.sh (running) |
 | passers_775_diffs.md | UNVERIFIED: no golden orders shown | run_test798.sh (running) |
 | playbook_764.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
@@ -337,7 +337,7 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | rules_stopped_755.md | UNVERIFIED: no golden orders shown | run_test798.sh (running) |
 | score_range.md | UNVERIFIED: no golden orders shown | run_test798.sh (running) |
 | scratch_781.md | UNVERIFIED: no golden orders shown | run_test798.sh (running) |
-| shortlist.md | UNVERIFIED: no golden orders shown | run_gate800.sh (queue) |
+| shortlist.md | UNVERIFIED: no golden orders shown | run_gate800.sh (running) |
 | shortlist_789.md | UNVERIFIED: no golden orders shown | run_test798.sh (running) |
 | sport_signals_785.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | sports_table.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
