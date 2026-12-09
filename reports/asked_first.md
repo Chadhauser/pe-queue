@@ -1,6 +1,6 @@
 ALL RECORDING, nothing needs you
-As of 09 Dec 13:02 UK. The asker checks 83 things every 5 min, plus 47 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 7.4 GB at 08:41Z; biggest process 3.3 GB (rerun.py) at 09:33Z; kills: 0 server-wide, 1 inside a capped box (last 08:48Z python3 3.3 GB in its box); swap 2.2 GB. Research is capped at 10 GB (order 741).
+As of 09 Dec 13:22 UK. The asker checks 83 things every 5 min, plus 47 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 7.4 GB at 08:41Z; biggest process 3.3 GB (rerun.py) at 09:33Z; kills: 0 server-wide, 1 inside a capped box (last 08:48Z python3 3.3 GB in its box); swap 2.1 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 4 breakdowns (0 critical, 4 minor; 3 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: paper_settled 33 min. Missed target: none.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, xgstats.
 Daily (the last line of each day; today updates every pass):
@@ -14,7 +14,6 @@ FIXED WITHOUT YOU (last 24 h)
 - Rule 755 results reader: Betfair settled winners for greyhou [minor]: broke 06:00, noticed 06:01, first fix 06:01, fixed 06:05 by a restart. On target.
 - Paper and trial books settled [minor]: broke 03:01, noticed 03:05, first fix 03:05, fixed 03:35 by a repair session. On target.
 - Recorded-prices grid [minor]: broke 12:48, noticed 13:15, first fix 13:15, fixed 13:27 by a restart. On target.
-- Greyhound racecards and results [minor]: broke 12:32, noticed 12:57, first fix 12:57, fixed 13:05 by a restart. On target.
 - 3 alarms were a recorder with nothing to record (idle), closed with no action and no data lost (not listed).
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 - 762 (05 Dec): desk was shown broken 37 h. It was running (heartbeat fresh); its only live rule, FADE, was stopped on 3 Dec by rule 755.
@@ -28,17 +27,17 @@ COULD NOT FIX
 - Warnings, output still flowing (a repair session starts after 2 h): league_py repeat "#-# #:#:# #-#-# part # of #: # ways tested in"
 
 NEXT 3 HOURS
-- football: 17 events start (first 13:45). Recorded now, of those inside each feed's window: fast stream 6/6; order book 11/11; extra market types 2/2
-- racing: 4 events start (first 13:12). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 2/2
-- tennis: 30 events start (first 13:10). Recorded now, of those inside each feed's window: tennis prices 30/30
+- football: 17 events start (first 13:45). Recorded now, of those inside each feed's window: fast stream 9/9; order book 17/17; extra market types 6/6
+- racing: 4 events start (first 13:24). Recorded now, of those inside each feed's window: fast stream 2/2; racing recorder 3/3
+- tennis: 31 events start (first 13:28). Recorded now, of those inside each feed's window: tennis prices 31/31
 - cricket: 1 events start (first 14:30). Recorded now, of those inside each feed's window: cricket prices 1/1
-- In play now (football match odds): fast stream 27/27; order book 27/27
+- In play now (football match odds): fast stream 22/22; order book 22/22
 - For information (they do not list every match): Smarkets 0/17; Matchbook 6/17; live facts 6/6
 - Kick-offs in the last 3 h: 33 of 33 football matches had a stream price at the off (32 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
-- 06 Dec: 158 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 06 Dec: 156 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 07 Dec: 108 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 08 Dec: 148 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 09 Dec: 57 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
@@ -49,4 +48,4 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 49/100 connections, up since 09 Dec 06:01; disk 568 GB free; memory 12.3 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 12:22.
+Checks: database 48/100 connections, up since 09 Dec 06:01; disk 568 GB free; memory 13.2 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 12:22.
