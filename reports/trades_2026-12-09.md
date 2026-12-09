@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 225 rules on paper, 65 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 225 rules on paper, 75 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -21,20 +21,20 @@ Search book: 225 rules on paper, 65 settled today; 1 promoted to the shortlist s
 | football | 00:15 | Millonarios v Deportivo Cali | Deportivo Cali | back | taken | 5.10 | £50.00 | void (non-runner) | £0.00 | 72548 | trade | pre-match \| -5.0 \| - |
 | football | 00:19 | America de Cali S.A v Atletico Bucaramanga | Over 0.5 Goals | lay | offered | 1.43 | £7.01 | lost | -£5.14 | 56334 | bet | pre-match \| -2.7 \| - |
 | football | 00:29 | America de Cali S.A v Atletico Bucaramanga | Under 2.5 Goals | back | offered | 2.08 | £27.36 | lost | -£50.00 | 57176 | bet | pre-match \| -0.9 \| - |
-| football | 00:30 | Carlos Mannucci v Union Comercio | Yes | back | taken | 1.84 | £6.04 | won | +£4.97 | 3337 | trade | pre-match \| - \| - |
 | football | 00:30 | Carlos Mannucci v Union Comercio | Over 1.5 Goals | lay | taken | 1.39 | £5.04 | lost | -£1.97 | 66004 | bet | pre-match \| - \| - |
+| football | 00:30 | Carlos Mannucci v Union Comercio | Yes | back | taken | 1.84 | £6.04 | won | +£4.97 | 3337 | trade | pre-match \| - \| - |
 | football | 00:32 | Universitario de Deportes v Alianza Lima | Under 2.5 Goals | back | taken | 1.05 | £50.00 | won | +£2.45 | 972 | bet | NORMAL 23% (27s) \| +0.3 \| - |
 | football | 00:39 | Real Cartagena v Envigado | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£1.75 | 11674 | trade | LOW 11% (2s) \| - \| - |
 | football | 00:40 | Carlos Mannucci v Union Comercio | Under 4.5 Goals | back | offered | 1.14 | £10.65 | won | +£1.46 | 68073 | bet | pre-match \| - \| - |
 | football | 00:53 | America de Cali S.A v Atletico Bucaramanga | Under 4.5 Goals | back | offered | 1.16 | £50.00 | won | +£7.84 | 68073 | bet | pre-match \| -1.0 \| - |
 | football | 00:55 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | offered | 1.50 | £50.00 | won | +£24.50 | 68630 | bet | pre-match \| -3.3 \| - |
-| football | 01:05 | Millonarios v Deportivo Cali | Deportivo Cali | back | taken | 6.80 | £3.32 | lost | -£0.09 | 47 | trade | pre-match \| +4.2 \| - |
-| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Over 0.5 Goals | lay | taken | 1.42 | £8.60 | lost | -£3.61 | 2037 | bet | pre-match \| -5.4 \| - |
-| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | No | lay | taken | 2.30 | £38.46 | won | +£37.69 | 3511 | bet | pre-match \| -3.2 \| - |
-| football | 01:05 | Millonarios v Deportivo Cali | Draw or Away | both sides | offered | 2.46 | £14.63 | lost | -£0.08 | 11223 | trade | pre-match \| - \| - |
-| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Atletico Bucaramanga | back | taken | 3.95 | £35.84 | won | +£54.61 | 11410 | trade | pre-match \| +3.4 \| - |
 | football | 01:05 | Millonarios v Deportivo Cali | Over 1.5 Goals | lay | taken | 1.49 | £102.04 | lost | -£50.00 | 69793 | trade | pre-match \| -4.2 \| - |
+| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Atletico Bucaramanga | back | taken | 3.95 | £35.84 | won | +£54.61 | 11410 | trade | pre-match \| +3.4 \| - |
+| football | 01:05 | Millonarios v Deportivo Cali | Draw or Away | both sides | offered | 2.46 | £14.63 | lost | -£0.08 | 11223 | trade | pre-match \| - \| - |
 | football | 01:05 | Millonarios v Deportivo Cali | Millonarios | back | taken | 1.23 | £50.00 | void (non-runner) | £0.00 | 70646 | trade | pre-match \| -2.6 \| - |
+| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Over 0.5 Goals | lay | taken | 1.42 | £8.60 | lost | -£3.61 | 2037 | bet | pre-match \| -5.4 \| - |
+| football | 01:05 | Millonarios v Deportivo Cali | Deportivo Cali | back | taken | 6.80 | £3.32 | lost | -£0.09 | 47 | trade | pre-match \| +4.2 \| - |
+| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | No | lay | taken | 2.30 | £38.46 | won | +£37.69 | 3511 | bet | pre-match \| -3.2 \| - |
 | football | 01:05 | Millonarios v Deportivo Cali | Over 3.5 Goals | lay | offered | 4.80 | £5.71 | lost | -£50.00 | 70078 | bet | pre-match \| -0.7 \| - |
 | football | 01:09 | Millonarios v Deportivo Cali | Over 2.5 Goals | back | offered | 2.38 | £41.06 | won | +£55.54 | 64449 | bet | pre-match \| -1.9 \| - |
 | football | 01:10 | Millonarios v Deportivo Cali | Over 3.5 Goals | lay | offered | 4.80 | £4.00 | lost | -£15.20 | 70078 | bet | pre-match \| -0.7 \| - |
@@ -66,25 +66,25 @@ Search book: 225 rules on paper, 65 settled today; 1 promoted to the shortlist s
 | tennis | 05:09 | Mu Tzeng v Chia Tsao | Chia Tsao | back | taken | 1.12 | £50.00 | won | +£5.88 | 449 | bet | none \| - \| - |
 | football | 05:46 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | offered | 2.54 | £32.47 | lost | -£50.00 | 66825 | bet | pre-match \| - \| - |
 | football | 05:50 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | offered | 2.54 | £21.95 | lost | -£33.80 | 66825 | bet | pre-match \| - \| - |
-| football | 06:00 | Hang Yuen FC v Taipower | Yes | back | taken | 1.78 | £28.36 | open | - | 3337 | trade | pre-match \| - \| - |
-| football | 06:00 | Hang Yuen FC v Taipower | Over 1.5 Goals | lay | taken | 1.28 | £35.00 | open | - | 66004 | bet | pre-match \| - \| - |
+| football | 06:00 | Hang Yuen FC v Taipower | Yes | back | taken | 1.78 | £28.36 | won | +£21.68 | 3337 | trade | pre-match \| - \| - |
+| football | 06:00 | Hang Yuen FC v Taipower | Over 1.5 Goals | lay | taken | 1.28 | £35.00 | lost | -£9.80 | 66004 | bet | pre-match \| - \| - |
 | football | 06:14 | Garhwal FC v Hindustan FC | Over 0.5 Goals | lay | offered | 1.31 | £1.08 | lost | -£0.34 | 56334 | bet | pre-match \| - \| - |
 | football | 06:20 | Garhwal FC v Hindustan FC | Over 0.5 Goals | lay | taken | 1.31 | £7.57 | lost | -£2.35 | 2037 | bet | pre-match \| - \| - |
 | football | 06:20 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | taken | 1.15 | £333.33 | lost | -£50.00 | 64615 | bet | pre-match \| - \| - |
 | football | 06:25 | Hang Yuen FC v Taipower | Under 3.5 Goals | back | offered | 1.46 | £37.69 | open | - | 63937 | bet | pre-match \| - \| - |
-| football | 06:36 | Hang Yuen FC v Taipower | Under 2.5 Goals | back | offered | 2.20 | £10.00 | open | - | 57176 | bet | pre-match \| - \| - |
+| football | 06:36 | Hang Yuen FC v Taipower | Under 2.5 Goals | back | offered | 2.20 | £10.00 | lost | -£10.00 | 57176 | bet | pre-match \| - \| - |
 | football | 06:41 | Hang Yuen FC v Taipower | Under 4.5 Goals | back | offered | 1.18 | £50.00 | open | - | 68073 | bet | pre-match \| - \| - |
-| football | 06:50 | Hang Yuen FC v Taipower | Over 1.5 Goals | lay | taken | 1.25 | £200.00 | open | - | 64615 | bet | pre-match \| - \| - |
 | football | 06:50 | Hang Yuen FC v Taipower | Over 0.5 Goals | lay | taken | 1.37 | £56.32 | lost | -£20.84 | 2037 | bet | pre-match \| - \| - |
-| football | 06:50 | Hang Yuen FC v Taipower | No | lay | taken | 2.26 | £39.68 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 06:50 | Hang Yuen FC v Taipower | No | lay | taken | 2.26 | £39.68 | won | +£38.89 | 3511 | bet | pre-match \| - \| - |
+| football | 06:50 | Hang Yuen FC v Taipower | Over 1.5 Goals | lay | taken | 1.25 | £200.00 | lost | -£50.00 | 64615 | bet | pre-match \| - \| - |
 | football | 07:20 | Hang Yuen FC v Taipower | Over 0.5 Goals | lay | taken | 1.95 | £9.23 | won | +£2.75 | 11127 | trade | HIGH 26% (26s) \| - \| - |
-| football | 07:30 | Psim Yogyakarta v Pss Sleman | Yes | back | taken | 1.68 | £50.00 | open | - | 3337 | trade | pre-match \| -5.1 \| - |
-| football | 07:30 | Persekabpas Pasuruan v Persipal FC | Yes | back | taken | 1.66 | £8.25 | open | - | 3337 | trade | pre-match \| - \| - |
-| football | 07:30 | Pesik Kuningan v Pekanbaru FC | Yes | back | taken | 1.77 | £2.75 | open | - | 3337 | trade | pre-match \| - \| - |
-| football | 07:30 | Psim Yogyakarta v Pss Sleman | Psim Yogyakarta | back | taken | 2.14 | £16.00 | closed at 2.22, waiting for the result | - | 11363 | trade | pre-match \| -3.6 \| - |
-| football | 07:30 | Psim Yogyakarta v Pss Sleman | Over 1.5 Goals | lay | taken | 1.29 | £23.21 | open | - | 66004 | bet | pre-match \| -2.5 \| - |
-| football | 07:30 | Pesik Kuningan v Pekanbaru FC | Over 1.5 Goals | lay | taken | 1.34 | £8.00 | open | - | 66004 | bet | pre-match \| - \| - |
 | football | 07:30 | Arema Cronus v Malut United | Malut United | lay | taken | 2.42 | £35.21 | open | - | 66367 | trade | pre-match \| -6.1 \| - |
+| football | 07:30 | Pesik Kuningan v Pekanbaru FC | Over 1.5 Goals | lay | taken | 1.34 | £8.00 | open | - | 66004 | bet | pre-match \| - \| - |
+| football | 07:30 | Psim Yogyakarta v Pss Sleman | Over 1.5 Goals | lay | taken | 1.29 | £23.21 | open | - | 66004 | bet | pre-match \| -2.5 \| - |
+| football | 07:30 | Psim Yogyakarta v Pss Sleman | Yes | back | taken | 1.68 | £50.00 | open | - | 3337 | trade | pre-match \| -5.1 \| - |
+| football | 07:30 | Pesik Kuningan v Pekanbaru FC | Yes | back | taken | 1.77 | £2.75 | open | - | 3337 | trade | pre-match \| - \| - |
+| football | 07:30 | Persekabpas Pasuruan v Persipal FC | Yes | back | taken | 1.66 | £8.25 | open | - | 3337 | trade | pre-match \| - \| - |
+| football | 07:30 | Psim Yogyakarta v Pss Sleman | Psim Yogyakarta | back | taken | 2.14 | £16.00 | closed at 2.22, waiting for the result | - | 11363 | trade | pre-match \| -3.6 \| - |
 | football | 07:30 | Arema Cronus v Malut United | Over 0.5 Goals | lay | offered | 1.32 | £2.00 | open | - | 56334 | bet | pre-match \| -3.7 \| - |
 | football | 07:46 | Arema Cronus v Malut United | Under 3.5 Goals | back | offered | 1.66 | £1.64 | open | - | 63937 | bet | pre-match \| -0.8 \| - |
 | football | 07:47 | Arema Cronus v Malut United | Over 3.5 Goals | lay | offered | 2.54 | £1.13 | open | - | 66458 | bet | pre-match \| -1.4 \| - |
@@ -102,52 +102,103 @@ Search book: 225 rules on paper, 65 settled today; 1 promoted to the shortlist s
 | football | 08:16 | G-Osaka v Urawa | Over 3.5 Goals | lay | offered | 3.20 | £22.73 | open | - | 66458 | bet | pre-match \| -1.6 \| - |
 | football | 08:19 | FC Kairat Almaty U19 v FC Hradec Kralove U19 | Home or Away | lay | offered | 1.34 | £19.46 | open | - | 69520 | bet | pre-match \| - \| - |
 | tennis | 08:19 | Erika Sema v Rada Zolotareva | Rada Zolotareva | back | taken | 1.11 | £4.23 | open | - | 449 | bet | none \| - \| - |
-| football | 08:20 | Persekabpas Pasuruan v Persipal FC | No | lay | taken | 2.50 | £9.16 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 08:20 | Pesik Kuningan v Pekanbaru FC | No | lay | taken | 2.38 | £23.49 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 08:20 | Persekabpas Pasuruan v Persipal FC | Over 0.5 Goals | lay | taken | 1.37 | £5.30 | open | - | 2037 | bet | pre-match \| - \| - |
 | football | 08:20 | Arema Cronus v Malut United | Over 1.5 Goals | lay | taken | 1.20 | £250.00 | open | - | 64615 | bet | pre-match \| +4.9 \| - |
 | football | 08:20 | Persinab Nabire v Pasuruan United | No | lay | taken | 2.34 | £37.31 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 08:20 | Persekabpas Pasuruan v Persipal FC | No | lay | taken | 2.50 | £9.16 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 08:20 | Psim Yogyakarta v Pss Sleman | No | lay | taken | 2.48 | £33.78 | open | - | 3511 | bet | pre-match \| -5.1 \| - |
+| football | 08:20 | Pesik Kuningan v Pekanbaru FC | Over 0.5 Goals | lay | taken | 1.39 | £5.65 | lost | -£2.20 | 2037 | bet | pre-match \| - \| - |
+| football | 08:20 | Pesik Kuningan v Pekanbaru FC | No | lay | taken | 2.38 | £23.49 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 08:20 | Arema Cronus v Malut United | Over 0.5 Goals | lay | taken | 1.33 | £151.52 | open | - | 2037 | bet | pre-match \| -3.8 \| - |
 | football | 08:20 | Psim Yogyakarta v Pss Sleman | Over 0.5 Goals | lay | taken | 1.40 | £44.00 | open | - | 2037 | bet | pre-match \| -6.4 \| - |
 | football | 08:20 | Pesik Kuningan v Pekanbaru FC | The Draw | back | taken | 3.95 | £2.70 | closed at 4.20, waiting for the result | - | 47 | trade | pre-match \| - \| - |
 | football | 08:20 | Psim Yogyakarta v Pss Sleman | Psim Yogyakarta | back | taken | 2.04 | £50.00 | closed at 2.06, waiting for the result | - | 47 | trade | pre-match \| -0.9 \| - |
-| football | 08:20 | Pesik Kuningan v Pekanbaru FC | Over 0.5 Goals | lay | taken | 1.39 | £5.65 | open | - | 2037 | bet | pre-match \| - \| - |
-| football | 08:28 | Arema Cronus v Malut United | Under 2.5 Goals | lay | taken | 2.64 | £4.55 | open | - | 9082 | bet | pre-match \| -2.6 \| - |
+| football | 08:20 | Persekabpas Pasuruan v Persipal FC | Over 0.5 Goals | lay | taken | 1.37 | £5.30 | open | - | 2037 | bet | pre-match \| - \| - |
+| football | 08:28 | Arema Cronus v Malut United | Over 1.5 Goals | lay | taken | 1.20 | £250.00 | open | - | 9098 | bet | pre-match \| +4.9 \| - |
 | football | 08:28 | Pesik Kuningan v Pekanbaru FC | Pesik Kuningan | lay | taken | 3.65 | £2.04 | open | - | 9370 | bet | pre-match \| - \| - |
 | football | 08:28 | Psim Yogyakarta v Pss Sleman | PSS Sleman | lay | taken | 2.96 | £25.51 | open | - | 9370 | bet | pre-match \| -3.2 \| - |
 | football | 08:28 | Persekabpas Pasuruan v Persipal FC | PERSEKABPAS Pasuruan | back | taken | 1.19 | £5.34 | open | - | 9360 | bet | pre-match \| - \| - |
 | football | 08:28 | Arema Cronus v Malut United | Over 4.5 Goals | lay | taken | 4.80 | £2.27 | open | - | 9158 | bet | pre-match \| -0.7 \| - |
 | football | 08:28 | Pesik Kuningan v Pekanbaru FC | Over 1.5 Goals | lay | taken | 1.28 | £12.00 | open | - | 9098 | bet | pre-match \| - \| - |
-| football | 08:28 | Arema Cronus v Malut United | Over 1.5 Goals | lay | taken | 1.20 | £250.00 | open | - | 9098 | bet | pre-match \| +4.9 \| - |
+| football | 08:28 | Arema Cronus v Malut United | Under 2.5 Goals | lay | taken | 2.64 | £4.55 | open | - | 9082 | bet | pre-match \| -2.6 \| - |
 | football | 08:28 | Psim Yogyakarta v Pss Sleman | Over 1.5 Goals | lay | taken | 1.26 | £26.27 | open | - | 9098 | bet | pre-match \| +2.3 \| - |
-| football | 08:28 | Persinab Nabire v Pasuruan United | Over 1.5 Goals | lay | taken | 3.45 | £2.38 | open | - | 3604 | trade | pre-match \| - \| - |
-| football | 08:28 | Pesik Kuningan v Pekanbaru FC | Over 1.5 Goals | lay | taken | 2.80 | £9.78 | open | - | 3604 | trade | pre-match \| - \| - |
+| football | 08:28 | Pesik Kuningan v Pekanbaru FC | Over 1.5 Goals | lay | taken | 2.80 | £9.78 | closed at 1.75, waiting for the result | - | 3604 | trade | pre-match \| - \| - |
 | football | 08:28 | Pesik Kuningan v Pekanbaru FC | Over 2.5 Goals | lay | taken | 1.82 | £2.00 | open | - | 1938 | trade | pre-match \| - \| - |
 | football | 08:28 | Psim Yogyakarta v Pss Sleman | Over 2.5 Goals | lay | taken | 1.80 | £10.62 | open | - | 1938 | trade | pre-match \| -0.8 \| - |
-| football | 08:28 | Pesik Kuningan v Pekanbaru FC | Over 0.5 Goals | lay | taken | 1.39 | £38.65 | open | - | 204 | trade | pre-match \| - \| - |
-| football | 08:28 | Persekabpas Pasuruan v Persipal FC | Over 0.5 Goals | lay | taken | 1.37 | £5.30 | open | - | 204 | trade | pre-match \| - \| - |
-| football | 08:28 | Arema Cronus v Malut United | Over 0.5 Goals | lay | taken | 1.34 | £100.09 | open | - | 204 | trade | pre-match \| -5.9 \| - |
+| football | 08:28 | Persekabpas Pasuruan v Persipal FC | Over 0.5 Goals | lay | taken | 1.37 | £5.30 | closed at 1.02, waiting for the result | - | 204 | trade | pre-match \| - \| - |
+| football | 08:28 | Arema Cronus v Malut United | Over 0.5 Goals | lay | taken | 1.34 | £100.09 | closed at 2.24, waiting for the result | - | 204 | trade | pre-match \| -5.9 \| - |
+| football | 08:28 | Pesik Kuningan v Pekanbaru FC | Over 0.5 Goals | lay | taken | 1.39 | £38.65 | lost | -£15.07 | 204 | trade | pre-match \| - \| - |
 | football | 08:28 | Psim Yogyakarta v Pss Sleman | Over 0.5 Goals | lay | taken | 1.40 | £125.00 | open | - | 204 | trade | pre-match \| -6.4 \| - |
+| football | 08:28 | Persinab Nabire v Pasuruan United | Over 1.5 Goals | lay | taken | 3.45 | £2.38 | closed at 1.78, waiting for the result | - | 3604 | trade | pre-match \| - \| - |
 | football | 08:29 | Pesik Kuningan v Pekanbaru FC | 0 - 1 | back | offered | 9.80 | £28.46 | open | - | 4124 | bet | pre-match \| - \| - |
 | football | 08:29 | Psim Yogyakarta v Pss Sleman | 0 - 1 | back | offered | 16.50 | £17.08 | open | - | 4124 | bet | pre-match \| +6.9 \| - |
-| football | 08:30 | FC Machida v Tokyo-V | Over 1.5 Goals | lay | taken | 1.35 | £142.86 | open | - | 66004 | bet | pre-match \| -5.5 \| - |
 | football | 08:30 | FC Machida v Tokyo-V | Tokyo-V | back | taken | 7.20 | £7.88 | open | - | 72548 | trade | pre-match \| -6.7 \| - |
+| football | 08:30 | FC Machida v Tokyo-V | Over 1.5 Goals | lay | taken | 1.35 | £142.86 | open | - | 66004 | bet | pre-match \| -5.5 \| - |
 | football | 08:30 | FC Machida v Tokyo-V | No | back | taken | 1.72 | £50.00 | open | - | 3337 | trade | pre-match \| -0.5 \| - |
-| football | 08:30 | Hang Yuen FC v Taipower | Under 2.5 Goals | back | taken | 1.18 | £2.84 | open | - | 924 | bet | NORMAL 25% (26s) \| - \| - |
+| football | 08:30 | Hang Yuen FC v Taipower | Under 2.5 Goals | back | taken | 1.18 | £2.84 | lost | -£2.84 | 924 | bet | NORMAL 25% (26s) \| - \| - |
 | tennis | 08:35 | Alana Subasic v Heerae Im | Heerae Im | back | taken | 1.23 | £48.62 | open | - | 449 | bet | none \| - \| - |
-| football | 08:40 | G-Osaka v Urawa | Home or Away | lay | offered | 1.38 | £66.72 | open | - | 69520 | bet | not stamped yet |
+| football | 08:40 | G-Osaka v Urawa | Home or Away | lay | offered | 1.38 | £66.72 | open | - | 69520 | bet | pre-match \| -12.0 \| - |
+| football | 08:50 | G-Osaka v Urawa | G-Osaka | back | taken | 3.50 | £50.00 | closed at 3.60, waiting for the result | - | 47 | trade | pre-match \| +3.0 \| - |
+| football | 08:50 | G-Osaka v Urawa | Over 0.5 Goals | lay | taken | 1.42 | £119.05 | open | - | 2037 | bet | pre-match \| -7.6 \| - |
+| football | 08:50 | FC Kairat Almaty U19 v FC Hradec Kralove U19 | Over 0.5 Goals | lay | taken | 1.34 | £61.25 | open | - | 2037 | bet | pre-match \| - \| - |
+| football | 08:50 | FC Kairat Almaty U19 v FC Hradec Kralove U19 | Over 1.5 Goals | lay | taken | 1.23 | £38.00 | open | - | 64615 | bet | pre-match \| - \| - |
+| football | 08:50 | FC Kairat Almaty U19 v FC Hradec Kralove U19 | FC Kairat Almaty U19 +1 | lay | taken | 1.52 | £96.15 | open | - | 70929 | trade | pre-match \| - \| - |
+| football | 08:50 | Pesik Kuningan v Pekanbaru FC | Pesik Kuningan | back | taken | 2.02 | £2.28 | open | - | 670 | bet | NORMAL 28% (28s) \| - \| - |
+| football | 08:50 | Persinab Nabire v Pasuruan United | Persinab Nabire | back | taken | 1.98 | £44.06 | open | - | 670 | bet | NORMAL 21% (31s) \| - \| - |
+| football | 08:50 | Psim Yogyakarta v Pss Sleman | Under 2.5 Goals | back | taken | 1.70 | £24.67 | open | - | 689 | bet | HIGH 26% (10s) \| -1.5 \| - |
+| football | 08:50 | Psim Yogyakarta v Pss Sleman | Over 0.5 Goals | lay | taken | 1.88 | £7.78 | open | - | 11127 | trade | HIGH 26% (10s) \| -0.1 \| - |
+| football | 08:50 | Arema Cronus v Malut United | Over 0.5 Goals | lay | taken | 1.81 | £17.52 | closed at 2.24, waiting for the result | - | 11127 | trade | none \| - \| - |
+| football | 08:50 | Arema Cronus v Malut United | Under 2.5 Goals | back | taken | 1.81 | £50.00 | open | - | 689 | bet | none \| - \| - |
+| football | 08:50 | Persekabpas Pasuruan v Persipal FC | Over 0.5 Goals | lay | taken | 1.69 | £3.34 | closed at 1.02, waiting for the result | - | 11127 | trade | none \| - \| - |
+| football | 08:50 | Persekabpas Pasuruan v Persipal FC | Under 2.5 Goals | lay | taken | 2.06 | £2.27 | open | - | 727 | trade | none \| - \| - |
+| football | 08:54 | Arema Cronus v Malut United | Under 2.5 Goals | back | taken | 1.74 | £50.00 | closed at 1.76, waiting for the result | - | 11674 | trade | none \| - \| - |
+| football | 08:58 | G-Osaka v Urawa | 3 - 1 | back | offered | 36.00 | £1.80 | open | - | 4124 | bet | pre-match \| -1.1 \| - |
+| football | 08:58 | G-Osaka v Urawa | Any Other Home Win | back | offered | 30.00 | £1.90 | open | - | 4124 | bet | pre-match \| -7.1 \| - |
+| football | 08:59 | G-Osaka v Urawa | 0 - 0 | back | offered | 16.00 | £3.57 | open | - | 4124 | bet | pre-match \| -4.5 \| - |
+| football | 09:00 | Kyoto v Hiroshima | Over 1.5 Goals | lay | taken | 1.39 | £128.21 | open | - | 66004 | bet | pre-match \| -2.6 \| - |
+| football | 09:00 | Kobe v Shimizu | Over 1.5 Goals | lay | taken | 1.44 | £113.64 | open | - | 66004 | bet | pre-match \| -0.5 \| - |
+| football | 09:00 | Yokohama FC v FC Tokyo | Over 1.5 Goals | lay | taken | 1.28 | £132.11 | open | - | 66004 | bet | pre-match \| +0.2 \| - |
+| football | 09:00 | Seoul E-Land FC v Gwangju FC | Over 1.5 Goals | lay | taken | 1.37 | £135.14 | open | - | 66004 | bet | pre-match \| -2.4 \| - |
+| football | 09:00 | FC Kaohsiung v Taiwan Steel | Over 1.5 Goals | lay | taken | 1.29 | £27.00 | open | - | 66004 | bet | pre-match \| - \| - |
+| football | 09:00 | Kashiwa v Okayama | Okayama | back | taken | 5.20 | £21.39 | open | - | 72548 | trade | pre-match \| - \| - |
+| football | 09:00 | Seoul E-Land FC v Gwangju FC | Seoul E-Land FC | lay | taken | 2.20 | £41.67 | open | - | 66367 | trade | pre-match \| -3.4 \| - |
+| football | 09:00 | FC Kaohsiung v Taiwan Steel | Taiwan Steel | lay | taken | 2.30 | £4.29 | open | - | 66367 | trade | pre-match \| - \| - |
+| football | 09:00 | Karvan Evlakh v FK Sahdag Qusar | Karvan Evlakh | lay | taken | 2.24 | £3.35 | open | - | 66367 | trade | pre-match \| - \| - |
+| football | 09:00 | Kashiwa v Okayama | Over 1.5 Goals | lay | taken | 1.28 | £178.57 | open | - | 66004 | bet | pre-match \| - \| - |
+| football | 09:00 | Kashima v Cerezo Osaka | Cerezo Osaka | back | taken | 5.20 | £9.36 | open | - | 72548 | trade | pre-match \| -2.2 \| - |
+| football | 09:00 | Karvan Evlakh v FK Sahdag Qusar | Over 1.5 Goals | lay | taken | 1.40 | £19.79 | open | - | 66004 | bet | pre-match \| - \| - |
+| football | 09:00 | Karvan Evlakh v FK Sahdag Qusar | Karvan Evlakh | back | taken | 2.72 | £3.73 | closed at 3.10, waiting for the result | - | 11363 | trade | pre-match \| - \| - |
+| football | 09:00 | Kashiwa v Okayama | The Draw | back | taken | 4.50 | £50.00 | closed at 4.80, waiting for the result | - | 11363 | trade | pre-match \| - \| - |
+| football | 09:00 | FC Kaohsiung v Taiwan Steel | Taiwan Steel | back | taken | 2.94 | £2.53 | open | - | 11363 | trade | pre-match \| - \| - |
+| football | 09:00 | Kashiwa v Okayama | Yes | back | taken | 1.91 | £50.00 | open | - | 3337 | trade | pre-match \| - \| - |
+| football | 09:00 | Kyoto v Hiroshima | Yes | back | taken | 1.95 | £50.00 | open | - | 3337 | trade | pre-match \| -5.5 \| - |
+| football | 09:00 | Kobe v Shimizu | Yes | back | taken | 1.93 | £50.00 | open | - | 3337 | trade | pre-match \| -9.0 \| - |
+| football | 09:00 | Yokohama FC v FC Tokyo | Yes | back | taken | 1.85 | £50.00 | open | - | 3337 | trade | pre-match \| -6.7 \| - |
+| football | 09:00 | Seoul E-Land FC v Gwangju FC | Yes | back | taken | 1.79 | £50.00 | open | - | 3337 | trade | pre-match \| -6.2 \| - |
+| football | 09:00 | Kashima v Cerezo Osaka | Yes | back | taken | 1.74 | £50.00 | open | - | 3337 | trade | pre-match \| -2.4 \| - |
+| football | 09:00 | Karvan Evlakh v FK Sahdag Qusar | Yes | back | taken | 1.71 | £4.94 | open | - | 3337 | trade | pre-match \| - \| - |
+| football | 09:00 | Kawasaki v Yokohama FM | Kawasaki | back | taken | 1.98 | £43.08 | open | - | 11363 | trade | pre-match \| -1.2 \| - |
+| football | 09:00 | Yokohama FC v FC Tokyo | Yokohama FC | back | taken | 6.00 | £50.00 | open | - | 11363 | trade | pre-match \| -1.4 \| - |
+| football | 09:00 | Seoul E-Land FC v Gwangju FC | Seoul E-Land FC | back | taken | 2.96 | £15.00 | open | - | 11363 | trade | pre-match \| +0.7 \| - |
+| football | 09:00 | FC Kaohsiung v Taiwan Steel | Yes | back | taken | 1.66 | £22.35 | open | - | 3337 | trade | pre-match \| - \| - |
+| football | 09:00 | Yokohama FC v FC Tokyo | Over 3.5 Goals | lay | offered | 3.10 | £12.08 | open | - | 66458 | bet | pre-match \| -0.1 \| - |
+| football | 09:00 | Seoul E-Land FC v Gwangju FC | Under 4.5 Goals | back | offered | 1.14 | £50.00 | open | - | 68073 | bet | pre-match \| -0.2 \| - |
+| football | 09:02 | Seoul E-Land FC v Gwangju FC | Under 1.5 Goals | back | offered | 1.45 | £50.00 | open | - | 68630 | bet | pre-match \| -2.9 \| - |
+| tennis | 09:03 | Katarina Kuzmova v Anna Snigireva | Katarina Kuzmova | back | taken | 1.13 | £50.00 | open | - | 449 | bet | none \| - \| - |
+| football | 09:05 | FC Kaohsiung v Taiwan Steel | Under 1.5 Goals | back | offered | 1.57 | £3.75 | open | - | 68630 | bet | pre-match \| - \| - |
+| tennis | 09:08 | Lisa Claeys v Lamis Alhussein Abdel Aziz | Lamis Alhussein Abdel Aziz | back | taken | 1.10 | £50.00 | open | - | 449 | bet | none \| - \| - |
+| football | 09:12 | FC Machida v Tokyo-V | Under 1.5 Goals | back | offered | 1.48 | £50.00 | open | - | 68630 | bet | not stamped yet |
+| football | 09:15 | Bengaluru United v Shillong Lajong | Over 3.5 Goals | lay | offered | 2.98 | £15.00 | open | - | 66458 | bet | not stamped yet |
 
-Today's total: -£297.29 on 57 settled of 124 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£127.94, bank now £1,766.36, skipped 2,686.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£470.40 on 65 settled, £1,732 staked (-27.2 per £100), 69 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£7,671.70 on 3,891 settled, £117,375 staked (-6.5 per £100). [790: a total of 141 losing rules, not one rule: 33 have a clinic row (reports/clinic_779.md), 108 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£326.64 on 65 settled of 175 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£99.49, bank now £1,794.81, skipped 2,725.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£496.36 on 75 settled, £1,955 staked (-25.4 per £100), 110 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£7,697.65 on 3,901 settled, £117,599 staked (-6.5 per £100). [790: a total of 142 losing rules, not one rule: 33 have a clinic row (reports/clinic_779.md), 109 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£470.40 on 65 settled bets, each bet once.
+Search book day figure (body only, order 801): -£496.36 on 75 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
 | What lost | Bets | Per £100 | Why (from the stamps at the second of each order) | What has been changed |
 |---|---|---|---|---|
-| goals lay, before the off | 23 | -71.3 | signal none: 23 bets, -71.3; fair price said value on 13% of priced bets | stamped (signal, fair price, form, match now); filter test in reports/gate_800.md; clinic (rule 779) for each losing rule |
-| goals lay, in play | 19 | -50.0 | signal NORMAL: 12 bets, -48.9; fair price said value on 62% of priced bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
-**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 2 paper trades on 2026-12-09, +£0.00 settled; since start 129, +£167.80; gate 127 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves +£321.39 / -£153.59).
+| goals lay, before the off | 23 | -73.9 | signal none: 23 bets, -73.9; fair price said value on 13% of priced bets | stamped (signal, fair price, form, match now); filter test in reports/gate_800.md; clinic (rule 779) for each losing rule |
+| goals lay, in play | 19 | -47.6 | signal NORMAL: 12 bets, -45.9; fair price said value on 62% of priced bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
+**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 2 paper trades on 2026-12-09, +£24.46 settled; since start 129, +£192.26; gate 129 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£331.21 / -£138.95).
