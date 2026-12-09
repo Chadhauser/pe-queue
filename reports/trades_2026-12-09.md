@@ -1,8 +1,8 @@
 # Paper trades 2026-12-09 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-09 00:40 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-09 01:41 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - WATCH-1: forward 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear), 127 of 1000, +167.80 per £100, halves +3.8, +16.1 / -6.4 days
-- Way 3511: forward 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1), 319 of 100 (count met, but on 3 days only: halves not yet a fair test), +1024.58 per £100, halves +9.2, +8.9 / +9.6 days
+- Way 3511: forward 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1), 321 of 100 (count met, but on 3 days only: halves not yet a fair test), +1084.40 per £100, halves +9.7, +9.6 / +9.8 days
 - M765-FB1: forward 4,875 matches 2024-26, +1.8, 26 of 100, -13.05 per £100, halves -5.0, +18.1 / -28.2 days
 - M765-FB3: forward 148 matches 2024-26, +8.5, 0 of 100, +0.00 per £100, halves -, - / - days
 - M765-FB2: forward 894 matches 2024-26, +4.5, 0 of 100, +0.00 per £100, halves -, - / - days
@@ -30,16 +30,39 @@ Search book: 243 rules on paper, 4 settled today, today's result +£25.70; 1 pro
 | football | 00:40 | Carlos Mannucci v Union Comercio | Under 4.5 Goals | back | offered | 1.14 | £10.65 | open | - | 68073 | bet |
 | football | 00:53 | America de Cali S.A v Atletico Bucaramanga | Under 4.5 Goals | back | offered | 1.16 | £50.00 | open | - | 68073 | bet |
 | football | 00:55 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | offered | 1.50 | £50.00 | open | - | 68630 | bet |
-| football | 01:05 | Millonarios v Deportivo Cali | Deportivo Cali | back | taken | 6.80 | £3.32 | open | - | 47 | trade |
-| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Over 0.5 Goals | lay | taken | 1.42 | £8.60 | open | - | 2037 | bet |
-| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | No | lay | taken | 2.30 | £38.46 | open | - | 3511 | bet |
-| football | 01:05 | Millonarios v Deportivo Cali | Draw or Away | both sides | offered | 2.46 | £14.63 | open | - | 11223 | trade |
-| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Atletico Bucaramanga | back | taken | 3.95 | £35.84 | closed at 4.00, waiting for the result | - | 11410 | trade |
 | football | 01:05 | Millonarios v Deportivo Cali | Over 1.5 Goals | lay | taken | 1.49 | £102.04 | open | - | 69793 | trade |
+| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Atletico Bucaramanga | back | taken | 3.95 | £35.84 | closed at 4.00, waiting for the result | - | 11410 | trade |
+| football | 01:05 | Millonarios v Deportivo Cali | Draw or Away | both sides | offered | 2.46 | £14.63 | closed at 2.42, waiting for the result | - | 11223 | trade |
 | football | 01:05 | Millonarios v Deportivo Cali | Millonarios | back | taken | 1.23 | £50.00 | open | - | 70646 | trade |
+| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Over 0.5 Goals | lay | taken | 1.42 | £8.60 | open | - | 2037 | bet |
+| football | 01:05 | Millonarios v Deportivo Cali | Deportivo Cali | back | taken | 6.80 | £3.32 | closed at 7.00, waiting for the result | - | 47 | trade |
+| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | No | lay | taken | 2.30 | £38.46 | open | - | 3511 | bet |
 | football | 01:05 | Millonarios v Deportivo Cali | Over 3.5 Goals | lay | offered | 4.80 | £5.71 | open | - | 70078 | bet |
+| football | 01:09 | Millonarios v Deportivo Cali | Over 2.5 Goals | back | offered | 2.38 | £41.06 | open | - | 64449 | bet |
+| football | 01:13 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 2.94 | £5.59 | closed at 5.30, waiting for the result | - | 3604 | trade |
+| football | 01:13 | Millonarios v Deportivo Cali | The Draw | lay | taken | 3.85 | £17.54 | open | - | 11924 | bet |
+| football | 01:13 | America de Cali S.A v Atletico Bucaramanga | The Draw | lay | taken | 3.85 | £17.54 | open | - | 11924 | bet |
+| football | 01:13 | Millonarios v Deportivo Cali | Millonarios | back | taken | 1.69 | £17.50 | open | - | 11932 | bet |
+| football | 01:13 | America de Cali S.A v Atletico Bucaramanga | America de Cali S.A | back | taken | 2.06 | £50.00 | open | - | 11932 | bet |
+| football | 01:13 | America de Cali S.A v Atletico Bucaramanga | Any Other Home Win | back | offered | 13.50 | £7.93 | open | - | 4124 | bet |
+| football | 01:13 | America de Cali S.A v Atletico Bucaramanga | 0 - 2 | back | offered | 27.00 | £2.44 | open | - | 4124 | bet |
+| football | 01:13 | Millonarios v Deportivo Cali | No | back | offered | 1.76 | £1.01 | open | - | 69385 | bet |
+| football | 01:13 | America de Cali S.A v Atletico Bucaramanga | Any Other Away Win | back | offered | 40.00 | £1.93 | open | - | 4124 | bet |
+| football | 01:14 | Millonarios v Deportivo Cali | 3 - 2 | back | offered | 48.00 | £8.84 | open | - | 4124 | bet |
+| football | 01:14 | America de Cali S.A v Atletico Bucaramanga | 2 - 3 | back | offered | 46.00 | £11.29 | open | - | 4124 | bet |
+| football | 01:14 | America de Cali S.A v Atletico Bucaramanga | Yes | back | offered | 1.78 | £7.32 | open | - | 69385 | bet |
+| football | 01:15 | America de Cali S.A v Atletico Bucaramanga | No | lay | offered | 2.28 | £2.44 | open | - | 57377 | bet |
+| football | 01:16 | America de Cali S.A v Atletico Bucaramanga | Under 2.5 Goals | back | taken | 2.04 | £36.84 | closed at 2.08, waiting for the result | - | 11674 | trade |
+| football | 01:20 | Carlos Mannucci v Union Comercio | Carlos Mannucci | back | taken | 2.16 | £6.68 | closed at 2.24, waiting for the result | - | 47 | trade |
+| football | 01:20 | Carlos Mannucci v Union Comercio | No | lay | taken | 2.32 | £2.02 | open | - | 3511 | bet |
+| football | 01:24 | Carlos Mannucci v Union Comercio | Under 0.5 Goals | back | offered | 3.25 | £1.73 | open | - | 65297 | bet |
+| football | 01:24 | Carlos Mannucci v Union Comercio | Over 1.5 Goals | lay | offered | 1.36 | £1.00 | open | - | 66305 | bet |
+| football | 01:26 | Millonarios v Deportivo Cali | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | open | - | 10881 | trade |
+| football | 01:26 | Millonarios v Deportivo Cali | Under 1.5 Goals | back | taken | 7.60 | £2.50 | open | - | 11016 | trade |
+| football | 01:26 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 1.34 | £147.06 | open | - | 10881 | trade |
+| football | 01:26 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 3.95 | £35.60 | open | - | 11016 | trade |
 
-Today's total: +£25.70 on 4 settled of 25 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£17.62, bank now £1,911.92, skipped 2,646.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£25.70 on 4 settled, £200 staked (+12.8 per £100), 21 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,326.41 on 4,285 settled, £129,339 staked (-6.4 per £100).
+Today's total: +£25.70 on 4 settled of 48 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£17.62, bank now £1,911.92, skipped 2,650.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£25.70 on 4 settled, £200 staked (+12.8 per £100), 44 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,332.56 on 4,287 settled, £129,346 staked (-6.4 per £100).
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 0 paper trades on 2026-12-09, +£0.00 settled; since start 127, +£167.80; gate 127 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves +£321.39 / -£153.59).
