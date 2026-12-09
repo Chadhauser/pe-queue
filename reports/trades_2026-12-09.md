@@ -1,15 +1,15 @@
 # Paper trades 2026-12-09 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-09 14:50 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-09 15:50 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - WATCH-1: forward 154 of 1000, +£64.02, +1.2 per £100, halves +19.9 / -14.7, 3 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear)
-- Way 3511: forward 349 of 100 (count met, but on 4 days only: halves not yet a fair test), +£892.35, +7.4 per £100, halves +5.8 / +9.0, 4 days; unseen evidence 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1)
+- Way 3511: forward 354 of 100 (count met, but on 4 days only: halves not yet a fair test), +£980.06, +8.0 per £100, halves +6.2 / +9.9, 4 days; unseen evidence 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1)
 - M765-FB1: forward 28 of 100, -£2.77, -1.0 per £100, halves +9.7 / -11.7, 4 days; unseen evidence 4,875 matches 2024-26, +1.8 -> 790: tried 21,398 versions (opposite side, 0/1/2 ticks taken v offered, 25 exits, minute +-10, price band +-1, every league and pre-match shape, all 65 other map markets at the same minute and score) -> best chosen on 2019-23 then read on unseen 2024-26: first-half over 0.5 lay minutes 40-44 at 0-0, priced 3.00-5.00, target 20%, n 5,983, +1.1 per £100, halves +2.0 / +0.3, luck line 1.7 (not clear); the rule as frozen: unseen n 4,807, +3.9, halves +5.3 / +2.8, luck line 4.9 (not clear); offering instead of taking is worth at most +0.6 per £100 (every offer filled, history has no queue) -> STAYS ON PAPER (frozen 6-7 Dec, unchanged): no version chosen on 2019-23 beat it clearly on unseen data; its forward 26 orders -5.0 sit 0.6 standard errors below the unseen edge (all map rules 222 orders on 78 matches: z -1.4 clustered by match), noise on 4 days, not yet evidence it is broken. Job 794 bare_losers, 9 Dec.
 - M765-FB3: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 148 matches 2024-26, +8.5
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 17 rules on paper, 233 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 17 rules on paper, 234 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -44,8 +44,8 @@ Search book: 17 rules on paper, 233 settled today; 1 promoted to the shortlist s
 | football | 10:50 | Mahasarakham Sam Bai Tao FC v Chiangrai Utd | No | lay | taken | 2.50 | £18.37 | won | +£18.00 | 3511 | bet | pre-match \| - \| - |
 | football | 10:50 | Bangkok FC v Buriram Utd | Yes | lay | taken | 2.06 | £7.78 | lost | -£8.25 | 3511 | bet | pre-match \| - \| - |
 | football | 11:20 | Odisha v FC Goa | No | lay | taken | 2.32 | £7.21 | won | +£7.07 | 3511 | bet | pre-match \| -7.5 \| - |
-| football | 11:20 | Nakhon Pathom v Ayutthaya United | No | lay | taken | 2.34 | £2.10 | won | +£2.06 | 3511 | bet | pre-match \| -5.6 \| - |
 | football | 11:20 | Kuching FA v Pusamania Borneo FC | No | lay | taken | 2.38 | £32.62 | lost | -£45.02 | 3511 | bet | pre-match \| -4.8 \| - |
+| football | 11:20 | Nakhon Pathom v Ayutthaya United | No | lay | taken | 2.34 | £2.10 | won | +£2.06 | 3511 | bet | pre-match \| -5.6 \| - |
 | horse racing | 11:44 | win (1.266599099) | Catch Canary | back | taken | 2.74 | £37.17 | won | +£63.38 | 57491 | trade | pre-match \| - \| - |
 | football | 11:50 | Khonkaen v Sisaket United | No | lay | taken | 2.42 | £9.26 | lost | -£13.15 | 3511 | bet | pre-match \| - \| - |
 | football | 11:50 | Muangthong Utd v Lamphun Warrior | No | lay | taken | 2.48 | £22.38 | won | +£21.93 | 3511 | bet | pre-match \| - \| - |
@@ -60,11 +60,11 @@ Search book: 17 rules on paper, 233 settled today; 1 promoted to the shortlist s
 | horse racing | 12:32 | win (1.266598152) | Gordon Grey | back | taken | 2.68 | £30.47 | won | +£17.63 | 57491 | trade | pre-match \| - \| - |
 | horse racing | 12:44 | win (1.266599114) | Eighty Eight | back | taken | 2.70 | £50.00 | lost | -£17.11 | 57491 | trade | pre-match \| - \| - |
 | football | 12:50 | RC Lens U19 v Bodo/Glimt U19 | Yes | lay | taken | 2.52 | £16.77 | won | +£16.43 | 3511 | bet | pre-match \| - \| - |
-| football | 12:50 | Etoile Sportive Sahel v Club Africain | Yes | lay | taken | 2.44 | £34.72 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
 | football | 12:50 | Mbarara City FC v Express | Yes | lay | taken | 2.36 | £6.75 | won | +£6.62 | 3511 | bet | pre-match \| - \| - |
+| football | 12:50 | Etoile Sportive Sahel v Club Africain | Yes | lay | taken | 2.44 | £34.72 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
 | horse racing | 13:14 | win (1.266599120) | Notable Charm | back | taken | 2.60 | £50.00 | lost | -£40.73 | 57491 | trade | pre-match \| - \| - |
 | football | 13:35 | Gol Gohar F.C. v Al-Muharraq | Yes | lay | taken | 2.30 | £38.46 | open | - | 3511 | bet | pre-match \| +2.5 \| - |
-| football | 13:35 | Arkadag FK v Al Jazira | No | lay | taken | 2.14 | £37.60 | open | - | 3511 | bet | pre-match \| -7.9 \| - |
+| football | 13:35 | Arkadag FK v Al Jazira | No | lay | taken | 2.14 | £37.60 | won | +£36.85 | 3511 | bet | pre-match \| -7.9 \| - |
 | horse racing | 13:44 | win (1.266599128) | Barry The Worm | back | taken | 3.00 | £50.00 | lost | -£38.79 | 57491 | trade | pre-match \| - \| - |
 | football | 13:50 | Fiorentina U19 v Dinamo Tbilisi U19 | No | lay | taken | 2.16 | £32.79 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 14:05 | Al Riffa v Al Nasr (UAE) | No | lay | taken | 2.44 | £34.72 | open | - | 3511 | bet | pre-match \| -7.9 \| - |
@@ -74,12 +74,14 @@ Search book: 17 rules on paper, 233 settled today; 1 promoted to the shortlist s
 | football | 14:50 | Rio Ave FC U23 v Maritimo U23 | No | lay | taken | 2.26 | £9.92 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 14:58 | Liverpool U19 v Porto U19 | Under 2.5 Goals | lay | taken | 3.55 | £19.61 | open | - | 9082 | bet | pre-match \| - \| - |
 | football | 14:58 | Rio Ave FC U23 v Maritimo U23 | Under 2.5 Goals | lay | taken | 2.96 | £5.73 | open | - | 9082 | bet | pre-match \| - \| - |
+| football | 15:20 | Al-Hadhramaut SC v NEOM Sports Club | Yes | lay | taken | 2.30 | £32.45 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 15:32 | Mohun Bagan Super Giants v Bengaluru FC | Under 2.5 Goals | back | taken | 1.20 | £50.00 | open | - | 924 | bet | NORMAL 25% (32s) \| -6.3 \| - |
 
-Today's total: -£309.21 on 53 settled of 61 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£272.36 on 54 settled of 63 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£114.02, bank now £1,780.28, skipped 2,746.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1,509.06 on 233 settled, £6,534 staked (-23.1 per £100), 9 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,710.35 on 4,059 settled, £122,177 staked (-7.1 per £100). [790: a total of 149 losing rules, not one rule: 38 have a clinic row (reports/clinic_779.md), 111 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1,472.21 on 234 settled, £6,577 staked (-22.4 per £100), 10 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,673.50 on 4,060 settled, £122,220 staked (-7.1 per £100). [790: a total of 149 losing rules, not one rule: 38 have a clinic row (reports/clinic_779.md), 111 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£1,509.06 on 233 settled bets, each bet once.
+Search book day figure (body only, order 801): -£1,472.21 on 234 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
@@ -87,4 +89,4 @@ Search book day figure (body only, order 801): -£1,509.06 on 233 settled bets, 
 |---|---|---|---|---|
 | goals lay, before the off | 23 | -73.9 | signal none: 23 bets, -73.9; fair price said value on 13% of priced bets | stamped (signal, fair price, form, match now); filter test in reports/gate_800.md; clinic (rule 779) for each losing rule |
 | goals lay, in play | 19 | -47.6 | signal NORMAL: 12 bets, -45.9; fair price said value on 62% of priced bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
-**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 33 paper trades on 2026-12-09, -£103.78 settled; since start 160, +£64.02; gate 154 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£482.38 / -£418.36).
+**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 35 paper trades on 2026-12-09, -£103.78 settled; since start 162, +£64.02; gate 154 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£482.38 / -£418.36).
