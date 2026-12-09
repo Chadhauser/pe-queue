@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 243 rules on paper, 63 settled today, today's result -£360.90; 1 promoted to the shortlist so far.
+Search book: 243 rules on paper, 66 settled today, today's result -£461.69; 1 promoted to the shortlist so far.
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -39,11 +39,11 @@ Search book: 243 rules on paper, 63 settled today, today's result -£360.90; 1 p
 | football | 01:05 | Millonarios v Deportivo Cali | Draw or Away | both sides | offered | 2.46 | £14.63 | lost | -£0.08 | 11223 | trade |
 | football | 01:05 | Millonarios v Deportivo Cali | Over 3.5 Goals | lay | offered | 4.80 | £5.71 | lost | -£50.00 | 70078 | bet |
 | football | 01:09 | Millonarios v Deportivo Cali | Over 2.5 Goals | back | offered | 2.38 | £41.06 | won | +£55.54 | 64449 | bet |
-| football | 01:13 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 2.94 | £5.59 | won | +£2.44 | 3604 | trade |
-| football | 01:13 | America de Cali S.A v Atletico Bucaramanga | The Draw | lay | taken | 3.85 | £17.54 | won | +£17.19 | 11924 | bet |
+| football | 01:13 | Millonarios v Deportivo Cali | Millonarios | back | taken | 1.69 | £17.50 | lost | -£17.50 | 11932 | bet |
 | football | 01:13 | Millonarios v Deportivo Cali | The Draw | lay | taken | 3.85 | £17.54 | lost | -£50.00 | 11924 | bet |
 | football | 01:13 | America de Cali S.A v Atletico Bucaramanga | America de Cali S.A | back | taken | 2.06 | £50.00 | lost | -£50.00 | 11932 | bet |
-| football | 01:13 | Millonarios v Deportivo Cali | Millonarios | back | taken | 1.69 | £17.50 | lost | -£17.50 | 11932 | bet |
+| football | 01:13 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 2.94 | £5.59 | won | +£2.44 | 3604 | trade |
+| football | 01:13 | America de Cali S.A v Atletico Bucaramanga | The Draw | lay | taken | 3.85 | £17.54 | won | +£17.19 | 11924 | bet |
 | football | 01:13 | America de Cali S.A v Atletico Bucaramanga | Any Other Home Win | back | offered | 13.50 | £7.93 | lost | -£7.93 | 4124 | bet |
 | football | 01:13 | America de Cali S.A v Atletico Bucaramanga | 0 - 2 | back | offered | 27.00 | £2.44 | lost | -£2.44 | 4124 | bet |
 | football | 01:13 | Millonarios v Deportivo Cali | No | back | offered | 1.76 | £1.01 | lost | -£1.01 | 69385 | bet |
@@ -70,27 +70,29 @@ Search book: 243 rules on paper, 63 settled today, today's result -£360.90; 1 p
 | football | 02:10 | America de Cali S.A v Atletico Bucaramanga | The Draw | both sides | offered | 4.80 | £13.16 | won | +£7.98 | 311 | trade |
 | tennis | 02:15 | Magadan v Gomez | Alan Magadan | back | taken | 1.23 | £50.00 | open | - | 449 | bet |
 | football | 02:35 | Carlos Mannucci v Union Comercio | Over 2.5 Goals | back | taken | 1.27 | £2.99 | won | +£0.79 | 1167 | bet |
-| football | 02:36 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 1.34 | £147.06 | lost | -£22.00 | 10902 | trade |
 | football | 02:36 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 4.00 | £2.02 | won | +£0.89 | 11037 | trade |
+| football | 02:36 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 1.34 | £147.06 | lost | -£22.00 | 10902 | trade |
 | football | 02:54 | America de Cali S.A v Atletico Bucaramanga | Under 2.5 Goals | back | taken | 1.16 | £50.00 | lost | -£0.43 | 11680 | trade |
 | tennis | 03:40 | Dellavedova v Delage | Pierre Delage | lay | taken | 4.80 | £13.16 | won | +£12.89 | 9830 | bet |
 | tennis | 05:09 | Mu Tzeng v Chia Tsao | Chia Tsao | back | taken | 1.12 | £50.00 | won | +£5.88 | 449 | bet |
-| football | 05:46 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | offered | 2.54 | £32.47 | open | - | 66825 | bet |
+| football | 05:46 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | offered | 2.54 | £32.47 | lost | -£50.00 | 66825 | bet |
 | football | 06:00 | Hang Yuen FC v Taipower | Yes | back | taken | 1.78 | £28.36 | open | - | 3337 | trade |
 | football | 06:00 | Hang Yuen FC v Taipower | Over 1.5 Goals | lay | taken | 1.28 | £35.00 | open | - | 66004 | bet |
 | football | 06:14 | Garhwal FC v Hindustan FC | Over 0.5 Goals | lay | offered | 1.31 | £1.08 | lost | -£0.34 | 56334 | bet |
-| football | 06:20 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | taken | 1.15 | £333.33 | open | - | 64615 | bet |
+| football | 06:20 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | taken | 1.15 | £333.33 | lost | -£50.00 | 64615 | bet |
 | football | 06:20 | Garhwal FC v Hindustan FC | Over 0.5 Goals | lay | taken | 1.31 | £7.57 | lost | -£2.35 | 2037 | bet |
 | football | 06:25 | Hang Yuen FC v Taipower | Under 3.5 Goals | back | offered | 1.46 | £37.69 | open | - | 63937 | bet |
 | football | 06:25 | Hang Yuen FC v Taipower | Over 3.5 Goals | lay | offered | 3.20 | £22.73 | open | - | 66458 | bet |
 | football | 06:36 | Hang Yuen FC v Taipower | Under 2.5 Goals | back | offered | 2.20 | £10.00 | open | - | 57176 | bet |
 | football | 06:41 | Hang Yuen FC v Taipower | Under 4.5 Goals | back | offered | 1.18 | £50.00 | open | - | 68073 | bet |
-| football | 06:43 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | taken | 1.10 | £16.50 | closed at 1.05, waiting for the result | - | 10881 | trade |
+| football | 06:43 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | taken | 1.10 | £16.50 | lost | -£0.79 | 10881 | trade |
 | football | 06:50 | Hang Yuen FC v Taipower | Over 0.5 Goals | lay | taken | 1.37 | £56.32 | open | - | 2037 | bet |
 | football | 06:50 | Hang Yuen FC v Taipower | No | lay | taken | 2.26 | £39.68 | open | - | 3511 | bet |
 | football | 06:50 | Hang Yuen FC v Taipower | Over 1.5 Goals | lay | taken | 1.25 | £200.00 | open | - | 64615 | bet |
+| football | 07:10 | Hang Yuen FC v Taipower | Over 1.5 Goals | lay | taken | 1.35 | £15.74 | open | - | 10881 | trade |
+| football | 07:10 | Hang Yuen FC v Taipower | Under 1.5 Goals | back | taken | 3.85 | £9.89 | open | - | 11016 | trade |
 
-Today's total: -£360.90 on 63 settled of 76 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£72.58, bank now £1,821.72, skipped 2,655.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£360.90 on 63 settled, £1,684 staked (-21.4 per £100), 13 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,719.16 on 4,346 settled, £130,830 staked (-6.7 per £100). [790: a total of 139 losing rules, not one rule: 33 have a clinic row (reports/clinic_779.md), 106 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£461.69 on 66 settled of 78 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£109.85, bank now £1,784.45, skipped 2,655.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£461.69 on 66 settled, £1,785 staked (-25.9 per £100), 12 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,819.95 on 4,349 settled, £130,931 staked (-6.7 per £100). [790: a total of 141 losing rules, not one rule: 33 have a clinic row (reports/clinic_779.md), 108 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 0 paper trades on 2026-12-09, +£0.00 settled; since start 127, +£167.80; gate 127 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves +£321.39 / -£153.59).
