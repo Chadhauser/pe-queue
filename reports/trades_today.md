@@ -1,15 +1,15 @@
 # Paper trades 2026-12-09 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-09 10:47 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- WATCH-1: forward 133 of 1000, +£140.53, +3.1 per £100, halves +17.9 / -9.4, 3 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear)
-- Way 3511: forward 329 of 100 (count met, but on 4 days only: halves not yet a fair test), +£1128.07, +9.8 per £100, halves +9.2 / +10.4, 4 days; unseen evidence 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1)
+**Shortlist first** (reports/shortlist.md, updated 2026-12-09 11:48 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- WATCH-1: forward 134 of 1000, +£90.53, +2.0 per £100, halves +18.8 / -12.2, 3 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear)
+- Way 3511: forward 330 of 100 (count met, but on 4 days only: halves not yet a fair test), +£1164.63, +10.1 per £100, halves +8.6 / +11.6, 4 days; unseen evidence 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1)
 - M765-FB1: forward 27 of 100, -£7.72, -2.9 per £100, halves +18.1 / -22.4, 4 days; unseen evidence 4,875 matches 2024-26, +1.8 -> 790: tried 21,398 versions (opposite side, 0/1/2 ticks taken v offered, 25 exits, minute +-10, price band +-1, every league and pre-match shape, all 65 other map markets at the same minute and score) -> best chosen on 2019-23 then read on unseen 2024-26: first-half over 0.5 lay minutes 40-44 at 0-0, priced 3.00-5.00, target 20%, n 5,983, +1.1 per £100, halves +2.0 / +0.3, luck line 1.7 (not clear); the rule as frozen: unseen n 4,807, +3.9, halves +5.3 / +2.8, luck line 4.9 (not clear); offering instead of taking is worth at most +0.6 per £100 (every offer filled, history has no queue) -> STAYS ON PAPER (frozen 6-7 Dec, unchanged): no version chosen on 2019-23 beat it clearly on unseen data; its forward 26 orders -5.0 sit 0.6 standard errors below the unseen edge (all map rules 222 orders on 78 matches: z -1.4 clustered by match), noise on 4 days, not yet evidence it is broken. Job 794 bare_losers, 9 Dec.
 - M765-FB3: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 148 matches 2024-26, +8.5
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 17 rules on paper, 158 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 17 rules on paper, 182 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -26,34 +26,38 @@ Search book: 17 rules on paper, 158 settled today; 1 promoted to the shortlist s
 | football | 09:20 | FC Machida v Tokyo-V | Yes | lay | taken | 2.40 | £35.71 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
 | football | 09:50 | Seoul E-Land FC v Gwangju FC | No | lay | taken | 2.34 | £37.31 | won | +£36.57 | 3511 | bet | pre-match \| -10.1 \| - |
 | football | 09:50 | Kashima v Cerezo Osaka | No | lay | taken | 2.22 | £40.98 | open | - | 3511 | bet | pre-match \| -4.4 \| - |
-| football | 09:50 | Kashiwa v Okayama | No | lay | taken | 2.14 | £43.86 | open | - | 3511 | bet | pre-match \| -4.6 \| - |
-| football | 09:50 | FC Kaohsiung v Taiwan Steel | No | lay | taken | 2.44 | £6.10 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 09:50 | Kyoto v Hiroshima | Yes | lay | taken | 2.04 | £10.00 | open | - | 3511 | bet | pre-match \| +2.2 \| - |
+| football | 09:50 | FC Kaohsiung v Taiwan Steel | No | lay | taken | 2.44 | £6.10 | won | +£5.98 | 3511 | bet | pre-match \| - \| - |
 | football | 09:50 | Karvan Evlakh v FK Sahdag Qusar | No | lay | taken | 2.10 | £35.27 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 09:58 | Kashiwa v Okayama | Under 1.5 Goals | back | taken | 4.60 | £29.64 | closed at 3.20, waiting for the result | - | 65560 | trade | pre-match \| -2.8 \| - |
-| football | 09:58 | Kyoto v Hiroshima | Under 1.5 Goals | back | taken | 3.50 | £4.00 | closed at 2.40, waiting for the result | - | 65560 | trade | pre-match \| -0.9 \| - |
-| football | 09:58 | FC Kaohsiung v Taiwan Steel | Under 1.5 Goals | back | taken | 4.50 | £7.00 | closed at 3.05, waiting for the result | - | 65560 | trade | pre-match \| - \| - |
-| football | 09:58 | Bengaluru United v Shillong Lajong | Under 1.5 Goals | back | taken | 4.30 | £10.37 | closed at 3.75, waiting for the result | - | 65560 | trade | pre-match \| - \| - |
-| football | 09:58 | Kobe v Shimizu | Under 1.5 Goals | back | taken | 3.35 | £4.00 | lost | -£2.51 | 65560 | trade | pre-match \| +1.9 \| - |
-| football | 09:58 | Yokohama FC v FC Tokyo | Under 1.5 Goals | back | taken | 4.70 | £50.00 | lost | -£32.15 | 65560 | trade | pre-match \| -0.7 \| - |
-| football | 09:58 | Seoul E-Land FC v Gwangju FC | Under 1.5 Goals | back | taken | 3.75 | £43.42 | lost | -£37.47 | 65560 | trade | pre-match \| +2.4 \| - |
+| football | 09:50 | Kyoto v Hiroshima | Yes | lay | taken | 2.04 | £10.00 | open | - | 3511 | bet | pre-match \| +2.2 \| - |
+| football | 09:50 | Kashiwa v Okayama | No | lay | taken | 2.14 | £43.86 | open | - | 3511 | bet | pre-match \| -4.6 \| - |
+| football | 09:58 | FC Kaohsiung v Taiwan Steel | Under 1.5 Goals | back | taken | 4.50 | £7.00 | lost | -£0.17 | 65560 | trade | pre-match \| - \| - |
+| football | 09:58 | Kashiwa v Okayama | Under 1.5 Goals | back | taken | 4.60 | £29.64 | lost | -£20.92 | 65560 | trade | pre-match \| -2.8 \| - |
 | football | 09:58 | Kashima v Cerezo Osaka | Under 1.5 Goals | back | taken | 4.80 | £11.09 | lost | -£6.46 | 65560 | trade | pre-match \| -2.3 \| - |
+| football | 09:58 | Kyoto v Hiroshima | Under 1.5 Goals | back | taken | 3.50 | £4.00 | won | +£1.80 | 65560 | trade | pre-match \| -0.9 \| - |
+| football | 09:58 | Yokohama FC v FC Tokyo | Under 1.5 Goals | back | taken | 4.70 | £50.00 | lost | -£32.15 | 65560 | trade | pre-match \| -0.7 \| - |
+| football | 09:58 | Kobe v Shimizu | Under 1.5 Goals | back | taken | 3.35 | £4.00 | lost | -£2.51 | 65560 | trade | pre-match \| +1.9 \| - |
+| football | 09:58 | Bengaluru United v Shillong Lajong | Under 1.5 Goals | back | taken | 4.30 | £10.37 | closed at 3.75, waiting for the result | - | 65560 | trade | pre-match \| - \| - |
+| football | 09:58 | Seoul E-Land FC v Gwangju FC | Under 1.5 Goals | back | taken | 3.75 | £43.42 | lost | -£37.47 | 65560 | trade | pre-match \| +2.4 \| - |
 | football | 10:00 | Persekabpas Pasuruan v Persipal FC | Under 2.5 Goals | back | taken | 1.22 | £50.00 | won | +£10.78 | 924 | bet | none \| - \| - |
-| football | 10:50 | Kolos Kovalyovka v Polissya Zhytomyr | Yes | lay | taken | 2.40 | £35.71 | open | - | 3511 | bet | pre-match \| -0.3 \| - |
 | football | 10:50 | Bangkok FC v Buriram Utd | Yes | lay | taken | 2.06 | £7.78 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 10:50 | Siarka Tarnobrzeg v Stal Rzeszow | No | lay | taken | 2.48 | £33.78 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Kolos Kovalyovka v Polissya Zhytomyr | Yes | lay | taken | 2.40 | £35.71 | open | - | 3511 | bet | pre-match \| -0.3 \| - |
 | football | 10:50 | Mahasarakham Sam Bai Tao FC v Chiangrai Utd | No | lay | taken | 2.50 | £18.37 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 11:20 | Kuching FA v Pusamania Borneo FC | No | lay | taken | 2.38 | £32.62 | open | - | 3511 | bet | pre-match \| -4.8 \| - |
+| football | 11:20 | Odisha v FC Goa | No | lay | taken | 2.32 | £7.21 | open | - | 3511 | bet | pre-match \| -7.5 \| - |
+| football | 11:20 | Nakhon Pathom v Ayutthaya United | No | lay | taken | 2.34 | £2.10 | open | - | 3511 | bet | pre-match \| -5.6 \| - |
+| horse racing | 11:44 | win (1.266599099) | Catch Canary | back | taken | 2.74 | £37.17 | open | - | 57491 | trade | not stamped yet |
 
-Today's total: -£0.78 on 17 settled of 30 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£114.02, bank now £1,780.28, skipped 2,737.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£991.66 on 158 settled, £4,396 staked (-22.6 per £100), 53 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,192.95 on 3,984 settled, £120,039 staked (-6.8 per £100). [790: a total of 145 losing rules, not one rule: 33 have a clinic row (reports/clinic_779.md), 112 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£14.09 on 21 settled of 34 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£114.02, bank now £1,780.28, skipped 2,738.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1,063.07 on 182 settled, £4,973 staked (-21.4 per £100), 33 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,264.36 on 4,008 settled, £120,617 staked (-6.9 per £100). [790: a total of 146 losing rules, not one rule: 35 have a clinic row (reports/clinic_779.md), 111 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£991.66 on 158 settled bets, each bet once.
+Search book day figure (body only, order 801): -£1,063.07 on 182 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
 | What lost | Bets | Per £100 | Why (from the stamps at the second of each order) | What has been changed |
 |---|---|---|---|---|
-| goals lay, before the off | 23 | -73.3 | signal none: 23 bets, -73.3; fair price said value on 13% of priced bets | stamped (signal, fair price, form, match now); filter test in reports/gate_800.md; clinic (rule 779) for each losing rule |
-| goals lay, in play | 19 | -47.2 | signal NORMAL: 12 bets, -45.2; fair price said value on 62% of priced bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
-**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 11 paper trades on 2026-12-09, -£27.27 settled; since start 138, +£140.53; gate 133 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£371.32 / -£230.79).
+| goals lay, before the off | 23 | -73.9 | signal none: 23 bets, -73.9; fair price said value on 13% of priced bets | stamped (signal, fair price, form, match now); filter test in reports/gate_800.md; clinic (rule 779) for each losing rule |
+| goals lay, in play | 19 | -47.6 | signal NORMAL: 12 bets, -45.9; fair price said value on 62% of priced bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
+**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 12 paper trades on 2026-12-09, -£77.27 settled; since start 139, +£90.53; gate 134 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£393.27 / -£302.74).
