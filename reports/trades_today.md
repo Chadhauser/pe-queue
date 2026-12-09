@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 17 rules on paper, 337 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 17 rules on paper, 338 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -156,14 +156,14 @@ Search book: 17 rules on paper, 337 settled today; 1 promoted to the shortlist s
 | football | 19:50 | PSV v Atletico Madrid | Ricardo Pepi | back | taken | 9.00 | £41.11 | lost | -£41.11 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Lens v Bodo Glimt | Florian Thauvin | back | taken | 8.20 | £9.01 | won | +£63.57 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Arsenal v Real Madrid | Kylian Mbappe | back | taken | 5.10 | £50.00 | won | +£200.90 | 65152 | trade | pre-match \| - \| - |
+| football | 19:50 | Southampton v Burnley | Cyle Larin | back | taken | 5.20 | £5.00 | lost | -£5.00 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Liverpool v Porto | Florian Wirtz | back | taken | 9.00 | £7.37 | won | +£57.78 | 65152 | trade | pre-match \| - \| - |
-| football | 19:50 | Dortmund v Inter | Marcus Thuram | back | taken | 8.20 | £50.00 | lost | -£50.00 | 65152 | trade | pre-match \| - \| - |
 | horse racing | 19:50 | win (1.266599206) | Go On My Son | back | taken | 2.72 | £50.00 | lost | -£45.30 | 57491 | trade | pre-match \| - \| - |
 | football | 19:50 | CD Castellon v Eibar | No | lay | taken | 2.24 | £14.03 | lost | -£17.40 | 3511 | bet | pre-match \| -4.3 \| - |
 | football | 19:50 | RSB Berkane v FAR Rabat | Yes | lay | taken | 2.06 | £22.91 | won | +£22.45 | 3511 | bet | pre-match \| - \| - |
 | football | 19:50 | FC Andorra v Mallorca | No | lay | taken | 2.06 | £47.17 | lost | -£50.00 | 3511 | bet | pre-match \| -7.3 \| - |
 | football | 19:50 | Granada v Tenerife | Yes | lay | taken | 2.14 | £43.86 | won | +£42.98 | 3511 | bet | pre-match \| +3.0 \| - |
-| football | 19:50 | Southampton v Burnley | Cyle Larin | back | taken | 5.20 | £5.00 | open | - | 65152 | trade | pre-match \| - \| - |
+| football | 19:50 | Dortmund v Inter | Marcus Thuram | back | taken | 8.20 | £50.00 | lost | -£50.00 | 65152 | trade | pre-match \| - \| - |
 | football | 20:32 | Catanzaro v Entella | Under 2.5 Goals | back | taken | 1.11 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 23% (23s) \| - \| - |
 | football | 21:30 | Granada v Tenerife | Under 2.5 Goals | back | taken | 1.19 | £7.45 | won | +£1.39 | 924 | bet | NORMAL 23% (28s) \| +5.3 \| - |
 | football | 21:31 | Southampton v Burnley | Under 2.5 Goals | back | taken | 1.22 | £50.00 | won | +£10.78 | 924 | bet | NORMAL 26% (30s) \| -4.4 \| - |
@@ -171,11 +171,11 @@ Search book: 17 rules on paper, 337 settled today; 1 promoted to the shortlist s
 | football | 21:31 | Stuttgart v Lille | Under 2.5 Goals | back | taken | 1.21 | £25.74 | won | +£5.30 | 924 | bet | NORMAL 27% (30s) \| -1.2 \| - |
 | football | 21:32 | RSB Berkane v FAR Rabat | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | NORMAL 23% (33s) \| - \| - |
 
-Today's total: -£312.10 on 156 settled of 157 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£317.10 on 157 settled of 157 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£114.02, bank now £1,780.28, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1,561.95 on 337 settled, £10,109 staked (-15.5 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,813.24 on 4,164 settled, £125,803 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 126 have a clinic row (reports/clinic_779.md), 24 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1,566.95 on 338 settled, £10,114 staked (-15.5 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,818.24 on 4,165 settled, £125,808 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 126 have a clinic row (reports/clinic_779.md), 24 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£1,561.95 on 337 settled bets, each bet once.
+Search book day figure (body only, order 801): -£1,566.95 on 338 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
