@@ -124,6 +124,7 @@ def run_A(outdir, fut=False):
 # ---------------------------------------------------------------- C and D: round-the-clock markets, hourly decisions
 def run_24(outdir, name):
     if name == 'C': from alpaca_load import load; syms = ['BTCUSD', 'ETHUSD', 'SOLUSD']; stake, dm, uni = 5000.0, 30, 'crypto'
+    elif name == 'M': from oanda_load import load; syms = ['WTICO_USD', 'BCO_USD', 'NATGAS_USD', 'XAG_USD', 'XCU_USD', 'CORN_USD', 'WHEAT_USD', 'SOYBN_USD', 'SUGAR_USD']; stake, dm, uni = 20000.0, 22, 'commodities, hour by hour'
     else: from oanda_load import load; syms = ['EUR_USD', 'GBP_USD', 'USD_JPY', 'AUD_USD', 'USD_CAD', 'XAU_USD']; stake, dm, uni = 20000.0, 22, 'currencies and gold'
     rows = []; ctx = None
     for s in syms:
