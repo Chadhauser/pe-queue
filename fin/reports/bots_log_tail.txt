@@ -1,10 +1,3 @@
-2026-12-04 15:58:03 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-04 15:58:04 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-04 15:58:04 E1S {'note': 'no FOMC next (2026-12-07)'}
-2026-12-04 15:59:02 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-04 16:10:02 SETTLE {'ORB': {'pnl_usd': -74.68, 'fills': 2}, 'ORB_SPY': {'pnl_usd': None, 'fills': 0}, 'ORB_IWM': {'pnl_usd': None, 'fills': 0}, 'M7B': {'pnl_usd': None, 'fills': 0}, 'K2': {'pnl_usd': -64.82, 'fills': 10}, 'K2_sell': {'pnl_usd': 11.05, 'fills': 2, 'n': 1}, 'K2_buy': {'pnl_usd': -75.87, 'fills': 8, 'n': 4}, 'K4_closed_priced_today': 0, 'E1_closed_priced_today': 0}
-2026-12-07 09:18:53 K2 prep: official prior closes for 1617 names
-2026-12-07 09:30:06 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-07 09:30:06 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-07 09:30:07 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-07 09:30:07 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
@@ -58,3 +51,10 @@
 2026-12-08 15:59:00 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-08 16:10:03 SETTLE {'ORB': {'pnl_usd': -94.96, 'fills': 2}, 'ORB_SPY': {'pnl_usd': None, 'fills': 0}, 'ORB_IWM': {'pnl_usd': None, 'fills': 0}, 'M7B': {'pnl_usd': None, 'fills': 0}, 'K2': {'pnl_usd': -73.94, 'fills': 6}, 'K2_sell': {'pnl_usd': 1.3, 'fills': 4, 'n': 2}, 'K2_buy': {'pnl_usd': -75.24, 'fills': 2, 'n': 1}, 'K4_closed_priced_today': 0, 'E1_closed_priced_today': 0}
 2026-12-09 09:18:51 K2 prep: official prior closes for 1616 names
+2026-12-09 09:30:05 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-09 09:30:06 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-09 09:30:07 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-09 09:30:08 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-09 09:31:00 K2 entry started
+2026-12-09 09:31:07 K2 gap source: official open; 33 first-pass names, 1 qualify
+2026-12-09 09:31:07 K2 scanned 1627 legs [('MAMA', 'buy')]
