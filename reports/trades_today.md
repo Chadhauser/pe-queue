@@ -74,8 +74,9 @@ Search book: 243 rules on paper, 59 settled today, today's result -£376.99; 1 p
 | football | 02:36 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 4.00 | £2.02 | won | +£0.89 | 11037 | trade |
 | football | 02:54 | America de Cali S.A v Atletico Bucaramanga | Under 2.5 Goals | back | taken | 1.16 | £50.00 | lost | -£0.43 | 11680 | trade |
 | tennis | 03:40 | Dellavedova v Delage | Pierre Delage | lay | taken | 4.80 | £13.16 | open | - | 9830 | bet |
+| tennis | 05:09 | Mu Tzeng v Chia Tsao | Chia Tsao | back | taken | 1.12 | £50.00 | open | - | 449 | bet |
 
-Today's total: -£376.99 on 59 settled of 61 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£376.99 on 59 settled of 62 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£70.24, bank now £1,824.07, skipped 2,654.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£376.99 on 59 settled, £1,581 staked (-23.8 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,735.25 on 4,342 settled, £130,727 staked (-6.7 per £100).
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£376.99 on 59 settled, £1,581 staked (-23.8 per £100), 3 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,735.25 on 4,342 settled, £130,727 staked (-6.7 per £100).
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 0 paper trades on 2026-12-09, +£0.00 settled; since start 127, +£167.80; gate 127 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves +£321.39 / -£153.59).
