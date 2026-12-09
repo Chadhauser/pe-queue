@@ -1,4 +1,4 @@
-# Grid progress - Wednesday 09 December 2026, 17:07 UTC
+# Grid progress - Wednesday 09 December 2026, 18:07 UTC
 
 League of ways of earning (last run 09 Dec 15:21 UTC): 14,372 ways in the registry, 14,246 tested, 12,862 tested this week, 19 passing (300 or more filled orders and profit after commission in both halves), 17 on forward paper.
 New ways this week: 0 from traders' methods (a), 289 from our own data (b), 0 from other ideas (c).
@@ -33,6 +33,6 @@ Every figure below is at real prices on offer with real fills and 2% commission.
 ## Behind the league (counts only)
 
 - History files (last traded prices, not money): 60,168 slices scanned; 143 of the strongest pre-start slices entered the league as ideas, tested there at real prices only.
-- Recorded-prices grid days finished: betfair 38, matchbook 35, smarkets 35; its slices with 100 or more bets entered the league as ways (source b).
+- Recorded-prices grid days finished: betfair 39, matchbook 36, smarkets 36; its slices with 100 or more bets entered the league as ways (source b).
 - Days of recorded prices ready for the one test: betfair 38 (2026-10-31 to 2026-12-07), matchbook 35 (2026-11-03 to 2026-12-07), smarkets 35 (2026-11-03 to 2026-12-07).
-- Grid and league programs running now: 0.
+- Grid and league programs running now: 2.
