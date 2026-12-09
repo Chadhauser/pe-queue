@@ -1,15 +1,15 @@
 # Paper trades 2026-12-09 (UK)
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-09 05:43 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- WATCH-1: forward 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear), 127 of 1000, +167.80 per £100, halves +3.8, +16.1 / -6.4 days
-- Way 3511: forward 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1), 323 of 100 (count met, but on 4 days only: halves not yet a fair test), +1124.07 per £100, halves +10.0, +9.5 / +10.5 days
-- M765-FB1: forward 4,875 matches 2024-26, +1.8, 26 of 100, -13.05 per £100, halves -5.0, +18.1 / -28.2 days
-- M765-FB3: forward 148 matches 2024-26, +8.5, 0 of 100, +0.00 per £100, halves -, - / - days
-- M765-FB2: forward 894 matches 2024-26, +4.5, 0 of 100, +0.00 per £100, halves -, - / - days
-- 784 draw offer: forward 128 unseen recorded-day orders, +8.7 (luck line 14.2: NOT clear), judgement only, - per £100, halves -, - days
-- Quiet-call trade: not built; -
+- WATCH-1: forward 127 of 1000, +£167.80, +3.8 per £100, halves +16.1 / -6.4, 2 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear)
+- Way 3511: forward 323 of 100 (count met, but on 4 days only: halves not yet a fair test), +£1124.07, +10.0 per £100, halves +9.5 / +10.5, 4 days; unseen evidence 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1)
+- M765-FB1: forward 26 of 100, -£13.05, -5.0 per £100, halves +18.1 / -28.2, 3 days; unseen evidence 4,875 matches 2024-26, +1.8 -> clinic pending, due 10 Dec 2026 (rule 790)
+- M765-FB3: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 148 matches 2024-26, +8.5
+- M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
+- 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
+- Quiet-call trade: -; joins when built
 
-Search book: 243 rules on paper, 59 settled today, today's result -£376.99; 1 promoted to the shortlist so far.
+Search book: 243 rules on paper, 60 settled today, today's result -£364.10; 1 promoted to the shortlist so far.
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -39,11 +39,11 @@ Search book: 243 rules on paper, 59 settled today, today's result -£376.99; 1 p
 | football | 01:05 | Millonarios v Deportivo Cali | Millonarios | back | taken | 1.23 | £50.00 | void (non-runner) | £0.00 | 70646 | trade |
 | football | 01:05 | Millonarios v Deportivo Cali | Over 3.5 Goals | lay | offered | 4.80 | £5.71 | lost | -£50.00 | 70078 | bet |
 | football | 01:09 | Millonarios v Deportivo Cali | Over 2.5 Goals | back | offered | 2.38 | £41.06 | won | +£55.54 | 64449 | bet |
-| football | 01:13 | America de Cali S.A v Atletico Bucaramanga | America de Cali S.A | back | taken | 2.06 | £50.00 | lost | -£50.00 | 11932 | bet |
-| football | 01:13 | Millonarios v Deportivo Cali | The Draw | lay | taken | 3.85 | £17.54 | lost | -£50.00 | 11924 | bet |
-| football | 01:13 | Millonarios v Deportivo Cali | Millonarios | back | taken | 1.69 | £17.50 | lost | -£17.50 | 11932 | bet |
 | football | 01:13 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 2.94 | £5.59 | won | +£2.44 | 3604 | trade |
 | football | 01:13 | America de Cali S.A v Atletico Bucaramanga | The Draw | lay | taken | 3.85 | £17.54 | won | +£17.19 | 11924 | bet |
+| football | 01:13 | Millonarios v Deportivo Cali | The Draw | lay | taken | 3.85 | £17.54 | lost | -£50.00 | 11924 | bet |
+| football | 01:13 | America de Cali S.A v Atletico Bucaramanga | America de Cali S.A | back | taken | 2.06 | £50.00 | lost | -£50.00 | 11932 | bet |
+| football | 01:13 | Millonarios v Deportivo Cali | Millonarios | back | taken | 1.69 | £17.50 | lost | -£17.50 | 11932 | bet |
 | football | 01:13 | America de Cali S.A v Atletico Bucaramanga | Any Other Home Win | back | offered | 13.50 | £7.93 | lost | -£7.93 | 4124 | bet |
 | football | 01:13 | America de Cali S.A v Atletico Bucaramanga | 0 - 2 | back | offered | 27.00 | £2.44 | lost | -£2.44 | 4124 | bet |
 | football | 01:13 | Millonarios v Deportivo Cali | No | back | offered | 1.76 | £1.01 | lost | -£1.01 | 69385 | bet |
@@ -57,8 +57,8 @@ Search book: 243 rules on paper, 59 settled today, today's result -£376.99; 1 p
 | football | 01:20 | Carlos Mannucci v Union Comercio | No | lay | taken | 2.32 | £2.02 | won | +£1.98 | 3511 | bet |
 | football | 01:24 | Carlos Mannucci v Union Comercio | Under 0.5 Goals | back | offered | 3.25 | £1.73 | lost | -£1.73 | 65297 | bet |
 | football | 01:24 | Carlos Mannucci v Union Comercio | Over 1.5 Goals | lay | offered | 1.36 | £1.00 | lost | -£0.36 | 66305 | bet |
-| football | 01:26 | Millonarios v Deportivo Cali | Under 1.5 Goals | back | taken | 7.60 | £2.50 | lost | -£2.50 | 11016 | trade |
 | football | 01:26 | Millonarios v Deportivo Cali | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | lost | -£50.00 | 10881 | trade |
+| football | 01:26 | Millonarios v Deportivo Cali | Under 1.5 Goals | back | taken | 7.60 | £2.50 | lost | -£2.50 | 11016 | trade |
 | football | 01:26 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 1.34 | £147.06 | lost | -£50.00 | 10881 | trade |
 | football | 01:26 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 3.95 | £35.60 | lost | -£35.60 | 11016 | trade |
 | football | 01:46 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 2.50 | £38.98 | lost | -£20.40 | 11022 | trade |
@@ -73,10 +73,13 @@ Search book: 243 rules on paper, 59 settled today, today's result -£376.99; 1 p
 | football | 02:36 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 1.34 | £147.06 | lost | -£22.00 | 10902 | trade |
 | football | 02:36 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 4.00 | £2.02 | won | +£0.89 | 11037 | trade |
 | football | 02:54 | America de Cali S.A v Atletico Bucaramanga | Under 2.5 Goals | back | taken | 1.16 | £50.00 | lost | -£0.43 | 11680 | trade |
-| tennis | 03:40 | Dellavedova v Delage | Pierre Delage | lay | taken | 4.80 | £13.16 | open | - | 9830 | bet |
+| tennis | 03:40 | Dellavedova v Delage | Pierre Delage | lay | taken | 4.80 | £13.16 | won | +£12.89 | 9830 | bet |
 | tennis | 05:09 | Mu Tzeng v Chia Tsao | Chia Tsao | back | taken | 1.12 | £50.00 | open | - | 449 | bet |
+| football | 05:46 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | offered | 2.54 | £32.47 | open | - | 66825 | bet |
+| football | 06:00 | Hang Yuen FC v Taipower | Yes | back | taken | 1.78 | £28.36 | open | - | 3337 | trade |
+| football | 06:00 | Hang Yuen FC v Taipower | Over 1.5 Goals | lay | taken | 1.28 | £35.00 | open | - | 66004 | bet |
 
-Today's total: -£376.99 on 59 settled of 62 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£364.10 on 60 settled of 65 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£70.24, bank now £1,824.07, skipped 2,654.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£376.99 on 59 settled, £1,581 staked (-23.8 per £100), 3 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,735.25 on 4,342 settled, £130,727 staked (-6.7 per £100).
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£364.10 on 60 settled, £1,631 staked (-22.3 per £100), 5 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,722.36 on 4,343 settled, £130,777 staked (-6.7 per £100). [790: a total of 140 losing rules, not one rule: 33 have a clinic row (reports/clinic_779.md), 107 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 0 paper trades on 2026-12-09, +£0.00 settled; since start 127, +£167.80; gate 127 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves +£321.39 / -£153.59).
