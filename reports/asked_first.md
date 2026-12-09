@@ -1,10 +1,10 @@
-ALL RECORDING, nothing needs you
-As of 09 Dec 03:01 UK. The asker checks 82 things every 5 min, plus 44 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+BROKEN NOW: paper_settled (no output found (its query returned no time: nothing written, or the check it reads found a problem))
+As of 09 Dec 03:11 UK. The asker checks 82 things every 5 min, plus 44 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 9.6 GB at 00:06Z; biggest process 2.3 GB (papertrader.py) at 00:06Z; kills: 0 server-wide, 0 inside a capped box; swap 1.9 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 3 breakdowns (0 critical, 3 minor; 3 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 68, ESPN facts 0. Slowest fix: gridrec 39 min. Missed target: none.
-TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, tennisscore, v3_recorder.
+LAST 24 H: 4 breakdowns (0 critical, 4 minor; 3 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: gridrec 39 min. Missed target: none.
+TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, v3_recorder.
 Daily (the last line of each day; today updates every pass):
-- Wed 09 Dec: 3 breakdowns (0 critical, 3 minor; 3 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 68, ESPN facts 0. Slowest fix: gridrec 39 min. Missed target: none.
+- Wed 09 Dec: 4 breakdowns (0 critical, 4 minor; 3 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: gridrec 39 min. Missed target: none.
 - Tue 08 Dec: 4 breakdowns (0 critical, 4 minor; 3 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 68, ESPN facts 0. Slowest fix: s755fbou 3 h 22 min. Missed target: s755fbou (noticed after 182.9 min (target 30); fixed after 202.7 min (target 60)).
 - Mon 07 Dec: 17 breakdowns (0 critical, 17 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 3, Smarkets 0, Matchbook 0, order book 67, live events 93, ESPN facts 0. Slowest fix: s755fbou 4 h 17 min. Missed target: papertrader (fixed after 89.2 min (target 60)); golfrec (fixed after 185.1 min (target 60)); s755fbou (noticed after 222.9 min (target 30); fixed after 257.9 min (target 60)). Fire drill: 3 freezes on purpose (0 missed a target); their minutes are inside the lost counts.
 
@@ -22,7 +22,7 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- none
+- paper_settled [first seen 07 Dec 06:16, fixed]: no output found (its query returned no time: nothing written, or the check it reads found a problem). Tried: fix_tried: ran its restart command: cd /root/pe-sports/grid && nohup setsid nice -n 10 pyth. Next: restarted, checking it came back.
 
 NEXT 3 HOURS
 - tennis: 9 events start (first 03:30). Recorded now, of those inside each feed's window: tennis prices 9/9
@@ -42,4 +42,4 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 45/100 connections, up since 03 Dec 05:29; disk 572 GB free; memory 11.5 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 02:21.
+Checks: database 44/100 connections, up since 03 Dec 05:29; disk 572 GB free; memory 12.5 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 02:21.
