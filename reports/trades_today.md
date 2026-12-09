@@ -1,15 +1,15 @@
 # Paper trades 2026-12-09 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-09 05:43 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-09 06:44 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - WATCH-1: forward 127 of 1000, +£167.80, +3.8 per £100, halves +16.1 / -6.4, 2 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear)
 - Way 3511: forward 323 of 100 (count met, but on 4 days only: halves not yet a fair test), +£1124.07, +10.0 per £100, halves +9.5 / +10.5, 4 days; unseen evidence 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1)
-- M765-FB1: forward 26 of 100, -£13.05, -5.0 per £100, halves +18.1 / -28.2, 3 days; unseen evidence 4,875 matches 2024-26, +1.8 -> clinic pending, due 10 Dec 2026 (rule 790)
+- M765-FB1: forward 26 of 100, -£13.05, -5.0 per £100, halves +18.1 / -28.2, 3 days; unseen evidence 4,875 matches 2024-26, +1.8 -> 790: tried 21,398 versions (opposite side, 0/1/2 ticks taken v offered, 25 exits, minute +-10, price band +-1, every league and pre-match shape, all 65 other map markets at the same minute and score) -> best chosen on 2019-23 then read on unseen 2024-26: first-half over 0.5 lay minutes 40-44 at 0-0, priced 3.00-5.00, target 20%, n 5,983, +1.1 per £100, halves +2.0 / +0.3, luck line 1.7 (not clear); the rule as frozen: unseen n 4,807, +3.9, halves +5.3 / +2.8, luck line 4.9 (not clear); offering instead of taking is worth at most +0.6 per £100 (every offer filled, history has no queue) -> STAYS ON PAPER (frozen 6-7 Dec, unchanged): no version chosen on 2019-23 beat it clearly on unseen data; its forward 26 orders -5.0 sit 0.6 standard errors below the unseen edge (all map rules 222 orders on 78 matches: z -1.4 clustered by match), noise on 4 days, not yet evidence it is broken. Job 794 bare_losers, 9 Dec.
 - M765-FB3: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 148 matches 2024-26, +8.5
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 243 rules on paper, 61 settled today, today's result -£358.22; 1 promoted to the shortlist so far.
+Search book: 243 rules on paper, 63 settled today, today's result -£360.90; 1 promoted to the shortlist so far.
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -33,9 +33,9 @@ Search book: 243 rules on paper, 61 settled today, today's result -£358.22; 1 p
 | football | 01:05 | Millonarios v Deportivo Cali | Millonarios | back | taken | 1.23 | £50.00 | void (non-runner) | £0.00 | 70646 | trade |
 | football | 01:05 | Millonarios v Deportivo Cali | Over 1.5 Goals | lay | taken | 1.49 | £102.04 | lost | -£50.00 | 69793 | trade |
 | football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Atletico Bucaramanga | back | taken | 3.95 | £35.84 | won | +£54.61 | 11410 | trade |
-| football | 01:05 | Millonarios v Deportivo Cali | Deportivo Cali | back | taken | 6.80 | £3.32 | lost | -£0.09 | 47 | trade |
-| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | No | lay | taken | 2.30 | £38.46 | won | +£37.69 | 3511 | bet |
 | football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Over 0.5 Goals | lay | taken | 1.42 | £8.60 | lost | -£3.61 | 2037 | bet |
+| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | No | lay | taken | 2.30 | £38.46 | won | +£37.69 | 3511 | bet |
+| football | 01:05 | Millonarios v Deportivo Cali | Deportivo Cali | back | taken | 6.80 | £3.32 | lost | -£0.09 | 47 | trade |
 | football | 01:05 | Millonarios v Deportivo Cali | Draw or Away | both sides | offered | 2.46 | £14.63 | lost | -£0.08 | 11223 | trade |
 | football | 01:05 | Millonarios v Deportivo Cali | Over 3.5 Goals | lay | offered | 4.80 | £5.71 | lost | -£50.00 | 70078 | bet |
 | football | 01:09 | Millonarios v Deportivo Cali | Over 2.5 Goals | back | offered | 2.38 | £41.06 | won | +£55.54 | 64449 | bet |
@@ -57,10 +57,10 @@ Search book: 243 rules on paper, 61 settled today, today's result -£358.22; 1 p
 | football | 01:20 | Carlos Mannucci v Union Comercio | No | lay | taken | 2.32 | £2.02 | won | +£1.98 | 3511 | bet |
 | football | 01:24 | Carlos Mannucci v Union Comercio | Under 0.5 Goals | back | offered | 3.25 | £1.73 | lost | -£1.73 | 65297 | bet |
 | football | 01:24 | Carlos Mannucci v Union Comercio | Over 1.5 Goals | lay | offered | 1.36 | £1.00 | lost | -£0.36 | 66305 | bet |
-| football | 01:26 | Millonarios v Deportivo Cali | Under 1.5 Goals | back | taken | 7.60 | £2.50 | lost | -£2.50 | 11016 | trade |
 | football | 01:26 | Millonarios v Deportivo Cali | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | lost | -£50.00 | 10881 | trade |
-| football | 01:26 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 1.34 | £147.06 | lost | -£50.00 | 10881 | trade |
+| football | 01:26 | Millonarios v Deportivo Cali | Under 1.5 Goals | back | taken | 7.60 | £2.50 | lost | -£2.50 | 11016 | trade |
 | football | 01:26 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 3.95 | £35.60 | lost | -£35.60 | 11016 | trade |
+| football | 01:26 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 1.34 | £147.06 | lost | -£50.00 | 10881 | trade |
 | football | 01:46 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 2.50 | £38.98 | lost | -£20.40 | 11022 | trade |
 | football | 01:50 | Carlos Mannucci v Union Comercio | Over 1.5 Goals | lay | taken | 2.12 | £37.99 | lost | -£35.13 | 10881 | trade |
 | football | 01:50 | Carlos Mannucci v Union Comercio | Under 1.5 Goals | back | taken | 1.90 | £42.30 | lost | -£37.04 | 11016 | trade |
@@ -78,14 +78,19 @@ Search book: 243 rules on paper, 61 settled today, today's result -£358.22; 1 p
 | football | 05:46 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | offered | 2.54 | £32.47 | open | - | 66825 | bet |
 | football | 06:00 | Hang Yuen FC v Taipower | Yes | back | taken | 1.78 | £28.36 | open | - | 3337 | trade |
 | football | 06:00 | Hang Yuen FC v Taipower | Over 1.5 Goals | lay | taken | 1.28 | £35.00 | open | - | 66004 | bet |
-| football | 06:14 | Garhwal FC v Hindustan FC | Over 0.5 Goals | lay | offered | 1.31 | £1.08 | open | - | 56334 | bet |
-| football | 06:20 | Garhwal FC v Hindustan FC | Over 0.5 Goals | lay | taken | 1.31 | £7.57 | open | - | 2037 | bet |
+| football | 06:14 | Garhwal FC v Hindustan FC | Over 0.5 Goals | lay | offered | 1.31 | £1.08 | lost | -£0.34 | 56334 | bet |
 | football | 06:20 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | taken | 1.15 | £333.33 | open | - | 64615 | bet |
+| football | 06:20 | Garhwal FC v Hindustan FC | Over 0.5 Goals | lay | taken | 1.31 | £7.57 | lost | -£2.35 | 2037 | bet |
 | football | 06:25 | Hang Yuen FC v Taipower | Under 3.5 Goals | back | offered | 1.46 | £37.69 | open | - | 63937 | bet |
 | football | 06:25 | Hang Yuen FC v Taipower | Over 3.5 Goals | lay | offered | 3.20 | £22.73 | open | - | 66458 | bet |
 | football | 06:36 | Hang Yuen FC v Taipower | Under 2.5 Goals | back | offered | 2.20 | £10.00 | open | - | 57176 | bet |
+| football | 06:41 | Hang Yuen FC v Taipower | Under 4.5 Goals | back | offered | 1.18 | £50.00 | open | - | 68073 | bet |
+| football | 06:43 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | taken | 1.10 | £16.50 | closed at 1.05, waiting for the result | - | 10881 | trade |
+| football | 06:50 | Hang Yuen FC v Taipower | Over 0.5 Goals | lay | taken | 1.37 | £56.32 | open | - | 2037 | bet |
+| football | 06:50 | Hang Yuen FC v Taipower | No | lay | taken | 2.26 | £39.68 | open | - | 3511 | bet |
+| football | 06:50 | Hang Yuen FC v Taipower | Over 1.5 Goals | lay | taken | 1.25 | £200.00 | open | - | 64615 | bet |
 
-Today's total: -£358.22 on 61 settled of 71 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£70.24, bank now £1,824.07, skipped 2,654.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£358.22 on 61 settled, £1,681 staked (-21.3 per £100), 10 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,716.48 on 4,344 settled, £130,827 staked (-6.7 per £100). [790: a total of 139 losing rules, not one rule: 33 have a clinic row (reports/clinic_779.md), 106 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£360.90 on 63 settled of 76 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£72.58, bank now £1,821.72, skipped 2,655.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£360.90 on 63 settled, £1,684 staked (-21.4 per £100), 13 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,719.16 on 4,346 settled, £130,830 staked (-6.7 per £100). [790: a total of 139 losing rules, not one rule: 33 have a clinic row (reports/clinic_779.md), 106 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 0 paper trades on 2026-12-09, +£0.00 settled; since start 127, +£167.80; gate 127 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves +£321.39 / -£153.59).
