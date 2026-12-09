@@ -1,15 +1,15 @@
-# Forward paper - Wednesday 09 December 2026, 14:23 UTC
+# Forward paper - Wednesday 09 December 2026, 14:53 UTC
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-09 13:49 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- WATCH-1: forward 149 of 1000, +£59.04, +1.2 per £100, halves +19.8 / -15.0, 3 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear)
-- Way 3511: forward 343 of 100 (count met, but on 4 days only: halves not yet a fair test), +£889.22, +7.5 per £100, halves +6.2 / +8.8, 4 days; unseen evidence 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1)
-- M765-FB1: forward 27 of 100, -£7.72, -2.9 per £100, halves +18.1 / -22.4, 4 days; unseen evidence 4,875 matches 2024-26, +1.8 -> 790: tried 21,398 versions (opposite side, 0/1/2 ticks taken v offered, 25 exits, minute +-10, price band +-1, every league and pre-match shape, all 65 other map markets at the same minute and score) -> best chosen on 2019-23 then read on unseen 2024-26: first-half over 0.5 lay minutes 40-44 at 0-0, priced 3.00-5.00, target 20%, n 5,983, +1.1 per £100, halves +2.0 / +0.3, luck line 1.7 (not clear); the rule as frozen: unseen n 4,807, +3.9, halves +5.3 / +2.8, luck line 4.9 (not clear); offering instead of taking is worth at most +0.6 per £100 (every offer filled, history has no queue) -> STAYS ON PAPER (frozen 6-7 Dec, unchanged): no version chosen on 2019-23 beat it clearly on unseen data; its forward 26 orders -5.0 sit 0.6 standard errors below the unseen edge (all map rules 222 orders on 78 matches: z -1.4 clustered by match), noise on 4 days, not yet evidence it is broken. Job 794 bare_losers, 9 Dec.
+**Shortlist first** (reports/shortlist.md, updated 2026-12-09 14:50 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- WATCH-1: forward 154 of 1000, +£64.02, +1.2 per £100, halves +19.9 / -14.7, 3 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear)
+- Way 3511: forward 349 of 100 (count met, but on 4 days only: halves not yet a fair test), +£892.35, +7.4 per £100, halves +5.8 / +9.0, 4 days; unseen evidence 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1)
+- M765-FB1: forward 28 of 100, -£2.77, -1.0 per £100, halves +9.7 / -11.7, 4 days; unseen evidence 4,875 matches 2024-26, +1.8 -> 790: tried 21,398 versions (opposite side, 0/1/2 ticks taken v offered, 25 exits, minute +-10, price band +-1, every league and pre-match shape, all 65 other map markets at the same minute and score) -> best chosen on 2019-23 then read on unseen 2024-26: first-half over 0.5 lay minutes 40-44 at 0-0, priced 3.00-5.00, target 20%, n 5,983, +1.1 per £100, halves +2.0 / +0.3, luck line 1.7 (not clear); the rule as frozen: unseen n 4,807, +3.9, halves +5.3 / +2.8, luck line 4.9 (not clear); offering instead of taking is worth at most +0.6 per £100 (every offer filled, history has no queue) -> STAYS ON PAPER (frozen 6-7 Dec, unchanged): no version chosen on 2019-23 beat it clearly on unseen data; its forward 26 orders -5.0 sit 0.6 standard errors below the unseen edge (all map rules 222 orders on 78 matches: z -1.4 clustered by match), noise on 4 days, not yet evidence it is broken. Job 794 bare_losers, 9 Dec.
 - M765-FB3: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 148 matches 2024-26, +8.5
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 17 rules on paper, 225 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 17 rules on paper, 227 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 **ORDER 775 (Peter, 6 Dec 2026): forward paper is never empty.** Every way that passes the league's test (300+ filled orders, profit after commission in both halves) is on forward paper the same day as a CANDIDATE, with one line saying who pays. A way whose trade is a lay at 5.0 or longer is barred (listed below, not traded), and no single lay at 5.0 or longer is ever placed on paper. The 21 Nov entry rule (three slices, fluke bar) now decides what a way is CALLED, not whether it is papered: no way here has passed it, so every one is a candidate, and nothing is proven. The gate to real money is unchanged.
 
@@ -17,7 +17,7 @@ Wide book restarted 07 Dec 2026 19:50 UK (order 792); trades and totals count fr
 
 Counted from the paper trades (grid.paper_trades), written every 10 minutes from the day's recorded prices by the same one test. Proof gate: the way's bar of settled paper orders (1,000 for a way that backs selections priced 5.0 or longer, 100 for every other way), profit after commission overall and in each half, in line with the test, then Peter's yes. The same bet given by two ways is counted for each way. Paper only.
 
-**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 28 paper trades on 2026-12-09, -£132.69 settled; since start 155, +£35.11; gate 153 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£478.29 / -£443.18).
+**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 29 paper trades on 2026-12-09, -£103.78 settled; since start 156, +£64.02; gate 154 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£482.38 / -£418.36).
 
 Stopped by rule 799 (forward far below its test; whole test family; records kept): 18 rules: Way 10881, Way 10882, Way 10883, Way 10902, Way 10903, Way 10904, Way 11016, Way 11017, Way 11018, Way 11022, Way 11023, Way 11024, Way 11028, Way 11029, Way 11030, Way 11037, Way 11038, Way 11039. Table: reports/test_v_forward.md.
 
@@ -25,7 +25,7 @@ Stopped by rule 799 (forward far below its test; whole test family; records kept
 
 | Way | Label | Who pays | Bar | Orders | Settled | Profit | First half | Second half |
 |---|---|---|---|---|---|---|---|---|
-| 3511: On Betfair, in football both teams to score markets, lay every selection rated a 40-50% chance 10 minutes before and hold it to the result. | candidate | Early 'yes' backers in both-teams-to-score pay for goals that the clock then takes away. | 100 | 357 | 347 | +£880.44 | +£363.35 | +£517.09 |
+| 3511: On Betfair, in football both teams to score markets, lay every selection rated a 40-50% chance 10 minutes before and hold it to the result. | candidate | Early 'yes' backers in both-teams-to-score pay for goals that the clock then takes away. | 100 | 357 | 349 | +£892.35 | +£320.83 | +£571.51 |
 | 11811: In football match result markets kicking off between 17:00 and 20:00, lay the draw two minutes before the start and hold it to the result. | candidate | Recreational draw backers on busy Saturday cards price the draw too short. | 100 | 34 | 34 | +£53.40 | +£68.95 | -£15.54 |
 | 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 28 | 27 | -£94.61 | -£27.62 | -£66.99 |
 | 57491 (same bets as way 57339): On Betfair, in British and Irish horse racing win markets, back a selection rated a 30-40% chance 10 minutes before and lay it again in the first third of play. | candidate | Racing backers over-pay for long shots and under-pay for short prices (the favourite-long-shot bias), and the late market overshoots. | 100 | 18 | 17 | -£276.06 | -£149.46 | -£126.61 |
@@ -419,4 +419,4 @@ Taken off paper since the restart:
 - way 9158: In football over or under 4.5 goals markets, lay every selection priced from 4.0 to 8.0 two minutes before the start and hold it to the result. Off paper since 09 Dec 2026: failed the corrected test (798): fails the corrected test (798): profit in both halves but only 0.3 standard errors by day, needs 2.0 (could be luck); corrected 1480 orders, +0.4 per £100.
 
 321 earlier rules went off paper before the wide book's restart (07 Dec 2026 19:50 UK); their record is archived in paper_archive.*_to_21nov and paper_archive.*_21nov_to_7dec, not shown.
-Since the wide book's restart (07 Dec 2026 19:50 UK), each distinct bet once: -£8,766.95 on 4,051 settled (pinned ways' earlier orders not included).
+Since the wide book's restart (07 Dec 2026 19:50 UK), each distinct bet once: -£8,755.04 on 4,053 settled (pinned ways' earlier orders not included).
