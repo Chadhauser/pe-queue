@@ -1,8 +1,8 @@
-# Forward paper - Wednesday 09 December 2026, 04:37 UTC
+# Forward paper - Wednesday 09 December 2026, 05:12 UTC
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-09 03:42 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-09 04:43 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - WATCH-1: forward 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear), 127 of 1000, +167.80 per £100, halves +3.8, +16.1 / -6.4 days
-- Way 3511: forward 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1), 321 of 100 (count met, but on 3 days only: halves not yet a fair test), +1084.40 per £100, halves +9.7, +9.6 / +9.8 days
+- Way 3511: forward 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1), 323 of 100 (count met, but on 4 days only: halves not yet a fair test), +1124.07 per £100, halves +10.0, +9.5 / +10.5 days
 - M765-FB1: forward 4,875 matches 2024-26, +1.8, 26 of 100, -13.05 per £100, halves -5.0, +18.1 / -28.2 days
 - M765-FB3: forward 148 matches 2024-26, +8.5, 0 of 100, +0.00 per £100, halves -, - / - days
 - M765-FB2: forward 894 matches 2024-26, +4.5, 0 of 100, +0.00 per £100, halves -, - / - days
