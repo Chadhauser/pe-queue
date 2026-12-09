@@ -42,3 +42,8 @@
 | 2026-12-09 | F | sell | 213 | 11.71 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-09 | MCD | sell | 8 | 282.72 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-09 | TSLA | sell | 6 | 357.33 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-09 | CAT | buy | 4 | 569.78 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-09 | RCL | buy | 7 |  | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-09 | ARM | buy | 15 | 157.75 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-09 | QCOM | buy | 15 | 158.82 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-09 | DE | buy | 3 | 658.88 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
