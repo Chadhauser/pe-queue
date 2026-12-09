@@ -50,3 +50,6 @@
 | 2026-12-09 | RIOT | buy | 141 | 17.771206 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-09 | JPM | buy | 7 | 313.71 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-09 | GILD | buy | 14 | 172.13 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-09 | GE | buy | 7 | 345.21 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
+| 2026-12-09 | SMCI | buy | 106 | 23.55 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
+| 2026-12-09 | MARA | buy | 462 | 5.41 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
