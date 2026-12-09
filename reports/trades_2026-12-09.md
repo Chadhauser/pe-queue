@@ -1,8 +1,8 @@
 # Paper trades 2026-12-09 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-09 21:55 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- WATCH-1: forward 186 of 1000, -£131.62, -2.1 per £100, halves +17.2 / -19.6, 3 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear) -> 790: back over/under 2.5 in play, goal signal HIGH, 1 goal in, before minute 75, hold -> tried 3,360 versions in its state (lay side, taken or offered, 0/5/30 s late, out at 5/10/20 min or when the signal changes or held, every minute band, flat or signal-sized stake, match odds, over/under 3.5, first-half 1.5, correct score; 45,430 across all states in job 784) -> best on unseen 2-6 Dec: lay Under 2.5 minutes 45-60, 211 orders, -9.0 per £100, halves +48.7 / -24.1, luck line 20.9 -> LEFT: priced right, the over/under 2.5 price already holds what the goal signal knows (784), so every version just pays the gap and commission. Nothing new to paper; WATCH-1's own paper run continues unchanged.
-- Way 3511: forward 378 of 100 (count met, but on 4 days only: halves not yet a fair test), +£1153.91, +8.8 per £100, halves +4.5 / +13.4, 4 days; unseen evidence 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1)
+**Shortlist first** (reports/shortlist.md, updated 2026-12-09 22:56 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- WATCH-1: forward 198 of 1000, -£495.48, -7.2 per £100, halves +13.6 / -26.2, 3 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear) -> 790: back over/under 2.5 in play, goal signal HIGH, 1 goal in, before minute 75, hold -> tried 3,360 versions in its state (lay side, taken or offered, 0/5/30 s late, out at 5/10/20 min or when the signal changes or held, every minute band, flat or signal-sized stake, match odds, over/under 3.5, first-half 1.5, correct score; 45,430 across all states in job 784) -> best on unseen 2-6 Dec: lay Under 2.5 minutes 45-60, 211 orders, -9.0 per £100, halves +48.7 / -24.1, luck line 20.9 -> LEFT: priced right, the over/under 2.5 price already holds what the goal signal knows (784), so every version just pays the gap and commission. Nothing new to paper; WATCH-1's own paper run continues unchanged.
+- Way 3511: forward 384 of 100 (count met, but on 4 days only: halves not yet a fair test), +£1134.41, +8.6 per £100, halves +4.0 / +13.3, 4 days; unseen evidence 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1)
 - M765-FB1: forward 33 of 100, +£8.36, +2.5 per £100, halves +5.6 / -0.3, 4 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 148 matches 2024-26, +8.5
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
@@ -94,10 +94,10 @@ Search book: 17 rules on paper, 338 settled today; 1 promoted to the shortlist s
 | football | 16:58 | Deportivo La Coruna (W) v Real Sociedad (W) | The Draw | lay | taken | 4.00 | £16.67 | lost | -£50.00 | 11811 | bet | pre-match \| - \| - |
 | football | 16:58 | Deportivo Mixco v CSD Municipal | The Draw | lay | taken | 3.20 | £22.73 | lost | -£50.00 | 11811 | bet | pre-match \| - \| - |
 | football | 16:58 | FK Sutjeska v FK Buducnost Podgorica | The Draw | lay | taken | 3.30 | £2.50 | won | +£2.45 | 11811 | bet | pre-match \| - \| - |
-| football | 16:58 | SE Palmeiras v Toluca | The Draw | lay | taken | 3.80 | £17.86 | won | +£17.50 | 11811 | bet | pre-match \| +1.9 \| - |
 | football | 16:58 | Uganda Revenue Authority v Bul FC | Over 2.5 Goals | lay | taken | 2.74 | £2.00 | won | +£1.96 | 9082 | bet | pre-match \| - \| - |
 | football | 16:58 | A.E.L. v Enosis Neon Paralimni | Under 2.5 Goals | lay | taken | 3.10 | £23.81 | won | +£23.33 | 9082 | bet | pre-match \| - \| - |
 | football | 16:58 | Deportivo Mixco v CSD Municipal | Over 2.5 Goals | lay | taken | 2.60 | £10.51 | lost | -£16.82 | 9082 | bet | pre-match \| - \| - |
+| football | 16:58 | SE Palmeiras v Toluca | The Draw | lay | taken | 3.80 | £17.86 | won | +£17.50 | 11811 | bet | pre-match \| +1.9 \| - |
 | football | 17:20 | Al-Zawraa v Qatar SC | No | lay | taken | 2.30 | £21.56 | lost | -£28.03 | 3511 | bet | pre-match \| - \| - |
 | football | 17:28 | Al-Zawraa v Qatar SC | The Draw | lay | taken | 3.50 | £20.00 | won | +£19.60 | 11811 | bet | pre-match \| +3.8 \| - |
 | football | 17:28 | Al-Zawraa v Qatar SC | Under 1.5 Goals | back | taken | 3.70 | £2.00 | won | +£0.83 | 65560 | trade | pre-match \| -2.5 \| - |
@@ -108,9 +108,9 @@ Search book: 17 rules on paper, 338 settled today; 1 promoted to the shortlist s
 | football | 17:50 | Modern Sport FC v Olympic El Qanal | Yes | lay | taken | 2.20 | £10.51 | won | +£10.30 | 3511 | bet | pre-match \| +6.0 \| - |
 | football | 17:50 | Verona v Calcio Avellino SSD | No | lay | taken | 2.14 | £43.86 | lost | -£50.00 | 3511 | bet | pre-match \| -6.8 \| - |
 | horse racing | 17:50 | win (1.266599178) | Bundle Of Fun | back | taken | 3.05 | £50.00 | won | +£91.02 | 57491 | trade | pre-match \| - \| - |
-| football | 17:58 | Verona v Calcio Avellino SSD | The Draw | lay | taken | 3.85 | £17.54 | won | +£17.19 | 11811 | bet | pre-match \| +2.1 \| - |
-| football | 17:58 | Verona v Calcio Avellino SSD | Under 1.5 Goals | back | taken | 3.95 | £8.12 | won | +£3.19 | 65560 | trade | pre-match \| +0.3 \| - |
 | football | 17:58 | Modern Sport FC v Olympic El Qanal | The Draw | lay | taken | 3.20 | £22.73 | lost | -£50.00 | 11811 | bet | pre-match \| +3.3 \| - |
+| football | 17:58 | Verona v Calcio Avellino SSD | Under 1.5 Goals | back | taken | 3.95 | £8.12 | won | +£3.19 | 65560 | trade | pre-match \| +0.3 \| - |
+| football | 17:58 | Verona v Calcio Avellino SSD | The Draw | lay | taken | 3.85 | £17.54 | won | +£17.19 | 11811 | bet | pre-match \| +2.1 \| - |
 | football | 17:58 | Modern Sport FC v Olympic El Qanal | Over 2.5 Goals | lay | taken | 2.72 | £2.00 | won | +£1.96 | 9082 | bet | pre-match \| -0.1 \| - |
 | football | 17:58 | Zamalek v Al-Masry | Over 2.5 Goals | lay | taken | 2.78 | £5.04 | won | +£4.94 | 9082 | bet | pre-match \| - \| - |
 | football | 17:58 | Zamalek v Al-Masry | The Draw | lay | taken | 2.96 | £25.51 | lost | -£50.00 | 11811 | bet | pre-match \| - \| - |
@@ -121,14 +121,14 @@ Search book: 17 rules on paper, 338 settled today; 1 promoted to the shortlist s
 | football | 18:50 | Arezzo v Cesena | No | lay | taken | 2.10 | £15.29 | won | +£14.98 | 3511 | bet | pre-match \| - \| - |
 | football | 18:50 | Catanzaro v Entella | No | lay | taken | 2.12 | £6.05 | won | +£5.93 | 3511 | bet | pre-match \| - \| - |
 | football | 18:50 | Empoli v Sudtirol | No | lay | taken | 2.08 | £46.30 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
-| football | 18:58 | Palermo v US Cremonese | Under 1.5 Goals | back | taken | 4.70 | £50.00 | lost | -£50.00 | 65560 | trade | pre-match \| -0.7 \| - |
+| football | 18:58 | Felgueiras U23 v Penafiel U23 | The Draw | lay | taken | 4.20 | £4.00 | won | +£3.92 | 11811 | bet | pre-match \| - \| - |
 | football | 18:58 | Catanzaro v Entella | Under 1.5 Goals | back | taken | 3.45 | £50.00 | lost | -£13.24 | 65560 | trade | pre-match \| - \| - |
-| football | 18:58 | Huddersfield Town U21 v Birmingham U21 | The Draw | lay | taken | 4.10 | £16.13 | won | +£15.81 | 11811 | bet | pre-match \| +1.8 \| - |
+| football | 18:58 | Palermo v US Cremonese | Under 1.5 Goals | back | taken | 4.70 | £50.00 | lost | -£50.00 | 65560 | trade | pre-match \| -0.7 \| - |
 | football | 18:58 | Felgueiras U23 v Penafiel U23 | Under 1.5 Goals | back | taken | 4.30 | £5.10 | lost | -£3.27 | 65560 | trade | pre-match \| - \| - |
 | football | 18:58 | West Ham U21 v Genk (Res) | The Draw | lay | taken | 4.40 | £14.71 | won | +£14.41 | 11811 | bet | pre-match \| - \| - |
 | football | 18:58 | Arezzo v Cesena | Under 1.5 Goals | back | taken | 3.30 | £50.00 | lost | -£23.12 | 65560 | trade | pre-match \| - \| - |
 | football | 18:58 | Empoli v Sudtirol | The Draw | lay | taken | 3.10 | £23.81 | won | +£23.33 | 11811 | bet | pre-match \| - \| - |
-| football | 18:58 | Felgueiras U23 v Penafiel U23 | The Draw | lay | taken | 4.20 | £4.00 | won | +£3.92 | 11811 | bet | pre-match \| - \| - |
+| football | 18:58 | Huddersfield Town U21 v Birmingham U21 | The Draw | lay | taken | 4.10 | £16.13 | won | +£15.81 | 11811 | bet | pre-match \| +1.8 \| - |
 | football | 18:58 | Catanzaro v Entella | The Draw | lay | taken | 3.25 | £22.22 | won | +£21.78 | 11811 | bet | pre-match \| - \| - |
 | football | 18:58 | Huddersfield Town U21 v Birmingham U21 | Under 2.5 Goals | lay | taken | 3.10 | £2.26 | lost | -£4.75 | 9082 | bet | pre-match \| -4.6 \| - |
 | football | 18:58 | West Ham U21 v Genk (Res) | Under 2.5 Goals | lay | taken | 3.80 | £2.39 | won | +£2.34 | 9082 | bet | pre-match \| - \| - |
@@ -156,8 +156,8 @@ Search book: 17 rules on paper, 338 settled today; 1 promoted to the shortlist s
 | football | 19:50 | PSV v Atletico Madrid | Ricardo Pepi | back | taken | 9.00 | £41.11 | lost | -£41.11 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Lens v Bodo Glimt | Florian Thauvin | back | taken | 8.20 | £9.01 | won | +£63.57 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Arsenal v Real Madrid | Kylian Mbappe | back | taken | 5.10 | £50.00 | won | +£200.90 | 65152 | trade | pre-match \| - \| - |
-| football | 19:50 | Southampton v Burnley | Cyle Larin | back | taken | 5.20 | £5.00 | lost | -£5.00 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Liverpool v Porto | Florian Wirtz | back | taken | 9.00 | £7.37 | won | +£57.78 | 65152 | trade | pre-match \| - \| - |
+| football | 19:50 | Southampton v Burnley | Cyle Larin | back | taken | 5.20 | £5.00 | lost | -£5.00 | 65152 | trade | pre-match \| - \| - |
 | horse racing | 19:50 | win (1.266599206) | Go On My Son | back | taken | 2.72 | £50.00 | lost | -£45.30 | 57491 | trade | pre-match \| - \| - |
 | football | 19:50 | CD Castellon v Eibar | No | lay | taken | 2.24 | £14.03 | lost | -£17.40 | 3511 | bet | pre-match \| -4.3 \| - |
 | football | 19:50 | RSB Berkane v FAR Rabat | Yes | lay | taken | 2.06 | £22.91 | won | +£22.45 | 3511 | bet | pre-match \| - \| - |
@@ -170,10 +170,11 @@ Search book: 17 rules on paper, 338 settled today; 1 promoted to the shortlist s
 | football | 21:31 | FC Andorra v Mallorca | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 924 | bet | NORMAL 23% (30s) \| +1.2 \| - |
 | football | 21:31 | Stuttgart v Lille | Under 2.5 Goals | back | taken | 1.21 | £25.74 | won | +£5.30 | 924 | bet | NORMAL 27% (30s) \| -1.2 \| - |
 | football | 21:32 | RSB Berkane v FAR Rabat | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | NORMAL 23% (33s) \| - \| - |
+| football | 22:50 | Peru v Panama | Yes | lay | taken | 2.36 | £36.76 | open | - | 3511 | bet | pre-match \| -0.6 \| - |
 
-Today's total: -£317.10 on 157 settled of 157 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£317.10 on 157 settled of 158 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£114.02, bank now £1,780.28, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1,566.95 on 338 settled, £10,114 staked (-15.5 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,818.24 on 4,165 settled, £125,808 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 126 have a clinic row (reports/clinic_779.md), 24 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1,566.95 on 338 settled, £10,114 staked (-15.5 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,818.24 on 4,165 settled, £125,808 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 126 have a clinic row (reports/clinic_779.md), 24 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): -£1,566.95 on 338 settled bets, each bet once.
 
