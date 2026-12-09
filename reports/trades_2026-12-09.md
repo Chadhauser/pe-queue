@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 243 rules on paper, 60 settled today, today's result -£364.10; 1 promoted to the shortlist so far.
+Search book: 243 rules on paper, 61 settled today, today's result -£358.22; 1 promoted to the shortlist so far.
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -30,13 +30,13 @@ Search book: 243 rules on paper, 60 settled today, today's result -£364.10; 1 p
 | football | 00:40 | Carlos Mannucci v Union Comercio | Under 4.5 Goals | back | offered | 1.14 | £10.65 | won | +£1.46 | 68073 | bet |
 | football | 00:53 | America de Cali S.A v Atletico Bucaramanga | Under 4.5 Goals | back | offered | 1.16 | £50.00 | won | +£7.84 | 68073 | bet |
 | football | 00:55 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | offered | 1.50 | £50.00 | won | +£24.50 | 68630 | bet |
-| football | 01:05 | Millonarios v Deportivo Cali | Deportivo Cali | back | taken | 6.80 | £3.32 | lost | -£0.09 | 47 | trade |
-| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Over 0.5 Goals | lay | taken | 1.42 | £8.60 | lost | -£3.61 | 2037 | bet |
-| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | No | lay | taken | 2.30 | £38.46 | won | +£37.69 | 3511 | bet |
-| football | 01:05 | Millonarios v Deportivo Cali | Draw or Away | both sides | offered | 2.46 | £14.63 | lost | -£0.08 | 11223 | trade |
-| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Atletico Bucaramanga | back | taken | 3.95 | £35.84 | won | +£54.61 | 11410 | trade |
-| football | 01:05 | Millonarios v Deportivo Cali | Over 1.5 Goals | lay | taken | 1.49 | £102.04 | lost | -£50.00 | 69793 | trade |
 | football | 01:05 | Millonarios v Deportivo Cali | Millonarios | back | taken | 1.23 | £50.00 | void (non-runner) | £0.00 | 70646 | trade |
+| football | 01:05 | Millonarios v Deportivo Cali | Over 1.5 Goals | lay | taken | 1.49 | £102.04 | lost | -£50.00 | 69793 | trade |
+| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Atletico Bucaramanga | back | taken | 3.95 | £35.84 | won | +£54.61 | 11410 | trade |
+| football | 01:05 | Millonarios v Deportivo Cali | Deportivo Cali | back | taken | 6.80 | £3.32 | lost | -£0.09 | 47 | trade |
+| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | No | lay | taken | 2.30 | £38.46 | won | +£37.69 | 3511 | bet |
+| football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Over 0.5 Goals | lay | taken | 1.42 | £8.60 | lost | -£3.61 | 2037 | bet |
+| football | 01:05 | Millonarios v Deportivo Cali | Draw or Away | both sides | offered | 2.46 | £14.63 | lost | -£0.08 | 11223 | trade |
 | football | 01:05 | Millonarios v Deportivo Cali | Over 3.5 Goals | lay | offered | 4.80 | £5.71 | lost | -£50.00 | 70078 | bet |
 | football | 01:09 | Millonarios v Deportivo Cali | Over 2.5 Goals | back | offered | 2.38 | £41.06 | won | +£55.54 | 64449 | bet |
 | football | 01:13 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 2.94 | £5.59 | won | +£2.44 | 3604 | trade |
@@ -57,8 +57,8 @@ Search book: 243 rules on paper, 60 settled today, today's result -£364.10; 1 p
 | football | 01:20 | Carlos Mannucci v Union Comercio | No | lay | taken | 2.32 | £2.02 | won | +£1.98 | 3511 | bet |
 | football | 01:24 | Carlos Mannucci v Union Comercio | Under 0.5 Goals | back | offered | 3.25 | £1.73 | lost | -£1.73 | 65297 | bet |
 | football | 01:24 | Carlos Mannucci v Union Comercio | Over 1.5 Goals | lay | offered | 1.36 | £1.00 | lost | -£0.36 | 66305 | bet |
-| football | 01:26 | Millonarios v Deportivo Cali | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | lost | -£50.00 | 10881 | trade |
 | football | 01:26 | Millonarios v Deportivo Cali | Under 1.5 Goals | back | taken | 7.60 | £2.50 | lost | -£2.50 | 11016 | trade |
+| football | 01:26 | Millonarios v Deportivo Cali | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | lost | -£50.00 | 10881 | trade |
 | football | 01:26 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 1.34 | £147.06 | lost | -£50.00 | 10881 | trade |
 | football | 01:26 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 3.95 | £35.60 | lost | -£35.60 | 11016 | trade |
 | football | 01:46 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 2.50 | £38.98 | lost | -£20.40 | 11022 | trade |
@@ -74,12 +74,18 @@ Search book: 243 rules on paper, 60 settled today, today's result -£364.10; 1 p
 | football | 02:36 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 4.00 | £2.02 | won | +£0.89 | 11037 | trade |
 | football | 02:54 | America de Cali S.A v Atletico Bucaramanga | Under 2.5 Goals | back | taken | 1.16 | £50.00 | lost | -£0.43 | 11680 | trade |
 | tennis | 03:40 | Dellavedova v Delage | Pierre Delage | lay | taken | 4.80 | £13.16 | won | +£12.89 | 9830 | bet |
-| tennis | 05:09 | Mu Tzeng v Chia Tsao | Chia Tsao | back | taken | 1.12 | £50.00 | open | - | 449 | bet |
+| tennis | 05:09 | Mu Tzeng v Chia Tsao | Chia Tsao | back | taken | 1.12 | £50.00 | won | +£5.88 | 449 | bet |
 | football | 05:46 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | offered | 2.54 | £32.47 | open | - | 66825 | bet |
 | football | 06:00 | Hang Yuen FC v Taipower | Yes | back | taken | 1.78 | £28.36 | open | - | 3337 | trade |
 | football | 06:00 | Hang Yuen FC v Taipower | Over 1.5 Goals | lay | taken | 1.28 | £35.00 | open | - | 66004 | bet |
+| football | 06:14 | Garhwal FC v Hindustan FC | Over 0.5 Goals | lay | offered | 1.31 | £1.08 | open | - | 56334 | bet |
+| football | 06:20 | Garhwal FC v Hindustan FC | Over 0.5 Goals | lay | taken | 1.31 | £7.57 | open | - | 2037 | bet |
+| football | 06:20 | Garhwal FC v Hindustan FC | Over 1.5 Goals | lay | taken | 1.15 | £333.33 | open | - | 64615 | bet |
+| football | 06:25 | Hang Yuen FC v Taipower | Under 3.5 Goals | back | offered | 1.46 | £37.69 | open | - | 63937 | bet |
+| football | 06:25 | Hang Yuen FC v Taipower | Over 3.5 Goals | lay | offered | 3.20 | £22.73 | open | - | 66458 | bet |
+| football | 06:36 | Hang Yuen FC v Taipower | Under 2.5 Goals | back | offered | 2.20 | £10.00 | open | - | 57176 | bet |
 
-Today's total: -£364.10 on 60 settled of 65 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£358.22 on 61 settled of 71 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£70.24, bank now £1,824.07, skipped 2,654.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£364.10 on 60 settled, £1,631 staked (-22.3 per £100), 5 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,722.36 on 4,343 settled, £130,777 staked (-6.7 per £100). [790: a total of 140 losing rules, not one rule: 33 have a clinic row (reports/clinic_779.md), 107 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£358.22 on 61 settled, £1,681 staked (-21.3 per £100), 10 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,716.48 on 4,344 settled, £130,827 staked (-6.7 per £100). [790: a total of 139 losing rules, not one rule: 33 have a clinic row (reports/clinic_779.md), 106 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 0 paper trades on 2026-12-09, +£0.00 settled; since start 127, +£167.80; gate 127 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves +£321.39 / -£153.59).
