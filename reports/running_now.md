@@ -57,3 +57,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 796 started 07:32 UTC 08 Dec: events fix session: 1
 797 queued (two-slot queue) 11:18 UTC 08 Dec: rule 797 in brief: 1 | trader session alive: 2 | queue: 2026-12-08 11:16:01 alive 0 queued 0 started 0 
 798 queued (two-slot queue) 07:34 UTC 09 Dec: test session alive: 2 | queue: 2026-12-09 07:32:01 alive 0 queued 0 started 0 
+799 started 07:48 UTC 09 Dec: rule 799 in brief: 1 | recon session: 1
