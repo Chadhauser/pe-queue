@@ -56,3 +56,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 795 started 05:34 UTC 08 Dec: mismatch session: 1 | other sessions: 1796707814134_run_chaser_asset_fair_racing.job.rc run_chaser_asset_fair_racing.sh run_improver.sh run_mm795.sh signal  | last ended: chaser job zero_M765_FB3 session ended 2026-12-07 20:39 exit 0;chaser job bare_losers session ended 2026-12-07 20:58 exit 0;chaser job thin_rules session ended 2026-12-07 21:22 exit 0;
 796 started 07:32 UTC 08 Dec: events fix session: 1
 797 queued (two-slot queue) 11:18 UTC 08 Dec: rule 797 in brief: 1 | trader session alive: 2 | queue: 2026-12-08 11:16:01 alive 0 queued 0 started 0 
+798 queued (two-slot queue) 07:34 UTC 09 Dec: test session alive: 2 | queue: 2026-12-09 07:32:01 alive 0 queued 0 started 0 
