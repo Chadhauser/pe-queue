@@ -1,5 +1,5 @@
 ALL RECORDING, nothing needs you
-As of 09 Dec 07:11 UK. The asker checks 82 things every 5 min, plus 44 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 09 Dec 07:31 UK. The asker checks 82 things every 5 min, plus 44 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 8.2 GB at 05:53Z; biggest process 2.3 GB (papertrader.py) at 00:06Z; kills: 0 server-wide, 0 inside a capped box; swap 2.0 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 5 breakdowns (0 critical, 5 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: gridrec 39 min. Missed target: none.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, v3_recorder, xgstats.
@@ -26,11 +26,11 @@ COULD NOT FIX
 - none
 
 NEXT 3 HOURS
-- football: 18 events start (first 08:30). Recorded now, of those inside each feed's window: fast stream 6/6; order book 7/7
+- football: 18 events start (first 08:30). Recorded now, of those inside each feed's window: fast stream 6/6; order book 18/18
 - tennis: 17 events start (first 08:00). Recorded now, of those inside each feed's window: tennis prices 17/17
-- cricket: 3 events start (first 07:30). Recorded now, of those inside each feed's window: cricket prices 3/3
+- cricket: 2 events start (first 08:00). Recorded now, of those inside each feed's window: cricket prices 2/2
 - In play now (football match odds): fast stream 2/2; order book 2/2
-- For information (they do not list every match): Smarkets 0/18; Matchbook 3/18
+- For information (they do not list every match): Smarkets 0/18; Matchbook 3/18; live facts 4/4
 - Kick-offs in the last 3 h: 2 of 2 football matches had a stream price at the off (2 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
@@ -46,4 +46,4 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 45/100 connections, up since 09 Dec 06:01; disk 569 GB free; memory 12.2 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 05:31.
+Checks: database 45/100 connections, up since 09 Dec 06:01; disk 569 GB free; memory 12.3 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 05:31.
