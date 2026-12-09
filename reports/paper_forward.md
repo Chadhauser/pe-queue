@@ -1,4 +1,4 @@
-# Forward paper - Wednesday 09 December 2026, 11:12 UTC
+# Forward paper - Wednesday 09 December 2026, 11:22 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-09 10:47 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - WATCH-1: forward 133 of 1000, +£140.53, +3.1 per £100, halves +17.9 / -9.4, 3 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear)
@@ -17,7 +17,7 @@ Wide book restarted 07 Dec 2026 19:50 UK (order 792); trades and totals count fr
 
 Counted from the paper trades (grid.paper_trades), written every 10 minutes from the day's recorded prices by the same one test. Proof gate: the way's bar of settled paper orders (1,000 for a way that backs selections priced 5.0 or longer, 100 for every other way), profit after commission overall and in each half, in line with the test, then Peter's yes. The same bet given by two ways is counted for each way. Paper only.
 
-**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 8 paper trades on 2026-12-09, -£27.27 settled; since start 135, +£140.53; gate 133 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£371.32 / -£230.79).
+**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 11 paper trades on 2026-12-09, -£27.27 settled; since start 138, +£140.53; gate 133 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£371.32 / -£230.79).
 
 Stopped by rule 799 (forward far below its test; whole test family; records kept): 18 rules: Way 10881, Way 10882, Way 10883, Way 10902, Way 10903, Way 10904, Way 11016, Way 11017, Way 11018, Way 11022, Way 11023, Way 11024, Way 11028, Way 11029, Way 11030, Way 11037, Way 11038, Way 11039. Table: reports/test_v_forward.md.
 

@@ -39,10 +39,10 @@ Search book: 17 rules on paper, 158 settled today; 1 promoted to the shortlist s
 | football | 09:58 | Seoul E-Land FC v Gwangju FC | Under 1.5 Goals | back | taken | 3.75 | £43.42 | lost | -£37.47 | 65560 | trade | pre-match \| +2.4 \| - |
 | football | 09:58 | Kashima v Cerezo Osaka | Under 1.5 Goals | back | taken | 4.80 | £11.09 | lost | -£6.46 | 65560 | trade | pre-match \| -2.3 \| - |
 | football | 10:00 | Persekabpas Pasuruan v Persipal FC | Under 2.5 Goals | back | taken | 1.22 | £50.00 | won | +£10.78 | 924 | bet | none \| - \| - |
-| football | 10:50 | Kolos Kovalyovka v Polissya Zhytomyr | Yes | lay | taken | 2.40 | £35.71 | open | - | 3511 | bet | not stamped yet |
-| football | 10:50 | Bangkok FC v Buriram Utd | Yes | lay | taken | 2.06 | £7.78 | open | - | 3511 | bet | not stamped yet |
-| football | 10:50 | Siarka Tarnobrzeg v Stal Rzeszow | No | lay | taken | 2.48 | £33.78 | open | - | 3511 | bet | not stamped yet |
-| football | 10:50 | Mahasarakham Sam Bai Tao FC v Chiangrai Utd | No | lay | taken | 2.50 | £18.37 | open | - | 3511 | bet | not stamped yet |
+| football | 10:50 | Kolos Kovalyovka v Polissya Zhytomyr | Yes | lay | taken | 2.40 | £35.71 | open | - | 3511 | bet | pre-match \| -0.3 \| - |
+| football | 10:50 | Bangkok FC v Buriram Utd | Yes | lay | taken | 2.06 | £7.78 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Siarka Tarnobrzeg v Stal Rzeszow | No | lay | taken | 2.48 | £33.78 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Mahasarakham Sam Bai Tao FC v Chiangrai Utd | No | lay | taken | 2.50 | £18.37 | open | - | 3511 | bet | pre-match \| - \| - |
 
 Today's total: -£0.78 on 17 settled of 30 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£114.02, bank now £1,780.28, skipped 2,737.
@@ -56,4 +56,4 @@ Search book day figure (body only, order 801): -£991.66 on 158 settled bets, ea
 |---|---|---|---|---|
 | goals lay, before the off | 23 | -73.3 | signal none: 23 bets, -73.3; fair price said value on 13% of priced bets | stamped (signal, fair price, form, match now); filter test in reports/gate_800.md; clinic (rule 779) for each losing rule |
 | goals lay, in play | 19 | -47.2 | signal NORMAL: 12 bets, -45.2; fair price said value on 62% of priced bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
-**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 8 paper trades on 2026-12-09, -£27.27 settled; since start 135, +£140.53; gate 133 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£371.32 / -£230.79).
+**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 11 paper trades on 2026-12-09, -£27.27 settled; since start 138, +£140.53; gate 133 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£371.32 / -£230.79).
