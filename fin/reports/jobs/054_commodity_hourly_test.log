@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/root/pe-finq/repo/fin/league/engine.py", line 158, in <module>
+    run_A(od) if m == 'A' else run_A(od, fut=True) if m == 'F' else run_24(od, m)
+                                                                    ^^^^^^^^^^^^^
+  File "/root/pe-finq/repo/fin/league/engine.py", line 149, in run_24
+    X = pd.concat(rows); cn = ctx.columns[0]; X[cn] = ctx[cn].reindex(X.index).values; X = X.reset_index(drop=True)
+                              ^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'columns'
+exit=0 secs=17
