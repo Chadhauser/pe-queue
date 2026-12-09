@@ -1,8 +1,3 @@
-2026-12-07 09:31:00 K2 entry started
-2026-12-07 09:31:08 K2 gap source: official open; 34 first-pass names, 5 qualify
-2026-12-07 09:31:10 K2 scanned 1627 legs [('CHPT', 'sell'), ('ADTN', 'sell'), ('FWDI', 'buy'), ('HNRG', 'buy'), ('UNIT', 'sell')]
-2026-12-07 09:35:05 ORB sell 38 QQQ ~644.86 stop 647.49 target 618.61 -> 200
-2026-12-07 09:35:08 POST /orders -> 403 {'available': '0', 'code': 40310000, 'existing_qty': '22', 'held_for_orders': '22', 'message': 'insufficient qty available for order (requested: 50, available: 
 2026-12-07 09:35:12 POST /orders -> 403 {'available': '0', 'code': 40310000, 'existing_qty': '12', 'held_for_orders': '12', 'message': 'insufficient qty available for order (requested: 50, available: 
 2026-12-07 09:38:23 ORB PROTECT fill 644.216842 risk 1.25x planned, kept 30 of 38 shares, stop/target order -> 200
 2026-12-07 15:00:05 M7B no signal -0.81%
@@ -58,3 +53,8 @@
 2026-12-09 09:35:06 ORB buy 24 QQQ ~650.56 stop 646.54 target 690.76 -> 200
 2026-12-09 09:35:16 ORB PROTECT fill 650.954583 risk 1.10x planned, kept 22 of 24 shares, stop/target order -> 200
 2026-12-09 15:00:05 M7B no signal +0.40%
+2026-12-09 15:50:03 K4 exit DBI
+2026-12-09 15:50:05 K4 exit GOSS
+2026-12-09 15:51:15 K4 new ['WATT', 'AIIO', 'GLSI', 'TMS', 'OPTX', 'SPIR', 'CHRN', 'WW', 'ASPN', 'INSG']
+2026-12-09 15:52:01 K7 exit STOK
+2026-12-09 15:52:02 K7 exit TGLS
