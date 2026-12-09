@@ -1,6 +1,6 @@
 # Paper trades 2026-12-09 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-09 02:41 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-09 03:42 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - WATCH-1: forward 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear), 127 of 1000, +167.80 per £100, halves +3.8, +16.1 / -6.4 days
 - Way 3511: forward 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1), 321 of 100 (count met, but on 3 days only: halves not yet a fair test), +1084.40 per £100, halves +9.7, +9.6 / +9.8 days
 - M765-FB1: forward 4,875 matches 2024-26, +1.8, 26 of 100, -13.05 per £100, halves -5.0, +18.1 / -28.2 days
@@ -9,7 +9,7 @@
 - 784 draw offer: forward 128 unseen recorded-day orders, +8.7 (luck line 14.2: NOT clear), judgement only, - per £100, halves -, - days
 - Quiet-call trade: not built; -
 
-Search book: 243 rules on paper, 21 settled today, today's result -£138.18; 1 promoted to the shortlist so far.
+Search book: 243 rules on paper, 22 settled today, today's result -£188.18; 1 promoted to the shortlist so far.
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -37,7 +37,7 @@ Search book: 243 rules on paper, 21 settled today, today's result -£138.18; 1 p
 | football | 01:05 | America de Cali S.A v Atletico Bucaramanga | Atletico Bucaramanga | back | taken | 3.95 | £35.84 | closed at 4.00, waiting for the result | - | 11410 | trade |
 | football | 01:05 | Millonarios v Deportivo Cali | Over 1.5 Goals | lay | taken | 1.49 | £102.04 | lost | -£50.00 | 69793 | trade |
 | football | 01:05 | Millonarios v Deportivo Cali | Millonarios | back | taken | 1.23 | £50.00 | open | - | 70646 | trade |
-| football | 01:05 | Millonarios v Deportivo Cali | Over 3.5 Goals | lay | offered | 4.80 | £5.71 | open | - | 70078 | bet |
+| football | 01:05 | Millonarios v Deportivo Cali | Over 3.5 Goals | lay | offered | 4.80 | £5.71 | lost | -£50.00 | 70078 | bet |
 | football | 01:09 | Millonarios v Deportivo Cali | Over 2.5 Goals | back | offered | 2.38 | £41.06 | won | +£55.54 | 64449 | bet |
 | football | 01:13 | America de Cali S.A v Atletico Bucaramanga | America de Cali S.A | back | taken | 2.06 | £50.00 | open | - | 11932 | bet |
 | football | 01:13 | America de Cali S.A v Atletico Bucaramanga | The Draw | lay | taken | 3.85 | £17.54 | open | - | 11924 | bet |
@@ -57,8 +57,8 @@ Search book: 243 rules on paper, 21 settled today, today's result -£138.18; 1 p
 | football | 01:20 | Carlos Mannucci v Union Comercio | No | lay | taken | 2.32 | £2.02 | open | - | 3511 | bet |
 | football | 01:24 | Carlos Mannucci v Union Comercio | Under 0.5 Goals | back | offered | 3.25 | £1.73 | lost | -£1.73 | 65297 | bet |
 | football | 01:24 | Carlos Mannucci v Union Comercio | Over 1.5 Goals | lay | offered | 1.36 | £1.00 | lost | -£0.36 | 66305 | bet |
-| football | 01:26 | Millonarios v Deportivo Cali | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | lost | -£50.00 | 10881 | trade |
 | football | 01:26 | Millonarios v Deportivo Cali | Under 1.5 Goals | back | taken | 7.60 | £2.50 | lost | -£2.50 | 11016 | trade |
+| football | 01:26 | Millonarios v Deportivo Cali | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | lost | -£50.00 | 10881 | trade |
 | football | 01:26 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 1.34 | £147.06 | open | - | 10881 | trade |
 | football | 01:26 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 3.95 | £35.60 | open | - | 11016 | trade |
 | football | 01:46 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 2.50 | £38.98 | closed at 1.87, waiting for the result | - | 11022 | trade |
@@ -70,10 +70,11 @@ Search book: 243 rules on paper, 21 settled today, today's result -£138.18; 1 p
 | football | 02:10 | America de Cali S.A v Atletico Bucaramanga | The Draw | both sides | offered | 4.80 | £13.16 | closed at 4.80, waiting for the result | - | 311 | trade |
 | tennis | 02:15 | Magadan v Gomez | Alan Magadan | back | taken | 1.23 | £50.00 | open | - | 449 | bet |
 | football | 02:35 | Carlos Mannucci v Union Comercio | Over 2.5 Goals | back | taken | 1.27 | £2.99 | open | - | 1167 | bet |
-| football | 02:36 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 1.34 | £147.06 | open | - | 10902 | trade |
-| football | 02:36 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 4.00 | £2.02 | open | - | 11037 | trade |
+| football | 02:36 | America de Cali S.A v Atletico Bucaramanga | Under 1.5 Goals | back | taken | 4.00 | £2.02 | closed at 2.76, waiting for the result | - | 11037 | trade |
+| football | 02:36 | America de Cali S.A v Atletico Bucaramanga | Over 1.5 Goals | lay | taken | 1.34 | £147.06 | closed at 1.56, waiting for the result | - | 10902 | trade |
+| football | 02:54 | America de Cali S.A v Atletico Bucaramanga | Under 2.5 Goals | back | taken | 1.16 | £50.00 | closed at 1.17, waiting for the result | - | 11680 | trade |
 
-Today's total: -£138.18 on 21 settled of 59 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£97.35, bank now £1,796.95, skipped 2,653.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£138.18 on 21 settled, £608 staked (-22.7 per £100), 38 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,496.44 on 4,304 settled, £129,754 staked (-6.5 per £100).
+Today's total: -£188.18 on 22 settled of 60 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£97.35, bank now £1,796.95, skipped 2,654.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£188.18 on 22 settled, £630 staked (-29.9 per £100), 38 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,546.44 on 4,305 settled, £129,776 staked (-6.6 per £100).
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 0 paper trades on 2026-12-09, +£0.00 settled; since start 127, +£167.80; gate 127 of 1,000 settled (it sometimes backs at 5.0 or longer) on 2 of 5 days (halves +£321.39 / -£153.59).
