@@ -642,3 +642,5 @@
 2026-12-09T03:40 BREAK: small bites DRIFT_FADE k3 H10 marked PASS: history test £-0.85 per £100: paper is not in line with it (nightly email, 795)
 2026-12-09T03:40 BREAK: research session over the 3 GB memory line on 2026-12-08 (sim.py, 3.02 GB): research must work in blocks under 2.5 GB (nightly email, 795)
 2026-12-09T09:58 BREAK: placer (dry) stopped for the UK day 2026-12-09: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+
+- 2026-12-09T19:20 fin: ranking test built (fin/league/slow_rank.py): commodities and metals, currencies against the dollar, share indices; strongest fifth against weakest fifth, held for days, real spread plus the broker's own nightly financing. Smoke test on random prices: 90 ways, 0 passing. Job fin 050.
