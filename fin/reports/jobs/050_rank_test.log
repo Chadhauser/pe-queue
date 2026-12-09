@@ -1,0 +1,45 @@
+financing rates held for 117 of 117 markets
+share indices: 18 markets, 3716 days 2012-06-03 to 2026-12-03, buy 3 and sell 3, broker financing quoted for 18
+currencies against the dollar: 20 markets, 3767 days 2012-06-03 to 2026-12-03, buy 4 and sell 4, broker financing quoted for 20
+commodities and metals: 12 markets, 3744 days 2012-06-03 to 2026-12-03, buy 2 and sell 2, broker financing quoted for 12
+
+ways tested 90 | passing 0 | positive after costs in both halves 6
+(yearly figures are percent a year on the money in the positions, after spread and financing; financing uses the rates the broker quotes today)
+
+                        group  look  hold                                 way     t  half1  half2  year_pct  gross_pct  worst_fall_pct  usd_month_100k  months  passes
+       commodities and metals   120     5 buy the weakest, sell the strongest  0.86    8.7    0.4       4.5        8.1           -71.7             376     170   False
+       commodities and metals    60    20 buy the weakest, sell the strongest  0.86    4.9    3.9       4.4        8.3           -48.8             365     172   False
+       commodities and metals   120    20 buy the weakest, sell the strongest  0.82    7.6    0.8       4.2        6.5           -61.8             348     169   False
+       commodities and metals   120    10 buy the weakest, sell the strongest  0.82    7.3    1.1       4.2        7.1           -66.0             352     169   False
+       commodities and metals    60    10 buy the weakest, sell the strongest  0.45    2.6    2.0       2.3        6.8           -56.8             189     172   False
+       commodities and metals   250    20 buy the weakest, sell the strongest  0.41    4.2    0.2       2.2        3.3           -77.8             182     163   False
+       commodities and metals   250    10 buy the weakest, sell the strongest  0.15   -0.2    1.9       0.8        2.2           -79.5              68     163   False
+currencies against the dollar   250    10 buy the weakest, sell the strongest  0.07    0.9   -0.8       0.1       -1.5           -11.6               5     164   False
+currencies against the dollar   250    20 buy the weakest, sell the strongest  0.05    0.7   -0.6       0.0       -1.7           -12.0               4     163   False
+       commodities and metals   250     5 buy the weakest, sell the strongest -0.08   -2.0    1.2      -0.4        1.5           -86.5             -36     164   False
+                share indices    20    20 buy the weakest, sell the strongest -0.09    0.4   -0.6      -0.1        2.4           -24.2             -10     174   False
+       commodities and metals    60     5 buy the weakest, sell the strongest -0.14   -0.5   -0.9      -0.7        4.7           -77.0             -58     172   False
+currencies against the dollar   250     5 buy the weakest, sell the strongest -0.14    0.6   -0.9      -0.1       -1.4           -12.3             -11     164   False
+                share indices    60    10 buy the weakest, sell the strongest -0.17   -1.1    0.5      -0.3        2.5           -25.9             -25     172   False
+
+best per group:
+                        group  look  hold                                 way     t  half1  half2  year_pct  gross_pct  worst_fall_pct  usd_month_100k  months  passes
+       commodities and metals   120     5 buy the weakest, sell the strongest  0.86    8.7    0.4       4.5        8.1           -71.7             376     170   False
+       commodities and metals    60    20 buy the weakest, sell the strongest  0.86    4.9    3.9       4.4        8.3           -48.8             365     172   False
+currencies against the dollar   250    10 buy the weakest, sell the strongest  0.07    0.9   -0.8       0.1       -1.5           -11.6               5     164   False
+currencies against the dollar   250    20 buy the weakest, sell the strongest  0.05    0.7   -0.6       0.0       -1.7           -12.0               4     163   False
+                share indices    20    20 buy the weakest, sell the strongest -0.09    0.4   -0.6      -0.1        2.4           -24.2             -10     174   False
+                share indices    60    10 buy the weakest, sell the strongest -0.17   -1.1    0.5      -0.3        2.5           -25.9             -25     172   False
+---- broker financing, a sample (yearly; negative = you pay)
+EUR_USD {'long': -0.0299, 'short': 0.0099}
+USD_JPY {'long': 0.0246, 'short': -0.0448}
+USD_TRY {'long': -0.3534, 'short': 0.2514}
+USD_MXN {'long': -0.0307, 'short': 0.0077}
+XAU_USD {'long': -0.0615, 'short': 0.0364}
+WTICO_USD {'long': 0.164, 'short': -0.214}
+WHEAT_USD {'long': -0.1705, 'short': 0.0899}
+NATGAS_USD {'long': -1.27, 'short': 1.22}
+SUGAR_USD {'long': -0.146, 'short': 0.096}
+NAS100_USD {'long': -0.0641, 'short': 0.0141}
+SPX500_USD {'long': -0.0641, 'short': 0.0141}
+exit=0 secs=5
