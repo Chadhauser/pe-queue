@@ -20,8 +20,8 @@
 | 2026-12-08 | ORCL | sell | 25 | 97.37 | 98.95 | time | -39.5 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-08 | GME | sell | 98 | 25.469183 | 24.96 | time | 49.9 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-08 | XOM | sell | 15 | 163.202667 | 163.061333 | time | 2.12 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-09 | JD | buy | 94 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-09 | TLT | buy | 30 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-09 | RIVN | buy | 213 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-09 | COIN | buy | 23 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-09 | MSTR | buy | 36 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-09 | JD | buy | 94 | 26.59 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-09 | TLT | buy | 30 | 80.733 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-09 | RIVN | buy | 213 | 11.64 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-09 | COIN | buy | 23 | 106.56 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-09 | MSTR | buy | 36 | 68.48 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
