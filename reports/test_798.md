@@ -1,34 +1,35 @@
-# 798: the league test that scored losers as winners (PART 1 of 5: the flaw. Parts 2-5 follow in this file)
-9 Dec 2026, Builder. Paper and research only. No order calls, nothing in /root/pe-real touched.
+# 798: the league test that scored losers as winners - flaw, fix, every passer re-run (9 Dec 2026, Builder; paper and research only)
 
-**Bottom line.** There are two flaws, and neither is forward paper's fault: on 8 Dec the test and forward paper give the SAME orders.
-1. **Offers (way 4124, the correct-score family): the test fills orders that were never matched.** `onetest.py` line 58-59 sets "money traded" on book and in-play-poll rows to the WHOLE market's new money ÷ number of runners. `through()` (line 200-204) then counts that money as a fill whenever the runner's last traded price sits above our price, even when that price is hours old. On 8 Dec, 145 of the 274 test fills (53%) were rows where nothing traded on that runner. Over 37 days, 2,877 of 5,362 fills were like this.
-2. **Lays of heavy favourites (way 10883 and its five siblings): prices and results are right, but the pass bar lets luck through.** The +23.8 rests on 7 lays at 1.05-1.10 that came in, each paying £490-£980 on £50 risked (4.5 were expected; about a 1-in-6 chance of 7 or more). t = 1.3. `onetest.verdict()` line 525-527 passes anything with 300 orders and two positive halves. It has no luck line, and it does not treat a lay at 1.05 as what it is: a back of the other side at about 21, an outsider.
+**Bottom line.** Three faults in the test, all fixed at source with known-answer tests. Passers fall from **363 to 19**; **226 ways are off paper** as "failed the corrected test". Forward paper was right; the test was wrong.
+**FLAGGED, not removed:** pinned shortlist way 3511 now FAILS the corrected test (+1.05 per £100 on 2,791 test orders, t 0.6 by day; its forward record is +10.0 on 323 orders, but over 4 days only). Peter's pin keeps it on paper. Bench, M765 maps, WATCH-1, 784 and L2 do not use the faulty code: unchanged.
 
-| Check, 20 orders each (way 10883) | Forward 8 Dec | Test on the same day |
-|---|---|---|
-| Same matches | 124 / 124 | 124 / 124 |
-| Price = price on the tape at that second (stream_ticks) | 20 / 20 | 124 / 124 equal to forward |
-| Result = Betfair settlement, consistent with the correct-score winner | 20 / 20 | 124 / 124 equal to forward; older days: check running, in Part 4 |
-| Clock: "10 minutes" = 10 min after the first in-play quote, in both | same | same |
-| £ on the 124 orders | -£1,390 | -£1,390 |
+| Fault | File and line | What it did | Fixed |
+|---|---|---|---|
+| 1. Phantom offer fills | onetest.py 58-59, 200-204 | Counted the whole market's money ÷ runners, on a stale last-traded price, as a fill: 53% of correct-score fills (Lech Poznan 0-3 at 110, +£5,341, never traded) | Only the selection's own traded money on the stream fills an order |
+| 2. No luck line | onetest.verdict 525-527 | 300 orders and two plus halves = pass. Way 10883: +23.8 came from 7 lays at 1.05-1.10 landing (4.5 expected), t 1.3 | A pass now needs 2.0 standard errors by day as well |
+| 3. Smarkets losers dropped | cache.py load_xx | Result rows hold every winner but only some losers; the loader dropped the rest (26% winners against the true 16.7%) | A selection with no result in a settled market is a loser. All 35 Smarkets days rebuilt (old files in cache_bak798) |
 
-| Way 10883, test days, by lay price | Orders | Under won | Price said | £ per £100 |
-|---|---|---|---|---|
-| 1.01-1.10 | 67 | 7 | 4.5 | +150 |
-| 1.10-1.30 | 122 | - | - | +22 |
-| 1.30-2.50 | 204 | - | - | -12 |
-| Forward 1.01-1.10 | 24 | 0 | 1.5 | -100 |
+| Check | Result |
+|---|---|
+| 10883 forward v tape: 20 prices, 20 results (Betfair, consistent with the correct score) | 20/20, 20/20 |
+| 10881 forward exits v tape (price and money on offer) | 20/20 |
+| Test v forward, 8 Dec, all six over/under 1.5 ways and 4124 | identical orders and £ (one 11017 exit missed by forward: £3.58) |
+| Known-answer tests (test_798.py: 22 hand-worked, incl. Como 0-2 £15.02 / +£2,340.42; Atalanta +£4,851.12; Brighton +£980) | 22/22 PASS; the old code fails them |
+| Existing suites: test_known 212, test_778, 775, 791, paper_blocks, finish_line | all PASS |
 
-| Way 4124 (offer to back a correct score at 10+) | Test as it is | Real trades only |
-|---|---|---|
-| Fills, 20 Nov-8 Dec | 5,362 | 2,773 |
-| Biggest win, Lech Poznan 0-3 at 110 | +£5,341 | not filled: the runner's own matched money stayed at £31.56 the whole time |
-| Atalanta v Inter "Any Other Draw" at 250 | £50 filled, +£12,201 | about £20 really traded through 250 |
-| Como v Cremonese 0-2 at 160 | £26.22 filled | £15.02 |
-| Whole way, per £100 | +33.4 (t 1.1) | top 10 wins removed: -30.8 |
-| 8 Dec: test against forward | 127 shared orders, same prices and results, both -£877 | - |
+| Family (before -> after passers) | Before | After | Rule 790: what it was -> corrected test -> verdict |
+|---|---|---|---|
+| Over/under 1.5 taken (10881-3, 11016-8 = ONE bet) | 52 | 2 | lay over / back under at 10 min, 3 exits, both sides tried -> +22 per £100 but t 1.2-1.9 -> LEFT: luck, forward -30 |
+| Correct score offered/taken (4124, 2716) | 21 | 0 | back outsiders -> real fills 1,414 orders, +60 per £100 but t 1.4 (a few long-shot wins) -> LEFT |
+| Smarkets winner+goals / winner+both score | 40 | 0 | back every selection -> 2058: +48.0 to -0.6; 3975: +58.7 to -12.4 -> LEFT: survivors only |
+| Match odds (Betfair + Matchbook) | 75 | 6 | 3 Matchbook ways (one bet) + 11811, 11857, 27017 survive at t 2.0-2.9 |
+| Racing win | 34 | 2 | 57491, 58667 (one bet) survive at t 2.0-2.3 |
+| Over/under 2.5 | 24 | 4 | 691, 924, 9082, 27050 survive at t 2.2-2.4 |
+| First goal scorer (5 ways = one bet) | 6 | 5 | +31 per £100, t 2.2-2.4; results complete (2,833/2,833), so it stays a candidate |
+| Every other family | 111 | 0 | all fail; clinic takes each in its nightly cycle (due by 14 Dec) |
 
-Commission: 2% of net market winnings, correct in both (`settle()`, line 29-38).
-Does this move us closer to real money? Yes, by stopping losses: about -£6,800 of yesterday's -£8,575 came from ways that only passed because of these two flaws.
-NEXT, in this session: Part 2 fixes `through()` so only the runner's own traded money counts, and adds a luck line and the outsider rule for short lays to `verdict()`. Then every paper way and every passer is re-run.
+**One bet, one row (Part 3), live now:** paper_breakdown.md opens with one headline, each distinct bet once. A lay of Over equals a back of Under, and any exit counts once. Since the restart: -£7,672 on 3,891 bets (the old count, -£8,820 on 4,349, held 458 copies). The six over/under ways are now one row, -£1,353, instead of about -£6,800.
+**L2-U25-LAYOFFER (Part 5):** 5 forward orders (all lost, -£12) from 114 qualifying goals on 8 Dec after the freeze. On 7 Dec (a test day) the same funnel gave 11 from 130, so this is not a breakdown. Most goals drop out because the offer is not matched in 60 s (45), or Over 2.5 has already won (26). 9 Dec is processed tomorrow at 03:00 UTC by design.
+**Pounds a month (797), survivors at the £50 cap, each bet once:** first goal scorer ~£2,340; Matchbook match odds ~£2,110; 11857 £1,725; 11811 £1,476; racing £1,314; over/under 2.5 £660-845 each. These are test figures that now clear t 2.0, but not a luck line counting every way searched: they are candidates until forward paper confirms. Uncapped figures were not computed this session.
+**Closer to real money?** Yes, by cutting losses: about 226 noise ways stop writing paper losses. Next (started): the league loop re-tests the Smarkets ways on the rebuilt files and the clinic takes the failed families. Due 10 Dec: the luck line across every way searched, not just per way.
+Behaviour changes to note: Smarkets and Matchbook offers can no longer fill (that feed has no per-selection traded money), and the headline totals drop because copies now count once.
