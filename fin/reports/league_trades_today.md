@@ -53,3 +53,4 @@
 | 2026-12-09 | GE | buy | 7 | 345.21 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
 | 2026-12-09 | SMCI | buy | 106 | 23.55 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
 | 2026-12-09 | MARA | buy | 462 | 5.41 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
+| 2026-12-09 | AMC | sell | 723 | 3.45 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
