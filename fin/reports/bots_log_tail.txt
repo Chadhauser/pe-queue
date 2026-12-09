@@ -1,4 +1,3 @@
-2026-12-07 09:30:07 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-07 09:31:00 K2 entry started
 2026-12-07 09:31:08 K2 gap source: official open; 34 first-pass names, 5 qualify
 2026-12-07 09:31:10 K2 scanned 1627 legs [('CHPT', 'sell'), ('ADTN', 'sell'), ('FWDI', 'buy'), ('HNRG', 'buy'), ('UNIT', 'sell')]
@@ -58,3 +57,4 @@
 2026-12-09 09:31:07 K2 scanned 1627 legs [('MAMA', 'buy')]
 2026-12-09 09:35:06 ORB buy 24 QQQ ~650.56 stop 646.54 target 690.76 -> 200
 2026-12-09 09:35:16 ORB PROTECT fill 650.954583 risk 1.10x planned, kept 22 of 24 shares, stop/target order -> 200
+2026-12-09 15:00:05 M7B no signal +0.40%
