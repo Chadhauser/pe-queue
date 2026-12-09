@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 17 rules on paper, 321 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 17 rules on paper, 337 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -141,16 +141,16 @@ Search book: 17 rules on paper, 321 settled today; 1 promoted to the shortlist s
 | football | 19:28 | St. Patrick's Athletic U19 v Tallinna FC Flora U19 | The Draw | lay | taken | 4.10 | £5.47 | lost | -£16.96 | 11811 | bet | pre-match \| - \| - |
 | football | 19:28 | St. Patrick's Athletic U19 v Tallinna FC Flora U19 | Under 1.5 Goals | back | taken | 3.90 | £2.00 | won | +£0.36 | 65560 | trade | pre-match \| - \| - |
 | football | 19:33 | Verona v Calcio Avellino SSD | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | NORMAL 23% (31s) \| +1.6 \| - |
-| football | 19:35 | Lincoln v Stoke | No | lay | taken | 2.04 | £3.00 | open | - | 3511 | bet | pre-match \| -4.9 \| - |
-| football | 19:35 | Preston v Portsmouth | No | lay | taken | 2.10 | £13.10 | open | - | 3511 | bet | pre-match \| -7.8 \| - |
+| football | 19:35 | Lincoln v Stoke | No | lay | taken | 2.04 | £3.00 | lost | -£3.12 | 3511 | bet | pre-match \| -4.9 \| - |
+| football | 19:35 | Preston v Portsmouth | No | lay | taken | 2.10 | £13.10 | lost | -£14.41 | 3511 | bet | pre-match \| -7.8 \| - |
 | football | 19:35 | Gateshead v FC Halifax Town | No | lay | taken | 2.54 | £32.47 | won | +£31.82 | 3511 | bet | pre-match \| - \| - |
 | football | 19:35 | Derby v Bristol City | No | lay | taken | 2.06 | £3.00 | lost | -£3.18 | 3511 | bet | pre-match \| -6.6 \| - |
+| football | 19:43 | Preston v Portsmouth | The Draw | lay | taken | 3.30 | £21.74 | won | +£21.30 | 11811 | bet | pre-match \| +3.2 \| - |
+| football | 19:43 | Lincoln v Stoke | The Draw | lay | taken | 3.60 | £19.23 | won | +£18.85 | 11811 | bet | pre-match \| +0.8 \| - |
+| football | 19:43 | Scunthorpe v AFC Fylde | The Draw | lay | taken | 4.50 | £14.29 | won | +£14.00 | 11811 | bet | pre-match \| +0.6 \| - |
+| football | 19:43 | Gateshead v FC Halifax Town | The Draw | lay | taken | 4.80 | £13.16 | lost | -£50.00 | 11811 | bet | pre-match \| - \| - |
 | football | 19:43 | Derby v Bristol City | The Draw | lay | taken | 3.40 | £20.83 | won | +£20.42 | 11811 | bet | pre-match \| +2.1 \| - |
-| football | 19:43 | Yeovil v Wealdstone | The Draw | lay | taken | 4.40 | £14.71 | open | - | 11811 | bet | pre-match \| +0.0 \| - |
-| football | 19:43 | Gateshead v FC Halifax Town | The Draw | lay | taken | 4.80 | £13.16 | open | - | 11811 | bet | pre-match \| - \| - |
-| football | 19:43 | Lincoln v Stoke | The Draw | lay | taken | 3.60 | £19.23 | open | - | 11811 | bet | pre-match \| +0.8 \| - |
-| football | 19:43 | Scunthorpe v AFC Fylde | The Draw | lay | taken | 4.50 | £14.29 | open | - | 11811 | bet | pre-match \| +0.6 \| - |
-| football | 19:43 | Preston v Portsmouth | The Draw | lay | taken | 3.30 | £21.74 | open | - | 11811 | bet | pre-match \| +3.2 \| - |
+| football | 19:43 | Yeovil v Wealdstone | The Draw | lay | taken | 4.40 | £14.71 | lost | -£50.00 | 11811 | bet | pre-match \| +0.0 \| - |
 | football | 19:50 | Stuttgart v Lille | Ermedin Demirovic | back | taken | 6.40 | £50.00 | lost | -£50.00 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Lask Linz v Fenerbahce | Vedat Muriqi | back | taken | 6.00 | £12.44 | lost | -£12.44 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | PSV v Atletico Madrid | Ricardo Pepi | back | taken | 9.00 | £41.11 | lost | -£41.11 | 65152 | trade | pre-match \| - \| - |
@@ -159,23 +159,23 @@ Search book: 17 rules on paper, 321 settled today; 1 promoted to the shortlist s
 | football | 19:50 | Liverpool v Porto | Florian Wirtz | back | taken | 9.00 | £7.37 | won | +£57.78 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Dortmund v Inter | Marcus Thuram | back | taken | 8.20 | £50.00 | lost | -£50.00 | 65152 | trade | pre-match \| - \| - |
 | horse racing | 19:50 | win (1.266599206) | Go On My Son | back | taken | 2.72 | £50.00 | lost | -£45.30 | 57491 | trade | pre-match \| - \| - |
-| football | 19:50 | CD Castellon v Eibar | No | lay | taken | 2.24 | £14.03 | open | - | 3511 | bet | pre-match \| -4.3 \| - |
-| football | 19:50 | FC Andorra v Mallorca | No | lay | taken | 2.06 | £47.17 | open | - | 3511 | bet | pre-match \| -7.3 \| - |
-| football | 19:50 | Granada v Tenerife | Yes | lay | taken | 2.14 | £43.86 | open | - | 3511 | bet | pre-match \| +3.0 \| - |
-| football | 19:50 | RSB Berkane v FAR Rabat | Yes | lay | taken | 2.06 | £22.91 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 19:50 | CD Castellon v Eibar | No | lay | taken | 2.24 | £14.03 | lost | -£17.40 | 3511 | bet | pre-match \| -4.3 \| - |
+| football | 19:50 | RSB Berkane v FAR Rabat | Yes | lay | taken | 2.06 | £22.91 | won | +£22.45 | 3511 | bet | pre-match \| - \| - |
+| football | 19:50 | FC Andorra v Mallorca | No | lay | taken | 2.06 | £47.17 | lost | -£50.00 | 3511 | bet | pre-match \| -7.3 \| - |
+| football | 19:50 | Granada v Tenerife | Yes | lay | taken | 2.14 | £43.86 | won | +£42.98 | 3511 | bet | pre-match \| +3.0 \| - |
 | football | 19:50 | Southampton v Burnley | Cyle Larin | back | taken | 5.20 | £5.00 | open | - | 65152 | trade | pre-match \| - \| - |
 | football | 20:32 | Catanzaro v Entella | Under 2.5 Goals | back | taken | 1.11 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 23% (23s) \| - \| - |
-| football | 21:30 | Granada v Tenerife | Under 2.5 Goals | back | taken | 1.19 | £7.45 | open | - | 924 | bet | NORMAL 23% (28s) \| +5.3 \| - |
-| football | 21:31 | Southampton v Burnley | Under 2.5 Goals | back | taken | 1.22 | £50.00 | open | - | 924 | bet | NORMAL 26% (30s) \| -4.4 \| - |
-| football | 21:31 | FC Andorra v Mallorca | Under 2.5 Goals | back | taken | 1.19 | £50.00 | open | - | 924 | bet | NORMAL 23% (30s) \| +1.2 \| - |
-| football | 21:31 | Stuttgart v Lille | Under 2.5 Goals | back | taken | 1.21 | £25.74 | open | - | 924 | bet | NORMAL 27% (30s) \| -1.2 \| - |
-| football | 21:32 | RSB Berkane v FAR Rabat | Under 2.5 Goals | back | taken | 1.13 | £50.00 | open | - | 924 | bet | NORMAL 23% (33s) \| - \| - |
+| football | 21:30 | Granada v Tenerife | Under 2.5 Goals | back | taken | 1.19 | £7.45 | won | +£1.39 | 924 | bet | NORMAL 23% (28s) \| +5.3 \| - |
+| football | 21:31 | Southampton v Burnley | Under 2.5 Goals | back | taken | 1.22 | £50.00 | won | +£10.78 | 924 | bet | NORMAL 26% (30s) \| -4.4 \| - |
+| football | 21:31 | FC Andorra v Mallorca | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 924 | bet | NORMAL 23% (30s) \| +1.2 \| - |
+| football | 21:31 | Stuttgart v Lille | Under 2.5 Goals | back | taken | 1.21 | £25.74 | won | +£5.30 | 924 | bet | NORMAL 27% (30s) \| -1.2 \| - |
+| football | 21:32 | RSB Berkane v FAR Rabat | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | NORMAL 23% (33s) \| - \| - |
 
-Today's total: -£279.90 on 140 settled of 157 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£312.10 on 156 settled of 157 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£114.02, bank now £1,780.28, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1,529.75 on 321 settled, £9,517 staked (-16.1 per £100), 17 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,781.04 on 4,148 settled, £125,211 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 126 have a clinic row (reports/clinic_779.md), 24 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1,561.95 on 337 settled, £10,109 staked (-15.5 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,813.24 on 4,164 settled, £125,803 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 126 have a clinic row (reports/clinic_779.md), 24 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£1,529.75 on 321 settled bets, each bet once.
+Search book day figure (body only, order 801): -£1,561.95 on 337 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
@@ -183,4 +183,4 @@ Search book day figure (body only, order 801): -£1,529.75 on 321 settled bets, 
 |---|---|---|---|---|
 | goals lay, before the off | 23 | -73.9 | signal none: 23 bets, -73.9; fair price said value on 13% of priced bets | stamped (signal, fair price, form, match now); filter test in reports/gate_800.md; clinic (rule 779) for each losing rule |
 | goals lay, in play | 20 | -48.8 | signal NORMAL: 13 bets, -49.9; fair price said value on 62% of priced bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
-**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 71 paper trades on 2026-12-09, -£299.42 settled; since start 198, -£131.62; gate 186 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£525.07 / -£656.69).
+**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 71 paper trades on 2026-12-09, -£663.28 settled; since start 198, -£495.48; gate 198 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£445.35 / -£940.83).
