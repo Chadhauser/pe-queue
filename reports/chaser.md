@@ -1,25 +1,25 @@
 # The chaser: the work checked against Peter's standing orders
-_Run 2026-12-09 06:00 UTC by /root/pe-chaser/chaser.py (job 794; daily 05:30 UK and after every research session ends). Shortlist first: see reports/shortlist.md. Each FAIL starts its fix (at most 3 new jobs a day, 2 open at once, rule 780). Trigger: a research session ended._
+_Run 2026-12-09 06:30 UTC by /root/pe-chaser/chaser.py (job 794; daily 05:30 UK and after every research session ends). Shortlist first: see reports/shortlist.md. Each FAIL starts its fix (at most 3 new jobs a day, 2 open at once, rule 780). Trigger: a research session ended._
 
-**4 of 6 checks FAIL.**
+**5 of 6 checks FAIL.**
 
 | Check | Result | Evidence | What it started |
 |---|---|---|---|
-| 1 Every asset used | **FAIL** | 36 assets: 12 used by a frozen rule, 3 accounted for, 1 new (under 3 days), 20 unused over 3 days: goal signal v3.1 (7 d, no job); tennis fair price (5 d, no job); tick history (Betfair historical files) (21 d, no job); Matchbook prices (xx_tape) (21 d, no job); asian handicap (1 min book) (21 d, no job); correct score (1 s stream / 1 min book) (21 d, no job); and 14 more (asset table below) | 17 more gap(s) wait for a free slot (cap reached): asset_xx_matchbook, asset_mkt_ASIAN_HANDICAP, asset_mkt_CORRECT_SCORE, asset_mkt_DOUBLE_CHANCE ... |
-| 2 Every frozen rule trading (789) | **PASS** | 17 trading or not in play (M765-FB1 8, M765-FB3 0 (forward code ran; its state did not occur in 150 matches in play), BENCH-01 8, BENCH-02 6, BENCH-03 26, BENCH-04 11, BENCH-05 28, BENCH-06 3, BENCH-07 6, BENCH-08 1, BENCH-09 6, BENCH-10 40, BENCH-11 40, Way 3511 82, WATCH-1 91, RAC-FP1 22, RAC-FP2 77); 4 frozen under 24 h, judged later (GRY-FP1 (frozen 24 h ago), GRY-FP2 (frozen 24 h ago), XX-RC1 (frozen 23 h ago), XX-RC2 (frozen 23 h ago)) | - |
-| 3 No loser bare (790) | **FAIL** | 19 losing rows with no tried/became/left line or due date: M765-FB1 in paper_forward.md; Each distinct bet once, no limits (every in trades_today.md; L2-U25-LAYOFFER in shortlist.md; GRY-FP2 in shortlist.md; RAC-FP2 in shortlist.md; RAC-FP1 in shortlist.md | bare_losers: job already running (run_chaser_bare_losers.sh); not queued again |
-| 4 Enough rules | **FAIL** | shortlist 4 (needs 8), bench 17 (needs 20); next three places: goal signal v3.1 (owned 7 days, no rule); tennis fair price (owned 5 days, no rule); tick history (Betfair historical files) (owned 21 days, no rule) | thin_rules: job queued: run_chaser_thin_rules.sh |
+| 1 Every asset used | **FAIL** | 36 assets: 12 used by a frozen rule, 6 accounted for, 1 new (under 3 days), 17 unused over 3 days: Matchbook prices (xx_tape) (21 d, no job); asian handicap (1 min book) (21 d, no job); correct score (1 s stream / 1 min book) (21 d, no job); double chance (1 s stream / 1 min book) (21 d, no job); draw no bet (1 min book) (21 d, no job); first goal scorer (1 min book) (21 d, no job); and 11 more (asset table below) | 14 more gap(s) wait for a free slot (cap reached): asset_mkt_DOUBLE_CHANCE, asset_mkt_DRAW_NO_BET, asset_mkt_FIRST_GOAL_SCORER, asset_mkt_FIRST_HALF_GOALS_15 ... |
+| 2 Every frozen rule trading (789) | **FAIL** | 18 trading or not in play (M765-FB1 8, M765-FB3 0 (forward code ran; its state did not occur in 150 matches in play), BENCH-01 8, BENCH-02 6, BENCH-03 26, BENCH-04 11, BENCH-05 28, BENCH-06 3, BENCH-07 6, BENCH-08 1, BENCH-09 6, BENCH-10 40, BENCH-11 40, Way 3511 82, WATCH-1 91, RAC-FP1 22, RAC-FP2 71, GRY-FP2 341); 2 frozen under 24 h, judged later (XX-RC1 (frozen 23 h ago), XX-RC2 (frozen 23 h ago)); 0 orders in 24 h while in play: GRY-FP1 (103 matches in play in its market, state count not computed) | zero_GRY_FP1: feeder alive; no restart needed; not queued: 3 new jobs already today (cap) |
+| 3 No loser bare (790) | **FAIL** | 11 losing rows with no tried/became/left line or due date: M765-FB1 in shortlist.md; L2-U25-LAYOFFER in shortlist.md; GRY-FP2 in shortlist.md; RAC-FP2 in shortlist.md; RAC-FP1 in shortlist.md; BENCH-10 in shortlist.md | bare_losers: job started 2026-12-09T05:30 UTC finished; not again within 24 h |
+| 4 Enough rules | **FAIL** | shortlist 4 (needs 8), bench 17 (needs 20); next three places: Matchbook prices (xx_tape) (owned 21 days, no rule); asian handicap (1 min book) (owned 21 days, no rule); correct score (1 s stream / 1 min book) (owned 21 days, no rule) | thin_rules: job started 2026-12-09T06:00 UTC finished; not again within 24 h |
 | 5 Reports lead with what is live; no failure repeated (770) | **FAIL** | not opening with the shortlist: edges_now.md, improver.md, grid_progress.md, running_now.md; no failure line repeated in the last two watch reports | 1 more gap(s) wait for a free slot (cap reached): reports_lead |
-| 6 Promises kept | **PASS** | 5 promised dates still ahead; none passed unmet | - |
+| 6 Promises kept | **PASS** | 29 promised dates still ahead; none passed unmet | - |
 
 ## Assets (check 1)
 
 | Asset | Owned since | Used by (frozen paper rules) | Status | Why not / which job will |
 |---|---|---|---|---|
 | goal signal v3 (by state) | 2026-11-24 | WATCH-1 | used |  |
-| goal signal v3.1 | 2026-12-02 | - | UNUSED | BEATS 2-6 Dec (sports_table.md) but no rule reads v3.1 |
+| goal signal v3.1 | 2026-12-02 | - | accounted | searched by thin_rules 7 Dec (3,867 versions, taken at real prices, judged on unseen days 2-6 Dec): nothing clears the luck line t 3.74; the lines we can trade already price what v3.1 knows. Offered (not taken) test due 14 Dec on 7 days of recorded trades |
 | football fair price | 2026-12-01 | GRY-FP1 | used |  |
-| tennis fair price | 2026-12-04 | - | UNUSED | 1 BEATS row of 80, likely chance |
+| tennis fair price | 2026-12-04 | - | accounted | 0 BEATS splits (improver 9 Dec, 0/67/6); thin_rules 7 Dec: 965 versions on 24,760 history markets, nothing clears the pooled luck line (CAND-T15 written, not papered). Recheck when a split BEATS |
 | racing fair price (place from win) | 2026-12-04 | RAC-FP1, RAC-FP2 | used |  |
 | greyhound fair price | 2026-12-04 | GRY-FP1, GRY-FP2 | used |  |
 | cricket fair price | 2026-12-04 | - | accounted | 0 BEATS splits (sports_table 7 Dec): nothing to build on yet |
@@ -28,7 +28,7 @@ _Run 2026-12-09 06:00 UTC by /root/pe-chaser/chaser.py (job 794; daily 05:30 UK 
 | tennis next-event signal (785) | 2026-12-07 | - | new |  |
 | racing favourite-beaten signal (785) | 2026-12-07 | GRY-FP1 | used |  |
 | football map's 30 strongest hills | 2026-12-06 | BENCH-01, BENCH-02, BENCH-03, BENCH-04, BENCH-05, BENCH-06, BENCH-07, BENCH-08, BENCH-09, BENCH-10, BENCH-11, M765-FB1, M765-FB3 | used | 793 placed all 30: 2 shortlist, 11 bench, 2 merged, 1 stopped (data fault), 14 negative on unseen 2024-26 |
-| tick history (Betfair historical files) | 2026-11-18 | - | UNUSED | used to build the map; no frozen rule is tested on ticks |
+| tick history (Betfair historical files) | 2026-11-18 | - | accounted | built the 765 maps (M765-FB1/FB3 and the 11 bench rules come from it); thin_rules 9 Dec scored all 305 allowed racing/tennis/cricket hills on their unseen confirm years: best t 2.0 v luck line 2.84, average 0.0. Nothing to freeze |
 | Smarkets prices (xx_tape) | 2026-11-18 | XX-RC1, XX-RC2 | used |  |
 | Matchbook prices (xx_tape) | 2026-11-18 | - | UNUSED | as Smarkets |
 | asian handicap (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
@@ -45,8 +45,8 @@ _Run 2026-12-09 06:00 UTC by /root/pe-chaser/chaser.py (job 794; daily 05:30 UK 
 | half time score (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
 | match odds (1 s stream / 1 min book) | 2026-11-18 | BENCH-08 | used |  |
 | over under 05 (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
-| over under 15 (1 s stream / 1 min book) | 2026-11-18 | BENCH-02, BENCH-06, M765-FB3 | used |  |
-| over under 25 (1 s stream / 1 min book) | 2026-11-18 | WATCH-1 | used |  |
+| over under 15 (1 min book) | 2026-11-18 | BENCH-02, BENCH-06, M765-FB3 | used |  |
+| over under 25 (1 min book) | 2026-11-18 | WATCH-1 | used |  |
 | over under 35 (1 s stream / 1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
 | over under 45 (1 s stream / 1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
 | over under 55 (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
