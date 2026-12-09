@@ -1,4 +1,4 @@
-# Forward paper - Wednesday 09 December 2026, 15:22 UTC
+# Forward paper - Wednesday 09 December 2026, 15:23 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-09 14:50 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - WATCH-1: forward 154 of 1000, +£64.02, +1.2 per £100, halves +19.9 / -14.7, 3 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear)
