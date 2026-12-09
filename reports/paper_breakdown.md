@@ -1,6 +1,6 @@
-# Paper record: trades against bets - Wed 09 Dec 2026 05:21 UK
+# Paper record: trades against bets - Wed 09 Dec 2026 05:54 UK
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-09 04:43 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-09 05:43 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - WATCH-1: forward 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear), 127 of 1000, +167.80 per £100, halves +3.8, +16.1 / -6.4 days
 - Way 3511: forward 2,546 recorded-day orders (league test), +0.5 (halves +2.3 / -1.1), 323 of 100 (count met, but on 4 days only: halves not yet a fair test), +1124.07 per £100, halves +10.0, +9.5 / +10.5 days
 - M765-FB1: forward 4,875 matches 2024-26, +1.8, 26 of 100, -13.05 per £100, halves -5.0, +18.1 / -28.2 days
