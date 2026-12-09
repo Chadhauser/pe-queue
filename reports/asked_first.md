@@ -1,10 +1,10 @@
-BROKEN NOW: a program not on the list writes to the database: /root/pe-archive/archive_tape.py (tables watch.archive_days)
-As of 09 Dec 02:51 UK. The asker checks 82 things every 5 min, plus 44 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+ALL RECORDING, nothing needs you
+As of 09 Dec 03:01 UK. The asker checks 82 things every 5 min, plus 44 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 9.6 GB at 00:06Z; biggest process 2.3 GB (papertrader.py) at 00:06Z; kills: 0 server-wide, 0 inside a capped box; swap 1.9 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 4 breakdowns (0 critical, 4 minor; 4 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 68, ESPN facts 0. Slowest fix: s755fbou 3 h 22 min. Missed target: s755fbou (noticed after 182.9 min (target 30); fixed after 202.7 min (target 60)).
+LAST 24 H: 3 breakdowns (0 critical, 3 minor; 3 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 68, ESPN facts 0. Slowest fix: gridrec 39 min. Missed target: none.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, tennisscore, v3_recorder.
 Daily (the last line of each day; today updates every pass):
-- Wed 09 Dec: 4 breakdowns (0 critical, 4 minor; 4 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 68, ESPN facts 0. Slowest fix: s755fbou 3 h 22 min. Missed target: s755fbou (noticed after 182.9 min (target 30); fixed after 202.7 min (target 60)).
+- Wed 09 Dec: 3 breakdowns (0 critical, 3 minor; 3 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 68, ESPN facts 0. Slowest fix: gridrec 39 min. Missed target: none.
 - Tue 08 Dec: 4 breakdowns (0 critical, 4 minor; 3 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 68, ESPN facts 0. Slowest fix: s755fbou 3 h 22 min. Missed target: s755fbou (noticed after 182.9 min (target 30); fixed after 202.7 min (target 60)).
 - Mon 07 Dec: 17 breakdowns (0 critical, 17 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 3, Smarkets 0, Matchbook 0, order book 67, live events 93, ESPN facts 0. Slowest fix: s755fbou 4 h 17 min. Missed target: papertrader (fixed after 89.2 min (target 60)); golfrec (fixed after 185.1 min (target 60)); s755fbou (noticed after 222.9 min (target 30); fixed after 257.9 min (target 60)). Fire drill: 3 freezes on purpose (0 missed a target); their minutes are inside the lost counts.
 
@@ -13,7 +13,7 @@ FIXED WITHOUT YOU (last 24 h)
 - Greyhound racecards and results [minor]: broke 12:32, noticed 12:57, first fix 12:57, fixed 13:05 by a restart. On target.
 - v3 forward paper recorder [minor]: broke 10:10, noticed 10:15, first fix 10:15, fixed 10:27 by a restart. On target.
 - Rule 755 football in-play over/under 0.5-4.5 lines on the 1- [minor]: broke 02:57, noticed 06:00, first fix 06:00, fixed 06:20 by a restart. MISSED: noticed after 182.9 min (target 30); fixed after 202.7 min (target 60).
-- 4 alarms were a recorder with nothing to record (idle), closed with no action and no data lost (not listed).
+- 3 alarms were a recorder with nothing to record (idle), closed with no action and no data lost (not listed).
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 - 762 (05 Dec): desk was shown broken 37 h. It was running (heartbeat fresh); its only live rule, FADE, was stopped on 3 Dec by rule 755.
   Now shown as paused on purpose. It goes back to normal checks by itself when FADE leaves STOPPED_755.txt. No data lost; only the Friday email and team table read its old FADE rows.
@@ -25,13 +25,13 @@ COULD NOT FIX
 - none
 
 NEXT 3 HOURS
-- tennis: 6 events start (first 03:30). Recorded now, of those inside each feed's window: tennis prices 6/6
+- tennis: 9 events start (first 03:30). Recorded now, of those inside each feed's window: tennis prices 9/9
 - cricket: 4 events start (first 03:15). Recorded now, of those inside each feed's window: cricket prices 4/4
 - Kick-offs in the last 3 h: 3 of 3 football matches had a stream price at the off (3 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
-- 06 Dec: 256 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 06 Dec: 255 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 07 Dec: 108 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 08 Dec: 148 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 09 Dec: 3 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
@@ -42,4 +42,4 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 47/100 connections, up since 03 Dec 05:29; disk 572 GB free; memory 12.1 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 02:21.
+Checks: database 45/100 connections, up since 03 Dec 05:29; disk 572 GB free; memory 11.5 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 02:21.
