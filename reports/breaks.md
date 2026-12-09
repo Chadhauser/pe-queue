@@ -641,3 +641,4 @@
 2026-12-09T03:40 BREAK: memory: research loop over 3 GB on 2026-12-08: run_league.sh 5.8 GB at 00:03Z (cache.py); snapshot-bash-1796741406399-6uxthr.sh 3.7 GB at 14:56Z (sim4.py); snapshot-bash-1796728927320-jtlp3g.sh 3.3 GB at 14:40Z (evaluate.py); run_all.sh 3.2 GB at 12:09Z (detect.py); run_grid_recorded.sh 3.1 GB at 01:33Z (grid_recorded.py); sim.py 3.0 GB at 12:11Z (sim.py) (order 741 nightly check)
 2026-12-09T03:40 BREAK: small bites DRIFT_FADE k3 H10 marked PASS: history test £-0.85 per £100: paper is not in line with it (nightly email, 795)
 2026-12-09T03:40 BREAK: research session over the 3 GB memory line on 2026-12-08 (sim.py, 3.02 GB): research must work in blocks under 2.5 GB (nightly email, 795)
+2026-12-09T09:58 BREAK: placer (dry) stopped for the UK day 2026-12-09: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.

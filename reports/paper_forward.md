@@ -1,4 +1,4 @@
-# Forward paper - Wednesday 09 December 2026, 10:51 UTC
+# Forward paper - Wednesday 09 December 2026, 11:12 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-09 10:47 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - WATCH-1: forward 133 of 1000, +£140.53, +3.1 per £100, halves +17.9 / -9.4, 3 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear)
@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 17 rules on paper, 146 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 17 rules on paper, 158 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 **ORDER 775 (Peter, 6 Dec 2026): forward paper is never empty.** Every way that passes the league's test (300+ filled orders, profit after commission in both halves) is on forward paper the same day as a CANDIDATE, with one line saying who pays. A way whose trade is a lay at 5.0 or longer is barred (listed below, not traded), and no single lay at 5.0 or longer is ever placed on paper. The 21 Nov entry rule (three slices, fluke bar) now decides what a way is CALLED, not whether it is papered: no way here has passed it, so every one is a candidate, and nothing is proven. The gate to real money is unchanged.
 
@@ -17,7 +17,7 @@ Wide book restarted 07 Dec 2026 19:50 UK (order 792); trades and totals count fr
 
 Counted from the paper trades (grid.paper_trades), written every 10 minutes from the day's recorded prices by the same one test. Proof gate: the way's bar of settled paper orders (1,000 for a way that backs selections priced 5.0 or longer, 100 for every other way), profit after commission overall and in each half, in line with the test, then Peter's yes. The same bet given by two ways is counted for each way. Paper only.
 
-**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 6 paper trades on 2026-12-09, -£27.27 settled; since start 133, +£140.53; gate 133 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£371.32 / -£230.79).
+**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 8 paper trades on 2026-12-09, -£27.27 settled; since start 135, +£140.53; gate 133 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£371.32 / -£230.79).
 
 Stopped by rule 799 (forward far below its test; whole test family; records kept): 18 rules: Way 10881, Way 10882, Way 10883, Way 10902, Way 10903, Way 10904, Way 11016, Way 11017, Way 11018, Way 11022, Way 11023, Way 11024, Way 11028, Way 11029, Way 11030, Way 11037, Way 11038, Way 11039. Table: reports/test_v_forward.md.
 
@@ -25,10 +25,12 @@ Stopped by rule 799 (forward far below its test; whole test family; records kept
 
 | Way | Label | Who pays | Bar | Orders | Settled | Profit | First half | Second half |
 |---|---|---|---|---|---|---|---|---|
-| 3511: On Betfair, in football both teams to score markets, lay every selection rated a 40-50% chance 10 minutes before and hold it to the result. | candidate | Early 'yes' backers in both-teams-to-score pay for goals that the clock then takes away. | 100 | 335 | 329 | +£1,128.07 | +£442.61 | +£685.45 |
+| 3511: On Betfair, in football both teams to score markets, lay every selection rated a 40-50% chance 10 minutes before and hold it to the result. | candidate | Early 'yes' backers in both-teams-to-score pay for goals that the clock then takes away. | 100 | 339 | 330 | +£1,164.63 | +£482.13 | +£682.50 |
 | 11811: In football match result markets kicking off between 17:00 and 20:00, lay the draw two minutes before the start and hold it to the result. | candidate | Recreational draw backers on busy Saturday cards price the draw too short. | 100 | 34 | 34 | +£53.40 | +£68.95 | -£15.54 |
 | 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 27 | 27 | -£94.61 | -£27.62 | -£66.99 |
 | 9082: In football over or under 2.5 goals markets, lay every selection priced from 2.5 to 4.0 two minutes before the start and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 15 | 15 | -£141.33 | -£26.71 | -£114.62 |
+| 65560: On Betfair, in football over or under 1.5 goals markets, back a selection rated a 20-30% chance 2 minutes before and lay it again in the first third of play. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 15 | 11 | -£180.22 | -£42.49 | -£137.73 |
+| 70301 (same bets as way 65560): On Betfair, in football over or under 1.5 goals markets, back a selection rated a 20-30% chance 2 minutes before and lay it again in the middle third of play. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 15 | 11 | -£264.63 | -£95.78 | -£168.86 |
 | 57491 (same bets as way 57339): On Betfair, in British and Irish horse racing win markets, back a selection rated a 30-40% chance 10 minutes before and lay it again in the first third of play. | candidate | Racing backers over-pay for long shots and under-pay for short prices (the favourite-long-shot bias), and the late market overshoots. | 100 | 10 | 10 | -£190.50 | -£33.63 | -£156.88 |
 | 58667 (same bets as way 57339): On Betfair, in British and Irish horse racing win markets, back a selection rated a 30-40% chance 10 minutes before and lay it again 2 minutes before. | candidate | Racing backers over-pay for long shots and under-pay for short prices (the favourite-long-shot bias), and the late market overshoots. | 100 | 10 | 10 | -£151.14 | -£12.38 | -£138.76 |
 | 65152 (same bets as way 67516): On Betfair, in football first goal scorer markets, back a selection rated a 10-20% chance 10 minutes before and lay it again 2 minutes before. | candidate - outsider backs, needs 1,000 | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 1,000 | 10 | 10 | -£176.00 | -£90.29 | -£85.71 |
@@ -36,8 +38,6 @@ Stopped by rule 799 (forward far below its test; whole test family; records kept
 | 67516: On Betfair, in football first goal scorer markets, back every selection rated a 10-20% chance 10 minutes before and hold it to the result. | candidate - outsider backs, needs 1,000 | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 1,000 | 10 | 10 | -£221.22 | -£110.35 | -£110.87 |
 | 70346 (same bets as way 67516): On Betfair, in football first goal scorer markets, back a selection rated a 10-20% chance 10 minutes before and lay it again in the middle third of play. | candidate - outsider backs, needs 1,000 | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 1,000 | 10 | 10 | -£221.22 | -£110.35 | -£110.87 |
 | 70582 (same bets as way 67516): On Betfair, in football first goal scorer markets, back a selection rated a 10-20% chance 10 minutes before and lay it again in the first third of play. | candidate - outsider backs, needs 1,000 | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 1,000 | 10 | 10 | -£221.22 | -£110.35 | -£110.87 |
-| 65560: On Betfair, in football over or under 1.5 goals markets, back a selection rated a 20-30% chance 2 minutes before and lay it again in the first third of play. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 15 | 8 | -£104.14 | -£11.72 | -£92.42 |
-| 70301 (same bets as way 65560): On Betfair, in football over or under 1.5 goals markets, back a selection rated a 20-30% chance 2 minutes before and lay it again in the middle third of play. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 15 | 8 | -£160.12 | -£45.78 | -£114.35 |
 | 2185 (same bets as way 4101): On Matchbook, in football match odds markets, lay every selection rated a 30-40% chance 2 minutes before and hold it to the result. | candidate | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 100 | 0 | 0 | £0.00 | - | - |
 | 2600 (same bets as way 4101): On Matchbook, in football match odds markets, lay a selection rated a 30-40% chance 2 minutes before and back it again in the first third of play. | candidate | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 100 | 0 | 0 | £0.00 | - | - |
 | 4101: On Matchbook, in football match odds markets, lay a selection rated a 30-40% chance 2 minutes before and back it again in the last third of play. | candidate | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 100 | 0 | 0 | £0.00 | - | - |
@@ -419,4 +419,4 @@ Taken off paper since the restart:
 - way 9158: In football over or under 4.5 goals markets, lay every selection priced from 4.0 to 8.0 two minutes before the start and hold it to the result. Off paper since 09 Dec 2026: failed the corrected test (798): fails the corrected test (798): profit in both halves but only 0.3 standard errors by day, needs 2.0 (could be luck); corrected 1480 orders, +0.4 per £100.
 
 321 earlier rules went off paper before the wide book's restart (07 Dec 2026 19:50 UK); their record is archived in paper_archive.*_to_21nov and paper_archive.*_21nov_to_7dec, not shown.
-Since the wide book's restart (07 Dec 2026 19:50 UK), each distinct bet once: -£8,048.90 on 3,972 settled (pinned ways' earlier orders not included).
+Since the wide book's restart (07 Dec 2026 19:50 UK), each distinct bet once: -£8,192.95 on 3,984 settled (pinned ways' earlier orders not included).

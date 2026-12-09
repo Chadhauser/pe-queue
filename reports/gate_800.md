@@ -1,38 +1,36 @@
-# Gate 800/801: every paper order now carries the trader's judgement inputs (part 1 of 4, 9 Dec 08:45 UTC)
+# Gate 800/801: the trader's judgement on every paper order. Stamped, tested, gate live (9 Dec, 11:30 UTC)
 
-**Bottom line:** From today every paper order in every book is stamped, at the second it is placed, with four things: the goal signal, our fair price, form, and what is happening in the match plus the price. The stamps are filled in for every order still on record. 35,900 orders are stamped, and golden orders are **20 of 20** checked by hand on 5 days. The trades files now show the stamp on each order, and no file headlines a loss total any more. Parts 2 to 4 are under way: whether the filters pay, the judge, and the standing gate. Real money: £0. The real-money switch is untouched.
+**Bottom line:** Every paper order in every book now carries, at its placing second, the goal signal, our fair price, form, and the match now with the price behaviour: **42,923 orders** stamped, golden orders **20 of 20**. Each input was then tested as a filter, and so was a judge built on all four, chosen on older days and judged on unseen ones. **None clears its luck line.** The signal does separate the bad goals lays on forward days, but on the recorded test days it does not. So nothing goes into a rule's frozen definition today. Peter's gate is live anyway (since 09:23 UTC): no goals lay on HIGH, no goals back on LOW. Every order it blocks is logged with what it would have made, and it is judged daily and switched off if it costs money. Real money: £0. This does not shorten the distance to the gate today. Nearest candidate: Way 3511, 323 of 100, but only 4 days, so its halves are not yet a fair test.
 
-| Book | Orders stamped | Where they live |
+**Part 2: does the filter pay?** Older two thirds of days choose, newest third judges, each bet counted once, per £100 staked (lays: per £100 of liability).
+| Family (set, judged days) | Bets judged | Taking all | Signal gate as Peter set it: kept / blocked / lift | Luck line | Best of 8 filters on unseen days | Luck line |
+|---|---|---|---|---|---|---|
+| Goals lay in play (forward, 7-8 Dec) | 1,760 | -6.7 | -5.1 / -8.6 / **+1.5** (halves -5.0, -5.2) | 4.1 | +1.5 (chosen on older days: next-ten fair price ≥5%, which reads -1.7) | 7.0 |
+| Goals lay in play (test, 3-5 Dec) | 704 | +3.2 | +2.3 / **+4.7** / **-0.9**: blocked bets would have won | 3.6 | +0.9 | 5.9 |
+| Goals back in play (forward / test) | 1,260 / 1,241 | -2.3 / -3.1 | blocks 9 and 3 bets: +0.1 / +0.2 | 0.4 / 0.3 | +0.1 / +0.2 | 4.5 / 5.0 |
+| Goals lay / back before the off: fair price ≥0/2/5% (forward) | 1,755 / 2,395 | -6.7 / -4.5 | (no signal before the off) | - | +1.9 / -0.1 | 7.1 / 4.8 |
+By signal state over all days, goals lays in play: forward HIGH -6.8 (993 bets), NORMAL -4.4, LOW **+1.5** (216). Test: HIGH +0.9 (691), NORMAL -0.7, LOW +1.0 (78). Goals backs on LOW lose in both sets (-13.9 on 191; -10.3 on 43). The 8 Dec loser, Way 10881 "lay over 1.5 ten minutes in": 85 of its 128 orders were placed on HIGH and lost 36 per £100, while its NORMAL orders were about level. The gate would now block those HIGH orders. On the test days the same pattern is not there, which is why it does not clear.
+**Fair price:** it adds nothing before the off, because it is the market's own price restated (0 of 66 splits, calibration.md). Here its "value for us" third is the worst third: forward goals backs -13.3 and goals lays -12.0, against -7.7 and +19.2 where it says "against us". **The next-ten-minutes fair price (793) is no better as a gate than it was as a trade:** best lift -1.7 (luck line 7.0).
+
+**The judge (801):** one model on all four inputs plus each input alone, fitted on older days, TAKE when it expects a profit.
+| Model, unseen days | Forward: TAKE bets, per £100, lift (luck line over 5 models) | Test: same |
 |---|---|---|
-| Search, shortlist, pinned (way 3511) | 33,368 (football 32,970, racing 1,345, tennis 92) | grid.paper_trades: everything since the wide book's restart (orders from 5 Dec 23:00) |
-| Forward GV3 loop | 966 | brief755/out/fwd755 |
-| Watcher (WATCH-1) | 129 | watch1.orders |
-| Map rules and bench (FB1..., BENCH-01..11) | **not yet**: 242 rows, but forward.csv has the minute and no market id or second | next: map them through the event id, due 10 Dec |
-| Search book orders 21 Nov-5 Dec | **cannot be stamped**: no table holds them (the archive starts 5 Dec 23:00) | replacing them: the same rules replayed on 25 Nov-5 Dec by the paper trader's own code (running now, kept apart as TEST) |
+| All four | 812 of 2,901, +0.1 v -5.2, **+5.3 (9.6)**, halves +6.3 / -3.7 | 578 of 1,945, -2.1 v -0.4, **-1.7 (9.1)** |
+| Signal / fair price / form / match now alone | +6.6 / +19.1 (38 bets) / -12.9 / +1.0 | -1.7 / -98 (5 bets) / -5.5 / +2.6 |
+Its three reasons read like this. TAKE: "high-scoring league; price moving our way in the last minute; form says more goals than the price." SKIP: "signal-adjusted fair price says value; plain fair price says no value; low-scoring league." It does not lift on unseen days, so it is **not a gate and not on the match card** (rule 755). It is saved (out/judge_v1.pkl) and stamps can carry its verdict when it earns it.
 
-**What each in-play football order carries, and how far behind the market each input is** (9,957 in-play orders; medians at the order's second)
-| Input | On how many | Behind the market | Used for |
-|---|---|---|---|
-| Price tape: best back and lay, gap in ticks, move over 60 s and 300 s, money traded in the last minute | 91% | 1 s (tape latency 9 ms) | everything: the fastest input |
-| Goal signal v3: HIGH / NORMAL / LOW and its chance | 74% have a call (none: no score feed 513, half time 294, not covered) | row 30 s old; its score feed 40 s behind Betfair on goals (90th percentile 84 s) | quiet and pressure reads only. It is too slow to react to a goal, so it is never used for that |
-| Fair price FP-T1.1: pre-match goal rates from match odds and over/under 2.5, then time left and the score | 48% in play, 56% before the off | fixed before kick-off; in play it uses the signal's minute and score (same 40 s) | the gap after 2% commission, per £100 |
-| Same fair price with the next ten minutes pulled toward the signal (793's weights) | where both exist | as the signal | the "next ten minutes" gate test |
-| Form: goals for and against over the last 6, the season and at this venue; first and second half; scored first, came back, conceded late; league rate; form total against the price's total | 87% (results feed linked from 24 Nov, 29 leagues) | none: known before kick-off | pre-match read |
-| Match now: shots, on target, corners, possession, xG, pressing in the last 5 and 10 min | 41% (api-football statistics cover fewer matches than its events) | 46 s | used only for what is not in the price yet |
-| Cards, red cards, substitutions, minutes since the last goal | 59% | goals 40 s, red cards 109 s (90th percentile 262 s) | a man down, late changes |
-| Dangerous attacks (Sofascore) | **13%** | 60 s | thin. To widen it, the Sofascore collector would have to cover every in-play match (it covers 29-192 a day). Possession is in the api-football statistics only |
+**Part 3, rule 790 line:** goals lays and backs in play, plus pre-match goals → 8 filters and 5 judge models each, on 2 sets → best on unseen: +1.5 forward / -0.9 test (n 1,760 / 704), luck lines 4.1 / 3.6 → **LEFT as frozen versions** (the signal's edge on these lines is mostly in the price already, as in 793). The losing rules' own 790 rows: clinic, 108 pending, due 14 Dec. **Gate GATE-800 v1 live** in grid/papertrader.py (backups .bak_800 and .bak_800b). Exemptions: none qualified (gate_exempt_v1_frozen.json). Blocked orders go to gate800.blocked_trades and settle by the same code. reports/gate_800_daily.md judges them hourly and writes GATE_OFF if blocking costs money by more than 2 standard errors over 30+ bets. So far: 5 blocks today, none written, because the trader refuses them anyway (I believe these are lays at 5.0+ but have not proved it). From now on the gate counts only orders the trader would really place.
 
-What it looks like on one order, from today's file: `AEK Athens v Galatasaray | Under 2.5 back 1.84 | HIGH 24% (42s) | +6.3 | -`. That reads: signal HIGH at a 24% chance, 42 s old; fair price says +6.3 per £100; judge not yet live.
+**Inputs too slow or too thin:** the goal feed is 40 s behind the price (red cards 109 s), so it is used for quiet and pressure only, never to react to a goal. Dangerous attacks are on **12%** of in-play orders, because the Sofascore collector covers 29-192 matches a day; it would need to poll every in-play match. Shots and corners are on 38% (api-football statistics, 46 s); they would need statistics requested for every linked match every 60 s. The search book's own orders from 21 Nov to 5 Dec no longer exist, so they were replaced by the same 67 in-play rules replayed on 9 of 11 recorded days (6,623 test orders); 29 and 25 Nov are still running.
 
-**First sight, not yet a test:** on 8 Dec, in-play goals lays placed while the signal said HIGH lost about £14 per £100 staked on 407 bets, and those placed on LOW made about +£15 per £100 on 66. This is what Peter suspected. One day proves nothing, so Part 2 runs the honest split (older days choose, newest judge, luck line) before anything is switched on.
-
-**Fixed on the way (before any result was read):** the in-play fair price ended each half at exactly 45' and 90', with no stoppage time. Late in games that made goals look too cheap: Toluca v Cruz Azul at 85', 2-0, the market had about 34% on over 2.5 and the model 16.5%. It now runs to 47' and 96' (FP-T1.1), and every stamp was rebuilt.
-
-| Check | Result | Evidence |
+| Test | Result | Evidence |
 |---|---|---|
-| Golden orders (rule 799a): signal row re-read by its own query, goal rates refitted and fair chance re-summed by hand, gap recomputed | **20 of 20 PASS, 5 days** | gate800/golden800.py, out/golden800.csv |
-| No look-ahead: every signal, stats, event and tape row used is at or before the order's second | PASS on all 20 golden orders (row time ≤ order time); every query is written as `<= placed_at` | golden800.py, stamp800.py |
-| Paper trader's own known-answer tests after the change | rerun in progress; S6 updated to the new stamp column (backup test_known.py.bak_800) | logs/test_known.log |
-| Chaser check 5 now fails any report that headlines a loss total (order 801) | 6 of 6 known answers PASS; chaser suite 29 of 29 PASS | chaser.py.bak_801 kept |
+| Golden orders: signal re-read, rates refitted, fair price re-summed, gap recomputed | **PASS 20 of 20, 5 days** | golden800.py, out/golden800.csv |
+| No input row later than its order (42,923 stamps); 300 re-queried, newer signal row missed | PASS 0 / PASS 0 of 300 | sceptic800.py |
+| No signal is never LOW or HIGH; the gate never blocks on it | PASS (5,454 "none" kept separate) | test_gate800.py 5 of 5 |
+| One league: Portuguese U23 carries 39% of the gate-blocked losses; without it they still lose -3.1 | flagged | sceptic800.py |
+| Paper trader's own tests after the changes; chaser check 5 (no loss headline) | 212 of 212 on the final code; 29 of 29 + 6 of 6 | test_known.py, test_chaser.py |
+| Found on the way, fixed: gate time precision (09:02-09:15 ungated, 120 orders); gate pulling orders already written (5 copies removed); fair price had no stoppage time | FIXED | logs, this file |
+| Not mine, not fixed: the paper trader's intermittent "isfinite" error (86 times since 6 Dec) | full traceback now printed | papertrader.log |
 
-Running: the stamp loop runs every 5 minutes (gate800/run_stamp800.sh, registered with the mechanic and the asker). The trades files and paper_breakdown.md now open with what lost, why and what changed, and the day figure sits in the body. Next: the filter tests and the judge (Part 2), the gate (Part 3), and the sceptic pass (Part 4) in this file today.
+**Next, started:** the Part 2 re-run fires on its own when 25 and 29 Nov land (run_final11.sh). Goal signal v3 on the 2019-26 minute history, so the gate can be judged on years rather than days: due 11 Dec. Map rules' exact second and market id for their stamps: 10 Dec.
