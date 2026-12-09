@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 17 rules on paper, 303 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 17 rules on paper, 314 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -115,27 +115,27 @@ Search book: 17 rules on paper, 303 settled today; 1 promoted to the shortlist s
 | football | 17:58 | Modern Sport FC v Olympic El Qanal | Over 2.5 Goals | lay | taken | 2.72 | £2.00 | won | +£1.96 | 9082 | bet | pre-match \| -0.1 \| - |
 | football | 17:58 | Zamalek v Al-Masry | Over 2.5 Goals | lay | taken | 2.78 | £5.04 | won | +£4.94 | 9082 | bet | pre-match \| - \| - |
 | horse racing | 18:05 | win (1.266596561) | Farmerspolish | back | taken | 2.56 | £18.44 | lost | -£2.44 | 57491 | trade | pre-match \| - \| - |
-| football | 18:50 | Empoli v Sudtirol | No | lay | taken | 2.08 | £46.30 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 18:50 | Felgueiras U23 v Penafiel U23 | No | lay | taken | 2.30 | £9.75 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 18:50 | Palermo v US Cremonese | No | lay | taken | 2.34 | £2.32 | won | +£2.27 | 3511 | bet | pre-match \| -4.3 \| - |
+| football | 18:50 | Felgueiras U23 v Penafiel U23 | No | lay | taken | 2.30 | £9.75 | lost | -£12.67 | 3511 | bet | pre-match \| - \| - |
 | football | 18:50 | Gillingham U21 v Swansea U21 | No | lay | taken | 2.26 | £39.68 | won | +£38.89 | 3511 | bet | pre-match \| - \| - |
 | football | 18:50 | Arezzo v Cesena | No | lay | taken | 2.10 | £15.29 | won | +£14.98 | 3511 | bet | pre-match \| - \| - |
 | football | 18:50 | Catanzaro v Entella | No | lay | taken | 2.12 | £6.05 | won | +£5.93 | 3511 | bet | pre-match \| - \| - |
+| football | 18:50 | Empoli v Sudtirol | No | lay | taken | 2.08 | £46.30 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
 | football | 18:58 | Felgueiras U23 v Penafiel U23 | Under 1.5 Goals | back | taken | 4.30 | £5.10 | lost | -£3.27 | 65560 | trade | pre-match \| - \| - |
 | football | 18:58 | Arezzo v Cesena | Under 1.5 Goals | back | taken | 3.30 | £50.00 | lost | -£23.12 | 65560 | trade | pre-match \| - \| - |
 | football | 18:58 | Catanzaro v Entella | Under 1.5 Goals | back | taken | 3.45 | £50.00 | lost | -£13.24 | 65560 | trade | pre-match \| - \| - |
 | football | 18:58 | Palermo v US Cremonese | Under 1.5 Goals | back | taken | 4.70 | £50.00 | lost | -£50.00 | 65560 | trade | pre-match \| -0.7 \| - |
-| football | 18:58 | Huddersfield Town U21 v Birmingham U21 | The Draw | lay | taken | 4.10 | £16.13 | open | - | 11811 | bet | pre-match \| +1.8 \| - |
+| football | 18:58 | Huddersfield Town U21 v Birmingham U21 | The Draw | lay | taken | 4.10 | £16.13 | won | +£15.81 | 11811 | bet | pre-match \| +1.8 \| - |
+| football | 18:58 | Felgueiras U23 v Penafiel U23 | The Draw | lay | taken | 4.20 | £4.00 | won | +£3.92 | 11811 | bet | pre-match \| - \| - |
+| football | 18:58 | Plymouth v Peterborough | The Draw | lay | taken | 4.80 | £13.16 | lost | -£50.00 | 11811 | bet | pre-match \| +0.3 \| - |
+| football | 18:58 | Empoli v Sudtirol | The Draw | lay | taken | 3.10 | £23.81 | won | +£23.33 | 11811 | bet | pre-match \| - \| - |
+| football | 18:58 | Palermo v US Cremonese | The Draw | lay | taken | 4.20 | £15.62 | lost | -£50.00 | 11811 | bet | pre-match \| +1.0 \| - |
+| football | 18:58 | Arezzo v Cesena | The Draw | lay | taken | 3.20 | £22.73 | won | +£22.27 | 11811 | bet | pre-match \| - \| - |
 | football | 18:58 | West Ham U21 v Genk (Res) | The Draw | lay | taken | 4.40 | £14.71 | open | - | 11811 | bet | pre-match \| - \| - |
-| football | 18:58 | Empoli v Sudtirol | The Draw | lay | taken | 3.10 | £23.81 | open | - | 11811 | bet | pre-match \| - \| - |
-| football | 18:58 | Felgueiras U23 v Penafiel U23 | The Draw | lay | taken | 4.20 | £4.00 | open | - | 11811 | bet | pre-match \| - \| - |
-| football | 18:58 | Catanzaro v Entella | The Draw | lay | taken | 3.25 | £22.22 | open | - | 11811 | bet | pre-match \| - \| - |
-| football | 18:58 | Palermo v US Cremonese | The Draw | lay | taken | 4.20 | £15.62 | open | - | 11811 | bet | pre-match \| +1.0 \| - |
-| football | 18:58 | Arezzo v Cesena | The Draw | lay | taken | 3.20 | £22.73 | open | - | 11811 | bet | pre-match \| - \| - |
 | football | 18:58 | Plymouth v Peterborough | Under 2.5 Goals | lay | taken | 2.84 | £27.17 | won | +£26.63 | 9082 | bet | pre-match \| -1.8 \| - |
 | football | 18:58 | West Ham U21 v Genk (Res) | Under 2.5 Goals | lay | taken | 3.80 | £2.39 | won | +£2.34 | 9082 | bet | pre-match \| - \| - |
-| football | 18:58 | Huddersfield Town U21 v Birmingham U21 | Under 2.5 Goals | lay | taken | 3.10 | £2.26 | open | - | 9082 | bet | pre-match \| -4.6 \| - |
-| football | 18:58 | Plymouth v Peterborough | The Draw | lay | taken | 4.80 | £13.16 | open | - | 11811 | bet | pre-match \| +0.3 \| - |
+| football | 18:58 | Huddersfield Town U21 v Birmingham U21 | Under 2.5 Goals | lay | taken | 3.10 | £2.26 | lost | -£4.75 | 9082 | bet | pre-match \| -4.6 \| - |
+| football | 18:58 | Catanzaro v Entella | The Draw | lay | taken | 3.25 | £22.22 | won | +£21.78 | 11811 | bet | pre-match \| - \| - |
 | football | 19:00 | Al-Zawraa v Qatar SC | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | NORMAL 25% (22s) \| -0.2 \| - |
 | horse racing | 19:20 | win (1.266599199) | Guildmaster | back | taken | 3.15 | £50.00 | lost | -£42.37 | 57491 | trade | pre-match \| - \| - |
 | football | 19:28 | St. Patrick's Athletic U19 v Tallinna FC Flora U19 | Under 1.5 Goals | back | taken | 3.90 | £2.00 | closed at 3.30, waiting for the result | - | 65560 | trade | pre-match \| - \| - |
@@ -158,19 +158,19 @@ Search book: 17 rules on paper, 303 settled today; 1 promoted to the shortlist s
 | football | 19:50 | CD Castellon v Eibar | No | lay | taken | 2.24 | £14.03 | open | - | 3511 | bet | pre-match \| -4.3 \| - |
 | horse racing | 19:50 | win (1.266599206) | Go On My Son | back | taken | 2.72 | £50.00 | lost | -£45.30 | 57491 | trade | pre-match \| - \| - |
 | football | 19:50 | Liverpool v Porto | Florian Wirtz | back | taken | 9.00 | £7.37 | open | - | 65152 | trade | pre-match \| - \| - |
-| football | 19:50 | Dortmund v Inter | Marcus Thuram | back | taken | 8.20 | £50.00 | open | - | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Southampton v Burnley | Cyle Larin | back | taken | 5.20 | £5.00 | open | - | 65152 | trade | pre-match \| - \| - |
+| football | 19:50 | Dortmund v Inter | Marcus Thuram | back | taken | 8.20 | £50.00 | lost | -£50.00 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Arsenal v Real Madrid | Kylian Mbappe | back | taken | 5.10 | £50.00 | won | +£200.90 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Lens v Bodo Glimt | Florian Thauvin | back | taken | 8.20 | £9.01 | won | +£63.57 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | PSV v Atletico Madrid | Ricardo Pepi | back | taken | 9.00 | £41.11 | lost | -£41.11 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Lask Linz v Fenerbahce | Vedat Muriqi | back | taken | 6.00 | £12.44 | lost | -£12.44 | 65152 | trade | pre-match \| - \| - |
 | football | 20:32 | Catanzaro v Entella | Under 2.5 Goals | back | taken | 1.11 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 23% (23s) \| - \| - |
 
-Today's total: -£254.24 on 122 settled of 152 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£384.55 on 133 settled of 152 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£114.02, bank now £1,780.28, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1,504.09 on 303 settled, £8,907 staked (-16.9 per £100), 30 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,755.38 on 4,130 settled, £124,601 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 126 have a clinic row (reports/clinic_779.md), 24 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1,634.40 on 314 settled, £9,337 staked (-17.5 per £100), 19 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,885.69 on 4,141 settled, £125,031 staked (-7.1 per £100). [790: a total of 151 losing rules, not one rule: 126 have a clinic row (reports/clinic_779.md), 25 clinic pending, due 14 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£1,504.09 on 303 settled bets, each bet once.
+Search book day figure (body only, order 801): -£1,634.40 on 314 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
@@ -178,4 +178,4 @@ Search book day figure (body only, order 801): -£1,504.09 on 303 settled bets, 
 |---|---|---|---|---|
 | goals lay, before the off | 23 | -73.9 | signal none: 23 bets, -73.9; fair price said value on 13% of priced bets | stamped (signal, fair price, form, match now); filter test in reports/gate_800.md; clinic (rule 779) for each losing rule |
 | goals lay, in play | 20 | -48.8 | signal NORMAL: 13 bets, -49.9; fair price said value on 62% of priced bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
-**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 62 paper trades on 2026-12-09, -£290.42 settled; since start 189, -£122.62; gate 180 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£469.42 / -£592.04).
+**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 69 paper trades on 2026-12-09, -£352.98 settled; since start 196, -£185.18; gate 183 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£511.56 / -£696.74).
