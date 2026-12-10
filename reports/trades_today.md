@@ -29,10 +29,15 @@ Search book: 12 rules on paper, 6 settled today; 1 promoted to the shortlist so 
 | football | 12:20 | El Entag El Harby v Team FC | Yes | lay | taken | 2.28 | £39.06 | open | - | 3511 | bet | pre-match \| +3.3 \| - |
 | football | 12:20 | Delta United v Proxy Work Club | Yes | lay | taken | 2.26 | £39.68 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 12:25 | Jerash v Al-Arabi Al-Saudi | No | lay | taken | 2.20 | £12.37 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 12:50 | Fk Jezero v FK Mornar | No | lay | taken | 2.08 | £16.97 | open | - | 3511 | bet | not stamped yet |
+| football | 12:50 | FK Decic v FK Arsenal Tivat | Yes | lay | taken | 2.42 | £35.21 | open | - | 3511 | bet | not stamped yet |
+| football | 12:50 | Lugazi FC v UPDF FC | Yes | lay | taken | 2.24 | £24.20 | open | - | 3511 | bet | not stamped yet |
+| football | 12:50 | FK Navbahor Namangan v Lokomotiv Tashkent | No | lay | taken | 2.18 | £42.37 | open | - | 3511 | bet | not stamped yet |
+| football | 12:50 | Bukedea TC v Kataka FC | No | lay | taken | 2.16 | £27.98 | open | - | 3511 | bet | not stamped yet |
 
-Today's total: -£37.08 on 6 settled of 16 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£37.08 on 6 settled of 21 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,780.28, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£37.08 on 6 settled, £228 staked (-16.3 per £100), 10 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,819.29 on 4,172 settled, £126,086 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 131 have a clinic row (reports/clinic_779.md), 19 clinic pending, due 15 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£37.08 on 6 settled, £228 staked (-16.3 per £100), 15 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,819.29 on 4,172 settled, £126,086 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 131 have a clinic row (reports/clinic_779.md), 19 clinic pending, due 15 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): -£37.08 on 6 settled bets, each bet once.
-**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 7 paper trades on 2026-12-10, -£105.56 settled; since start 205, -£601.04; gate 203 of 1,000 settled (it sometimes backs at 5.0 or longer) on 4 of 5 days (halves +£407.60 / -£1,008.64).
+**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 11 paper trades on 2026-12-10, -£105.56 settled; since start 209, -£601.04; gate 203 of 1,000 settled (it sometimes backs at 5.0 or longer) on 4 of 5 days (halves +£407.60 / -£1,008.64).
