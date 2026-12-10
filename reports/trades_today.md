@@ -18,10 +18,11 @@ Search book: 12 rules on paper, 5 settled today; 1 promoted to the shortlist so 
 | football | 01:50 | LD Alajuelense v Deportivo Saprissa | No | lay | taken | 2.06 | £47.17 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
 | football | 01:57 | Guadalajara (W) v Monterrey (W) | No | lay | taken | 2.52 | £32.89 | won | +£32.24 | 3511 | bet | pre-match \| -7.0 \| - |
 | football | 02:31 | Club Leon U21 v Deportivo Toluca U21 | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | NORMAL 25% (25s) \| - \| - |
+| football | 09:50 | Shashemene Kenema v NIB FC | No | lay | taken | 2.10 | £17.80 | open | - | 3511 | bet | not stamped yet |
 
-Today's total: -£54.52 on 5 settled of 5 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£54.52 on 5 settled of 6 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,780.28, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£54.52 on 5 settled, £208 staked (-26.2 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,836.74 on 4,171 settled, £126,066 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 131 have a clinic row (reports/clinic_779.md), 19 clinic pending, due 15 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£54.52 on 5 settled, £208 staked (-26.2 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,836.74 on 4,171 settled, £126,066 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 131 have a clinic row (reports/clinic_779.md), 19 clinic pending, due 15 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): -£54.52 on 5 settled bets, each bet once.
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 5 paper trades on 2026-12-10, -£105.56 settled; since start 203, -£601.04; gate 203 of 1,000 settled (it sometimes backs at 5.0 or longer) on 4 of 5 days (halves +£407.60 / -£1,008.64).
