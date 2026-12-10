@@ -1,0 +1,17 @@
+history trades rebuilt: 14143 on 1464 days; average kept per trade after costs -0.77 percent
+days fetched this run 0 | days still to fetch 0 | days cached 1464
+history trades with news looked up: 14143 on 1464 days, 2021-01-11 to 2026-11-06 (all trades in that span: 14143)
+(keeps_pct = percent kept per trade after costs; usd_month at the practice stake of $500 a share)
+
+                         kind  trades share  keeps_pct  first_half  second_half wins     t  usd_month_at_500
+ALL (the rule as it runs now)   14143  100%      -0.77       -0.56        -0.97  42% -2.52              -781
+               no news at all   13300   94%      -0.65       -0.56        -0.74  42% -1.82              -619
+                   other news     390    3%      -3.15         NaN        -3.15  34% -1.79               -88
+  company results or forecast     272    2%      -1.43         NaN        -1.43  41% -0.47               -28
+           selling new shares      99    1%      -3.53         NaN        -3.53  29% -0.33               -25
+      drug trial or regulator      42    0%      -5.45         NaN        -5.45  31% -2.31               -16
+                  analyst cut      26    0%       1.32         NaN         1.32  62%  0.70                 2
+     lawsuit or investigation      14    0%      -6.34         NaN        -6.34  29% -1.42                -6
+                     any news     843    6%      -2.67         NaN        -2.67  36% -2.47              -161
+          3 or more headlines     265    2%      -0.08         NaN        -0.08  38% -1.27                -2
+exit=0 secs=10
