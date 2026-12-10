@@ -17,6 +17,7 @@
 | 2026-12-09 | AMC | sell | 723 | 3.45 | 3.607524 | time | -113.89 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-10 | JD | buy | 93 | 26.851505 | 26.69 | stop | -15.02 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-10 | GLD | sell | 7 | 344.747143 | 341.888571 | banked | 20.01 | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
+| 2026-12-10 | META | buy | 3 | 654.16 | 648.44 | stop | -17.16 | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-10 | NIO | buy | 1033 | 2.43 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-10 | GILD | sell | 14 | 169.67 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-10 | DIS | sell | 18 | 132.1 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
@@ -57,4 +58,3 @@
 | 2026-12-10 | AAPL | buy | 7 | 346.794286 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-10 | TGT | buy | 15 | 165.27 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-10 | TMUS | buy | 15 | 161.64 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-10 | META | buy | 3 | 654.16 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
