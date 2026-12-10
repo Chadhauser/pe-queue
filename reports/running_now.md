@@ -63,3 +63,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 802 started 07:32 UTC 10 Dec: fix session: 1
 803 started 08:44 UTC 10 Dec: prepare-only session: 1 | real money switch file present (OFF): yes
 804 started 10:02 UTC 10 Dec: spread session: 1 | real money switch file present (OFF): yes
+805 started 12:22 UTC 10 Dec: rule 805 in brief: 1 | back-tester build session: 1 | research queue: 2026-12-10 12:22:01 alive 0 queued 0 started 0  | two-pound test: THE £2 TEST IS OFF. No real bet can be placed by it.
