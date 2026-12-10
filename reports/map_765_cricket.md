@@ -1,5 +1,7 @@
 # 765 THE MAP — cricket (match odds, paper only)
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+
 Betfair one-minute match-odds files with Betfair results, Oct 2025 - Sep 2026 (results are held from Oct 2025 only). No score, wicket or innings data in the files, so the state is time, pre-match favourite band and price band only; 'next goal' and 'half time' exits do not exist for cricket and are never triggered (they equal hold). Series H = pre-match favourite, A = outsider (draws/ties not mapped). 1 tick against on entry and exit, book agreeing, 2% commission. Found Oct 2025-Mar 2026 (halves Oct-Dec / Jan-Mar), confirmed Apr-Sep 2026 (never searched). Entries: 60/30/10/1 min before the start and every minute of the first 90 in play.
 
 **Bottom line:** 42 allowed hills worth +1 per £100 or more among 18,998 cells; luck line (best of 8 shuffled maps) t = **4.4**; clear of it and positive in both confirm halves: **0**.

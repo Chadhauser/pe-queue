@@ -1,5 +1,7 @@
 # 797 L2 — After a goal (8 Dec 2026)
 
+Golden check: UNVERIFIED (rule 799a: L2-U25-LAYOFFER: 19 of 24 on 8 days agree with the tape).
+
 **Bottom line: ON PAPER from today, one rule, L2-U25-LAYOFFER: £1,320 a month at the £50 cap, £1,808 uncapped by us.** Three minutes after a goal
 that puts a team one goal ahead, offer a lay of Under 2.5 at the best price already shown and hold it to full time. Unseen days: 192 orders,
 **+31.2 per £100** risked, halves **+36.0 / +27.1**, sign-flip p 0.001. Caveat, said plainly: on the choosing days alone it was not clear of the luck

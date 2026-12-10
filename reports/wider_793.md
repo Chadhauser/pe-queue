@@ -1,5 +1,7 @@
 # 793: more rules (the bench), goal signal on the right lines, signal as a filter, a next-ten-minutes fair price (7 Dec, final)
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+
 **Bottom line:** 11 more rules have been on forward paper since 19:57 UTC (the bench, part C), so 13 football rules are now trading on paper, up from 2. The goal signal and the new fair price were tested properly on every recorded signal day (21 Nov-6 Dec, 1,897 matches), across 1,578 versions in total. **None cleared its luck line on unseen days, so nothing new goes into the watcher (no WATCH-2) tonight.** The plain answer to Peter: the quiet-call gap is real, but the market has already priced it on the lines we can trade, and what is left is smaller than the gap between back and lay. Real money £0. Nearest to the gate: FB1, 13 of 100; the 11 bench rules, 0 of 30 each (first orders from 8 Dec games).
 
 ## C. The bench (pushed 20:06 UTC, `shortlist.md` has the "Bench" table)

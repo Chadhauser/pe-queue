@@ -1,5 +1,7 @@
 # Playbook 764: planned trades run on all the history we hold. Tier one, money £0 (paper only, no orders)
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+
 _5 Dec 2026, session 764. No result here is final._
 
 > **Incident, stated first.** While loading the Sep 2026 football file, my loader took 5.7 GB, breaking the 3 GB rule. The server's out-of-memory killer stopped it AND another session's process (PID 2611880, started 11:16; very likely the drip763 "Over 1.5 drip" session). That session needs restarting by its owner; I did not touch it. Fixed: the loader now reads in weekly blocks under a hard memory cap. Recorded in memory so no session repeats it.

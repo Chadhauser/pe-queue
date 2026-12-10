@@ -1,4 +1,6 @@
 # Crash check 07:34 UTC 06 Dec
+
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
 ## Sessions alive now
 - map765: 0
 - offer768: 0

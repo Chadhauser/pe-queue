@@ -1,5 +1,7 @@
 # 766 golden times: forward paper (new days only; windows frozen 5 Dec 15:30 UTC, before any of these days)
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+
 £10 back stake (v3 lays: £10 liability, below 5.0 only); 2% commission; fills only from recorded trades; gate = 100 settled orders, profit overall and in each half.
 
 Days 2026-12-05 to 2026-12-09 (5); halves split at 2026-12-07.

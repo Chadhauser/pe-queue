@@ -1,5 +1,7 @@
 # Cricket on history: every row (758)
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+
 ## Cricket, match odds (run 05 Dec 07:30 UTC)
 
 Fitted on 3,339 markets before 01 Sep 2025; judged on 4,805 markets from 01 Sep 2025 to 30 Sep 2026 the fit never saw. Versions tried: 561. **Luck line: -3.19 standard errors.**

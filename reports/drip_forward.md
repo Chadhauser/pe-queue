@@ -1,4 +1,6 @@
 # 763 forward paper: the drip and the mirror, forward days only (from 5 Dec 2026), updated 09 Dec 06:31 UTC
+
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
 Paper only. Real best back/lay on offer from our recorded books (bin/rec_books.py), Betfair's result, 2% commission.
 Both rules lost on history/recorded books (reports/drip_763.md); this is the forward log, not a gate candidate.
 

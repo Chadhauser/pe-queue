@@ -1,5 +1,7 @@
 # Table of sports (rule 755, deliverable 1), 3 Dec 2026, read 19:12-19:14 UTC; updated 19:58 UTC (bold = changed by the rule 755 session); **cells in bold with "4 Dec" updated by the daily improver 4 Dec 04:10-05:00 UTC (last rows, results, calibration, signal); market counts and 24-h row counts are still 3 Dec's**
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+
 ## 9 Dec 2026 update (daily improver, read 04:10-05:55 UTC): the seven sports in rule 755 order
 
 | sport | recorded now? (last row, UTC) | results stored? | fair price built? | calibrated 9 Dec (BEATS / LEVEL / WORSE / TOO FEW) | signal? |

@@ -1,5 +1,7 @@
 # 765 THE MAP — greyhound racing (GB) (paper only)
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+
 Win markets, one-minute last traded (16,578 races with a tradeable minute and a result), settled on Betfair's result; BSP and in-running low/high from Betfair's BSP files where held (none for greyhounds: 'else SP' exits fall back to holding). Found Jun-Aug 2026, confirmed Sep-Oct 2026 (never searched). 1 tick against on entry and exit; resting in-running exits fill only if the price traded THROUGH them; 2% commission.
 
 **Bottom line:** 0 allowed hills among 17,412 cells; luck line (best of 10 shuffled maps) t = **1.3**. Allowed hills worth +1 per £100 or more that clear it and are positive in both confirm halves: **0**.

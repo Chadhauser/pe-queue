@@ -1,5 +1,7 @@
 # 765 THE MAP — tennis (match odds, paper only)
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+
 Betfair one-minute match-odds files, Jul 2025 - Mar 2026 (the months for which Betfair's set-winner settle times are held; a match in play without them is left out and counted). Set score from those settle times (+1 minute, so only what was public). 1 tick against on entry and exit, book agreeing, 2% commission. Found Jul-Oct 2025, confirmed Nov 2025-Mar 2026 (never searched). Entries: 60/30/10/1 min before the start and every minute of the first 90 in play. No game scores, tour, surface or round in the files: break-point and break-back states cannot be built from them.
 
 **Bottom line:** 134 allowed hills worth +1 per £100 or more among 97,010 cells; luck line (best of 8 shuffled maps) t = **3.6**; clear of it and positive in both confirm halves: **0**.

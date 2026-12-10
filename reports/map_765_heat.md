@@ -1,5 +1,7 @@
 # 765 heat tables, every football selection (last traded +1 tick, 2019-23, mean per £100, n >= 200)
 
+Golden check: UNVERIFIED (rule 799a: map765: 56 of 59 on 13 days agree with the tape).
+
 ### the home side to win (match odds) - back - every score
 
 Best cell: +4.4 per £100, entry minute 45, exit stop 10%, n 22,789

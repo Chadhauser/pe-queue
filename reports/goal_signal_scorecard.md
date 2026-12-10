@@ -1,5 +1,7 @@
 # Goal signal against real games (2026-12-09) - tier one, money £0 (scorecard only, no bets, no paper)
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+
 **On 2382 matches over 19 days, when the signal said HIGH a goal followed within 10 minutes 24% of the time, against 22% normally for those same minutes and scores; when it said LOW, 14% (normally 19%).**
 Is that enough to trust? Not yet. Resampling whole matches, HIGH could plausibly be anywhere from 23% to 25% and LOW from 14% to 15%. HIGH beats normal even at the bottom of its range. LOW is below normal even at the top of its range. Each extra day narrows it; a week of nights (the table below fills itself) should roughly halve the range.
 

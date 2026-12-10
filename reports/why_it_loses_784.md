@@ -1,5 +1,7 @@
 # Why the goal-signal trade loses (784): final, 7 Dec 12:20 CET. All 16 one-second days (21 Nov to 6 Dec)
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+
 **Bottom line: the trade assumes the Over 2.5 price is missing what v3 knows. It isn't.** v3 is right about the next 10 minutes. But add v3 to the Over 2.5 price and you predict the Over 2.5 result no better (log loss 0.5566 both ways on unseen days). The weight the data gives v3 is −0.03, with a range of −0.22 to +0.18. The trade is priced as if the weight were 1.0, so it expects +£17.6 per £100 and gets −£1.85 at the middle price. Gap plus commission (−£3.14) then make it −£5.0. v3 "beat the market" only against our conversions of that price into a 10-minute chance (a lot against the raw one, a little against the calibrated one), never on what the price itself pays out on. Even at the top of that range, the edge would be about +£3.0, and costs take all of it. **Nothing we can change in delay, exit, gap or recalibration touches this. We leave it, as you said.**
 Correction: the 10:58 first version (−£21, "late long prices") came from 4 days and was wrong.
 

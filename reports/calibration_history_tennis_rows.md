@@ -1,5 +1,6 @@
 # Tennis on history: every row (758). Summary and break tests are in calibration_history.md
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
 
 ## Tennis, match odds (run 05 Dec 06:44 UTC)
 

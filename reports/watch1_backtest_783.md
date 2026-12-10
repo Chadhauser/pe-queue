@@ -1,5 +1,7 @@
 # WATCH-1 back-test, every state (job 783, 7 Dec 2026)
 
+Golden check: golden orders 26 of 26 (rule 799a: WATCH-1: 26 of 26 on 13 days, checked 2026-12-10).
+
 Football in play, over/under 2.5 goals (the only goals line on the one-second tape for all 14 days), backs only, taken at the best price on offer with the money shown (cap £50), 2% commission, Betfair's result. Identical engine to the live watcher, 5-second decisions, rows at or before each second. Old days 24 Nov-2 Dec choose the exit; unseen days 3-7 Dec judge it (the goal signal v3.1 was frozen on 2 Dec, so these are unseen by it too). Versions tried: 72 (18 states x 4 exits). Luck line = the typical best of that many no-edge versions at the same orders.
 
 Who pays (written before the numbers): in-play over/under 2.5 layers whose price lags what the goal signal reads from the game for a minute or two.

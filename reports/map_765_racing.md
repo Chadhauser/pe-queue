@@ -1,5 +1,7 @@
 # 765 THE MAP — horse racing (paper only)
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+
 Win markets, one-minute last traded (21,941 races with a tradeable minute and a result), settled on Betfair's result; BSP and in-running low/high from Betfair's BSP files where held (none for greyhounds: 'else SP' exits fall back to holding). Found Sep 2024-Aug 2025, confirmed Sep 2025-Sep 2026 (never searched). 1 tick against on entry and exit; resting in-running exits fill only if the price traded THROUGH them; 2% commission.
 
 **Bottom line:** 82 allowed hills among 314,426 cells; luck line (best of 10 shuffled maps) t = **3.0**. Allowed hills worth +1 per £100 or more that clear it and are positive in both confirm halves: **0**. Barred lays (5.0+) that would also pass: 1 (computed for the map only, never traded).

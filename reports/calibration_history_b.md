@@ -1,5 +1,7 @@
 # History back-test, lane two (759): goal signal, racing, greyhounds. Tier one, money £0 (paper only, no orders)
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+
 _Sections run newest first. A later section replaces anything an earlier one said was "started" or "not yet believed". Method notes for the late under:_
 - _Kick-off is the first in-running print of any goal line, which on quiet one-minute files can be a minute or two late, so "minute 80" means about minute 78-82. This does not depend on the result._
 - _The place-market rows of the limit-on-close test rest on only 766 judged races (few place markets have a morning price): too few to read._

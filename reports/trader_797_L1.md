@@ -1,5 +1,7 @@
 # 797 lane L1: cross-exchange lag (Betfair moves, Smarkets / Matchbook left behind)
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+
 **BOTTOM LINE: LEFT. After a 4%+ Betfair move, Smarkets and Matchbook leave their quote stale 15-85% of the time (median £8-£463 on it), but at our 20-30 s polls only 0-11% of those quotes can be proven still there when an order lands, and those roughly break even after 2% commission. The version chosen on the older days lost on the unseen days (-0.32 per £100, n 183).** Tier one. £0 real, £0 paper from this lane today.
 
 **WHO PAYS (written before any number):** resting orders on Smarkets and Matchbook (market-maker bots that requote off Betfair on a timer, and punters who left an order) whose price is left behind for seconds when Betfair moves on a goal, a break, team news or a steamer. They are slow because they poll, the books are thin so nobody polices them, and the exchanges pay them to keep quotes up, so they will be there next month.

@@ -1,5 +1,7 @@
 # Football before the off on history: every row (758). Summary and break tests are in calibration_history.md
 
+Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+
 ## Football before the off, thin markets from deep ones (run 05 Dec 07:00 UTC)
 
 Fitted on 12,579 matches before 01 Sep 2025; judged on 15,279 matches from 01 Sep 2025 to 31 Jul 2026. Versions tried: 213. **Luck line: -3.28 standard errors.**
