@@ -657,3 +657,6 @@ Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
 2026-12-10T13:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-backtester/test_805.py (line 69: Betfair operation passed to a call)
 2026-12-10T14:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-backtester/bak806/test_805.py (line 69: Betfair operation passed to a call); order-sending call in /root/pe-backtester/test_805.py (line 69: Betfair operation passed to a call); order-sending call in /root/pe-backtester/test_806.py (line 78: Betfair operation passed to a call)
 2026-12-10T15:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-backtester/bak806/test_805.py (line 69: Betfair operation passed to a call)
+2026-12-10T16:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-backtester/bak806/test_805.py (line 69: Betfair operation passed to a call)
+2026-12-10T17:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-backtester/bak806/test_805.py (line 69: Betfair operation passed to a call)
+2026-12-10T18:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-backtester/bak806/test_805.py (line 69: Betfair operation passed to a call)
