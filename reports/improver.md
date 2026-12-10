@@ -1,5 +1,46 @@
 # Daily improver: fair price and goal signal (newest first, 14 days kept)
 
+## 10 Dec 2026 - day 9 (rule 755 order)
+**Money: real £0; no paper rule is in profit.** The one running rule (GV3, backing Over 2.5 on the goal signal) loses because the signal's gain is smaller than the price gap and commission; figures under Trades. Nearest candidate to the gate: none. Tier one; paper only; no order call.
+**Nightly refine (order 769): ran clean, done 02:59 UTC; every step present (26 days, 93 fair-value months, 26 map months, racing 25, tennis 19). Improvement KEPT: the offer map now counts real fills that history cannot see.** History shows one price a minute, so an offer filled between two prices was counted as never filled. About 1 in 13 of those really fill, and they are the better ones, so the map overstated losses. On unseen days 30 Nov-9 Dec the error in pounds fell 8.6% (range 12.1% to 6.6%) and in fills 23%; both halves, backs and lays all hold; scrambled tables are much worse. With the switch off, the map is identical to the old one. Limit: the fill's exact minute is unknown, so trade-out results for those fills are approximate. Map rebuilt: 1,514 hills (was 785), 0 clear of luck, 0 confirmed, so nothing frozen; watch card unchanged.
+**Repaired:** the fill calibration had no results for 1-4 Dec (two results files, neither covering those days). 6.8 million rows filled in; the method matched two known days exactly. The nightly now fills late results itself.
+
+**Recording gaps: none.** All of 9 Dec is settled (over/under 714/714, greyhounds 578/578, racing 487/487, basketball 76/76, darts 15/15) except cricket, 8 of 10. The asker says "ALL RECORDING". Found: the racing, tennis and pre-match fill calibrations stop at 5 Dec, because the nightly only extends in-play football (next list).
+
+**Calibration, every sport re-run to 9 Dec (BEATS / LEVEL / WORSE):**
+| sport | 10 Dec | 9 Dec | 3 Dec (day 1) |
+|---|---|---|---|
+| football fair price | 0 / 59 / 8 (3 Matchbook rows added) | 0 / 54 / 8 | 0 / 51 / 7 |
+| football goal signal | 37 / 18 / 1 | 37 / 18 / 1 | 31 / 11 / 0 |
+| tennis | 0 / 67 / 6 | 0 / 67 / 6 | 0 / 51 / 6 |
+| horse racing | 1 / 64 / 45 | 1 / 67 / 43 | 1 / 66 / 33 |
+| cricket | 1 / 21 / 19 | 1 / 22 / 18 | 0 / 3 / 19 |
+| golf | 0 / 10 / 12 | 0 / 10 / 12 | 0 / 4 / 12 |
+| greyhounds | 0 / 31 / 46 | 0 / 33 / 44 | 2 / 35 / 32 |
+| basketball | 0 / 37 / 0 | 0 / 37 / 0 | 0 / 29 / 2 |
+Racing's one BEATS has moved: 2-place markets fell to LEVEL, and in-play place prices 2-3 now BEAT (103 races, -0.0134). It is 1 of 115 rows, so likely chance.
+
+**Tried today: 38 (127 since 2 Dec; about 3 false passes expected by luck). 1 kept.**
+1-8. Missed fills, two versions in four places. Football in play: one KEPT (above), one worse. Racing: worse. Tennis and pre-match football: level. The last three keep the old weights.
+9-11. **Football fair price with Matchbook's match odds** (who would pay: thin-market quoters who watch only Betfair). 700 unseen matches: averaged +0.0004, as a gap +0.0001, both gaps +0.0002. All level. The two exchanges differ by only 0.14 points on the home side, so there is little news in it. Not kept. Own faults, fixed: the first fit stopped too early, and the goal-rate grid rounded most gaps to zero.
+12-14. **Leaving when goal signal v3 turns** (7,008 lays of Over, 1,903 of them after LOW calls, and 6,088 backs). Level with holding and with leaving at random times: -5.6 v -5.6 held v -5.1 random; -4.9 v -5.5 v -5.5; -2.1 v +1.9 v -0.9 per £100. Not kept. Own faults, fixed: wrong result column (an impossible +66), and a control that saw the future.
+15-38. **Racing in play, place price 2-3** (12 versions on two clocks). Offers lose 14 to 43 per £100 (picked off). Best: lay at the price on offer, 35 orders over 6-9 Dec, +£19.34 (+5.5 per £100 of liability, both halves up; -£23.63 without the best five). **All 35 match the tape by hand, but 12 of the prices were gone 1.2 seconds later, inside Betfair's in-play delay. The 23 left made +£5.53.** Well under £250 a month at this size. WATCHED on new days, not on paper.
+**Basketball: closed for now.** NBA's own site refuses this server (403), as ESPN did. One of NBA's storage addresses did answer a single test call, but using it would be getting round a refusal, so I left it. Prices and results still record.
+Golden check: UNVERIFIED for today's trade tests (rule 799a; racing has 35 of 35 orders right, on 4 days, and needs 5).
+
+**Signals:** v3 BEATS the calibrated 1-second over/under 2.5 price on 967 unseen matches (-0.0073, range -0.0095 to -0.0052). Minute 0-15 is still WORSE (+0.0050), 15-30 level, 30+ all BEAT. Break tests as before: scrambled outcomes go worse, 30 s late still BEATS, 60 s late is level. v3.1 BEATS (967 matches, -0.0106; LOW calls -0.0495).
+
+**Trades (GV3-OU25-BACK, 3-9 Dec, £10 a bet):** taken -14.9 per £100 on 897 (-£1,339.88; halves -£1,037.56 / -£302.32); offered -12.2 on 162 (-£198.10; halves -£115.56 / -£82.54). Its test said +2.6 taken; forward is 2.2 standard errors below, inside the 3 that mark a test suspect. What was tried (rule 790): the lay side, offers, narrowing and exits (5-9 Dec, clinic), and today the exit on the signal. Clinic's best, offered one tick inside: +22.4 on 323 unseen, under its luck line (+40.1). LEFT. No lay at 5.0+.
+
+**Rules:** none stopped, none restarted. GV3 runs on because its split still BEATS.
+
+**Next three, 11 Dec:**
+1. Refine: extend the racing, tennis and pre-match fill calibrations past 5 Dec every night.
+2. Racing in-play place lay at 2-3: judge 10 Dec with the 1.2-second delay (frozen: improver/d10/RACIP23_FROZEN.md).
+3. Tennis fair price (0 BEATS): a new input, set by set. Plus GV3 lay Over on 9-10 Dec.
+
+**Running now:** pre-match football fills on 6-9 Dec, then the missed-fill test re-judged on 10 unseen days (improver/d10/fill_hit_pre_10days.log). The refine nightly was restarted so tonight's run fills late results.
+
 ## 9 Dec 2026 - day 8 (rule 755 order)
 **Money: real £0. Paper -£1,504.42 forward (GV3-OU25-BACK, 3-8 Dec: taken -£1,276.28 on 822, offered -£228.14 on 144; trades_755.md). 8 Dec alone: +£234.30 on 142.** Tier one; paper only; no order call. Nearest candidate to the gate: none. GV3-OU25-BACK has 966 settled but loses overall and in both halves; nothing found today can make £250 a month.
 **Nightly refine (order 769): ran clean, done 03:03 UTC.** Every step present: calibration to 8 Dec (25 days), fair value 93 of 93 months, offer map 26 months from 2024-08, racing 25 of 25 DONE months, tennis 19 of 19, report dated today. **Improvement KEPT: exit offers now look their fill haircut up in their OWN cell.** Until today an exit borrowed the entry's minute and price band. Using the exit's own minute and exit price cuts the fill error on exit cells by 1.2% on unseen days 30 Nov-8 Dec (range -1.3% to -1.07%; 4.34 million recorded offers). Both halves (-1.24%, -1.13%) and both sides (backs -1.15%, lays -1.23%) hold. The borrowed cell over-counted exit fills by 0.9% (predicted 1,759,660 v 1,744,414 real; own cell 1,742,595). Small, but past the range. My shuffle control was void (shuffling random draws changes nothing), so halves and sides are the checks. The test rebuilds the entry's cell from the real entry-fill lags and a drawn 0-3 entry ticks, so the -1.2% is an estimate of omap's error; the switch itself is exact. With the switch off, a rebuilt month matches the stored map bit for bit; with it on, only the 12 target-exit columns move. The omap tests pass. Map rebuilt 04:40 UTC (each month under a 2.5 GB cap): 784 hills (same), 0 clear of luck, 0 confirmed. Nothing frozen; watch card unchanged. Old map kept (out/omap_preexitown_20261209).

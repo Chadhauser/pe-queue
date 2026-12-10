@@ -2,6 +2,20 @@
 
 Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
 
+## 10 Dec 2026 update (daily improver, read 04:10-05:30 UTC): the seven sports in rule 755 order
+
+| sport | recorded now? (last row, UTC) | results stored? | fair price built? | calibrated 10 Dec (BEATS / LEVEL / WORSE / TOO FEW) | signal? |
+|---|---|---|---|---|---|
+| Football | yes: s755 heartbeat 04:10 (51 markets), over/under stream connected | yes, book_result (9 Dec O/U: 714 of 714 settled) | yes (+ history fair value in play; **offer map from 10 Dec counts fills history cannot see**) | fair price 0 / 59 / 8 / 2 (**Matchbook odds tried: level**) | goal signal v3 BEATS (967 matches, -0.0073); minute 0-15 WORSE; v3.1 BEATS (967, -0.0106) |
+| Tennis | yes: tennis.score 04:26 | yes, tennis.result | yes, point-on-serve model + set betting v2 | 0 / 67 / 6 / 11; set betting v2 WORSE (269 matches, +0.0092) | break point: level |
+| Horse racing | yes: racing.snap 04:26, s755 1 s WIN and PLACE | yes, s755.result (9 Dec: 487 of 487) | yes, place from win | 1 / 64 / 45 / 5: **in-play place price 2-3 BEATS (103 races, -0.0134); 2-place row now LEVEL** | none |
+| Cricket | yes: s755 1 s, cricket.bf_ip 2 s | yes (9 Dec: 8 of 10 settled so far) | yes: v2 (market recalibrated by format) | 1 / 21 / 19 / 8 | none |
+| Golf | yes: golf.bf 04:25 | yes, golf.bf_res | yes: v2 (market recalibrated per market kind) | 0 / 10 / 12 / 30 | G2 stopped |
+| Greyhounds | yes: s755 1 s | yes, s755.result (9 Dec: 578 of 578) | yes, place from win | 0 / 31 / 46 / 3 | none |
+| Basketball | yes: s755 1 s | yes, s755.result (9 Dec: 76 of 76) | yes, other exchanges' prices | 0 / 37 / 0 / 15 | none: no score or clock; **ESPN and NBA both refuse this server** |
+
+Small sports: recorded on the s755 stream and settled by s755.result (9 Dec: snooker 30 of 30, ice hockey 19 of 19, darts 15 of 15, volleyball 4 of 4); nothing built on them (order 756). No gaps today.
+
 ## 9 Dec 2026 update (daily improver, read 04:10-05:55 UTC): the seven sports in rule 755 order
 
 | sport | recorded now? (last row, UTC) | results stored? | fair price built? | calibrated 9 Dec (BEATS / LEVEL / WORSE / TOO FEW) | signal? |

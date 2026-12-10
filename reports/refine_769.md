@@ -1,15 +1,16 @@
-# 769 refine: offers and fair value on all the history (10 Dec 2026 02:59 UTC)
+# 769 refine: offers and fair value on all the history (10 Dec 2026 04:43 UTC)
 
-**Bottom line.** No offer pattern survives yet: 785 hills on the find years, 0 clear of the luck line, 0 held on the confirm year after the fill haircut and 2% commission. No new paper rule from this; the map keeps refining nightly. Same answer elsewhere: football pre-play 2019-2026 275 hills / 0 clear; racing pre-off 2024-2026 10 hills / 0 clear; racing BSP + in-running lay 0 hills / 0 clear; racing BSP lay + in-running back 0 hills / 0 clear; tennis in play 2024-2026 0 hills / 0 clear.
+**Bottom line.** No offer pattern survives yet: 1514 hills on the find years, 0 clear of the luck line, 0 held on the confirm year after the fill haircut and 2% commission. No new paper rule from this; the map keeps refining nightly. Same answer elsewhere: football pre-play 2019-2026 275 hills / 0 clear; racing pre-off 2024-2026 10 hills / 0 clear; racing BSP + in-running lay 0 hills / 0 clear; racing BSP lay + in-running back 0 hills / 0 clear; tennis in play 2024-2026 0 hills / 0 clear.
 Fair value in use (in play, football; learns only corrections to the price): on unseen Jul 2025-Jun 2026 history it BEATS the price: +0.32 thousandths of log loss (range +0.13 to +0.48). Inputs kept: subs, league; dropped: ltp_bias, clock, shape, reds, momentum, cross. Where it does not beat the price, the offer map uses the price itself.
 (Version 1, which re-learned the price from scratch, is not used: +0.01 against the price, range -0.23 to +0.22, never clear of zero.)
-Closer to real money? Not directly: it closes a route. Resting offers in play at the last price lose about 10 to 10 per GBP 100 on the confirm year, in every fair-value band; the takers who fill us are the ones who know the price is about to move. Pre-play football and pre-off racing (least picking-off) were searched next: also nothing clear of luck.
+Closer to real money? Not directly: it closes a route. Resting offers in play at the last price lose about 8 to 10 per GBP 100 on the confirm year, in every fair-value band; the takers who fill us are the ones who know the price is about to move. Pre-play football and pre-off racing (least picking-off) were searched next: also nothing clear of luck.
 On forward paper from 769: nothing yet (nothing confirmed). Nearest candidate to the gate is unchanged by this work.
-Since last run: days: 25 -> 26; hills: 784 -> 785.
+Since last run: hills: 785 -> 1514.
 
 ## 1. Fill test on history, calibrated on our recorded one-second days
 History files (incl. the football "tick" files) hold one last traded price a minute, no money traded. Fill test = a later minute prints through our price. Checked order by order on 26 recorded days against the real queue-aware fill. Full table: out/fill_calibration.csv.
 In play (47,509,866 orders), ticks inside 0/1/2/3: history says filled 58/47/39/34%, really 57/43/32/25%, real when history says filled 88/82/74/69%; haircut 1.00/0.92/0.82/0.75. History fills look MORE picked off than real ones (-1.7 chance points): no credit taken for that.
+From 10 Dec the football map weighs a history-seen fill by how often it really fills, and also counts the share of history-missed offers that really fill (trades between the one-minute prints); before, missed offers counted as nothing and the map overstated losses.
 Pre-play, every minute of the last hour (9,028,861 orders, 22 days): real/history 0.94 to 1.06, real when history says filled 83-93%; haircut capped at 1.
 
 ## 2. One fair value (football, in play)
@@ -28,12 +29,12 @@ Price + score + time alone vs the recalibrated price: 0.01 (-0.03 to 0.06). Red 
 Not tried on history, and why: form (elo_ratings is one end-of-season snapshot = uses the future; a causal rating from fd_matches is the next input); line-ups (af_lineups holds about 1,300 matches, too few); goal signal v3/v3.1 (exists on recorded days only: judged there next).
 
 ## 3. Offer map on history (37k tick-file matches; find Aug 2024-Jun 2025, confirm Jul 2025-Jun 2026)
-Cells searched 350,752 (each = market x entry minute x score x price x fair-value band x side x ticks inside x rest x exit); luck line t = 5.13. Hills (both find halves positive, neighbours agree): 785; clear of luck: 0; confirmed: 0. All filled orders together: -15.42 per GBP 100 (find), -14.54 (confirm).
-In play, every offer held to the result, confirm year, per GBP 100 by fair-value band: FV against us -10.3, FV neutral -10.2, FV for us -10.4. Hills positive on the confirm year: 27%.
+Cells searched 366,304 (each = market x entry minute x score x price x fair-value band x side x ticks inside x rest x exit); luck line t = 5.14. Hills (both find halves positive, neighbours agree): 1514; clear of luck: 0; confirmed: 0. All filled orders together: -13.81 per GBP 100 (find), -13.01 (confirm).
+In play, every offer held to the result, confirm year, per GBP 100 by fair-value band: FV against us -9.9, FV neutral -8.9, FV for us -7.8. Hills positive on the confirm year: 39%.
 | series | entry | score | price | fair value | side | ticks | rest | exit | find fills | find /100 | luck /100 | confirm /100 (h1, h2) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| O25 | pre10 | 0-0 | 1.01-1.49 | no FV | lay | 0 | to next pre column | take at stop goal | 184 | +18.94 | 40.36 | -5.01 (-20.11, 8.03) |
-| BN | pre10 | 0-0 | 1.5-1.99 | no FV | lay | 1 | to next pre column | hold | 166 | +16.32 | 43.26 | 2.88 (-4.49, 9.79) |
+| O25 | pre10 | 0-0 | 1.01-1.49 | no FV | lay | 0 | to next pre column | take at stop goal | 337 | +13.25 | 30.41 | -5.07 (-12.64, 2.37) |
+| BN | pre10 | 0-0 | 1.5-1.99 | no FV | lay | 2 | to next pre column | take at stop 10m | 186 | +10.62 | 34.72 | 2.99 (3.94, 2.07) |
 Same map without fair-value bands: 295,360 cells, 557 hills, best t far below the luck line 5.10, 0 clear; only 19% of its hills were positive on the confirm year (a coin gives 50%): selection noise. All fills -15.4 / -14.5 per GBP 100.
 Pre-play map (minute prints from the raw tick files, last hour before the off): 24,480 cells, 271 hills, 0 clear of luck (t 4.60), 0 confirmed; confirm-year positive share 0.565; all fills -2.1 / -2.2 per GBP 100.
 Best pre-play hill: MO draw lay 60-31 before, price 2-2.99, 1 tick(s) inside, rest 3 min, hold: find +23.8 per GBP 100 on 268 fills (t 3.75, luck line 4.60), confirm +1.0 (halves -20.7 / +15.0). Not clear of luck: not frozen.
@@ -56,4 +57,3 @@ Tennis in-play offer map (match odds, one-minute files, find Sep 2024-Jun 2025, 
 - Tennis: fill test and the in-play minute map are done (nothing clear; resting in-play offers are picked off hardest of the three sports). Next tennis door: set and game scores on the recorded days (offers only after a break of serve or at set end, where the price jumps are known), via 755's tennis_model.py point-on-serve model as the fair value. Not started yet: it needs the recorded set and game scores joined to 768's tennis days.
 - Racing: pre-off map, BSP back/lay with in-running highs and lows all searched (nothing clear). Next racing door: the 1-second place books recorded from 5 Dec (offers in the place market against the win price), once 768's racing days include them.
 - Fair value: causal team rating (football_form e_gd/e_cd, taken before each match, 28% of rows linked) TRIED 6 Dec by the daily improver (bin/fv_form.py -> out/fv_form.json): level on Jul 2024-Jun 2025 (-0.03 thousandths, -0.12 to +0.07), WORSE on Jul 2025-Jun 2026 (-0.19, -0.28 to -0.07). Not kept; the version in use (BASE+subs+league) stays. Next fair-value input: goal signal v3/v3.1 on recorded days.
-- Nightly job (refine769 in the mechanic) re-runs every map after 02:30 UTC with each new recorded day and each history month the loader marks DONE (football, racing, BSP); the daily improver checks it first.
