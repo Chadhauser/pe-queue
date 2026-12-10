@@ -62,3 +62,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 801 07:54 UTC 09 Dec: addition in gate brief: 1 | rule 801 in league brief: 1 | gate800 session already running when added: 0 (0 = it will read the addition when it starts)
 802 started 07:32 UTC 10 Dec: fix session: 1
 803 started 08:44 UTC 10 Dec: prepare-only session: 1 | real money switch file present (OFF): yes
+804 started 10:02 UTC 10 Dec: spread session: 1 | real money switch file present (OFF): yes
