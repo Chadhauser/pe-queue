@@ -1,32 +1,29 @@
-# Fin paper bots — UNVERIFIED-PAPER (Alpaca paper, $) — updated 2026-12-09 16:12 NY — disk free 564 GB (entries stop under 25)
+# Fin paper bots — UNVERIFIED-PAPER (Alpaca paper, $) — updated 2026-12-10 16:12 NY — disk free 552 GB (entries stop under 25)
 
 Gate for real money: 100 settled paper trades per strategy, profitable overall and in each half, in line with the backtest, and Peter's yes.
 
 | strategy | settled trades | of 100 | pnl $ |
 |---|---|---|---|
-| ORB | 16 | 16% | -1304.91 |
+| ORB | 17 | 17% | -1410.01 |
 | ORB_SPY | 10 | 10% | -561.83 |
 | ORB_IWM | 10 | 10% | -504.38 |
-| M7B | 4 | 4% | +103.57 |
-| K2 | 63 | 63% | -241.78 |
-| K4 | 85 | 85% | +3101.33 |
+| M7B | 5 | 5% | +148.96 |
+| K2 | 68 | 68% | -252.33 |
+| K4 | 94 | 94% | +2815.30 |
 | E1S | 1 | 1% | -8.55 |
-| K7 | 21 | 21% | -268.96 |
+| K7 | 25 | 25% | -245.81 |
 
 K2 gap fade by side (parts of the K2 row above):
 
 | side | trades | pnl $ |
 |---|---|---|
-| sells (gap up) | 25 | -133.19 |
+| sells (gap up) | 30 | -143.74 |
 | buys (gap down) | 38 | -108.59 |
 
 K2 gap fade count restarted 2026-11-23 on Peter's instruction (21 Nov): the 35 earlier trades, -215.61, were placed with a faulty gap measure. They stay in the daily record below and in the account, not in the count.
 
 | date | strategy | pnl $ | trades |
 |---|---|---|---|
-| 2026-11-20 | K2 | -237.07 | 10 |
-| 2026-11-23 | ORB | -124.67 | 1 |
-| 2026-11-23 | ORB_SPY | -110.02 | 1 |
 | 2026-11-23 | ORB_IWM | -85.14 | 1 |
 | 2026-11-24 | ORB | -204.21 | 1 |
 | 2026-11-24 | ORB_SPY | -161.31 | 1 |
@@ -64,3 +61,6 @@ K2 gap fade count restarted 2026-11-23 on Peter's instruction (21 Nov): the 35 e
 | 2026-12-08 | K2 | -73.94 | 3 |
 | 2026-12-09 | ORB | -94.07 | 1 |
 | 2026-12-09 | K2 | +23.22 | 1 |
+| 2026-12-10 | ORB | -105.10 | 1 |
+| 2026-12-10 | M7B | +45.39 | 1 |
+| 2026-12-10 | K2 | -10.55 | 5 |
