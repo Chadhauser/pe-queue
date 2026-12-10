@@ -1,6 +1,6 @@
 ALL RECORDING, nothing needs you
-As of 10 Dec 20:57 UK. The asker checks 85 things every 5 min, plus 49 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 7.7 GB at 03:15Z; biggest process 4.2 GB (python3, killed) at 03:15Z; kills: 0 server-wide, 2 inside a capped box (last 03:59Z python3 3.5 GB in its box); swap 1.7 GB. Research is capped at 10 GB (order 741).
+As of 10 Dec 21:17 UK. The asker checks 85 things every 5 min, plus 49 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 7.7 GB at 03:15Z; biggest process 4.2 GB (python3, killed) at 03:15Z; kills: 0 server-wide, 2 inside a capped box (last 03:59Z python3 3.5 GB in its box); swap 1.8 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 9 breakdowns (2 critical, 7 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 7, live events 2, ESPN facts 0. Slowest fix: gridrec 41 min. Missed target: none.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): espn.
 Daily (the last line of each day; today updates every pass):
@@ -29,18 +29,15 @@ COULD NOT FIX
 - 1 escalated earlier and asked once (not repeated): see watch.failures (python3 /root/pe-watchman/ledger.py show)
 
 NEXT 3 HOURS
-- football: 3 events start (first 21:00). Recorded now, of those inside each feed's window: fast stream 3/3; order book 3/3; extra market types 3/3
 - cricket: 1 events start (first 22:30). Recorded now, of those inside each feed's window: cricket prices 1/1
-- In play now (football match odds): fast stream 19/19; order book 19/19
-- For information (they do not list every match): Smarkets 0/3; Matchbook 2/3; live facts 3/3
-- Kick-offs in the last 3 h: 22 of 22 football matches had a stream price at the off (22 with a tick in the last 30 s).
+- Kick-offs in the last 3 h: 23 of 23 football matches had a stream price at the off (23 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
-- 07 Dec: 6 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 07 Dec: 4 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 08 Dec: 148 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 09 Dec: 119 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
-- 10 Dec: 85 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 10 Dec: 88 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - The asker may restart the dry runner only while it is proved dry: yes (switch off, supervisor runs only t1_live.py, which locks itself to dry; every placer call in it is dry).
 
 FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5, first fix 10 min; minor: noticed 30, fixed 60)
@@ -48,4 +45,4 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 46/100 connections, up since 09 Dec 06:01; disk 552 GB free; memory 13.5 GB free; clock synced yes (+0.1 s v Betfair); Betfair login 18:06.
+Checks: database 48/100 connections, up since 09 Dec 06:01; disk 552 GB free; memory 13.0 GB free; clock synced yes (+0.6 s v Betfair); Betfair login 21:06.
