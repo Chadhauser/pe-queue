@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 12 rules on paper, 25 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 12 rules on paper, 27 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -37,14 +37,14 @@ Search book: 12 rules on paper, 25 settled today; 1 promoted to the shortlist so
 | football | 13:36 | Al Sharq v Jubbah | Under 2.5 Goals | back | taken | 1.24 | £50.00 | won | +£11.76 | 924 | bet | none \| - \| - |
 | football | 14:01 | El Entag El Harby v Team FC | Under 2.5 Goals | back | taken | 1.15 | £7.00 | won | +£1.03 | 924 | bet | NORMAL 20% (37s) \| -0.6 \| - |
 | football | 14:10 | Khaitan v Burgan SC | No | lay | taken | 2.24 | £21.12 | won | +£20.70 | 3511 | bet | pre-match \| -9.6 \| - |
-| football | 14:20 | Khankhedi v Cebrayil FK | No | lay | taken | 2.36 | £20.02 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 14:20 | Khankhedi v Cebrayil FK | No | lay | taken | 2.36 | £20.02 | lost | -£27.23 | 3511 | bet | pre-match \| - \| - |
 | football | 14:30 | Avenir S Marsa v Club Sportif Sfaxien | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | none \| - \| - |
 | football | 15:20 | Kairat Almaty v Universitatea Craiova | No | lay | taken | 2.06 | £47.17 | open | - | 3511 | bet | pre-match \| -7.3 \| - |
-| football | 16:04 | Khankhedi v Cebrayil FK | Under 2.5 Goals | back | taken | 1.16 | £50.00 | open | - | 924 | bet | none \| - \| - |
+| football | 16:04 | Khankhedi v Cebrayil FK | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | none \| - \| - |
 
-Today's total: -£96.86 on 25 settled of 28 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£116.25 on 27 settled of 28 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,780.28, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£96.86 on 25 settled, £824 staked (-11.8 per £100), 3 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,879.07 on 4,191 settled, £126,682 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 131 have a clinic row (reports/clinic_779.md), 19 clinic pending, due 15 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£116.25 on 27 settled, £901 staked (-12.9 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,898.46 on 4,193 settled, £126,759 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 131 have a clinic row (reports/clinic_779.md), 19 clinic pending, due 15 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£96.86 on 25 settled bets, each bet once.
+Search book day figure (body only, order 801): -£116.25 on 27 settled bets, each bet once.
 **The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 17 paper trades on 2026-12-10, -£227.54 settled; since start 215, -£723.02; gate 215 of 1,000 settled (it sometimes backs at 5.0 or longer) on 4 of 5 days (halves +£368.82 / -£1,091.84).
