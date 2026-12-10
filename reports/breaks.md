@@ -648,3 +648,7 @@ Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
 
 - 2026-12-09T19:35 fin: ranking test result: 90 ways, 0 passing (best: commodities, buy the weakest, about 4 percent a year, t 0.86, falls of 50 to 70 percent). Broker financing on commodity contracts is heavy (wheat 17 percent a year, gas over 100). Last commodity door started: minute prices for nine commodities (jobs 051-053) then the hour-by-hour league test (054).
 2026-12-10T02:20 BREAK: cricket silent 6 hours on ip_tape;
+2026-12-10T03:40 BREAK: memory: research loop over 3 GB on 2026-12-09: run_league.sh 5.7 GB at 22:08Z (facts.py); clinic.py 3.9 GB at 16:21Z (clinic.py); rerun_days.sh 3.6 GB at 09:33Z (rerun.py); rerun.py 3.3 GB at 08:35Z (rerun.py) (order 741 nightly check)
+2026-12-10T03:40 BREAK: run_league.sh over the 3 GB memory line on 2026-12-09 (5.67 GB): needs running in blocks (nightly email, 795)
+2026-12-10T03:40 BREAK: clinic.py over the 3 GB memory line on 2026-12-09 (3.94 GB): needs running in blocks (nightly email, 795)
+2026-12-10T03:40 BREAK: research session over the 3 GB memory line on 2026-12-09 (rerun.py, 3.34 GB): research must work in blocks under 2.5 GB (nightly email, 795)
