@@ -2,7 +2,7 @@
 
 **DRY: 0 crosses the taker would have taken today, £0.00 locked after 2% commission** (none yet). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £0.00; on its Select tier (3%) £0.00. Nothing was sent: no account exists.
 
-*10 Dec 2026 13:51 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 13:51:27 UTC) and the Betfair racing stream from 60 minutes before the off (alive 13:51:29 UTC, 27 markets held, 4076 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
+*10 Dec 2026 14:52 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 14:51:57 UTC) and the Betfair racing stream from 60 minutes before the off (alive 14:52:11 UTC, 18 markets held, 6472 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
 
 **Before any account: Smarkets' API terms forbid "latency arbitrage", which is what this is. Matchbook needs express permission. See the measurement below.**
 
