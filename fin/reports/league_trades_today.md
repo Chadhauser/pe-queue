@@ -4,3 +4,16 @@
 
 | time | share | side | shares | in | out | why | result $ | rule |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-09 | JNJ | sell | 9 | 266.12 | 264.258889 | time | 16.75 | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-09 | PEP | sell | 18 | 136.96 | 135.041667 | time | 34.53 | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-09 | KO | sell | 25 | 96.5456 | 95.7016 | time | 21.1 | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-09 | TMUS | sell | 15 | 162.73 | 161.014 | time | 25.74 | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-09 | VZ | sell | 51 | 48.28 | 48.355491 | time | -3.85 | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-09 | T | sell | 111 | 22.559459 | 22.45 | time | 12.15 | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-09 | RIVN | sell | 219 | 11.390183 | 10.91 | time | 105.16 | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-09 | GE | buy | 7 | 345.21 | 341.992857 | time | -22.52 | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
+| 2026-12-09 | SMCI | buy | 106 | 23.55 | 23.495849 | time | -5.74 | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
+| 2026-12-09 | MARA | buy | 462 | 5.41 | 5.48 | time | 32.34 | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
+| 2026-12-09 | AMC | sell | 723 | 3.45 | 3.607524 | time | -113.89 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-10 | JD | buy | 93 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-10 | NIO | buy | 1033 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |

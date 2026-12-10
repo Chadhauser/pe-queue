@@ -1,5 +1,3 @@
-2026-12-07 15:58:02 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-07 15:58:03 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-07 15:58:04 E1S {'note': 'no FOMC next (2026-12-08)'}
 2026-12-07 15:59:02 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-07 16:10:06 SETTLE {'ORB': {'pnl_usd': -96.77, 'fills': 3}, 'ORB_SPY': {'pnl_usd': None, 'fills': 0}, 'ORB_IWM': {'pnl_usd': None, 'fills': 0}, 'M7B': {'pnl_usd': None, 'fills': 0}, 'K2': {'pnl_usd': -12.19, 'fills': 10}, 'K2_sell': {'pnl_usd': 35.24, 'fills': 6, 'n': 3}, 'K2_buy': {'pnl_usd': -47.43, 'fills': 4, 'n': 2}, 'K4_closed_priced_today': 4, 'E1_closed_priced_today': 0}
@@ -58,3 +56,5 @@
 2026-12-10 09:31:00 K2 entry started
 2026-12-10 09:31:08 K2 gap source: official open; 20 first-pass names, 5 qualify
 2026-12-10 09:31:10 K2 scanned 1627 legs [('VNDA', 'sell'), ('MATW', 'sell'), ('FRNM', 'sell'), ('OOMA', 'sell'), ('GLUE', 'sell')]
+2026-12-10 09:35:06 ORB buy 23 QQQ ~650.81 stop 646.60 target 692.91 -> 200
+2026-12-10 09:35:16 ORB PROTECT fill 650.869565 risk 1.01x planned, kept 23 of 23 shares, stop/target order -> 200
