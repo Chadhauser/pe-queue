@@ -1,4 +1,4 @@
-# The clinic (rule 779) - Thu 10 Dec 2026 01:02 UTC
+# The clinic (rule 779) - Thu 10 Dec 2026 09:10 UTC
 
 **Bottom line.** No failed way was repaired well enough to clear the luck line on days it never saw; none goes on paper from the clinic today. 282 patients seen: 220 NO EDGE ANYWHERE, 1 REPAIRED, 61 TOO FEW. 585 repairs tried in the clinic in all, every one written down before it was judged and every one counted in the luck line.
 This moves us no closer to real money today; it does tell us where these ways lose (the second column), so the improver stops spending time on them and the league stops re-papering their exit variants.
