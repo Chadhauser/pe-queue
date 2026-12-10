@@ -50,8 +50,8 @@
 | 2026-12-10 | MA | sell | 3 | 668.27 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-10 | SLB | sell | 52 | 47.72 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-10 | PG | sell | 14 | 175.212857 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-10 | C | buy | 22 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-10 | SQQQ | buy | 52 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-10 | C | buy | 22 | 110.876363 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-10 | SQQQ | buy | 52 | 47.440192 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-10 | UBER | buy | 40 | 61.1185 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-10 | GM | buy | 30 | 81.88 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-10 | AAPL | buy | 7 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-10 | AAPL | buy | 7 | 346.794286 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
