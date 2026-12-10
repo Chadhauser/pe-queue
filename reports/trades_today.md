@@ -8,7 +8,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 9 rules on paper, 65 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 9 rules on paper, 67 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -61,9 +61,9 @@ Search book: 9 rules on paper, 65 settled today; 1 promoted to the shortlist so 
 | football | 19:35 | Abo Qair Semads v Smouha | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | NORMAL 18% (18s) \| - \| - |
 | football | 19:50 | Hearts v Borac Banja Luka | Claudio Braga | back | taken | 5.60 | £50.00 | lost | -£39.58 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Bournemouth v Plzen | Marcus Tavernier | back | taken | 6.40 | £15.70 | void (non-runner) | £0.00 | 65152 | trade | pre-match \| - \| - |
+| football | 19:50 | Brighton v Monaco | Jack Hinshelwood | back | taken | 9.00 | £44.24 | lost | -£44.24 | 65152 | trade | pre-match \| - \| - |
+| football | 19:50 | Leicester v Sheff Wed | Liam Cullen | back | taken | 8.40 | £10.26 | lost | -£10.26 | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | AC Milan v Sunderland | Wilson Isidor | back | taken | 9.40 | £9.61 | lost | -£9.61 | 65152 | trade | pre-match \| - \| - |
-| football | 19:50 | Brighton v Monaco | Jack Hinshelwood | back | taken | 9.00 | £44.24 | open | - | 65152 | trade | pre-match \| - \| - |
-| football | 19:50 | Leicester v Sheff Wed | Liam Cullen | back | taken | 8.40 | £10.26 | open | - | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Bournemouth v Plzen | No | lay | taken | 2.12 | £27.39 | won | +£26.84 | 3511 | bet | pre-match \| -4.0 \| - |
 | football | 19:50 | AC Milan v Sunderland | No | lay | taken | 2.12 | £11.00 | lost | -£12.32 | 3511 | bet | pre-match \| -8.2 \| - |
 | football | 19:50 | Brighton v Monaco | No | lay | taken | 2.08 | £46.30 | won | +£45.37 | 3511 | bet | pre-match \| -4.2 \| - |
@@ -82,9 +82,9 @@ Search book: 9 rules on paper, 65 settled today; 1 promoted to the shortlist so 
 | football | 21:30 | AGF v FC Twente | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | NORMAL 17% (18s) \| -4.1 \| - |
 | football | 21:31 | Mjallby v Pafos FC | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | NORMAL 23% (20s) \| +2.0 \| - |
 
-Today's total: -£191.88 on 65 settled of 69 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£79.72, bank now £1,700.56, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£191.88 on 65 settled, £2,329 staked (-8.2 per £100), 4 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,974.09 on 4,231 settled, £128,187 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 134 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 15 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£246.38 on 67 settled of 69 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£124.73, bank now £1,655.55, skipped 2,773.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£246.38 on 67 settled, £2,383 staked (-10.3 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,028.59 on 4,233 settled, £128,241 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 134 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 15 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£191.88 on 65 settled bets, each bet once.
+Search book day figure (body only, order 801): -£246.38 on 67 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 25 paper trades on 2026-12-10; 223 since it started, 223 settled.
