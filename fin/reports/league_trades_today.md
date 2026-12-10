@@ -30,3 +30,23 @@
 | 2026-12-10 | LOW | sell | 10 | 229.18 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
 | 2026-12-10 | GE | sell | 7 | 339.83 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
 | 2026-12-10 | GLD | sell | 7 | 344.747143 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
+| 2026-12-10 | UNH | sell | 7 | 350.961429 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-10 | SBUX | sell | 23 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-10 | T | sell | 112 | 22.19 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-10 | TLT | sell | 30 | 81.03 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-10 | MCD | sell | 8 | 279.55 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-10 | V | sell | 5 | 433.29 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-10 | WMT | sell | 20 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-10 | ABBV | sell | 8 | 287.81 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-10 | VZ | sell | 52 | 47.78 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-10 | KO | sell | 26 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-10 | INTC | sell | 44 | 56.03 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | CAT | sell | 4 | 543.7875 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | SOFI | sell | 187 | 13.27 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | UPST | sell | 147 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | COIN | sell | 23 | 105.16 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | ARKK | sell | 34 | 71.696176 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | HOOD | sell | 34 | 73.38 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | MA | sell | 3 | 668.27 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | SLB | sell | 52 | 47.72 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | PG | sell | 14 | 175.212857 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
