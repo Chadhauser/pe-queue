@@ -66,3 +66,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 805 started 12:22 UTC 10 Dec: rule 805 in brief: 1 | back-tester build session: 1 | research queue: 2026-12-10 12:22:01 alive 0 queued 0 started 0  | two-pound test: THE £2 TEST IS OFF. No real bet can be placed by it.
 806 queued behind 805 12:24 UTC 10 Dec: rule 805(e) in brief: 1 | waiting session: 1 | 805 build alive: 1
 807 started 12:28 UTC 10 Dec: must-haves file lines: 11 | preflight session: 1
+808 started 18:02 UTC 10 Dec: session: 1 | two-pound test: THE £2 TEST IS OFF. No real bet can be placed by it.
