@@ -99,13 +99,10 @@ Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
 2026-11-19T07:20 HEALED:  committed stray edits and pulled;
 2026-11-19T08:20 BREAK: queue cannot pull (from the remote, but no such ref was fetched.);
 2026-11-19T08:55 FIN BREAK+FIX: 18 Nov IWM ORB close refused 403 (bracket legs held the shares; cancel is async), 88 IWM held overnight and settle booked -$23,698.40 (share cost, one-sided fill). Fix: flatten cancels, waits, closes, confirms, retries; settle never counts a symbol whose buys and sells do not match; leftovers closed at the next open and not counted; 18 Nov IWM row voided (fin job 003). 28/28 PASS; sports untouched;
-<<<<<<< Updated upstream
 2026-11-19T14:41 FIN BREAK+FIX: open-time close of the 88 leftover IWM failed (retry cancelled its own closing order before it filled); flatten now keeps its own order and waits up to 30s; new slow-close test fails on old code, 29/29 PASS on new; 88 sold 14:40:15Z at 269.64, IWM position 0, not counted; sports untouched;
-=======
 2026-11-19T10:20 HEALED:  committed stray edits and pulled;
 2026-11-19T11:20 HEALED:  committed stray edits and pulled;
 2026-11-19T14:20 HEALED:  committed stray edits and pulled;
->>>>>>> Stashed changes
 2026-11-19T15:20 BREAK: failed jobs 674_railway_copy_status, 675_stop_the_five_day_trim; queue cannot pull (fatal: Exiting because of an unresolved conflict.);
 2026-11-19T16:20 BREAK: failed jobs 674_railway_copy_status, 675_stop_the_five_day_trim, 679_full_grid_history; no bot bets in 6 hours while football is on (43 match-odds markets on the tape);
 2026-11-19T17:20 BREAK: no bot bets in 6 hours while football is on (42 match-odds markets on the tape);
@@ -660,3 +657,5 @@ Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
 2026-12-10T16:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-backtester/bak806/test_805.py (line 69: Betfair operation passed to a call)
 2026-12-10T17:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-backtester/bak806/test_805.py (line 69: Betfair operation passed to a call)
 2026-12-10T18:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-backtester/bak806/test_805.py (line 69: Betfair operation passed to a call)
+
+- 2026-12-10T18:55 fin: commodity minute prices downloaded (nine markets, 84 months each). The hour-by-hour commodity test (054) crashed on my fault: no reference market set. Fixed, holds limited to 12 hours, rerun as fin 055.
