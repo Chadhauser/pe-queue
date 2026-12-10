@@ -1,7 +1,7 @@
 # Paper trades 2026-12-10 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-10 20:16 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- Way 3511: forward 419 of 100 **gate numbers met, needs Peter**, +£1090.59, +7.6 per £100, halves +3.9 / +11.3, 6 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
+**Shortlist first** (reports/shortlist.md, updated 2026-12-10 21:17 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- Way 3511: forward 422 of 100 **gate numbers met, needs Peter**, +£1185.50, +8.2 per £100, halves +3.1 / +13.3, 6 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
 - M765-FB1: forward 39 of 100, +£9.13, +2.3 per £100, halves +5.5 / -0.6, 5 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 11 Dec 2026
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
@@ -77,8 +77,8 @@ Search book: 9 rules on paper, 51 settled today; 1 promoted to the shortlist so 
 | football | 19:58 | Sint Truiden v Ajax | Under 2.5 Goals | lay | taken | 3.20 | £22.73 | open | - | 9082 | bet | pre-match \| -1.8 \| - |
 | football | 19:58 | Hearts v Borac Banja Luka | Under 2.5 Goals | lay | taken | 2.90 | £17.54 | open | - | 9082 | bet | pre-match \| -2.9 \| - |
 | football | 19:58 | Thun v Gent | Under 2.5 Goals | lay | taken | 2.82 | £5.95 | won | +£5.83 | 9082 | bet | pre-match \| -1.5 \| - |
-| football | 20:50 | Universidad de Chile v Coquimbo Unido | No | lay | taken | 2.20 | £10.49 | open | - | 3511 | bet | not stamped yet |
-| football | 20:50 | Xelaju v Antigua GFC | Yes | lay | taken | 2.34 | £4.50 | open | - | 3511 | bet | not stamped yet |
+| football | 20:50 | Universidad de Chile v Coquimbo Unido | No | lay | taken | 2.20 | £10.49 | open | - | 3511 | bet | pre-match \| -8.3 \| - |
+| football | 20:50 | Xelaju v Antigua GFC | Yes | lay | taken | 2.34 | £4.50 | open | - | 3511 | bet | pre-match \| - \| - |
 
 Today's total: +£40.26 on 51 settled of 67 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£42.60, bank now £1,737.68, skipped 2,773.

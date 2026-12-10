@@ -1,9 +1,9 @@
-# Paper record: trades against bets - Thu 10 Dec 2026 21:04 UK
+# Paper record: trades against bets - Thu 10 Dec 2026 21:34 UK
 
 **Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£40.26 on 51 settled, £1,807 staked (+2.2 per £100), 16 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,741.95 on 4,217 settled, £127,664 staked (-6.8 per £100). [790: a total of 150 losing rules, not one rule: 134 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 15 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-10 20:16 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- Way 3511: forward 419 of 100 **gate numbers met, needs Peter**, +£1090.59, +7.6 per £100, halves +3.9 / +11.3, 6 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
+**Shortlist first** (reports/shortlist.md, updated 2026-12-10 21:17 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- Way 3511: forward 422 of 100 **gate numbers met, needs Peter**, +£1185.50, +8.2 per £100, halves +3.1 / +13.3, 6 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
 - M765-FB1: forward 39 of 100, +£9.13, +2.3 per £100, halves +5.5 / -0.6, 5 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 11 Dec 2026
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
