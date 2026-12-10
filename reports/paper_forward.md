@@ -1,4 +1,4 @@
-# Forward paper - Thursday 10 December 2026, 08:21 UTC
+# Forward paper - Thursday 10 December 2026, 08:31 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-10 08:04 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - WATCH-1: forward 203 of 1000, -£601.04, -8.6 per £100, halves +12.1 / -28.0, 4 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear) -> 790: back over/under 2.5 in play, goal signal HIGH, 1 goal in, before minute 75, hold -> tried 3,360 versions in its state (lay side, taken or offered, 0/5/30 s late, out at 5/10/20 min or when the signal changes or held, every minute band, flat or signal-sized stake, match odds, over/under 3.5, first-half 1.5, correct score; 45,430 across all states in job 784) -> best on unseen 2-6 Dec: lay Under 2.5 minutes 45-60, 211 orders, -9.0 per £100, halves +48.7 / -24.1, luck line 20.9 -> LEFT: priced right, the over/under 2.5 price already holds what the goal signal knows (784), so every version just pays the gap and commission. Nothing new to paper; WATCH-1's own paper run continues unchanged.
