@@ -57,4 +57,4 @@
 | 2026-12-10 | AAPL | buy | 7 | 346.794286 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-10 | TGT | buy | 15 | 165.27 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-10 | TMUS | buy | 15 | 161.64 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-10 | META | buy | 3 |  | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-10 | META | buy | 3 | 654.16 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
