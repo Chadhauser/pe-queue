@@ -60,3 +60,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 799 started 07:48 UTC 09 Dec: rule 799 in brief: 1 | recon session: 1
 800 queued (two-slot queue) 07:52 UTC 09 Dec: gate session alive: 0 | test798 alive: 2 | queue: 2026-12-09 07:52:01 alive 2 queued 1 started 0 
 801 07:54 UTC 09 Dec: addition in gate brief: 1 | rule 801 in league brief: 1 | gate800 session already running when added: 0 (0 = it will read the addition when it starts)
+802 started 07:32 UTC 10 Dec: fix session: 1
