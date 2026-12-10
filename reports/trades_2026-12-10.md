@@ -14,10 +14,11 @@ Search book: 12 rules on paper, 0 settled today; 1 promoted to the shortlist so 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | football | 00:20 | Santa Fe v Ind Medellin | No | lay | taken | 2.50 | £33.33 | open | - | 3511 | bet | pre-match \| -4.8 \| - |
+| football | 01:20 | Real Espana v CD Olimpia | No | lay | taken | 2.20 | £7.01 | open | - | 3511 | bet | pre-match \| - \| - |
 
-Today's total: £0.00 on 0 settled of 1 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: £0.00 on 0 settled of 2 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,780.28, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,782.21 on 4,166 settled, £125,858 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 131 have a clinic row (reports/clinic_779.md), 19 clinic pending, due 15 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,782.21 on 4,166 settled, £125,858 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 131 have a clinic row (reports/clinic_779.md), 19 clinic pending, due 15 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): £0.00 on 0 settled bets, each bet once.
-**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 0 paper trades on 2026-12-10, +£0.00 settled; since start 198, -£495.48; gate 198 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£445.35 / -£940.83).
+**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 1 paper trades on 2026-12-10, +£0.00 settled; since start 199, -£495.48; gate 198 of 1,000 settled (it sometimes backs at 5.0 or longer) on 3 of 5 days (halves +£445.35 / -£940.83).
