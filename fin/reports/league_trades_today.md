@@ -60,7 +60,7 @@
 | 2026-12-10 | TMUS | buy | 15 | 161.64 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-10 | RIVN | buy | 225 | 11.11 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
 | 2026-12-10 | RIOT | sell | 139 | 17.98 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-10 | MSTR | sell | 38 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-10 | AFRM | sell | 40 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-10 | MSTR | sell | 38 | 64.731579 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-10 | AFRM | sell | 40 | 61.76825 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-10 | PEP | sell | 18 | 133.911667 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-10 | ARM | sell | 16 | 155.38 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
