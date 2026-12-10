@@ -58,3 +58,4 @@
 | 2026-12-10 | AAPL | buy | 7 | 346.794286 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-10 | TGT | buy | 15 | 165.27 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-10 | TMUS | buy | 15 | 161.64 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-10 | RIVN | buy | 225 |  | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
