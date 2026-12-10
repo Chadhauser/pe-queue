@@ -15,5 +15,5 @@
 | 2026-12-09 | SMCI | buy | 106 | 23.55 | 23.495849 | time | -5.74 | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
 | 2026-12-09 | MARA | buy | 462 | 5.41 | 5.48 | time | 32.34 | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
 | 2026-12-09 | AMC | sell | 723 | 3.45 | 3.607524 | time | -113.89 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
-| 2026-12-10 | JD | buy | 93 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-10 | NIO | buy | 1033 |  | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-10 | JD | buy | 93 | 26.851505 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-10 | NIO | buy | 1033 | 2.43 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
