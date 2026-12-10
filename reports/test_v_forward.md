@@ -1,5 +1,5 @@
 # Test v forward (rule 799b) and golden orders (799a)
-_Run 2026-12-10 08:30 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders). Trigger: a research session ended._
+_Run 2026-12-10 09:10 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders). Trigger: a research session ended._
 
 **0 of 35 rules on paper are TEST SUSPECT** (forward more than 3 standard errors below what the test promised, on 30+ orders and 10+ matches), in 0 test families. 13 OK, 22 too few orders to judge, 0 with no test number.
 Stopped this run: 0 rules (no new paper orders; records kept; un-stop: python3 /root/pe-chaser/tvf.py unstop --family '...' --why '...').
@@ -11,13 +11,13 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 |---|---|---|---|---|---|---|---|---|
 | XX-RC1 | bench | xx_smarkets test (XX-RC) | +1.9 | +0.3 | 33 (28) | -1.7 | **OK** | trading |
 | BENCH-10 | bench | 765 history map: F05O | +3.1 | -16.5 | 77 (77) | -1.6 | **OK** | trading |
+| RAC-FP2 | bench | fair_racing test (RAC-FP) | +2.9 | -6.0 | 165 (108) | -1.5 | **OK** | trading |
 | WATCH-1 | shortlist | goal signal v3 watch test (WATCH-1) | +2.4 | -8.6 | 203 (134) | -1.4 | **OK** | trading |
-| RAC-FP2 | bench | fair_racing test (RAC-FP) | +2.9 | -5.1 | 159 (104) | -1.3 | **OK** | trading |
 | RAC-FP1 | bench | fair_racing test (RAC-FP) | +1.4 | -13.2 | 55 (45) | -1.3 | **OK** | trading |
 | BENCH-05 | bench | 765 history map: F05O | +0.8 | -9.5 | 56 (56) | -1.2 | **OK** | trading |
 | BENCH-11 | bench | 765 history map: F05U | +0.9 | -8.6 | 78 (78) | -1.0 | **OK** | trading |
 | Way 924 | search | league test: football over under 25, in play, taken | +2.5 | -4.0 | 38 (38) | -0.8 | **OK** | trading |
-| GRY-FP2 | bench | fair_greyhounds test (GRY-FP) | -1.0 | -3.7 | 780 (451) | -0.6 | **OK** | trading |
+| GRY-FP2 | bench | fair_greyhounds test (GRY-FP) | -1.0 | -3.1 | 820 (471) | -0.5 | **OK** | trading |
 | BENCH-03 | bench | 765 history map: F05O | +1.7 | -0.6 | 57 (57) | -0.2 | **OK** | trading |
 | M765-FB1 | shortlist | 765 history map: F05O | +1.8 | +1.2 | 35 (35) | -0.0 | **OK** | trading |
 | BENCH-04 | bench | 765 history map: F05O | +4.0 | +4.8 | 30 (30) | +0.0 | **OK** | trading |
@@ -45,7 +45,7 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | BENCH-06 | bench | 765 history map: O15 | +12.6 | -100.0 | 5 (5) | - | **TOO FEW** | trading |
 | CS-LOCK1 | bench | mkt_CORRECT_SCORE test (CS-LOCK) | +1.3 | - | 0 (0) | - | **TOO FEW** | trading |
 
-## Golden orders (799a): 3 of 79 test-result reports from the last 7 days show golden orders N of N; 76 UNVERIFIED
+## Golden orders (799a): 3 of 80 test-result reports from the last 7 days show golden orders N of N; 77 UNVERIFIED
 
 | Report | Status | Job that will verify it |
 |---|---|---|
@@ -123,6 +123,7 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | trades_755.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | trades_today.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | trial_today.md | golden orders 34 of 34 | - |
+| two_pound_test_803.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | v3_paper.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | watch1_backtest_783.md | golden orders 26 of 26 | - |
 | watch_card.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |

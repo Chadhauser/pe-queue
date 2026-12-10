@@ -245,4 +245,73 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 
+<!-- 765-FOOTBALL START -->
+## 765 football map rules — today's plan (built 10 Dec 2026 09:38 UTC; PAPER rules on forward replay, not money yet)
 
+**M765-FB1** — lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0 (sides relative to the pre-match favourite), first-half over 0.5 goals is priced 2.00-3.00, out stop 40%. History (2019-26, real-book prices): +1.8 per £100 on 4,875 confirm trades.
+
+Cost if wrong: the whole liability when held to the result (per £10 liability: £10); with a target/stop exit, the move from entry to exit price.
+
+| kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
+|---|---|---|---|---|---|---|
+| 10:00 | Shashemene Kenema v NIB FC | Ethiopian Higher League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 10:00 | Simal FK v Moik Baku | Azerbaijan 1st Division | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 11:30 | Kerala Blasters FC v Sporting Club Delhi | Indian Super League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 11:30 | Lion City Sailors FC v Persib Bandung | Other Competitions Soccer | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 11:30 | Al Ahli Akhaa Aley v Al Riyadi Al Abassiya | Lebanese Premier League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 11:55 | Al-Rawdhah Club v Al Najoom | Saudi 2nd Division | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:00 | Johor Darul Ta'zim v Shan United | Other Competitions Soccer | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:00 | FK Radnicki 1923 v Partizan Belgrade | Serbian Super League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:00 | Persijap Jepara v Persita Tangerang | Indonesian Super League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:05 | Al Sharq v Jubbah | Saudi 2nd Division | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:10 | Al Shoalah v Najran | Saudi 2nd Division | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:10 | Al-Washm v Al Qous | Saudi 2nd Division | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:30 | Abha v Al Riyadh SC | Saudi Professional League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:30 | Al Nasr Cairo v Maleyeit Kafr El Zayiat | Egyptian 2nd Division | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 12:30 | Cong An Ha Noi v Svay Rieng FC | Other Competitions Soccer | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+
+**M765-FB2** — lay first-half over 1.5 goals in play, minutes 40-44 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was no pre-match price, first-half over 1.5 goals is priced 3.00-5.00, out at minute 45. History (2019-26, real-book prices): +4.5 per £100 on 894 confirm trades.
+
+Cost if wrong: the whole liability when held to the result (per £10 liability: £10); with a target/stop exit, the move from entry to exit price.
+
+| kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
+|---|---|---|---|---|---|---|
+| 10:00 | Shashemene Kenema v NIB FC | Ethiopian Higher League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 10:00 | Simal FK v Moik Baku | Azerbaijan 1st Division | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 11:30 | Kerala Blasters FC v Sporting Club Delhi | Indian Super League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 11:30 | Lion City Sailors FC v Persib Bandung | Other Competitions Soccer | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 11:30 | Al Ahli Akhaa Aley v Al Riyadi Al Abassiya | Lebanese Premier League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 11:55 | Al-Rawdhah Club v Al Najoom | Saudi 2nd Division | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:00 | Johor Darul Ta'zim v Shan United | Other Competitions Soccer | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:00 | FK Radnicki 1923 v Partizan Belgrade | Serbian Super League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:00 | Persijap Jepara v Persita Tangerang | Indonesian Super League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:05 | Al Sharq v Jubbah | Saudi 2nd Division | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:10 | Al Shoalah v Najran | Saudi 2nd Division | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:10 | Al-Washm v Al Qous | Saudi 2nd Division | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:30 | Abha v Al Riyadh SC | Saudi Professional League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:30 | Al Nasr Cairo v Maleyeit Kafr El Zayiat | Egyptian 2nd Division | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 12:30 | Cong An Ha Noi v Svay Rieng FC | Other Competitions Soccer | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+
+**M765-FB3** — back over 1.5 goals in play, minutes 55-59 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was fav 2.60+, over2.5 2.40+, over 1.5 goals is priced 3.00-5.00, out stop 40%. History (2019-26, real-book prices): +8.5 per £100 on 148 confirm trades.
+
+Cost if wrong: the whole stake when held to the result (per £10 stake: £10); with a target/stop exit, the move from entry to exit price.
+
+| kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
+|---|---|---|---|---|---|---|
+| 10:00 | Shashemene Kenema v NIB FC | Ethiopian Higher League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 10:00 | Simal FK v Moik Baku | Azerbaijan 1st Division | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 11:30 | Kerala Blasters FC v Sporting Club Delhi | Indian Super League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 11:30 | Lion City Sailors FC v Persib Bandung | Other Competitions Soccer | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 11:30 | Al Ahli Akhaa Aley v Al Riyadi Al Abassiya | Lebanese Premier League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 11:55 | Al-Rawdhah Club v Al Najoom | Saudi 2nd Division | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:00 | Johor Darul Ta'zim v Shan United | Other Competitions Soccer | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:00 | FK Radnicki 1923 v Partizan Belgrade | Serbian Super League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:00 | Persijap Jepara v Persita Tangerang | Indonesian Super League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:05 | Al Sharq v Jubbah | Saudi 2nd Division | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:10 | Al Shoalah v Najran | Saudi 2nd Division | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:10 | Al-Washm v Al Qous | Saudi 2nd Division | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:30 | Abha v Al Riyadh SC | Saudi Professional League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:30 | Al Nasr Cairo v Maleyeit Kafr El Zayiat | Egyptian 2nd Division | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 12:30 | Cong An Ha Noi v Svay Rieng FC | Other Competitions Soccer | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+
+<!-- 765-FOOTBALL END -->

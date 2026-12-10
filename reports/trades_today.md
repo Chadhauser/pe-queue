@@ -1,6 +1,6 @@
 # Paper trades 2026-12-10 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-10 09:05 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-10 10:06 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - WATCH-1: forward 203 of 1000, -£601.04, -8.6 per £100, halves +12.1 / -28.0, 4 days; unseen evidence 379 unseen recorded-day orders, +2.4 (luck line 15.7: NOT clear) -> 790: back over/under 2.5 in play, goal signal HIGH, 1 goal in, before minute 75, hold -> tried 3,360 versions in its state (lay side, taken or offered, 0/5/30 s late, out at 5/10/20 min or when the signal changes or held, every minute band, flat or signal-sized stake, match odds, over/under 3.5, first-half 1.5, correct score; 45,430 across all states in job 784) -> best on unseen 2-6 Dec: lay Under 2.5 minutes 45-60, 211 orders, -9.0 per £100, halves +48.7 / -24.1, luck line 20.9 -> LEFT: priced right, the over/under 2.5 price already holds what the goal signal knows (784), so every version just pays the gap and commission. Nothing new to paper; WATCH-1's own paper run continues unchanged.
 - Way 3511: forward 389 of 100 **gate numbers met, needs Peter**, +£1109.55, +8.3 per £100, halves +2.6 / +14.1, 6 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
 - M765-FB1: forward 35 of 100, +£4.12, +1.2 per £100, halves +8.1 / -5.3, 5 days; unseen evidence 4,875 matches 2024-26, +1.8
@@ -18,7 +18,7 @@ Search book: 12 rules on paper, 5 settled today; 1 promoted to the shortlist so 
 | football | 01:50 | LD Alajuelense v Deportivo Saprissa | No | lay | taken | 2.06 | £47.17 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
 | football | 01:57 | Guadalajara (W) v Monterrey (W) | No | lay | taken | 2.52 | £32.89 | won | +£32.24 | 3511 | bet | pre-match \| -7.0 \| - |
 | football | 02:31 | Club Leon U21 v Deportivo Toluca U21 | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | NORMAL 25% (25s) \| - \| - |
-| football | 09:50 | Shashemene Kenema v NIB FC | No | lay | taken | 2.10 | £17.80 | open | - | 3511 | bet | not stamped yet |
+| football | 09:50 | Shashemene Kenema v NIB FC | No | lay | taken | 2.10 | £17.80 | open | - | 3511 | bet | pre-match \| - \| - |
 
 Today's total: -£54.52 on 5 settled of 6 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,780.28, skipped 2,773.
