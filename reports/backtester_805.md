@@ -31,3 +31,20 @@ Two of those lines (33.5, 48.4) are high because the league had already tried 14
 **Not done:** goal signal and fair price are not in these tests; job 806 adds both next. Asian handicap, basketball lines and four others need new code or recordings first. L2 and L4 before 26 Nov rest on stored bets. No idea has reached paper yet, so that step is proven only with a made-up one.
 
 **What I need from you:** nothing. The two-pound test stays your decision.
+
+## 806: signal and fair price in every back-test
+
+**Live since 14:42 on 10 Dec: every football back-test now uses the goal signal and our fair price. Worth £0 a month so far (nothing has passed); the best lead would be about £1,000 a month.** Does not apply: the 2019-26 history, because the signal is not worked out for it until 11 Dec. Golden check: 20 of 20 stamped test bets on 7 days; 20 of 20 more on the bets behind the lead below.
+1. **Best lead: your two-pound rule (3511), only when our fair price agrees.** Who pays: people backing both teams to score at too short a price. On 7 unseen days it made +21.3 per £100 on 152 bets (£1,931 a month at £50, £2,815 uncapped), against +0.9 for the plain rule. Over all 21 days it made +13.1 on 387, about £1,000 a month.
+2. It does not count as a pass: the luck line is +37.2, as 14,485 tries sit behind that rule. The version is now fixed and will be judged from 17 Dec, only on days after 8 Dec. I have not touched the two-pound test.
+3. **Over/under 2.5 by signal (19 days): not clear of luck.** Best: offering to back at 1.50 or under (mostly Over) as the signal turns NORMAL, +6.7 on 84 unseen bets, £65 a month at £50 or uncapped, luck line +60.5.
+4. **Match odds by signal: too few bets.** Best on unseen days, and clearing nothing: offering to back 1.50-2.50 as the signal turns LOW and getting out when it changes, +5.7 on 78 bets, £69 a month. Backing favourites at 1.50 or under in minute 10 with the signal NORMAL made +4.8, on only 37.
+5. **What the signal does.** Taking Over/Under 2.5 prices costs 2.7 to 8.0 per £100 in every state, so the cost of getting in and out eats it. Backing when it is HIGH is cheapest (-2.7), laying when there is none is dearest (-8.0). It helps choose bets; it is not a bet by itself.
+6. **Our price against the market's (Over/Under 2.5): we go to them.** In play, ten minutes later we have closed 62% of the gap and the market 15%. The result backs us on about a fifth of the gap (give or take 13 points), so trading the gap does not pay there. The best version, +8.6 on 56 unseen bets (£366 a month at £50, £476 uncapped, not clear of luck), is where the two nearly agree.
+7. **L2, L4 and FB1 have run too; nothing new to put on paper.** L2's +23.5 beats its line, but those include the days it was found on. The other signal and fair-price ideas are at the front of the queue, about one every few minutes.
+8. **The improver now gets targets each morning at 05:10.** First two: our match-odds price in minutes 60-75 is worse than the market's, and NORMAL calls early in level games say the goal chance is 2.7 points too low.
+9. **Tests.** PASS: 30 of 30 new, 31 of 31 old; 200 worthless ideas tried all four ways, 1 got through. No stamp is later than its bet, and "no signal" is its own state, never LOW.
+10. **Sceptic pass, fixed:** the three busiest weekend days were being dropped for memory; the signal check was wrong around half time; L2 was wrongly counted as a pass. Live signal rows land 2 to 3 seconds after their time stamp, so a bet can be stamped that much early; I left that in.
+11. **Limits.** Signal from 20 Nov and fair price from 18 Nov only, football only; with six unseen days, a signal idea needs about +30 to +60 per £100 to pass. That eases as days build up. Offered bets still have no golden check, so they cannot go on paper from here.
+
+**What I need from you:** nothing.

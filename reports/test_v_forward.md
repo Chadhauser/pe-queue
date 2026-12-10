@@ -1,8 +1,8 @@
 # Test v forward (rule 799b) and golden orders (799a)
-_Run 2026-12-10 13:14 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders)._
+_Run 2026-12-10 13:20 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders). Trigger: a research session ended._
 
 **0 of 35 rules on paper are TEST SUSPECT** (forward more than 3 standard errors below what the test promised, on 30+ orders and 10+ matches), in 0 test families. 13 OK, 22 too few orders to judge, 0 with no test number.
-DRY RUN: would stop 0 rules; nothing written.
+Stopped this run: 0 rules (no new paper orders; records kept; un-stop: python3 /root/pe-chaser/tvf.py unstop --family '...' --why '...').
 Stopped now in total: 18 rules.
 
 Gap = (forward - test) / standard error of forward, counted by match. Worst gap first.
@@ -20,7 +20,7 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | BENCH-03 | bench | 765 history map: F05O | +1.7 | -2.3 | 58 (58) | -0.4 | **OK** | trading | +1.7 (15,257 bets to 2026-12-10) |
 | BENCH-04 | bench | 765 history map: F05O | +4.3 | +1.4 | 31 (31) | -0.1 | **OK** | trading | +4.3 (8,013 bets to 2026-12-10) |
 | M765-FB1 | shortlist | 765 history map: F05O | +1.8 | +1.2 | 35 (35) | -0.0 | **OK** | trading | +1.8 (5,096 bets to 2026-12-10) |
-| GRY-FP2 | bench | fair_greyhounds test (GRY-FP) | -0.9 | +2.8 | 944 (541) | +0.6 | **OK** | trading | -0.2 (4,510 bets to 2026-12-10) |
+| GRY-FP2 | bench | fair_greyhounds test (GRY-FP) | -0.9 | +2.7 | 945 (542) | +0.6 | **OK** | trading | -0.2 (4,510 bets to 2026-12-10) |
 | Way 3511 | pinned | league test: football both teams to score, before the off, taken | +0.5 | +8.4 | 390 (390) | +1.6 | **OK** | trading | +1.6 (2,871 bets to 2026-12-08) |
 | BENCH-08 | bench | 765 history map: A | -2.6 | -48.7 | 2 (2) | -11.2 | **TOO FEW** | trading | -2.9 (320 bets to 2026-12-10) |
 | GRY-FP1 | bench | fair_greyhounds test (GRY-FP) | +4.0 | -1.7 | 7 (7) | -7.9 | **TOO FEW** | trading | +3.3 (59 bets to 2026-12-10) |
@@ -49,7 +49,7 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 
 | Report | Status | Job that will verify it |
 |---|---|---|
-| backtest_ledger.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
+| backtest_ledger.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | backtest_refresh.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | backtester_805.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | book_778.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
