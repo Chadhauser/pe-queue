@@ -1,6 +1,6 @@
-# The clinic (rule 779) - Thu 10 Dec 2026 09:10 UTC
+# The clinic (rule 779) - Thu 10 Dec 2026 19:24 UTC
 
-**Bottom line.** No failed way was repaired well enough to clear the luck line on days it never saw; none goes on paper from the clinic today. 282 patients seen: 220 NO EDGE ANYWHERE, 1 REPAIRED, 61 TOO FEW. 585 repairs tried in the clinic in all, every one written down before it was judged and every one counted in the luck line.
+**Bottom line.** No failed way was repaired well enough to clear the luck line on days it never saw; none goes on paper from the clinic today. 283 patients seen: 221 NO EDGE ANYWHERE, 1 REPAIRED, 61 TOO FEW. 586 repairs tried in the clinic in all, every one written down before it was judged and every one counted in the luck line.
 This moves us no closer to real money today; it does tell us where these ways lose (the second column), so the improver stops spending time on them and the league stops re-papering their exit variants.
 FIRST CHECK FOR THE NEXT SESSION: the league's test gives correct-score outsider OFFERS (ways 4124, 2716) +45 and +10 per £100 on 35 recorded days, but forward paper lost -57 per £100 on 246 orders (4124: 9 wins at an average price 42; history wins 4.8% at an average 50, 2.4x what the price says). That looks like a fill or result flaw in the test for long-priced correct-score offers, not an edge: every correct-score offer passer on paper needs re-checking. The clinic now runs by itself after every league cycle (first automatic cycle 09:33 today).
 
@@ -26,8 +26,8 @@ How it judges: a repair is chosen from the older two thirds of a way's recorded 
 | a: 4044 | the price gap (2.0 per £100 | none possible | - | - | NO EDGE ANYWHERE |
 | a: 4124 | not losing on these orders: +44.8 per £100 after costs (halves +41.9 / +47.6) | none possible | - | - | NO EDGE ANYWHERE |
 | a: 47 | not losing on these orders: +2.1 per £100 after costs (halves +4.4 / +0.0) | offered one tick inside instead of taken (2 tried) | 249, -2.8, -25.5 / +9.6 | no (line +34.6) | NO EDGE ANYWHERE |
-| a: 9412 | the price gap (1.7 per £100 | offer one tick inside instead of taking (3 tried) | 160, +8.0, +2.7 / +12.3 | no (line +28.2) | NO EDGE ANYWHERE |
-| a: 9491 | commission (+0.2 before, -0.4 after per £100) | only share of waiting money wanting to back 0.693 and over (5 tried) | 62, +15.6, +9.0 / +22.9 | no (line +22.9) | NO EDGE ANYWHERE |
+| a: 9412 | the price gap (1.7 per £100 | offer one tick inside instead of taking (3 tried) | 160, +8.0, +2.7 / +12.3 | no (line +28.3) | NO EDGE ANYWHERE |
+| a: 9491 | commission (+0.2 before, -0.4 after per £100) | only share of waiting money wanting to back 0.693 and over (5 tried) | 62, +15.6, +9.0 / +22.9 | no (line +23.0) | NO EDGE ANYWHERE |
 | b: trial A (own stored orders) | not losing on these orders: +0.1 per £100 after costs (halves +10.4 / -4.1) | leave out money matched in the market 3.83e+03 to 1.94e+04 (2 tried) | 93, -2.3, +12.6 / -12.5 | no (line +25.5) | NO EDGE ANYWHERE |
 | b: trial B (own stored orders) | commission (+0.3 before, -0.3 after per £100) | only money matched in the market 2.03e+04 and over (1 tried) | 6, -35.6, -33.8 / -38.2 | no (line +107.6) | TOO FEW |
 | b: trial C (own stored orders) | not losing on these orders: +0.4 per £100 after costs (halves +2.7 / -1.7) | none possible | - | - | NO EDGE ANYWHERE |
@@ -39,11 +39,11 @@ How it judges: a repair is chosen from the older two thirds of a way's recorded 
 | b: trial M7 | not losing on these orders: +0.4 per £100 after costs (halves -2.2 / +3.1) | entered at i5400 instead of i4800 (2 tried) | 131, +1.5, +3.5 / +0.0 | no (line +11.6) | NO EDGE ANYWHERE |
 | b: trial T1 | no edge at all (-1.6 per £100 before costs, t -0.6) | entered at p60 instead of p120 (3 tried) | 995, -4.0, -3.7 / -4.2 | no (line +10.2) | NO EDGE ANYWHERE |
 | b: trial T2 | not losing on these orders: +3.4 per £100 after costs (halves +8.8 / -2.2) | only weekday Fri (3 tried) | 150, +37.5, +48.1 / +31.4 | no (line +59.8) | NO EDGE ANYWHERE |
-| b: trial T3 | not losing on these orders: +5.1 per £100 after costs (halves +9.0 / +1.5) | offer one tick inside instead of taking (1 tried) | 284, +14.3, -5.5 / +31.1 | no (line +47.9) | NO EDGE ANYWHERE |
+| b: trial T3 | not losing on these orders: +5.1 per £100 after costs (halves +9.0 / +1.5) | offer one tick inside instead of taking (1 tried) | 284, +14.3, -5.5 / +31.1 | no (line +48.0) | NO EDGE ANYWHERE |
 | c: 10695, 10696, 10697 | not losing on these orders: +0.6 per £100 after costs (halves +10.7 / -11.5) | only price under 7.5 (2 tried) | 512, +8.2, +9.4 / +6.9 | no (line +28.0) | NO EDGE ANYWHERE |
 | c: 10701, 10702, 10703 | not losing on these orders: +4.4 per £100 after costs (halves +15.1 / -7.6) | only price under 8.7 (4 tried) | 464, -1.1, +2.1 / -3.1 | no (line +38.8) | NO EDGE ANYWHERE |
 | c: 11398, 11399, 11400 | not losing on these orders: +1.8 per £100 after costs (halves +3.2 / +0.4) | offer one tick inside instead of taking (3 tried) | 357, +5.7, -9.3 / +19.9 | no (line +33.7) | NO EDGE ANYWHERE |
-| c: 26937 | not losing on these orders: +6.2 per £100 after costs (halves +13.9 / +1.0) | as it is, only goals/big events so far 0 (4 tried) | 2489, +12.7, +18.9 / +8.1 | no (line +61.4) | NO EDGE ANYWHERE |
+| c: 26937 | not losing on these orders: +6.2 per £100 after costs (halves +13.9 / +1.0) | as it is, only goals/big events so far 0 (4 tried) | 2489, +12.7, +18.9 / +8.1 | no (line +61.5) | NO EDGE ANYWHERE |
 | c: 3044 | no edge at all (-0.6 per £100 before costs, t -0.8) | take the other side (5 tried) | 1548, +4.6, +8.3 / +2.3 | no (line +26.3) | NO EDGE ANYWHERE |
 | c: 4041 | not losing on these orders: +5.0 per £100 after costs (halves +6.9 / +3.5) | leave out money matched in the market under 197 (4 tried) | 1683, +6.6, +32.7 / -15.3 | no (line +75.6) | NO EDGE ANYWHERE |
 | c: 2815, 4121, 4560, 4659 | not losing on these orders: +0.2 per £100 after costs (halves +8.3 / -7.7) | only price 7.97 to 9.1 (4 tried) | 18, +59.6, +126.4 / -3.4 | no (line +275.7) | NO EDGE ANYWHERE |
@@ -52,7 +52,7 @@ How it judges: a repair is chosen from the older two thirds of a way's recorded 
 | d: late_under (history 2,593 orders) | not losing on these orders: +3.2 per £100 after costs (halves +3.6 / +2.8) | leave out country ES (1 tried) | 679, +3.1, -4.1 / +9.5 | no (line +11.2) | NO EDGE ANYWHERE |
 | d: mirror (history 27,421 orders) | not losing on these orders: +1.1 per £100 after costs (halves +1.7 / +0.4) | only weekday Fri (2 tried) | 1088, +1.6, +2.0 / +1.2 | no (line +7.7) | NO EDGE ANYWHERE |
 | d: playbook (history 85,483 orders) | no edge at all (-0.9 per £100 before costs) | leave out price 3.95 and over (1 tried) | 17415, -1.3, -1.3 / -1.4 | no (line +0.6) | NO EDGE ANYWHERE |
-| ... 238 more in /root/pe-sports/clinic779/results.json | | | | | |
+| ... 239 more in /root/pe-sports/clinic779/results.json | | | | | |
 
 Group (c), the league's near-misses: 1,668 ways with 300+ orders profit in one half and lose in the other (836 families sharing an entry); 1,903 ways with 300+ orders are within 2.5 per £100 of breakeven, where commission alone can be the difference (exact before-commission count: being computed). The clinic treated the 8 biggest families this cycle; the rest queue for later cycles.
 Found on the way: drip763's recorded summaries (rb_sum.py, mirror_sum.py) drop every held winner (a NaN on 'no lay price'), so drip_forward.md overstates the recorded losses: drip -11.4 is really -11.0 per £100 staked, mirror -35.3 is really -6.1. History figures are unaffected. Source scripts left untouched; corrected loader in clinic779/hist779.py.
