@@ -23,10 +23,10 @@
 | 2026-12-10 | PFE | sell | 87 | 28.66023 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-10 | PYPL | sell | 44 | 56.06 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-10 | DE | sell | 3 | 652.77 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-10 | DKNG | sell | 145 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | DKNG | sell | 145 | 17.172 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-10 | LLY | sell | 1 | 1394.8 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-10 | CVX | sell | 11 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-10 | AMGN | sell | 5 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-10 | LOW | sell | 10 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
+| 2026-12-10 | CVX | sell | 11 | 212.09 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | AMGN | sell | 5 | 475.506 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | LOW | sell | 10 | 229.18 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
 | 2026-12-10 | GE | sell | 7 | 339.83 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
 | 2026-12-10 | GLD | sell | 7 | 344.747143 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
