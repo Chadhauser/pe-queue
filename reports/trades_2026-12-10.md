@@ -9,7 +9,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 12 rules on paper, 6 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 12 rules on paper, 8 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Search book: 12 rules on paper, 6 settled today; 1 promoted to the shortlist so 
 | football | 02:31 | Club Leon U21 v Deportivo Toluca U21 | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | NORMAL 25% (25s) \| - \| - |
 | football | 09:50 | Shashemene Kenema v NIB FC | No | lay | taken | 2.10 | £17.80 | won | +£17.44 | 3511 | bet | pre-match \| - \| - |
 | football | 11:20 | Al Ahli Akhaa Aley v Al Riyadi Al Abassiya | Yes | lay | taken | 2.20 | £4.76 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 11:45 | Al-Rawdhah Club v Al Najoom | Yes | lay | taken | 2.10 | £5.28 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 11:45 | Al-Rawdhah Club v Al Najoom | Yes | lay | taken | 2.10 | £5.28 | lost | -£5.81 | 3511 | bet | pre-match \| - \| - |
 | football | 11:50 | Persijap Jepara v Persita Tangerang | No | lay | taken | 2.22 | £40.98 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 11:50 | Johor Darul Ta'zim v Shan United | No | lay | taken | 2.52 | £9.55 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 11:55 | Al Sharq v Jubbah | Yes | lay | taken | 2.22 | £14.12 | open | - | 3511 | bet | pre-match \| - \| - |
@@ -30,14 +30,15 @@ Search book: 12 rules on paper, 6 settled today; 1 promoted to the shortlist so 
 | football | 12:20 | Delta United v Proxy Work Club | Yes | lay | taken | 2.26 | £39.68 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 12:25 | Jerash v Al-Arabi Al-Saudi | No | lay | taken | 2.20 | £12.37 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 12:50 | Fk Jezero v FK Mornar | No | lay | taken | 2.08 | £16.97 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 12:50 | FK Decic v FK Arsenal Tivat | Yes | lay | taken | 2.42 | £35.21 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 12:50 | Lugazi FC v UPDF FC | Yes | lay | taken | 2.24 | £24.20 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 12:50 | FK Navbahor Namangan v Lokomotiv Tashkent | No | lay | taken | 2.18 | £42.37 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 12:50 | Bukedea TC v Kataka FC | No | lay | taken | 2.16 | £27.98 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 12:50 | FK Decic v FK Arsenal Tivat | Yes | lay | taken | 2.42 | £35.21 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
+| football | 13:36 | Al Sharq v Jubbah | Under 2.5 Goals | back | taken | 1.24 | £50.00 | open | - | 924 | bet | none \| - \| - |
 
-Today's total: -£37.08 on 6 settled of 21 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£92.89 on 8 settled of 22 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,780.28, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£37.08 on 6 settled, £228 staked (-16.3 per £100), 15 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,819.29 on 4,172 settled, £126,086 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 131 have a clinic row (reports/clinic_779.md), 19 clinic pending, due 15 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£92.89 on 8 settled, £284 staked (-32.7 per £100), 14 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,875.10 on 4,174 settled, £126,142 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 131 have a clinic row (reports/clinic_779.md), 19 clinic pending, due 15 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£37.08 on 6 settled bets, each bet once.
-**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 12 paper trades on 2026-12-10, -£78.09 settled; since start 210, -£573.57; gate 204 of 1,000 settled (it sometimes backs at 5.0 or longer) on 4 of 5 days (halves +£422.30 / -£995.87).
+Search book day figure (body only, order 801): -£92.89 on 8 settled bets, each bet once.
+**The machine (WATCH-1 v1, paper, watches every in-play football game with the goal signal):** 14 paper trades on 2026-12-10, -£85.36 settled; since start 212, -£580.84; gate 208 of 1,000 settled (it sometimes backs at 5.0 or longer) on 4 of 5 days (halves +£389.94 / -£970.78).
