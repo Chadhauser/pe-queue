@@ -19,6 +19,7 @@
 | 2026-12-10 | GLD | sell | 7 | 344.747143 | 341.888571 | banked | 20.01 | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
 | 2026-12-10 | META | buy | 3 | 654.16 | 648.44 | stop | -17.16 | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-10 | NIO | buy | 1033 | 2.43 | 2.48 | banked | 51.65 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-10 | GE | sell | 7 | 339.83 | 335.58 | banked | 29.75 | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
 | 2026-12-10 | GILD | sell | 14 | 169.67 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-10 | DIS | sell | 18 | 132.1 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-10 | COST | sell | 2 | 1074.0 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
@@ -30,7 +31,6 @@
 | 2026-12-10 | CVX | sell | 11 | 212.09 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-10 | AMGN | sell | 5 | 475.506 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-10 | LOW | sell | 10 | 229.18 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
-| 2026-12-10 | GE | sell | 7 | 339.83 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
 | 2026-12-10 | UNH | sell | 7 | 350.961429 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
 | 2026-12-10 | SBUX | sell | 23 | 105.261304 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
 | 2026-12-10 | T | sell | 112 | 22.19 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
