@@ -646,3 +646,4 @@
 - 2026-12-09T19:20 fin: ranking test built (fin/league/slow_rank.py): commodities and metals, currencies against the dollar, share indices; strongest fifth against weakest fifth, held for days, real spread plus the broker's own nightly financing. Smoke test on random prices: 90 ways, 0 passing. Job fin 050.
 
 - 2026-12-09T19:35 fin: ranking test result: 90 ways, 0 passing (best: commodities, buy the weakest, about 4 percent a year, t 0.86, falls of 50 to 70 percent). Broker financing on commodity contracts is heavy (wheat 17 percent a year, gas over 100). Last commodity door started: minute prices for nine commodities (jobs 051-053) then the hour-by-hour league test (054).
+2026-12-10T02:20 BREAK: cricket silent 6 hours on ip_tape;
