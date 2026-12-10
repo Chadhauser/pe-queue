@@ -17,3 +17,16 @@
 | 2026-12-09 | AMC | sell | 723 | 3.45 | 3.607524 | time | -113.89 | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
 | 2026-12-10 | JD | buy | 93 | 26.851505 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-10 | NIO | buy | 1033 | 2.43 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-10 | GILD | sell | 14 | 169.67 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | DIS | sell | 18 | 132.1 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | COST | sell | 2 | 1074.0 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | PFE | sell | 87 | 28.66023 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | PYPL | sell | 44 | 56.06 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | DE | sell | 3 | 652.77 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | DKNG | sell | 145 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | LLY | sell | 1 | 1394.8 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | CVX | sell | 11 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | AMGN | sell | 5 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-10 | LOW | sell | 10 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
+| 2026-12-10 | GE | sell | 7 | 339.83 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
+| 2026-12-10 | GLD | sell | 7 | 344.747143 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
