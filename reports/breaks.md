@@ -659,3 +659,5 @@ Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
 2026-12-10T18:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-backtester/bak806/test_805.py (line 69: Betfair operation passed to a call)
 
 - 2026-12-10T18:55 fin: commodity minute prices downloaded (nine markets, 84 months each). The hour-by-hour commodity test (054) crashed on my fault: no reference market set. Fixed, holds limited to 12 hours, rerun as fin 055.
+
+- 2026-12-10T19:05 fin: Peter 10 Dec asked for supporting information like in-game stats. Built fin/research/k4_news.py: rebuilds the five-day bounce history trades, fetches the news during each fall (broker news feed), sorts by kind of news, scores each in both halves. Headline sorter checked on 7 invented headlines. Jobs fin 056-058 (resumable fetch).
