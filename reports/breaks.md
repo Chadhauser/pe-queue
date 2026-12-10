@@ -653,3 +653,4 @@ Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
 2026-12-10T03:40 BREAK: clinic.py over the 3 GB memory line on 2026-12-09 (3.94 GB): needs running in blocks (nightly email, 795)
 2026-12-10T03:40 BREAK: research session over the 3 GB memory line on 2026-12-09 (rerun.py, 3.34 GB): research must work in blocks under 2.5 GB (nightly email, 795)
 2026-12-10T11:20 BREAK: racing silent 6 hours on stream_ticks;
+2026-12-10T12:08 BREAK: placer (dry) stopped for the UK day 2026-12-10: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
