@@ -1,5 +1,5 @@
 # Test v forward (rule 799b) and golden orders (799a)
-_Run 2026-12-10 04:10 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders). Trigger: a research session ended._
+_Run 2026-12-10 05:30 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders). Trigger: a research session ended._
 
 **0 of 35 rules on paper are TEST SUSPECT** (forward more than 3 standard errors below what the test promised, on 30+ orders and 10+ matches), in 0 test families. 13 OK, 22 too few orders to judge, 0 with no test number.
 Stopped this run: 0 rules (no new paper orders; records kept; un-stop: python3 /root/pe-chaser/tvf.py unstop --family '...' --why '...').
@@ -11,17 +11,17 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 |---|---|---|---|---|---|---|---|---|
 | XX-RC1 | bench | xx_smarkets test (XX-RC) | +1.9 | +0.3 | 33 (28) | -1.7 | **OK** | trading |
 | BENCH-10 | bench | 765 history map: F05O | +3.1 | -16.5 | 77 (77) | -1.6 | **OK** | trading |
+| WATCH-1 | shortlist | goal signal v3 watch test (WATCH-1) | +2.4 | -8.6 | 203 (134) | -1.4 | **OK** | trading |
 | RAC-FP1 | bench | fair_racing test (RAC-FP) | +1.4 | -13.2 | 55 (45) | -1.3 | **OK** | trading |
-| WATCH-1 | shortlist | goal signal v3 watch test (WATCH-1) | +2.4 | -7.9 | 200 (133) | -1.3 | **OK** | trading |
-| RAC-FP2 | bench | fair_racing test (RAC-FP) | +3.3 | -4.7 | 142 (90) | -1.2 | **OK** | trading |
 | BENCH-05 | bench | 765 history map: F05O | +0.8 | -9.5 | 56 (56) | -1.2 | **OK** | trading |
+| RAC-FP2 | bench | fair_racing test (RAC-FP) | +3.3 | -4.2 | 144 (92) | -1.1 | **OK** | trading |
 | BENCH-11 | bench | 765 history map: F05U | +0.9 | -8.6 | 78 (78) | -1.0 | **OK** | trading |
 | Way 924 | search | league test: football over under 25, in play, taken | +2.5 | -4.0 | 38 (38) | -0.8 | **OK** | trading |
+| GRY-FP2 | bench | fair_greyhounds test (GRY-FP) | +8.6 | +5.8 | 754 (433) | -0.2 | **OK** | trading |
 | BENCH-03 | bench | 765 history map: F05O | +1.7 | -0.6 | 57 (57) | -0.2 | **OK** | trading |
-| GRY-FP2 | bench | fair_greyhounds test (GRY-FP) | +8.6 | +6.4 | 740 (424) | -0.2 | **OK** | trading |
 | M765-FB1 | shortlist | 765 history map: F05O | +1.8 | +1.2 | 35 (35) | -0.0 | **OK** | trading |
 | BENCH-04 | bench | 765 history map: F05O | +4.0 | +4.8 | 30 (30) | +0.0 | **OK** | trading |
-| Way 3511 | pinned | league test: football both teams to score, before the off, taken | +1.6 | +8.4 | 386 (386) | +1.4 | **OK** | trading |
+| Way 3511 | pinned | league test: football both teams to score, before the off, taken | +1.6 | +8.3 | 389 (389) | +1.4 | **OK** | trading |
 | BENCH-08 | bench | 765 history map: A | +0.4 | -48.7 | 2 (2) | -11.9 | **TOO FEW** | trading |
 | GRY-FP1 | bench | fair_greyhounds test (GRY-FP) | +1.2 | -2.0 | 6 (6) | -4.0 | **TOO FEW** | trading |
 | XX-RC2 | bench | xx_smarkets test (XX-RC) | +3.7 | +1.8 | 17 (13) | -1.3 | **TOO FEW** | trading |
@@ -78,7 +78,7 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | golf_trial.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (done) |
 | grid_progress.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | grid_recorded.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
-| improver.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
+| improver.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | league_table.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | league_top10.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | machine_watch_783.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |

@@ -1,10 +1,10 @@
 ALL RECORDING, nothing needs you
-As of 10 Dec 08:02 UK. The asker checks 83 things every 5 min, plus 47 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 7.7 GB at 03:15Z; biggest process 4.2 GB (python3, killed) at 03:15Z; kills: 0 server-wide, 2 inside a capped box (last 03:59Z python3 3.5 GB in its box); swap 2.6 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 8 breakdowns (0 critical, 8 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: gate800_blocked_trades 7 h 0 min. Missed target: gate800_blocked_trades (noticed after 30.1 min (target 30); fixed after 420.0 min (target 60)); gate800_test_orders (still broken, 1142 min).
+As of 10 Dec 08:12 UK. The asker checks 83 things every 5 min, plus 47 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 7.7 GB at 03:15Z; biggest process 4.2 GB (python3, killed) at 03:15Z; kills: 0 server-wide, 2 inside a capped box (last 03:59Z python3 3.5 GB in its box); swap 2.4 GB. Research is capped at 10 GB (order 741).
+LAST 24 H: 8 breakdowns (0 critical, 8 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: gate800_blocked_trades 7 h 0 min. Missed target: gate800_blocked_trades (noticed after 30.1 min (target 30); fixed after 420.0 min (target 60)); gate800_test_orders (still broken, 1152 min).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, v3_recorder, xgstats.
 Daily (the last line of each day; today updates every pass):
-- Thu 10 Dec: 8 breakdowns (0 critical, 8 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: gate800_blocked_trades 7 h 0 min. Missed target: gate800_blocked_trades (noticed after 30.1 min (target 30); fixed after 420.0 min (target 60)); gate800_test_orders (still broken, 1142 min).
+- Thu 10 Dec: 8 breakdowns (0 critical, 8 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: gate800_blocked_trades 7 h 0 min. Missed target: gate800_blocked_trades (noticed after 30.1 min (target 30); fixed after 420.0 min (target 60)); gate800_test_orders (still broken, 1152 min).
 - Wed 09 Dec: 8 breakdowns (0 critical, 8 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 2, ESPN facts 0. Slowest fix: gate800_blocked_trades 7 h 0 min. Missed target: gate800_blocked_trades (noticed after 30.1 min (target 30); fixed after 420.0 min (target 60)); gate800_test_orders (still broken, 652 min).
 - Tue 08 Dec: 4 breakdowns (0 critical, 4 minor; 3 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 68, ESPN facts 0. Slowest fix: s755fbou 3 h 22 min. Missed target: s755fbou (noticed after 182.9 min (target 30); fixed after 202.7 min (target 60)).
 
@@ -30,8 +30,8 @@ COULD NOT FIX
 - 1 escalated earlier and asked once (not repeated): see watch.failures (python3 /root/pe-watchman/ledger.py show)
 
 NEXT 3 HOURS
-- football: 3 events start (first 09:00). Recorded now, of those inside each feed's window: fast stream 1/1; order book 3/3
-- tennis: 15 events start (first 08:08). Recorded now, of those inside each feed's window: tennis prices 15/15
+- football: 3 events start (first 09:00). Recorded now, of those inside each feed's window: fast stream 3/3; order book 3/3; extra market types 1/1
+- tennis: 18 events start (first 08:30). Recorded now, of those inside each feed's window: tennis prices 18/18
 - cricket: 2 events start (first 08:30). Recorded now, of those inside each feed's window: cricket prices 2/2
 - In play now (football match odds): fast stream 1/1; order book 1/1
 - For information (they do not list every match): Smarkets 0/3; Matchbook 1/3; live facts 1/1
@@ -50,4 +50,4 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 48/100 connections, up since 09 Dec 06:01; disk 555 GB free; memory 13.9 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 06:42.
+Checks: database 49/100 connections, up since 09 Dec 06:01; disk 555 GB free; memory 13.5 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 06:42.
