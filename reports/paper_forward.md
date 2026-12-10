@@ -1,4 +1,4 @@
-# Forward paper - Thursday 10 December 2026, 19:34 UTC
+# Forward paper - Thursday 10 December 2026, 20:04 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-10 19:15 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - Way 3511: forward 412 of 100 **gate numbers met, needs Peter**, +£1105.85, +7.8 per £100, halves +3.8 / +12.0, 6 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
@@ -16,7 +16,7 @@ Wide book restarted 07 Dec 2026 19:50 UK (order 792); trades and totals count fr
 
 Counted from the paper trades (grid.paper_trades), written every 10 minutes from the day's recorded prices by the same one test. Proof gate: the way's bar of settled paper orders (1,000 for a way that backs selections priced 5.0 or longer, 100 for every other way), profit after commission overall and in each half, in line with the test, then Peter's yes. The same bet given by two ways is counted for each way. Paper only.
 
-**The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 25 paper trades on 2026-12-10; 223 since it started, 219 settled.
+**The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 25 paper trades on 2026-12-10; 223 since it started, 223 settled.
 
 Stopped by rule 799 (forward far below its test; whole test family; records kept): 18 rules: Way 10881, Way 10882, Way 10883, Way 10902, Way 10903, Way 10904, Way 11016, Way 11017, Way 11018, Way 11022, Way 11023, Way 11024, Way 11028, Way 11029, Way 11030, Way 11037, Way 11038, Way 11039. Table: reports/test_v_forward.md.
 
@@ -24,8 +24,8 @@ Stopped by rule 799 (forward far below its test; whole test family; records kept
 
 | Way | Label | Who pays | Bar | Orders | Settled | Profit | First half | Second half |
 |---|---|---|---|---|---|---|---|---|
-| 3511: On Betfair, in football both teams to score markets, lay every selection rated a 40-50% chance 10 minutes before and hold it to the result. | candidate | Early 'yes' backers in both-teams-to-score pay for goals that the clock then takes away. | 100 | 419 | 414 | +£1,143.71 | +£310.81 | +£832.90 |
-| 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 46 | 42 | -£39.39 | -£74.21 | +£34.82 |
+| 3511: On Betfair, in football both teams to score markets, lay every selection rated a 40-50% chance 10 minutes before and hold it to the result. | candidate | Early 'yes' backers in both-teams-to-score pay for goals that the clock then takes away. | 100 | 420 | 414 | +£1,143.71 | +£310.81 | +£832.90 |
+| 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 47 | 42 | -£39.39 | -£74.21 | +£34.82 |
 | 9082: In football over or under 2.5 goals markets, lay every selection priced from 2.5 to 4.0 two minutes before the start and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 25 | 25 | -£76.89 | -£45.79 | -£31.11 |
 | 65152 (same bets as way 67516): On Betfair, in football first goal scorer markets, back a selection rated a 10-20% chance 10 minutes before and lay it again 2 minutes before. | candidate - outsider backs, needs 1,000 | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 1,000 | 22 | 20 | +£31.12 | -£176.00 | +£207.12 |
 | 67516: On Betfair, in football first goal scorer markets, back every selection rated a 10-20% chance 10 minutes before and hold it to the result. | candidate - outsider backs, needs 1,000 | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 1,000 | 22 | 20 | -£14.10 | -£221.22 | +£207.12 |
