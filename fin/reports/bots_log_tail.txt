@@ -1,8 +1,3 @@
-2026-12-08 15:55:18 GET /positions/USNA -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-08 15:55:19 GET /positions/MBC -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-08 15:55:21 GET /positions/HNRG -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-08 15:58:03 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-08 15:58:04 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-08 15:58:04 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-08 15:58:06 E1S {'note': 'entry 15 VOO for FOMC 2026-12-09'}
 2026-12-08 15:59:00 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
@@ -58,3 +53,8 @@
 2026-12-10 15:52:03 K7 exit VCEL
 2026-12-10 15:52:03 K7 exit AZTA
 2026-12-10 15:53:02 K7 new []
+2026-12-10 15:55:17 GET /positions/VNDA -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-10 15:55:21 GET /positions/MATW -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-10 15:55:30 GET /positions/FRNM -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-10 15:55:31 GET /positions/GLUE -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-10 15:55:35 GET /positions/OOMA -> 404 {'code': 40410000, 'message': 'position does not exist'}
