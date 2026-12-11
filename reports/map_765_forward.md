@@ -2,7 +2,7 @@
 
 Golden check: UNVERIFIED (rule 799a: map765: 56 of 59 on 13 days agree with the tape).
 
-_updated 2026-12-11 04:58 UTC by map765/bin/fwd_765.py v2; one line per order in map765/out/forward.csv_
+_updated 2026-12-11 08:01 UTC by map765/bin/fwd_765.py v2; one line per order in map765/out/forward.csv_
 
 - **M765-FB1** (frozen 2026-12-06 12:45): lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0 (sides relative to the pre-match favourite), first-half over 0.5 goals is priced 2.00-3.00, out stop 40% — **42 of 100** settled paper orders on 5 days, -1.3 per £100 (halves +2.8 / -5.5)
 - **M765-FB2** (frozen 2026-12-06 12:45): lay first-half over 1.5 goals in play, minutes 40-44 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was no pre-match price, first-half over 1.5 goals is priced 3.00-5.00, out at minute 45 — 0 of 100 settled paper orders yet — **STOPPED 2026-12-07 15:40 UTC**: 789: data fault - 99% of its 2024-26 history trades were in first halves already holding a goal (score label missed it); at a real 0-0 its price band occurs in 0.9% of recorded minutes. To the clinic (779) as: lay FH over 1.5 at minutes 40-44 with exactly one goal in, priced 3.00-5.00.

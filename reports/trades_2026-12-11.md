@@ -15,10 +15,11 @@ Search book: 9 rules on paper, 3 settled today; 1 promoted to the shortlist so f
 | football | 01:20 | CD Motagua v CD Marathon | No | lay | taken | 2.16 | £22.92 | won | +£22.46 | 3511 | bet | pre-match \| - \| - |
 | football | 01:50 | Cruz Azul v Guadalajara | Yes | lay | taken | 2.04 | £48.08 | lost | -£50.00 | 3511 | bet | pre-match \| +3.3 \| - |
 | football | 01:50 | Sporting San Jose FC v Cs Cartagines | No | lay | taken | 2.14 | £43.86 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
+| football | 07:50 | Western Sydney Wanderers (W) v Newcastle Jets (W) | No | lay | taken | 2.54 | £32.47 | open | - | 3511 | bet | pre-match \| -4.5 \| - |
 
-Today's total: -£77.54 on 3 settled of 3 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£77.54 on 3 settled of 4 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,655.55, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£77.54 on 3 settled, £127 staked (-61.3 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,114.31 on 4,238 settled, £128,386 staked (-7.1 per £100). [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£77.54 on 3 settled, £127 staked (-61.3 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,114.31 on 4,238 settled, £128,386 staked (-7.1 per £100). [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): -£77.54 on 3 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-11; 223 since it started, 223 settled.

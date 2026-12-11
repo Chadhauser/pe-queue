@@ -1,6 +1,6 @@
 # Targets for the improver, from the back-tests
 
-_Written 2026-12-11 04:10 UTC by the back-tester (rule 805e). Where our own numbers were wrong on the orders it tested. Each match counts as one draw. z is how many standard errors from right; about 1 in 20 buckets passes 2 by luck, so judge on new days._
+_Written 2026-12-11 08:06 UTC by the back-tester (rule 805e). Where our own numbers were wrong on the orders it tested. Each match counts as one draw. z is how many standard errors from right; about 1 in 20 buckets passes 2 by luck, so judge on new days._
 
 **Fair price: where it was further from the result than the market was (163 buckets looked at)**
 

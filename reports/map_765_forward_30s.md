@@ -2,7 +2,7 @@
 
 Golden check: UNVERIFIED (rule 799a: map765-30s: 54 of 58 on 12 days agree with the tape).
 
-_updated 2026-12-11 04:58 UTC by map765/bin/fwd_765.py v2; one line per order in map765/out/forward_30s.csv_
+_updated 2026-12-11 08:01 UTC by map765/bin/fwd_765.py v2; one line per order in map765/out/forward_30s.csv_
 
 - **M765-FB1-30s** (frozen 2026-12-10 07:50): lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0 (sides relative to the pre-match favourite), first-half over 0.5 goals is priced 2.00-3.00, out stop 40% — **2 of 100** settled paper orders on 1 days, +50.5 per £100 (halves +49.5 / +51.6)
 - **M765-FB3-30s** (frozen 2026-12-10 07:50): back over 1.5 goals in play, minutes 55-59 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was fav 2.60+, over2.5 2.40+, over 1.5 goals is priced 3.00-5.00, out stop 40% — **1 of 100** settled paper orders on 1 days, -100.0 per £100
