@@ -8,7 +8,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 9 rules on paper, 7 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 9 rules on paper, 9 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -19,15 +19,18 @@ Search book: 9 rules on paper, 7 settled today; 1 promoted to the shortlist so f
 | football | 08:20 | Mohammedan Dhaka v City Club | No | lay | taken | 2.40 | £9.55 | won | +£9.36 | 3511 | bet | pre-match \| - \| - |
 | football | 08:20 | Preston Lions v South Melbourne | No | lay | taken | 2.24 | £10.01 | won | +£9.81 | 3511 | bet | pre-match \| -6.4 \| - |
 | football | 08:20 | Bangladesh Police v Brothers Union | No | lay | taken | 2.30 | £18.81 | lost | -£24.45 | 3511 | bet | pre-match \| - \| - |
-| football | 08:50 | Sabah FA v Kuala Lumpur | No | lay | taken | 2.46 | £5.04 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 08:50 | Sabah FA v Kuala Lumpur | No | lay | taken | 2.46 | £5.04 | lost | -£7.36 | 3511 | bet | pre-match \| - \| - |
 | football | 09:50 | Sululta Ketema v Bench Maji Bunna | No | lay | taken | 2.22 | £21.32 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 09:50 | FC Shikhun HaMizrah v FC Hapoel Ashkelon | No | lay | taken | 2.36 | £36.76 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 10:20 | Hapoel Ironi Karmiel v Beitar Nahariya | No | lay | taken | 2.46 | £18.05 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 10:20 | Hapoel Ironi Karmiel v Beitar Nahariya | No | lay | taken | 2.46 | £18.05 | won | +£17.69 | 3511 | bet | pre-match \| - \| - |
 | football | 10:35 | Perth Glory v Melbourne City | No | lay | taken | 2.42 | £2.58 | open | - | 3511 | bet | pre-match \| -5.0 \| - |
+| football | 10:50 | Nam Dinh v Song Lam Nghe An | Yes | lay | taken | 2.38 | £36.23 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Cagliari U20 v Atalanta U20 | No | lay | taken | 2.54 | £28.63 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Posta Rangers v Kakamega Homeboyz | Yes | lay | taken | 2.36 | £19.30 | open | - | 3511 | bet | pre-match \| - \| - |
 
-Today's total: -£51.00 on 7 settled of 12 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£40.67 on 9 settled of 15 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,655.55, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£51.00 on 7 settled, £227 staked (-22.5 per £100), 5 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,087.78 on 4,242 settled, £128,487 staked (-7.1 per £100). [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£40.67 on 9 settled, £261 staked (-15.6 per £100), 6 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,077.44 on 4,244 settled, £128,520 staked (-7.1 per £100). [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£51.00 on 7 settled bets, each bet once.
+Search book day figure (body only, order 801): -£40.67 on 9 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-11; 223 since it started, 223 settled.
