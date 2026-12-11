@@ -8,7 +8,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 9 rules on paper, 4 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 9 rules on paper, 6 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -17,12 +17,13 @@ Search book: 9 rules on paper, 4 settled today; 1 promoted to the shortlist so f
 | football | 01:50 | Sporting San Jose FC v Cs Cartagines | No | lay | taken | 2.14 | £43.86 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
 | football | 07:50 | Western Sydney Wanderers (W) v Newcastle Jets (W) | No | lay | taken | 2.54 | £32.47 | won | +£31.82 | 3511 | bet | pre-match \| -4.5 \| - |
 | football | 08:20 | Bangladesh Police v Brothers Union | No | lay | taken | 2.30 | £18.81 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 08:20 | Mohammedan Dhaka v City Club | No | lay | taken | 2.40 | £9.55 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 08:20 | Preston Lions v South Melbourne | No | lay | taken | 2.24 | £10.01 | open | - | 3511 | bet | pre-match \| -6.4 \| - |
+| football | 08:20 | Mohammedan Dhaka v City Club | No | lay | taken | 2.40 | £9.55 | won | +£9.36 | 3511 | bet | pre-match \| - \| - |
+| football | 08:20 | Preston Lions v South Melbourne | No | lay | taken | 2.24 | £10.01 | won | +£9.81 | 3511 | bet | pre-match \| -6.4 \| - |
+| football | 08:50 | Sabah FA v Kuala Lumpur | No | lay | taken | 2.46 | £5.04 | open | - | 3511 | bet | pre-match \| - \| - |
 
-Today's total: -£45.72 on 4 settled of 7 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£26.55 on 6 settled of 8 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,655.55, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£45.72 on 4 settled, £177 staked (-25.9 per £100), 3 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,082.49 on 4,239 settled, £128,436 staked (-7.1 per £100). [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£26.55 on 6 settled, £202 staked (-13.1 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,063.32 on 4,241 settled, £128,462 staked (-7.1 per £100). [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£45.72 on 4 settled bets, each bet once.
+Search book day figure (body only, order 801): -£26.55 on 6 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-11; 223 since it started, 223 settled.
