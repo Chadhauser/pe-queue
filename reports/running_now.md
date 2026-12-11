@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £233 a month at £50 a bet, £277 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-11 05:14 UTC).
+**Shortlist first, what is live (paper only, real £0): £233 a month at £50 a bet, £277 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-11 07:27 UTC).
 
 - **Way 3511**: £175 a month at £50 a bet, £217 uncapped; 432 of 100 forward paper orders, +6.9 per £100; gate numbers met, needs Peter. Lay both teams to score when it is priced a 40-50% chance, ten minutes before the off, hold to...
 - **M765-FB1**: £50 a month at £50 a bet, £53 uncapped; 42 of 100 forward paper orders, -1.3 per £100; turned over (21,398 versions tried, rule 790). Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -76,3 +76,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 806 queued behind 805 12:24 UTC 10 Dec: rule 805(e) in brief: 1 | waiting session: 1 | 805 build alive: 1
 807 started 12:28 UTC 10 Dec: must-haves file lines: 11 | preflight session: 1
 808 started 18:02 UTC 10 Dec: session: 1 | two-pound test: THE £2 TEST IS OFF. No real bet can be placed by it.
+809 queued (two-slot queue) 07:34 UTC 11 Dec: racing session alive: 2 | queue: 2026-12-11 07:32:01 alive 1 queued 0 started 0  | two-pound test: THE £2 TEST IS OFF. No real bet can be placed by it.
