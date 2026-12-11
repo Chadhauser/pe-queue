@@ -1,6 +1,6 @@
 ALL RECORDING, nothing needs you
-As of 11 Dec 05:37 UK. The asker checks 85 things every 5 min, plus 49 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 6.4 GB at 04:24Z; biggest process 2.5 GB (league.py) at 02:27Z; kills: 0 server-wide, 0 inside a capped box; swap 2.2 GB. Research is capped at 10 GB (order 741).
+As of 11 Dec 05:47 UK. The asker checks 85 things every 5 min, plus 49 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 6.4 GB at 04:24Z; biggest process 2.5 GB (league.py) at 02:27Z; kills: 0 server-wide, 0 inside a capped box; swap 2.1 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 9 breakdowns (2 critical, 7 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 7, live events 2, ESPN facts 0. Slowest fix: gridrec 41 min. Missed target: none.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): afevents, brain_stats, espn, gs2, gs2b, gs3, v3_recorder, xgstats.
 Daily (the last line of each day; today updates every pass):
@@ -25,14 +25,13 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- input:e930babcb1 [first seen 11 Dec 03:47, new]: breaks.md 2026-12-11T03:40: research session over the 3 GB memory line on 2026-12-10 (snapshot-bash-1796871144394-k7wlcu.sh, 3.07 GB): research must w. Tried: session_started: minor repair session started (pid 629995, 60 min, brief /root/pe-asker/sessions/ / session_ended: repair session ended NOT FIXED; its changes were put back from changed.txt / session_started: minor repair session started (pid 648590, 60 min, brief /root/pe-asker/sessions/ / session_ended: repair session ended NOT FIXED; its changes were put back from changed.txt. Next: two repairs failed today: escalated once to Peter (rule 770).
-- input:e930babcb1: a repair session could not fix it: its changes were put back from changed.txt
+- none
 
 NEXT 3 HOURS
-- football: 7 events start (first 05:50). Recorded now, of those inside each feed's window: fast stream 2/2; order book 3/3; extra market types 2/2
-- tennis: 4 events start (first 08:00). Recorded now, of those inside each feed's window: tennis prices 4/4
+- football: 8 events start (first 05:50). Recorded now, of those inside each feed's window: fast stream 2/2; order book 7/7; extra market types 2/2
+- tennis: 6 events start (first 05:50). Recorded now, of those inside each feed's window: tennis prices 6/6
 - cricket: 5 events start (first 07:30). Recorded now, of those inside each feed's window: cricket prices 5/5
-- For information (they do not list every match): Smarkets 0/7; Matchbook 1/7; live facts 2/2
+- For information (they do not list every match): Smarkets 0/8; Matchbook 2/8; live facts 2/2
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
@@ -47,5 +46,4 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 47/100 connections, up since 09 Dec 06:01; disk 548 GB free; memory 14.2 GB free; clock synced yes (+0.4 s v Betfair); Betfair login 03:16.
-Watchman/breaks lines read this pass: 1; open
+Checks: database 50/100 connections, up since 09 Dec 06:01; disk 548 GB free; memory 12.3 GB free; clock synced yes (+0.4 s v Betfair); Betfair login 03:16.
