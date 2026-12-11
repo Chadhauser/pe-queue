@@ -47,14 +47,14 @@
 | 2026-12-11 | DIS | sell | 18 | 132.435556 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-11 | AMC | sell | 667 | 3.75 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
 | 2026-12-11 | RIOT | sell | 150 | 16.63 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
-| 2026-12-11 | GLD | sell | 7 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
+| 2026-12-11 | GLD | sell | 7 | 337.681429 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where against the m |
 | 2026-12-11 | CCL | sell | 83 | 30.0 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-11 | CVX | sell | 12 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-11 | AMZN | sell | 9 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | CVX | sell | 12 | 199.334167 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | AMZN | sell | 9 | 250.847778 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-11 | MS | sell | 15 | 161.03 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-11 | MU | sell | 3 | 722.23 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-11 | TQQQ | sell | 56 | 44.21 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-11 | DE | sell | 3 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-11 | RCL | sell | 7 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
-| 2026-12-11 | SLB | sell | 56 |  | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | DE | sell | 3 | 635.38 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | RCL | sell | 7 | 337.43 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | SLB | sell | 56 | 44.485536 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-11 | HOOD | sell | 37 | 67.25 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
