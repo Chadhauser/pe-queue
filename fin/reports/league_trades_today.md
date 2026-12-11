@@ -24,10 +24,10 @@
 | 2026-12-11 | LOW | buy | 10 | 232.946 | 231.03 | stop | -19.16 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | RCL | buy | 7 | 342.265714 | 337.7 | stop | -31.96 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | CCL | buy | 82 | 30.2 | 29.94 | stop | -21.32 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-11 | NIO | buy | 929 | 2.69 | open | stop |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-11 | JD | buy | 91 | 27.240879 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-11 | NIO | buy | 929 | 2.69 | 2.63 | stop | -55.74 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-11 | GLD | buy | 7 | 340.51 | 339.03 | stop | -10.36 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-11 | JD | buy | 91 | 27.240879 | 27.08 | stop | -14.64 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | GE | buy | 7 | 341.784286 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-11 | GLD | buy | 7 | 340.51 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | TLT | buy | 30 | 81.756666 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | CVNA | buy | 32 | 76.915625 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | PDD | buy | 27 | 89.821112 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
