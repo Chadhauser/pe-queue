@@ -1,6 +1,6 @@
-# The clinic (rule 779) - Fri 11 Dec 2026 12:36 UTC
+# The clinic (rule 779) - Fri 11 Dec 2026 22:24 UTC
 
-**Bottom line.** No failed way was repaired well enough to clear the luck line on days it never saw; none goes on paper from the clinic today. 284 patients seen: 222 NO EDGE ANYWHERE, 1 REPAIRED, 61 TOO FEW. 588 repairs tried in the clinic in all, every one written down before it was judged and every one counted in the luck line.
+**Bottom line.** No failed way was repaired well enough to clear the luck line on days it never saw; none goes on paper from the clinic today. 285 patients seen: 223 NO EDGE ANYWHERE, 1 REPAIRED, 61 TOO FEW. 588 repairs tried in the clinic in all, every one written down before it was judged and every one counted in the luck line.
 This moves us no closer to real money today; it does tell us where these ways lose (the second column), so the improver stops spending time on them and the league stops re-papering their exit variants.
 FIRST CHECK FOR THE NEXT SESSION: the league's test gives correct-score outsider OFFERS (ways 4124, 2716) +45 and +10 per £100 on 35 recorded days, but forward paper lost -57 per £100 on 246 orders (4124: 9 wins at an average price 42; history wins 4.8% at an average 50, 2.4x what the price says). That looks like a fill or result flaw in the test for long-priced correct-score offers, not an edge: every correct-score offer passer on paper needs re-checking. The clinic now runs by itself after every league cycle (first automatic cycle 09:33 today).
 
@@ -52,7 +52,7 @@ How it judges: a repair is chosen from the older two thirds of a way's recorded 
 | d: late_under (history 2,593 orders) | not losing on these orders: +3.2 per £100 after costs (halves +3.6 / +2.8) | leave out country ES (1 tried) | 679, +3.1, -4.1 / +9.5 | no (line +11.2) | NO EDGE ANYWHERE |
 | d: mirror (history 27,421 orders) | not losing on these orders: +1.1 per £100 after costs (halves +1.7 / +0.4) | only weekday Fri (2 tried) | 1088, +1.6, +2.0 / +1.2 | no (line +7.7) | NO EDGE ANYWHERE |
 | d: playbook (history 85,483 orders) | no edge at all (-0.9 per £100 before costs) | leave out price 3.95 and over (1 tried) | 17415, -1.3, -1.3 / -1.4 | no (line +0.6) | NO EDGE ANYWHERE |
-| ... 240 more in /root/pe-sports/clinic779/results.json | | | | | |
+| ... 241 more in /root/pe-sports/clinic779/results.json | | | | | |
 
 Group (c), the league's near-misses: 1,668 ways with 300+ orders profit in one half and lose in the other (836 families sharing an entry); 1,903 ways with 300+ orders are within 2.5 per £100 of breakeven, where commission alone can be the difference (exact before-commission count: being computed). The clinic treated the 8 biggest families this cycle; the rest queue for later cycles.
 Found on the way: drip763's recorded summaries (rb_sum.py, mirror_sum.py) drop every held winner (a NaN on 'no lay price'), so drip_forward.md overstates the recorded losses: drip -11.4 is really -11.0 per £100 staked, mirror -35.3 is really -6.1. History figures are unaffected. Source scripts left untouched; corrected loader in clinic779/hist779.py.
