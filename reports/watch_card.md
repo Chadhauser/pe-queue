@@ -245,7 +245,7 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
 <!-- 765-FOOTBALL START -->
-## 765 football map rules — today's plan (built 11 Dec 2026 03:57 UTC; PAPER rules on forward replay, not money yet)
+## 765 football map rules — today's plan (built 11 Dec 2026 04:58 UTC; PAPER rules on forward replay, not money yet)
 
 **M765-FB1** — lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0 (sides relative to the pre-match favourite), first-half over 0.5 goals is priced 2.00-3.00, out stop 40%. History (2019-26, real-book prices): +1.8 per £100 on 4,875 confirm trades.
 

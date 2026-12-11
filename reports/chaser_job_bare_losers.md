@@ -1,25 +1,27 @@
-# Chaser job bare_losers (794): WATCH-1's rule-790 line, 7 Dec 2026
+# Chaser job bare_losers (794): the 45 bare rows, 11 Dec 2026
 
-**Bottom line:** the one bare loser was WATCH-1 (forward 27 of 1,000, -£15.95, -2.2 per £100 at 21:57). I tested 3,360 versions of it in its own state. None is profitable on unseen days with both halves up, so nothing new goes on paper. WATCH-1 now carries its 790 line in shortlist.md, paper_forward.md and trades_2026-12-07.md. I checked all three after the paper trader's 21:57 run. Real money: no closer. The nearest candidate is still way 3511 (230 settled, +£350.05; it needs 5 days, so judged about 12 Dec).
+Standing orders that do not apply: 8 (nothing new is left running) and the other sports' signals in 2 (44 of the 45 rows are football). "Uncapped" is not given because nothing passed.
 
-**The line (now printed beside the row):**
-WATCH-1: back over/under 2.5 in play, goal signal HIGH, 1 goal in, before minute 75, hold -> tried 3,360 versions in its state -> best on unseen 2-6 Dec: lay Under 2.5 in minutes 45-60, 211 orders, -9.0 per £100, halves +48.7 / -24.1, luck line 20.9 -> LEFT: priced right. The over/under 2.5 price already holds what the goal signal knows (job 784), so every version just pays the gap and commission.
+**Bottom line: nothing new goes live, so this adds £0 a month, capped or uncapped.** Live today is unchanged: way 3511 leads the shortlist, with its gate numbers met and waiting for you. I tried 12,688 versions of 44 losing ways and none beat luck. All 45 rows now carry their rule-790 line; the chaser's own check found 0 bare at 05:21 UTC.
 
-| 790 item | Best version (chosen on 21 Nov-1 Dec) | Unseen 2-6 Dec: n, per £100, halves | Luck line | Result |
-|---|---|---|---|---|
-| (1) Opposite side | lay Under 2.5, minutes 45-60, taken 5 s late, held | 211, -9.0, +48.7 / -24.1 | 20.9 | FAIL |
-| (2) Offered, not taken | offer to back Under 2.5, out after 5 min | 61, -2.1, -7.0 / +0.8 | 16.9 | FAIL |
-| (3) Every exit (5/10/20 min, signal change, hold) | back Over 2.5, minutes 45-60, out at 20 min | 215, -7.7, +15.9 / -14.1 | 11.9 | FAIL |
-| (4) Where it wins (minute band, stake size) | same as (1) | 211, -9.0 | 20.9 | FAIL |
-| (5) Other markets (match odds, 3.5, first-half 1.5, correct score) | offer to back the away side, held | 99, -26.5, -81.3 / -12.7 | 55.5 | FAIL |
+**Who pays (the idea being tested):** people betting in a hurry in thin side markets. In fact we were the ones paying.
 
-Whole state: none of the 1,760 versions with 100+ orders cleared its luck line on the choose days. None of the top 25 cleared on unseen days with both halves up. WATCH-1's own engine showed Under-only at +13.2 on unseen days (job 783). The same bet loses on the choose days (-4.8), so it was not picked. Not tried, because they are not recorded: in-play goal lines on Smarkets and Matchbook, next goal, over/under 0.5 and 1.5, half time.
+| Rows | What lost | Why | What was changed |
+|---|---|---|---|
+| 37 Smarkets ways | Backing "winner and both teams to score" or "winner and over/under 2.5" in play | Smarkets' gap between back and lay prices is bigger than any edge. Laying instead gets close to level at best, or is barred at 5.0+ | LEFT; off paper since 9 Dec |
+| 7 Betfair ways | Over/under 1.5, 2.5, 3.5 and 4.5, first-half 1.5, half-time result | What paid up to 27 Nov mostly stopped paying after it | LEFT |
+| GRY-FP2 (greyhound place) | Already tested on 9-10 Dec; its line was not printing | The check only looked at forward results, not the losing test | Line now prints; stays on paper |
 
-**What I checked, and the limits:** the numbers reuse job 784's priced surface: real prices on offer, the gap, honest offer fills, 2% commission, Betfair's result, and no lay at 5.0 or longer. That surface keeps one order per match per 10-minute block. Its parent row therefore differs from the live engine: -4.9 Over and +4.7 Under per £100 on unseen days, against job 783's +2.4. The luck line is a quick estimate (the best of 3,360 no-edge versions), not job 784's per-match resampling. 7 Dec is not in the surface yet.
+**How it was tested:** chosen on days up to 27 Nov, judged on 28 Nov-9 Dec. Both sides, taken and offered, every exit, earlier and later, next price bands, goal signal, fair price, and other markets on the same match. Real prices, 2% commission.
 
-**Code changed (backups `.bak_794bare`):**
-- `shortlist789/shortlist.py`: new CLINIC790 entry, added to WATCH-1's note.
-- `grid/paper_entry.py`: `shortlist_lines()` adds the 790 line beside any shortlist row with forward £ below zero. If a loser has no line, it adds "clinic pending, due <tomorrow>", so future losers are never bare.
-- Tests: both files compile. shortlist.md refreshed, still 9 columns. A synthetic loser got "clinic pending, due 08 Dec 2026". Winners, £0.00 and "-" rows were unchanged. A £1,204.50 loss parsed correctly.
+**Nearest things to a lead (none clear of luck, none on paper):**
+- Lay over/under 1.5 selections rated 70-80%, weekends only, an hour before: 563 unseen bets, +7.9 per £100, halves +12.1 / +3.5, luck line 31.9.
+- Offer to back half-time result selections rated 40-50%, ten minutes before: 88 unseen bets, +33.0 per £100, halves +19.4 / +51.5, luck line 47.6. I found this one by looking at the unseen days, so it needs fresh days to count.
 
-**Next:** WATCH-1 keeps its existing paper run. The goal-signal draw offer (784) is judged once at about 180 fresh orders (about 14 Dec). Script: `/root/pe-sports/chaser794/bare_losers/clinic_watch1.py`.
+**Checks:** order counts match the league's on all 44 ways. Golden orders: Smarkets 28 of 28, league 34 of 34, way 3511 33 of 33.
+
+**Limits:** Smarkets football data starts in November and is in-play only. The goal signal's record starts 24 Nov, so it had only four days to choose on. Smarkets shows no trades, so its offers count as filled only when the price later crossed ours. Over/under 1.5 has no trade record, so offers there are untested.
+
+**Fixed on the way:** a losing way that comes off paper now gets a due date that does not roll forward. Two golden checks had broken (old prices moved to the archive, and a sample that changed each run); both pass again. Backups end `.bak_794bl3`.
+
+**What I need from you:** nothing from this job.

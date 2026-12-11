@@ -1,11 +1,12 @@
 # The back-tester: every idea tested, newest first
 
-**Back-tester: 49 ideas tested today, 0 passed, 0 put on paper; 53 waiting; slot busy 14.9 of 24 hours.**
+**Back-tester: 50 ideas tested today, 0 passed, 0 put on paper; 70 waiting; slot busy 14.9 of 24 hours.**
 
-_Written 2026-12-11 04:00 UTC by /root/pe-backtester (rule 805). Each idea appears once, however often it is run again. Figures are on days the idea was not chosen on: per £100 at risk, real prices on offer, 2% commission, Betfair's results. Luck line = what the best of every version tried here, with no edge, would typically show. Every idea is tested four ways (806): plain, by goal-signal state (HIGH, NORMAL, LOW, or no signal), by fair-price gap (for us, level, against us), and both; "without" means the same bets on the same days with no condition. Halves, luck line, £ a month and verdict are for the best of them that passes, or the one the idea is about. The signal is recorded from 20 Nov and the fair price from 18 Nov, so conditioned tests use those days. £ a month = at £50 a bet / without our cap, taking 10% of the money there. Golden orders: checked only for an idea that clears its luck line; every other line is UNVERIFIED (rule 799) and none of them is on paper._
+_Written 2026-12-11 05:15 UTC by /root/pe-backtester (rule 805). Each idea appears once, however often it is run again. Figures are on days the idea was not chosen on: per £100 at risk, real prices on offer, 2% commission, Betfair's results. Luck line = what the best of every version tried here, with no edge, would typically show. Every idea is tested four ways (806): plain, by goal-signal state (HIGH, NORMAL, LOW, or no signal), by fair-price gap (for us, level, against us), and both; "without" means the same bets on the same days with no condition. Halves, luck line, £ a month and verdict are for the best of them that passes, or the one the idea is about. The signal is recorded from 20 Nov and the fair price from 18 Nov, so conditioned tests use those days. £ a month = at £50 a bet / without our cap, taking 10% of the money there. Golden orders: checked only for an idea that clears its luck line; every other line is UNVERIFIED (rule 799) and none of them is on paper._
 
 | When (UTC) | Idea | What | Who pays | Plain per £100 (bets) | Best goal-signal state | Best fair-price third | Both | Halves | Luck line | £ a month | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 11 Dec 04:07 | 103 | football half time at p120: 57 losing ways turned over. Chosen: offer to back priced 1.5-2.5 2 min before the off, hold | half-time markets are thin and few people price them | -25.9 (37, few) | before the off: no goal signal | fair price against us: -9.3 (73), -1.9 without, line +36.5 | before the off: no goal signal | +23.5 / -66.9 | - | - | TOO FEW: only 37 unseen orders on 10 days |
 | 11 Dec 03:58 | 102 | football team a 1 at p600: 60 losing ways turned over | thin market copied by formula from the goals lines | too few bets | before the off: no goal signal | fair price level: +9.4 (84), -12.0 without, line +99.8 | before the off: no goal signal | - / - | - | - | LEFT: none of the 14 versions with enough orders made money even on the choosing days (28 versions tried: both sides, taken and offered, held and traded out, every price band) |
 | 11 Dec 03:55 | 101 | football over under 25 at p3600: 61 losing ways turned over. Chosen: lay priced 1.01-1.5 60 min before the off, hold | backers of goals, who pay for the hope of goals while the clock runs | -9.5 (300) | before the off: no goal signal | fair price for us: +5.6 (248), -1.1 without, line +54.5 | before the off: no goal signal | -16.8 / -4.1 | +23.4 | - | LEFT: loses on the days it never saw (28 versions tried: both sides, taken and offered, held and traded out, every price band) |
 | 11 Dec 03:49 | 100 | football both teams to score at p3600: 62 losing ways turned over. Chosen: offer to back priced 1.5-2.5 60 min before the off, out 60 s before the off | backers of both teams to score, who pay for goals and excitement | -13.8 (108) | before the off: no goal signal | fair price for us: -5.6 (326), -3.9 without, line +24.5 | before the off: no goal signal | -5.1 / -17.6 | +27.2 | - | LEFT: loses on the days it never saw (28 versions tried: both sides, taken and offered, held and traded out, every price band) |
@@ -155,6 +156,11 @@ _Written 2026-12-11 04:00 UTC by /root/pe-backtester (rule 805). Each idea appea
 
 ## Next up
 
+- 430: Way 2185 with the signal and the fair price (On Matchbook, in football match odds markets, lay every sele...) (806d survivor)
+- 431: Way 2600 with the signal and the fair price (On Matchbook, in football match odds markets, lay a selectio...) (806d survivor)
+- 433: Way 4101 with the signal and the fair price (On Matchbook, in football match odds markets, lay a selectio...) (806d survivor)
+- 26: Matchbook match odds, before the off (chaser unused asset)
+- 27: Matchbook match odds, in play (chaser unused asset)
 - 455: Second look at way 3511: lay both teams to score, only when our fair price agrees (gap -3.59 or better) (lead from idea 432, frozen 10 Dec)
 - 386: Second look at idea 1: lay "Yes" at 40-50%, ten minutes before, frozen; only days after 8 Dec count (near miss 1)
 - 451: Second look at idea 390: back priced 1.01-1.5 when the goal signal turns HIGH, hold (near miss 390)
@@ -162,88 +168,8 @@ _Written 2026-12-11 04:00 UTC by /root/pe-backtester (rule 805). Each idea appea
 - 453: Second look at idea 387: offer to back priced 1.01-1.5 when the goal signal turns NORMAL, hold, only when the signal says NORMAL (lead from idea 387, frozen 10 Dec)
 - 454: Second look at idea 388: offer to back priced 1.5-2.5 when the goal signal turns LOW, out when the goal signal changes, only when the signal says LOW (lead from idea 388, frozen 10 Dec)
 - 456: Second look at idea 403: back priced 1.01-1.5 when the goal signal turns NORMAL, hold (near miss 403)
-- 457: Second look at idea 405: lay priced 2.5-5 20 min into play, hold (near miss 405)
-- 458: Second look at idea 413: offer to back priced 2.5-5 10 min before the off, out 10 min later (near miss 413)
-- 569: Second look at idea 429: back rated 80-90% 90 min into play, hold (near miss 429)
-- 570: Second look at idea 434: lay priced 2.5-4 2 min before the off, hold (near miss 434)
-- 571: Second look at idea 445: back rated 20-30% 2 min before the off, out i3300 (near miss 445)
 
 ## Cannot run yet, and why
-
-- 26: Matchbook match odds, before the off: fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 27: Matchbook match odds, in play: fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 34: Smarkets tennis match winner: fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 35: Smarkets tennis set 1 winner: fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 36: Smarkets tennis set 2 winner: fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 37: Smarkets football draw no bet: fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 38: Smarkets football second half result: fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 39: Smarkets football winner and both teams to score: fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 40: Smarkets football most corners: fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 49: Way 2185 and its neighbours (On Matchbook, in football match odds markets, lay every selection rate...): fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 50: Way 2600 and its neighbours (On Matchbook, in football match odds markets, lay a selection rated a...): fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 51: Way 4101 and its neighbours (On Matchbook, in football match odds markets, lay a selection rated a...): fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 74: football match odds at p21600: 84 losing ways turned over: fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 81: football match odds at p3600: 78 losing ways turned over: fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 86: football match odds at p600: 70 losing ways turned over: fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
 
 - 123: Asian handicap: every handicap line shares one id in the recordings and half-wins cannot be settled: needs its own settling code
 - 124: Basketball handicap and points totals: same fault as asian handicap
@@ -251,18 +177,3 @@ pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs
 - 126: Betfair tick history as a signal: ticks before 26 Nov were not kept; enough days by about 26 Dec
 - 127: Tennis next-event signal: no point-by-point feed is recorded
 - 128: Racing place market in running: the recordings hold almost no in-running place prices
-- 430: Way 2185 with the signal and the fair price (On Matchbook, in football match odds markets, lay every sele...): fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 431: Way 2600 with the signal and the fair price (On Matchbook, in football match odds markets, lay a selectio...): fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
-- 433: Way 4101 with the signal and the fair price (On Matchbook, in football match odds markets, lay a selectio...): fail: 2026-11-03 exit 1: le "pyarrow/_compute.pyx", line 3018, in pyarrow._compute._bind
-  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
-  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
-pyarrow.lib.ArrowTypeError: Array type doesn't match type of values set: null vs string
-
