@@ -1,7 +1,7 @@
 # Paper trades 2026-12-11 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-11 10:30 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- Way 3511: forward 435 of 100 **gate numbers met, needs Peter**, +£1078.50, +7.2 per £100, halves +3.3 / +11.2, 7 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
+**Shortlist first** (reports/shortlist.md, updated 2026-12-11 11:31 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- Way 3511: forward 438 of 100 **gate numbers met, needs Peter**, +£1064.37, +7.1 per £100, halves +3.1 / +11.2, 7 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
 - M765-FB1: forward 42 of 100, -£5.49, -1.3 per £100, halves +2.8 / -5.5, 5 days; unseen evidence 4,875 matches 2024-26, +1.8 -> 790: tried 21,398 versions (opposite side, 0/1/2 ticks taken v offered, 25 exits, minute +-10, price band +-1, every league and pre-match shape, all 65 other map markets at the same minute and score) -> best chosen on 2019-23 then read on unseen 2024-26: first-half over 0.5 lay minutes 40-44 at 0-0, priced 3.00-5.00, target 20%, n 5,983, +1.1 per £100, halves +2.0 / +0.3, luck line 1.7 (not clear); the rule as frozen: unseen n 4,807, +3.9, halves +5.3 / +2.8, luck line 4.9 (not clear); offering instead of taking is worth at most +0.6 per £100 (every offer filled, history has no queue) -> STAYS ON PAPER (frozen 6-7 Dec, unchanged): no version chosen on 2019-23 beat it clearly on unseen data; its forward 26 orders -5.0 sit 0.6 standard errors below the unseen edge (all map rules 222 orders on 78 matches: z -1.4 clustered by match), noise on 4 days, not yet evidence it is broken. Job 794 bare_losers, 9 Dec.
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 12 Dec 2026
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
@@ -27,10 +27,11 @@ Search book: 9 rules on paper, 9 settled today; 1 promoted to the shortlist so f
 | football | 10:50 | Nam Dinh v Song Lam Nghe An | Yes | lay | taken | 2.38 | £36.23 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 10:50 | Cagliari U20 v Atalanta U20 | No | lay | taken | 2.54 | £28.63 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 10:50 | Posta Rangers v Kakamega Homeboyz | Yes | lay | taken | 2.36 | £19.30 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 11:20 | Hapoel Dalyat El Carmel v Tzofey Haifa Samir Farh | No | lay | taken | 2.12 | £9.71 | open | - | 3511 | bet | pre-match \| - \| - |
 
-Today's total: -£40.67 on 9 settled of 15 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£40.67 on 9 settled of 16 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,655.55, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£40.67 on 9 settled, £261 staked (-15.6 per £100), 6 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,077.44 on 4,244 settled, £128,520 staked (-7.1 per £100). [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£40.67 on 9 settled, £261 staked (-15.6 per £100), 7 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,077.44 on 4,244 settled, £128,520 staked (-7.1 per £100). [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): -£40.67 on 9 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-11; 223 since it started, 223 settled.
