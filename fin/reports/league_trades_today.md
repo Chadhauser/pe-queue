@@ -69,3 +69,4 @@
 | 2026-12-11 | ORCL | buy | 25 | 98.0904 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-11 | ADBE | buy | 12 | 205.19 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-11 | AFRM | buy | 38 | 65.39 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-11 | F | buy | 212 |  | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
