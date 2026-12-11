@@ -28,11 +28,11 @@
 | 2026-12-11 | GLD | buy | 7 | 340.51 | 339.03 | stop | -10.36 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | JD | buy | 91 | 27.240879 | 27.08 | stop | -14.64 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | LUV | buy | 57 | 43.499649 | 44.2 | banked | 39.92 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-11 | AAL | buy | 200 | 12.493549 | 12.71 | banked | 43.29 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-11 | GE | buy | 7 | 341.784286 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | TLT | buy | 30 | 81.756666 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | CVNA | buy | 32 | 76.915625 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | PDD | buy | 27 | 89.821112 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
-| 2026-12-11 | AAL | buy | 200 | 12.493549 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-11 | DAL | buy | 29 | 84.21 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-11 | BABA | buy | 28 | 87.39 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-11 | COIN | sell | 25 | 98.1 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
