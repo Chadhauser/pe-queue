@@ -1,4 +1,4 @@
-# Forward paper - Friday 11 December 2026, 03:50 UTC
+# Forward paper - Friday 11 December 2026, 03:52 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-11 03:22 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - Way 3511: forward 430 of 100 **gate numbers met, needs Peter**, +£1127.51, +7.7 per £100, halves +3.6 / +11.8, 7 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
@@ -35,9 +35,9 @@ Stopped by rule 799 (forward far below its test; whole test family; records kept
 | 11857: In football match result markets kicking off between 11:00 and 14:00, lay the side that drew more money on its earlier matches two minutes before the start and hold it to the result. | candidate | Match-result punters over-react to early play and to big names, so prices in this band are a little wrong. | 100 | 0 | 0 | £0.00 | - | - |
 
 Barred by ORDER 775 (77 passing ways whose trade is a lay at 5.0 or longer; not traded, record kept):
-- way 27050: The opposite of way 1137, one of the 50 worst rows on 20 November: lay where it says back, at the same moments (way 1137: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 10-20% chance in the middle third of play and hold it to the result), tested only on days after 20 November 2026 (it was chosen from the days before). Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 1043: On Betfair, in British and Irish horse racing win markets, in-play, last third, offer to lay a selection rated a 0-10% chance one tick inside the best price and hold it to the result if it is matched. Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 460: On Betfair, in football over or under 2.5 goals markets, lay every selection rated a 10-20% chance in the middle third of play and hold it to the result. Barred: its trade is a lay at 5.0 or longer (its own price filter).
+- way 27050: The opposite of way 1137, one of the 50 worst rows on 20 November: lay where it says back, at the same moments (way 1137: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 10-20% chance in the middle third of play and hold it to the result), tested only on days after 20 November 2026 (it was chosen from the days before). Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 393: On Betfair, in tennis match result markets, lay every selection rated a 10-20% chance in the middle third of play and hold it to the result. Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 549: On Betfair, in football over or under 2.5 goals markets, in-play, middle third, offer to lay a selection rated a 10-20% chance one tick inside the best price and hold it to the result if it is matched. Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 576: On Betfair, in football correct score markets, in-play, middle third, offer to lay a selection rated a 0-10% chance one tick inside the best price and hold it to the result if it is matched. Barred: its trade is a lay at 5.0 or longer (its own price filter).
