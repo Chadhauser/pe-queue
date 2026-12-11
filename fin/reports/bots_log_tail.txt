@@ -1,4 +1,3 @@
-2026-12-10 09:31:00 K2 entry started
 2026-12-10 09:31:08 K2 gap source: official open; 20 first-pass names, 5 qualify
 2026-12-10 09:31:10 K2 scanned 1627 legs [('VNDA', 'sell'), ('MATW', 'sell'), ('FRNM', 'sell'), ('OOMA', 'sell'), ('GLUE', 'sell')]
 2026-12-10 09:35:06 ORB buy 23 QQQ ~650.81 stop 646.60 target 692.91 -> 200
@@ -58,3 +57,4 @@
 2026-12-11 15:53:10 K7 new ['UPBD', 'STOK']
 2026-12-11 15:55:13 GET /positions/ARTV -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-11 15:55:18 GET /positions/ULCC -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-11 15:58:03 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
