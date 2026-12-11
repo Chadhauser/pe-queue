@@ -1,5 +1,5 @@
-BROKEN NOW: mbvol (last output 21 min ago (limit 15 min while events are on)); xx_matchbook (last output 23 min ago (limit 3 min while events are on)); matchbook heartbeat 23 min old
-As of 11 Dec 11:37 UK. The asker checks 85 things every 5 min, plus 49 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+BROKEN NOW: mbvol (last output 41 min ago (limit 15 min while events are on)); xx_matchbook (last output 43 min ago (limit 3 min while events are on)); matchbook heartbeat 43 min old
+As of 11 Dec 11:57 UK. The asker checks 85 things every 5 min, plus 49 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 6.4 GB at 04:24Z; biggest process 2.5 GB (league.py) at 02:27Z; kills: 0 server-wide, 0 inside a capped box; swap 2.0 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 13 breakdowns (3 critical, 10 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 8, live events 1, ESPN facts 0. Slowest fix: gridrec 41 min. Missed target: none.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn.
@@ -25,18 +25,18 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- xx_matchbook [first seen 05 Dec 19:48, fixed]: last output 23 min ago (limit 3 min while events are on); heartbeat 23 min old; 36 new log lines in the last 60 min are the same error: "matchbook err. Tried: fix_tried: stopped its python process [3320709] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 4 min after: stopped its python process [3320709] so its own wra / fix_tried: try 2: stopped its python process [1458730] so its own wrapper starts it fresh ( / fix_failed: still not fresh 4 min after: stopped its python process [1458730] so its own wra / session_started: critical repair session started (pid 1480227, 60 min, brief /root/pe-asker/sessi. Next: a repair session is on it now.
-- mbvol [first seen 11 Dec 11:30, new]: last output 21 min ago (limit 15 min while events are on). Tried: fix_tried: stopped its python process [80280] so its own wrapper starts it fresh (new datab. Next: restarted, checking it came back.
-- sys:matchbook_login [first seen 11 Dec 11:30, new]: matchbook heartbeat 23 min old. Tried: session_started: minor repair session started (pid 1499366, 60 min, brief /root/pe-asker/sessions. Next: a repair session is on it now.
-- Warnings, output still flowing (a repair session starts after 2 h): cricketrec repeat "mb_inplay error JSONDecodeError('Expecting va"; league_py repeat "#-# #:#:# #-#-#: # ways tested in #s, # fille"; xxracing repeat "rows # matchbook HTTPError('# Server Error: S"
+- xx_matchbook [first seen 05 Dec 19:48, fixed]: last output 43 min ago (limit 3 min while events are on); heartbeat 43 min old; 73 new log lines in the last 60 min are the same error: "matchbook err. Tried: fix_tried: stopped its python process [3320709] so its own wrapper starts it fresh (new dat / fix_failed: still not fresh 4 min after: stopped its python process [3320709] so its own wra / fix_tried: try 2: stopped its python process [1458730] so its own wrapper starts it fresh ( / fix_failed: still not fresh 4 min after: stopped its python process [1458730] so its own wra / session_started: critical repair session started (pid 1480227, 60 min, brief /root/pe-asker/sessi. Next: a repair session is on it now.
+- mbvol [first seen 11 Dec 11:30, new]: last output 41 min ago (limit 15 min while events are on); 37 new log lines in the last 60 min are the same error: "error HTTPError('# Server Error: S. Tried: fix_tried: stopped its python process [80280] so its own wrapper starts it fresh (new datab / fix_failed: still not fresh 17 min after: stopped its python process [80280] so its own wrap. Next: a repair session starts in the next free slot.
+- sys:matchbook_login [first seen 11 Dec 11:30, new]: matchbook heartbeat 43 min old. Tried: session_started: minor repair session started (pid 1499366, 60 min, brief /root/pe-asker/sessions. Next: a repair session is on it now.
+- Warnings, output still flowing (a repair session starts after 2 h): cricketrec, tenniscoll repeat "mb_inplay error JSONDecodeError('Expecting va"; xxracing repeat "rows # matchbook HTTPError('# Server Error: S"
 
 NEXT 3 HOURS
-- football: 42 events start (first 11:40). Recorded now, of those inside each feed's window: fast stream 32/32; order book 41/41; extra market types 19/19
-- racing: 3 events start (first 11:40). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 3/3
+- football: 42 events start (first 12:00). Recorded now, of those inside each feed's window: fast stream 31/31; order book 41/41; extra market types 21/21
+- racing: 3 events start (first 12:05). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 3/3
 - tennis: 12 events start (first 12:00). Recorded now, of those inside each feed's window: tennis prices 12/12
 - cricket: 1 events start (first 14:30). Recorded now, of those inside each feed's window: cricket prices 1/1
-- In play now (football match odds): fast stream 11/11; order book 11/11
-- For information (they do not list every match): Smarkets 0/42; Matchbook 0/42; live facts 22/22
+- In play now (football match odds): fast stream 8/8; order book 8/8
+- For information (they do not list every match): Smarkets 0/42; Matchbook 0/42; live facts 30/30
 - Kick-offs in the last 3 h: 15 of 15 football matches had a stream price at the off (12 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
@@ -44,7 +44,7 @@ DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 
 - 08 Dec: 113 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 09 Dec: 119 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 10 Dec: 88 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
-- 11 Dec: 25 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 11 Dec: 26 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - The asker may restart the dry runner only while it is proved dry: yes (switch off, supervisor runs only t1_live.py, which locks itself to dry; every placer call in it is dry).
 
 FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5, first fix 10 min; minor: noticed 30, fixed 60)
@@ -52,5 +52,5 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 51/100 connections, up since 09 Dec 06:01; disk 547 GB free; memory 12.7 GB free; clock synced yes (+0.4 s v Betfair); Betfair login 09:26.
+Checks: database 47/100 connections, up since 09 Dec 06:01; disk 546 GB free; memory 13.4 GB free; clock synced yes (+0.4 s v Betfair); Betfair login 09:26.
 Watchman/breaks lines read this pass: 1; checked
