@@ -1,4 +1,3 @@
-2026-12-09 15:50:05 K4 exit GOSS
 2026-12-09 15:51:15 K4 new ['WATT', 'AIIO', 'GLSI', 'TMS', 'OPTX', 'SPIR', 'CHRN', 'WW', 'ASPN', 'INSG']
 2026-12-09 15:52:01 K7 exit STOK
 2026-12-09 15:52:02 K7 exit TGLS
@@ -58,3 +57,4 @@
 2026-12-11 09:31:08 K2 scanned 1627 legs [('ARTV', 'sell'), ('ULCC', 'sell')]
 2026-12-11 09:35:05 ORB buy 56 QQQ ~635.075 stop 633.31 target 652.73 -> 200
 2026-12-11 09:35:13 POST /orders -> 403 {'available': '0', 'code': 40310000, 'existing_qty': '30', 'held_for_orders': '30', 'message': 'insufficient qty available for order (requested: 39, available: 
+2026-12-11 09:36:03 ORB PROTECT fill 634.19 risk 0.50x planned, kept 56 of 56 shares, stop/target order -> 200
