@@ -241,7 +241,7 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
 <!-- 765-FOOTBALL START -->
-## 765 football map rules — today's plan (built 11 Dec 2026 17:11 UTC; PAPER rules on forward replay, not money yet)
+## 765 football map rules — today's plan (built 11 Dec 2026 18:14 UTC; PAPER rules on forward replay, not money yet)
 
 **M765-FB1** — lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0 (sides relative to the pre-match favourite), first-half over 0.5 goals is priced 2.00-3.00, out stop 40%. History (2019-26, real-book prices): +1.8 per £100 on 4,875 confirm trades.
 
@@ -249,21 +249,21 @@ Cost if wrong: the whole liability when held to the result (per £10 liability: 
 
 | kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
 |---|---|---|---|---|---|---|
-| 17:00 | Wisla Plock v Rakow Czestochowa | Polish Ekstraklasa | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 17:00 | Antalyaspor v Manisa FK | Turkish 1 Lig | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 17:00 | USM Alger v MC Oran | Algerian Ligue 1 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 17:00 | Corum Belediyespor v Amed Sportif Faaliyetler | Turkish Super League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 17:00 | Podbeskidzie B-B v Miedz Legnica | Polish I Liga | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 17:30 | Bayern Munich (W) v FC Nurnberg (W) | German Frauen-Bundesliga | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 17:30 | Al-Ittihad v Al Ahli | Saudi Professional League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 17:30 | First Vienna Fc 1894 v Rapid Vienna (Am) | Austrian Erste Liga | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 17:30 | SKU Amstetten v KSV 1919 | Austrian Erste Liga | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 17:30 | Arminia Bielefeld v Kaiserslautern | German Bundesliga 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 17:30 | Admira Wacker v Floridsdorfer AC | Austrian Erste Liga | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 17:30 | FC Magdeburg v Nurnberg | German Bundesliga 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 18:00 | Universitatea Cluj v CFR Cluj | Romanian Liga I | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 18:00 | Viktoria Koln v Fortuna Dusseldorf | German 3 Liga | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 | 18:00 | Kawkab Marrakech v Moghreb Tetouan | Moroccan Botola Pro 1 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 18:00 | Viktoria Koln v Fortuna Dusseldorf | German 3 Liga | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 18:00 | Epinal v FC Bastia-Borgo | French National 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 18:00 | CF Rayo Majadahonda v Huesca | Spanish Primera Federación | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 18:00 | Universitatea Cluj v CFR Cluj | Romanian Liga I | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 18:00 | Mafra v Lusitano | Portuguese Liga 3 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 18:00 | Stade Briochin v FC Chauray | French National 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 18:30 | SC Austria Lustenau v Hartberg | Austrian Bundesliga | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 19:00 | Jong Ajax Amsterdam v MVV Maastricht | Dutch Eerste Divisie | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 19:00 | Everton (W) v Arsenal (W) | English WSL | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 19:00 | Heracles v FC Volendam | Dutch Eerste Divisie | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 19:00 | Nancy v Clermont | French Ligue 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 19:00 | Nantes v Annecy | French Ligue 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 19:00 | Boulogne v Rodez | French Ligue 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 19:00 | Laval v Dunkerque | French Ligue 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 
 **M765-FB2** — lay first-half over 1.5 goals in play, minutes 40-44 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was no pre-match price, first-half over 1.5 goals is priced 3.00-5.00, out at minute 45. History (2019-26, real-book prices): +4.5 per £100 on 894 confirm trades.
 
@@ -271,21 +271,21 @@ Cost if wrong: the whole liability when held to the result (per £10 liability: 
 
 | kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
 |---|---|---|---|---|---|---|
-| 17:00 | Wisla Plock v Rakow Czestochowa | Polish Ekstraklasa | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 17:00 | Antalyaspor v Manisa FK | Turkish 1 Lig | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 17:00 | USM Alger v MC Oran | Algerian Ligue 1 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 17:00 | Corum Belediyespor v Amed Sportif Faaliyetler | Turkish Super League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 17:00 | Podbeskidzie B-B v Miedz Legnica | Polish I Liga | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 17:30 | Bayern Munich (W) v FC Nurnberg (W) | German Frauen-Bundesliga | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 17:30 | Al-Ittihad v Al Ahli | Saudi Professional League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 17:30 | First Vienna Fc 1894 v Rapid Vienna (Am) | Austrian Erste Liga | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 17:30 | SKU Amstetten v KSV 1919 | Austrian Erste Liga | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 17:30 | Arminia Bielefeld v Kaiserslautern | German Bundesliga 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 17:30 | Admira Wacker v Floridsdorfer AC | Austrian Erste Liga | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 17:30 | FC Magdeburg v Nurnberg | German Bundesliga 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 18:00 | Universitatea Cluj v CFR Cluj | Romanian Liga I | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 18:00 | CF Rayo Majadahonda v Huesca | Spanish Primera Federación | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 18:00 | Stade Briochin v FC Chauray | French National 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 18:00 | Epinal v FC Bastia-Borgo | French National 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 | 18:00 | Viktoria Koln v Fortuna Dusseldorf | German 3 Liga | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 18:00 | Universitatea Cluj v CFR Cluj | Romanian Liga I | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 18:00 | Mafra v Lusitano | Portuguese Liga 3 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 | 18:00 | Kawkab Marrakech v Moghreb Tetouan | Moroccan Botola Pro 1 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 18:30 | SC Austria Lustenau v Hartberg | Austrian Bundesliga | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 19:00 | Jong Ajax Amsterdam v MVV Maastricht | Dutch Eerste Divisie | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 19:00 | Everton (W) v Arsenal (W) | English WSL | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 19:00 | Heracles v FC Volendam | Dutch Eerste Divisie | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 19:00 | Nancy v Clermont | French Ligue 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 19:00 | Nantes v Annecy | French Ligue 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 19:00 | Boulogne v Rodez | French Ligue 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 19:00 | Laval v Dunkerque | French Ligue 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 
 **M765-FB3** — back over 1.5 goals in play, minutes 55-59 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was fav 2.60+, over2.5 2.40+, over 1.5 goals is priced 3.00-5.00, out stop 40%. History (2019-26, real-book prices): +8.5 per £100 on 148 confirm trades.
 
@@ -293,20 +293,20 @@ Cost if wrong: the whole stake when held to the result (per £10 stake: £10); w
 
 | kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
 |---|---|---|---|---|---|---|
-| 17:00 | Wisla Plock v Rakow Czestochowa | Polish Ekstraklasa | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 17:00 | Antalyaspor v Manisa FK | Turkish 1 Lig | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 17:00 | Podbeskidzie B-B v Miedz Legnica | Polish I Liga | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 17:00 | USM Alger v MC Oran | Algerian Ligue 1 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 17:00 | Corum Belediyespor v Amed Sportif Faaliyetler | Turkish Super League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 17:30 | Bayern Munich (W) v FC Nurnberg (W) | German Frauen-Bundesliga | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 17:30 | Al-Ittihad v Al Ahli | Saudi Professional League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 17:30 | First Vienna Fc 1894 v Rapid Vienna (Am) | Austrian Erste Liga | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 17:30 | Arminia Bielefeld v Kaiserslautern | German Bundesliga 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 17:30 | Admira Wacker v Floridsdorfer AC | Austrian Erste Liga | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 17:30 | FC Magdeburg v Nurnberg | German Bundesliga 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 17:30 | SKU Amstetten v KSV 1919 | Austrian Erste Liga | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 18:00 | Universitatea Cluj v CFR Cluj | Romanian Liga I | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 18:00 | CF Rayo Majadahonda v Huesca | Spanish Primera Federación | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 18:00 | Stade Briochin v FC Chauray | French National 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 18:00 | Epinal v FC Bastia-Borgo | French National 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 | 18:00 | Viktoria Koln v Fortuna Dusseldorf | German 3 Liga | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 18:00 | Universitatea Cluj v CFR Cluj | Romanian Liga I | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 18:00 | Mafra v Lusitano | Portuguese Liga 3 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 | 18:00 | Kawkab Marrakech v Moghreb Tetouan | Moroccan Botola Pro 1 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 18:30 | SC Austria Lustenau v Hartberg | Austrian Bundesliga | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 19:00 | Jong Ajax Amsterdam v MVV Maastricht | Dutch Eerste Divisie | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 19:00 | Everton (W) v Arsenal (W) | English WSL | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 19:00 | Heracles v FC Volendam | Dutch Eerste Divisie | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 19:00 | Nancy v Clermont | French Ligue 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 19:00 | Nantes v Annecy | French Ligue 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 19:00 | Boulogne v Rodez | French Ligue 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 19:00 | Laval v Dunkerque | French Ligue 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 
 <!-- 765-FOOTBALL END -->
