@@ -1,7 +1,7 @@
-# What is still alive (11 Dec 2026 04:05 UTC)
+# What is still alive (11 Dec 2026 05:39 UTC)
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £233 a month at £50 a bet, £277 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-11 05:14 UTC).
+**Shortlist first, what is live (paper only, real £0): £233 a month at £50 a bet, £277 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-11 05:38 UTC).
 
 - **Way 3511**: £175 a month at £50 a bet, £217 uncapped; 432 of 100 forward paper orders, +6.9 per £100; gate numbers met, needs Peter. Lay both teams to score when it is priced a 40-50% chance, ten minutes before the off, hold to...
 - **M765-FB1**: £50 a month at £50 a bet, £53 uncapped; 42 of 100 forward paper orders, -1.3 per £100; turned over (21,398 versions tried, rule 790). Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -33,7 +33,7 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 
 - **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 20 scored days, after a LOW call goals came 7.1 points less often than normal (40,068 calls), after a HIGH +4.7 points (82,811), after a HIGH from minute 75 +11.7 points (11,457). A scorecard, not money: it earns only through the rules that read it.
 
-- **Improver, 10 Dec (rule 755, day 9). Getting better: one real step, one repair. 1 kept of 38 tries (127 since 2 Dec).** Offer map: it now counts real fills that the one-minute history cannot see; error in pounds down 8.6% on unseen days (range -12.1% to -6.6%). Map rebuilt: 1,514 hills, none clear of luck, so nothing new on paper. Repaired: 1-4 Dec had no results in the fill calibration (6.8 million rows filled in). Football fair price with Matchbook's odds: level, not kept. Goal signal v3 still BEATS the calibrated 1-second over/under 2.5 price (967 matches, -0.0073), minute 0-15 still WORSE; using it as an exit is level. GV3-OU25-BACK (backs Over on v3) keeps losing because the signal's gain is smaller than the price gap and commission: -14.9 per £100 taken on 897. Racing in-play place lay at 2-3: 35 orders, but a third of its prices vanish within 1.2 seconds; watched only.
+- **Improver, 11 Dec (rule 755, day 10). 1 kept of 8 tries (135 since 2 Dec): a repair to the tennis offer map.** It used the late-match fill rate at every minute; fixed, fill error down 1.3% on unseen days, no new hills. Goal signal v3 still BEATS the calibrated 1-second over/under 2.5 price (937 matches, -0.0085), minute 0-15 still WORSE. Back-test targets (goal signal recalibrated, football match odds in play): six tries, all level. GV3-OU25-BACK keeps losing because the signal's gain is smaller than the price gap and commission: -18.3 per £100 taken on 953, 2.8 standard errors under its test (stops at 3). Racing in-play place lay at 2-3: 49 of 49 orders match the tape, but 21 prices are gone inside Betfair's delay; watched only.
 - **Goal signal v3.1 forward from 2 Dec (9 days, 94,997 calls; points against v3's fixed normal):** v3.1 LOW +14.5 (19,219), HIGH +9.9 (40,208), late HIGH +10.8 (4,832); v3 on the same calls LOW +15.0 (18,817), HIGH +9.6 (34,958), late HIGH +9.9 (4,403).
 - **Fair price, off-stream watch (FP-OFF; STOPPED by rule 755 on 3 Dec 19:47, no BEATS split, takes no new paper orders; record kept):** 0 bets on 0 days, no settled day yet; measured 17 Nov-2 Dec +63.1 per £100 on 561 (range crosses zero; mostly backs at 10-100).
 

@@ -2,6 +2,20 @@
 
 Golden check: UNVERIFIED (rule 799a: this report places no test bets: nothing to check).
 
+## 11 Dec 2026 update (daily improver, read 04:10-05:40 UTC): the seven sports in rule 755 order
+
+| sport | recorded now? | results stored? (10 Dec) | fair price built? | calibrated 11 Dec (BEATS / LEVEL / WORSE / TOO FEW) | signal? |
+|---|---|---|---|---|---|
+| Football | yes: s755 heartbeat 04:10 (66 markets) | yes, O/U 347 of 347 | yes; **in-play match odds tried three ways: level** | fair price 0 / 58 / 9 / 2 | goal signal v3 BEATS (937 matches, -0.0085); minute 0-15 WORSE; v3.1 BEATS (1,032, -0.0113) |
+| Tennis | yes: tennis.score 05:33 | yes, tennis.result | yes; **per-tour blend level, -0.0032 on 616 matches** | 0 / 70 / 5 / 10; set betting v2 WORSE | break point: level |
+| Horse racing | yes: racing.snap 05:33 | yes, place 419 of 419 | yes, place from win | 1 / 61 / 48 / 5: **in-play place price 2-3 BEATS (119 races, -0.0130)** | none |
+| Cricket | yes: s755 1 s | 11 of 14 so far | yes: v2 | 1 / 22 / 18 / 8 | none |
+| Golf | yes: golf.bf 05:33 | yes, golf.bf_res | yes: v2 | 0 / 10 / 12 / 30 | G2 stopped |
+| Greyhounds | yes: s755 1 s | yes, 583 of 583 | yes, place from win | 0 / 31 / 46 / 3 | none |
+| Basketball | yes: s755 1 s | 42 of 43 so far | yes, other exchanges' prices | 0 / 37 / 0 / 15 | none: no score or clock |
+
+Small sports settled in full: darts 25, snooker 31, ice hockey 20, volleyball 3, boxing 2, esports 2, American football 1. No gaps today.
+
 ## 10 Dec 2026 update (daily improver, read 04:10-05:30 UTC): the seven sports in rule 755 order
 
 | sport | recorded now? (last row, UTC) | results stored? | fair price built? | calibrated 10 Dec (BEATS / LEVEL / WORSE / TOO FEW) | signal? |
