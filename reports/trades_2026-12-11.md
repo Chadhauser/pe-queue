@@ -20,10 +20,12 @@ Search book: 9 rules on paper, 6 settled today; 1 promoted to the shortlist so f
 | football | 08:20 | Mohammedan Dhaka v City Club | No | lay | taken | 2.40 | £9.55 | won | +£9.36 | 3511 | bet | pre-match \| - \| - |
 | football | 08:20 | Preston Lions v South Melbourne | No | lay | taken | 2.24 | £10.01 | won | +£9.81 | 3511 | bet | pre-match \| -6.4 \| - |
 | football | 08:50 | Sabah FA v Kuala Lumpur | No | lay | taken | 2.46 | £5.04 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 09:50 | Sululta Ketema v Bench Maji Bunna | No | lay | taken | 2.22 | £21.32 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 09:50 | FC Shikhun HaMizrah v FC Hapoel Ashkelon | No | lay | taken | 2.36 | £36.76 | open | - | 3511 | bet | pre-match \| - \| - |
 
-Today's total: -£26.55 on 6 settled of 8 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£26.55 on 6 settled of 10 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,655.55, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£26.55 on 6 settled, £202 staked (-13.1 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,063.32 on 4,241 settled, £128,462 staked (-7.1 per £100). [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£26.55 on 6 settled, £202 staked (-13.1 per £100), 4 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,063.32 on 4,241 settled, £128,462 staked (-7.1 per £100). [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): -£26.55 on 6 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-11; 223 since it started, 223 settled.
