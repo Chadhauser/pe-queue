@@ -70,3 +70,5 @@
 | 2026-12-11 | ADBE | buy | 12 | 205.19 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-11 | AFRM | buy | 38 | 65.39 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-11 | F | buy | 212 | 11.79 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-11 | AVGO | buy | 7 | 345.63 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
+| 2026-12-11 | UAL | buy | 22 | 113.38 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
