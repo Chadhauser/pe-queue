@@ -72,4 +72,4 @@
 | 2026-12-11 | AFRM | buy | 38 | 65.39 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-11 | AVGO | buy | 7 | 345.63 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
 | 2026-12-11 | UAL | buy | 22 | 113.38 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
-| 2026-12-11 | GILD | sell | 14 |  | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
+| 2026-12-11 | GILD | sell | 14 | 167.21 | open |  |  | At 15:30 New York time, sell short any of the 105 big shares and funds where volume so far |
