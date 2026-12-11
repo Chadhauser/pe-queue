@@ -35,3 +35,14 @@
 | 2026-12-11 | DAL | buy | 29 | 84.21 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-11 | LUV | buy | 57 | 43.499649 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-11 | BABA | buy | 28 | 87.39 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-11 | COIN | sell | 25 | 98.1 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | MSTR | sell | 40 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | SNOW | sell | 9 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | ARM | sell | 16 | 151.34 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | MRNA | sell | 10 | 236.782 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | SMCI | sell | 115 | 21.7 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | MARA | sell | 507 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | ARKK | sell | 36 | 68.15 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | C | sell | 23 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | DIS | sell | 18 |  | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where place in toda |
+| 2026-12-11 | AMC | sell | 667 | 3.75 | open |  |  | At 09:45 New York time, sell short any of the 105 big shares and funds where yesterday is  |
