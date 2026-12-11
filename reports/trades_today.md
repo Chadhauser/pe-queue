@@ -1,7 +1,7 @@
 # Paper trades 2026-12-11 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-11 21:44 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- Way 3511: forward 501 of 100 **gate numbers met, needs Peter**, +£1016.20, +5.9 per £100, halves +6.7 / +5.1, 7 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
+**Shortlist first** (reports/shortlist.md, updated 2026-12-11 22:46 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- Way 3511: forward 505 of 100 **gate numbers met, needs Peter**, +£898.13, +5.2 per £100, halves +6.9 / +3.5, 7 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
 - M765-FB1: forward 52 of 100, +£48.28, +9.3 per £100, halves -5.0 / +23.6, 6 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 12 Dec 2026
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
@@ -62,10 +62,10 @@ Search book: 8 rules on paper, 105 settled today; 1 promoted to the shortlist so
 | football | 14:09 | Tanta v Baladeyet Al-Mahalla | Under 2.5 Goals | back | taken | 1.12 | £50.00 | won | +£5.88 | 924 | bet | NORMAL 19% (48s) \| - \| - |
 | football | 14:20 | Stade Renard v Canon Sportif De Yaounde | Yes | lay | taken | 2.20 | £7.99 | won | +£7.83 | 3511 | bet | pre-match \| - \| - |
 | football | 14:31 | MS Kfar Kasem v Hapoel Kfar Shelem | Under 2.5 Goals | back | taken | 1.23 | £50.00 | won | +£11.27 | 924 | bet | none \| - \| - |
-| football | 14:50 | KS Flamurtari Vlore v Ks Pogradeci | Yes | lay | taken | 2.26 | £4.17 | won | +£4.09 | 3511 | bet | pre-match \| - \| - |
 | football | 14:50 | Al Najma (BRN) v Al-Ittifaq Maqaba | No | lay | taken | 2.38 | £36.23 | lost | -£50.00 | 3511 | bet | pre-match \| -7.8 \| - |
-| football | 14:50 | CS FC Dinamo Bucuresti v ACSM Cetatea 1932 Suceava | No | lay | taken | 2.14 | £34.05 | won | +£33.37 | 3511 | bet | pre-match \| - \| - |
+| football | 14:50 | KS Flamurtari Vlore v Ks Pogradeci | Yes | lay | taken | 2.26 | £4.17 | won | +£4.09 | 3511 | bet | pre-match \| - \| - |
 | football | 14:50 | Aali Club v Al Ahli (BRN) | No | lay | taken | 2.10 | £45.45 | won | +£44.55 | 3511 | bet | pre-match \| - \| - |
+| football | 14:50 | CS FC Dinamo Bucuresti v ACSM Cetatea 1932 Suceava | No | lay | taken | 2.14 | £34.05 | won | +£33.37 | 3511 | bet | pre-match \| - \| - |
 | football | 15:33 | ESM Kolea v WA Mostaganem | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 22% (37s) \| - \| - |
 | football | 15:34 | GC Mascara v ASM Oran | Under 2.5 Goals | back | taken | 1.24 | £50.00 | won | +£11.76 | 924 | bet | NORMAL 24% (39s) \| - \| - |
 | football | 15:50 | Binga FC v AS Bakary Djan | Yes | lay | taken | 2.44 | £7.99 | won | +£7.83 | 3511 | bet | pre-match \| - \| - |
@@ -86,15 +86,14 @@ Search book: 8 rules on paper, 105 settled today; 1 promoted to the shortlist so
 | football | 17:50 | CF Rayo Majadahonda v Huesca | Yes | lay | taken | 2.18 | £42.37 | won | +£41.53 | 3511 | bet | pre-match \| -0.4 \| - |
 | football | 18:28 | SC Austria Lustenau v Hartberg | Under 2.5 Goals | lay | taken | 2.58 | £5.21 | won | +£5.11 | 9082 | bet | pre-match \| -3.0 \| - |
 | football | 18:30 | Wisla Plock v Rakow Czestochowa | Under 2.5 Goals | back | taken | 1.22 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 27% (7s) \| -2.7 \| - |
-| football | 18:50 | Nancy v Clermont | Yes | lay | taken | 2.36 | £36.76 | lost | -£50.00 | 3511 | bet | pre-match \| +2.1 \| - |
 | football | 18:50 | Laval v Dunkerque | No | lay | taken | 2.32 | £3.35 | won | +£3.28 | 3511 | bet | pre-match \| -6.3 \| - |
 | football | 18:50 | Chateauroux v Bourges 18 | No | lay | taken | 2.16 | £18.98 | lost | -£22.02 | 3511 | bet | pre-match \| - \| - |
+| football | 18:50 | Nancy v Clermont | Yes | lay | taken | 2.36 | £36.76 | lost | -£50.00 | 3511 | bet | pre-match \| +2.1 \| - |
 | football | 18:50 | Everton (W) v Arsenal (W) | Yes | lay | taken | 2.10 | £15.28 | lost | -£16.81 | 3511 | bet | pre-match \| -0.2 \| - |
 | football | 18:50 | Eupen v KAA Gent II | No | lay | taken | 2.32 | £37.88 | won | +£37.12 | 3511 | bet | pre-match \| - \| - |
 | football | 18:50 | Excelsior Virton v FC Liege | No | lay | taken | 2.40 | £35.71 | lost | -£50.00 | 3511 | bet | pre-match \| -5.2 \| - |
 | football | 19:05 | Stade Lausanne-Ouchy v Aarau | No | lay | taken | 2.24 | £40.32 | lost | -£50.00 | 3511 | bet | pre-match \| -5.1 \| - |
 | football | 19:05 | Etoile Carouge v Stade Nyonnais | No | lay | taken | 2.44 | £34.72 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
-| football | 19:20 | Hamburger SV v Schalke 04 | Kenan Karaman | back | taken | 9.80 | £18.92 | won | +£163.17 | 67516 | bet | pre-match \| - \| - |
 | football | 19:20 | Arka Gdynia v Odra Opole | No | lay | taken | 2.04 | £48.08 | won | +£47.12 | 3511 | bet | pre-match \| -6.2 \| - |
 | football | 19:20 | Legia Warsaw v Pogon Szczecin | No | lay | taken | 2.12 | £44.64 | won | +£43.75 | 3511 | bet | pre-match \| -8.2 \| - |
 | football | 19:20 | Salernitana v Audace Cerignola | No | lay | taken | 2.58 | £31.65 | won | +£31.01 | 3511 | bet | pre-match \| - \| - |
@@ -102,11 +101,12 @@ Search book: 8 rules on paper, 105 settled today; 1 promoted to the shortlist so
 | football | 19:20 | Arbroath v Partick | No | lay | taken | 2.04 | £48.08 | won | +£47.12 | 3511 | bet | pre-match \| - \| - |
 | football | 19:20 | Voitsberg v FC Blau Weiss Linz | No | lay | taken | 2.44 | £34.72 | won | +£34.03 | 3511 | bet | pre-match \| -2.3 \| - |
 | football | 19:20 | Almeria v Albacete | No | lay | taken | 2.28 | £39.06 | won | +£38.28 | 3511 | bet | pre-match \| -6.2 \| - |
+| football | 19:20 | Hamburger SV v Schalke 04 | Kenan Karaman | back | taken | 9.80 | £18.92 | won | +£163.17 | 67516 | bet | pre-match \| - \| - |
 | football | 19:31 | Kawkab Marrakech v Moghreb Tetouan | Under 2.5 Goals | back | taken | 1.11 | £50.00 | won | +£5.39 | 924 | bet | NORMAL 21% (40s) \| - \| - |
+| football | 19:35 | Auxerre v Toulouse | Cameron Archer | back | taken | 7.80 | £27.86 | lost | -£27.86 | 67516 | bet | pre-match \| - \| - |
+| football | 19:35 | Udinese v Frosinone | Vakoun Bayo | back | taken | 8.80 | £10.29 | lost | -£10.29 | 67516 | bet | pre-match \| - \| - |
 | football | 19:35 | Auxerre v Toulouse | No | lay | taken | 2.28 | £39.06 | won | +£38.28 | 3511 | bet | pre-match \| -7.3 \| - |
 | football | 19:35 | Genk v Oud-Heverlee Leuven | No | lay | taken | 2.36 | £36.76 | lost | -£50.00 | 3511 | bet | pre-match \| -4.6 \| - |
-| football | 19:35 | Udinese v Frosinone | Vakoun Bayo | back | taken | 8.80 | £10.29 | lost | -£10.29 | 67516 | bet | pre-match \| - \| - |
-| football | 19:35 | Auxerre v Toulouse | Cameron Archer | back | taken | 7.80 | £27.86 | lost | -£27.86 | 67516 | bet | pre-match \| - \| - |
 | football | 19:50 | Widad Temara v FUS Rabat | Yes | lay | taken | 2.50 | £33.33 | lost | -£50.00 | 3511 | bet | pre-match \| +3.1 \| - |
 | football | 19:50 | Bolton v Wrexham | No | lay | taken | 2.12 | £12.46 | lost | -£13.96 | 3511 | bet | pre-match \| -8.4 \| - |
 | football | 19:50 | Elche v Sevilla | No | lay | taken | 2.18 | £3.49 | lost | -£4.12 | 3511 | bet | pre-match \| -7.7 \| - |
@@ -118,10 +118,11 @@ Search book: 8 rules on paper, 105 settled today; 1 promoted to the shortlist so
 | football | 21:15 | Auxerre v Toulouse | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 924 | bet | NORMAL 26% (45s) \| +2.6 \| - |
 | football | 21:30 | Bolton v Wrexham | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | NORMAL 23% (14s) \| -0.8 \| - |
 | football | 21:48 | Academico de Viseu v Arouca | Under 2.5 Goals | back | taken | 1.23 | £50.00 | won | +£11.27 | 924 | bet | NORMAL 24% (52s) \| - \| - |
+| football | 22:20 | Aurora v Blooming Santa Cruz | No | lay | taken | 2.30 | £38.46 | open | - | 3511 | bet | pre-match \| - \| - |
 
-Today's total: -£80.88 on 105 settled of 106 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£80.88 on 105 settled of 107 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£86.55, bank now £1,742.09, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£80.88 on 105 settled, £3,681 staked (-2.2 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,117.65 on 4,340 settled, £131,941 staked (-6.9 per £100). [790: a total of 150 losing rules, not one rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£80.88 on 105 settled, £3,681 staked (-2.2 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,117.65 on 4,340 settled, £131,941 staked (-6.9 per £100). [790: a total of 150 losing rules, not one rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): -£80.88 on 105 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-11; 223 since it started, 223 settled.
