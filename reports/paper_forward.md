@@ -1,4 +1,4 @@
-# Forward paper - Friday 11 December 2026, 01:38 UTC
+# Forward paper - Friday 11 December 2026, 02:08 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-11 01:20 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - Way 3511: forward 429 of 100 **gate numbers met, needs Peter**, +£1105.05, +7.5 per £100, halves +3.7 / +11.4, 6 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
@@ -24,7 +24,7 @@ Stopped by rule 799 (forward far below its test; whole test family; records kept
 
 | Way | Label | Who pays | Bar | Orders | Settled | Profit | First half | Second half |
 |---|---|---|---|---|---|---|---|---|
-| 3511: On Betfair, in football both teams to score markets, lay every selection rated a 40-50% chance 10 minutes before and hold it to the result. | candidate | Early 'yes' backers in both-teams-to-score pay for goals that the clock then takes away. | 100 | 430 | 429 | +£1,105.05 | +£252.68 | +£852.36 |
+| 3511: On Betfair, in football both teams to score markets, lay every selection rated a 40-50% chance 10 minutes before and hold it to the result. | candidate | Early 'yes' backers in both-teams-to-score pay for goals that the clock then takes away. | 100 | 432 | 429 | +£1,105.05 | +£252.68 | +£852.36 |
 | 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 49 | 49 | +£17.94 | -£111.86 | +£129.80 |
 | 9082: In football over or under 2.5 goals markets, lay every selection priced from 2.5 to 4.0 two minutes before the start and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 31 | 31 | -£199.37 | -£141.33 | -£58.04 |
 | 65152 (same bets as way 67516): On Betfair, in football first goal scorer markets, back a selection rated a 10-20% chance 10 minutes before and lay it again 2 minutes before. | candidate - outsider backs, needs 1,000 | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 1,000 | 27 | 27 | -£126.75 | -£182.58 | +£55.83 |
