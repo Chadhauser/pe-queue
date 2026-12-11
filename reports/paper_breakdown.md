@@ -1,8 +1,8 @@
-# Paper record: trades against bets - Fri 11 Dec 2026 04:22 UK
+# Paper record: trades against bets - Fri 11 Dec 2026 05:01 UK
 
-**Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£27.54 on 2 settled, £77 staked (-36.0 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,064.31 on 4,237 settled, £128,336 staked (-7.1 per £100). [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
+**Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£77.54 on 3 settled, £127 staked (-61.3 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,114.31 on 4,238 settled, £128,386 staked (-7.1 per £100). [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-11 04:05 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-11 04:24 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - Way 3511: forward 431 of 100 **gate numbers met, needs Peter**, +£1077.51, +7.3 per £100, halves +3.6 / +11.0, 7 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
 - M765-FB1: forward 42 of 100, -£5.49, -1.3 per £100, halves +2.8 / -5.5, 5 days; unseen evidence 4,875 matches 2024-26, +1.8 -> 790: tried 21,398 versions (opposite side, 0/1/2 ticks taken v offered, 25 exits, minute +-10, price band +-1, every league and pre-match shape, all 65 other map markets at the same minute and score) -> best chosen on 2019-23 then read on unseen 2024-26: first-half over 0.5 lay minutes 40-44 at 0-0, priced 3.00-5.00, target 20%, n 5,983, +1.1 per £100, halves +2.0 / +0.3, luck line 1.7 (not clear); the rule as frozen: unseen n 4,807, +3.9, halves +5.3 / +2.8, luck line 4.9 (not clear); offering instead of taking is worth at most +0.6 per £100 (every offer filled, history has no queue) -> STAYS ON PAPER (frozen 6-7 Dec, unchanged): no version chosen on 2019-23 beat it clearly on unseen data; its forward 26 orders -5.0 sit 0.6 standard errors below the unseen edge (all map rules 222 orders on 78 matches: z -1.4 clustered by match), noise on 4 days, not yet evidence it is broken. Job 794 bare_losers, 9 Dec.
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 12 Dec 2026
@@ -10,7 +10,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 9 rules on paper, 2 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 9 rules on paper, 3 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 Counted from the wide book's restart (07 Dec 2026 19:50 UK) only. Wide book restarted 7 Dec 2026 19:50 UK (order 792); the 21 Nov-7 Dec record is archived (paper_archive.*_21nov_to_7dec), not shown. Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
 
@@ -25,12 +25,12 @@ The record by day (body; order 801: no total is a headline):
 | Tue 08 Dec | 1,914 bets, £57,711 staked, -£2,085, -3.6 per £100 | 1,627 bets, £48,652 staked, -£5,301, -10.9 per £100 | 0 [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 | Wed 09 Dec | 125 bets, £3,607 staked, -£631, -17.5 per £100 | 214 bets, £6,557 staked, -£900, -13.7 per £100 | 0 [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 | Thu 10 Dec | 7 bets, £184 staked, -£158, -85.8 per £100 | 62 bets, £2,218 staked, -£97, -4.4 per £100 | 0 [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
-| Fri 11 Dec | 0 bets, £0 staked, £0, - per £100 | 2 bets, £77 staked, -£28, -36.0 per £100 | 1 [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
-| All | 2,206 bets, £66,209 staked, -£3,060, -4.6 per £100 | 2,031 bets, £62,128 staked, -£6,004, -9.7 per £100 | 1 [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
+| Fri 11 Dec | 0 bets, £0 staked, £0, - per £100 | 3 bets, £127 staked, -£78, -61.3 per £100 | 0 [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
+| All | 2,206 bets, £66,209 staked, -£3,060, -4.6 per £100 | 2,032 bets, £62,178 staked, -£6,054, -9.7 per £100 | 0 [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 
 | Sport | TRADES | BETS |
 |---|---|---|
-| football | 2,052 bets, £60,451 staked, -£1,514, -2.5 per £100 | 1,897 bets, £56,587 staked, -£5,763, -10.2 per £100 [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
+| football | 2,052 bets, £60,451 staked, -£1,514, -2.5 per £100 | 1,898 bets, £56,637 staked, -£5,813, -10.3 per £100 [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 | horse racing | 154 bets, £5,758 staked, -£1,547, -26.9 per £100 | 87 bets, £3,631 staked, +£42, +1.2 per £100 [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 | tennis | 0 bets, £0 staked, £0, - per £100 | 47 bets, £1,910 staked, -£283, -14.8 per £100 [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 
@@ -46,10 +46,10 @@ Ten bets that lost most (798: one row per bet, each bet counted once; the ways t
   - way 4124: On Betfair, in football correct score markets, 2 minutes before, offer to back a selection rated a 0-10% chance one tick inside the best price and hold it to the result if it is matched. BET; 159 orders, £2,878 staked, -£1,080; league test +52.7 per £100.
 - one bet, 9 ways: 72 distinct bets, £1,184 staked, -£647 (each bet once)
   - way 66004: On Betfair, in football over or under 1.5 goals markets, lay every selection rated a 70-80% chance 1 hour before and hold it to the result. BET; 69 orders, £1,148 staked, -£570; league test +1.0 per £100.
-  - way 70110: On Betfair, in football over or under 1.5 goals markets, lay a selection rated a 70-80% chance 1 hour before and back it again in the last third of play. TRADE; 69 orders, £1,148 staked, -£540; league test -0.5 per £100.
+  - way 70110: On Betfair, in football over or under 1.5 goals markets, lay a selection rated a 70-80% chance 1 hour before and back it again in the last third of play. TRADE; 69 orders, £1,148 staked, -£540; league test -0.5 per £100. 790: clinic row in reports/clinic_779.md.
   - way 71482: On Betfair, in football over or under 1.5 goals markets, lay a selection rated a 70-80% chance 1 hour before and back it again in the middle third of play. TRADE; 69 orders, £1,148 staked, -£506; league test +0.9 per £100.
   - way 71314: On Betfair, in football over or under 1.5 goals markets, lay a selection rated a 70-80% chance 1 hour before and back it again in the first third of play. TRADE; 69 orders, £1,148 staked, -£433; league test +0.9 per £100.
-  - way 70364: On Betfair, in football over or under 1.5 goals markets, lay a selection rated a 70-80% chance 1 hour before and back it again 2 minutes before. TRADE; 69 orders, £1,148 staked, -£430; league test -0.2 per £100.
+  - way 70364: On Betfair, in football over or under 1.5 goals markets, lay a selection rated a 70-80% chance 1 hour before and back it again 2 minutes before. TRADE; 69 orders, £1,148 staked, -£430; league test -0.2 per £100. 790: clinic row in reports/clinic_779.md.
   - way 68603: On Betfair, in football over or under 1.5 goals markets, back a selection rated a 20-30% chance 1 hour before and lay it again in the last third of play. TRADE; 55 orders, £706 staked, -£249; league test +2.2 per £100.
   - way 64048: On Betfair, in football over or under 1.5 goals markets, back a selection rated a 20-30% chance 1 hour before and lay it again in the middle third of play. TRADE; 55 orders, £706 staked, -£169; league test +2.6 per £100.
   - way 65359: On Betfair, in football over or under 1.5 goals markets, back every selection rated a 20-30% chance 1 hour before and hold it to the result. BET; 1 orders, £5 staked, +£18; league test +2.8 per £100.
@@ -64,7 +64,7 @@ Ten bets that lost most (798: one row per bet, each bet counted once; the ways t
   - way 65290: On Betfair, in football correct score markets, back a selection rated a 20-30% chance 2 minutes before and lay it again in the last third of play. TRADE; 14 orders, £382 staked, -£363; league test +3.9 per £100.
   - way 72390: On Betfair, in football correct score markets, back a selection rated a 20-30% chance 2 minutes before and lay it again in the first third of play. TRADE; 14 orders, £382 staked, -£324; league test +2.8 per £100.
 - one bet, 1 way: 21 distinct bets, £363 staked, -£363 (each bet once)
-  - way 9520: In football over or under 4.5 goals markets, back every selection priced from 8.0 to 20.0 60 seconds after it starts and hold it to the result. BET; 21 orders, £363 staked, -£363; league test -3.4 per £100.
+  - way 9520: In football over or under 4.5 goals markets, back every selection priced from 8.0 to 20.0 60 seconds after it starts and hold it to the result. BET; 21 orders, £363 staked, -£363; league test -3.4 per £100. 790: clinic row in reports/clinic_779.md.
 - one bet, 1 way: 45 distinct bets, £1,046 staked, -£363 (each bet once)
   - way 57176: On Betfair, in football over or under 2.5 goals markets, 1 hour before, offer to back a selection rated a 40-50% chance one tick inside the best price and hold it to the result if it is matched. BET; 45 orders, £1,046 staked, -£363; league test +21.0 per £100.
 - one bet, 2 ways: 44 distinct bets, £1,624 staked, -£359 (each bet once)
@@ -83,8 +83,8 @@ Ten bets that made most:
   - way 3457: On Betfair, in football both teams to score markets, lay a selection rated a 40-50% chance 2 minutes before and back it again in the first third of play. TRADE; 69 orders, £2,188 staked, +£749; league test +3.6 per £100.
 - one bet, 1 way: 28 distinct bets, £878 staked, +£654 (each bet once)
   - way 1123: On Betfair, in football match result markets, in-play, middle third, offer to back a selection rated a 20-30% chance one tick inside the best price and hold it to the result if it is matched. BET; 28 orders, £878 staked, +£654; league test +7.6 per £100.
-- one bet, 1 way: 193 distinct bets, £6,447 staked, +£512 (each bet once)
-  - way 3511: On Betfair, in football both teams to score markets, lay every selection rated a 40-50% chance 10 minutes before and hold it to the result. BET; 193 orders, £6,447 staked, +£512; league test +1.6 per £100.
+- one bet, 1 way: 194 distinct bets, £6,497 staked, +£462 (each bet once)
+  - way 3511: On Betfair, in football both teams to score markets, lay every selection rated a 40-50% chance 10 minutes before and hold it to the result. BET; 194 orders, £6,497 staked, +£462; league test +1.6 per £100.
 - one bet, 1 way: 30 distinct bets, £894 staked, +£368 (each bet once)
   - way 69674: On Betfair, in football double chance markets, back a selection rated a 30-40% chance 10 minutes before and lay it again in the last third of play. TRADE; 30 orders, £894 staked, +£368; league test +1.8 per £100.
 - one bet, 3 ways: 88 distinct bets, £3,145 staked, +£340 (each bet once)
@@ -106,7 +106,7 @@ Ten bets that made most:
 - one bet, 1 way: 41 distinct bets, £416 staked, +£210 (each bet once)
   - way 69520: On Betfair, in football double chance markets, 1 hour before, offer to lay a selection rated a 70-80% chance one tick inside the best price and hold it to the result if it is matched. BET; 41 orders, £416 staked, +£210; league test +7.9 per £100.
 
-Of the total -£9,064: BETS -£6,004; outsiders (entry price 5.0 or longer, trades and bets) -£1,789; trades whose exit was missed -£3,803. (These overlap: an outsider can be a bet.)
+Of the total -£9,114: BETS -£6,054; outsiders (entry price 5.0 or longer, trades and bets) -£1,789; trades whose exit was missed -£3,803. (These overlap: an outsider can be a bet.)
 TRADES: 54% of 2,199 exits filled (608 only in part); a position was open 53 minutes on average (19 when the exit filled, 93 when it was held to the result).
 
 Bank book (£2,000, TRADES only, limits on), by day placed: Mon 07 -£28.22 (41 taken, 0 open, 161 skipped); Tue 08 -£77.48 (94 taken, 0 open, 2481 skipped); Wed 09 -£114.02 (38 taken, 0 open, 131 skipped); Thu 10 -£124.73 (7 taken, 0 open, 0 skipped). Bank now £1,655.55.
