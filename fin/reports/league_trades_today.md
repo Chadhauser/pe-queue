@@ -32,6 +32,7 @@
 | 2026-12-11 | DAL | buy | 29 | 84.21 | 85.52 | banked | 37.99 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-11 | PDD | buy | 27 | 89.821112 | 91.09 | banked | 34.26 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-11 | PYPL | buy | 45 | 54.96 | 55.69 | banked | 32.85 | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-11 | F | buy | 212 | 11.79 | 11.7 | stop | -19.08 | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-11 | GE | buy | 7 | 341.784286 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | TLT | buy | 30 | 81.756666 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | CVNA | buy | 32 | 76.915625 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
@@ -69,6 +70,5 @@
 | 2026-12-11 | ORCL | buy | 25 | 98.0904 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-11 | ADBE | buy | 12 | 205.19 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-11 | AFRM | buy | 38 | 65.39 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-11 | F | buy | 212 | 11.79 | open |  |  | At 11:30 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-11 | AVGO | buy | 7 | 345.63 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
 | 2026-12-11 | UAL | buy | 22 | 113.38 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
