@@ -66,3 +66,6 @@
 | 2026-12-11 | QCOM | buy | 16 | 154.080625 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-11 | MA | buy | 3 | 666.12 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-11 | HD | buy | 7 | 350.96 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
+| 2026-12-11 | ORCL | buy | 25 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-11 | ADBE | buy | 12 | 205.19 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-11 | AFRM | buy | 38 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
