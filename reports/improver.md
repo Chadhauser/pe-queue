@@ -1,5 +1,14 @@
 # Daily improver: fair price and goal signal (newest first, 14 days kept)
 
+<!-- shortlist first: start -->
+**Shortlist first, what is live (paper only, real £0): £233 a month at £50 a bet, £277 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-11 04:05 UTC).
+
+- **Way 3511**: £175 a month at £50 a bet, £217 uncapped; 431 of 100 forward paper orders, +7.3 per £100; gate numbers met, needs Peter. Lay both teams to score when it is priced a 40-50% chance, ten minutes before the off, hold to...
+- **M765-FB1**: £50 a month at £50 a bet, £53 uncapped; 42 of 100 forward paper orders, -1.3 per £100; turned over (21,398 versions tried, rule 790). Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
+- **M765-FB3**: £8 a month at £50 a bet, £8 uncapped; 1 of 100 forward paper orders, too early to read. Back over 1.5 goals in play, minutes 55-59 when the score is 0-0, before the off it was fav...
+- **L2-U25-LAYOFFER**: £1,320 a month at £50 a bet, £1,808 uncapped (its own lane's count, not in the total); 25 of 100 forward paper orders, too early to read. Three minutes after a football goal that puts one team a goal ahead, offer a lay of Under 2.5...
+<!-- shortlist first: end -->
+
 ## 10 Dec 2026 - day 9 (rule 755 order)
 **Money: real £0; no paper rule is in profit.** The one running rule (GV3, backing Over 2.5 on the goal signal) loses because the signal's gain is smaller than the price gap and commission; figures under Trades. Nearest candidate to the gate: none. Tier one; paper only; no order call.
 **Nightly refine (order 769): ran clean, done 02:59 UTC; every step present (26 days, 93 fair-value months, 26 map months, racing 25, tennis 19). Improvement KEPT: the offer map now counts real fills that history cannot see.** History shows one price a minute, so an offer filled between two prices was counted as never filled. About 1 in 13 of those really fill, and they are the better ones, so the map overstated losses. On unseen days 30 Nov-9 Dec the error in pounds fell 8.6% (range 12.1% to 6.6%) and in fills 23%; both halves, backs and lays all hold; scrambled tables are much worse. With the switch off, the map is identical to the old one. Limit: the fill's exact minute is unknown, so trade-out results for those fills are approximate. Map rebuilt: 1,514 hills (was 785), 0 clear of luck, 0 confirmed, so nothing frozen; watch card unchanged.

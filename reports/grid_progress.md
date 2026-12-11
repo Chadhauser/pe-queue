@@ -1,6 +1,15 @@
-# Grid progress - Friday 11 December 2026, 03:07 UTC
+# Grid progress - Friday 11 December 2026, 04:05 UTC
 
-League of ways of earning (last run 10 Dec 19:21 UTC): 14,504 ways in the registry, 14,378 tested, 12,994 tested this week, 12 passing (300 or more filled orders and profit after commission in both halves), 9 on forward paper.
+<!-- shortlist first: start -->
+**Shortlist first, what is live (paper only, real £0): £233 a month at £50 a bet, £277 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-11 04:05 UTC).
+
+- **Way 3511**: £175 a month at £50 a bet, £217 uncapped; 431 of 100 forward paper orders, +7.3 per £100; gate numbers met, needs Peter. Lay both teams to score when it is priced a 40-50% chance, ten minutes before the off, hold to...
+- **M765-FB1**: £50 a month at £50 a bet, £53 uncapped; 42 of 100 forward paper orders, -1.3 per £100; turned over (21,398 versions tried, rule 790). Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
+- **M765-FB3**: £8 a month at £50 a bet, £8 uncapped; 1 of 100 forward paper orders, too early to read. Back over 1.5 goals in play, minutes 55-59 when the score is 0-0, before the off it was fav...
+- **L2-U25-LAYOFFER**: £1,320 a month at £50 a bet, £1,808 uncapped (its own lane's count, not in the total); 25 of 100 forward paper orders, too early to read. Three minutes after a football goal that puts one team a goal ahead, offer a lay of Under 2.5...
+<!-- shortlist first: end -->
+
+League of ways of earning (last run 11 Dec 03:51 UTC): 14,504 ways in the registry, 14,378 tested, 12,994 tested this week, 12 passing (300 or more filled orders and profit after commission in both halves), 9 on forward paper.
 New ways this week: 0 from traders' methods (a), 421 from our own data (b), 0 from other ideas (c).
 Distinct effects passing: 9 (passing rows that are the same bets are counted once).
 Every figure below is at real prices on offer with real fills and 2% commission. Paper only: nothing here is real money. Full table: reports/league_table.md.
@@ -35,4 +44,4 @@ Every figure below is at real prices on offer with real fills and 2% commission.
 - History files (last traded prices, not money): 60,168 slices scanned; 143 of the strongest pre-start slices entered the league as ideas, tested there at real prices only.
 - Recorded-prices grid days finished: betfair 40, matchbook 37, smarkets 37; its slices with 100 or more bets entered the league as ways (source b).
 - Days of recorded prices ready for the one test: betfair 40 (2026-10-31 to 2026-12-09), matchbook 37 (2026-11-03 to 2026-12-09), smarkets 37 (2026-11-03 to 2026-12-09).
-- Grid and league programs running now: 4.
+- Grid and league programs running now: 3.

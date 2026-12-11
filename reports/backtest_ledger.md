@@ -1,13 +1,14 @@
 # The back-tester: every idea tested, newest first
 
-Golden check: UNVERIFIED (rule 799a: backtester: 47 of 48 on 13 days agree with the tape).
+**Back-tester: 49 ideas tested today, 0 passed, 0 put on paper; 53 waiting; slot busy 14.9 of 24 hours.**
 
-**Back-tester: 46 ideas tested today, 0 passed, 0 put on paper; 49 waiting; slot busy 14.6 of 24 hours.**
-
-_Written 2026-12-11 03:45 UTC by /root/pe-backtester (rule 805). Each idea appears once, however often it is run again. Figures are on days the idea was not chosen on: per £100 at risk, real prices on offer, 2% commission, Betfair's results. Luck line = what the best of every version tried here, with no edge, would typically show. Every idea is tested four ways (806): plain, by goal-signal state (HIGH, NORMAL, LOW, or no signal), by fair-price gap (for us, level, against us), and both; "without" means the same bets on the same days with no condition. Halves, luck line, £ a month and verdict are for the best of them that passes, or the one the idea is about. The signal is recorded from 20 Nov and the fair price from 18 Nov, so conditioned tests use those days. £ a month = at £50 a bet / without our cap, taking 10% of the money there. Golden orders: checked only for an idea that clears its luck line; every other line is UNVERIFIED (rule 799) and none of them is on paper._
+_Written 2026-12-11 04:00 UTC by /root/pe-backtester (rule 805). Each idea appears once, however often it is run again. Figures are on days the idea was not chosen on: per £100 at risk, real prices on offer, 2% commission, Betfair's results. Luck line = what the best of every version tried here, with no edge, would typically show. Every idea is tested four ways (806): plain, by goal-signal state (HIGH, NORMAL, LOW, or no signal), by fair-price gap (for us, level, against us), and both; "without" means the same bets on the same days with no condition. Halves, luck line, £ a month and verdict are for the best of them that passes, or the one the idea is about. The signal is recorded from 20 Nov and the fair price from 18 Nov, so conditioned tests use those days. £ a month = at £50 a bet / without our cap, taking 10% of the money there. Golden orders: checked only for an idea that clears its luck line; every other line is UNVERIFIED (rule 799) and none of them is on paper._
 
 | When (UTC) | Idea | What | Who pays | Plain per £100 (bets) | Best goal-signal state | Best fair-price third | Both | Halves | Luck line | £ a month | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 11 Dec 03:58 | 102 | football team a 1 at p600: 60 losing ways turned over | thin market copied by formula from the goals lines | too few bets | before the off: no goal signal | fair price level: +9.4 (84), -12.0 without, line +99.8 | before the off: no goal signal | - / - | - | - | LEFT: none of the 14 versions with enough orders made money even on the choosing days (28 versions tried: both sides, taken and offered, held and traded out, every price band) |
+| 11 Dec 03:55 | 101 | football over under 25 at p3600: 61 losing ways turned over. Chosen: lay priced 1.01-1.5 60 min before the off, hold | backers of goals, who pay for the hope of goals while the clock runs | -9.5 (300) | before the off: no goal signal | fair price for us: +5.6 (248), -1.1 without, line +54.5 | before the off: no goal signal | -16.8 / -4.1 | +23.4 | - | LEFT: loses on the days it never saw (28 versions tried: both sides, taken and offered, held and traded out, every price band) |
+| 11 Dec 03:49 | 100 | football both teams to score at p3600: 62 losing ways turned over. Chosen: offer to back priced 1.5-2.5 60 min before the off, out 60 s before the off | backers of both teams to score, who pay for goals and excitement | -13.8 (108) | before the off: no goal signal | fair price for us: -5.6 (326), -3.9 without, line +24.5 | before the off: no goal signal | -5.1 / -17.6 | +27.2 | - | LEFT: loses on the days it never saw (28 versions tried: both sides, taken and offered, held and traded out, every price band) |
 | 11 Dec 03:45 | 99 | football half time full time at p3600: 64 losing ways turned over | combination punters chasing long prices | too few bets | before the off: no goal signal | fair price for us: +0.1 (110), -3.9 without, line +15.9 | before the off: no goal signal | - / - | - | - | LEFT: none of the 10 versions with enough orders made money even on the choosing days (28 versions tried: both sides, taken and offered, held and traded out, every price band) |
 | 11 Dec 03:41 | 98 | football first half goals 25 at p600: 64 losing ways turned over. Chosen: lay priced 2.5-5 10 min before the off, hold | backers of goals, who pay for the hope of goals while the clock runs | -5.1 (186) | before the off: no goal signal | fair price for us: +3.0 (186), -0.9 without, line +10.5 | before the off: no goal signal | -1.4 / -7.4 | +21.7 | - | LEFT: loses on the days it never saw (28 versions tried: both sides, taken and offered, held and traded out, every price band) |
 | 11 Dec 03:38 | 97 | football over under 15 at p600: 64 losing ways turned over. Chosen: back priced 2.5-5 10 min before the off, hold | backers of goals, who pay for the hope of goals while the clock runs | -18.0 (727) | before the off: no goal signal | fair price level: +18.3 (184), +2.5 without, line +68.6 | before the off: no goal signal | -13.7 / -19.7 | +29.4 | - | LEFT: loses on the days it never saw (28 versions tried: both sides, taken and offered, held and traded out, every price band) |
@@ -154,7 +155,6 @@ _Written 2026-12-11 03:45 UTC by /root/pe-backtester (rule 805). Each idea appea
 
 ## Next up
 
-- 100: football both teams to score at p3600: 62 losing ways turned over (clinic: losing family turned over)
 - 455: Second look at way 3511: lay both teams to score, only when our fair price agrees (gap -3.59 or better) (lead from idea 432, frozen 10 Dec)
 - 386: Second look at idea 1: lay "Yes" at 40-50%, ten minutes before, frozen; only days after 8 Dec count (near miss 1)
 - 451: Second look at idea 390: back priced 1.01-1.5 when the goal signal turns HIGH, hold (near miss 390)
@@ -166,6 +166,7 @@ _Written 2026-12-11 03:45 UTC by /root/pe-backtester (rule 805). Each idea appea
 - 458: Second look at idea 413: offer to back priced 2.5-5 10 min before the off, out 10 min later (near miss 413)
 - 569: Second look at idea 429: back rated 80-90% 90 min into play, hold (near miss 429)
 - 570: Second look at idea 434: lay priced 2.5-4 2 min before the off, hold (near miss 434)
+- 571: Second look at idea 445: back rated 20-30% 2 min before the off, out i3300 (near miss 445)
 
 ## Cannot run yet, and why
 
