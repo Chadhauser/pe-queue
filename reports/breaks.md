@@ -664,3 +664,4 @@ Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
 2026-12-11T03:40 BREAK: memory: research loop over 3 GB on 2026-12-10: AI session: h_src.py 3.8 GB at 03:15Z (h_src.py); snapshot-bash-1796905337362-0kiy8l.sh 3.6 GB at 12:26Z (python3 -); snapshot-bash-1796871144394-k7wlcu.sh 3.1 GB at 03:47Z (ip_test.py) (order 741 nightly check)
 2026-12-11T03:40 BREAK: research session over the 3 GB memory line on 2026-12-10 (snapshot-bash-1796871144394-k7wlcu.sh, 3.07 GB): research must work in blocks under 2.5 GB (nightly email, 795)
 2026-12-11T11:28 BREAK: placer (dry) stopped for the UK day 2026-12-11: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+2026-12-11T19:20 BREAK: darts silent 6 hours on ip_tape;
