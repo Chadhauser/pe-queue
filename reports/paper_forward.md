@@ -1,8 +1,8 @@
-# Forward paper - Friday 11 December 2026, 14:23 UTC
+# Forward paper - Friday 11 December 2026, 14:53 UTC
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-11 13:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- Way 3511: forward 447 of 100 **gate numbers met, needs Peter**, +£1038.46, +6.8 per £100, halves +3.8 / +9.9, 7 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
-- M765-FB1: forward 44 of 100, +£3.92, +0.9 per £100, halves -1.8 / +3.6, 6 days; unseen evidence 4,875 matches 2024-26, +1.8
+**Shortlist first** (reports/shortlist.md, updated 2026-12-11 14:34 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- Way 3511: forward 459 of 100 **gate numbers met, needs Peter**, +£1012.50, +6.5 per £100, halves +4.5 / +8.5, 7 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
+- M765-FB1: forward 45 of 100, +£8.70, +1.9 per £100, halves -1.8 / +5.5, 6 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 12 Dec 2026
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
@@ -24,8 +24,8 @@ Stopped by rule 799 (forward far below its test; whole test family; records kept
 
 | Way | Label | Who pays | Bar | Orders | Settled | Profit | First half | Second half |
 |---|---|---|---|---|---|---|---|---|
-| 3511: On Betfair, in football both teams to score markets, lay every selection rated a 40-50% chance 10 minutes before and hold it to the result. | candidate | Early 'yes' backers in both-teams-to-score pay for goals that the clock then takes away. | 100 | 469 | 459 | +£1,012.50 | +£400.05 | +£612.45 |
-| 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 56 | 52 | +£39.99 | -£105.39 | +£145.38 |
+| 3511: On Betfair, in football both teams to score markets, lay every selection rated a 40-50% chance 10 minutes before and hold it to the result. | candidate | Early 'yes' backers in both-teams-to-score pay for goals that the clock then takes away. | 100 | 470 | 459 | +£1,012.50 | +£400.05 | +£612.45 |
+| 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 57 | 52 | +£39.99 | -£105.39 | +£145.38 |
 | 9082: In football over or under 2.5 goals markets, lay every selection priced from 2.5 to 4.0 two minutes before the start and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 32 | 32 | -£209.62 | -£135.71 | -£73.91 |
 | 65152 (same bets as way 67516): On Betfair, in football first goal scorer markets, back a selection rated a 10-20% chance 10 minutes before and lay it again 2 minutes before. | candidate - outsider backs, needs 1,000 | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 1,000 | 27 | 27 | -£126.75 | -£182.58 | +£55.83 |
 | 67516: On Betfair, in football first goal scorer markets, back every selection rated a 10-20% chance 10 minutes before and hold it to the result. | candidate - outsider backs, needs 1,000 | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 1,000 | 27 | 27 | -£182.39 | -£227.81 | +£45.42 |
