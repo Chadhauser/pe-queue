@@ -1,5 +1,5 @@
 TRIAL, below the bar - not paper, not proof.
-Golden check: UNVERIFIED (rule 799a: league: code changed since the check (papertrader.py)).
+Golden check: golden orders 34 of 34 (rule 799a: league: 34 of 34 on 7 days, checked 2026-12-11).
 Figures before 30 Nov 2026 were overstated: the trial settled an order only if it picked it again after the match (busy matches never settled; T1 left 218 open, 161 of them losers) and its money-matched figure added in other runners' later money. Since 30 Nov every order settles from Betfair's own result and each market is decided at its own moment; every rule's record below was re-decided and re-settled that way from 22 Nov (order 736).
 DROPPED: T1 in loss (-466.02) after 800 settled orders; no new trial orders.
 DROPPED: T2 in loss (-555.54) after 300 settled orders; no new trial orders.
