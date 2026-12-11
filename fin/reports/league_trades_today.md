@@ -31,6 +31,7 @@
 | 2026-12-11 | AAL | buy | 200 | 12.493549 | 12.71 | banked | 43.29 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-11 | DAL | buy | 29 | 84.21 | 85.52 | banked | 37.99 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
 | 2026-12-11 | PDD | buy | 27 | 89.821112 | 91.09 | banked | 34.26 | At 09:35 New York time, buy any of the 105 big shares and funds where overnight gap is "bi |
+| 2026-12-11 | PYPL | buy | 45 | 54.96 | 55.69 | banked | 32.85 | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-11 | GE | buy | 7 | 341.784286 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | TLT | buy | 30 | 81.756666 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-11 | CVNA | buy | 32 | 76.915625 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
@@ -59,7 +60,6 @@
 | 2026-12-11 | SLB | sell | 56 | 44.485536 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-11 | HOOD | sell | 37 | 67.25 | open |  |  | At 10:00 New York time, sell short any of the 105 big shares and funds where place in toda |
 | 2026-12-11 | AXP | buy | 8 | 304.82 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
-| 2026-12-11 | PYPL | buy | 45 | 54.96 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-11 | TGT | buy | 14 | 167.989286 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-11 | BA | buy | 15 | 161.99 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
 | 2026-12-11 | AMD | buy | 6 | 414.605 | open |  |  | At 10:30 New York time, buy any of the 105 big shares and funds where place in today's ran |
