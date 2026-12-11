@@ -1,4 +1,6 @@
 # 807: your standing orders are now checked before work starts (10 Dec 2026)
+
+Golden check: UNVERIFIED (rule 799a: this report places no test bets: nothing to check).
 **Live now: every AI job is checked against your must-haves before it starts, and its report is checked before it is pushed.** It makes no money itself; it stops you having to repeat yourself.
 
 **Before a job starts.** Anything missing is written into its brief under "MUST-HAVES ADDED", and the job starts. Saying "read the orders" no longer counts as covering them. Fix jobs are checked on 8-10 only.

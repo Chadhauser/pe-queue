@@ -1,6 +1,6 @@
 # Match card and goal signal page (782), 7 Dec 2026, final
 
-Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+Golden check: UNVERIFIED (rule 799a: this report places no test bets: nothing to check).
 
 **Bottom line: LINK LIVE 07:35 UTC 7 Dec.** The match card is running and tested: 17 of 17 acceptance tests pass, and the replay of a recorded match matched the tape on all 64 figures checked. The link is in the private operators repo (data/links/match-card.txt), never here. The old goal signal page died because the Railway apps were switched off on 1 Dec; the goal signal itself never stopped. On every real game the top line says "Nothing here" today, because no football fair-price split has beaten the market on unseen games (0 of 66 rows). That is the honest reading, not a fault.
 

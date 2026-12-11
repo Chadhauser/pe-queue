@@ -1,6 +1,7 @@
 # 768 Offer map — resting our own price on the one-second books (paper research; no order call anywhere)
 
-Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+Golden check: UNVERIFIED (rule 799a: offer768: 20 of 24 on 8 days agree with the tape).
+
 Updated 6 Dec 2026 02:05 UTC. Football and racing: find days 14-28 Nov; confirm days 29 Nov-5 Dec were left untouched until each search was frozen. Tennis 14 Nov-5 Dec and the s755 sports (3-5 Dec) are now in too.
 
 ## Bottom line

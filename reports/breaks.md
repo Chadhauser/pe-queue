@@ -661,3 +661,5 @@ Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
 - 2026-12-10T18:55 fin: commodity minute prices downloaded (nine markets, 84 months each). The hour-by-hour commodity test (054) crashed on my fault: no reference market set. Fixed, holds limited to 12 hours, rerun as fin 055.
 
 - 2026-12-10T19:05 fin: Peter 10 Dec asked for supporting information like in-game stats. Built fin/research/k4_news.py: rebuilds the five-day bounce history trades, fetches the news during each fall (broker news feed), sorts by kind of news, scores each in both halves. Headline sorter checked on 7 invented headlines. Jobs fin 056-058 (resumable fetch).
+2026-12-11T03:40 BREAK: memory: research loop over 3 GB on 2026-12-10: AI session: h_src.py 3.8 GB at 03:15Z (h_src.py); snapshot-bash-1796905337362-0kiy8l.sh 3.6 GB at 12:26Z (python3 -); snapshot-bash-1796871144394-k7wlcu.sh 3.1 GB at 03:47Z (ip_test.py) (order 741 nightly check)
+2026-12-11T03:40 BREAK: research session over the 3 GB memory line on 2026-12-10 (snapshot-bash-1796871144394-k7wlcu.sh, 3.07 GB): research must work in blocks under 2.5 GB (nightly email, 795)

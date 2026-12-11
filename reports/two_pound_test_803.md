@@ -1,5 +1,7 @@
 # The £2 test is ready. Nothing is on until you run the first command below.
 
+Golden check: golden orders 60 of 60 (rule 799a: way3511: 26 of 26 on 6 days, checked 2026-12-11; league: 34 of 34 on 7 days, checked 2026-12-10).
+
 **What it is:** real £2 bets on one rule: lay both teams to score (Yes or No) when it is a 40-50% chance, ten minutes before kick-off, hold to the result.
 **Limits:** £2 a bet, at most £3 lost on any bet, one bet a match, 15 bets a day (at most 2 in an hour, and 5 each before noon, noon to 6pm and after 6pm), £45 at risk at once. It stops for the day at -£20, and stops itself for good at -£60 or 500 bets. If the price has gone, it does not bet and does not try again.
 **Worst cost: £60.** **Time:** five to six weeks, at up to 15 bets a day (62 to 163 matches qualified on each full day so far).

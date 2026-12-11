@@ -1,6 +1,7 @@
 # 785: a next-event signal for every sport, judged against the market (7 Dec 2026, updated 12:55 UTC)
 
-Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+Golden check: UNVERIFIED (rule 799a: this report places no test bets: nothing to check).
+
 Tier one. £0 real; research and paper only; no order call anywhere. Data health: tennis prices and score feed to 7 Dec 11:20 UTC, racing stream to 6 Dec, other sports stream 3-6 Dec; all recorders up.
 
 **Bottom line: no sport has a next-event signal that beats the market's own price on matches it has never seen, so nothing goes to the watcher or the match card today.** Tennis came closest. The break signal reads the chance of a break better than our reading of the match price, but the match price itself was not beaten. Racing and basketball are level. Every other sport has too few events (recorded only since 3 Dec). A daily scorer with frozen models now runs for every sport, so the unseen sample grows each day.

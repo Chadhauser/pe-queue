@@ -1,6 +1,6 @@
 # 765 THE MAP — horse racing (paper only)
 
-Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+Golden check: UNVERIFIED (rule 799a: this test is history at last traded prices: no price on offer was recorded to check against, so it can only give ideas).
 
 Win markets, one-minute last traded (21,941 races with a tradeable minute and a result), settled on Betfair's result; BSP and in-running low/high from Betfair's BSP files where held (none for greyhounds: 'else SP' exits fall back to holding). Found Sep 2024-Aug 2025, confirmed Sep 2025-Sep 2026 (never searched). 1 tick against on entry and exit; resting in-running exits fill only if the price traded THROUGH them; 2% commission.
 

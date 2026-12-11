@@ -1,6 +1,6 @@
 # Playbook 764: planned trades run on all the history we hold. Tier one, money £0 (paper only, no orders)
 
-Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+Golden check: UNVERIFIED (rule 799a: this test is history at last traded prices: no price on offer was recorded to check against, so it can only give ideas).
 
 _5 Dec 2026, session 764. No result here is final._
 

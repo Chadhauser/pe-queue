@@ -1,6 +1,6 @@
 # Tape replay of the passed cells — 2026-12-06 01:26 UTC
 
-Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+Golden check: UNVERIFIED (rule 799a: its code never checks that the market is open, so a suspended price can count).
 
 Ladder recorded 2026-11-02 to today. Candidate bets 1865, settled from Betfair 1240 (the rest: Betfair no longer returns a result for that market).
 

@@ -1,6 +1,6 @@
 # Rerun survivors and basket: forward replay (paper)
 
-Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+Golden check: UNVERIFIED (rule 799a: only 2 days of forward orders: five are needed).
 
 Days forward: 2 (2026-12-01 to 2026-12-02). 200 ms, queue, 2% commission, settled by Betfair. Rows frozen 2 Dec 2026.
 
