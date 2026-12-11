@@ -8,7 +8,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 9 rules on paper, 85 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 9 rules on paper, 95 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -87,38 +87,39 @@ Search book: 9 rules on paper, 85 settled today; 1 promoted to the shortlist so 
 | football | 18:28 | SC Austria Lustenau v Hartberg | Under 2.5 Goals | lay | taken | 2.58 | £5.21 | won | +£5.11 | 9082 | bet | pre-match \| -3.0 \| - |
 | football | 18:30 | Wisla Plock v Rakow Czestochowa | Under 2.5 Goals | back | taken | 1.22 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 27% (7s) \| -2.7 \| - |
 | football | 18:50 | Nancy v Clermont | Yes | lay | taken | 2.36 | £36.76 | lost | -£50.00 | 3511 | bet | pre-match \| +2.1 \| - |
+| football | 18:50 | Chateauroux v Bourges 18 | No | lay | taken | 2.16 | £18.98 | lost | -£22.02 | 3511 | bet | pre-match \| - \| - |
 | football | 18:50 | Laval v Dunkerque | No | lay | taken | 2.32 | £3.35 | won | +£3.28 | 3511 | bet | pre-match \| -6.3 \| - |
 | football | 18:50 | Everton (W) v Arsenal (W) | Yes | lay | taken | 2.10 | £15.28 | lost | -£16.81 | 3511 | bet | pre-match \| -0.2 \| - |
-| football | 18:50 | Chateauroux v Bourges 18 | No | lay | taken | 2.16 | £18.98 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 18:50 | Excelsior Virton v FC Liege | No | lay | taken | 2.40 | £35.71 | open | - | 3511 | bet | pre-match \| -5.2 \| - |
+| football | 18:50 | Excelsior Virton v FC Liege | No | lay | taken | 2.40 | £35.71 | lost | -£50.00 | 3511 | bet | pre-match \| -5.2 \| - |
 | football | 18:50 | Eupen v KAA Gent II | No | lay | taken | 2.32 | £37.88 | won | +£37.12 | 3511 | bet | pre-match \| - \| - |
-| football | 19:05 | Stade Lausanne-Ouchy v Aarau | No | lay | taken | 2.24 | £40.32 | open | - | 3511 | bet | pre-match \| -5.1 \| - |
-| football | 19:05 | Etoile Carouge v Stade Nyonnais | No | lay | taken | 2.44 | £34.72 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 19:20 | Hamburger SV v Schalke 04 | Kenan Karaman | back | taken | 9.80 | £18.92 | won | +£163.17 | 65152 | trade | pre-match \| - \| - |
-| football | 19:20 | Voitsberg v FC Blau Weiss Linz | No | lay | taken | 2.44 | £34.72 | won | +£34.03 | 3511 | bet | pre-match \| -2.3 \| - |
-| football | 19:20 | Arbroath v Partick | No | lay | taken | 2.04 | £48.08 | won | +£47.12 | 3511 | bet | pre-match \| - \| - |
-| football | 19:20 | Almeria v Albacete | No | lay | taken | 2.28 | £39.06 | won | +£38.28 | 3511 | bet | pre-match \| -6.2 \| - |
-| football | 19:20 | Salernitana v Audace Cerignola | No | lay | taken | 2.58 | £31.65 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 19:20 | Legia Warsaw v Pogon Szczecin | No | lay | taken | 2.12 | £44.64 | open | - | 3511 | bet | pre-match \| -8.2 \| - |
+| football | 19:05 | Stade Lausanne-Ouchy v Aarau | No | lay | taken | 2.24 | £40.32 | lost | -£50.00 | 3511 | bet | pre-match \| -5.1 \| - |
+| football | 19:05 | Etoile Carouge v Stade Nyonnais | No | lay | taken | 2.44 | £34.72 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
 | football | 19:20 | Arka Gdynia v Odra Opole | No | lay | taken | 2.04 | £48.08 | won | +£47.12 | 3511 | bet | pre-match \| -6.2 \| - |
-| football | 19:20 | Crotone v Scafatese | No | lay | taken | 2.34 | £37.31 | open | - | 3511 | bet | pre-match \| -5.6 \| - |
+| football | 19:20 | Legia Warsaw v Pogon Szczecin | No | lay | taken | 2.12 | £44.64 | won | +£43.75 | 3511 | bet | pre-match \| -8.2 \| - |
+| football | 19:20 | Salernitana v Audace Cerignola | No | lay | taken | 2.58 | £31.65 | won | +£31.01 | 3511 | bet | pre-match \| - \| - |
+| football | 19:20 | Crotone v Scafatese | No | lay | taken | 2.34 | £37.31 | lost | -£50.00 | 3511 | bet | pre-match \| -5.6 \| - |
+| football | 19:20 | Arbroath v Partick | No | lay | taken | 2.04 | £48.08 | won | +£47.12 | 3511 | bet | pre-match \| - \| - |
+| football | 19:20 | Voitsberg v FC Blau Weiss Linz | No | lay | taken | 2.44 | £34.72 | won | +£34.03 | 3511 | bet | pre-match \| -2.3 \| - |
+| football | 19:20 | Almeria v Albacete | No | lay | taken | 2.28 | £39.06 | won | +£38.28 | 3511 | bet | pre-match \| -6.2 \| - |
+| football | 19:20 | Hamburger SV v Schalke 04 | Kenan Karaman | back | taken | 9.80 | £18.92 | won | +£163.17 | 65152 | trade | pre-match \| - \| - |
 | football | 19:31 | Kawkab Marrakech v Moghreb Tetouan | Under 2.5 Goals | back | taken | 1.11 | £50.00 | won | +£5.39 | 924 | bet | NORMAL 21% (40s) \| - \| - |
-| football | 19:35 | Auxerre v Toulouse | No | lay | taken | 2.28 | £39.06 | open | - | 3511 | bet | pre-match \| -7.3 \| - |
 | football | 19:35 | Genk v Oud-Heverlee Leuven | No | lay | taken | 2.36 | £36.76 | open | - | 3511 | bet | pre-match \| -4.6 \| - |
+| football | 19:35 | Auxerre v Toulouse | No | lay | taken | 2.28 | £39.06 | won | +£38.28 | 3511 | bet | pre-match \| -7.3 \| - |
 | football | 19:35 | Auxerre v Toulouse | Cameron Archer | back | taken | 7.80 | £27.86 | open | - | 65152 | trade | pre-match \| - \| - |
 | football | 19:35 | Udinese v Frosinone | Vakoun Bayo | back | taken | 8.80 | £10.29 | lost | -£10.29 | 65152 | trade | pre-match \| - \| - |
-| football | 19:50 | Bolton v Wrexham | Kieffer Moore | back | taken | 6.80 | £50.00 | open | - | 65152 | trade | pre-match \| - \| - |
 | football | 19:50 | Elche v Sevilla | No | lay | taken | 2.18 | £3.49 | open | - | 3511 | bet | pre-match \| -7.7 \| - |
 | football | 19:50 | Bolton v Wrexham | No | lay | taken | 2.12 | £12.46 | open | - | 3511 | bet | pre-match \| -8.4 \| - |
 | football | 19:50 | Widad Temara v FUS Rabat | Yes | lay | taken | 2.50 | £33.33 | lost | -£50.00 | 3511 | bet | pre-match \| +3.1 \| - |
 | football | 19:50 | Elche v Sevilla | Lucas Stassin | back | taken | 8.00 | £5.36 | open | - | 65152 | trade | pre-match \| - \| - |
+| football | 19:50 | Bolton v Wrexham | Kieffer Moore | back | taken | 6.80 | £50.00 | open | - | 65152 | trade | pre-match \| - \| - |
 | football | 20:05 | UE Sant Andreu v Alcorcon | No | lay | taken | 2.44 | £34.72 | open | - | 3511 | bet | pre-match \| -8.2 \| - |
-| football | 20:30 | Guingamp v Dijon | Under 2.5 Goals | back | taken | 1.15 | £50.00 | open | - | 924 | bet | NORMAL 24% (22s) \| -5.2 \| - |
-| football | 20:31 | Nancy v Clermont | Under 2.5 Goals | back | taken | 1.22 | £50.00 | open | - | 924 | bet | NORMAL 23% (27s) \| +2.0 \| - |
+| football | 20:30 | Guingamp v Dijon | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | NORMAL 24% (22s) \| -5.2 \| - |
+| football | 20:31 | Nancy v Clermont | Under 2.5 Goals | back | taken | 1.22 | £50.00 | won | +£10.78 | 924 | bet | NORMAL 23% (27s) \| +2.0 \| - |
+| football | 21:15 | Auxerre v Toulouse | Under 2.5 Goals | back | taken | 1.19 | £50.00 | open | - | 924 | bet | not stamped yet |
 
-Today's total: +£184.31 on 85 settled of 103 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£93.46 on 95 settled of 104 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£152.88, bank now £1,808.42, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£184.31 on 85 settled, £2,858 staked (+6.4 per £100), 18 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,852.47 on 4,320 settled, £131,118 staked (-6.8 per £100). [790: a total of 149 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£93.46 on 95 settled, £3,330 staked (+2.8 per £100), 9 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,943.31 on 4,330 settled, £131,590 staked (-6.8 per £100). [790: a total of 149 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£184.31 on 85 settled bets, each bet once.
+Search book day figure (body only, order 801): +£93.46 on 95 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-11; 223 since it started, 223 settled.
