@@ -1,7 +1,7 @@
 # Paper trades 2026-12-11 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-11 17:46 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- Way 3511: forward 473 of 100 **gate numbers met, needs Peter**, +£939.68, +5.9 per £100, halves +5.9 / +5.8, 7 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
+**Shortlist first** (reports/shortlist.md, updated 2026-12-11 18:39 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- Way 3511: forward 479 of 100 **gate numbers met, needs Peter**, +£1046.15, +6.5 per £100, halves +6.1 / +6.8, 7 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
 - M765-FB1: forward 47 of 100, +£19.92, +4.2 per £100, halves +0.8 / +7.5, 6 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 12 Dec 2026
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
@@ -74,21 +74,22 @@ Search book: 9 rules on paper, 65 settled today; 1 promoted to the shortlist so 
 | football | 16:31 | KS Flamurtari Vlore v Ks Pogradeci | Under 2.5 Goals | back | taken | 1.11 | £50.00 | won | +£5.39 | 924 | bet | none \| - \| - |
 | football | 16:31 | Al Najma (BRN) v Al-Ittifaq Maqaba | Under 2.5 Goals | back | taken | 1.20 | £14.00 | won | +£2.74 | 924 | bet | NORMAL 25% (25s) \| -3.8 \| - |
 | football | 16:32 | Aali Club v Al Ahli (BRN) | Under 2.5 Goals | back | taken | 1.17 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 25% (26s) \| - \| - |
-| football | 16:50 | Antalyaspor v Manisa FK | No | lay | taken | 2.28 | £39.06 | won | +£38.28 | 3511 | bet | pre-match \| -9.6 \| - |
 | football | 16:50 | USM Alger v MC Oran | Yes | lay | taken | 2.46 | £5.23 | open | - | 3511 | bet | pre-match \| +6.2 \| - |
+| football | 16:50 | Antalyaspor v Manisa FK | No | lay | taken | 2.28 | £39.06 | won | +£38.28 | 3511 | bet | pre-match \| -9.6 \| - |
 | football | 16:58 | USM Alger v MC Oran | Over 2.5 Goals | lay | taken | 2.64 | £18.00 | open | - | 9082 | bet | pre-match \| -2.7 \| - |
 | football | 17:20 | SKU Amstetten v KSV 1919 | No | lay | taken | 2.34 | £37.31 | open | - | 3511 | bet | pre-match \| -2.1 \| - |
 | football | 17:20 | Arminia Bielefeld v Kaiserslautern | No | lay | taken | 2.18 | £42.37 | won | +£41.53 | 3511 | bet | pre-match \| -5.0 \| - |
-| football | 17:50 | Stade Briochin v FC Chauray | No | lay | taken | 2.36 | £7.16 | won | +£7.02 | 3511 | bet | pre-match \| - \| - |
 | football | 17:50 | Universitatea Cluj v CFR Cluj | No | lay | taken | 2.18 | £42.37 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 17:50 | Mafra v Lusitano | Yes | lay | taken | 2.16 | £43.10 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 17:50 | CF Rayo Majadahonda v Huesca | Yes | lay | taken | 2.18 | £42.37 | open | - | 3511 | bet | pre-match \| -0.4 \| - |
 | football | 17:50 | Epinal v FC Bastia-Borgo | No | lay | taken | 2.48 | £5.90 | won | +£5.78 | 3511 | bet | pre-match \| - \| - |
-| football | 18:28 | SC Austria Lustenau v Hartberg | Under 2.5 Goals | lay | taken | 2.58 | £5.21 | open | - | 9082 | bet | not stamped yet |
+| football | 17:50 | Stade Briochin v FC Chauray | No | lay | taken | 2.36 | £7.16 | won | +£7.02 | 3511 | bet | pre-match \| - \| - |
+| football | 18:28 | SC Austria Lustenau v Hartberg | Under 2.5 Goals | lay | taken | 2.58 | £5.21 | open | - | 9082 | bet | pre-match \| -3.0 \| - |
+| football | 18:30 | Wisla Plock v Rakow Czestochowa | Under 2.5 Goals | back | taken | 1.22 | £50.00 | open | - | 924 | bet | NORMAL 27% (7s) \| -2.7 \| - |
 
-Today's total: -£25.73 on 65 settled of 73 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£25.73 on 65 settled of 74 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,655.55, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£25.73 on 65 settled, £2,112 staked (-1.2 per £100), 8 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,062.51 on 4,300 settled, £130,372 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£25.73 on 65 settled, £2,112 staked (-1.2 per £100), 9 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,062.51 on 4,300 settled, £130,372 staked (-7.0 per £100). [790: a total of 150 losing rules, not one rule: 135 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 16 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): -£25.73 on 65 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-11; 223 since it started, 223 settled.
