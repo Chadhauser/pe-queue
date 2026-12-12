@@ -1,5 +1,7 @@
 # Calibration table (rule 755, deliverable 2), 11 Dec 2026 05:36 UTC
 
+Golden check: UNVERIFIED (rule 799a: this compares a fair price or signal with the market price and the result; it places no orders, so there are no orders to check against the tape).
+
 Paper only; no order call. Each row: our fair price (or signal) against the market's own price AT THE SAME MOMENT, on settled runners from events the model was not fitted on, settled from Betfair's own results. Log loss and Brier: lower is closer to the truth. Difference = ours minus market (negative = we are closer), with a 95% range from resampling whole events. **BEATS** = the whole range below zero; **WORSE** = the whole range above zero; **LEVEL** = it crosses zero; **TOO FEW** = under 30 events. 559 rows are tested, so about 14 false BEATS are expected by chance alone: a single BEATS row with no neighbours is treated as chance until it repeats on new days.
 
 | sport | rows | BEATS | LEVEL | WORSE | TOO FEW | in one line |

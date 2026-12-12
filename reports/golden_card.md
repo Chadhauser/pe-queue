@@ -1,5 +1,7 @@
 ## Golden times (766, frozen 2026-12-05 15:30 UTC; built 16:15 UTC; paper only)
 
+Golden check: UNVERIFIED (rule 799a: fwd766: 25 of 27 on 7 days agree with the tape).
+
 Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick), beyond the luck line of 4.13; history chances are from Betfair last traded prices, so they are ideas until the recorded days pay. Entry = the price at which the window pays with 5% to spare after 2% commission; exit = trade out at the end of the window or hold if the goal comes.
 
 **UNCONFIRMED: at real one-second prices (21 Nov-4 Dec) these windows lost: dead-time Under -4.9 per £100 on 363, golden Over -4.3 on 497. Watch only, no paper rule; measured nightly in reports/golden_forward.md.**

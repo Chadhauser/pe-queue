@@ -1,5 +1,5 @@
 <stdin>:3: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+Golden check: UNVERIFIED (rule 799a: coh654: 52 of 54 on 15 days agree with the tape).
 # Coherence forward paper (real order book) — 2026-12-11 06:15 UTC
 
 Bets 820, settled 814, £492.96 at £2.

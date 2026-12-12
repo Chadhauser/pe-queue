@@ -1,6 +1,6 @@
 # Calibration on history (ORDER 758), started 5 Dec 2026
 
-Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+Golden check: UNVERIFIED (rule 799a: this compares a fair price or signal with the market price and the result; it places no orders, so there are no orders to check against the tape).
 
 Paper only; no order call. Data: Betfair Basic historic files Peter owns (one-minute last traded price, before the off and in play, Betfair's own results). Every fair price is FITTED on the older part and JUDGED on the newer part it has never seen. "Ours" and "market" are compared on the same runners at the same minute. Log loss: lower is closer to the truth. Difference = ours minus market (negative = we are closer), 95% range from resampling whole events. BEATS = whole range below zero AND clear of the luck line; WORSE = whole range above zero; LEVEL = crosses zero; TOO FEW = under 300 events.
 

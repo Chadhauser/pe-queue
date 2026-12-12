@@ -1,26 +1,36 @@
-# Golden orders for the 19 reports, second pass (job golden799, 11 Dec 2026)
-**Bottom line: not finished, 3 of the 19 reports are now proven and 16 still say UNVERIFIED. Nothing new went live, and this added £0 a month.** The goal signal, fair price and luck line do not apply here: I checked orders that existing tests had already made, and chose no new rule.
+# Golden orders, third pass (job golden799, 12 Dec 2026)
+**Live: nothing real. Nearest to money is still way 3511 on paper: £177 a month at the £50 cap, £218 uncapped. It has met the gate's numbers and waits for your yes. This job added £0 a month.** The goal signal, fair price, who-pays line and luck line do not apply here: I checked orders that existing tests had already booked, and chose no new rule.
 
-| Report now proven | Orders that match the tape | What it means |
+**Bottom line: 0 of the 19 reports are proven yet.** Only two of them rest on tests that actually place orders. I checked both by hand against the tape, and each has a real fault:
+| Test | Matches the tape | The fault |
 |---|---|---|
-| The £2 test (way 3511, lay both teams to score) | 26 of 26 on 6 days, plus the league test's 34 of 34 | The recorded orders are right: price, score, result and commission. It does not prove the profit will last |
-| Why the goal signal rules failed (784) | 30 of 30 on 10 days | The report's figures stand |
-| Trader L1, following another exchange | 33 of 33 on 10 days | Covers its main test (racing on Smarkets). Its Matchbook football fills were not checked |
+| 766 golden times, forward paper (golden_forward, golden_card) | 25 of 27, 7 days | Its "trade out" exit can be priced while Betfair has the market suspended after a goal. Across all 5,509 forward orders: 75 exits (1.4%), 30 entries on a suspended market (0.5%) and 21 of 1,247 offers (1.7%) Betfair would have cancelled. Corrected, every row moves by under 2 per £100 and none of the rows that lose turns into a winner, so its verdicts stand |
+| 654 coherence paper (coherence_paper) | 52 of 54, 15 days | All 21 winning backs are real: price on offer, Betfair's result, 2% commission. But one lay at 300 had £1 shown, and one back at 65 showed 60 on our tape. Worse: **257 lays at 5.0 or longer were booked after 21 Nov.** Fixed: the bot now refuses them (it has been stopped since 3 Dec, so no past result changes) |
 
-**Worth first:** way 3511 is the nearest to real money. The shortlist showed £175 a month at the £50 cap and £217 uncapped on 10 Dec. It has met the gate's numbers and needs your decision.
+**What coherence's money really is:** +£493 at £2 a bet. Take out the 257 lays at 5.0 or longer and the "any other away win" backs make +£373 on 229 bets, but two winners at 110 and 130 make £466 of that. It is under the 300 orders needed, so it stays stopped. The next step is to re-test the backs only, on history.
 
-**Two faults found. Neither is fixed, because both fixes change existing results:**
-- **Offer map: 20 of 24 match.** A rounding slip makes it forget money queued ahead of us, so 5% to 11% of its fills would not have happened. Taking those out makes the map's results slightly worse, so its LEFT verdict stands. The improver uses the same code, and its 10 Dec change (about 1 in 13 extra fills) may be partly this slip. It needs testing again.
-- **Back-tester and league: 47 of 48 match.** About 1% of in-play offers are counted as filled after Betfair suspended the market and cancelled them. The effect is tiny and slightly understates results. Orders that take the price are clean (24 of 24).
+**The other 17 reports place no orders, so there is nothing to check against the tape.** Each one now says why on its line:
+- **Calibration tables (8) and the goal scorecard:** they compare a price with the result.
+- **Health logs (2):** breaks and crash check.
+- **Cricket and greyhound maps:** last-traded history only.
+- **Golf:** 3 bets so far.
+- **Dry taker:** no cross since 3 Dec.
+- **Drip:** both rules lost, so it is not a candidate.
+- **Heat map:** it shows its own check (56 of 59).
 
-**Still UNVERIFIED, and why**
-- **Orders that do not match:** the two above, plus trader L2 (19 of 24; missing or wrong goals in the score feed) and wider 793. The signal test in 793 matches 33 of 33, but its bench rules rest on the football map (56 of 59).
-- **Not enough days:** the improver (4 days, needs 5) and rerun forward (2 days).
-- **No price on offer in the history:** both 765 maps and playbook 764. These can never be proven, so treat them as ideas only.
-- **No bets to check:** match card, preflight, sports table, sport signals, trader L6 and v3 paper. The chaser will keep raising these, and I did not change the check that marks my own work.
-- **Tape replay:** it never checks the market was open, and running it logs in to Betfair, so I did not run it.
+The chaser will keep counting these 17 as gaps, because its check looks for test words, not for orders.
 
-**Checks:** FAIL all 19 proven (3). PASS the saved orders come out the same in every test file. PASS the three proven tests, run again from the raw tape. PASS the line's own test (26) and the back-tester's (32). The line is wired into the L1 and back-tester programs, neither run live yet; the back-tester shows it after its next restart. The other two proven reports have no program, so I added their lines by hand.
-Exchanges and paper only. Nothing was left running, so the mechanic has nothing to register. Backups: golden799/bak.
+**Checks:**
+- PASS: 766 suite (13, plus the suspended exit flagged as KNOWN FLAW).
+- PASS: new coherence suite (11).
+- PASS: golden line suite (35).
+- PASS: changing one frozen order by £1 is caught in both.
+- PASS: one order re-worked by plain SQL matched (back 2.00, £206 shown, open, Over won, +£9.80).
+- **Not fixed** (changes existing results): the suspended-exit fault in 766's fwd.py, trade_rec.py and rec_late.py.
 
-**What I need from you:** a yes to fix both faults (I recommend it; the league and £2 test will read UNVERIFIED until re-checked), and your decision on way 3511.
+Exchanges and paper only. No new process was left running, so nothing needs registering with the mechanic. Backups are in golden799/bak and next to each edited file (.bak_golden799).
+
+**What I need from you:**
+1. A yes to make 766 skip suspended prices. It changes its past figures slightly, by under 2 per £100.
+2. A yes to change the chaser's check so reports that place no orders stop counting as gaps.
+3. Your decision on way 3511.

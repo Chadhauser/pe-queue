@@ -1,6 +1,6 @@
 # 765 THE MAP — greyhound racing (GB) (paper only)
 
-Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+Golden check: UNVERIFIED (rule 799a: this test is history at last traded prices: no price on offer was recorded to check against, so it can only give ideas).
 
 Win markets, one-minute last traded (16,578 races with a tradeable minute and a result), settled on Betfair's result; BSP and in-running low/high from Betfair's BSP files where held (none for greyhounds: 'else SP' exits fall back to holding). Found Jun-Aug 2026, confirmed Sep-Oct 2026 (never searched). 1 tick against on entry and exit; resting in-running exits fill only if the price traded THROUGH them; 2% commission.
 

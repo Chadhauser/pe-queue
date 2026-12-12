@@ -1,8 +1,8 @@
 # Targets for the improver, from the back-tests
 
-_Written 2026-12-11 18:28 UTC by the back-tester (rule 805e). Where our own numbers were wrong on the orders it tested. Each match counts as one draw. z is how many standard errors from right; about 1 in 20 buckets passes 2 by luck, so judge on new days._
+_Written 2026-12-11 19:47 UTC by the back-tester (rule 805e). Where our own numbers were wrong on the orders it tested. Each match counts as one draw. z is how many standard errors from right; about 1 in 20 buckets passes 2 by luck, so judge on new days._
 
-**Fair price: where it was further from the result than the market was (163 buckets looked at)**
+**Fair price: where it was further from the result than the market was (164 buckets looked at)**
 
 1. match odds, minutes 60-75, other leagues: +31.2 thousandths of log loss worse than the price, z +5.0, 1304 matches, 2026-11-20 to 2026-12-08 (idea 388)
 2. half time, minutes 0-30, other leagues: +12.9 thousandths of log loss worse than the price, z +3.7, 893 matches, 2026-11-20 to 2026-12-09 (idea 405)

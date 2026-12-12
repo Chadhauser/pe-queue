@@ -1,4 +1,4 @@
-# Forward paper - Saturday 12 December 2026, 03:30 UTC
+# Forward paper - Saturday 12 December 2026, 03:40 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-12 02:50 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - Way 3511: forward 507 of 100 **gate numbers met, needs Peter**, +£969.38, +5.6 per £100, halves +7.2 / +4.0, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)

@@ -1,6 +1,6 @@
 # Cricket on history: every row (758)
 
-Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+Golden check: UNVERIFIED (rule 799a: this compares a fair price or signal with the market price and the result; it places no orders, so there are no orders to check against the tape).
 
 ## Cricket, match odds (run 05 Dec 07:30 UTC)
 

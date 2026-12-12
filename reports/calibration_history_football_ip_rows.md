@@ -1,6 +1,6 @@
 # Football in play on history: every row (758)
 
-Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+Golden check: UNVERIFIED (rule 799a: this compares a fair price or signal with the market price and the result; it places no orders, so there are no orders to check against the tape).
 
 Two runs. First: score read only from the match-odds moves (causal, 81% right). Second: the true score from the goal-times file (FTS), for the matches it covers.
 

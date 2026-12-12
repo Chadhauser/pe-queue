@@ -1,4 +1,6 @@
 # 763 forward paper: the drip and the mirror, forward days only (from 5 Dec 2026), updated 11 Dec 06:31 UTC
+
+Golden check: UNVERIFIED (rule 799a: not built: both rules lost on history and on recorded books, so this log is not a gate candidate (job golden799, 12 Dec)).
 Paper only. Real best back/lay on offer from our recorded books (bin/rec_books.py), Betfair's result, 2% commission.
 Both rules lost on history/recorded books (reports/drip_763.md); this is the forward log, not a gate candidate.
 

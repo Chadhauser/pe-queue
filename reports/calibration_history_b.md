@@ -1,6 +1,6 @@
 # History back-test, lane two (759): goal signal, racing, greyhounds. Tier one, money £0 (paper only, no orders)
 
-Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
+Golden check: UNVERIFIED (rule 799a: this compares a fair price or signal with the market price and the result; it places no orders, so there are no orders to check against the tape).
 
 _Sections run newest first. A later section replaces anything an earlier one said was "started" or "not yet believed". Method notes for the late under:_
 - _Kick-off is the first in-running print of any goal line, which on quiet one-minute files can be a minute or two late, so "minute 80" means about minute 78-82. This does not depend on the result._
