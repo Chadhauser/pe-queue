@@ -1,7 +1,7 @@
 # Paper trades 2026-12-12 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-12 07:57 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- Way 3511: forward 519 of 100 **gate numbers met, needs Peter**, +£1015.94, +5.7 per £100, halves +9.3 / +2.0, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
+**Shortlist first** (reports/shortlist.md, updated 2026-12-12 08:58 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- Way 3511: forward 521 of 100 **gate numbers met, needs Peter**, +£1001.45, +5.6 per £100, halves +9.6 / +1.5, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
 - M765-FB1: forward 53 of 100, +£53.85, +10.2 per £100, halves -5.0 / +24.8, 7 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 13 Dec 2026
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
@@ -18,18 +18,18 @@ Search book: 8 rules on paper, 24 settled today; 1 promoted to the shortlist so 
 | football | 03:50 | Honda FC v ReinMeer Aomori | No | lay | taken | 2.24 | £40.32 | won | +£39.52 | 3511 | bet | pre-match \| -6.4 \| - |
 | football | 03:50 | Briobecca Urayasu SC v Yokogawa Musashino | No | lay | taken | 2.26 | £39.68 | lost | -£50.00 | 3511 | bet | pre-match \| -9.2 \| - |
 | football | 04:20 | Kofu v Blaublitz Akita | Yes | lay | taken | 2.10 | £5.78 | lost | -£6.36 | 3511 | bet | pre-match \| +2.1 \| - |
-| football | 04:50 | Oita v Tegevajaro Miyazaki | No | lay | taken | 2.06 | £47.17 | won | +£46.23 | 3511 | bet | pre-match \| - \| - |
-| football | 04:50 | Tosu v Yokohama FC | No | lay | taken | 2.34 | £37.31 | won | +£36.57 | 3511 | bet | pre-match \| -4.7 \| - |
-| football | 04:50 | Gwangju FC v Seoul E-Land FC | No | lay | taken | 2.22 | £40.98 | won | +£40.16 | 3511 | bet | pre-match \| -7.9 \| - |
-| football | 04:50 | Thespakusatsu Gunma v Tottori | No | lay | taken | 2.14 | £43.86 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
-| football | 04:50 | Mio Biwako Shiga v Nagano Parceiro | No | lay | taken | 2.16 | £43.10 | lost | -£50.00 | 3511 | bet | pre-match \| -3.5 \| - |
-| football | 04:50 | Fujieda Myfc v Tochigi Uva FC | No | lay | taken | 2.48 | £13.00 | lost | -£19.24 | 3511 | bet | pre-match \| -4.3 \| - |
 | football | 04:50 | Cerezo Osaka v FC Machida | No | lay | taken | 2.18 | £42.37 | won | +£41.53 | 3511 | bet | pre-match \| -4.4 \| - |
+| football | 04:50 | Fujieda Myfc v Tochigi Uva FC | No | lay | taken | 2.48 | £13.00 | lost | -£19.24 | 3511 | bet | pre-match \| -4.3 \| - |
+| football | 04:50 | Mio Biwako Shiga v Nagano Parceiro | No | lay | taken | 2.16 | £43.10 | lost | -£50.00 | 3511 | bet | pre-match \| -3.5 \| - |
+| football | 04:50 | Gwangju FC v Seoul E-Land FC | No | lay | taken | 2.22 | £40.98 | won | +£40.16 | 3511 | bet | pre-match \| -7.9 \| - |
+| football | 04:50 | Tosu v Yokohama FC | No | lay | taken | 2.34 | £37.31 | won | +£36.57 | 3511 | bet | pre-match \| -4.7 \| - |
+| football | 04:50 | Oita v Tegevajaro Miyazaki | No | lay | taken | 2.06 | £47.17 | won | +£46.23 | 3511 | bet | pre-match \| - \| - |
+| football | 04:50 | Thespakusatsu Gunma v Tottori | No | lay | taken | 2.14 | £43.86 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
 | football | 04:58 | Kitakyushu v Fukushima Utd | Under 2.5 Goals | lay | taken | 2.60 | £31.25 | won | +£30.62 | 9082 | bet | pre-match \| - \| - |
 | football | 05:31 | Briobecca Urayasu SC v Yokogawa Musashino | Under 2.5 Goals | back | taken | 1.11 | £50.00 | won | +£5.39 | 924 | bet | none \| - \| - |
 | football | 05:31 | Auckland FC v Sydney FC | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | NORMAL 25% (28s) \| +1.6 \| - |
-| football | 05:50 | FC Osaka v Sagamihara | No | lay | taken | 2.38 | £36.23 | won | +£35.51 | 3511 | bet | pre-match \| -4.8 \| - |
 | football | 05:50 | Canberra United (W) v Wellington Phoenix (W) | No | lay | taken | 2.44 | £34.72 | lost | -£50.00 | 3511 | bet | pre-match \| -6.3 \| - |
+| football | 05:50 | FC Osaka v Sagamihara | No | lay | taken | 2.38 | £36.23 | won | +£35.51 | 3511 | bet | pre-match \| -4.8 \| - |
 | football | 05:58 | FC Ryukyu v Nara Club | Under 2.5 Goals | lay | taken | 2.58 | £6.30 | won | +£6.17 | 9082 | bet | pre-match \| - \| - |
 | football | 06:32 | Gwangju FC v Seoul E-Land FC | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | NORMAL 23% (26s) \| -0.8 \| - |
 | football | 06:34 | Thespakusatsu Gunma v Tottori | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 26% (31s) \| +0.3 \| - |
@@ -40,11 +40,15 @@ Search book: 8 rules on paper, 24 settled today; 1 promoted to the shortlist so 
 | football | 07:30 | Central Coast Mariners v Brisbane Roar | Under 2.5 Goals | back | taken | 1.19 | £18.00 | won | +£3.35 | 924 | bet | NORMAL 26% (11s) \| -0.3 \| - |
 | football | 08:20 | PSPS Pekanbaru v Semen Padang | No | lay | taken | 2.28 | £25.59 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 08:20 | Persipura Jayapura v Persela Lamongan | No | lay | taken | 2.44 | £26.18 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 08:33 | G-Osaka v Tokyo-V | Under 2.5 Goals | back | taken | 1.15 | £50.00 | open | - | 924 | bet | not stamped yet |
+| football | 08:33 | G-Osaka v Tokyo-V | Under 2.5 Goals | back | taken | 1.15 | £50.00 | open | - | 924 | bet | NORMAL 16% (5s) \| +2.3 \| - |
+| football | 08:50 | Perth Glory (W) v Melbourne City (W) | Yes | lay | taken | 2.10 | £4.74 | open | - | 3511 | bet | pre-match \| -3.5 \| - |
+| football | 08:50 | FC Metaloglobus Bucures v CS Gloria 2018 Bistrita | No | lay | taken | 2.16 | £38.60 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 08:50 | Chindia Targoviste v ACS Dumbravita | Yes | lay | taken | 2.18 | £42.37 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 08:50 | CSC 1599 Selimbar v ACS Fotbal Club Bacau | Yes | lay | taken | 2.08 | £24.81 | open | - | 3511 | bet | pre-match \| - \| - |
 
-Today's total: +£150.37 on 24 settled of 29 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£150.37 on 24 settled of 33 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£150.37 on 24 settled, £936 staked (+16.1 per £100), 5 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,929.59 on 4,365 settled, £132,927 staked (-6.7 per £100). [790: a total of 150 losing rules, not one rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 17 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£150.37 on 24 settled, £936 staked (+16.1 per £100), 9 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,929.59 on 4,365 settled, £132,927 staked (-6.7 per £100). [790: a total of 150 losing rules, not one rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 17 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): +£150.37 on 24 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-12; 223 since it started, 223 settled.
