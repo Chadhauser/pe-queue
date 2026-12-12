@@ -2,12 +2,16 @@
 
 Golden check: UNVERIFIED (rule 799a: backtester: 47 of 48 on 13 days agree with the tape).
 
-**Back-tester: 0 ideas tested today, 0 passed, 0 put on paper; 46 waiting; slot busy 12.6 of 24 hours.**
+**Back-tester: 4 ideas tested today, 0 passed, 0 put on paper; 44 waiting; slot busy 10.0 of 24 hours.**
 
-_Written 2026-12-12 07:30 UTC by /root/pe-backtester (rule 805). Each idea appears once, however often it is run again. Figures are on days the idea was not chosen on: per £100 at risk, real prices on offer, 2% commission, Betfair's results. Luck line = what the best of every version tried here, with no edge, would typically show. Every idea is tested four ways (806): plain, by goal-signal state (HIGH, NORMAL, LOW, or no signal), by fair-price gap (for us, level, against us), and both; and (810) by projected goals (each side's last 6) and by whether goals have run above or below the price over the last 28 days; "without" means the same bets on the same days with no condition. Halves, luck line, £ a month and verdict are for the best of them that passes, or the one the idea is about. The signal is recorded from 20 Nov and the fair price from 18 Nov, so conditioned tests use those days. £ a month = at £50 a bet / without our cap, taking 10% of the money there. Golden orders: checked only for an idea that clears its luck line; every other line is UNVERIFIED (rule 799) and none of them is on paper._
+_Written 2026-12-12 10:15 UTC by /root/pe-backtester (rule 805). Each idea appears once, however often it is run again. Figures are on days the idea was not chosen on: per £100 at risk, real prices on offer, 2% commission, Betfair's results. Luck line = what the best of every version tried here, with no edge, would typically show. Every idea is tested four ways (806): plain, by goal-signal state (HIGH, NORMAL, LOW, or no signal), by fair-price gap (for us, level, against us), and both; and (810) by projected goals (each side's last 6) and by whether goals have run above or below the price over the last 28 days; "without" means the same bets on the same days with no condition. Halves, luck line, £ a month and verdict are for the best of them that passes, or the one the idea is about. The signal is recorded from 20 Nov and the fair price from 18 Nov, so conditioned tests use those days. £ a month = at £50 a bet / without our cap, taking 10% of the money there. Golden orders: checked only for an idea that clears its luck line; every other line is UNVERIFIED (rule 799) and none of them is on paper._
 
 | When (UTC) | Idea | What | Who pays | Plain per £100 (bets) | Best goal-signal state | Best fair-price third | Both | Projected goals; season goals (810) | Best context split (811: league, form, manager, line-ups) | Halves | Luck line | £ a month | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 12 Dec 07:50 | 10107 | Esports match odds in play (recorded daily, never tested) | fans backing a named team after one map; thin market priced by few people | too few bets | no goal signal or fair price stamped for esports yet | no goal signal or fair price stamped for esports yet | no goal signal or fair price stamped for esports yet | - | not run with context (before 811) | - / - | - | - | TOO FEW: no version had enough orders to choose from |
+| 12 Dec 07:48 | 10106 | Volleyball match odds in play (recorded daily, never tested) | in-play punters over-reacting to one set in a thin market | too few bets | no goal signal or fair price stamped for volleyball yet | no goal signal or fair price stamped for volleyball yet | no goal signal or fair price stamped for volleyball yet | - | not run with context (before 811) | - / - | - | - | TOO FEW: no version had enough orders to choose from |
+| 12 Dec 07:46 | 10105 | Darts match odds in play (recorded daily, never tested). Chosen: back priced 1.01-1.5 5 min into play, hold | in-play punters who over-react to one leg or one missed double; thin market priced by few people | +0.6 (9, few) | no goal signal or fair price stamped for darts yet | no goal signal or fair price stamped for darts yet | no goal signal or fair price stamped for darts yet | - | not run with context (before 811) | +18.9 / -9.2 | - | - / - | TOO FEW: only 9 unseen orders on 5 days |
+| 12 Dec 07:44 | 10104 | Snooker match odds in play (recorded daily, never tested) | in-play punters who over-react to one frame or one big break, in a market few people price | too few bets | no goal signal or fair price stamped for snooker yet | no goal signal or fair price stamped for snooker yet | no goal signal or fair price stamped for snooker yet | - | not run with context (before 811) | - / - | - | - | TOO FEW: no version had enough orders to choose from |
 | 11 Dec 19:20 | 4696 | football over under 45: back priced 3.5-5 5 min into play, hold | backers of goals, who pay for the hope of goals while the clock runs | too few bets | too few bets | too few bets | too few bets | - | not run with context (before 811) | - / - | - | - | TOO FEW: no version had enough orders to choose from |
 | 11 Dec 19:17 | 4489 | football team a 1: lay priced 3.5-5 2 min before the off, hold | thin market copied by formula from the goals lines | too few bets | before the off: no goal signal | too few bets | before the off: no goal signal | - | not run with context (before 811) | - / - | - | - | TOO FEW: no version had enough orders to choose from |
 | 11 Dec 19:15 | 4282 | football double chance: back priced 2.5-3.5 10 min before the off, hold. Chosen: back priced 2.5-3.5 10 min before the off, hold | backers paying for safety, in a thin market priced by formula from the match odds | -9.6 (458) | before the off: no goal signal | too few bets | before the off: no goal signal | season goals over price: +5.0 (111), -8.0 without, line +112.9 | not run with context (before 811) | -11.0 / -8.4 | +25.6 | - | LEFT: loses on the days it never saw |
@@ -362,6 +366,8 @@ _Written 2026-12-12 07:30 UTC by /root/pe-backtester (rule 805). Each idea appea
 
 ## Next up
 
+- 10125: Asian handicap: back the side in worse form on the main line before the off (AH cold side) (ht813 Asian handicap)
+- 10126: Asian handicap main line, back and lay, taken, before the off and in play, with the signal and the fair price (ht813 Asian handicap)
 - 455: Second look at way 3511: lay both teams to score, only when our fair price agrees (gap -3.59 or better) (lead from idea 432, frozen 10 Dec)
 - 386: Second look at idea 1: lay "Yes" at 40-50%, ten minutes before, frozen; only days after 8 Dec count (near miss 1)
 - 451: Second look at idea 390: back priced 1.01-1.5 when the goal signal turns HIGH, hold (near miss 390)
@@ -372,8 +378,6 @@ _Written 2026-12-12 07:30 UTC by /root/pe-backtester (rule 805). Each idea appea
 - 457: Second look at idea 405: lay priced 2.5-5 20 min into play, hold (near miss 405)
 - 458: Second look at idea 413: offer to back priced 2.5-5 10 min before the off, out 10 min later (near miss 413)
 - 569: Second look at idea 429: back rated 80-90% 90 min into play, hold (near miss 429)
-- 570: Second look at idea 434: lay priced 2.5-4 2 min before the off, hold (near miss 434)
-- 571: Second look at idea 445: back rated 20-30% 2 min before the off, out i3300 (near miss 445)
 
 ## Cannot run yet, and why
 

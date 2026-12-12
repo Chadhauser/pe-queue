@@ -1,6 +1,6 @@
 # Promises in the reports (12 Dec 2026, written by /root/pe-builder/promises/promise_tracker.py every 30 minutes)
 
-**0 overdue, 36 still in date, 2 moved with a reason, 3 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
+**0 overdue, 39 still in date, 2 moved with a reason, 3 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
 
 | Status | File | Promised | Due | Evidence or reason | ID |
 |---|---|---|---|---|---|
@@ -25,6 +25,7 @@
 | open | gate_800.md | ready, as in 793). The losing rules' own 790 rows: clinic, 108 pending due 14 Dec | 2026-12-14 | 2 days left | b0b9b51708 |
 | open | test_798.md | er family | 111 | 0 | all fail; clinic takes each in its nightly cycle due by 14 Dec | 2026-12-14 | 2 days left | ea245dc67d |
 | open | wider_793.md | :** trades on these lines were first recorded today at 15:28 UTC. Test due 14 Dec | 2026-12-14 | 2 days left | a0005c2f4a |
+| open | pairing_814.md | nly from today (Betfair runner facts): about 80% by 20 Dec. US/ZA gaps by 15 Dec | 2026-12-15 | 3 days left | 6e43915622 |
 | open | racing_running_809.md | compared with forward; restarts itself. At this pace 100 settled bets by about 15 Dec | 2026-12-15 | 3 days left | 8a0a59cbe5 |
 | open | trader_797_L4.md | IDE, 0 of 100 settled; about 545 orders a month means 100 could settle by about 15 Dec | 2026-12-15 | 3 days left | 515492def5 |
 | open | chaser_job_promises.md | on the Smarkets signal (asset_xx_smarkets, clinic due 10 Dec) | **NOW DUE 16 Dec | 2026-12-16 | 4 days left | 27a934bbca |
@@ -39,7 +40,9 @@
 | open | trades_2026-12-11.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending due 17 Dec | 2026-12-17 | 5 days left | ed5e34cb9e |
 | open | trades_2026-12-12.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending due 17 Dec | 2026-12-17 | 5 days left | 0916f7e802 |
 | open | trades_today.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending due 17 Dec | 2026-12-17 | 5 days left | ff9a4392df |
+| open | ht_asian_handicap.md | lter must not be used on AH until it gets a draw correction (next door by 19 Dec | 2026-12-19 | 7 days left | 113f436e27 |
 | open | outside_812.md | ennis, greyhound and cricket ideas now say why they are not judged yet due 19 Dec | 2026-12-19 | 7 days left | ed3964f10e |
+| open | pairing_814.md | 27 Nov 2026 | AU/NZ only from today (Betfair runner facts): about 80% by 20 Dec | 2026-12-20 | 8 days left | 5acd78a44b |
 | open | breaks.md | y rules (buy and sell) did not run at all on a half day, so a position due on 24 Dec | 2026-12-24 | 12 days left | ce2f704ed8 |
 | open | backtest_ledger.md | ck history as a signal: ticks before 26 Nov were not kept; enough days by about 26 Dec | 2026-12-26 | 14 days left | 5659605d3f |
 | met | test_798.md | ts ways on the rebuilt files and the clinic takes the failed families. Due 10 Dec | 2026-12-10 | done 12 Dec (chaser_job_promises.md): 6,888 ways with 300+ orders; with no edge about 200 would pass and the best reach t 4.3 (t 5.7 at 1 in 20); our 11 passers' best is t 2.72, so none clears; the league table header now shows this every run | f64f175821 |
