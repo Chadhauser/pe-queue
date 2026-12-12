@@ -1,6 +1,6 @@
 # Paper trades 2026-12-12 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-12 22:26 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-12 23:27 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - Way 3511: forward 685 of 100, +£272.99, +1.1 per £100, halves +7.5 / -5.0, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
 - M765-FB1: forward 68 of 100, +£59.38, +8.7 per £100, halves -0.5 / +17.9, 7 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 13 Dec 2026
@@ -8,7 +8,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 6 rules on paper, 272 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 273 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -91,16 +91,17 @@ Search book: 6 rules on paper, 272 settled today; 1 promoted to the shortlist so
 | football | 19:00 | KS Teuta Durres v Dinamo Tirana | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | NORMAL 22% (4s) \| - \| - |
 | football | 19:29 | DHJ El Jadida v HUSA Agadir | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | none \| - \| - |
 | football | 21:32 | Real Madrid Castilla v Zaragoza | Under 2.5 Goals | back | taken | 1.17 | £50.00 | won | +£8.33 | 924 | bet | none \| - \| - |
+| football | 23:00 | Delfin v Tecnico Universitario | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | NORMAL 25% (49s) \| -8.5 \| - |
 
-Today's total: +£36.60 on 79 settled of 79 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£46.40 on 80 settled of 80 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£812.79 on 272 settled, £10,132 staked (-8.0 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,181.37 on 4,629 settled, £142,629 staked (-7.1 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 17 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£802.99 on 273 settled, £10,182 staked (-7.9 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,171.57 on 4,630 settled, £142,679 staked (-7.1 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 17 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£812.79 on 272 settled bets, each bet once.
+Search book day figure (body only, order 801): -£802.99 on 273 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
 | What lost | Bets | Per £100 | Why (from the stamps at the second of each order) | What has been changed |
 |---|---|---|---|---|
-| goals lay, in play | 3 | -100.0 | not enough stamped bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
+| goals lay, in play | 4 | -70.1 | not enough stamped bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-12; 223 since it started, 223 settled.
