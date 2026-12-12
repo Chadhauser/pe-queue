@@ -1,7 +1,7 @@
 # Paper trades 2026-12-12 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-12 11:00 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- Way 3511: forward 525 of 100 **gate numbers met, needs Peter**, +£894.35, +5.0 per £100, halves +9.8 / +0.0, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
+**Shortlist first** (reports/shortlist.md, updated 2026-12-12 11:07 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- Way 3511: forward 528 of 100 **gate numbers met, needs Peter**, +£961.14, +5.3 per £100, halves +9.9 / +0.6, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
 - M765-FB1: forward 54 of 100, +£62.44, +11.6 per £100, halves -2.9 / +26.0, 7 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 13 Dec 2026
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
@@ -52,16 +52,16 @@ Search book: 8 rules on paper, 34 settled today; 1 promoted to the shortlist so 
 | football | 10:20 | Erzurum BB v Kasimpasa | No | lay | taken | 2.28 | £3.56 | open | - | 3511 | bet | pre-match \| -7.0 \| - |
 | football | 10:20 | Sivasspor v Fatih Karagumruk Istanbul | No | lay | taken | 2.22 | £40.98 | open | - | 3511 | bet | pre-match \| -5.8 \| - |
 | football | 10:20 | Sardarapat FC v FC Shirak | No | lay | taken | 2.46 | £34.25 | open | - | 3511 | bet | pre-match \| -6.9 \| - |
-| football | 10:50 | Phrae United v Satun United FC | No | lay | taken | 2.10 | £44.17 | open | - | 3511 | bet | not stamped yet |
-| football | 10:50 | Wycombe Wanderers U21 v Hull City U21 | No | lay | taken | 2.40 | £35.71 | open | - | 3511 | bet | not stamped yet |
-| football | 10:50 | Hai Phong v Bac Ninh FC | No | lay | taken | 2.14 | £43.86 | open | - | 3511 | bet | not stamped yet |
-| football | 10:50 | Hong Linh Ha Tinh v SHB Da Nang | Yes | lay | taken | 2.22 | £10.10 | open | - | 3511 | bet | not stamped yet |
-| football | 10:50 | Mathare United FC v Nairobi United | Yes | lay | taken | 2.32 | £21.65 | open | - | 3511 | bet | not stamped yet |
-| football | 10:50 | Lamphun Warrior v Prachuap | No | lay | taken | 2.34 | £37.31 | open | - | 3511 | bet | not stamped yet |
-| football | 10:50 | Feirense v Leiria | No | lay | taken | 2.14 | £43.86 | open | - | 3511 | bet | not stamped yet |
-| football | 10:50 | LNZ-Lebedyn v FC Bukovyna | No | lay | taken | 2.06 | £47.17 | open | - | 3511 | bet | not stamped yet |
-| football | 10:50 | FC Urartu v BKMA Yerevan | No | lay | taken | 2.22 | £40.98 | open | - | 3511 | bet | not stamped yet |
-| football | 10:50 | Vardar Skopje v FK Skopje | Yes | lay | taken | 2.26 | £22.63 | open | - | 3511 | bet | not stamped yet |
+| football | 10:50 | Phrae United v Satun United FC | No | lay | taken | 2.10 | £44.17 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Wycombe Wanderers U21 v Hull City U21 | No | lay | taken | 2.40 | £35.71 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Hai Phong v Bac Ninh FC | No | lay | taken | 2.14 | £43.86 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Hong Linh Ha Tinh v SHB Da Nang | Yes | lay | taken | 2.22 | £10.10 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Mathare United FC v Nairobi United | Yes | lay | taken | 2.32 | £21.65 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Lamphun Warrior v Prachuap | No | lay | taken | 2.34 | £37.31 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Feirense v Leiria | No | lay | taken | 2.14 | £43.86 | open | - | 3511 | bet | pre-match \| -6.1 \| - |
+| football | 10:50 | LNZ-Lebedyn v FC Bukovyna | No | lay | taken | 2.06 | £47.17 | open | - | 3511 | bet | pre-match \| -5.6 \| - |
+| football | 10:50 | FC Urartu v BKMA Yerevan | No | lay | taken | 2.22 | £40.98 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Vardar Skopje v FK Skopje | Yes | lay | taken | 2.26 | £22.63 | open | - | 3511 | bet | pre-match \| - \| - |
 
 Today's total: +£112.27 on 34 settled of 50 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
