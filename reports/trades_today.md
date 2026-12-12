@@ -1,22 +1,22 @@
 # Paper trades 2026-12-12 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-12 01:49 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- Way 3511: forward 506 of 100 **gate numbers met, needs Peter**, +£935.82, +5.4 per £100, halves +7.2 / +3.6, 7 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
+**Shortlist first** (reports/shortlist.md, updated 2026-12-12 02:50 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- Way 3511: forward 507 of 100 **gate numbers met, needs Peter**, +£969.38, +5.6 per £100, halves +7.2 / +4.0, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
 - M765-FB1: forward 54 of 100, +£58.80, +10.9 per £100, halves -2.9 / +24.6, 7 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 13 Dec 2026
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 8 rules on paper, 0 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 8 rules on paper, 1 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| football | 00:20 | Oriente Petrolero v CDT Real Oruro | No | lay | taken | 2.46 | £34.25 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 00:20 | Oriente Petrolero v CDT Real Oruro | No | lay | taken | 2.46 | £34.25 | won | +£33.56 | 3511 | bet | pre-match \| - \| - |
 
-Today's total: £0.00 on 0 settled of 1 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£33.56 on 1 settled of 1 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,079.96 on 4,341 settled, £131,991 staked (-6.9 per £100). [790: a total of 150 losing rules, not one rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 17 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£33.56 on 1 settled, £50 staked (+67.1 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£9,046.40 on 4,342 settled, £132,041 staked (-6.9 per £100). [790: a total of 150 losing rules, not one rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 17 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): £0.00 on 0 settled bets, each bet once.
+Search book day figure (body only, order 801): +£33.56 on 1 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-12; 223 since it started, 223 settled.
