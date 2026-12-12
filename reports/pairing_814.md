@@ -1,6 +1,4 @@
-MUST-HAVES MISSED: goal signal used, or why not
-
-LIVE: the pairing loop (every 10 min, every sport) and two sports newly usable as set B (racing GB/IE, greyhounds GB/IE). Worth £0 a month by itself (no bets; it lets the tests use set B). Fair price not used: this job builds the join, it tests no prices. Must-haves 1-6 don't apply for the same reason; 7 holds (no bookmaker prices); 8 done (registered with the mechanic and the asker); 10 at the end.
+LIVE: the pairing loop (every 10 min, every sport) and two sports newly usable as set B (racing GB/IE, greyhounds GB/IE). Worth £0 a month by itself (no bets; it lets the tests use set B). Goal signal and fair price not used: this job builds the join, it tests no prices or bets. Must-haves 1-6 don't apply for the same reason; 7 holds (no bookmaker prices); 8 done (registered with the mechanic and the asker); 10 at the end.
 # 814 Pairing the sport facts to the prices: report 1, 12 Dec 2026 09:20 UTC
 
 | Sport | Joined this morning | Joined now (8-day window) | Wrong pairs found | History paired from | Left, and when |
