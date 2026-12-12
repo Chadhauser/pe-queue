@@ -88,3 +88,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 818 10:02 UTC: must-haves lines: 16 | combo alive: 1 | claude under it: 0 | newest log 2026-12-12_0954_combo816.log 0 bytes:  | files in /root/pe-combo: 5
 819 11:40 UTC 12 Dec: game plans alive: 0 | log 64 bytes preflight: held in the queue until MUST_HAVES.md covers ['819']  | files in /root/pe-plans: 0 | combo alive: 0 | pairing alive: 0 | free memory 11 GB
 820 11:46 UTC: must-have 819 present: 1 | game plans alive: 2 | newest log 0 bytes  | files in /root/pe-plans: 0 | combo timer: 0 cron, 0 timer | pairing loop: 0 cron, 0 timer
+821 11:58 UTC 12 Dec: shape alive: 0 | log 64 bytes preflight: held in the queue until MUST_HAVES.md covers ['821']  | files in /root/pe-shape: 0 | game plans alive: 2, files: 9 | free memory 8 GB
