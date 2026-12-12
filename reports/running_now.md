@@ -89,3 +89,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 819 11:40 UTC 12 Dec: game plans alive: 0 | log 64 bytes preflight: held in the queue until MUST_HAVES.md covers ['819']  | files in /root/pe-plans: 0 | combo alive: 0 | pairing alive: 0 | free memory 11 GB
 820 11:46 UTC: must-have 819 present: 1 | game plans alive: 2 | newest log 0 bytes  | files in /root/pe-plans: 0 | combo timer: 0 cron, 0 timer | pairing loop: 0 cron, 0 timer
 821 11:58 UTC 12 Dec: shape alive: 0 | log 64 bytes preflight: held in the queue until MUST_HAVES.md covers ['821']  | files in /root/pe-shape: 0 | game plans alive: 2, files: 9 | free memory 8 GB
+822 12:04 UTC: preflight file:  | it looks for:  | must-haves has: 21:18. FORM IS SHAPE (rule 821; Peter, 12 Dec 2026: "data wi  | shape alive: 1 | newest log 0 bytes  | files in /root/pe-shape: 0
