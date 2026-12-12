@@ -1,6 +1,6 @@
 ALL RECORDING, nothing needs you
-As of 12 Dec 15:37 UK. The asker checks 101 things every 5 min, plus 51 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 3.0 GB at 12:11Z; biggest process 3.6 GB (python3, killed) at 06:48Z; kills: 0 server-wide, 6 inside a capped box (last 12:18Z python3 2.4 GB in its box); swap 2.0 GB. Research is capped at 10 GB (order 741).
+As of 12 Dec 15:47 UK. The asker checks 101 things every 5 min, plus 51 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 3.0 GB at 12:11Z; biggest process 3.6 GB (python3, killed) at 06:48Z; kills: 0 server-wide, 6 inside a capped box (last 12:18Z python3 2.4 GB in its box); swap 1.9 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 17 breakdowns (3 critical, 14 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: backtest_idea 118 min. Missed target: backtest_idea (fixed after 118.0 min (target 60)); backtest_target (fixed after 118.0 min (target 60)).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): espn.
 Daily (the last line of each day; today updates every pass):
@@ -29,13 +29,13 @@ COULD NOT FIX
 - Warnings, output still flowing (a repair session starts after 2 h): league_py repeat "#-# #:#:# #-#-#: # ways tested in #s, # fille"
 
 NEXT 3 HOURS
-- football: 50 events start (first 16:00). Recorded now, of those inside each feed's window: fast stream 37/37; order book 46/46; extra market types 17/17
-- racing: 2 events start (first 15:45). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 2/2
-- tennis: 3 events start (first 16:00). Recorded now, of those inside each feed's window: tennis prices 3/3
+- football: 50 events start (first 16:00). Recorded now, of those inside each feed's window: fast stream 37/37; order book 50/50; extra market types 18/18
+- racing: 2 events start (first 16:00). Recorded now, of those inside each feed's window: racing recorder 2/2
+- tennis: 4 events start (first 15:50). Recorded now, of those inside each feed's window: tennis prices 4/4
 - cricket: 1 events start (first 16:00). Recorded now, of those inside each feed's window: cricket prices 1/1
-- In play now (football match odds): fast stream 122/122; order book 122/122
-- For information (they do not list every match): Smarkets 0/50; Matchbook 16/50; live facts 18/18
-- Kick-offs in the last 3 h: 161 of 161 football matches had a stream price at the off (146 with a tick in the last 30 s).
+- In play now (football match odds): fast stream 112/112; order book 112/112
+- For information (they do not list every match): Smarkets 0/50; Matchbook 16/50; live facts 29/29
+- Kick-offs in the last 3 h: 154 of 154 football matches had a stream price at the off (139 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
@@ -50,4 +50,4 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 54/100 connections, up since 12 Dec 05:32; disk 520 GB free; memory 12.3 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 13:16.
+Checks: database 59/100 connections, up since 12 Dec 05:32; disk 520 GB free; memory 12.0 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 13:16.
