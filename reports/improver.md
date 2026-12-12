@@ -1,13 +1,62 @@
 # Daily improver: fair price and goal signal (newest first, 14 days kept)
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £234 a month at £50 a bet, £278 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-12 03:51 UTC).
+**Shortlist first, what is live (paper only, real £0): £234 a month at £50 a bet, £278 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-12 05:53 UTC).
 
-- **Way 3511**: £177 a month at £50 a bet, £218 uncapped; 507 of 100 forward paper orders, +5.6 per £100; gate numbers met, needs Peter. Lay both teams to score when it is priced a 40-50% chance, ten minutes before the off, hold to...
+- **Way 3511**: £177 a month at £50 a bet, £218 uncapped; 509 of 100 forward paper orders, +5.7 per £100; gate numbers met, needs Peter. Lay both teams to score when it is priced a 40-50% chance, ten minutes before the off, hold to...
 - **M765-FB1**: £49 a month at £50 a bet, £52 uncapped; 53 of 100 forward paper orders, +10.2 per £100. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
 - **M765-FB3**: £8 a month at £50 a bet, £8 uncapped; 1 of 100 forward paper orders, too early to read. Back over 1.5 goals in play, minutes 55-59 when the score is 0-0, before the off it was fav...
 - **L2-U25-LAYOFFER**: £1,320 a month at £50 a bet, £1,808 uncapped (its own lane's count, not in the total); 36 of 100 forward paper orders, +3.7 per £100. Three minutes after a football goal that puts one team a goal ahead, offer a lay of Under 2.5...
 <!-- shortlist first: end -->
+
+## 12 Dec 2026 - day 11 (rule 755 order)
+**Money: real £0; paper shortlist £234 a month at £50 a bet (£278 uncapped) if its edges hold (block above). My own work today put nothing new on paper.** Who pays: nobody new; today was fair price and signal work, which places no bets, so golden orders and £ a month apply only to the racing test below.
+**Nightly refine (order 769): ran clean, done 03:41 UTC** (28 football days, 93 fair-value months, 26 map months, racing 25, tennis 19). 1,533 hills, none clear of luck. **Improvement tried, not kept:** the refine's own next input, goal signal v3, added to the in-play match-odds fair value on 1,741 recorded matches. Fit to 8 Dec, judged 9-11 Dec: -0.59 thousandths against the recalibrated market (range -1.29 to +0.05), level. A shuffled v3 does just as well (-0.56), so the gain is not v3. Nothing frozen; watch card unchanged.
+**Repaired today:**
+- **The goal signal's yardstick was shrinking.** The 1-second price table keeps only about 14 days. Each morning's fresh pull dropped the oldest day, so 21-27 Nov had gone (937 matches yesterday, 844 this morning). I rebuilt the cache from the daily copies (21 days) and changed cal_goal.py to keep old days (known-answer test passes); break_goal.py skips aged-out days in its time-shift test. Back to 1,231 matches.
+- The same table ageing had quietly refitted the frozen tennis candidate (27 Nov gone). Its weights are now pinned in the code.
+- The database was restarted at 05:32 UTC by something outside this session (clean stop, 3 s down). Recorders were writing again by 05:33; one break-test run died and was re-run.
+
+**Recording gaps: none.** "ALL RECORDING" (04:07). Every 11 Dec market is settled: over/under 0.5-4.5 137-138 each, greyhounds 284 win + 279 place, racing 329 win + 240 place + 187 other place, basketball 69, snooker 31, ice hockey 17, cricket 8, darts 7, five other sports 10.
+
+**Calibration, every sport re-run to 11 Dec (BEATS / LEVEL / WORSE):**
+| sport | 12 Dec | 11 Dec | 3 Dec (day 1) |
+|---|---|---|---|
+| football fair price | 0 / 57 / 10 | 0 / 58 / 9 | 0 / 51 / 7 |
+| football goal signal | 38 / 18 / 0 | 38 / 17 / 1 | 31 / 11 / 0 |
+| tennis | 0 / 69 / 6 | 0 / 70 / 5 | 0 / 51 / 6 |
+| horse racing | 1 / 59 / 50 | 1 / 61 / 48 | 1 / 66 / 33 |
+| cricket | 1 / 22 / 18 | 1 / 22 / 18 | 0 / 3 / 19 |
+| golf | 0 / 10 / 12 | 0 / 10 / 12 | 0 / 4 / 12 |
+| greyhounds | 0 / 30 / 47 | 0 / 31 / 46 | 2 / 35 / 32 |
+| basketball | 0 / 38 / 0 | 0 / 37 / 0 | 0 / 29 / 2 |
+Goal signal moved because 7 days of history came back (above); minute 0-15 is now level, not WORSE.
+
+**Back-test targets (top line of each list, judged on 11 Dec, after their dates):**
+- **Fair price, match odds minutes 60-75 (+31 worse than the price):** the frozen fix (A3, the market moved part-way to our price) on 11 Dec: -11.4 against our stamped price (range -28.3 to +5.3, 53 matches). Level, not kept. On 11 Dec our stamped price was again worse than the market (+12.9, range -7.3 to +34.0). Until something beats it, the market's own price is the better fair price there.
+- **Goal signal, level game, minutes 0-30, "2.7 points too low":** back on 11 Dec (said 20.2, came 24.0, 47 matches) after vanishing on 9-10 Dec. The frozen recalibration (R2): -3.1 thousandths on 11 Dec (range -6.6 to +0.4), -1.5 on 9-11 Dec (-3.4 to +0.6). Level both times; not kept. Today's new input does not close that gap either (it said 20.1).
+
+**Tried today: 6 (141 since 2 Dec; about 3-4 false passes expected by luck). 0 kept.**
+1. **Goal signal recalibrated (job 810 says v3's log-odds should be multiplied by about 0.4).** On v3's own number the fitted factor is 0.90, not 0.4. Level on 9-11 Dec (+0.15, range -0.56 to +0.83). Not kept.
+2. **Goal signal + pre-match expected goals (job 810 candidate 1).** Who pays: in-play over/under quoters who lean on recent goals and forget the pre-match view. -0.70 thousandths against v3 on 9-11 Dec (range -1.69 to +0.12, 223 matches). It was better on each day, and shuffled pre-match numbers add nothing. But the second split (fit to 1 Dec, judged 2-8 Dec) is flat: -0.04 (range -0.44 to +0.37), half up and half down. Frozen as GS-G2 (improver/d12/FROZEN_D12.md); judged from 12 Dec. Candidate 2 (last-six goals) waits on this, as job 810 says. Candidate 3 is "too small to bet on alone": not tried.
+3. **v3 in the match-odds fair value** (refine, above): level.
+4-6. **Tennis (weakest sport with no BEATS):** blend weights refitted on 27 Nov-5 Dec, judged 6-11 Dec (332 matches) against the market. Per tour -0.0029 (range -0.0123 to +0.0066); per tour x price band +0.0020; per tour x set -0.0034 (-0.0123 to +0.0051). All level. Break: a fit on half-flipped results does as well (-0.0028), so the edge is not in the results. The frozen T11 is still level: -0.0031 (-0.0087 to +0.0025); 11 Dec alone -0.0016.
+
+**Signals:** v3 BEATS the calibrated 1-second over/under 2.5 price on 1,231 matches (-0.0067, range -0.0086 to -0.0045). Minute 0-15 level (+0.0029), 15-30 level, 30 on BEAT. v3.1 BEATS (1,118 matches, -0.0100); LOW calls strongest (-0.0394). Break tests on the restored 21 days: shuffled outcomes go WORSE (+0.0167), as they should; best five matches removed still BEATS (-0.0062); the other half BEATS (-0.0043); every week from 23 Nov BEATS (the week of 16 Nov is level, 433 matches). A price read 30 s late still BEATS, 60 s late is level, so any use of it must be quick.
+
+**Trades:** GV3-OU25-BACK (back Over 2.5 when v3 says 3% above fair, £10). 11 Dec: 76 taken, -£9.33. All 9 days: 1,029 taken, -17.1 per £100, both halves down; 186 offered, -20.4 per £100. What lost: the signal is right more often than the price, but by less than the spread plus commission. It is 2.67 match-clustered standard errors under its test (2.78 yesterday); at 3 it is TEST SUSPECT and stops. Already turned over: the lay side, offers, exits and narrowing all lose or are level (8-11 Dec, clinic). No lay at 5.0 or longer.
+**Racing in-play place lay at 2-3 (frozen 10 Dec):** 11 Dec, 15 orders. Golden check: all 15 match the tape, 64 of 64 orders now over 6 days. 9 of the 15 prices survive Betfair's 1.2 s delay; those 9 made -£5.55. Since 6 Dec after the delay: about +£1 on 37 orders, so about £5 a month at £10 liability, maybe £25 at £50 (money on offer not checked: UNVERIFIED). Turned over: offering instead of taking loses 25-41 per £100 (picked off); backing loses. Watched, not on paper.
+
+**Rules:** none stopped, none restarted (STOPPED_755.txt unchanged, 27 lines). GV3 runs on: its split still BEATS.
+
+**Next three, 13 Dec:**
+1. Judge the frozen candidates on 12 Dec: GS-G2 first, then FP-A3, GS-R2, TEN-T11, RAC-IP23.
+2. Point tennis and racing calibration at the tick archive (refine769/data/ticks), so the 14-day price table stops shrinking their history.
+3. Back-test target 2: half-time market, minutes 0-30 (+12.9 worse than the price).
+
+**Already started:** the refine nightly runs after 02:30 UTC. The goal cache now keeps every day, so tomorrow's 04:10 run starts from 22 days. GV3's forward replay and the clinic run on.
+
+**What I need from you: nothing.**
 
 ## 11 Dec 2026 - day 10 (rule 755 order)
 **Money: real £0; paper shortlist £233 a month at £50 a bet (£277 uncapped) if its edges hold. My own work today put nothing new on paper.** Who pays: nobody new; fair-price and signal work places no bets, so golden orders and £ a month apply only to the racing test below.

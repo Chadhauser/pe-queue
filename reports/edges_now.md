@@ -1,9 +1,9 @@
-# What is still alive (12 Dec 2026 01:41 UTC)
+# What is still alive (12 Dec 2026 06:04 UTC)
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £234 a month at £50 a bet, £278 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-12 03:51 UTC).
+**Shortlist first, what is live (paper only, real £0): £234 a month at £50 a bet, £278 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-12 05:53 UTC).
 
-- **Way 3511**: £177 a month at £50 a bet, £218 uncapped; 507 of 100 forward paper orders, +5.6 per £100; gate numbers met, needs Peter. Lay both teams to score when it is priced a 40-50% chance, ten minutes before the off, hold to...
+- **Way 3511**: £177 a month at £50 a bet, £218 uncapped; 509 of 100 forward paper orders, +5.7 per £100; gate numbers met, needs Peter. Lay both teams to score when it is priced a 40-50% chance, ten minutes before the off, hold to...
 - **M765-FB1**: £49 a month at £50 a bet, £52 uncapped; 53 of 100 forward paper orders, +10.2 per £100. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
 - **M765-FB3**: £8 a month at £50 a bet, £8 uncapped; 1 of 100 forward paper orders, too early to read. Back over 1.5 goals in play, minutes 55-59 when the score is 0-0, before the off it was fav...
 - **L2-U25-LAYOFFER**: £1,320 a month at £50 a bet, £1,808 uncapped (its own lane's count, not in the total); 36 of 100 forward paper orders, +3.7 per £100. Three minutes after a football goal that puts one team a goal ahead, offer a lay of Under 2.5...
@@ -33,7 +33,7 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 
 - **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 21 scored days, after a LOW call goals came 7.2 points less often than normal (41,474 calls), after a HIGH +4.6 points (85,927), after a HIGH from minute 75 +11.8 points (11,879). A scorecard, not money: it earns only through the rules that read it.
 
-- **Improver, 11 Dec (rule 755, day 10). 1 kept of 8 tries (135 since 2 Dec): a repair to the tennis offer map.** It used the late-match fill rate at every minute; fixed, fill error down 1.3% on unseen days, no new hills. Goal signal v3 still BEATS the calibrated 1-second over/under 2.5 price (937 matches, -0.0085), minute 0-15 still WORSE. Back-test targets (goal signal recalibrated, football match odds in play): six tries, all level. GV3-OU25-BACK keeps losing because the signal's gain is smaller than the price gap and commission: -18.3 per £100 taken on 953, 2.8 standard errors under its test (stops at 3). Racing in-play place lay at 2-3: 49 of 49 orders match the tape, but 21 prices are gone inside Betfair's delay; watched only.
+- **Improver, 12 Dec (rule 755, day 11). 0 kept of 6 tries (141 since 2 Dec).** Repaired: the goal signal's 1-second yardstick had been losing its oldest day every morning (the price table keeps ~14 days); restored to 21 days and fixed. Goal signal v3 BEATS the calibrated 1-second over/under 2.5 price (1,231 matches, -0.0067); minute 0-15 now level. Pre-match expected goals as a v3 input (job 810): level, frozen. Back-test targets: both frozen fixes level on 11 Dec. GV3-OU25-BACK: the signal's gain is smaller than the spread plus commission; 2.67 standard errors under its test (stops at 3). Racing in-play place lay: 64 of 64 orders match the tape, about +£1 after Betfair's delay; watched only.
 - **Goal signal v3.1 forward from 2 Dec (10 days, 102,980 calls; points against v3's fixed normal):** v3.1 LOW +14.4 (20,807), HIGH +9.9 (43,754), late HIGH +10.8 (5,313); v3 on the same calls LOW +14.9 (20,379), HIGH +9.6 (38,080), late HIGH +10.1 (4,825).
 - **Fair price, off-stream watch (FP-OFF; STOPPED by rule 755 on 3 Dec 19:47, no BEATS split, takes no new paper orders; record kept):** 0 bets on 0 days, no settled day yet; measured 17 Nov-2 Dec +63.1 per £100 on 561 (range crosses zero; mostly backs at 10-100).
 
