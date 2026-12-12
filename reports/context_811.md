@@ -1,3 +1,4 @@
+**Live: nothing new from this job. Real money £0. No new paper rule, because nothing cleared, so it adds £0 a month at £50 and £0 uncapped. Running now: context on every back-test, the nightly context refresh and chaser check 12.**
 # Ideas in combination: league, form, line-ups, manager changes (job 811, 12 Dec 2026)
 Must-haves that don't fully apply: 2 (no goal signal exists for 2019-26, so history tests use the price and context only; the back-tester uses signal, fair price and context together on recorded days), 7 (football only; job 812 is adding racing context in the same module), 5 (history is last traded price: ideas only, never £; the line-up test is at real prices).
 
