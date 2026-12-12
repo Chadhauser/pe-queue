@@ -6,7 +6,7 @@ Golden check: UNVERIFIED (rule 799a: map765: 56 of 59 on 13 days agree with the 
 
 Outside data (812): used by 0 of 29 rules; missing: racing: headgear, sectional times, non-runner times, cards and results 6-11 Dec (lost); greyhounds: sectionals and early pace, cards for about 6 of 10 British meetings a day; tennis: point-by-point, ITF results, rankings after Sep 2026; cricket: weather; golf: strokes gained by category, weather, full tee-time draw; other sports: everything. Detail: reports/outside_812.md.
 
-Shape (821): 1,098 teams profiled; shape beats price on nothing yet (closest: home side leads at some point); used by 0 plans as proof, shown on the card for every fixture (reports/shape_821.md, 12 Dec 12:53 UTC)
+Shape (821): 1,098 teams profiled; shape beats price on nothing yet (closest: home side leads at some point); used by 0 plans as proof (1 plan cell clears on history prices, handed to 819 for forward paper); shown on the card for every fixture (reports/shape_821.md, 12 Dec 13:32 UTC)
 
 Game plans: 85 issued today, 2 plan types on paper, record £0 (0 settled); best plan worth £0 a month (best unproven £0, not clear of luck)
 
