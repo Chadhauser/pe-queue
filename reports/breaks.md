@@ -665,3 +665,4 @@ Golden check: UNVERIFIED (rule 799a: no golden orders built for this test).
 2026-12-11T03:40 BREAK: research session over the 3 GB memory line on 2026-12-10 (snapshot-bash-1796871144394-k7wlcu.sh, 3.07 GB): research must work in blocks under 2.5 GB (nightly email, 795)
 2026-12-11T11:28 BREAK: placer (dry) stopped for the UK day 2026-12-11: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
 2026-12-11T19:20 BREAK: darts silent 6 hours on ip_tape;
+2026-12-12T03:20 BREAK: golf silent 6 hours on ip_tape;
