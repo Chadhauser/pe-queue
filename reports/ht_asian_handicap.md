@@ -1,7 +1,8 @@
+**Live: £0 real (money off). On forward PAPER from 12 Dec 2026: 1 Asian handicap candidate, "AH cold side", worth about £204 a month at the £50 cap (£269 uncapped) IF history holds on the tape: UNVERIFIED, not clear of the luck line.**
 # Asian handicap: recorded, settled, tested (head trader job, 12 Dec 2026)
-Standing orders not met yet, and why: **golden orders 0 of 20** (today is the first recorded day with the line, so every £ below is UNVERIFIED history at football-data's quoted Betfair close, not tape); **goal signal on history = none** (it is an in-play signal; history is pre-match only; used on recorded days); **line-ups / manager change not in the history context** (line-ups held from 24 Nov only; used on recorded days).
+Standing orders not met yet, and why: **golden orders 0 of 20** (today is the first recorded day with the line, so every £ is UNVERIFIED history at football-data's quoted Betfair close, not tape); **goal signal on history = none** (it is an in-play signal and the history is pre-match only; it is used on recorded days); **line-ups / manager change not in the history context** (line-ups held from 24 Nov only; used on recorded days).
 
-**Bottom line: live £0 real (money off). On forward PAPER from 12 Dec: 1 candidate, "AH cold side": back the side in worse form on the main Asian handicap line before the off. It would be worth about £200 a month at the £50 cap (£270 uncapped) IF history holds on the tape. It is NOT clear of the luck line.** Everything else in Asian handicap is priced right at the close.
+Bottom line: the candidate backs the side in worse form on the main Asian handicap line before the off. Everything else in Asian handicap is priced right at the close.
 
 | Job | State (12 Dec 07:40 UTC) | Proof |
 |---|---|---|
