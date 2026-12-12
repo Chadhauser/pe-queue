@@ -1,4 +1,4 @@
-# Gate 800: orders blocked by the goal signal (judged daily, rule 799b) - 12 Dec 2026 10:04 UTC
+# Gate 800: orders blocked by the goal signal (judged daily, rule 799b) - 12 Dec 2026 11:04 UTC
 
 Golden check: golden orders 20 of 20 (rule 799a: gate800: 20 of 20 on 5 days, checked 2026-12-10).
 
