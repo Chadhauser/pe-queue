@@ -80,3 +80,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 810 queued (two-slot queue) 17:30 UTC 11 Dec: season session alive: 2 | racing 809 alive: 0 | queue: 2026-12-11 17:28:02 alive 1 queued 0 started 0 
 811 queued (two-slot queue) 06:22 UTC 12 Dec: context session alive: 0 | season 810 alive: 0 | must-haves lines: 11
 812 queued 06:31 UTC 12 Dec: football context 811 alive: 2 | other sports 812 alive: 0 | queue: 2026-12-12 06:30:02 alive 1 queued 2 started 0  | must-haves lines: 12
+813 started 06:40 UTC 12 Dec: head trader alive: 1 | daily timer: set 04:30 UTC | football context alive: 2 | other sports alive: 2 | queue: 2026-12-12 06:40:01 alive 3 queued 0 started 0  | must-haves lines: 14
