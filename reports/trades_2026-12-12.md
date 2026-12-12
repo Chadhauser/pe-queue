@@ -8,7 +8,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 6 rules on paper, 243 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 251 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -51,17 +51,17 @@ Search book: 6 rules on paper, 243 settled today; 1 promoted to the shortlist so
 | football | 14:58 | AFC Totton v Farnham Town | Under 2.5 Goals | lay | taken | 2.58 | £4.00 | won | +£3.92 | 9082 | bet | pre-match \| - \| - |
 | football | 14:58 | Scunthorpe v Hebburn Town | Under 2.5 Goals | lay | taken | 2.68 | £8.36 | won | +£8.19 | 9082 | bet | pre-match \| - \| - |
 | football | 14:58 | Morecambe v Tamworth FC | Under 2.5 Goals | lay | taken | 2.74 | £5.21 | won | +£5.11 | 9082 | bet | pre-match \| -1.4 \| - |
-| football | 14:58 | Boreham Wood v Salisbury City | Under 2.5 Goals | lay | taken | 3.30 | £21.74 | won | +£21.30 | 9082 | bet | pre-match \| - \| - |
 | football | 14:58 | Slough Town v Billericay Town | Under 2.5 Goals | lay | taken | 3.25 | £3.25 | won | +£3.19 | 9082 | bet | pre-match \| +0.1 \| - |
 | football | 14:58 | Hartlepool v Ashton Utd | Under 2.5 Goals | lay | taken | 2.94 | £6.08 | won | +£5.96 | 9082 | bet | pre-match \| - \| - |
+| football | 14:58 | Boreham Wood v Salisbury City | Under 2.5 Goals | lay | taken | 3.30 | £21.74 | won | +£21.30 | 9082 | bet | pre-match \| - \| - |
 | football | 14:58 | Carlisle v Southport | Under 2.5 Goals | lay | taken | 3.35 | £17.00 | won | +£16.66 | 9082 | bet | pre-match \| - \| - |
 | football | 14:58 | Cardiff v Southampton | Under 2.5 Goals | lay | taken | 3.55 | £19.61 | won | +£19.22 | 9082 | bet | pre-match \| -1.1 \| - |
 | football | 14:58 | AFC Fylde v FC Halifax Town | Under 2.5 Goals | lay | taken | 3.10 | £4.57 | won | +£4.48 | 9082 | bet | pre-match \| -1.8 \| - |
 | football | 14:58 | Luton v Wigan | Under 2.5 Goals | lay | taken | 2.54 | £23.12 | won | +£22.66 | 9082 | bet | pre-match \| -0.3 \| - |
+| football | 15:28 | Algeciras v CD Teruel | Over 2.5 Goals | lay | taken | 2.66 | £9.67 | lost | -£16.05 | 9082 | bet | pre-match \| +1.2 \| - |
+| football | 15:28 | Hapoel Ramat Gan v Maccabi Haifa | Under 2.5 Goals | lay | taken | 2.82 | £16.44 | lost | -£29.92 | 9082 | bet | pre-match \| - \| - |
 | football | 15:28 | Al Wasl v Al Sharjah | Under 2.5 Goals | lay | taken | 2.62 | £16.32 | lost | -£26.44 | 9082 | bet | pre-match \| - \| - |
 | football | 15:28 | FC Utrecht v Fortuna Sittard | Under 2.5 Goals | lay | taken | 2.56 | £32.05 | lost | -£50.00 | 9082 | bet | pre-match \| -2.5 \| - |
-| football | 15:28 | Hapoel Ramat Gan v Maccabi Haifa | Under 2.5 Goals | lay | taken | 2.82 | £16.44 | lost | -£29.92 | 9082 | bet | pre-match \| - \| - |
-| football | 15:28 | Algeciras v CD Teruel | Over 2.5 Goals | lay | taken | 2.66 | £9.67 | lost | -£16.05 | 9082 | bet | pre-match \| +1.2 \| - |
 | football | 15:30 | Omonia 29th May v Digenis Ypsona | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 924 | bet | none \| - \| - |
 | football | 15:32 | Mantova v Benevento | Under 2.5 Goals | back | taken | 1.11 | £50.00 | won | +£5.39 | 924 | bet | LOW 12% (34s) \| - \| - |
 | football | 15:32 | HNK Gorica v NK Istra | Under 2.5 Goals | back | taken | 1.24 | £50.00 | won | +£11.76 | 924 | bet | NORMAL 24% (36s) \| +0.5 \| - |
@@ -83,14 +83,16 @@ Search book: 6 rules on paper, 243 settled today; 1 promoted to the shortlist so
 | football | 17:03 | FC Utrecht v Fortuna Sittard | Under 2.5 Goals | back | taken | 1.23 | £50.00 | won | +£11.27 | 924 | bet | NORMAL 20% (33s) \| -4.0 \| - |
 | football | 17:28 | Man City v Chelsea | Under 2.5 Goals | lay | taken | 2.92 | £26.04 | open | - | 9082 | bet | pre-match \| -1.7 \| - |
 | football | 17:43 | Heerenveen v Go Ahead Eagles | Under 2.5 Goals | lay | taken | 3.20 | £22.73 | open | - | 9082 | bet | pre-match \| -1.8 \| - |
-| football | 18:02 | Levadiakos v Asteras Tripolis | Under 2.5 Goals | back | taken | 1.15 | £50.00 | open | - | 924 | bet | not stamped yet |
-| football | 18:11 | AC Ospitaletto v Giana Erminio | Under 2.5 Goals | back | taken | 1.04 | £2.55 | open | - | 924 | bet | not stamped yet |
+| football | 18:02 | Levadiakos v Asteras Tripolis | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | NORMAL 17% (10s) \| +2.3 \| - |
+| football | 18:11 | AC Ospitaletto v Giana Erminio | Under 2.5 Goals | back | taken | 1.04 | £2.55 | won | +£0.10 | 924 | bet | LOW 19% (7s) \| -10.2 \| - |
+| football | 18:28 | Rapid Vienna v SV Ried | Under 2.5 Goals | lay | taken | 3.85 | £17.54 | open | - | 9082 | bet | pre-match \| -0.7 \| - |
+| football | 18:31 | Lecce v Sassuolo | Under 2.5 Goals | back | taken | 1.19 | £50.00 | open | - | 924 | bet | NORMAL 23% (25s) \| - \| - |
 
-Today's total: -£16.70 on 69 settled of 73 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£9.25 on 71 settled of 75 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£778.31 on 243 settled, £8,954 staked (-8.7 per £100), 23 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,146.90 on 4,600 settled, £141,451 staked (-7.2 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 17 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£727.40 on 251 settled, £9,275 staked (-7.8 per £100), 17 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,095.99 on 4,608 settled, £141,772 staked (-7.1 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 17 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£778.31 on 243 settled bets, each bet once.
+Search book day figure (body only, order 801): -£727.40 on 251 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
