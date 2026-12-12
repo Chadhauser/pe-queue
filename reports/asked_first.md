@@ -1,6 +1,6 @@
-BROKEN NOW: gridrec (last output 7 h 0 min ago (limit 420 min))
-As of 12 Dec 18:47 UK. The asker checks 101 things every 5 min, plus 51 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 3.0 GB at 12:11Z; biggest process 3.6 GB (python3, killed) at 06:48Z; kills: 0 server-wide, 6 inside a capped box (last 12:18Z python3 2.4 GB in its box); swap 1.8 GB. Research is capped at 10 GB (order 741).
+BROKEN NOW: gridrec (last output 7 h 10 min ago (limit 420 min))
+As of 12 Dec 18:57 UK. The asker checks 101 things every 5 min, plus 51 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 3.0 GB at 12:11Z; biggest process 3.6 GB (python3, killed) at 06:48Z; kills: 0 server-wide, 6 inside a capped box (last 12:18Z python3 2.4 GB in its box); swap 1.9 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 17 breakdowns (4 critical, 13 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: backtest_idea 118 min. Missed target: backtest_idea (fixed after 118.0 min (target 60)); backtest_target (fixed after 118.0 min (target 60)).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): espn.
 Daily (the last line of each day; today updates every pass):
@@ -25,13 +25,13 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- gridrec [first seen 12 Dec 18:46, new]: last output 7 h 0 min ago (limit 420 min). Tried: fix_tried: ran its restart command: nohup setsid /root/pe-sports/grid/run_grid_recorded.sh  / fix_tried: ran its restart command: nohup setsid /root/pe-sports/grid/run_grid_recorded.sh  / fix_tried: ran its restart command: nohup setsid /root/pe-sports/grid/run_grid_recorded.sh  / fix_tried: ran its restart command: nohup setsid /root/pe-sports/grid/run_grid_recorded.sh . Next: restarted, checking it came back.
+- gridrec [first seen 12 Dec 18:46, new]: last output 7 h 10 min ago (limit 420 min). Tried: fix_tried: ran its restart command: nohup setsid /root/pe-sports/grid/run_grid_recorded.sh  / fix_tried: ran its restart command: nohup setsid /root/pe-sports/grid/run_grid_recorded.sh  / fix_tried: ran its restart command: nohup setsid /root/pe-sports/grid/run_grid_recorded.sh  / fix_tried: ran its restart command: nohup setsid /root/pe-sports/grid/run_grid_recorded.sh . Next: restarted, checking it came back.
 
 NEXT 3 HOURS
-- football: 27 events start (first 19:00). Recorded now, of those inside each feed's window: fast stream 24/24; order book 27/27; extra market types 11/11
+- football: 27 events start (first 19:00). Recorded now, of those inside each feed's window: fast stream 24/24; order book 27/27; extra market types 18/18
 - racing: 1 events start (first 19:15). Recorded now, of those inside each feed's window: racing recorder 1/1
 - tennis: 3 events start (first 19:30). Recorded now, of those inside each feed's window: tennis prices 3/3
-- In play now (football match odds): fast stream 21/21; order book 21/21
+- In play now (football match odds): fast stream 20/21; order book 21/21
 - For information (they do not list every match): Smarkets 0/27; Matchbook 11/27; live facts 23/23
 - Kick-offs in the last 3 h: 50 of 50 football matches had a stream price at the off (49 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
@@ -48,4 +48,4 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 48/100 connections, up since 12 Dec 05:32; disk 519 GB free; memory 13.0 GB free; clock synced yes (+0.3 s v Betfair); Betfair login 16:26.
+Checks: database 51/100 connections, up since 12 Dec 05:32; disk 519 GB free; memory 12.9 GB free; clock synced yes (+0.3 s v Betfair); Betfair login 16:26.
