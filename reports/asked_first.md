@@ -1,14 +1,15 @@
-BROKEN NOW: backtest_target (last output 27 h 49 min ago (limit 1500 min)); brain_stats (last output 70 min ago (limit 30 min while events are on))
-As of 12 Dec 23:37 UK. The asker checks 101 things every 5 min, plus 51 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+BROKEN NOW: backtest_target (last output 28 h 9 min ago (limit 1500 min))
+As of 12 Dec 23:57 UK. The asker checks 101 things every 5 min, plus 51 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 3.0 GB at 12:11Z; biggest process 3.6 GB (python3, killed) at 06:48Z; kills: 0 server-wide, 6 inside a capped box (last 12:18Z python3 2.4 GB in its box); swap 2.2 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 16 breakdowns (4 critical, 12 minor; 16 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: gridrec 48 min. Missed target: none.
+LAST 24 H: 16 breakdowns (4 critical, 12 minor; 18 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: gridrec 48 min. Missed target: none.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): espn, tennisscore.
 Daily (the last line of each day; today updates every pass):
-- Sat 12 Dec: 16 breakdowns (4 critical, 12 minor; 16 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: gridrec 48 min. Missed target: none.
+- Sat 12 Dec: 16 breakdowns (4 critical, 12 minor; 18 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: gridrec 48 min. Missed target: none.
 - Fri 11 Dec: 11 breakdowns (1 critical, 10 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 42, order book 1, live events 0, ESPN facts 0. Slowest fix: backtest_idea 118 min. Missed target: backtest_idea (fixed after 118.0 min (target 60)); backtest_target (fixed after 118.0 min (target 60)).
 - Thu 10 Dec: 10 breakdowns (2 critical, 8 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 7, live events 1, ESPN facts 0. Slowest fix: gridrec 41 min. Missed target: none.
 
 FIXED WITHOUT YOU (last 24 h)
+- Goal brain live stats collector [minor]: broke 23:30, noticed 23:35, first fix 23:35, fixed 23:45 by a restart. On target.
 - Recorded-prices grid [minor]: broke 18:21, noticed 18:46, first fix 18:47, fixed 19:10 by a restart. On target.
 - Betfair settling every 15 min [critical]: broke 16:32, noticed 16:35, first fix 16:36, fixed 16:37 by a restart. On target.
 - Betfair settling every 15 min [critical]: broke 15:26, noticed 15:29, first fix 15:30, fixed 15:30 by a restart. On target.
@@ -16,8 +17,7 @@ FIXED WITHOUT YOU (last 24 h)
 - Shape table: how each football side's matches unfold [minor]: broke 12:50, noticed 12:50, first fix 12:50, fixed 13:20 by a repair session. On target.
 - Game plans: issues a plan per football match every 15 min [minor]: broke 12:35, noticed 12:35, first fix 12:35, fixed 12:50 by a restart. On target.
 - Betfair settling every 15 min [critical]: broke 12:09, noticed 12:12, first fix 12:13, fixed 12:13 by a restart. On target.
-- Recorded-prices grid [minor]: broke 11:01, noticed 11:26, first fix 11:27, fixed 11:37 by a restart. On target.
-- 16 alarms were a recorder with nothing to record (idle), closed with no action and no data lost (not listed).
+- 18 alarms were a recorder with nothing to record (idle), closed with no action and no data lost (not listed).
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 - 762 (05 Dec): desk was shown broken 37 h. It was running (heartbeat fresh); its only live rule, FADE, was stopped on 3 Dec by rule 755.
   Now shown as paused on purpose. It goes back to normal checks by itself when FADE leaves STOPPED_755.txt. No data lost; only the Friday email and team table read its old FADE rows.
@@ -26,15 +26,15 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- brain_stats [first seen 12 Dec 23:35, new]: last output 70 min ago (limit 30 min while events are on). Tried: fix_tried: stopped its python process [2949706] so its own wrapper starts it fresh (new dat. Next: restarted, checking it came back.
+- none
 - 1 escalated earlier and asked once (not repeated): see watch.failures (python3 /root/pe-watchman/ledger.py show)
 
 NEXT 3 HOURS
 - football: 8 events start (first 00:00). Recorded now, of those inside each feed's window: fast stream 5/5; order book 8/8; extra market types 3/3
 - tennis: 1 events start (first 02:00). Recorded now, of those inside each feed's window: tennis prices 1/1
 - cricket: 1 events start (first 02:20). Recorded now, of those inside each feed's window: cricket prices 1/1
-- In play now (football match odds): fast stream 2/2; order book 2/2
-- For information (they do not list every match): Smarkets 0/8; Matchbook 2/8; live facts 3/3
+- In play now (football match odds): fast stream 1/1; order book 1/1
+- For information (they do not list every match): Smarkets 0/8; Matchbook 2/8; live facts 5/5
 - Kick-offs in the last 3 h: 5 of 5 football matches had a stream price at the off (5 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
