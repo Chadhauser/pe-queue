@@ -8,7 +8,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 8 rules on paper, 35 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 8 rules on paper, 51 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -20,16 +20,16 @@ Search book: 8 rules on paper, 35 settled today; 1 promoted to the shortlist so 
 | football | 04:20 | Kofu v Blaublitz Akita | Yes | lay | taken | 2.10 | £5.78 | lost | -£6.36 | 3511 | bet | pre-match \| +2.1 \| - |
 | football | 04:50 | Cerezo Osaka v FC Machida | No | lay | taken | 2.18 | £42.37 | won | +£41.53 | 3511 | bet | pre-match \| -4.4 \| - |
 | football | 04:50 | Fujieda Myfc v Tochigi Uva FC | No | lay | taken | 2.48 | £13.00 | lost | -£19.24 | 3511 | bet | pre-match \| -4.3 \| - |
+| football | 04:50 | Thespakusatsu Gunma v Tottori | No | lay | taken | 2.14 | £43.86 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
 | football | 04:50 | Mio Biwako Shiga v Nagano Parceiro | No | lay | taken | 2.16 | £43.10 | lost | -£50.00 | 3511 | bet | pre-match \| -3.5 \| - |
-| football | 04:50 | Gwangju FC v Seoul E-Land FC | No | lay | taken | 2.22 | £40.98 | won | +£40.16 | 3511 | bet | pre-match \| -7.9 \| - |
 | football | 04:50 | Tosu v Yokohama FC | No | lay | taken | 2.34 | £37.31 | won | +£36.57 | 3511 | bet | pre-match \| -4.7 \| - |
 | football | 04:50 | Oita v Tegevajaro Miyazaki | No | lay | taken | 2.06 | £47.17 | won | +£46.23 | 3511 | bet | pre-match \| - \| - |
-| football | 04:50 | Thespakusatsu Gunma v Tottori | No | lay | taken | 2.14 | £43.86 | lost | -£50.00 | 3511 | bet | pre-match \| - \| - |
+| football | 04:50 | Gwangju FC v Seoul E-Land FC | No | lay | taken | 2.22 | £40.98 | won | +£40.16 | 3511 | bet | pre-match \| -7.9 \| - |
 | football | 04:58 | Kitakyushu v Fukushima Utd | Under 2.5 Goals | lay | taken | 2.60 | £31.25 | won | +£30.62 | 9082 | bet | pre-match \| - \| - |
 | football | 05:31 | Briobecca Urayasu SC v Yokogawa Musashino | Under 2.5 Goals | back | taken | 1.11 | £50.00 | won | +£5.39 | 924 | bet | none \| - \| - |
 | football | 05:31 | Auckland FC v Sydney FC | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | NORMAL 25% (28s) \| +1.6 \| - |
-| football | 05:50 | Canberra United (W) v Wellington Phoenix (W) | No | lay | taken | 2.44 | £34.72 | lost | -£50.00 | 3511 | bet | pre-match \| -6.3 \| - |
 | football | 05:50 | FC Osaka v Sagamihara | No | lay | taken | 2.38 | £36.23 | won | +£35.51 | 3511 | bet | pre-match \| -4.8 \| - |
+| football | 05:50 | Canberra United (W) v Wellington Phoenix (W) | No | lay | taken | 2.44 | £34.72 | lost | -£50.00 | 3511 | bet | pre-match \| -6.3 \| - |
 | football | 05:58 | FC Ryukyu v Nara Club | Under 2.5 Goals | lay | taken | 2.58 | £6.30 | won | +£6.17 | 9082 | bet | pre-match \| - \| - |
 | football | 06:32 | Gwangju FC v Seoul E-Land FC | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | NORMAL 23% (26s) \| -0.8 \| - |
 | football | 06:34 | Thespakusatsu Gunma v Tottori | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 26% (31s) \| +0.3 \| - |
@@ -45,45 +45,64 @@ Search book: 8 rules on paper, 35 settled today; 1 promoted to the shortlist so 
 | football | 08:50 | Perth Glory (W) v Melbourne City (W) | Yes | lay | taken | 2.10 | £4.74 | won | +£4.65 | 3511 | bet | pre-match \| -3.5 \| - |
 | football | 08:50 | FC Metaloglobus Bucures v CS Gloria 2018 Bistrita | No | lay | taken | 2.16 | £38.60 | won | +£37.83 | 3511 | bet | pre-match \| - \| - |
 | football | 08:50 | CSC 1599 Selimbar v ACS Fotbal Club Bacau | Yes | lay | taken | 2.08 | £24.81 | won | +£24.31 | 3511 | bet | pre-match \| - \| - |
-| football | 09:50 | Metalul Buzau v CSM Scolar Resita | Yes | lay | taken | 2.10 | £35.29 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 09:50 | Termez Surkhon v Olimpik Mobiuz | No | lay | taken | 2.18 | £42.37 | open | - | 3511 | bet | pre-match \| -5.0 \| - |
-| football | 09:58 | Sampdoria U20 v Venezia U19 | Under 2.5 Goals | lay | taken | 3.50 | £7.78 | open | - | 9082 | bet | pre-match \| - \| - |
+| football | 09:50 | Metalul Buzau v CSM Scolar Resita | Yes | lay | taken | 2.10 | £35.29 | won | +£34.58 | 3511 | bet | pre-match \| - \| - |
+| football | 09:50 | Termez Surkhon v Olimpik Mobiuz | No | lay | taken | 2.18 | £42.37 | lost | -£50.00 | 3511 | bet | pre-match \| -5.0 \| - |
+| football | 09:58 | Sampdoria U20 v Venezia U19 | Under 2.5 Goals | lay | taken | 3.50 | £7.78 | lost | -£19.45 | 9082 | bet | pre-match \| - \| - |
 | football | 10:00 | PSPS Pekanbaru v Semen Padang | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | none \| - \| - |
-| football | 10:20 | Erzurum BB v Kasimpasa | No | lay | taken | 2.28 | £3.56 | open | - | 3511 | bet | pre-match \| -7.0 \| - |
-| football | 10:20 | Sivasspor v Fatih Karagumruk Istanbul | No | lay | taken | 2.22 | £40.98 | open | - | 3511 | bet | pre-match \| -5.8 \| - |
-| football | 10:20 | Sardarapat FC v FC Shirak | No | lay | taken | 2.46 | £34.25 | open | - | 3511 | bet | pre-match \| -6.9 \| - |
-| football | 10:50 | Vardar Skopje v FK Skopje | Yes | lay | taken | 2.26 | £22.63 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 10:50 | Mathare United FC v Nairobi United | Yes | lay | taken | 2.32 | £21.65 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 10:20 | Sivasspor v Fatih Karagumruk Istanbul | No | lay | taken | 2.22 | £40.98 | won | +£40.16 | 3511 | bet | pre-match \| -5.8 \| - |
+| football | 10:20 | Erzurum BB v Kasimpasa | No | lay | taken | 2.28 | £3.56 | lost | -£4.56 | 3511 | bet | pre-match \| -7.0 \| - |
+| football | 10:20 | Sardarapat FC v FC Shirak | No | lay | taken | 2.46 | £34.25 | lost | -£50.00 | 3511 | bet | pre-match \| -6.9 \| - |
+| football | 10:50 | Hai Phong v Bac Ninh FC | No | lay | taken | 2.14 | £43.86 | won | +£42.98 | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Wycombe Wanderers U21 v Hull City U21 | No | lay | taken | 2.40 | £35.71 | won | +£35.00 | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Hong Linh Ha Tinh v SHB Da Nang | Yes | lay | taken | 2.22 | £10.10 | lost | -£12.32 | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | FC Urartu v BKMA Yerevan | No | lay | taken | 2.22 | £40.98 | won | +£40.16 | 3511 | bet | pre-match \| - \| - |
+| football | 10:50 | Mathare United FC v Nairobi United | Yes | lay | taken | 2.32 | £21.65 | lost | -£28.58 | 3511 | bet | pre-match \| - \| - |
 | football | 10:50 | Lamphun Warrior v Prachuap | No | lay | taken | 2.34 | £37.31 | won | +£36.57 | 3511 | bet | pre-match \| - \| - |
 | football | 10:50 | Phrae United v Satun United FC | No | lay | taken | 2.10 | £44.17 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 10:50 | Wycombe Wanderers U21 v Hull City U21 | No | lay | taken | 2.40 | £35.71 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 10:50 | Hong Linh Ha Tinh v SHB Da Nang | Yes | lay | taken | 2.22 | £10.10 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 10:50 | FC Urartu v BKMA Yerevan | No | lay | taken | 2.22 | £40.98 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 10:50 | Feirense v Leiria | No | lay | taken | 2.14 | £43.86 | open | - | 3511 | bet | pre-match \| -6.1 \| - |
 | football | 10:50 | LNZ-Lebedyn v FC Bukovyna | No | lay | taken | 2.06 | £47.17 | open | - | 3511 | bet | pre-match \| -5.6 \| - |
-| football | 10:50 | Hai Phong v Bac Ninh FC | No | lay | taken | 2.14 | £43.86 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 11:20 | Songkla FC v Chanthaburi FC | No | lay | taken | 2.14 | £2.10 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 11:20 | Sukhothai v Chiangrai Utd | No | lay | taken | 2.40 | £9.34 | open | - | 3511 | bet | pre-match \| -8.4 \| - |
+| football | 10:50 | Vardar Skopje v FK Skopje | Yes | lay | taken | 2.26 | £22.63 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 11:20 | Dunav Ruse v Lokomotiv Sofia | No | lay | taken | 2.18 | £42.37 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 11:20 | Slaven Belupo v Rudes | No | lay | taken | 2.20 | £41.67 | open | - | 3511 | bet | pre-match \| -7.2 \| - |
-| football | 11:50 | Hertha Berlin v SV Darmstadt | No | lay | taken | 2.36 | £36.76 | open | - | 3511 | bet | pre-match \| -1.9 \| - |
+| football | 11:20 | Songkla FC v Chanthaburi FC | No | lay | taken | 2.14 | £2.10 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 11:20 | Slaven Belupo v Rudes | No | lay | taken | 2.20 | £41.67 | won | +£40.83 | 3511 | bet | pre-match \| -7.2 \| - |
+| football | 11:20 | Sukhothai v Chiangrai Utd | No | lay | taken | 2.40 | £9.34 | won | +£9.15 | 3511 | bet | pre-match \| -8.4 \| - |
 | football | 11:50 | Ulinzi Stars v KCB | Yes | lay | taken | 2.60 | £19.73 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 11:50 | Hertha Berlin v SV Darmstadt | No | lay | taken | 2.36 | £36.76 | open | - | 3511 | bet | pre-match \| -1.9 \| - |
 | football | 11:50 | Migori Youth v Muranga Seal | Yes | lay | taken | 2.60 | £20.37 | open | - | 3511 | bet | pre-match \| - \| - |
-| football | 11:50 | Khonkaen v Nongbua Pitchaya FC | No | lay | taken | 2.58 | £27.32 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 11:50 | KF Ballkani v KF Llapi | No | lay | taken | 2.34 | £15.19 | open | - | 3511 | bet | pre-match \| - \| - |
 | football | 11:50 | FC Cartagena v Atletico Madrid II | No | lay | taken | 2.56 | £32.05 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 11:50 | Khonkaen v Nongbua Pitchaya FC | No | lay | taken | 2.58 | £27.32 | won | +£26.77 | 3511 | bet | pre-match \| - \| - |
+| football | 11:58 | Ulinzi Stars v KCB | Over 2.5 Goals | lay | taken | 3.20 | £4.00 | open | - | 9082 | bet | pre-match \| - \| - |
+| football | 11:58 | Port FC v Ratchaburi | Under 2.5 Goals | lay | taken | 2.62 | £25.04 | open | - | 9082 | bet | pre-match \| -2.2 \| - |
+| football | 11:58 | FC Cartagena v Atletico Madrid II | Under 2.5 Goals | lay | taken | 2.64 | £3.00 | open | - | 9082 | bet | pre-match \| -6.1 \| - |
 | football | 11:58 | Hertha Berlin v SV Darmstadt | Under 2.5 Goals | lay | taken | 3.35 | £21.28 | open | - | 9082 | bet | pre-match \| -1.2 \| - |
 | football | 11:58 | Persija Jakarta v Bali Utd Pusam | Under 2.5 Goals | lay | taken | 2.80 | £10.06 | open | - | 9082 | bet | pre-match \| - \| - |
-| football | 11:58 | Port FC v Ratchaburi | Under 2.5 Goals | lay | taken | 2.62 | £25.04 | open | - | 9082 | bet | pre-match \| -2.2 \| - |
-| football | 11:58 | Ulinzi Stars v KCB | Over 2.5 Goals | lay | taken | 3.20 | £4.00 | open | - | 9082 | bet | pre-match \| - \| - |
-| football | 11:58 | Khonkaen v Nongbua Pitchaya FC | Under 2.5 Goals | lay | taken | 2.58 | £3.33 | open | - | 9082 | bet | pre-match \| - \| - |
-| football | 11:58 | FC Cartagena v Atletico Madrid II | Under 2.5 Goals | lay | taken | 2.64 | £3.00 | open | - | 9082 | bet | pre-match \| -6.1 \| - |
-| football | 12:02 | Keciorengucu v Mardin Buyuksehir Belediyespor | Under 2.5 Goals | back | taken | 1.22 | £50.00 | open | - | 924 | bet | not stamped yet |
-| football | 12:05 | Nottm Forest (W) v Sunderland (W) | No | lay | taken | 2.40 | £35.71 | open | - | 3511 | bet | not stamped yet |
+| football | 11:58 | Khonkaen v Nongbua Pitchaya FC | Under 2.5 Goals | lay | taken | 2.58 | £3.33 | won | +£3.26 | 9082 | bet | pre-match \| - \| - |
+| football | 12:02 | Keciorengucu v Mardin Buyuksehir Belediyespor | Under 2.5 Goals | back | taken | 1.22 | £50.00 | won | +£10.78 | 924 | bet | NORMAL 19% (23s) \| -6.9 \| - |
+| football | 12:05 | Nottm Forest (W) v Sunderland (W) | No | lay | taken | 2.40 | £35.71 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 12:20 | Stevenage v Stockport | No | lay | taken | 2.18 | £42.37 | open | - | 3511 | bet | pre-match \| -5.4 \| - |
+| football | 12:20 | Burton Albion v Reading | No | lay | taken | 2.34 | £37.31 | open | - | 3511 | bet | pre-match \| -3.5 \| - |
+| football | 12:20 | Preston v Middlesbrough | No | lay | taken | 2.20 | £8.49 | open | - | 3511 | bet | pre-match \| -3.6 \| - |
+| football | 12:20 | Stoke v West Brom | Yes | lay | taken | 2.12 | £16.94 | open | - | 3511 | bet | pre-match \| +8.3 \| - |
+| football | 12:20 | Ayutthaya United v Buriram Utd | No | lay | taken | 2.46 | £34.25 | open | - | 3511 | bet | pre-match \| -4.7 \| - |
+| football | 12:20 | Selangor FA v Negeri Sembilan | Yes | lay | taken | 2.16 | £43.10 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 12:20 | KF Laci v KF Tirana | Yes | lay | taken | 2.24 | £10.12 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 12:20 | Nakhon Ratchasima v Kasetsart FC | No | lay | taken | 2.32 | £37.88 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 12:20 | Stoke v West Brom | George Hirst | back | taken | 7.20 | £41.94 | open | - | 67516 | bet | pre-match \| - \| - |
+| football | 12:28 | Preston v Middlesbrough | Under 2.5 Goals | lay | taken | 2.56 | £5.86 | open | - | 9082 | bet | pre-match \| -0.8 \| - |
+| football | 12:28 | Stoke v West Brom | Over 2.5 Goals | lay | taken | 2.80 | £27.78 | open | - | 9082 | bet | pre-match \| +0.3 \| - |
+| football | 12:30 | NEOM Sports Club v Al-Taawoun Buraidah | No | lay | taken | 2.20 | £41.67 | open | - | 3511 | bet | not stamped yet |
+| football | 12:30 | City FC v Al Orooba | Yes | lay | taken | 2.26 | £32.87 | open | - | 3511 | bet | not stamped yet |
+| football | 12:35 | Saham v Al-Nasr | Yes | lay | taken | 2.30 | £38.46 | open | - | 3511 | bet | not stamped yet |
+| football | 12:35 | Bani Yas v Al Ahli (UAE) | No | lay | taken | 2.36 | £36.76 | open | - | 3511 | bet | not stamped yet |
+| football | 12:35 | AL-Ittifaq v Gulf Heroes FC | No | lay | taken | 2.38 | £9.42 | open | - | 3511 | bet | not stamped yet |
+| football | 12:35 | Chelsea (W) v London City Lionesses | No | lay | taken | 2.38 | £36.23 | open | - | 3511 | bet | not stamped yet |
+| football | 12:35 | Al Ain v Hatta | Yes | lay | taken | 2.16 | £43.10 | open | - | 3511 | bet | not stamped yet |
+| football | 12:43 | Saham v Al-Nasr | Over 2.5 Goals | lay | taken | 2.88 | £26.60 | open | - | 9082 | bet | not stamped yet |
 
-Today's total: +£148.84 on 35 settled of 68 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£267.63 on 51 settled of 87 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£148.84 on 35 settled, £1,348 staked (+11.0 per £100), 33 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,931.12 on 4,376 settled, £133,339 staked (-6.7 per £100). [790: a total of 150 losing rules, not one rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 17 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£267.63 on 51 settled, £1,913 staked (+14.0 per £100), 36 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,812.33 on 4,392 settled, £133,904 staked (-6.6 per £100). [790: a total of 150 losing rules, not one rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 17 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£148.84 on 35 settled bets, each bet once.
+Search book day figure (body only, order 801): +£267.63 on 51 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-12; 223 since it started, 223 settled.
