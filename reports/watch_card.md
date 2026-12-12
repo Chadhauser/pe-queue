@@ -241,7 +241,7 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
 <!-- 765-FOOTBALL START -->
-## 765 football map rules — today's plan (built 12 Dec 2026 03:27 UTC; PAPER rules on forward replay, not money yet)
+## 765 football map rules — today's plan (built 12 Dec 2026 04:29 UTC; PAPER rules on forward replay, not money yet)
 
 **M765-FB1** — lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0 (sides relative to the pre-match favourite), first-half over 0.5 goals is priced 2.00-3.00, out stop 40%. History (2019-26, real-book prices): +1.8 per £100 on 4,875 confirm trades.
 
@@ -249,21 +249,21 @@ Cost if wrong: the whole liability when held to the result (per £10 liability: 
 
 | kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
 |---|---|---|---|---|---|---|
-| 03:00 | New Taipei Hang Yuan FJCU v Ming Chuan University | Other Competitions Soccer | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 | 04:00 | Auckland FC v Sydney FC | Australian A-League Men | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 04:00 | Briobecca Urayasu SC v Yokogawa Musashino | Japanese Football League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 | 04:00 | Honda FC v ReinMeer Aomori | Japanese Football League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 | 04:00 | Criacao Shinjuku v Azul Claro Numazu | Japanese Football League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 | 04:00 | Yokohama SCC v Iwate Grulla Morioka | Japanese Football League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 04:00 | Briobecca Urayasu SC v Yokogawa Musashino | Japanese Football League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 | 04:30 | Kofu v Blaublitz Akita | Japanese J League 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 | 04:45 | Sapporo v Toyama | Japanese J League 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 05:00 | Thespakusatsu Gunma v Tottori | Japanese J League 3 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 05:00 | Cerezo Osaka v FC Machida | Japanese J League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 | 05:00 | Gwangju FC v Seoul E-Land FC | South Korean Playoffs | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 05:00 | Oita v Tegevajaro Miyazaki | Japanese J League 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 05:00 | Mio Biwako Shiga v Nagano Parceiro | Japanese J League 3 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 | 05:00 | Tosu v Yokohama FC | Japanese J League 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 | 05:00 | Fujieda Myfc v Tochigi Uva FC | Japanese J League 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 | 05:00 | Shimizu v Kobe | Japanese J League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 05:00 | Omiya v Sendai | Japanese J League 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 05:00 | Oita v Tegevajaro Miyazaki | Japanese J League 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 05:00 | Cerezo Osaka v FC Machida | Japanese J League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 
 **M765-FB2** — lay first-half over 1.5 goals in play, minutes 40-44 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was no pre-match price, first-half over 1.5 goals is priced 3.00-5.00, out at minute 45. History (2019-26, real-book prices): +4.5 per £100 on 894 confirm trades.
 
@@ -271,21 +271,21 @@ Cost if wrong: the whole liability when held to the result (per £10 liability: 
 
 | kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
 |---|---|---|---|---|---|---|
-| 03:00 | New Taipei Hang Yuan FJCU v Ming Chuan University | Other Competitions Soccer | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 04:00 | Auckland FC v Sydney FC | Australian A-League Men | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 04:00 | Briobecca Urayasu SC v Yokogawa Musashino | Japanese Football League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 | 04:00 | Honda FC v ReinMeer Aomori | Japanese Football League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 04:00 | Criacao Shinjuku v Azul Claro Numazu | Japanese Football League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 | 04:00 | Yokohama SCC v Iwate Grulla Morioka | Japanese Football League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 04:00 | Briobecca Urayasu SC v Yokogawa Musashino | Japanese Football League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 04:00 | Auckland FC v Sydney FC | Australian A-League Men | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 04:00 | Criacao Shinjuku v Azul Claro Numazu | Japanese Football League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 | 04:30 | Kofu v Blaublitz Akita | Japanese J League 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 | 04:45 | Sapporo v Toyama | Japanese J League 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 05:00 | Thespakusatsu Gunma v Tottori | Japanese J League 3 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 05:00 | Cerezo Osaka v FC Machida | Japanese J League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 | 05:00 | Gwangju FC v Seoul E-Land FC | South Korean Playoffs | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 05:00 | Oita v Tegevajaro Miyazaki | Japanese J League 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 05:00 | Mio Biwako Shiga v Nagano Parceiro | Japanese J League 3 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 | 05:00 | Tosu v Yokohama FC | Japanese J League 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 | 05:00 | Fujieda Myfc v Tochigi Uva FC | Japanese J League 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 | 05:00 | Shimizu v Kobe | Japanese J League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 05:00 | Omiya v Sendai | Japanese J League 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 05:00 | Oita v Tegevajaro Miyazaki | Japanese J League 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 05:00 | Cerezo Osaka v FC Machida | Japanese J League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 
 **M765-FB3** — back over 1.5 goals in play, minutes 55-59 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was fav 2.60+, over2.5 2.40+, over 1.5 goals is priced 3.00-5.00, out stop 40%. History (2019-26, real-book prices): +8.5 per £100 on 148 confirm trades.
 
@@ -293,20 +293,20 @@ Cost if wrong: the whole stake when held to the result (per £10 stake: £10); w
 
 | kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
 |---|---|---|---|---|---|---|
-| 03:00 | New Taipei Hang Yuan FJCU v Ming Chuan University | Other Competitions Soccer | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 04:00 | Auckland FC v Sydney FC | Australian A-League Men | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 04:00 | Briobecca Urayasu SC v Yokogawa Musashino | Japanese Football League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 | 04:00 | Honda FC v ReinMeer Aomori | Japanese Football League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 04:00 | Criacao Shinjuku v Azul Claro Numazu | Japanese Football League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 | 04:00 | Yokohama SCC v Iwate Grulla Morioka | Japanese Football League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 04:00 | Briobecca Urayasu SC v Yokogawa Musashino | Japanese Football League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 04:00 | Auckland FC v Sydney FC | Australian A-League Men | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 04:00 | Criacao Shinjuku v Azul Claro Numazu | Japanese Football League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 | 04:30 | Kofu v Blaublitz Akita | Japanese J League 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 | 04:45 | Sapporo v Toyama | Japanese J League 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 05:00 | Thespakusatsu Gunma v Tottori | Japanese J League 3 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 05:00 | Cerezo Osaka v FC Machida | Japanese J League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 | 05:00 | Gwangju FC v Seoul E-Land FC | South Korean Playoffs | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 05:00 | Oita v Tegevajaro Miyazaki | Japanese J League 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 05:00 | Mio Biwako Shiga v Nagano Parceiro | Japanese J League 3 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 | 05:00 | Tosu v Yokohama FC | Japanese J League 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 | 05:00 | Fujieda Myfc v Tochigi Uva FC | Japanese J League 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 | 05:00 | Shimizu v Kobe | Japanese J League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 05:00 | Omiya v Sendai | Japanese J League 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 05:00 | Oita v Tegevajaro Miyazaki | Japanese J League 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 05:00 | Cerezo Osaka v FC Machida | Japanese J League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 
 <!-- 765-FOOTBALL END -->

@@ -17,10 +17,10 @@
 
 **Losers (rule 790):**
 - **Smarkets as a signal for Betfair trades (racing):** what it was -> tried 2 sides, 5 gaps, 4 windows, hold and SP exits, win and place markets -> best is no better than the same trade with no Smarkets condition (-0.1 to -0.8 per £100) -> LEFT: Betfair leads, Smarkets follows.
-- **Back on Smarkets (racing, the opposite side):** best unseen was 64 orders +13.2, z 1.6 -> LEFT: not clear of luck. Clinic, due 10 Dec.
+- **Back on Smarkets (racing, the opposite side):** best unseen was 64 orders +13.2, z 1.6 -> LEFT: not clear of luck. Clinic, due 10 Dec. [promise now due 2026-12-16 because the clinic only takes league ways and never took this chaser lane; it needs its own job, which only the chaser may queue (flagged in chaser_job_promises.md)]
 - **Football in play:** what it was -> tried 1,575 versions (back and lay, taken at the poll and strictly, hold, out after 60 s or 5 min, minute and price bands) -> best on unseen was back minutes 30-60, 359 orders +12.6, z 1.2 -> LEFT: all its profit is 129 backs at 5.0+, and with the honest in-play fill it loses -14.7.
 - **Errors I found in my own test:** the football shuffle line was invalid (it leaked later gaps into earlier moments; z 13); the same leak can only raise the racing line, so RC1 cleared a stricter line. An early +5 to +7 "back Smarkets, lay at SP" result was look-ahead (it counted the SP exit only when the SP ended under 5.0) and was removed.
-- **Not tried:** offering on Smarkets (its tape holds no record of trades, so fills cannot be checked); offering on Betfair using the Smarkets signal (clinic, due 10 Dec); tennis, basketball and all of Matchbook.
+- **Not tried:** offering on Smarkets (its tape holds no record of trades, so fills cannot be checked); offering on Betfair using the Smarkets signal (clinic, due 10 Dec); tennis, basketball and all of Matchbook. [promise now due 2026-12-16 because the clinic only takes league ways and never took this chaser lane; it needs its own job, which only the chaser may queue (flagged in chaser_job_promises.md)]
 
 **What follows:**
 - fwd_xx_smarkets.py (read-only, caches finished days) is refreshed hourly from shortlist.py and both rules show in shortlist.md's Bench table; the chaser's gather.py lists both, so its asset check marks Smarkets prices "used" (backups *.bak_794xx).

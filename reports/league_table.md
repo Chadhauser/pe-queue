@@ -2,7 +2,9 @@ Figures before 30 Nov 2026 were overstated for every rule that reads the money m
 
 Distinct effects passing: 9 (passing rows that are the same bets, 90% or more of the same orders, are counted once)
 
-# League table of ways of earning - Friday 11 December 2026, 22:23 UTC
+Luck line across the whole search (798): 6,888 ways have 300+ orders; if none had an edge, about 200 would still pass and the best would reach t 4.3 (1 in 20 searches: t 5.7; ways with 10+ days). 11 pass; the best is t 2.72, so 0 clear the whole search. A pass is a candidate for forward paper, not proof.
+
+# League table of ways of earning - Saturday 12 December 2026, 04:24 UTC
 
 **Ways tested: 14,419. Ways passing (300 or more filled orders and profit in both halves): 11. Ways on forward paper: 8. New ways this week (from 07 Dec): 0 from traders' methods (a), 462 from our own data (b), 0 from other ideas (c).**
 
