@@ -1,6 +1,6 @@
 # Outside data worked as hard as Betfair data, every sport (job 812, 12 Dec 2026)
 
-**IN PROGRESS: first table at about 07:00 UTC.** Must-haves: all apply. No 9 (real money) is untouched: paper only.
+**Live: nothing new on paper yet. The racing and greyhound rules being re-tested here are worth £1,024 a month at £50 (shortlist, 12 Dec), if they hold: RAC-FP2 £924, RAC-FP1 £515, XX-RC1 £32, XX-RC2 £30, GRY-FP1 £8, GRY-FP2 -£485. Goal signal: not used, because it is a football goal signal and this job covers the other sports. Fair price: used. Every rule here starts from the racing or greyhound fair price, and question 4 tests whether outside data improves it.** IN PROGRESS: first table at 06:45 UTC. Must-haves: all apply. Must-have 9 (real money) is untouched: paper only.
 
 **Bottom line so far: outside Betfair, none of our 8 paper rules (racing, greyhounds) and none of the 31 back-tester ideas uses a single outside fact. The only use ever was the 20 Nov grid run, on 7 recorded racing days. The racing cards collector had also been broken since 6 Dec 08:00 UTC (a login lookup went missing when a shared file was rewritten). Fixed at 06:37 UTC today: 47 races and 483 runners loaded. Cards and results for 6-11 Dec are lost, because the free tier only keeps today.**
 
