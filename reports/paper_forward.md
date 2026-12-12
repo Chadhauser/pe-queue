@@ -1,8 +1,8 @@
-# Forward paper - Saturday 12 December 2026, 01:27 UTC
+# Forward paper - Saturday 12 December 2026, 01:56 UTC
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-12 00:48 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-12 01:49 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - Way 3511: forward 506 of 100 **gate numbers met, needs Peter**, +£935.82, +5.4 per £100, halves +7.2 / +3.6, 7 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
-- M765-FB1: forward 52 of 100, +£48.28, +9.3 per £100, halves -5.0 / +23.6, 6 days; unseen evidence 4,875 matches 2024-26, +1.8
+- M765-FB1: forward 54 of 100, +£58.80, +10.9 per £100, halves -2.9 / +24.6, 7 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 13 Dec 2026
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
