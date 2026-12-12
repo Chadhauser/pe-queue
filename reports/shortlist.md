@@ -2,15 +2,17 @@
 
 Golden check: UNVERIFIED (rule 799a: map765: 56 of 59 on 13 days agree with the tape; L2-U25-LAYOFFER: 19 of 24 on 8 days agree with the tape; L4-U25-INSIDE: 20 of 21 on 7 days agree with the tape).
 
+**Head trader: commissioned 7 today; data map (07:12 UTC): football A 0 min / B 88 min, joined 1226/1429 (85%); racing A 0 min / B 3 min, joined 107/1901 (5%), GB/IE 104/270 (38%); greyhounds A 0 min / B 24 min, joined 1044/1967 (53%), GB/IE 1044/1044 (100%); tennis A 0 min / B 6 min, joined 560/1344 (41%); cricket A 0 min / B 0 min, joined 23/87 (26%), stopped: ESPN scores; golf A 0 min / B 5 min, joined 0/26 (0%), stopped: Leaderboards; basketball A 0 min / B -, joined no Betfair events recorded.** (reports/head_trader.md, reports/data_map.md)
+
 Outside data (812): used by 0 of 29 rules; missing: racing: headgear, sectional times, non-runner times, cards and results 6-11 Dec (lost); greyhounds: sectionals and early pace, cards for about 6 of 10 British meetings a day; tennis: point-by-point, ITF results, rankings after Sep 2026; cricket: weather; golf: strokes gained by category, weather, full tee-time draw; other sports: everything. Detail: reports/outside_812.md.
 
-Back-tester: 0 ideas tested today, 0 passed, 0 put on paper; 42 waiting; slot busy 13.1 of 24 hours.
+Back-tester: 0 ideas tested today, 0 passed, 0 put on paper; 46 waiting; slot busy 12.9 of 24 hours.
 
 **Goals lean: £1,505 a month needs more goals, £1,538 needs fewer, £1,509 neutral** (of which £1,509 is racing and greyhounds). At £50 a bet, shortlist and bench, if every rule keeps its test edge; each rule's word comes from its own settled orders (job 810). Needs more: L2-U25-LAYOFFER, M765-FB3, Way 3511. Needs fewer: BENCH-01, BENCH-02, BENCH-03, BENCH-04, BENCH-05, BENCH-06, BENCH-07, BENCH-08, BENCH-09, BENCH-10, BENCH-11, L4-U25-INSIDE, M765-FB1. **Careful: £936 of this is the 13 football map rules, and counting only matches Betfair itself settled they are worth about £109** (the rest came from results guessed from prices, which miss goals).
 
 **Pounds a month if every rule held (797a, counted 2026-12-11T08:31 UTC): shortlist £234 at £50 a trade / £278 uncapped by us (3 rules sized); bench £1,903 / £2,224 (17 rules); together £2,137 / £2,502 a month.** Pounds a month = orders a month on the days we record now x the money we could really have matched (10% of the money shown at that price at that moment; for starting-price orders 10% of the runner's money matched before the off; capped at £50 risked, or not) x the rule's unseen edge after 2% commission. Method: /root/pe-sports/trader797/pounds797.py; full working in reports/trader_797.md. Rows sorted by it.
 
-_Updated 2026-12-12 07:09 UTC every hour by /root/pe-sports/shortlist789/shortlist.py (job 789). Unseen = data the rule was never chosen on. Forward = settled paper orders after the rule was frozen, real prices on offer, 2% commission, Betfair result. Map-rule money is at £10 a trade. The wider paper book runs on unchanged (order 775)._
+_Updated 2026-12-12 07:12 UTC every hour by /root/pe-sports/shortlist789/shortlist.py (job 789). Unseen = data the rule was never chosen on. Forward = settled paper orders after the rule was frozen, real prices on offer, 2% commission, Betfair result. Map-rule money is at £10 a trade. The wider paper book runs on unchanged (order 775)._
 
 | Rule | £ a month: at £50 / uncapped (797a) | What it does | Unseen evidence (n, per £100) | Forward settled / gate | Forward £ | Per £100 | Halves | Days | Note |
 |---|---|---|---|---|---|---|---|---|---|

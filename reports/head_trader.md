@@ -1,6 +1,5 @@
 # Head trader, 12 Dec 2026 (first run, 07:15 UTC)
 **Live: paper only, real £0. Shortlist £234 a month at £50 a bet, bench £1,903 (reports/shortlist.md). Today I commissioned 7 things, built the two-data-set map, and started one new collector. Nothing came back yet, because this is the first run.**
-
 **Commissioned today, and why**
 1. **New collector, running now:** Betfair's own runner facts for every horse race in every country (jockey, trainer, form, stall, weight, days since the last run, age, rating, headgear, and any change before the off). The first pass stored 4,246 runners in 512 races. Why: RAC-FP2, the biggest bench rule (£924 a month), trades Australian, US, South African and French meetings, and we held no facts about those races. File: /root/pe-headtrader/runner_meta.py, table ht.runner_meta, every 30 min.
 2. **AI session (queued): Asian handicap.** About £29,900 is matched per match, and the market has never been tested because our recordings drop the handicap line. The session records the line, settles quarter lines and tests the market (brief: pe-builder/BRIEF_ht_ah.md).
