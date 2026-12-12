@@ -1,6 +1,6 @@
 # Promises in the reports (12 Dec 2026, written by /root/pe-builder/promises/promise_tracker.py every 30 minutes)
 
-**0 overdue, 35 still in date, 2 moved with a reason, 3 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
+**0 overdue, 36 still in date, 2 moved with a reason, 3 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
 
 | Status | File | Promised | Due | Evidence or reason | ID |
 |---|---|---|---|---|---|
@@ -39,6 +39,7 @@
 | open | trades_2026-12-11.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending due 17 Dec | 2026-12-17 | 5 days left | ed5e34cb9e |
 | open | trades_2026-12-12.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending due 17 Dec | 2026-12-17 | 5 days left | 0916f7e802 |
 | open | trades_today.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending due 17 Dec | 2026-12-17 | 5 days left | ff9a4392df |
+| open | outside_812.md | ennis, greyhound and cricket ideas now say why they are not judged yet due 19 Dec | 2026-12-19 | 7 days left | ed3964f10e |
 | open | breaks.md | y rules (buy and sell) did not run at all on a half day, so a position due on 24 Dec | 2026-12-24 | 12 days left | ce2f704ed8 |
 | open | backtest_ledger.md | ck history as a signal: ticks before 26 Nov were not kept; enough days by about 26 Dec | 2026-12-26 | 14 days left | 5659605d3f |
 | met | test_798.md | ts ways on the rebuilt files and the clinic takes the failed families. Due 10 Dec | 2026-12-10 | done 12 Dec (chaser_job_promises.md): 6,888 ways with 300+ orders; with no edge about 200 would pass and the best reach t 4.3 (t 5.7 at 1 in 20); our 11 passers' best is t 2.72, so none clears; the league table header now shows this every run | f64f175821 |

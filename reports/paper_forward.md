@@ -1,4 +1,4 @@
-# Forward paper - Saturday 12 December 2026, 07:31 UTC
+# Forward paper - Saturday 12 December 2026, 07:41 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-12 07:12 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - Way 3511: forward 518 of 100 **gate numbers met, needs Peter**, +£1035.18, +5.8 per £100, halves +9.2 / +2.4, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
@@ -25,7 +25,7 @@ Stopped by rule 799 (forward far below its test; whole test family; records kept
 | Way | Label | Who pays | Bar | Orders | Settled | Profit | First half | Second half |
 |---|---|---|---|---|---|---|---|---|
 | 3511: On Betfair, in football both teams to score markets, lay every selection rated a 40-50% chance 10 minutes before and hold it to the result. | candidate | Early 'yes' backers in both-teams-to-score pay for goals that the clock then takes away. | 100 | 523 | 519 | +£1,015.94 | +£837.00 | +£178.94 |
-| 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 74 | 74 | +£92.19 | -£73.25 | +£165.43 |
+| 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 75 | 74 | +£92.19 | -£73.25 | +£165.43 |
 | 9082: In football over or under 2.5 goals markets, lay every selection priced from 2.5 to 4.0 two minutes before the start and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 39 | 37 | -£141.73 | -£133.31 | -£8.41 |
 | 67516: On Betfair, in football first goal scorer markets, back every selection rated a 10-20% chance 10 minutes before and hold it to the result. | candidate - outsider backs, needs 1,000 | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 1,000 | 32 | 32 | -£112.73 | -£217.78 | +£105.05 |
 | 2185 (same bets as way 4101): On Matchbook, in football match odds markets, lay every selection rated a 30-40% chance 2 minutes before and hold it to the result. | candidate | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 100 | 0 | 0 | £0.00 | - | - |
