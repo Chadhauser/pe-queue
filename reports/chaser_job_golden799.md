@@ -9,24 +9,9 @@
 
 **What coherence's money really is:** +£493 at £2 a bet. Take out the 257 lays at 5.0 or longer and the "any other away win" backs make +£373 on 229 bets, but two winners at 110 and 130 make £466 of that. It is under the 300 orders needed, so it stays stopped. The next step is to re-test the backs only, on history.
 
-**The other 17 reports place no orders, so there is nothing to check against the tape.** Each one now says why on its line:
-- **Calibration tables (8) and the goal scorecard:** they compare a price with the result.
-- **Health logs (2):** breaks and crash check.
-- **Cricket and greyhound maps:** last-traded history only.
-- **Golf:** 3 bets so far.
-- **Dry taker:** no cross since 3 Dec.
-- **Drip:** both rules lost, so it is not a candidate.
-- **Heat map:** it shows its own check (56 of 59).
+**The other 17 reports place no orders, so there is nothing to check against the tape.** Each one now says why on its line: calibration tables (8) and the goal scorecard compare a price with the result; breaks and crash check are health logs; the cricket and greyhound maps are last-traded history only; golf has 3 bets; the dry taker has had no cross since 3 Dec; drip's two rules lost, so it is not a candidate; the heat map shows its own check (56 of 59). The chaser will keep counting these 17 as gaps, because its check looks for test words, not for orders.
 
-The chaser will keep counting these 17 as gaps, because its check looks for test words, not for orders.
-
-**Checks:**
-- PASS: 766 suite (13, plus the suspended exit flagged as KNOWN FLAW).
-- PASS: new coherence suite (11).
-- PASS: golden line suite (35).
-- PASS: changing one frozen order by £1 is caught in both.
-- PASS: one order re-worked by plain SQL matched (back 2.00, £206 shown, open, Over won, +£9.80).
-- **Not fixed** (changes existing results): the suspended-exit fault in 766's fwd.py, trade_rec.py and rec_late.py.
+**Checks:** PASS 766 suite (12, plus the suspended exit flagged as KNOWN FLAW). PASS new coherence suite (11). PASS golden line suite (35). PASS changing one frozen order by £1 is caught in both. PASS one order re-worked by plain SQL matched (back 2.00, £206 shown, open, Over won, +£9.80). **Not fixed** (changes existing results): the suspended-exit fault in 766's fwd.py, trade_rec.py and rec_late.py.
 
 Exchanges and paper only. No new process was left running, so nothing needs registering with the mechanic. Backups are in golden799/bak and next to each edited file (.bak_golden799).
 
