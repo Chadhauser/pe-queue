@@ -1,10 +1,10 @@
-BROKEN NOW: backtest_target (last output 25 h 9 min ago (limit 1500 min))
-As of 12 Dec 20:57 UK. The asker checks 101 things every 5 min, plus 51 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 3.0 GB at 12:11Z; biggest process 3.6 GB (python3, killed) at 06:48Z; kills: 0 server-wide, 6 inside a capped box (last 12:18Z python3 2.4 GB in its box); swap 2.0 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 17 breakdowns (4 critical, 13 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: backtest_idea 118 min. Missed target: backtest_idea (fixed after 118.0 min (target 60)); backtest_target (fixed after 118.0 min (target 60)).
+BROKEN NOW: backtest_target (last output 25 h 29 min ago (limit 1500 min))
+As of 12 Dec 21:17 UK. The asker checks 101 things every 5 min, plus 51 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 3.0 GB at 12:11Z; biggest process 3.6 GB (python3, killed) at 06:48Z; kills: 0 server-wide, 6 inside a capped box (last 12:18Z python3 2.4 GB in its box); swap 2.1 GB. Research is capped at 10 GB (order 741).
+LAST 24 H: 17 breakdowns (4 critical, 13 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: backtest_idea 118 min. Missed target: backtest_idea (fixed after 118.0 min (target 60)); backtest_target (fixed after 118.0 min (target 60)).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): espn.
 Daily (the last line of each day; today updates every pass):
-- Sat 12 Dec: 17 breakdowns (4 critical, 13 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: backtest_idea 118 min. Missed target: backtest_idea (fixed after 118.0 min (target 60)); backtest_target (fixed after 118.0 min (target 60)).
+- Sat 12 Dec: 17 breakdowns (4 critical, 13 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: backtest_idea 118 min. Missed target: backtest_idea (fixed after 118.0 min (target 60)); backtest_target (fixed after 118.0 min (target 60)).
 - Fri 11 Dec: 11 breakdowns (1 critical, 10 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 42, order book 1, live events 0, ESPN facts 0. Slowest fix: backtest_idea 118 min. Missed target: backtest_idea (fixed after 118.0 min (target 60)); backtest_target (fixed after 118.0 min (target 60)).
 - Thu 10 Dec: 10 breakdowns (2 critical, 8 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 7, live events 1, ESPN facts 0. Slowest fix: gridrec 41 min. Missed target: none.
 
@@ -17,6 +17,7 @@ FIXED WITHOUT YOU (last 24 h)
 - Game plans: issues a plan per football match every 15 min [minor]: broke 12:35, noticed 12:35, first fix 12:35, fixed 12:50 by a restart. On target.
 - Betfair settling every 15 min [critical]: broke 12:09, noticed 12:12, first fix 12:13, fixed 12:13 by a restart. On target.
 - Recorded-prices grid [minor]: broke 11:01, noticed 11:26, first fix 11:27, fixed 11:37 by a restart. On target.
+- 2 alarms were a recorder with nothing to record (idle), closed with no action and no data lost (not listed).
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 - 762 (05 Dec): desk was shown broken 37 h. It was running (heartbeat fresh); its only live rule, FADE, was stopped on 3 Dec by rule 755.
   Now shown as paused on purpose. It goes back to normal checks by itself when FADE leaves STOPPED_755.txt. No data lost; only the Friday email and team table read its old FADE rows.
@@ -29,12 +30,11 @@ COULD NOT FIX
 - 1 escalated earlier and asked once (not repeated): see watch.failures (python3 /root/pe-watchman/ledger.py show)
 
 NEXT 3 HOURS
-- football: 5 events start (first 21:30). Recorded now, of those inside each feed's window: fast stream 4/4; order book 5/5; extra market types 3/3
-- tennis: 1 events start (first 21:10). Recorded now, of those inside each feed's window: tennis prices 1/1
+- football: 7 events start (first 21:30). Recorded now, of those inside each feed's window: fast stream 4/4; order book 7/7; extra market types 4/4
 - cricket: 1 events start (first 22:30). Recorded now, of those inside each feed's window: cricket prices 1/1
-- In play now (football match odds): fast stream 18/18; order book 18/18
-- For information (they do not list every match): Smarkets 0/5; Matchbook 3/5; live facts 4/4
-- Kick-offs in the last 3 h: 31 of 32 football matches had a stream price at the off (32 with a tick in the last 30 s). Not priced, e.g.: Sporting Club d'Escaldes v Atletic Club Escaldes
+- In play now (football match odds): fast stream 13/13; order book 13/13
+- For information (they do not list every match): Smarkets 0/7; Matchbook 3/7; live facts 4/4
+- Kick-offs in the last 3 h: 27 of 28 football matches had a stream price at the off (28 with a tick in the last 30 s). Not priced, e.g.: Sporting Club d'Escaldes v Atletic Club Escaldes
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
@@ -49,4 +49,4 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 47/100 connections, up since 12 Dec 05:32; disk 518 GB free; memory 14.0 GB free; clock synced yes (+0.7 s v Betfair); Betfair login 19:26.
+Checks: database 48/100 connections, up since 12 Dec 05:32; disk 518 GB free; memory 13.3 GB free; clock synced yes (+0.7 s v Betfair); Betfair login 19:26.
