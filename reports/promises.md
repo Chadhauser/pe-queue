@@ -1,6 +1,6 @@
 # Promises in the reports (12 Dec 2026, written by /root/pe-builder/promises/promise_tracker.py every 30 minutes)
 
-**0 overdue, 39 still in date, 2 moved with a reason, 3 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
+**0 overdue, 40 still in date, 2 moved with a reason, 3 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
 
 | Status | File | Promised | Due | Evidence or reason | ID |
 |---|---|---|---|---|---|
@@ -14,6 +14,7 @@
 | open | shortlist.md | (if that money is not there, hold to the result). 790: clinic pending due 13 Dec | 2026-12-13 | 1 days left | 3064b185e4 |
 | open | shortlist.md | .01-1.25, out target 10% or stop 10% or full time. 790: clinic pending due 13 Dec | 2026-12-13 | 1 days left | 16d261be54 |
 | open | shortlist.md | lock in profit on Under 2.5 after the first goal). 790: clinic pending due 13 Dec | 2026-12-13 | 1 days left | 53af188f94 |
+| open | shortlist.md | minute 90 (one rule with its mirror, map hill 3). 790: clinic pending due 13 Dec | 2026-12-13 | 1 days left | 4dd5918c30 |
 | open | trades_2026-12-07.md | days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending due 13 Dec | 2026-12-13 | 1 days left | a5c90cd905 |
 | open | trades_2026-12-08.md | days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending due 13 Dec | 2026-12-13 | 1 days left | 4769026ab8 |
 | open | trades_2026-12-09.md | days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending due 13 Dec | 2026-12-13 | 1 days left | 6c85cdfde7 |
