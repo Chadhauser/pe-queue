@@ -1,14 +1,14 @@
 # Paper trades 2026-12-12 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-12 07:12 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- Way 3511: forward 518 of 100 **gate numbers met, needs Peter**, +£1035.18, +5.8 per £100, halves +9.2 / +2.4, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
+**Shortlist first** (reports/shortlist.md, updated 2026-12-12 07:57 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- Way 3511: forward 519 of 100 **gate numbers met, needs Peter**, +£1015.94, +5.7 per £100, halves +9.3 / +2.0, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
 - M765-FB1: forward 53 of 100, +£53.85, +10.2 per £100, halves -5.0 / +24.8, 7 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 13 Dec 2026
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 8 rules on paper, 20 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 8 rules on paper, 22 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -35,13 +35,13 @@ Search book: 8 rules on paper, 20 settled today; 1 promoted to the shortlist so 
 | football | 06:34 | Thespakusatsu Gunma v Tottori | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 26% (31s) \| +0.3 \| - |
 | football | 06:34 | Mio Biwako Shiga v Nagano Parceiro | Under 2.5 Goals | back | taken | 1.17 | £50.00 | won | +£8.33 | 924 | bet | none \| - \| - |
 | football | 06:50 | Wofoo Tai Po v Lee Man Warriors | No | lay | taken | 2.30 | £38.46 | open | - | 3511 | bet | pre-match \| - \| - |
+| football | 06:58 | North District v Eastern District SA | Under 2.5 Goals | lay | taken | 2.66 | £6.00 | won | +£5.88 | 9082 | bet | pre-match \| - \| - |
 | football | 06:58 | Wofoo Tai Po v Lee Man Warriors | Under 2.5 Goals | lay | taken | 3.00 | £7.47 | open | - | 9082 | bet | pre-match \| - \| - |
-| football | 06:58 | North District v Eastern District SA | Under 2.5 Goals | lay | taken | 2.66 | £6.00 | open | - | 9082 | bet | pre-match \| - \| - |
-| football | 07:30 | Central Coast Mariners v Brisbane Roar | Under 2.5 Goals | back | taken | 1.19 | £18.00 | open | - | 924 | bet | not stamped yet |
+| football | 07:30 | Central Coast Mariners v Brisbane Roar | Under 2.5 Goals | back | taken | 1.19 | £18.00 | won | +£3.35 | 924 | bet | NORMAL 26% (11s) \| -0.3 \| - |
 
-Today's total: +£155.63 on 20 settled of 26 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£164.86 on 22 settled of 26 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£155.63 on 20 settled, £808 staked (+19.3 per £100), 6 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,924.33 on 4,361 settled, £132,799 staked (-6.7 per £100). [790: a total of 150 losing rules, not one rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 17 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£164.86 on 22 settled, £836 staked (+19.7 per £100), 4 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£8,915.10 on 4,363 settled, £132,827 staked (-6.7 per £100). [790: a total of 150 losing rules, not one rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 17 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£155.63 on 20 settled bets, each bet once.
+Search book day figure (body only, order 801): +£164.86 on 22 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-12; 223 since it started, 223 settled.
