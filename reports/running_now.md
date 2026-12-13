@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £235 a month at £50 a bet, £276 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-13 01:31 UTC).
+**Shortlist first, what is live (paper only, real £0): £235 a month at £50 a bet, £276 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-13 01:54 UTC).
 
 - **Way 3511**: £178 a month at £50 a bet, £214 uncapped; 685 of 100 forward paper orders, +1.1 per £100. Lay both teams to score when it is priced a 40-50% chance, ten minutes before the off, hold to...
 - **M765-FB1**: £50 a month at £50 a bet, £55 uncapped; 68 of 100 forward paper orders, +8.7 per £100. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -93,3 +93,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 823 01:24 UTC 13 Dec: in-play arm alive: 3 | newest log 0 bytes  | other AI sessions: 4 | free memory 11 GB
 824 01:32 UTC 13 Dec: trader's desk alive: 1 | newest log 0 bytes  | daily timer: set 05:00 UTC | in-play arm alive: 3 | free memory 11 GB
 825 01:38 UTC 13 Dec: basket alive: 1 | newest log 0 bytes  | desk alive: 1 | in-play arm: 3 | free memory 8 GB
+826 02:05 UTC 13 Dec: form book alive: 1 | newest log 0 bytes  | FTS workbooks on server: 3 of 3 | AI sessions running: 9 | free memory 8 GB
