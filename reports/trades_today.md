@@ -1,6 +1,6 @@
 # Paper trades 2026-12-13 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-13 03:35 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-13 04:38 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - Way 3511: forward 685 of 100, +£272.99, +1.1 per £100, halves +7.5 / -5.0, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
 - M765-FB1: forward 69 of 100, +£64.89, +9.4 per £100, halves -0.5 / +19.0, 8 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 14 Dec 2026
@@ -8,17 +8,18 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 6 rules on paper, 1 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 2 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | football | 01:33 | CD Luis Angel Firpo v Internacional Santa Tecla | Under 2.5 Goals | back | taken | 1.17 | £50.00 | won | +£8.33 | 924 | bet | none \| - \| - |
+| football | 03:30 | AD Isidro Metapan v CD Fas | Under 2.5 Goals | back | taken | 1.22 | £50.00 | won | +£10.78 | 924 | bet | NORMAL 24% (15s) \| - \| - |
 
-Today's total: +£8.33 on 1 settled of 1 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£19.11 on 2 settled of 2 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£8.33 on 1 settled, £50 staked (+16.7 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,163.24 on 4,631 settled, £142,729 staked (-7.1 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 18 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£19.11 on 2 settled, £100 staked (+19.1 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,152.46 on 4,632 settled, £142,779 staked (-7.1 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 18 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£8.33 on 1 settled bets, each bet once.
+Search book day figure (body only, order 801): +£19.11 on 2 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
