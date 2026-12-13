@@ -1,6 +1,6 @@
 # Promises in the reports (13 Dec 2026, written by /root/pe-builder/promises/promise_tracker.py every 30 minutes)
 
-**0 overdue, 88 still in date, 2 moved with a reason, 3 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
+**0 overdue, 89 still in date, 2 moved with a reason, 3 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
 
 | Status | File | Promised | Due | Evidence or reason | ID |
 |---|---|---|---|---|---|
@@ -25,6 +25,7 @@
 | open | trades_2026-12-13.md | days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending due 13 Dec | 2026-12-13 | 0 days left | 29bcd90608 |
 | open | trades_today.md | days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending due 13 Dec | 2026-12-13 | 0 days left | 6ca8bd495e |
 | open | chaser_job_thin_rules.md | e lines we can trade already price what v3.1 knows. Offered-order test due 14 Dec | 2026-12-14 | 1 days left | b1ad478723 |
+| open | diag_831.md | days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending due 14 Dec | 2026-12-14 | 1 days left | 8a0e7e4043 |
 | open | gate_800.md | ready, as in 793). The losing rules' own 790 rows: clinic, 108 pending due 14 Dec | 2026-12-14 | 1 days left | b0b9b51708 |
 | open | paper_breakdown.md | days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending due 14 Dec | 2026-12-14 | 1 days left | 8f63d8281d |
 | open | paper_forward.md | days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending due 14 Dec | 2026-12-14 | 1 days left | ce0d926c22 |

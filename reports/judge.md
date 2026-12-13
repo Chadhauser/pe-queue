@@ -1,4 +1,4 @@
-# The judgement, live on paper (rule 832), 13 Dec 2026 19:53 UTC
+# The judgement, live on paper (rule 832), 13 Dec 2026 19:54 UTC
 Must-haves: all apply except 2 and 5 in part (this is a forward book from tonight: it uses no history and has no chooser/judge split; the readings were fixed from 827's years) and 6 (the back-test is 827's, rerunning on v7).
 **Bottom line: 4 ENTER, 7 HOLD and 2 OUT verdicts today on 10 live matches (75 match-minutes read, 54 with a clean gap reading); 4 paper bets, 0 settled, £+0.00 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
 No bet has settled yet: per £100, entry and exit tables appear here from the first settled bet.
