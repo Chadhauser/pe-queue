@@ -1,4 +1,4 @@
-# Basket members (rule 825), forward beside test - 13 Dec 2026 05:25 UTC
+# Basket members (rule 825), forward beside test - 13 Dec 2026 05:57 UTC
 
 | Id | Sport | Status | Rule | Test: older n, per £100 | Test: newest n, per £100 (halves) | £/month at £50: search / capped | Forward n | Forward per £100 | Forward £ | Source |
 |---|---|---|---|---|---|---|---|---|---|---|
