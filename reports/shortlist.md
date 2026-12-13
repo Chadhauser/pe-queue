@@ -6,7 +6,7 @@ Golden check: UNVERIFIED (rule 799a: map765: 56 of 59 on 13 days agree with the 
 
 **Tandem (827):** entries when all three agree pay pending per £100 on pending bets over pending seasons; best exit: pending (reports/tandem.md)
 
-**Judgement (live):** 3 ENTER verdicts today (8 HOLD/OUT), 0 settled, £+0.00; best exit so far: none settled yet (reports/judge.md)
+**Judgement (live):** 4 ENTER verdicts today (9 HOLD/OUT), 0 settled, £+0.00; best exit so far: none settled yet (reports/judge.md)
 
 **Form book (826):** 725 teams, 44,550 horses, 9,444 dogs, 2,702 tennis players, 1,678 cricket sides; minute-scale ideas tested on 7.7 years (Jan 2019-Sep 2026): 39 run, 4 clear on the years, 3 of them agree with the 40-day tape and are on forward paper from 13 Dec (G2, G3, G1: lay/back over-under 2.5 while 0-0 at 10/20/30): 0 forward bets, £+0 at £50 (reports/form_book.md)
 
