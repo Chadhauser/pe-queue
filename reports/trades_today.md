@@ -1,14 +1,14 @@
 # Paper trades 2026-12-13 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-13 21:24 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-13 22:25 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - Way 3511: forward 685 of 100, +£272.99, +1.1 per £100, halves +7.5 / -5.0, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
-- M765-FB1: forward 79 of 100, +£59.72, +7.6 per £100, halves +2.3 / +12.6, 8 days; unseen evidence 4,875 matches 2024-26, +1.8
+- M765-FB1: forward 80 of 100, +£64.82, +8.1 per £100, halves +3.6 / +12.6, 8 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 14 Dec 2026
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 5 rules on paper, 46 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 5 rules on paper, 50 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -41,16 +41,16 @@ Search book: 5 rules on paper, 46 settled today; 1 promoted to the shortlist so 
 | football | 19:02 | Mallorca v Burgos | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | NORMAL 24% (23s) \| -2.7 \| - |
 | football | 19:45 | SC Lokeren-Temse v Club Brugge B | Under 2.5 Goals | back | taken | 1.22 | £18.25 | won | +£3.93 | 924 | bet | NORMAL 20% (31s) \| -5.8 \| - |
 | football | 20:03 | Modena v Catanzaro | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 24% (26s) \| -3.6 \| - |
-| football | 21:32 | Club ADA Jaén v Carlos Mannucci | Under 2.5 Goals | back | taken | 1.17 | £50.00 | open | - | 924 | bet | not stamped yet |
-| football | 21:33 | AD Berazategui v Estrella del Sur | Under 2.5 Goals | back | taken | 1.12 | £50.00 | open | - | 924 | bet | not stamped yet |
-| football | 21:33 | San Antonio Bulo Bulo v Bolivar | Under 2.5 Goals | back | taken | 1.13 | £9.38 | open | - | 924 | bet | not stamped yet |
-| football | 21:35 | Club Cipolletti v Olimpo | Under 2.5 Goals | back | taken | 1.15 | £50.00 | open | - | 924 | bet | not stamped yet |
+| football | 21:32 | Club ADA Jaén v Carlos Mannucci | Under 2.5 Goals | back | taken | 1.17 | £50.00 | won | +£8.33 | 924 | bet | none \| - \| - |
+| football | 21:33 | AD Berazategui v Estrella del Sur | Under 2.5 Goals | back | taken | 1.12 | £50.00 | won | +£5.88 | 924 | bet | NORMAL 19% (20s) \| - \| - |
+| football | 21:33 | San Antonio Bulo Bulo v Bolivar | Under 2.5 Goals | back | taken | 1.13 | £9.38 | won | +£1.20 | 924 | bet | NORMAL 27% (21s) \| - \| - |
+| football | 21:35 | Club Cipolletti v Olimpo | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | none \| - \| - |
 
-Today's total: +£69.63 on 29 settled of 33 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£92.39 on 33 settled of 33 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£137.98 on 46 settled, £1,696 staked (+8.1 per £100), 4 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,033.59 on 4,676 settled, £144,375 staked (-6.9 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 18 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£160.74 on 50 settled, £1,855 staked (+8.7 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,010.84 on 4,680 settled, £144,535 staked (-6.9 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 18 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£137.98 on 46 settled bets, each bet once.
+Search book day figure (body only, order 801): +£160.74 on 50 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
