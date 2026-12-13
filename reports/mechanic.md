@@ -22,3 +22,4 @@
 - 2026-12-13T03:55Z stale: shape821 - heartbeat was 92 min old (limit 30): stopped [79331 79335 ], restarted [79331 79335 ]
 - 2026-12-13T04:25Z stale: shape821 - heartbeat was 122 min old (limit 30): stopped [79331 79335 ], restarted [79331 79335 ]
 - 2026-12-13T04:55Z stale: shape821 - heartbeat was 152 min old (limit 30): stopped [79331 79335 ], restarted [79331 79335 ]
+- 2026-12-13T10:55Z stale: hthubrat - heartbeat was 29952655 min old (limit 130): stopped [2498269 ], restarted [2501572 ]
