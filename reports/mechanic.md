@@ -13,3 +13,4 @@
 - 2026-12-07T23:15Z stale: watch1 - heartbeat was 14 min old (limit 5): stopped [1124501 ], restarted [1130987 ]
 - 2026-12-09T06:10Z stale: watch1 - heartbeat was 8 min old (limit 5): stopped [64710 ], restarted [93690 ]
 - 2026-12-13T02:55Z stale: combo816 - heartbeat was 34 min old (limit 30): stopped [4059967 ], restarted [1563922 4059967 ]
+- 2026-12-13T02:55Z stale: shape821 - heartbeat was 32 min old (limit 30): stopped [79331 79335 ], restarted [79331 79335 ]
