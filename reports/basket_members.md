@@ -1,4 +1,4 @@
-# Basket members (rule 825), forward beside test - 13 Dec 2026 20:15 UTC
+# Basket members (rule 825), forward beside test - 13 Dec 2026 20:46 UTC
 
 Golden check: UNVERIFIED (rule 799a: 50 of 108 live members rest on a test whose golden orders do not yet match the tape: game plans 819 22 of 24 on 12 days agree with the tape (11 members); combination search, racing 0 of 0 on 0 days (needs 20 on 5 days) (36 members); combination search, tennis 24 of 24 on 4 days (needs 20 on 5 days) (3 members). Verified: combination search, football 24 of 24 on 5 days; combination search, greyhounds 24 of 24 on 5 days; in-play arm, football 24 of 24 on 6 days; in-play arm, greyhounds 24 of 24 on 6 days; in-play arm, racing 24 of 24 on 8 days; 811 line-ups 20 of 20 on 10 days; 809 place-lag (RAC-IP1) 26 of 26 on 10 days; vendor racing VR-A1 24 of 24 on 11 days).
 
@@ -20,7 +20,7 @@ Golden check: UNVERIFIED (rule 799a: 50 of 108 live members rest on a test whose
 | B825-103 | Horse racing in play | ON PAPER | back d5s hold: f_cd=no course win & f_trip=1m3-2m | 162, +62.6 | 92, +35.7 (+25.2 / +47.6) | £1,221 / £1,221 | 1 | +255.6 | £2 | 823 in-play arm watch list | verified |
 | B825-100 | Football in play | ON PAPER | back under 2.5 d1s hold: f_minute=71+ & f_px=under 1.5 | 333, +4.6 | 369, +3.3 (+1.9 / +4.4) | £947 / £947 | 23 | -23.7 | -£38 | 823 in-play arm watch list | verified |
 | B825-003 | Greyhounds | ON PAPER | back win, take best price 1 min before: trap_g=6 & gchange=same grade & rank1_g=2nd-3rd at 1 min | 117, +59.8 | 133, +7.6 (+8.2 / +6.7) | £929 / £929 | 10 | +129.6 | £113 | 816 combination search watch list | verified |
-| B825-070 | Football in play | ON PAPER | lay Under 2.5 Goals (OU25): while 0-0 at (10, 20, 30) min, price 1.9-2.1, under 50k, exit None/0.5/t60/5 | 259, +9.7 | 313, +7.1 (+6.9 / +7.3) | £655 / £655 | 23 | -1.9 | £19 | 819 game plans (up on unseen days) | UNVERIFIED |
+| B825-070 | Football in play | ON PAPER | lay Under 2.5 Goals (OU25): while 0-0 at (10, 20, 30) min, price 1.9-2.1, under 50k, exit None/0.5/t60/5 | 259, +9.7 | 313, +7.1 (+6.9 / +7.3) | £655 / £655 | 24 | -5.1 | £18 | 819 game plans (up on unseen days) | UNVERIFIED |
 | B825-083 | Greyhounds in play | ON PAPER | back at SP hold: f_trapside=outside 5-6 & f_rank1_g=2nd-3rd at 1 min & f_move5to1=drifted 10%+ | 266, +35.2 | 202, +19.2 (+31.4 / +12.9) | £4,075 / £637 | 0 | - | £0 | 823 in-play arm watch list | verified |
 | B825-004 | Greyhounds | ON PAPER | back win, take best price 1 min before: lastfin_g=3rd & pace_g=2nd-3rd best time & rank1_g=2nd-3rd at 1 min | 166, +47.9 | 112, +5.6 (+9.0 / +2.1) | £515 / £515 | 19 | +54.6 | £80 | 816 combination search watch list | verified |
 | B825-005 | Greyhounds | ON PAPER | back win at SP (limit 4+): grade_g=D sprint & pace_g=2nd-3rd best time & age_g=3 | 130, +100.7 | 113, +37.4 (+11.3 / +60.5) | £3,323 / £491 | 9 | +117.1 | £30 | 816 combination search watch list | verified |
