@@ -1,4 +1,3 @@
-MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
 
 **Live: nothing real. On forward paper from today, 13 Dec 2026: 3 minute-scale football ideas that cleared on 7.7 years of history AND on the 40-day tape. They are worth £514 a month at £50 a bet at the printed price, but £150 if every price is one tick worse, so read the lower figure. 0 forward bets settled yet; the first settle tonight.**
 Must-haves that do not fully apply: the goal signal has no history before Nov 2026, so the 2019-26 test runs each idea as written without it (fair price stand-in: the form book's projected goals). Line-ups are held for 1,453 recent matches only. Golden orders: forward bets are settled by the game-plans simulator; its golden check is 22 of 24 orders right against the raw archive.
@@ -22,8 +21,8 @@ Bets with a goal in the minute after entry are dropped, because the printed pric
 | D1/D2 after the first goal, lay Under 2.5, out at the next goal | 30k / 52k | -0.2 / -0.6 | -1.2 / -1.8 | 6/9, 1/9 | | | LEFT |
 | Peter's S14 (HT 1-1, home fav, O2.5) / S13 (HT 0-2, home fav, O3.5) / HT 0-0 U2.5 | 2,050 / 505 / 5,543 | -1.0 / -8.5 / +1.1 | | 3/9, 3/9, 7/9 | | | LEFT |
 | Library S6-S28, L2 (13 half-time systems) | 92-3,891 each | best S28 +1.5 (t 2.3 v line 2.9) | | | | | none clear |
-| Desk D003 lay draw 88'+ level / D004 back next goal 80'+ | 18k / 35k | -2.7 / -3.9 | | 1/9, 0/9 | | | dropped |
-Ideas run: 39 + 2 desk. Clear on the years: 4. Also agree with the tape: 3. **Warning:** all three were down in Jul-Sep 2026 (-4 to -6 per £100), the high-goals season in which job 810 found the price had caught up. The years figure is a ceiling until forward paper agrees.
+| Desk D003 lay draw 88'+ level / D004 back next goal 80'+ | 18k / 35k | -2.7 / -3.9 | | 1/9, 0/9 | | | dropped; other sides: back draw -0.2 (5/9), lay next goal +0.7 (t 1.6, 6/9, 2025-26 -1): WATCH |
+Losers turned over (790): every idea was tried both sides or every exit (F1/F2, F3/F4, F5/F6, C home/away, holds v goal/time exits, desk other sides). Ideas run: 39 + 2 desk. Clear on the years: 4. Also agree with the tape: 3. **Warning:** all three were down in Jul-Sep 2026 (-4 to -6 per £100), the high-goals season in which job 810 found the price had caught up. The years figure is a ceiling until forward paper agrees.
 
 ## What the form book holds (rebuilt every 3 hours, a snapshot kept each day, no hindsight: every row uses only earlier results)
 | Sport | Held | Beside the price | Trader's test, run once (2019-26 or as held) |
@@ -32,14 +31,13 @@ Ideas run: 39 + 2 desk. Clear on the years: 4. Also agree with the tape: 3. **Wa
 | FTS workbooks | 40,519 rows 2012-2025, 11 leagues; 16 Portfolio Builder systems recovered exactly (22/22 sheets) | Betfair 8am and 5-min prices | On unseen seasons: 6 up (best t 1.1), 10 down; in-sample every one was +5.7 to +22.2 |
 | Greyhounds | 9,445 dogs: trap, last six, track times, pace, trainer | Betfair snapshots | Best time and not favourite: -6.8 (1,460 bets) |
 | Tennis | 2,702 players: Elo by surface, hold/return, load | last pre-play price | Surface Elo 10+ over price: -3.0 (6,355 bets) |
-| Cricket | 1,678 sides, team and venue form | pre-play | built; no test yet |
-| Racing | being built now (runner, trainer and jockey form, in-running lows) | BSP | trainer-in-form test pending |
+| Racing | 327,002 runners 2022-Dec 2026 (44,550 horses): last six, course/distance/going, OR trend, run style, in-running low, trainer and jockey 14/30-day and v price | BSP; live for today | In-form trainer backed +2.5 (9,774, t 1.2; paired +0.7); cold trainer laid +4.8 (577, t 0.7): WATCH |
+| Cricket | 1,678 sides: last 10 by format, Elo (venue held for 86 matches only) | pre-play | form favourite backed -16.9 (2,273): LEFT, other side next |
 On the phone card: "Form book v price" at the top of Today, the three biggest gaps per sport. A gap is a question, not a bet: the price beats the book (Brier 0.217 v ELO 0.226 v form 0.243).
 
-## Data
 Football one-minute files Jan 2019-Sep 2026 (252,919 matches traded in play); ticks Aug 2024-Jun 2026; racing, dogs, cricket, other sports from Sep 2024; tennis to Mar 2026; golf 2020-Apr 2026. **Oct-Dec 2026 are not on Peter's account**, so the downloader cannot fetch them.
 
 Started unasked: stale-price check (drop bets with a goal in the next minute); the forward ledger reads the game-plans one-second sim; the load governor froze my run 2 h, so I re-ran it as one lowest-priority process.
-Next obvious thing not yet done: run G1-G3 with the 821 shape and form-book filters on the years (one version each); racing in-running lows v price.
+Next obvious thing not yet done: G1-G3 with the 821 shape filter on the years (one version each); racing in-running lows v in-running price; cricket other side.
 Where I disagree: the form book does not beat the price on its own in any sport; its use is as a filter on the minute ideas, not as bets.
 What I need from you: on historicdata.betfair.com, add the free Basic months Oct-Dec 2026 (football, racing, dogs, cricket, other sports) and Apr-Dec 2026 for tennis and golf; it is a £0 checkout. Reply "done" and I'll load them.
