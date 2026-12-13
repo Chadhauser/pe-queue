@@ -1,19 +1,19 @@
-# Near-miss basket (rule 825) - forward paper, 13 Dec 2026 04:22 UTC
+# Near-miss basket (rule 825) - forward paper, 13 Dec 2026 04:53 UTC
 _Must-haves: all apply. Goal signal and fair price are used where each member's engine uses them (plans, in-play, 784); the pre-race and pre-match members carry their sport's fair-price fact where one exists and say so; real money stays off; nothing here can place an order._
-**Bottom line: 101 near misses on forward paper today (tag BASKET-825, £10 paper each, capped at the money really on offer); forward so far £0 on 0 settled bets (they joined at 02:04 UTC today; the first settle as today's races and matches finish). Share of the search that looks real: 15% (cautious reading 15%). Once luck is taken out, the basket as it stands does not make money at £50 a bet: the false-discovery test finds no more survivors than chance in most families, so most members would earn only what their bet type earns on average; the biggest drag is Greyhounds (its bets pay the spread and 2%). Changed: the basket stays at £10 paper, each member is judged on its own forward bets, chance-level families stop being searched, and only a family above its luck ceiling feeds new members. On the newest-data rates alone it would be £31,682 a month, which is the figure the luck test says not to trust.**
+**Bottom line: 105 near misses on forward paper today (tag BASKET-825, £10 paper each, capped at the money really on offer); forward so far £0 on 0 settled bets (they joined at 02:04 UTC today; the first settle as today's races and matches finish). Share of the search that looks real: 15% (cautious reading 15%). Once luck is taken out, the basket as it stands does not make money at £50 a bet: the false-discovery test finds no more survivors than chance in most families, so most members would earn only what their bet type earns on average; the biggest drag is Greyhounds (its bets pay the spread and 2%). Changed: the basket stays at £10 paper, each member is judged on its own forward bets, chance-level families stop being searched, and only a family above its luck ceiling feeds new members. On the newest-data rates alone it would be £35,340 a month, which is the figure the luck test says not to trust.**
 Shrink used: each member counted at its sport's share real (Greyhounds 0%, Football 15%, Horse racing 15%, Tennis 0%, Football in play 15%, Horse racing in play 15%, Greyhounds in play 15%), the rest of it at the return of a no-edge bet of the same kind, costs included; cautious break-even reading until the costs-kept run finishes tonight. Why: the newest-data rates were picked from many tries, and the false-discovery test is the only measure of how many tries were luck.
 
 | Sport | Members | Forward bets | Forward £ | Per £100 | Halves | Expected £/month at £50 (shrunk) |
 |---|---|---|---|---|---|---|
 | Football | 18 | 0 | £0 | - | - | £1,371 |
-| Football in play | 13 | 0 | £0 | - | - | -£1,424 |
+| Football in play | 17 | 0 | £0 | - | - | -£1,554 |
 | Greyhounds | 11 | 0 | £0 | - | - | -£5,851 |
 | Greyhounds in play | 13 | 0 | £0 | - | - | -£677 |
 | Horse racing | 37 | 0 | £0 | - | - | -£13 |
 | Horse racing in play | 6 | 0 | £0 | - | - | £224 |
 | Tennis | 3 | 0 | £0 | - | - | -£17 |
 By day: none settled yet (first day 13 Dec 2026). The basket is judged against zero each day once bets settle.
-Members: 101 on paper, 0 promoted to the bench (own forward agrees with its test, 30+ bets), 0 removed (2 standard errors under its test on 30+ bets). Every member, forward beside test: reports/basket_members.md.
+Members: 105 on paper, 0 promoted to the bench (own forward agrees with its test, 30+ bets), 0 removed (2 standard errors under its test on 30+ bets). Every member, forward beside test: reports/basket_members.md.
 **Stake cap (greyhound SP):** the search sized SP bets at 10% of the runner's whole money matched (median about £1,050, so £50 a bet). The money that really takes an SP bet is the SP layers' pool net of other SP backers plus the money at the best price: median about £40 a runner, so 10% is about £3. The 7 greyhound SP members in the basket fall from £37,676 to £2,109 a month (even taking ALL the money on offer: £18,595); the top watch-list row (trap 6, 5-7 days) falls from £13,401 to about £853. Horse SP pools are deep: horse SP members keep about 33% of their figure.
 
 | Search (false-discovery test) | Chosen on older data | Stayed up on newest | By chance (break-even) | Share real: break-even / costs kept | Luck ceiling | Old line (best single cell) | Verdict |
