@@ -100,3 +100,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 830 07:34 UTC 13 Dec: governor retired, frozen processes resumed | methods+tandem: running (resumed), alive now 1, last log 0 bytes | queue: 2026-12-13 07:34:02 alive 3 queued 7 started 0  | load: 10.60 8.15 8.80 | health: ALL RECORDING, nothing needs you
 831 18:04 UTC: diagnosis written
 832 19:46 UTC 13 Dec: live judgement build alive: 1 | newest log 0 bytes  | files in /root/pe-judge: 1 | tandem back-test alive: 1 | load: 15.01 16.04 18.05
+833 20:00 UTC 13 Dec: trader bot build alive: 1 | newest log 0 bytes  | files in /root/pe-trader: 7 | judgement build alive: 0 | load: 15.17 13.03 14.92
