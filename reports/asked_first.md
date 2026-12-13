@@ -1,14 +1,15 @@
-BROKEN NOW: ht_runner_meta (process not running)
-As of 13 Dec 04:37 UK. The asker checks 103 things every 5 min, plus 53 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 7.0 GB at 01:55Z; biggest process 3.4 GB (hist_build.py) at 04:08Z; kills: 0 server-wide, 6 inside a capped box (last 04:21Z python3 2.4 GB in its box); swap 2.9 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 25 breakdowns (7 critical, 18 minor; 19 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: gridrec 48 min. Missed target: none.
+BROKEN NOW: shape821 (last output 3 h 9 min ago (limit 180 min))
+As of 13 Dec 04:47 UK. The asker checks 104 things every 5 min, plus 54 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 7.0 GB at 01:55Z; biggest process 3.4 GB (hist_build.py) at 04:08Z; kills: 0 server-wide, 7 inside a capped box (last 04:45Z python3 2.4 GB in its box); swap 2.8 GB. Research is capped at 10 GB (order 741).
+LAST 24 H: 26 breakdowns (7 critical, 19 minor; 19 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: gridrec 48 min. Missed target: none.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, v3_recorder.
 Daily (the last line of each day; today updates every pass):
-- Sun 13 Dec: 25 breakdowns (7 critical, 18 minor; 19 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: gridrec 48 min. Missed target: none.
+- Sun 13 Dec: 26 breakdowns (7 critical, 19 minor; 19 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: gridrec 48 min. Missed target: none.
 - Sat 12 Dec: 16 breakdowns (4 critical, 12 minor; 18 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: gridrec 48 min. Missed target: none.
 - Fri 11 Dec: 11 breakdowns (1 critical, 10 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 42, order book 1, live events 0, ESPN facts 0. Slowest fix: backtest_idea 118 min. Missed target: backtest_idea (fixed after 118.0 min (target 60)); backtest_target (fixed after 118.0 min (target 60)).
 
 FIXED WITHOUT YOU (last 24 h)
+- Betfair runner metadata for every horse race worldwide [minor]: broke 04:35, noticed 04:36, first fix 04:37, fixed 04:40 by a restart. On target.
 - Betfair settling every 15 min [critical]: broke 03:59, noticed 04:02, first fix 04:03, fixed 04:03 by a restart. On target.
 - Game plans: issues a plan per football match every 15 min [minor]: broke 03:15, noticed 03:40, first fix 03:40, fixed 03:57 by a restart. On target.
 - Head trader data map [minor]: broke 03:07, noticed 03:35, first fix 03:35, fixed 03:45 by a restart. On target.
@@ -16,7 +17,6 @@ FIXED WITHOUT YOU (last 24 h)
 - Betfair settling every 15 min [critical]: broke 03:00, noticed 03:03, first fix 03:04, fixed 03:04 by a restart. On target.
 - The back-tester: keeps one research slot testing ideas all d [minor]: broke 02:21, noticed 02:26, first fix 02:27, fixed 02:30 by a restart. On target.
 - Recorded-prices grid [minor]: broke 01:42, noticed 02:07, first fix 02:10, fixed 02:25 by a restart. On target.
-- Goal brain live stats collector [minor]: broke 02:00, noticed 02:05, first fix 02:05, fixed 02:20 by a restart. On target.
 - 19 alarms were a recorder with nothing to record (idle), closed with no action and no data lost (not listed).
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 - 762 (05 Dec): desk was shown broken 37 h. It was running (heartbeat fresh); its only live rule, FADE, was stopped on 3 Dec by rule 755.
@@ -26,15 +26,15 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- ht_runner_meta [first seen 13 Dec 04:36, new]: process not running. Tried: fix_tried: ran its restart command: nohup setsid /root/pe-headtrader/run_runner_meta.sh >/d / fix_tried: ran its restart command: nohup setsid /root/pe-headtrader/run_runner_meta.sh >/d. Next: restarted, checking it came back.
+- shape821 [first seen 13 Dec 04:40, new]: last output 3 h 9 min ago (limit 180 min). Tried: fix_tried: ran its restart command: nohup setsid /root/pe-shape/run_shape_loop.sh >/dev/nul / fix_failed: still not fresh 20 min after: ran its restart command: nohup setsid /root/pe-sha / session_started: minor repair session started (pid 78396, 60 min, brief /root/pe-asker/sessions/2 / fix_tried: ran its restart command: nohup setsid /root/pe-shape/run_shape_loop.sh >/dev/nul. Next: restarted, checking it came back.
 - Warnings, output still flowing (a repair session starts after 2 h): league_py repeat "#-# #:#:# #-#-#: # ways tested in #s, # fille"
 
 NEXT 3 HOURS
 - football: 15 events start (first 05:00). Recorded now, of those inside each feed's window: fast stream 13/13; order book 15/15; extra market types 9/9
-- tennis: 6 events start (first 05:30). Recorded now, of those inside each feed's window: tennis prices 6/6
+- tennis: 7 events start (first 04:50). Recorded now, of those inside each feed's window: tennis prices 7/7
 - cricket: 3 events start (first 06:00). Recorded now, of those inside each feed's window: cricket prices 3/3
 - In play now (football match odds): fast stream 3/3; order book 3/3
-- For information (they do not list every match): Smarkets 0/15; Matchbook 4/15; live facts 9/9
+- For information (they do not list every match): Smarkets 0/15; Matchbook 4/15; live facts 13/13
 - Kick-offs in the last 3 h: 6 of 6 football matches had a stream price at the off (6 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
@@ -50,5 +50,5 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 55/100 connections, up since 12 Dec 05:32; disk 513 GB free; memory 10.6 GB free; clock synced yes (+0.7 s v Betfair); Betfair login 01:36.
+Checks: database 55/100 connections, up since 12 Dec 05:32; disk 513 GB free; memory 11.3 GB free; clock synced yes (+0.3 s v Betfair); Betfair login 04:46.
 Watchman/breaks lines read this pass: 2; ack; ack
