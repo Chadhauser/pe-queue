@@ -1,6 +1,6 @@
 # The fair-price model before the start: accuracy on eight seasons (accuracy only, never money)
 
-Built 13 Dec 2026 00:38 UTC by /root/pe-sports/grid/prematch.py. Data: api-football results, 29 leagues, 104,412 matches; expected goals from 2023.
+Built 13 Dec 2026 11:56 UTC by /root/pe-sports/grid/prematch.py. Data: api-football results, 29 leagues, 104,415 matches; expected goals from 2023.
 Coefficients fitted on 2017-2021 only, so 2022-2025 are out of sample. Lower 'miss score' (log loss) is better; 'base' = always the average home/draw/away split.
 
 | Year | Matches | Result miss score: model | base | Over 2.5 miss score: model | base | Most likely result right | |
@@ -19,15 +19,15 @@ Home win, what the model said against what happened (all years):
 | Model said | Matches | Said on average | Happened |
 |---|---|---|---|
 | 0-10% | 306 | 8.2% | 10.1% |
-| 10-20% | 3,272 | 16.3% | 15.1% |
-| 20-30% | 10,878 | 25.8% | 26.3% |
-| 30-40% | 23,738 | 35.4% | 35.5% |
-| 40-50% | 29,515 | 44.9% | 44.1% |
-| 50-60% | 19,922 | 54.4% | 53.4% |
-| 60-70% | 8,973 | 64.3% | 64.4% |
-| 70-80% | 3,253 | 74.1% | 76.9% |
-| 80-90% | 864 | 83.4% | 86.2% |
+| 10-20% | 3,273 | 16.3% | 15.1% |
+| 20-30% | 10,879 | 25.8% | 26.3% |
+| 30-40% | 23,730 | 35.4% | 35.5% |
+| 40-50% | 29,517 | 44.9% | 44.1% |
+| 50-60% | 19,927 | 54.4% | 53.4% |
+| 60-70% | 8,975 | 64.3% | 64.4% |
+| 70-80% | 3,254 | 74.1% | 76.9% |
+| 80-90% | 863 | 83.4% | 86.2% |
 | 90-100% | 23 | 91.3% | 91.3% |
 
-Coefficients used for our tape days (fitted on everything before 1 Jul 2026): home [0.224, 0.259, 0.463], away [0.179, 0.284, 0.443].
+Coefficients used for our tape days (fitted on everything before 1 Jul 2026): home [0.225, 0.259, 0.463], away [0.179, 0.284, 0.443].
 The betting market itself is not in this check: the model is only a fact-built opinion; the one test decides whether trading against it pays.

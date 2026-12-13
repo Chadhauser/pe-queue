@@ -1,6 +1,6 @@
 # Promises in the reports (13 Dec 2026, written by /root/pe-builder/promises/promise_tracker.py every 30 minutes)
 
-**0 overdue, 87 still in date, 2 moved with a reason, 3 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
+**0 overdue, 88 still in date, 2 moved with a reason, 3 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
 
 | Status | File | Promised | Due | Evidence or reason | ID |
 |---|---|---|---|---|---|
@@ -47,6 +47,7 @@
 | open | pairing_814.md | nly from today (Betfair runner facts): about 80% by 20 Dec. US/ZA gaps by 15 Dec | 2026-12-15 | 2 days left | 6e43915622 |
 | open | racing_running_809.md | compared with forward; restarts itself. At this pace 100 settled bets by about 15 Dec | 2026-12-15 | 2 days left | 8a0a59cbe5 |
 | open | trader_797_L4.md | IDE, 0 of 100 settled; about 545 orders a month means 100 could settle by about 15 Dec | 2026-12-15 | 2 days left | 515492def5 |
+| open | chaser_job_golden799.md | r yes): plans counting only goals the score feed confirms, as L2b does by 16 Dec | 2026-12-16 | 3 days left | 5d7912b925 |
 | open | chaser_job_promises.md | on the Smarkets signal (asset_xx_smarkets, clinic due 10 Dec) | **NOW DUE 16 Dec | 2026-12-16 | 3 days left | 27a934bbca |
 | open | ht_racing_abroad.md | nning price | test on our recorded one-second racing stream (racing60) by 16 Dec | 2026-12-16 | 3 days left | e8b74fe700 |
 | open | machine_watch_783.md | ng, under a frozen rule. Started in the same hour: forward paper. Next by 16 Dec | 2026-12-16 | 3 days left | 9d2232a75a |
