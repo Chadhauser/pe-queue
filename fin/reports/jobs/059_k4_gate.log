@@ -1,0 +1,49 @@
+== 1. the original history claim (old team scoreboard)
+   | K4 Short-term reversal, small caps (clustered): 5-day return <= -15% -> L | by-date t 3.78 n 1464 | 59306 | +145.6 bps/trade | 3.78 | 8.49 | 6.3 | 0.25 | **WORKS** | threshold once, then liquidity band (ADV $30-100m), then dead; any WORKS must survive a next-day-open fill check before trading |
+   - K4: verified
+
+book fields: ['sym', 'date', 'qty', 'ref', 'r5', 'order', 'exit_order', 'exit_date', 'pnl_usd', 'entry', 'exit']
+
+== 2. forward paper trades, 104 settled; halves by the order they closed
+       part  trades  profit  per_trade  kept_pct wins   worst  best  index_fund_same_windows  beat_fund_by
+        ALL     104 2485.54      23.90      4.82  53% -157.30 676.7                   375.64        2109.9
+ first half      52 1796.29      34.54      6.95  54% -157.30 676.7                   381.19        1415.1
+second half      52  689.25      13.25      2.70  52% -114.48 438.5                    -5.55         694.8
+
+by the week the trade was opened:
+                       trades   profit  per_trade  kept_pct wins   worst    best  index_fund_same_windows  beat_fund_by
+entry                                                                                                                  
+2026-11-16/2026-11-22      49  1687.16      34.43      6.92  53% -157.30  676.70                   326.26       1360.90
+2026-11-23/2026-11-29      30  1658.88      55.30     11.22  83%  -59.52  438.50                   507.81       1151.07
+2026-11-30/2026-12-06      25  -860.50     -34.42     -6.98  16% -114.48   38.72                  -458.43       -402.07
+
+five biggest winners: [('RETO', '2026-11-19', 676.7), ('CUE', '2026-11-17', 521.36), ('ARQQ', '2026-11-24', 438.5), ('HELP', '2026-11-20', 248.46), ('OMEX', '2026-11-20', 216.6)] =  2101.62 of 2485.54
+without the five biggest winners: 383.92 | median trade 8.82
+t on daily totals: 1.11 over 11 closing days
+
+== 3. the same trades at the real UK tax-free costs (per $500 trade)
+  shares ISA (long only): commission about $0.35 each way + 0.03% currency each way: extra $1.00 a trade -> total 2381.54, first half 1744.29, second half 637.25
+  spread bet: 0.15% each side on top of the market spread + 7 nights of financing at about 6.1% a year: extra $2.08 a trade -> total 2268.71, first half 1687.87, second half 580.83
+
+== 4. history rebuilt as the robot trades it (ten most-fallen a day, 15%+ five-day fall, $3+, results days skipped, 0.60% round-trip cost)
+history runs 2021-01-11 to 2026-11-06 | 1627 companies (today's list, so companies that died are missing: this flatters every figure)
+                                            set  trades  days  kept_pct  first_half  second_half wins     t  over_average_small_company  t_over
+the ten most-fallen a day (as the robot trades)   14169  1464     -1.28       -0.73        -1.81  42% -5.27                       -1.39   -6.62
+                              every 15%+ faller   52891  1464     -0.26        0.01        -0.47  46% -4.94                       -0.61   -7.38
+                                    fell 15-25%   40156  1464     -0.09       -0.06        -0.11  47% -3.00                       -0.45   -4.69
+                                      fell 25%+   12735  1426     -0.79        0.37        -1.51  44% -5.28                       -1.12   -6.06
+   every small company, any day (doing nothing) 2062276  1464     -0.57       -0.73        -0.43  42% -8.23                       -0.69 -218.38
+
+the ten most-fallen a day, by year:
+      trades  kept_pct wins  average_small_company
+date                                              
+2021    2176      0.40  45%                   0.16
+2022    2456     -1.14  42%                  -0.45
+2023    2432     -0.97  43%                   0.21
+2024    2481     -1.57  42%                   0.28
+2025    2484     -2.01  41%                   0.26
+2026    2140     -2.34  39%                   0.21
+
+last 90 days of the history: {'set': 'ten most-fallen', 'trades': 640, 'days': 64, 'kept_pct': np.float64(-0.73), 'first_half': np.float64(-0.67), 'second_half': np.float64(-0.79), 'wins': '42%', 't': np.float64(-0.65), 'over_average_small_company': np.float64(-0.24), 't_over': np.float64(-0.23)}
+average small company five-day move, whole history: 0.12 % | in the forward window the index fund moved 0.72 % per five-day hold
+exit=0 secs=19
