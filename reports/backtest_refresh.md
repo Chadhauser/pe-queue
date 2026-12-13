@@ -20,14 +20,14 @@ Luck line = two standard errors, counted by day. "Before paper" leaves out the d
 | BENCH-01 | 2026-12-13 | 5,870 | +1.2 | +2.0 / +0.5 | +1.8 | +1.1 (5,798) | not clear of luck; unseen history 5601 matches +1.02 (frozen file 5601, +1.02); own recordings 269 |
 | BENCH-02 | 2026-12-13 | 950 | +3.1 | +1.2 / +5.0 | +10.8 | +4.9 (919) | not clear of luck; unseen history 839 matches +4.48 (frozen file 839, +4.47); own recordings 111 |
 | BENCH-03 | 2026-12-13 | 15,420 | +1.8 | +0.0 / +3.5 | +2.0 | +1.7 (15,180) | not clear of luck; unseen history 14490 matches +1.69 (frozen file 14490, +1.67); own recordings 930 |
-| BENCH-05 | 2026-12-13 | 17,989 | +0.8 | +0.6 / +1.0 | +1.3 | +0.8 (17,722) | not clear of luck; unseen history 16945 matches +0.87 (frozen file 16945, +0.80); own recordings 1044 |
+| BENCH-05 | 2026-12-13 | 17,990 | +0.8 | +0.6 / +1.0 | +1.3 | +0.8 (17,722) | not clear of luck; unseen history 16945 matches +0.87 (frozen file 16945, +0.80); own recordings 1045 |
 | BENCH-06 | 2026-12-13 | 467 | +11.5 | +4.0 / +18.7 | +22.0 | +13.4 (455) | not clear of luck; unseen history 419 matches +12.56 (frozen file 419, +12.55); own recordings 48 |
 | BENCH-07 | 2026-12-13 | 335 | +0.0 | +7.3 / -6.5 | +8.7 | +0.3 (316) | not clear of luck; unseen history 258 matches +1.49 (frozen file 258, +1.39); own recordings 77 |
 | BENCH-08 | 2026-12-13 | 324 | -3.0 | +0.9 / -6.4 | +9.4 | -2.6 (318) | not clear of luck; unseen history 284 matches +0.36 (frozen file 284, +0.36); own recordings 40 |
 | BENCH-09 | 2026-12-13 | 6,426 | +0.1 | +0.6 / -0.4 | +1.0 | +0.1 (6,309) | not clear of luck; unseen history 6009 matches +0.17 (frozen file 6009, +0.09); own recordings 417 |
-| BENCH-10 | 2026-12-13 | 21,592 | +3.2 | +0.7 / +5.5 | +3.3 | +3.2 (21,257) | not clear of luck; unseen history 20224 matches +3.20 (frozen file 20224, +3.12); own recordings 1368 |
+| BENCH-10 | 2026-12-13 | 21,593 | +3.2 | +0.7 / +5.5 | +3.3 | +3.2 (21,257) | not clear of luck; unseen history 20224 matches +3.20 (frozen file 20224, +3.12); own recordings 1369 |
 | BENCH-11 | 2026-12-13 | 22,000 | +0.9 | -0.2 / +1.9 | +1.7 | +0.9 (21,689) | not clear of luck; unseen history 20765 matches +0.86 (frozen file 20765, +0.86); own recordings 1235 |
-| GRY-FP2 | 2026-12-13 | 5,552 | +0.2 | -0.7 / +1.0 | +4.8 | -0.9 (3,492) | not clear of luck |
+| GRY-FP2 | 2026-12-13 | 5,557 | +0.2 | -0.7 / +1.0 | +4.8 | -0.9 (3,492) | not clear of luck |
 | L2b-CONFIRMED | 2026-12-12 | 31 | -34.7 | -56.8 / -24.1 | +32.1 | - (0) | not clear of luck; forward days only |
 | L4-U25-INSIDE | 2026-12-12 | 597 | +5.8 | +11.1 / +1.3 | +12.8 | +13.2 (215) | not clear of luck; days before 8 Dec are stored orders |
 | M765-FB3 | 2026-12-13 | 155 | +3.6 | +2.7 / +4.5 | +23.4 | +4.3 (154) | not clear of luck; unseen history 148 matches +8.53 (frozen file 148, +8.53); own recordings 7 |

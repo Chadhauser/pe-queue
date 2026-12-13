@@ -1,4 +1,4 @@
-# The trader (paper) - Sun 13 Dec 2026 22:10 UTC
+# The trader (paper) - Sun 13 Dec 2026 23:10 UTC
 
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
 - none: in-play plans are watching, not trading (goal detector 68.1%, needs above 95%)
@@ -37,7 +37,8 @@ Chosen by builder (change any of these as a new plan):
 - Serie A Home Lay 4.0-4.9, stop: none written beyond the home goal exit
 - Serie A Home Lay 4.0-4.9, time limit: none: if the home side never scores the lay is won at the end
 
-Watching only, not counted (1 in the last 24 hours; 1 in all, +£7.63):
+Watching only, not counted (2 in the last 24 hours; 2 in all, +£13.73):
 - Porto v Club Football Estrela | Staged First Goal | in 1.32 | out 1.07 | 10 min | +£7.63 | market would have taken £101
+- Macara v Aucas | Staged First Goal | in 2.06 | out 1.50 | 12 min | +£6.10 | market would have taken £256
 
 Back-test on the tape 2026-12-03 to 2026-12-11 (never counts toward the 100): Home Gains 16 trades +£11.37 a trade; Serie A Home Lay 4.0-4.9 1 trades -£75.74 a trade; Half-Time 1-1 Home Favourite Over 2.5 9 trades -£4.14 a trade; Staged First Goal 39 trades -£3.53 a trade.

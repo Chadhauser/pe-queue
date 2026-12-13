@@ -245,7 +245,7 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
 <!-- 765-FOOTBALL START -->
-## 765 football map rules — today's plan (built 13 Dec 2026 20:31 UTC; PAPER rules on forward replay, not money yet)
+## 765 football map rules — today's plan (built 13 Dec 2026 21:38 UTC; PAPER rules on forward replay, not money yet)
 
 **M765-FB1** — lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0 (sides relative to the pre-match favourite), first-half over 0.5 goals is priced 2.00-3.00, out stop 40%. History (2019-26, real-book prices): +1.8 per £100 on 4,875 confirm trades.
 
@@ -253,14 +253,14 @@ Cost if wrong: the whole liability when held to the result (per £10 liability: 
 
 | kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
 |---|---|---|---|---|---|---|
-| 20:30 | USA v Jamaica | Friendlies International | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 20:30 | Porto v Club Football Estrela | Portuguese Primeira Liga | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 21:00 | CD Marathon v CD Motagua | Honduras Liga Nacional | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 21:00 | Colo Colo v Universidad de Chile | Chilean Cup | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 21:30 | Univ Catolica (Ecu) v LDU | Ecuadorian Serie A | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 | 21:30 | Macara v Aucas | Ecuadorian Serie A | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 21:30 | Univ Catolica (Ecu) v LDU | Ecuadorian Serie A | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 | 22:00 | Alianza Lima v Universitario de Deportes | Peruvian Primera Division | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 | 23:00 | Colon v Deportivo Madryn | Argentinian Primera Nacional | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 23:30 | Santa Fe v Atletico Bucaramanga | Colombian Primera A | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 23:30 | San Luis v Antofagasta | Chilean Primera B | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 00:00 | Antigua GFC v Xelaju | Guatemalan Liga Nacional | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 00:00 | SV Britannia v SV Dakota | Aruban Division di Honor | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 
 **M765-FB2** — lay first-half over 1.5 goals in play, minutes 40-44 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was no pre-match price, first-half over 1.5 goals is priced 3.00-5.00, out at minute 45. History (2019-26, real-book prices): +4.5 per £100 on 894 confirm trades.
 
@@ -268,14 +268,14 @@ Cost if wrong: the whole liability when held to the result (per £10 liability: 
 
 | kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
 |---|---|---|---|---|---|---|
-| 20:30 | USA v Jamaica | Friendlies International | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 20:30 | Porto v Club Football Estrela | Portuguese Primeira Liga | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 21:00 | CD Marathon v CD Motagua | Honduras Liga Nacional | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 21:00 | Colo Colo v Universidad de Chile | Chilean Cup | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 21:30 | Univ Catolica (Ecu) v LDU | Ecuadorian Serie A | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 | 21:30 | Macara v Aucas | Ecuadorian Serie A | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 21:30 | Univ Catolica (Ecu) v LDU | Ecuadorian Serie A | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 | 22:00 | Alianza Lima v Universitario de Deportes | Peruvian Primera Division | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 | 23:00 | Colon v Deportivo Madryn | Argentinian Primera Nacional | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 23:30 | Santa Fe v Atletico Bucaramanga | Colombian Primera A | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 23:30 | San Luis v Antofagasta | Chilean Primera B | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 00:00 | Antigua GFC v Xelaju | Guatemalan Liga Nacional | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 00:00 | SV Britannia v SV Dakota | Aruban Division di Honor | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 
 **M765-FB3** — back over 1.5 goals in play, minutes 55-59 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was fav 2.60+, over2.5 2.40+, over 1.5 goals is priced 3.00-5.00, out stop 40%. History (2019-26, real-book prices): +8.5 per £100 on 148 confirm trades.
 
@@ -283,13 +283,13 @@ Cost if wrong: the whole stake when held to the result (per £10 stake: £10); w
 
 | kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
 |---|---|---|---|---|---|---|
-| 20:30 | USA v Jamaica | Friendlies International | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 20:30 | Porto v Club Football Estrela | Portuguese Primeira Liga | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 21:00 | CD Marathon v CD Motagua | Honduras Liga Nacional | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 21:00 | Colo Colo v Universidad de Chile | Chilean Cup | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 21:30 | Univ Catolica (Ecu) v LDU | Ecuadorian Serie A | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 | 21:30 | Macara v Aucas | Ecuadorian Serie A | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 21:30 | Univ Catolica (Ecu) v LDU | Ecuadorian Serie A | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 | 22:00 | Alianza Lima v Universitario de Deportes | Peruvian Primera Division | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 | 23:00 | Colon v Deportivo Madryn | Argentinian Primera Nacional | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 23:30 | Santa Fe v Atletico Bucaramanga | Colombian Primera A | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 23:30 | San Luis v Antofagasta | Chilean Primera B | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 00:00 | Antigua GFC v Xelaju | Guatemalan Liga Nacional | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 00:00 | SV Britannia v SV Dakota | Aruban Division di Honor | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 
 <!-- 765-FOOTBALL END -->
