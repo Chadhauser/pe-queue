@@ -14,8 +14,8 @@ Search book: 6 rules on paper, 2 settled today; 1 promoted to the shortlist so f
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | football | 01:33 | CD Luis Angel Firpo v Internacional Santa Tecla | Under 2.5 Goals | back | taken | 1.17 | £50.00 | won | +£8.33 | 924 | bet | none \| - \| - |
 | football | 03:30 | AD Isidro Metapan v CD Fas | Under 2.5 Goals | back | taken | 1.22 | £50.00 | won | +£10.78 | 924 | bet | NORMAL 24% (15s) \| - \| - |
-| football | 05:36 | Yamagata v Vanraure Hachinohe | Under 2.5 Goals | back | taken | 1.15 | £50.00 | open | - | 924 | bet | not stamped yet |
-| football | 05:58 | Central Coast Mariners (W) v Brisbane Roar FC (W) | Under 2.5 Goals | lay | taken | 2.64 | £30.49 | open | - | 9082 | bet | not stamped yet |
+| football | 05:36 | Yamagata v Vanraure Hachinohe | Under 2.5 Goals | back | taken | 1.15 | £50.00 | open | - | 924 | bet | NORMAL 24% (22s) \| +1.4 \| - |
+| football | 05:58 | Central Coast Mariners (W) v Brisbane Roar FC (W) | Under 2.5 Goals | lay | taken | 2.64 | £30.49 | open | - | 9082 | bet | pre-match \| -2.6 \| - |
 
 Today's total: +£19.11 on 2 settled of 4 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
