@@ -20,3 +20,4 @@
 - 2026-12-13T03:30Z stale: plans819 - heartbeat was 94 min old (limit 90): stopped [4181955 ], restarted [1630386 4181955 ]
 - 2026-12-13T03:35Z stale: htdatamap - heartbeat was 77 min old (limit 75): stopped [3571906 ], restarted [1640388 3571906 ]
 - 2026-12-13T03:55Z stale: shape821 - heartbeat was 92 min old (limit 30): stopped [79331 79335 ], restarted [79331 79335 ]
+- 2026-12-13T04:25Z stale: shape821 - heartbeat was 122 min old (limit 30): stopped [79331 79335 ], restarted [79331 79335 ]
