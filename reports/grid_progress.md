@@ -1,10 +1,10 @@
-# Grid progress - Sunday 13 December 2026, 02:07 UTC
+# Grid progress - Sunday 13 December 2026, 03:07 UTC
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £235 a month at £50 a bet, £276 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-13 01:54 UTC).
+**Shortlist first, what is live (paper only, real £0): £235 a month at £50 a bet, £276 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-13 02:50 UTC).
 
 - **Way 3511**: £178 a month at £50 a bet, £214 uncapped; 685 of 100 forward paper orders, +1.1 per £100. Lay both teams to score when it is priced a 40-50% chance, ten minutes before the off, hold to...
-- **M765-FB1**: £50 a month at £50 a bet, £55 uncapped; 68 of 100 forward paper orders, +8.7 per £100. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
+- **M765-FB1**: £50 a month at £50 a bet, £55 uncapped; 69 of 100 forward paper orders, +9.4 per £100. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
 - **M765-FB3**: £8 a month at £50 a bet, £8 uncapped; 1 of 100 forward paper orders, too early to read. Back over 1.5 goals in play, minutes 55-59 when the score is 0-0, before the off it was fav...
 - **L2-U25-LAYOFFER**: £1,320 a month at £50 a bet, £1,808 uncapped (its own lane's count, not in the total); 36 of 100 forward paper orders, +3.7 per £100. Three minutes after a football goal that puts one team a goal ahead, offer a lay of Under 2.5...
 <!-- shortlist first: end -->
@@ -44,4 +44,4 @@ Every figure below is at real prices on offer with real fills and 2% commission.
 - History files (last traded prices, not money): 60,168 slices scanned; 143 of the strongest pre-start slices entered the league as ideas, tested there at real prices only.
 - Recorded-prices grid days finished: betfair 42, matchbook 39, smarkets 39; its slices with 100 or more bets entered the league as ways (source b).
 - Days of recorded prices ready for the one test: betfair 42 (2026-10-31 to 2026-12-11), matchbook 39 (2026-11-03 to 2026-12-11), smarkets 39 (2026-11-03 to 2026-12-11).
-- Grid and league programs running now: 8.
+- Grid and league programs running now: 9.
