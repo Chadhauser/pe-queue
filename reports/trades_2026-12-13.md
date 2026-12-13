@@ -41,10 +41,14 @@ Search book: 5 rules on paper, 46 settled today; 1 promoted to the shortlist so 
 | football | 19:02 | Mallorca v Burgos | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | NORMAL 24% (23s) \| -2.7 \| - |
 | football | 19:45 | SC Lokeren-Temse v Club Brugge B | Under 2.5 Goals | back | taken | 1.22 | £18.25 | won | +£3.93 | 924 | bet | NORMAL 20% (31s) \| -5.8 \| - |
 | football | 20:03 | Modena v Catanzaro | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 24% (26s) \| -3.6 \| - |
+| football | 21:32 | Club ADA Jaén v Carlos Mannucci | Under 2.5 Goals | back | taken | 1.17 | £50.00 | open | - | 924 | bet | not stamped yet |
+| football | 21:33 | AD Berazategui v Estrella del Sur | Under 2.5 Goals | back | taken | 1.12 | £50.00 | open | - | 924 | bet | not stamped yet |
+| football | 21:33 | San Antonio Bulo Bulo v Bolivar | Under 2.5 Goals | back | taken | 1.13 | £9.38 | open | - | 924 | bet | not stamped yet |
+| football | 21:35 | Club Cipolletti v Olimpo | Under 2.5 Goals | back | taken | 1.15 | £50.00 | open | - | 924 | bet | not stamped yet |
 
-Today's total: +£69.63 on 29 settled of 29 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£69.63 on 29 settled of 33 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£137.98 on 46 settled, £1,696 staked (+8.1 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,033.59 on 4,676 settled, £144,375 staked (-6.9 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 18 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£137.98 on 46 settled, £1,696 staked (+8.1 per £100), 4 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,033.59 on 4,676 settled, £144,375 staked (-6.9 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 18 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): +£137.98 on 46 settled bets, each bet once.
 
