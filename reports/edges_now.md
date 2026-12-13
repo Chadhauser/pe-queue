@@ -1,4 +1,4 @@
-# What is still alive (13 Dec 2026 06:53 UTC)
+# What is still alive (13 Dec 2026 07:23 UTC)
 
 <!-- shortlist first: start -->
 **Shortlist first, what is live (paper only, real £0): £235 a month at £50 a bet, £276 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-13 06:42 UTC).
