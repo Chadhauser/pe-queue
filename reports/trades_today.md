@@ -1,8 +1,8 @@
 # Paper trades 2026-12-13 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-13 09:48 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-13 10:51 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - Way 3511: forward 685 of 100, +£272.99, +1.1 per £100, halves +7.5 / -5.0, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
-- M765-FB1: forward 69 of 100, +£64.89, +9.4 per £100, halves -0.5 / +19.0, 8 days; unseen evidence 4,875 matches 2024-26, +1.8
+- M765-FB1: forward 71 of 100, +£61.17, +8.6 per £100, halves +1.2 / +15.8, 8 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 14 Dec 2026
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
@@ -20,10 +20,11 @@ Search book: 6 rules on paper, 7 settled today; 1 promoted to the shortlist so f
 | football | 08:28 | Kirivong Sok Sen Chey v Boeung Ket | Under 2.5 Goals | lay | taken | 3.05 | £7.10 | open | - | 9082 | bet | pre-match \| - \| - |
 | football | 08:28 | Hong Kong FC v Kowloon City FC | Under 2.5 Goals | lay | taken | 2.76 | £5.59 | lost | -£9.84 | 9082 | bet | pre-match \| - \| - |
 | football | 08:58 | Hanthawaddy United FC v Ayeyawady United | Under 2.5 Goals | lay | taken | 2.60 | £2.00 | won | +£1.96 | 9082 | bet | pre-match \| - \| - |
+| football | 10:31 | Yangon City v Dagon FC | Under 2.5 Goals | back | taken | 1.22 | £49.58 | open | - | 924 | bet | NORMAL 26% (14s) \| - \| - |
 
-Today's total: -£1.54 on 7 settled of 8 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£1.54 on 7 settled of 9 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1.54 on 7 settled, £263 staked (-0.6 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,173.11 on 4,637 settled, £142,942 staked (-7.1 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 18 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1.54 on 7 settled, £263 staked (-0.6 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,173.11 on 4,637 settled, £142,942 staked (-7.1 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 18 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): -£1.54 on 7 settled bets, each bet once.
 
