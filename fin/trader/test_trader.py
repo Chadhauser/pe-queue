@@ -1,0 +1,46 @@
+# Offline test of the trader layer on INVENTED figures: the morning list arithmetic and the two safety caps. No network.
+import os, sys, json, tempfile, shutil
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, '..', 'bots'))
+TMP = tempfile.mkdtemp(); os.environ['FINQ_STATE'] = TMP
+import morning as M, tick as T
+ok = 0; n = 0
+def check(name, cond, detail=''):
+    global ok, n; n += 1; ok += bool(cond); print(('PASS ' if cond else 'FAIL ') + name + ('' if cond else f'  <- {detail}'))
+os.makedirs(os.path.join(TMP, 'bots')); os.makedirs(os.path.join(TMP, 'league'))
+json.dump({'open': [], 'closed': [dict(sym='AAA', date='2026-01-05', exit_date='2026-01-12', qty=100, ref=5.0, entry=5.0, exit=5.5, pnl_usd=50.0),
+                                  dict(sym='BBB', date='2026-01-05', exit_date='2026-01-12', qty=50, ref=10.0, entry=10.0, exit=9.0, pnl_usd=-50.0),
+                                  dict(sym='OLD', date='2025-12-01', exit_date='2025-12-08', qty=50, ref=10.0, entry=10.0, exit=20.0, pnl_usd=500.0)]}, open(os.path.join(TMP, 'bots', 'k4_book.json'), 'w'))
+json.dump({'open': [], 'closed': [dict(rule='LX', sym='CCC', side='sell', qty=25, date='2026-01-12', exit_date='2026-01-13', fill=100.0, exit_fill=99.0, pnl_usd=25.0, exit_why='time'),
+                                  dict(rule='LX', sym='DDD', side='sell', qty=25, date='2026-01-12', exit_date='2026-01-12', fill=100.0, exit_fill=101.0, pnl_usd=-25.0, exit_why='stop'),
+                                  dict(rule='OTHER', sym='EEE', side='buy', qty=1, date='2026-01-12', exit_date='2026-01-12', fill=1.0, exit_fill=2.0, pnl_usd=1.0)]}, open(os.path.join(TMP, 'league', 'book.json'), 'w'))
+RB = dict(max_live=5, safety=dict(max_money_in_positions_usd=60000, daily_loss_stop_usd=1500), rules=[
+    dict(id='K4', status='live', name='Bounce', book='k4', counts_from='2026-01-01', real_account_costs=dict(extra_round_trip_pct=0.06, commission_usd_round_trip=0.70, long_financing_pct_a_night=0.0, short_borrow_pct_a_night=0.0)),
+    dict(id='LX', status='live', name='Short rule', book='league:LX', counts_from='2026-01-01', real_account_costs=dict(extra_round_trip_pct=0.20, commission_usd_round_trip=0.0, long_financing_pct_a_night=0.017, short_borrow_pct_a_night=0.006)),
+    dict(id='OFF', status='retired', name='Off', book='league:OTHER', counts_from='2026-01-01', real_account_costs=dict(extra_round_trip_pct=0, commission_usd_round_trip=0, long_financing_pct_a_night=0, short_borrow_pct_a_night=0))])
+k = M.trades_of(RB['rules'][0], TMP); l = M.trades_of(RB['rules'][1], TMP)
+# worked by hand: AAA $500 notional -> 0.06% = 0.30 + 0.70 commission = 1.00 -> 50 - 1 = 49.00 ; BBB $500 -> 1.00 -> -51.00 ; OLD is before counts_from
+check('1 bounce: two trades counted, the one before the start date left out', len(k) == 2 and {t['sym'] for t in k} == {'AAA', 'BBB'}, k)
+check('2 bounce: costs taken off by hand-worked figures (49.00 and -51.00)', sorted(t['net'] for t in k) == [-51.0, 49.0], [t['net'] for t in k])
+# CCC short $2,500, one night: 0.20% = 5.00 + borrow 0.006% = 0.15 -> 5.15 -> 25 - 5.15 = 19.85 ; DDD same day: 5.00 -> -30.00
+check('3 short held overnight pays spread AND one night of borrow (19.85)', [t['net'] for t in l if t['sym'] == 'CCC'] == [19.85], l)
+check('4 same-day short pays the spread only (-30.00)', [t['net'] for t in l if t['sym'] == 'DDD'] == [-30.0], l)
+md = M.build(TMP, RB)
+check('5 list shows the last closing day only, both live rules, not the retired one', 'Trades closed on 2026-01-13: 1' in md and '| Bounce | 2 of 100 |' in md and '| Short rule | 2 of 100 |' in md and 'Off' not in md, md)
+check('6 per-rule line: profit per trade, win rate, worst loss', '| Bounce | 2 of 100 | -1.00 | 50% | -51.00 | -2.00 | +49.00 / -51.00 |' in md or '| Bounce | 2 of 100 | -1.00 | 50% | -51.00 | -2.00 | -51.00 / +49.00 |' in md, [x for x in md.split('\n') if 'Bounce' in x])
+# ---- safety caps with a fake account
+class Fake:
+    def __init__(s): s.eq = 100000.0; s.last = 100000.0; s.pos = []; s.fail = False
+    def api(s, method, path, **kw):
+        if s.fail: return 500, {}
+        if path == '/account': return 200, dict(equity=str(s.eq), last_equity=str(s.last))
+        if path == '/positions': return 200, [dict(market_value=str(v)) for v in s.pos]
+        return 404, {}
+f = Fake(); T.api = f.api; T.log = lambda m: None; T.free_gb = lambda: 100.0; T.TRADER_RULES = os.path.join(TMP, 'rules.json'); json.dump(RB, open(T.TRADER_RULES, 'w'))
+def fresh(): T._safety['t'] = 0.0; return T.entries_allowed()
+check('7 normal day: entries allowed', fresh() is True)
+f.eq = 98400.0; check('8 down $1,600 on the day: no new entries', fresh() is False)
+f.eq = 98600.0; check('9 down $1,400: still allowed', fresh() is True)
+f.pos = [30000, -31000]; check('10 $61,000 in positions (longs and shorts both count): no new entries', fresh() is False)
+f.pos = [30000, -29000]; check('11 $59,000 in positions: allowed', fresh() is True)
+f.fail = True; check('12 account cannot be read: no new entries (fails closed)', fresh() is False)
+shutil.rmtree(TMP, ignore_errors=True); print(f'{ok}/{n} PASS')

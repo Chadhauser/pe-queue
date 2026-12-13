@@ -1,0 +1,142 @@
+{
+ "about": "THE TRADER'S FROZEN RULE BOOK (Peter, 13 Dec 2026). The trader runs only what is written here and never re-fits it. At most five live at once. No versions: a changed idea is a new rule with a new id and its own record from zero. The researcher (the league search) cannot write to this file.",
+ "max_live": 5,
+ "frozen_on": "2026-12-13",
+ "safety": {
+  "max_money_in_positions_usd": 60000,
+  "daily_loss_stop_usd": 1500,
+  "note": "Practice account is $100,000. No new trade opens while positions total $60,000 or after the account is down $1,500 on the day. Exits always run. Every short held overnight is charged borrow in the record."
+ },
+ "judging": "Each rule on its own forward paper trades only. At 100 settled: profit after its real-account costs overall and in each half. Real money stays off until a rule passes and Peter says yes.",
+ "rules": [
+  {
+   "id": "K4",
+   "status": "live",
+   "name": "Five-day bounce",
+   "book": "k4",
+   "counts_from": "2026-11-17",
+   "trades": "US small companies (the fixed list of 1,627), priced $3 or more, not within a day of their results",
+   "entry": "At 15:50 New York time, buy the ten that have fallen most over the last five trading days, each down 15% or more",
+   "size": "$500 a share, at most 10 new a day (about $25,000 when full)",
+   "profit_target": "none",
+   "stop": "none",
+   "time_limit": "sold at 15:50 on the fifth trading day after entry (ten minutes before any early close)",
+   "real_account": "UK stocks and shares ISA (long only, no borrowing): tax free",
+   "real_account_costs": {
+    "extra_round_trip_pct": 0.06,
+    "commission_usd_round_trip": 0.7,
+    "long_financing_pct_a_night": 0.0,
+    "short_borrow_pct_a_night": 0.0
+   },
+   "gate": "Reached 100 on 11 Dec 2026. Verdict 13 Dec: NO to real money (profit in both halves, but the history rebuilt as traded loses and five trades made most of the profit). Runs on, frozen, unchanged."
+  },
+  {
+   "id": "Ld4a100",
+   "status": "live",
+   "name": "Gapped up and much stronger than the market at 12:30, buy overnight",
+   "book": "league:Ld4a100",
+   "counts_from": "2026-12-07",
+   "trades": "the 105 big US shares and funds",
+   "entry": "At 12:30 New York time, buy any that opened with a gap up and is much stronger than the market today",
+   "size": "$2,500 a share, at most 10 a day",
+   "profit_target": "none",
+   "stop": "none",
+   "time_limit": "sold at 09:31 the next trading day",
+   "real_account": "UK stocks and shares ISA (long only, no borrowing): tax free",
+   "real_account_costs": {
+    "extra_round_trip_pct": 0.06,
+    "commission_usd_round_trip": 0.7,
+    "long_financing_pct_a_night": 0.0,
+    "short_borrow_pct_a_night": 0.0
+   }
+  },
+  {
+   "id": "Lfe5b4f",
+   "status": "live",
+   "name": "Big gap up and flat since, buy at 09:35",
+   "book": "league:Lfe5b4f",
+   "counts_from": "2026-11-27",
+   "trades": "the 105 big US shares and funds",
+   "entry": "At 09:35 New York time, buy any that opened with a big gap up and has been flat since the open",
+   "size": "$2,500 a share, at most 10 a day",
+   "profit_target": "none",
+   "stop": "a quarter of the share's normal daily range below the entry price",
+   "time_limit": "sold three minutes before the close, same day",
+   "real_account": "UK stocks and shares ISA (long only, no borrowing): tax free",
+   "real_account_costs": {
+    "extra_round_trip_pct": 0.06,
+    "commission_usd_round_trip": 0.7,
+    "long_financing_pct_a_night": 0.0,
+    "short_borrow_pct_a_night": 0.0
+   }
+  },
+  {
+   "id": "L23a968",
+   "status": "live",
+   "name": "Down yesterday, stronger than the market at 11:00, buy to the close",
+   "book": "league:L23a968",
+   "counts_from": "2026-11-27",
+   "trades": "the 105 big US shares and funds",
+   "entry": "At 11:00 New York time, buy any that had a down day yesterday and is stronger than the market today",
+   "size": "$2,500 a share, at most 10 a day",
+   "profit_target": "none",
+   "stop": "none",
+   "time_limit": "sold three minutes before the close, same day",
+   "real_account": "UK stocks and shares ISA (long only, no borrowing): tax free",
+   "real_account_costs": {
+    "extra_round_trip_pct": 0.06,
+    "commission_usd_round_trip": 0.7,
+    "long_financing_pct_a_night": 0.0,
+    "short_borrow_pct_a_night": 0.0
+   }
+  }
+ ],
+ "open_slots": 1,
+ "retired_on_2026-12-13": [
+  {
+   "id": "Ld71dd6",
+   "why": "does not beat simply holding; and a short, so it needs a spread bet whose 0.20% cost is more than the 0.04% it keeps",
+   "record": "90 trades, +687.54 before real-account costs"
+  },
+  {
+   "id": "La3080c",
+   "why": "does not beat simply holding; same cost problem",
+   "record": "82 trades, +733.93"
+  },
+  {
+   "id": "Ldf1ad9",
+   "why": "fails its history test once the night's borrow is counted",
+   "record": "44 trades, +241.88"
+  },
+  {
+   "id": "L19bbef",
+   "why": "fails its history test once the night's borrow is counted",
+   "record": "40 trades, -97.67"
+  },
+  {
+   "id": "L0a965d, L89e8e1, Lb48e43, Lbff817, L416401, L6d3cf8, L3a5384",
+   "why": "pass the history test but keep less per trade than their real account would charge",
+   "record": "see fin/reports/league_paper.md at 11 Dec"
+  },
+  {
+   "id": "ORB (opening break)",
+   "why": "18 trades, -1,471.83; never recovered after the 3 Dec fix",
+   "record": "closed"
+  },
+  {
+   "id": "K2 (gap fade)",
+   "why": "70 trades, -270.26; a short on half its trades and flat at best",
+   "record": "closed"
+  },
+  {
+   "id": "K7 (five-day sell)",
+   "why": "27 trades, -392.53; shorts held five nights with no borrow cost counted",
+   "record": "closing what it holds, no new trades"
+  },
+  {
+   "id": "M7B, E1S",
+   "why": "too few trades to reach 100 in a year (5 and 1)",
+   "record": "closed"
+  }
+ ]
+}

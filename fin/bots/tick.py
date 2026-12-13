@@ -113,11 +113,25 @@ def due(t_now, target, until):
     """phase is due if target <= now < until; if target is within the next 55 s, wait for it (tick fires on the minute)."""
     if target - dt.timedelta(seconds=55) <= t_now < target: sleep((target - t_now).total_seconds()); return True
     return target <= t_now < until
+# SAFETY, on paper as it would be live (Peter 13 Dec): a cap on total money in positions at once and a daily loss stop. Both read
+# from the frozen rule book (fin/trader/rules.json -> safety). If the account cannot be read, nothing new is opened (fail closed).
+SAFETY_ON = True; TRADER_RULES = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'trader', 'rules.json'); _safety = {'t': 0.0, 'ok': True}
+def safety_ok():
+    if not SAFETY_ON: return True
+    if time.time() - _safety['t'] < 20: return _safety['ok']
+    S = jload(TRADER_RULES, {}).get('safety', {}); cap = float(S.get('max_money_in_positions_usd', 60000)); stop = float(S.get('daily_loss_stop_usd', 1500)); ok = True
+    sc, a = api('GET', '/account'); sc2, ps = api('GET', '/positions')
+    if sc != 200 or sc2 != 200 or not isinstance(ps, list): log('SAFETY: account not readable, no new entries'); ok = False
+    else:
+        day_pl = float(a.get('equity', 0)) - float(a.get('last_equity', 0)); gross = sum(abs(float(p.get('market_value') or 0)) for p in ps)
+        if day_pl <= -stop: log(f'SAFETY: daily loss stop hit ({day_pl:.0f} against -{stop:.0f}): no new entries today'); ok = False
+        elif gross >= cap: log(f'SAFETY: money in positions {gross:.0f} at the cap {cap:.0f}: no new entries'); ok = False
+    _safety.update(t=time.time(), ok=ok); return ok
 def entries_allowed():
     if os.path.exists(os.path.join(ROOT, 'KILL')): log('KILL file present: no new entries'); return False
     g = free_gb()
     if g < MIN_FREE_GB: log(f'disk {g:.1f} GB free < {MIN_FREE_GB}: no new entries'); return False
-    return True
+    return safety_ok()
 def position_qty(sym):
     sc, p = api('GET', f'/positions/{sym}')
     return float(p.get('qty', 0)) if sc == 200 and isinstance(p, dict) else 0.0
@@ -461,7 +475,7 @@ def tick():
     if C.get('K4'):
         run('K4_run', cl - dt.timedelta(minutes=10), cl - dt.timedelta(minutes=3), lambda: k4_run(st, day, full and entries_allowed()), needs_entry=False)
     if C.get('K7', True):
-        run('K7_run', cl - dt.timedelta(minutes=8), cl - dt.timedelta(minutes=3), lambda: k7_run(st, day, full and entries_allowed()), needs_entry=False)
+        run('K7_run', cl - dt.timedelta(minutes=8), cl - dt.timedelta(minutes=3), lambda: k7_run(st, day, full and not C.get('K7_NO_NEW') and entries_allowed()), needs_entry=False)   # K7_NO_NEW: retired, exits still run until its book is empty
     if C.get('K2'):  run('K2_flat', cl - dt.timedelta(minutes=5), cl, lambda: flatten_many([l['sym'] for l in st.get('K2', {}).get('legs', []) if l.get('status', 999) < 300]), needs_entry=False)
     for sym, key in (('QQQ', 'ORB'), ('SPY', 'ORB_SPY'), ('IWM', 'ORB_IWM')):
         run(f'{key}_flat', cl - dt.timedelta(minutes=2), cl, lambda s_=sym: flatten(s_), needs_entry=False)   # always: a rule switched off mid-day must still be closed (3 Dec)

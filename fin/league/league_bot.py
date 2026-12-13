@@ -17,7 +17,12 @@ TS = [5, 15, 30, 60, 90, 120, 180, 240, 300, 330, 360]
 def log(m):
     os.makedirs(LG, exist_ok=True)
     with open(os.path.join(LG, 'league.log'), 'a') as f: f.write(f"{T.now():%Y-%m-%d %H:%M:%S} {m}\n")
-def rules(): return T.jload(os.path.join(LG, 'live_rules.json'), [])
+def rules():
+    """13 Dec: the trader runs only the frozen rules marked live in fin/trader/rules.json (at most five in all). Positions already open
+    under any other rule still close by their own plan (manage() works from the book, not from this list)."""
+    rs = T.jload(os.path.join(LG, 'live_rules.json'), []); rb = T.jload(T.TRADER_RULES, None)
+    if rb: live = {r['id'] for r in rb.get('rules', []) if r.get('status') == 'live'}; rs = [r for r in rs if r['id'] in live]
+    return rs
 def book(): return T.jload(os.path.join(LG, 'book.json'), {'open': [], 'closed': []})
 def save_book(b): T.jsave(os.path.join(LG, 'book.json'), b)
 def universe_syms():

@@ -20,6 +20,10 @@ publish(){
     grep -v '^updated ' $S/league/$f > $S/league_$f.new
     cmp -s $S/league_$f.new $S/league_$f.last || { cp $S/league/$f fin/reports/$f; cp $S/league_$f.new $S/league_$f.last; }
   done
+  # the morning list for the frozen rules (13 Dec): rebuilt each cycle, published and mirrored to the scoreboard row only when it changes
+  timeout 60 python3 fin/trader/morning.py $S >/dev/null 2>>$S/morning.err
+  [ -f $S/trader/morning.md ] && { grep -v '^updated ' $S/trader/morning.md > $S/morning.new
+    cmp -s $S/morning.new $S/morning.last || { cp $S/trader/morning.md fin/reports/morning.md; cp $S/morning.new $S/morning.last; timeout 60 python3 fin/trader/morning.py $S --mirror >>$S/morning.err 2>&1; }; }
   git add fin/reports >/dev/null 2>&1
   git diff --cached --quiet && return 0
   git commit -qm "fin reports $(date -u +%FT%H:%M)" && { git pull -q --rebase origin main 2>>$S/git.err; git push -q origin HEAD:main 2>>$S/git.err; }
