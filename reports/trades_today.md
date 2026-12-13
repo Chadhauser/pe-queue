@@ -1,8 +1,8 @@
 # Paper trades 2026-12-13 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-13 20:20 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-13 20:44 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - Way 3511: forward 685 of 100, +£272.99, +1.1 per £100, halves +7.5 / -5.0, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
-- M765-FB1: forward 77 of 100, +£48.94, +6.4 per £100, halves +1.0 / +11.5, 8 days; unseen evidence 4,875 matches 2024-26, +1.8
+- M765-FB1: forward 79 of 100, +£59.72, +7.6 per £100, halves +2.3 / +12.6, 8 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 14 Dec 2026
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
@@ -40,7 +40,7 @@ Search book: 5 rules on paper, 46 settled today; 1 promoted to the shortlist so 
 | football | 18:04 | Pesaro v FC Vado | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | NORMAL 27% (29s) \| +2.6 \| - |
 | football | 19:02 | Mallorca v Burgos | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | NORMAL 24% (23s) \| -2.7 \| - |
 | football | 19:45 | SC Lokeren-Temse v Club Brugge B | Under 2.5 Goals | back | taken | 1.22 | £18.25 | won | +£3.93 | 924 | bet | NORMAL 20% (31s) \| -5.8 \| - |
-| football | 20:03 | Modena v Catanzaro | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | not stamped yet |
+| football | 20:03 | Modena v Catanzaro | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 24% (26s) \| -3.6 \| - |
 
 Today's total: +£69.63 on 29 settled of 29 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
