@@ -673,3 +673,4 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-13T03:40 BREAK: memory: research loop over 3 GB on 2026-12-12: snapshot-bash-1797056765369-3osxr5.sh 3.3 GB at 06:48Z (pull_ip.py); snapshot-bash-1797059736695-svkxqz.sh 3.3 GB at 13:55Z (hist_build.py); gate_hist.py 3.2 GB at 04:36Z (gate_hist.py) (order 741 nightly check)
 2026-12-13T03:40 BREAK: snapshot-bash-1797056765369-3osxr5.sh over the 3 GB memory line on 2026-12-12 (3.33 GB): needs running in blocks (nightly email, 795)
 2026-12-13T03:40 BREAK: research session over the 3 GB memory line on 2026-12-12 (gate_hist.py, 3.23 GB): research must work in blocks under 2.5 GB (nightly email, 795)
+2026-12-13T08:58 BREAK: placer (dry) stopped for the UK day 2026-12-13: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.

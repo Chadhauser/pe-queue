@@ -19,7 +19,7 @@ Search book: 6 rules on paper, 5 settled today; 1 promoted to the shortlist so f
 | football | 06:34 | Kagoshima Utd v Matsumoto | Under 2.5 Goals | back | taken | 1.15 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 24% (30s) \| - \| - |
 | football | 08:28 | Hong Kong FC v Kowloon City FC | Under 2.5 Goals | lay | taken | 2.76 | £5.59 | open | - | 9082 | bet | pre-match \| - \| - |
 | football | 08:28 | Kirivong Sok Sen Chey v Boeung Ket | Under 2.5 Goals | lay | taken | 3.05 | £7.10 | open | - | 9082 | bet | pre-match \| - \| - |
-| football | 08:58 | Hanthawaddy United FC v Ayeyawady United | Under 2.5 Goals | lay | taken | 2.60 | £2.00 | open | - | 9082 | bet | not stamped yet |
+| football | 08:58 | Hanthawaddy United FC v Ayeyawady United | Under 2.5 Goals | lay | taken | 2.60 | £2.00 | open | - | 9082 | bet | pre-match \| - \| - |
 
 Today's total: +£6.34 on 5 settled of 8 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.

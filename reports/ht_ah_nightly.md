@@ -1,12 +1,15 @@
-# Asian handicap nightly (13 Dec 2026 03:02 UTC)
+# Asian handicap nightly (13 Dec 2026 09:18 UTC)
+
+Golden check: UNVERIFIED (rule 799a: 40 of 40 recorded orders agree with the tape over 1 day(s); 20+ over 5+ days, all agreeing, are needed).
 
 History test for the paper candidate 'AH cold side' (judge half, Betfair exchange close): +1.31 per £100, 4664 bets.
 
 | Day | Paper orders | Per £100 | £ at £50 cap | £ uncapped by us |
 |---|---|---|---|---|
 | 2026-12-12 | 33 | +20.8 | +185.31 | -201.21 |
+| 2026-12-13 | 1 | -100.0 | -2.92 | -2.92 |
 
-Forward total: 33 orders, +17.70 per £100 v test +1.31: ok.
+Forward total: 34 orders, +14.24 per £100 v test +1.31: ok.
 
 Recorded-day test at real prices: 1 day(s), 90 matches, 6014 orders (each counted once). Too few days to judge until 10+ days; shown for direction.
 
@@ -56,3 +59,6 @@ By form_state (main line, back taken, hold):
 | State | Orders | Per £100 |
 |---|---|---|
 | none | 721 | +2.5 |
+
+Golden orders (rule 799a): 40 of 40 pass over 1 day(s); the rule needs 20+ over 5+ days -> NOT YET MET: results are UNVERIFIED.
+Betfair's own result on the line where the tape has it: {'LOSER': 23, 'WINNER': 17}

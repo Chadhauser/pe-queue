@@ -1,21 +1,28 @@
-# Golden orders, third pass (job golden799, 12 Dec 2026)
-**Live: nothing real. Nearest to money is still way 3511 on paper: £177 a month at the £50 cap, £218 uncapped. It has met the gate's numbers and waits for your yes. This job added £0 a month.** The goal signal, fair price, who-pays line and luck line do not apply here: I checked orders that existing tests had already booked, and chose no new rule.
+# Golden orders, fourth pass (job golden799, 13 Dec 2026)
+**Live: nothing real (money off). Paper: shortlist £235 a month at £50, bench £1,893 (head trader, 13 Dec). Way 3511 (£177 a month at £50) still waits for your yes. This job added no rule and £0 a month: it checked orders that existing tests had already booked.** Goal signal, fair price, who-pays, luck line and match context (orders 2, 3, 11) do not apply here, because those are for choosing a rule and this job chose none.
 
-**Bottom line: 0 of the 19 reports are proven yet.** Only two of them rest on tests that actually place orders. I checked both by hand against the tape, and each has a real fault:
-| Test | Matches the tape | The fault |
-|---|---|---|
-| 766 golden times, forward paper (golden_forward, golden_card) | 25 of 27, 7 days | Its "trade out" exit can be priced while Betfair has the market suspended after a goal. Across all 5,509 forward orders: 75 exits (1.4%), 30 entries on a suspended market (0.5%) and 21 of 1,247 offers (1.7%) Betfair would have cancelled. Corrected, every row moves by under 2 per £100 and none of the rows that lose turns into a winner, so its verdicts stand |
-| 654 coherence paper (coherence_paper) | 52 of 54, 15 days | All 21 winning backs are real: price on offer, Betfair's result, 2% commission. But one lay at 300 had £1 shown, and one back at 65 showed 60 on our tape. Worse: **257 lays at 5.0 or longer were booked after 21 Nov.** Fixed: the bot now refuses them (it has been stopped since 3 Dec, so no past result changes) |
+**Bottom line: 0 of the 12 reports pass the chaser's check yet. But the biggest one, the basket (102 rules on paper), now shows its check on its own result line: 90 of its 102 members rest on tests whose orders match the tape. The other 12 (game plans) do not, because of a real fault in that test.** The Asian handicap nightly also shows its check now: 40 of 40 match the tape, but all on 1 day. It can pass from 17 Dec.
 
-**What coherence's money really is:** +£493 at £2 a bet. Take out the 257 lays at 5.0 or longer and the "any other away win" backs make +£373 on 229 bets, but two winners at 110 and 130 make £466 of that. It is under the 300 orders needed, so it stays stopped. The next step is to re-test the backs only, on history.
+| Test | Before | Now | What was wrong |
+|---|---|---|---|
+| In-play arm, racing (4 basket members) | 23 of 24 | **24 of 24, 8 days** | Checker fault. It took the signal's second firing (a lay at 4.10). The test correctly counts only the first firing, at 17.5, where a lay is not allowed, so no bet |
+| In-play arm, football (4) | 23 of 24 | **24 of 24, 6 days** | Checker fault. Betfair spells the runner "Updf FC" but the event says "UPDF FC" |
+| Vendor rule VR-A1, lay odds-on favourites at SP (1) | none | **24 of 24, 11 days** | New check. Each order is checked against Betfair's result, the SP file and the tape's last open book before the off |
+| Asian handicap "cold side" | never shown | 40 of 40, 1 day | Its golden code crashed every night, and it also passed orders that had no Betfair result. Both fixed |
+| Game plans 819 (12 basket members) | 22 of 24 | 22 of 24 | Real test fault. The tape read a red card (Kauno Zalgiris, 26 Nov) and a goal that never happened (Ponferradina, 1 Dec) as goals. Since 12 Dec this test has included the 55% of matches where the tape's score disagrees with Betfair's |
+| L2-U25-LAYOFFER (shortlist, claims £1,320 a month) | 19 of 24 | 19 of 24 | Real test fault. All 5 failures have the wrong score: 4 were stoppages or disallowed goals, not goals, and 1 missed an earlier goal. The corrected version, L2b (goal confirmed by the score feed), passes 24 of 24. But it tests at +11.8 per £100, not +31.2, and is at -34.7 on its first 31 forward orders. L2 itself is at -0.2 on 56 |
 
-**The other 17 reports place no orders, so there is nothing to check against the tape.** Each one now says why on its line: calibration tables (8) and the goal scorecard compare a price with the result; breaks and crash check are health logs; the cricket and greyhound maps are last-traded history only; golf has 3 bets; the dry taker has had no cross since 3 Dec; drip's two rules lost, so it is not a candidate; the heat map shows its own check (56 of 59). The chaser will keep counting these 17 as gaps, because its check looks for test words, not for orders.
+**The other 6 reports** place no orders (match card, preflight, sport signals, sports table, L6 tennis, v3 paper), so golden orders cannot exist for them. The chaser counts them anyway, because its check looks for test words, not for orders. wider_793 rests on map765 (56 of 59; the 3 failures used a price quoted before a goal), and trader_797_L2 rests on L2 (above). Both are hand-written reports from 7 and 8 Dec and drop out of the chaser's 7-day window on 14 and 15 Dec. rerun_forward has 2 forward days (5 are needed), and head_trader only summarises other tests.
 
-**Checks:** PASS 766 suite (12, plus the suspended exit flagged as KNOWN FLAW). PASS new coherence suite (11). PASS golden line suite (35). PASS changing one frozen order by £1 is caught in both. PASS one order re-worked by plain SQL matched (back 2.00, £206 shown, open, Over won, +£9.80). **Not fixed** (changes existing results): the suspended-exit fault in 766's fwd.py, trade_rec.py and rec_late.py.
+**Money:** no rule is called a loser here. VR-A1 is worth £116 a month at £50 (£170 uncapped), at +2.7 per £100 on 2,197 unseen bets. It is inside its luck line, so it stays in the basket only. The in-play arm is worth £239 a month (£242 uncapped). Nothing new passed, so nothing new went on paper.
 
-Exchanges and paper only. No new process was left running, so nothing needs registering with the mechanic. Backups are in golden799/bak and next to each edited file (.bak_golden799).
+**Checks (run today):** combo tests 23 of 23 pass (3 new; the old checker code fails the 2 fault cases). Basket tests all pass (14 new: VR-A1 known answers, and the golden line never printing a pass that isn't there). Plan tests all pass (2 new: both faulty matches must stay marked unchecked). Asian handicap settling 47 of 47 pass. The basket test run peaked at 1.0 GB of memory.
+
+**Changed** (backups saved as .bak_golden799b): pe-combo/golden_ip.py and test_combo.py; pe-basket/report.py, test_basket.py and run_basket.sh; new files pe-basket/golden.py and g_vendor.py; ht_ah/ah_nightly_report.py; pe-plans/test_plans.py. The basket loop picks up the nightly VR-A1 re-check when it next restarts (the running copy still holds the old script). Nothing new was left running.
+
+**Started unasked:** the Asian handicap crash fix. **Next, not done** (both change past results, so they need your yes): plans counting only goals the score feed confirms, as L2b does (by 16 Dec); map765 refusing prices quoted before a goal. **I disagree with:** counting reports that place no orders as golden-order gaps.
 
 **What I need from you:**
-1. A yes to make 766 skip suspended prices. It changes its past figures slightly, by under 2 per £100.
-2. A yes to change the chaser's check so reports that place no orders stop counting as gaps.
-3. Your decision on way 3511.
+1. A yes to make game plans count only goals the score feed confirms. It removes the 12 members' wrong-score orders and changes their past figures.
+2. A yes to change the chaser's check so reports that place no orders stop counting as gaps (asked 12 Dec).
+3. A decision on L2-U25-LAYOFFER: keep it on the shortlist or swap it for L2b. Under rule 799a it cannot be promoted on its current test either way.
