@@ -1,4 +1,4 @@
-# Coherence forward paper (real order book) — 2026-12-12 06:15 UTC
+# Coherence forward paper (real order book) — 2026-12-13 06:15 UTC
 
 Golden check: UNVERIFIED (rule 799a: coh654: 52 of 54 on 15 days agree with the tape).
 
