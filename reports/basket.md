@@ -1,18 +1,18 @@
-# Near-miss basket (rule 825) - forward paper, 13 Dec 2026 08:29 UTC
+# Near-miss basket (rule 825) - forward paper, 13 Dec 2026 09:02 UTC
 _Must-haves: all apply. Goal signal and fair price are used where each member's engine uses them (plans, in-play, 784); the pre-race and pre-match members carry their sport's fair-price fact where one exists and say so; real money stays off; nothing here can place an order._
-**Bottom line: 102 near misses on forward paper today (tag BASKET-825, £10 paper each, capped at the money really on offer); forward so far £3 on 3 settled bets (+21.4 per £100). Share of the search that looks real: 0% (reading with costs kept: 0%). Once luck is taken out, the basket as it stands does not make money at £50 a bet: the false-discovery test finds no more survivors than chance in most families, so most members would earn only what their bet type earns on average; the biggest drag is Greyhounds (its bets pay the spread and 2%). Changed: the basket stays at £10 paper, each member is judged on its own forward bets, chance-level families stop being searched, and only a family above its luck ceiling feeds new members. On the newest-data rates alone it would be £35,523 a month, which is the figure the luck test says not to trust.**
+**Bottom line: 102 near misses on forward paper today (tag BASKET-825, £10 paper each, capped at the money really on offer); forward so far £9 on 5 settled bets (+33.9 per £100). Share of the search that looks real: 0% (reading with costs kept: 0%). Once luck is taken out, the basket as it stands does not make money at £50 a bet: the false-discovery test finds no more survivors than chance in most families, so most members would earn only what their bet type earns on average; the biggest drag is Greyhounds (its bets pay the spread and 2%). Changed: the basket stays at £10 paper, each member is judged on its own forward bets, chance-level families stop being searched, and only a family above its luck ceiling feeds new members. On the newest-data rates alone it would be £35,523 a month, which is the figure the luck test says not to trust.**
 Shrink used: each member counted at its sport's share real (Greyhounds 0%, Football 0%, Horse racing 0%, Tennis 0%, Football in play 12%, Horse racing in play 0%, Greyhounds in play 0%), the rest of it at the return of a no-edge bet of the same kind, costs included (the trade's own average for search members, minus 2 per £100 for the rest); cautious break-even reading of the luck test. Why: the newest-data rates were picked from many tries, and the false-discovery test is the only measure of how many tries were luck.
 
 | Sport | Members | Forward bets | Forward £ | Per £100 | Halves | Expected £/month at £50 (shrunk) |
 |---|---|---|---|---|---|---|
 | Football | 18 | 0 | £0 | - | - | £1,200 |
-| Football in play | 16 | 3 | £3 | +21.4 | - / +21.4 | -£2,064 |
+| Football in play | 16 | 5 | £9 | +33.9 | - / +33.9 | -£2,064 |
 | Greyhounds | 11 | 0 | £0 | - | - | -£5,851 |
 | Greyhounds in play | 12 | 0 | £0 | - | - | -£4,222 |
 | Horse racing | 37 | 0 | £0 | - | - | -£147 |
 | Horse racing in play | 5 | 0 | £0 | - | - | -£411 |
 | Tennis | 3 | 0 | £0 | - | - | -£16 |
-By day (basket judged against zero each day): 2026-12-13 3 bets £3
+By day (basket judged against zero each day): 2026-12-13 5 bets £9
 Members: 102 on paper, 0 promoted to the bench (own forward agrees with its test, 30+ bets), 0 removed (2 standard errors under its test on 30+ bets). Every member, forward beside test: reports/basket_members.md.
 **Stake cap (greyhound SP):** the search sized SP bets at 10% of the runner's whole money matched (median £1,091, so nearly always £50 a bet). The money that really takes an SP back is the SP layers' pool net of the other SP backers plus the money at the best price, read 17 seconds before the off: median £22 a runner, so 10% is about £2.23. The 7 greyhound SP members in the basket fall from £15,583 to £2,109 a month (even taking ALL the money on offer: £14,315); the top watch-list row (trap 6, 5-7 days) falls from £13,401 to about £853. Horse SP pools are deep: horse SP members keep about 33% of their figure.
 

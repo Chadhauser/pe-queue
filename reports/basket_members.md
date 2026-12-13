@@ -1,4 +1,4 @@
-# Basket members (rule 825), forward beside test - 13 Dec 2026 08:29 UTC
+# Basket members (rule 825), forward beside test - 13 Dec 2026 09:02 UTC
 
 | Id | Sport | Status | Rule | Test: older n, per £100 | Test: newest n, per £100 (halves) | £/month at £50: search / capped | Forward n | Forward per £100 | Forward £ | Source |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -18,7 +18,7 @@
 | B825-100 | Football in play | ON PAPER | back under 2.5 d1s hold: f_minute=71+ & f_px=under 1.5 | 333, +4.6 | 369, +3.3 (+1.9 / +4.4) | £947 / £947 | 0 | - | £0 | 823 in-play arm watch list |
 | B825-003 | Greyhounds | ON PAPER | back win, take best price 1 min before: trap_g=6 & gchange=same grade & rank1_g=2nd-3rd at 1 min | 117, +59.8 | 133, +7.6 (+8.2 / +6.7) | £929 / £929 | 0 | - | £0 | 816 combination search watch list |
 | B825-083 | Greyhounds in play | ON PAPER | back at SP hold: f_trapside=outside 5-6 & f_rank1_g=2nd-3rd at 1 min & f_move5to1=drifted 10%+ | 266, +35.2 | 202, +19.2 (+31.4 / +12.9) | £4,779 / £740 | 0 | - | £0 | 823 in-play arm watch list |
-| B825-070 | Football in play | ON PAPER | lay Under 2.5 Goals (OU25): while 0-0 at (10, 20, 30) min, price 1.9-2.1, under 50k, exit None/0.5/t60/5 | 259, +9.7 | 313, +7.1 (+6.9 / +7.3) | £655 / £655 | 1 | -15.6 | -£0 | 819 game plans (up on unseen days) |
+| B825-070 | Football in play | ON PAPER | lay Under 2.5 Goals (OU25): while 0-0 at (10, 20, 30) min, price 1.9-2.1, under 50k, exit None/0.5/t60/5 | 259, +9.7 | 313, +7.1 (+6.9 / +7.3) | £655 / £655 | 2 | +15.2 | £4 | 819 game plans (up on unseen days) |
 | B825-096 | Horse racing in play | ON PAPER | back d2s hold: f_stage=early & f_band=5-20 & f_runs=1-2 runs held | 189, +61.2 | 123, +17.5 (+0.1 / +42.0) | £573 / £573 | 0 | - | £0 | 823 in-play arm watch list |
 | B825-004 | Greyhounds | ON PAPER | back win, take best price 1 min before: lastfin_g=3rd & pace_g=2nd-3rd best time & rank1_g=2nd-3rd at 1 min | 166, +47.9 | 112, +5.6 (+9.0 / +2.1) | £515 / £515 | 0 | - | £0 | 816 combination search watch list |
 | B825-005 | Greyhounds | ON PAPER | back win at SP (limit 4+): grade_g=D sprint & pace_g=2nd-3rd best time & age_g=3 | 130, +100.7 | 113, +37.4 (+11.3 / +60.5) | £3,323 / £491 | 0 | - | £0 | 816 combination search watch list |
@@ -34,7 +34,7 @@
 | B825-013 | Football | ON PAPER | back, take the price 1 hour before the off, hold: price1h_g=under 1.5 & mgr_g=both new managers & tier_g=mid league | 918, +4.3 | 157, +6.5 (+10.1 / +3.1) | £286 / £286 | 0 | - | £0 | 816 combination search watch list |
 | B825-088 | Greyhounds in play | ON PAPER | back at SP hold: f_trapside=outside 5-6 & f_days_g=5-7 & f_move1to0=steady | 308, +34.7 | 806, +5.1 (+3.1 / +6.3) | £1,321 / £236 | 0 | - | £0 | 823 in-play arm watch list |
 | B825-009 | Greyhounds | ON PAPER | back place at place SP: track_g=Newcastle & age_g=2 & rank1_g=outsider at 1 min | 150, +40.5 | 116, +42.0 (+38.8 / +44.0) | £2,638 / £234 | 0 | - | £0 | 816 combination search watch list |
-| B825-072 | Football in play | ON PAPER | back Under 3.5 Goals (OU35): before the off, price 1.5-1.9, rest, exit lead/None/t75/15 | 53, +22.1 | 459, +4.1 (+3.2 / +5.2) | £231 / £231 | 2 | -23.1 | £3 | 819 game plans (up on unseen days) |
+| B825-072 | Football in play | ON PAPER | back Under 3.5 Goals (OU35): before the off, price 1.5-1.9, rest, exit lead/None/t75/15 | 53, +22.1 | 459, +4.1 (+3.2 / +5.2) | £231 / £231 | 3 | +2.3 | £4 | 819 game plans (up on unseen days) |
 | B825-102 | Football in play | ON PAPER | back Under 3.5 Goals (OU35): before the off, price 1.5-1.9, rest, exit None/0.5/hold/5 | 53, +22.1 | 459, +4.1 (+3.2 / +5.2) | £231 / £231 | 0 | - | £0 | 819 game plans (up on unseen days) |
 | B825-014 | Football | ON PAPER | lay under 5, take the price 1 hour before the off, hold: price1h_g=3-5 & lg_draw_g=many draws & shape_g=leads more than priced | 893, +7.9 | 102, +8.8 (+8.3 / +9.4) | £229 / £229 | 0 | - | £0 | 816 combination search watch list |
 | B825-015 | Football | ON PAPER | back, take the price 2 min before the off, hold: price1h_g=1.5-2 & lg_goals_g=high-scoring league & vform_g=worse home/away form | 1019, +5.8 | 71, +9.3 (+8.0 / +10.3) | £204 / £204 | 0 | - | £0 | 816 combination search watch list |
