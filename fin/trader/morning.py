@@ -15,7 +15,15 @@ def nights(a, b):
 def trades_of(rule, ST):
     """Every settled trade of one frozen rule from its own book, with its real-account cost taken off."""
     src = rule['book']; out = []
-    if src == 'k4': closed = [dict(p, side='buy', fill=p.get('entry'), exit_fill=p.get('exit')) for p in jl(os.path.join(ST, 'bots', 'k4_book.json'), {}).get('closed', [])]
+    def num(v):
+        try: return float(v)
+        except Exception: return None
+    if src == 'k4':                                                        # this book keeps the signal price and the result; where it holds no fill prices, the out price is worked back from the result
+        closed = []
+        for p in jl(os.path.join(ST, 'bots', 'k4_book.json'), {}).get('closed', []):
+            fi = num(p.get('entry')) or num(p.get('ref')); fo = num(p.get('exit'))
+            if fo is None and fi and p.get('pnl_usd') is not None and p.get('qty'): fo = fi + p['pnl_usd'] / p['qty']
+            closed.append(dict(p, side='buy', fill=fi, exit_fill=fo))
     else: closed = [p for p in jl(os.path.join(ST, 'league', 'book.json'), {}).get('closed', []) if p.get('rule') == src.split(':', 1)[1]]
     c = rule['real_account_costs']
     for p in closed:
@@ -31,7 +39,7 @@ def held(t, rule):
 def build(ST, RB):
     live = [r for r in RB['rules'] if r.get('status') == 'live']; allt = {r['id']: trades_of(r, ST) for r in live}
     days = sorted({t['exit_date'] for ts in allt.values() for t in ts}); last = days[-1] if days else None
-    L = ['# Morning list: financial trader (paper only)', '', f'updated {dt.datetime.utcnow():%Y-%m-%d %H:%M} UTC', '',
+    L = ['# Morning list: financial trader (paper only)', '', f'updated {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M} UTC', '',
          f"Frozen rules live: {len(live)} of at most {RB['max_live']}. Real money: OFF. Profit is after each rule's real-account costs.", '']
     y = [t for ts in allt.values() for t in ts if t['exit_date'] == last]
     L += [f'## Trades closed on {last}: {len(y)}, total {sum(t["net"] for t in y):+.2f}' if last else '## No settled trades yet', '']

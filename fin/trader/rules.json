@@ -14,7 +14,7 @@
    "status": "live",
    "name": "Five-day bounce",
    "book": "k4",
-   "counts_from": "2026-11-17",
+   "counts_from": "2026-11-01",
    "trades": "US small companies (the fixed list of 1,627), priced $3 or more, not within a day of their results",
    "entry": "At 15:50 New York time, buy the ten that have fallen most over the last five trading days, each down 15% or more",
    "size": "$500 a share, at most 10 new a day (about $25,000 when full)",
