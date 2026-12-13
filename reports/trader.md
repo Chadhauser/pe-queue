@@ -1,7 +1,7 @@
-# The trader (paper) - Sun 13 Dec 2026 20:45 UTC
+# The trader (paper) - Sun 13 Dec 2026 22:10 UTC
 
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
-- none: in-play plans are watching, not trading (goal detector 56.0%, needs above 95%)
+- none: in-play plans are watching, not trading (goal detector 68.1%, needs above 95%)
 
 Plans (trades of 100 | profit per game | win rate | worst loss):
 - Home Gains: 0 of 100 | - | - | -
@@ -12,8 +12,9 @@ Plans (trades of 100 | profit per game | win rate | worst loss):
 
 ---
 
-Goal detector: agrees with Betfair's settlement (final score and every goal by half) on 56.0% of 6,377 recorded matches (2026-11-02 to 2026-12-11); busy games (£20,000+ matched) 60.3% of 817. In-play plans: WATCHING, NOT TRADING (they trade once this is above 95%).
-Where it disagrees: missed goal(s) 1761; extra goal(s) 619; goal given to wrong side 365; settlement inconsistent 59.
+Goal detector: agrees with Betfair's settlement (final score and every goal by half) on 68.1% of 6,377 recorded matches (2026-11-02 to 2026-12-11); busy games (£20,000+ matched) 70.9% of 817. In-play plans: WATCHING, NOT TRADING (they trade once this is above 95%).
+Where it disagrees: missed goal(s) 1123; goal given to wrong side 470; extra goal(s) 375; settlement inconsistent 60; half-time split wrong 6.
+During play (what the trader sees at the time): a goal shown that was not there in 82 of 416 sampled games; real goals show about 1 minute after they go in.
 
 Waiting: Half-Time 0-0 Over 0.5 and 1.5, Back Favourite Out At 60, Second-Half Goals After 55, Late Goal 78, Lay The Draw Out On Favourite Goal, Back Favourite Trade First Goal, Back Over 2.5 Early Trade First Goal, Under 1.5 Time Decay Scalp, Lay Correct Score 0-0, Second-Half Goal Over 0.5 At 60, Late Goal 80 Next Line, Racing Pre-Off Scalp, Racing Back-To-Lay Front-Runner, Tennis Back The Break-Down Server, Staged Over 2.5 At 10-20-30, Lay Under 2.5 Out At 60, Live Judgement Fixed Rule.
 
@@ -35,3 +36,8 @@ Chosen by builder (change any of these as a new plan):
 - Serie A Home Lay 4.0-4.9, price ceiling: 4.9: our standing rule forbids a lay at 5.0 or longer, so "4.0+" is capped below 5.0
 - Serie A Home Lay 4.0-4.9, stop: none written beyond the home goal exit
 - Serie A Home Lay 4.0-4.9, time limit: none: if the home side never scores the lay is won at the end
+
+Watching only, not counted (1 in the last 24 hours; 1 in all, +£7.63):
+- Porto v Club Football Estrela | Staged First Goal | in 1.32 | out 1.07 | 10 min | +£7.63 | market would have taken £101
+
+Back-test on the tape 2026-12-03 to 2026-12-11 (never counts toward the 100): Home Gains 16 trades +£11.37 a trade; Serie A Home Lay 4.0-4.9 1 trades -£75.74 a trade; Half-Time 1-1 Home Favourite Over 2.5 9 trades -£4.14 a trade; Staged First Goal 39 trades -£3.53 a trade.

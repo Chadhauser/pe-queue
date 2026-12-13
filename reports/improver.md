@@ -1,7 +1,7 @@
 # Daily improver: fair price and goal signal (newest first, 14 days kept)
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £243 a month at £50 a bet, £281 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-13 20:44 UTC).
+**Shortlist first, what is live (paper only, real £0): £243 a month at £50 a bet, £281 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-13 21:24 UTC).
 
 - **Way 3511**: £184 a month at £50 a bet, £216 uncapped; 685 of 100 forward paper orders, +1.1 per £100. Lay both teams to score when it is priced a 40-50% chance, ten minutes before the off, hold to...
 - **M765-FB1**: £52 a month at £50 a bet, £57 uncapped; 79 of 100 forward paper orders, +7.6 per £100. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...

@@ -1,5 +1,5 @@
 # Test v forward (rule 799b) and golden orders (799a)
-_Run 2026-12-13 20:40 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders). Trigger: BENCH-02 passed 30 forward orders._
+_Run 2026-12-13 20:50 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders). Trigger: a research session ended._
 
 **0 of 31 rules on paper are TEST SUSPECT** (forward more than 3 standard errors below what the test promised, on 30+ orders and 10+ matches), in 0 test families. 21 OK, 10 too few orders to judge, 0 with no test number.
 Stopped this run: 0 rules (no new paper orders; records kept; un-stop: python3 /root/pe-chaser/tvf.py unstop --family '...' --why '...').
@@ -22,11 +22,11 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | RAC-FP2 | bench | fair_racing test (RAC-FP) | +3.1 | +1.5 | 553 (360) | -0.4 | **OK** | trading | +2.3 (1,381 bets to 2026-12-13) |
 | BENCH-11 | bench | 765 history map: F05U | +0.9 | -0.8 | 282 (282) | -0.4 | **OK** | trading | +0.9 (21,997 bets to 2026-12-13) |
 | XX-RC1 | bench | xx_smarkets test (XX-RC) | +1.5 | +1.3 | 74 (67) | -0.3 | **OK** | trading | +1.3 (199 bets to 2026-12-11) |
-| Way 924 | search | league test: football over under 25, in play, taken | +2.6 | +3.1 | 139 (139) | +0.1 | **OK** | trading | +2.8 (887 bets to 2026-12-11) |
+| Way 924 | search | league test: football over under 25, in play, taken | +2.6 | +3.2 | 141 (141) | +0.2 | **OK** | trading | +2.8 (887 bets to 2026-12-11) |
 | BENCH-04 | bench | 765 history map: F05O | +4.3 | +6.2 | 109 (109) | +0.2 | **OK** | trading | +4.4 (8,091 bets to 2026-12-13) |
 | RAC-IP1 | bench | race_running test (RAC-IP) | +30.9 | +33.7 | 63 (45) | +0.3 | **OK** | trading | +31.6 (227 bets to 2026-12-12) |
 | BENCH-03 | bench | 765 history map: F05O | +1.7 | +3.8 | 218 (218) | +0.4 | **OK** | trading | +1.8 (15,418 bets to 2026-12-13) |
-| GRY-FP2 | bench | fair_greyhounds test (GRY-FP) | -0.9 | +2.3 | 1977 (1213) | +0.6 | **OK** | trading | +0.2 (5,544 bets to 2026-12-13) |
+| GRY-FP2 | bench | fair_greyhounds test (GRY-FP) | -0.9 | +2.3 | 1980 (1215) | +0.6 | **OK** | trading | +0.2 (5,546 bets to 2026-12-13) |
 | M765-FB1 | shortlist | 765 history map: F05O | +1.8 | +7.6 | 79 (79) | +0.7 | **OK** | trading | +1.9 (5,140 bets to 2026-12-13) |
 | BENCH-01 | bench | 765 history map: F05U | +1.1 | +8.6 | 64 (64) | +0.8 | **OK** | trading | +1.2 (5,869 bets to 2026-12-13) |
 | RAC-IP2 | bench | race_running test (RAC-IP) | +18.8 | +27.8 | 115 (74) | +0.9 | **OK** | trading | +21.3 (420 bets to 2026-12-12) |
