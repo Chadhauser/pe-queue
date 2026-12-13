@@ -1,5 +1,5 @@
 # Test v forward (rule 799b) and golden orders (799a)
-_Run 2026-12-13 05:30 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders)._
+_Run 2026-12-13 07:20 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders). Trigger: a research session ended._
 
 **0 of 32 rules on paper are TEST SUSPECT** (forward more than 3 standard errors below what the test promised, on 30+ orders and 10+ matches), in 0 test families. 21 OK, 11 too few orders to judge, 0 with no test number.
 Stopped this run: 0 rules (no new paper orders; records kept; un-stop: python3 /root/pe-chaser/tvf.py unstop --family '...' --why '...').
@@ -12,27 +12,27 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | L4-U25-INSIDE | bench | 797 lane test (L4) | +13.2 | -28.7 | 71 (67) | -2.7 | **OK** | trading | +5.8 (597 bets to 2026-12-12) |
 | L2b-CONFIRMED | bench | 797 lane test (L2b) | +11.8 | -34.7 | 31 (30) | -2.2 | **OK** | trading | -34.7 (31 bets to 2026-12-12) |
 | L2-U25-LAYOFFER | shortlist | 797 lane test (L2) | +31.2 | -0.2 | 56 (53) | -1.8 | **OK** | trading | +25.1 (481 bets to 2026-12-12) |
-| Way 9082 | search | league test: football over under 25, before the off, taken | +6.7 | -10.6 | 72 (72) | -1.7 | **OK** | trading | +5.3 (445 bets to 2026-12-11) |
-| BENCH-09 | bench | 765 history map: F05U | +0.1 | -7.5 | 85 (85) | -1.6 | **OK** | trading | +0.0 (6,404 bets to 2026-12-13) |
 | XX-RC2 | bench | xx_smarkets test (XX-RC) | +2.8 | +1.2 | 38 (31) | -1.5 | **OK** | trading | +2.3 (119 bets to 2026-12-11) |
 | WATCH-1 | shortlist | goal signal v3 watch test (WATCH-1) | +2.8 | -9.1 | 223 (146) | -1.5 | **OK** | trading | +0.1 (1,428 bets to 2026-12-12) |
-| BENCH-05 | bench | 765 history map: F05O | +0.8 | -2.8 | 189 (189) | -0.8 | **OK** | trading | +0.8 (17,938 bets to 2026-12-13) |
+| Way 9082 | search | league test: football over under 25, before the off, taken | +6.7 | -8.8 | 73 (73) | -1.5 | **OK** | trading | +5.3 (445 bets to 2026-12-11) |
+| BENCH-09 | bench | 765 history map: F05U | +0.1 | -6.6 | 89 (89) | -1.4 | **OK** | trading | +0.0 (6,408 bets to 2026-12-13) |
+| BENCH-05 | bench | 765 history map: F05O | +0.8 | -3.7 | 195 (195) | -1.0 | **OK** | trading | +0.8 (17,944 bets to 2026-12-13) |
 | RAC-FP1 | bench | fair_racing test (RAC-FP) | +0.7 | -4.5 | 143 (111) | -0.7 | **OK** | trading | -0.8 (507 bets to 2026-12-13) |
 | XX-RC1 | bench | xx_smarkets test (XX-RC) | +1.5 | +1.1 | 63 (57) | -0.6 | **OK** | trading | +1.3 (199 bets to 2026-12-11) |
-| RAC-FP2 | bench | fair_racing test (RAC-FP) | +3.1 | +2.0 | 509 (329) | -0.3 | **OK** | trading | +2.4 (1,346 bets to 2026-12-13) |
-| BENCH-10 | bench | 765 history map: F05O | +3.2 | +1.3 | 233 (233) | -0.3 | **OK** | trading | +3.2 (21,519 bets to 2026-12-13) |
-| BENCH-11 | bench | 765 history map: F05U | +0.9 | +0.6 | 228 (228) | -0.1 | **OK** | trading | +0.9 (21,943 bets to 2026-12-13) |
-| Way 924 | search | league test: football over under 25, in play, taken | +2.6 | +2.9 | 114 (114) | +0.1 | **OK** | trading | +2.8 (887 bets to 2026-12-11) |
+| BENCH-10 | bench | 765 history map: F05O | +3.2 | +0.5 | 237 (237) | -0.4 | **OK** | trading | +3.2 (21,523 bets to 2026-12-13) |
+| RAC-FP2 | bench | fair_racing test (RAC-FP) | +3.1 | +1.9 | 524 (340) | -0.3 | **OK** | trading | +2.6 (1,354 bets to 2026-12-13) |
+| BENCH-11 | bench | 765 history map: F05U | +0.9 | -0.2 | 233 (233) | -0.2 | **OK** | trading | +0.9 (21,948 bets to 2026-12-13) |
+| Way 924 | search | league test: football over under 25, in play, taken | +2.6 | +2.1 | 116 (116) | -0.1 | **OK** | trading | +2.8 (887 bets to 2026-12-11) |
 | RAC-IP1 | bench | race_running test (RAC-IP) | +30.9 | +33.7 | 63 (45) | +0.3 | **OK** | trading | +31.6 (227 bets to 2026-12-12) |
-| BENCH-03 | bench | 765 history map: F05O | +1.7 | +5.7 | 177 (177) | +0.7 | **OK** | trading | +1.8 (15,377 bets to 2026-12-13) |
+| BENCH-03 | bench | 765 history map: F05O | +1.7 | +4.2 | 181 (181) | +0.4 | **OK** | trading | +1.8 (15,381 bets to 2026-12-13) |
 | BENCH-04 | bench | 765 history map: F05O | +4.3 | +12.3 | 86 (86) | +0.7 | **OK** | trading | +4.4 (8,068 bets to 2026-12-13) |
 | RAC-IP2 | bench | race_running test (RAC-IP) | +18.8 | +27.8 | 115 (74) | +0.9 | **OK** | trading | +21.3 (420 bets to 2026-12-12) |
 | M765-FB1 | shortlist | 765 history map: F05O | +1.8 | +9.4 | 69 (69) | +0.9 | **OK** | trading | +1.9 (5,130 bets to 2026-12-13) |
 | BENCH-01 | bench | 765 history map: F05U | +1.1 | +10.4 | 53 (53) | +1.0 | **OK** | trading | +1.2 (5,858 bets to 2026-12-13) |
-| GRY-FP2 | bench | fair_greyhounds test (GRY-FP) | -0.9 | +5.0 | 1789 (1085) | +1.0 | **OK** | trading | +1.0 (5,357 bets to 2026-12-13) |
+| GRY-FP2 | bench | fair_greyhounds test (GRY-FP) | -0.9 | +5.0 | 1791 (1087) | +1.0 | **OK** | trading | +0.9 (5,365 bets to 2026-12-13) |
 | CS-LOCK1 | bench | mkt_CORRECT_SCORE test (CS-LOCK) | +1.3 | +0.6 | 6 (6) | -10.1 | **TOO FEW** | trading | +1.2 (41 bets to 2026-12-12) |
 | Way 11857 | search | league test: football match odds, before the off, taken | +10.4 | -56.3 | 15 (15) | -3.6 | **TOO FEW** | trading | +8.1 (551 bets to 2026-12-11) |
-| BENCH-02 | bench | 765 history map: O15 | +4.9 | -35.7 | 25 (25) | -1.3 | **TOO FEW** | trading | +3.8 (944 bets to 2026-12-13) |
+| BENCH-02 | bench | 765 history map: O15 | +4.9 | -38.2 | 26 (26) | -1.5 | **TOO FEW** | trading | +3.7 (945 bets to 2026-12-13) |
 | BENCH-07 | bench | 765 history map: BY | +0.3 | -8.3 | 17 (17) | -0.6 | **TOO FEW** | trading | -0.0 (334 bets to 2026-12-13) |
 | BENCH-08 | bench | 765 history map: A | -2.6 | -17.9 | 5 (5) | -0.4 | **TOO FEW** | trading | -2.8 (323 bets to 2026-12-13) |
 | GRY-FP1 | bench | fair_greyhounds test (GRY-FP) | +4.0 | +4.0 | 17 (17) | -0.0 | **TOO FEW** | trading | +4.0 (69 bets to 2026-12-13) |
@@ -42,7 +42,7 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | M765-FB3 | shortlist | 765 history map: O15 | +4.3 | -100.0 | 1 (1) | - | **TOO FEW** | trading | +3.6 (155 bets to 2026-12-13) |
 | BENCH-06 | bench | 765 history map: O15 | +13.4 | -100.0 | 10 (10) | - | **TOO FEW** | trading | +11.0 (465 bets to 2026-12-13) |
 
-## Golden orders (799a): 9 of 92 test-result reports from the last 7 days show golden orders N of N; 83 UNVERIFIED
+## Golden orders (799a): 9 of 93 test-result reports from the last 7 days show golden orders N of N; 84 UNVERIFIED
 
 | Report | Status | Job that will verify it |
 |---|---|---|
@@ -63,6 +63,7 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | context_811.md | golden orders 20 of 20 | - |
 | crash_check_771.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | crosses_today.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
+| desk.md | UNVERIFIED: no golden orders shown | run_ht_ctx.sh (queue) |
 | drip_forward.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | edges_now.md | UNVERIFIED: no golden orders shown | run_chaser_reports_lead.sh (done) |
 | family_789.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |

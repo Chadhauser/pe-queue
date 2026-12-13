@@ -1,102 +1,102 @@
 # Data map: prices (set A) and the sport (set B), joined on the event
-_Written 2026-12-13 06:49 UTC by /root/pe-headtrader/datamap.py (plain program, every 30 min, rule 813). Joined store: ht.event (one key per event per sport, Betfair side) + ht.link (set B sources attached to that event); freshness history in ht.fresh. Events = Betfair events that started in the last 8 days._
+_Written 2026-12-13 07:23 UTC by /root/pe-headtrader/datamap.py (plain program, every 30 min, rule 813). Joined store: ht.event (one key per event per sport, Betfair side) + ht.link (set B sources attached to that event); freshness history in ht.fresh. Events = Betfair events that started in the last 8 days._
 
-**Summary: football A 0 min / B 70 min, joined 1448/1558 (92%); racing A 0 min / B 0 min, joined 1270/1887 (67%), GB/IE 273/273 (100%); greyhounds A 0 min / B 0 min, joined 1396/2032 (68%), GB/IE 1065/1065 (100%); tennis A 0 min / B 0 min, joined 1262/1317 (95%); cricket A 0 min / B 0 min, joined 77/90 (85%); golf A 1 min / B 14 min, joined 21/26 (80%); basketball A 0 min / B -, joined no Betfair events recorded.** (A/B = time since the freshest live source in that set updated; joined = Betfair events with at least one set B source attached.)
+**Summary: football A 0 min / B 103 min, joined 1449/1557 (93%); racing A 0 min / B 0 min, joined 1272/1880 (67%), GB/IE 273/273 (100%); greyhounds A 0 min / B 0 min, joined 1401/2033 (68%), GB/IE 1065/1065 (100%); tennis A 0 min / B 0 min, joined 1263/1321 (95%); cricket A 0 min / B 0 min, joined 78/91 (85%); golf A 0 min / B 17 min, joined 21/26 (80%); basketball A 0 min / B -, joined no Betfair events recorded.** (A/B = time since the freshest live source in that set updated; joined = Betfair events with at least one set B source attached.)
 
-## Football (1558 Betfair events in 8 days, 327 in the last 24 h)
+## Football (1557 Betfair events in 8 days, 325 in the last 24 h)
 | Set | Source | Held from | Newest | Since update | Events last 24 h | State |
 |---|---|---|---|---|---|---|
-| A | Betfair 1-second stream (all football markets) (`public.stream_ticks`) | 29 Nov 2026 | 13 Dec 06:49 | 0 min | - | fresh |
-| A | Betfair order book, every 2 min (match odds, goals) (`public.book_snap`) | 17 Nov 2026 | 13 Dec 06:49 | 0 min | - | fresh |
-| A | Betfair 38 other football markets (`markets.extra_snap`) | 21 Nov 2026 | 13 Dec 06:49 | 0 min | - | fresh |
-| A | Smarkets + Matchbook football (`public.xx_tape`) | 29 Nov 2026 | 13 Dec 06:49 | 0 min | - | fresh |
-| A | Betfair early pre-match logger (`public.bf_price_log`) | 21 Aug 2026 | 13 Dec 06:45 | 4 min | - | fresh |
+| A | Betfair 1-second stream (all football markets) (`public.stream_ticks`) | 29 Nov 2026 | 13 Dec 07:23 | 0 min | - | fresh |
+| A | Betfair order book, every 2 min (match odds, goals) (`public.book_snap`) | 17 Nov 2026 | 13 Dec 07:22 | 0 min | - | fresh |
+| A | Betfair 38 other football markets (`markets.extra_snap`) | 21 Nov 2026 | 13 Dec 07:22 | 0 min | - | fresh |
+| A | Smarkets + Matchbook football (`public.xx_tape`) | 29 Nov 2026 | 13 Dec 07:22 | 0 min | - | fresh |
+| A | Betfair early pre-match logger (`public.bf_price_log`) | 21 Aug 2026 | 13 Dec 07:22 | 0 min | - | fresh |
 | A | Betfair history files (markets) (`public.h758_mkt`) | 30 Dec 2018 | 30 Sep 23:30 | 73 days | 0 | history (STOPPED: no new rows for 73 days) |
-| B | API-Football fixtures and results (`public.af_fixtures`) | 27 Feb 2016 | 13 Dec 02:00 | 4 h | 168 | fresh |
-| B | API-Football line-ups an hour before (with manager) (`goaltrade.af_lineup`) | 24 Nov 2026 | 13 Dec 05:39 | 70 min | 153 | fresh |
+| B | API-Football fixtures and results (`public.af_fixtures`) | 27 Feb 2016 | 13 Dec 02:00 | 5 h | 168 | fresh |
+| B | API-Football line-ups an hour before (with manager) (`goaltrade.af_lineup`) | 24 Nov 2026 | 13 Dec 05:39 | 103 min | 153 | fresh |
 | B | Results history 36 leagues (football-data) (`public.fd_matches`) | 28 Jul 2006 | 09 Dec 00:00 | 3 days | 0 | history, topped up |
-| B | Form ratings (`football_form.form_rating`) | 30 Jul 2010 | 13 Dec 02:00 | 4 h | 97 | history, topped up |
+| B | Form ratings (`football_form.form_rating`) | 30 Jul 2010 | 13 Dec 02:00 | 5 h | 97 | history, topped up |
 | B | Live match facts (ESPN shots, score) (`public.espn_stats`) | - | - | - | - | 115,993 rows, no time column |
-**Joined: 1448/1558 (92%).** By source: API-Football fixture (line-ups, events, stats) 1321; line-up before kick-off 692; form rating (both sides) 404
+**Joined: 1449/1557 (93%).** By source: API-Football fixture (line-ups, events, stats) 1322; line-up before kick-off 692; form rating (both sides) 404
 
-## Racing (1887 Betfair events in 8 days, 314 in the last 24 h)
+## Racing (1880 Betfair events in 8 days, 308 in the last 24 h)
 | Set | Source | Held from | Newest | Since update | Events last 24 h | State |
 |---|---|---|---|---|---|---|
-| A | Betfair racing win/place snapshots (`racing.snap`) | 27 Nov 2026 | 13 Dec 06:50 | 0 min | - | fresh |
-| A | Betfair racing last-60-min ticks (`racing60.ticks`) | 01 Dec 2026 | 12 Dec 19:17 | 11 h | - | fresh |
-| A | Smarkets + Matchbook racing (`racing.xx`) | 27 Nov 2026 | 13 Dec 06:50 | 0 min | - | fresh |
+| A | Betfair racing win/place snapshots (`racing.snap`) | 27 Nov 2026 | 13 Dec 07:22 | 0 min | - | fresh |
+| A | Betfair racing last-60-min ticks (`racing60.ticks`) | 01 Dec 2026 | 12 Dec 19:17 | 12 h | - | fresh |
+| A | Smarkets + Matchbook racing (`racing.xx`) | 27 Nov 2026 | 13 Dec 07:23 | 0 min | - | fresh |
 | A | Betfair starting prices (public files) (`public.racing_bsp`) | 31 Dec 2021 | 10 Dec 20:30 | 2 days | 0 | history, topped up |
-| B | Racecards today (going, class, draw, jockey, trainer, rating) (`public.racecards_today`) | 11 May 2026 | 13 Dec 06:46 | 3 min | 74 | fresh |
-| B | Race results with jockey, trainer, rating (Racing API) (`public.runners`) | 01 Jan 2022 | 12 Dec 00:00 | 6 h | 0 | history, topped up |
+| B | Racecards today (going, class, draw, jockey, trainer, rating) (`public.racecards_today`) | 11 May 2026 | 13 Dec 07:16 | 6 min | 74 | fresh |
+| B | Race results with jockey, trainer, rating (Racing API) (`public.runners`) | 01 Jan 2022 | 12 Dec 00:00 | 7 h | 0 | history, topped up |
 | B | Horse form features (runs, days off, course record) (`public.racing_form_features`) | 19 Jan 2024 | 17 Sep 00:00 | 86 days | 0 | history (STOPPED: no new rows for 86 days) |
-| B | Betfair runner metadata, every country (jockey, trainer, form, stall, weight, days off) (`ht.runner_meta`) | 12 Dec 2026 | 13 Dec 06:39 | 10 min | 705 | fresh |
-| B | Betfair Australia Kash model: rated price, speed map (AU thoroughbreds, from 2022) (`ht.hub_rating`) | 13 Dec 2026 | 13 Dec 06:50 | 0 min | 65997 | fresh |
-**Joined: 1270/1887 (67%), GB/IE 273/273 (100%).** By source: racecard (going, class, draw, jockey, trainer) 107; result with jockey/trainer (Racing API) 85; Betfair runner metadata (every country) 313; Betfair Australia Kash rating 286
+| B | Betfair runner metadata, every country (jockey, trainer, form, stall, weight, days off) (`ht.runner_meta`) | 12 Dec 2026 | 13 Dec 07:09 | 13 min | 462 | fresh |
+| B | Betfair Australia Kash model: rated price, speed map (AU thoroughbreds, from 2022) (`ht.hub_rating`) | 13 Dec 2026 | 13 Dec 07:23 | 0 min | 75661 | fresh |
+**Joined: 1272/1880 (67%), GB/IE 273/273 (100%).** By source: racecard (going, class, draw, jockey, trainer) 107; result with jockey/trainer (Racing API) 85; Betfair runner metadata (every country) 315; Betfair Australia Kash rating 287
 
-## Greyhounds (2032 Betfair events in 8 days, 274 in the last 24 h)
+## Greyhounds (2033 Betfair events in 8 days, 277 in the last 24 h)
 | Set | Source | Held from | Newest | Since update | Events last 24 h | State |
 |---|---|---|---|---|---|---|
-| A | Betfair greyhound snapshots (`racing.snap`) | 27 Nov 2026 | 13 Dec 06:49 | 0 min | - | fresh |
+| A | Betfair greyhound snapshots (`racing.snap`) | 27 Nov 2026 | 13 Dec 07:22 | 0 min | - | fresh |
 | A | Betfair greyhound history files (`public.h758_mkt`) | 01 Sep 2024 | 11 Oct 17:02 | 62 days | 0 | history (STOPPED: no new rows for 62 days) |
-| B | Greyhound cards and results (Sporting Life) (`public.greyhound_racecards_today`) | 12 May 2026 | 13 Dec 05:59 | 50 min | 797 | fresh |
-| B | Betfair Australia Iggy-Joey model: rated price, early speed (AU greyhounds, from 2022) (`ht.hub_rating`) | 13 Dec 2026 | 13 Dec 06:49 | 0 min | 166807 | fresh |
-**Joined: 1396/2032 (68%), GB/IE 1065/1065 (100%).** By source: Betfair Australia Iggy-Joey rating 331; greyhound card (trap, grade, trainer, form) 1065
+| B | Greyhound cards and results (Sporting Life) (`public.greyhound_racecards_today`) | 12 May 2026 | 13 Dec 07:03 | 19 min | 797 | fresh |
+| B | Betfair Australia Iggy-Joey model: rated price, early speed (AU greyhounds, from 2022) (`ht.hub_rating`) | 13 Dec 2026 | 13 Dec 07:23 | 0 min | 189318 | fresh |
+**Joined: 1401/2033 (68%), GB/IE 1065/1065 (100%).** By source: Betfair Australia Iggy-Joey rating 336; greyhound card (trap, grade, trainer, form) 1065
 
-## Tennis (1317 Betfair events in 8 days, 99 in the last 24 h)
+## Tennis (1321 Betfair events in 8 days, 103 in the last 24 h)
 | Set | Source | Held from | Newest | Since update | Events last 24 h | State |
 |---|---|---|---|---|---|---|
-| A | Betfair tennis before the start (`tennis.bf_pre`) | 27 Nov 2026 | 13 Dec 06:50 | 0 min | - | fresh |
-| A | Smarkets tennis (`tennis.sm_pre`) | 27 Nov 2026 | 13 Dec 06:45 | 4 min | - | fresh |
-| A | Matchbook tennis (`tennis.mb_snap`) | 27 Nov 2026 | 13 Dec 06:49 | 0 min | - | fresh |
+| A | Betfair tennis before the start (`tennis.bf_pre`) | 27 Nov 2026 | 13 Dec 07:23 | 0 min | - | fresh |
+| A | Smarkets tennis (`tennis.sm_pre`) | 27 Nov 2026 | 13 Dec 07:15 | 7 min | - | fresh |
+| A | Matchbook tennis (`tennis.mb_snap`) | 27 Nov 2026 | 13 Dec 07:22 | 0 min | - | fresh |
 | A | Betfair tennis history files (`public.h758_mkt`) | 31 Aug 2024 | 31 Mar 22:25 | 256 days | 0 | history (STOPPED: no new rows for 256 days) |
-| A | Betfair tennis 1-second stream (`public.stream_ticks`) | 29 Nov 2026 | 13 Dec 06:50 | 0 min | - | fresh |
-| B | Live point-by-point score (`tennis.score`) | 27 Nov 2026 | 13 Dec 06:50 | 0 min | 28 | fresh |
+| A | Betfair tennis 1-second stream (`public.stream_ticks`) | 29 Nov 2026 | 13 Dec 07:23 | 0 min | - | fresh |
+| B | Live point-by-point score (`tennis.score`) | 27 Nov 2026 | 13 Dec 07:23 | 0 min | 27 | fresh |
 | B | Match results with serve stats and ranks 2026 (`public.tennis_results_2026`) | 31 Dec 2007 | 30 Nov 00:00 | 12 days | 0 | history (STOPPED: no new rows for 12 days) |
 | B | Match results history (Sackmann/WTA) (`public.wta_matches`) | - | - | - | - | 58,484 rows, no time column |
-**Joined: 1262/1317 (95%).** By source: live score 427; player results/rank (2026 file) 419
+**Joined: 1263/1321 (95%).** By source: live score 427; player results/rank (2026 file) 420
 
-## Cricket (90 Betfair events in 8 days, 17 in the last 24 h)
+## Cricket (91 Betfair events in 8 days, 18 in the last 24 h)
 | Set | Source | Held from | Newest | Since update | Events last 24 h | State |
 |---|---|---|---|---|---|---|
-| A | Betfair cricket before the start (`cricket.bf_pre`) | 27 Nov 2026 | 13 Dec 06:50 | 0 min | - | fresh |
-| A | Betfair cricket in play (`cricket.bf_ip`) | 27 Nov 2026 | 13 Dec 06:50 | 0 min | - | fresh |
-| A | Smarkets cricket (`cricket.sm_snap`) | 27 Nov 2026 | 13 Dec 06:49 | 0 min | - | fresh |
-| A | Matchbook cricket (`cricket.mb_snap`) | 27 Nov 2026 | 13 Dec 06:50 | 0 min | - | fresh |
-| B | Ball-by-ball score (`cricket.score`) | 27 Nov 2026 | 13 Dec 06:50 | 0 min | 6 | fresh |
+| A | Betfair cricket before the start (`cricket.bf_pre`) | 27 Nov 2026 | 13 Dec 07:22 | 0 min | - | fresh |
+| A | Betfair cricket in play (`cricket.bf_ip`) | 27 Nov 2026 | 13 Dec 07:23 | 0 min | - | fresh |
+| A | Smarkets cricket (`cricket.sm_snap`) | 27 Nov 2026 | 13 Dec 07:23 | 0 min | - | fresh |
+| A | Matchbook cricket (`cricket.mb_snap`) | 27 Nov 2026 | 13 Dec 07:23 | 0 min | - | fresh |
+| B | Ball-by-ball score (`cricket.score`) | 27 Nov 2026 | 13 Dec 07:23 | 0 min | 6 | fresh |
 | B | ESPN scores (teams, overs) (`cricket.espn`) | 27 Nov 2026 | 02 Dec 17:39 | 10 days | 0 | RETIRED 13 Dec: ESPN refuses this server since 2 Dec; replaced by the ball-by-ball score (cricket.score) |
 | B | Team form ratings (`cricket.form_rating`) | 01 Oct 2025 | 13 Dec 03:30 | 3 h | 18 | history, topped up |
-**Joined: 77/90 (85%).** By source: ball-by-ball score 23
+**Joined: 78/91 (85%).** By source: ball-by-ball score 23
 
 ## Golf (26 Betfair events in 8 days, 0 in the last 24 h)
 | Set | Source | Held from | Newest | Since update | Events last 24 h | State |
 |---|---|---|---|---|---|---|
-| A | Betfair golf (`golf.bf`) | 27 Nov 2026 | 13 Dec 06:48 | 1 min | - | fresh |
-| A | Smarkets + Matchbook golf (`golf.xx`) | 27 Nov 2026 | 13 Dec 06:48 | 1 min | - | fresh |
+| A | Betfair golf (`golf.bf`) | 27 Nov 2026 | 13 Dec 07:22 | 0 min | - | fresh |
+| A | Smarkets + Matchbook golf (`golf.xx`) | 27 Nov 2026 | 13 Dec 07:21 | 1 min | - | fresh |
 | B | Leaderboards (ESPN, hole by hole) (`golf.lb`) | 27 Nov 2026 | 02 Dec 02:19 | 11 days | 0 | RETIRED 13 Dec: ESPN refuses this server since 2 Dec; replaced by the old leaderboard feed (public.golf_leaderboards_today) |
-| B | Leaderboards today (old feed) (`public.golf_leaderboards_today`) | 12 May 2026 | 13 Dec 06:35 | 14 min | 3 | fresh |
+| B | Leaderboards today (old feed) (`public.golf_leaderboards_today`) | 12 May 2026 | 13 Dec 07:05 | 17 min | 3 | fresh |
 | B | Player form ratings (strokes-gained style) (`golf.form_rating`) | 12 Sep 2019 | 26 Nov 00:00 | 16 days | 0 | history (STOPPED: no new rows for 16 days) |
 **Joined: 21/26 (80%).** By source: leaderboard 0
 
 ## Basketball
 | Set | Source | Held from | Newest | Since update | Events last 24 h | State |
 |---|---|---|---|---|---|---|
-| A | Smarkets + Matchbook basketball (`public.xx_tape`) | 29 Nov 2026 | 13 Dec 06:50 | 0 min | - | fresh |
+| A | Smarkets + Matchbook basketball (`public.xx_tape`) | 29 Nov 2026 | 13 Dec 07:23 | 0 min | - | fresh |
 | B | nothing held (no box scores, injuries or schedule) (`public.xx_tape`) | - | - | - | - | NOT HELD |
 **Joined: no Betfair events recorded.** By source: no set B source can be joined
 
 
-## Pairing check (job 814, 13 Dec 06:52 UTC, pair_loop every 10 min; /root/pe-sports/pair814/check_814.py)
+## Pairing check (job 814, 13 Dec 07:15 UTC, pair_loop every 10 min; /root/pe-sports/pair814/check_814.py)
 | Sport | Events (8 days) | Joined | Joined % | Cross-checked | WRONG pairs | First paired | Last paired | Still missing | Held by | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
 | racing GB/IE | 273 | 273 | 100.0% | 273 | 0 | 2026-11-27 | 0 min ago | 2022-26 history: races the free results files lack (Sporting Life gap fill running, back in time); racing_part1-4.csv not on the server | 13 Dec (gap fill) | 0 results amended after the off (all runners agree), 0 non-runner disagreements; history 2022-26: 6450 Betfair races paired (6 winner differences, every one a stewards' change with all runners agreeing) |
-| racing overseas | 1741 | 821 | 47.2% | 637 | 0 | 2026-11-27 | 0 min ago | AU/NZ 1-11 Dec: Betfair AU monthly ANZ file (thoroughbreds, free) for December is published early January; AU/NZ harness (trots) and Parx/Delta Downs (US): no free source; from 12 Dec Betfair runner facts fill AU day by day | early Jan 2027 (Dec file) | 4 results amended after the off (all runners agree), 5 non-runner disagreements; AU/NZ thoroughbreds via Betfair AU's monthly file: 218 recorded markets paired, 0 winner differs; that file's own history (AU/NZ 2020 - Nov 2026, BSP + result + distance + race type) is in pair.anz_runner |
-| tennis singles | 476 | 459 | 96.4% | 22 | 0 | 2026-11-27 | 0 min ago | ITF women and some Challenger players have no rank/results file (live score only); results file arrives a week late | no date: needs a source | both players identified (rank, results) 282/476; the rest joined by the live score only |
+| racing overseas | 1743 | 823 | 47.2% | 637 | 0 | 2026-11-27 | 0 min ago | AU/NZ 1-11 Dec: Betfair AU monthly ANZ file (thoroughbreds, free) for December is published early January; AU/NZ harness (trots) and Parx/Delta Downs (US): no free source; from 12 Dec Betfair runner facts fill AU day by day | early Jan 2027 (Dec file) | 4 results amended after the off (all runners agree), 5 non-runner disagreements; AU/NZ thoroughbreds via Betfair AU's monthly file: 218 recorded markets paired, 0 winner differs; that file's own history (AU/NZ 2020 - Nov 2026, BSP + result + distance + race type) is in pair.anz_runner |
+| tennis singles | 477 | 459 | 96.2% | 22 | 0 | 2026-11-27 | 0 min ago | ITF women and some Challenger players have no rank/results file (live score only); results file arrives a week late | no date: needs a source | both players identified (rank, results) 282/477; the rest joined by the live score only |
 | tennis doubles | 92 | 20 | 21.7% | 0 | 0 | 2026-11-27 | 0 min ago | no free doubles results or player source | no date: needs a source | both players identified (rank, results) 15/92; the rest joined by the live score only ; no free doubles results source |
-| cricket | 85 | 77 | 90.6% | 34 | 0 | 2026-11-27 | 0 min ago | Oman D20, Super 90, Nairobi and other minor leagues: no scorecards | no date: needs a source |  |
+| cricket | 86 | 78 | 90.7% | 34 | 0 | 2026-11-27 | 0 min ago | Oman D20, Super 90, Nairobi and other minor leagues: no scorecards | no date: needs a source |  |
 | greyhounds GB/IE | 1065 | 1065 | 100.0% | 2088 | 0 | 2026-11-27 | 0 min ago | 27-30 Nov cards being loaded | 12 Dec | winner on Betfair = card position 1, every race with a result |
-| greyhounds overseas | 967 | 331 | 34.2% | - | no check yet | - | 0 min ago | Australia/NZ: thedogs, GRV and Greyhound Recorder refuse robots | no date: needs a source | Australia/NZ: thedogs.com.au refuses (403), GRV FastTrack disallows robots; no free source found yet |
-| football | 1558 | 1448 | 92.9% | 34210 | 0 | 2018-12-30 | 0 min ago | line-ups: backfill from API-Football running; leagues outside API-Football | 12 Dec | line-ups 699/1331 before kick-off (811), 963/1331 with the 814 backfill. history check: 34210 Betfair settlements v football-data results, 1 differs (Union Berlin v Bochum 2024, awarded match: same match); 30 hand-checked + 244 live links scanned, 0 wrong |
+| greyhounds overseas | 965 | 332 | 34.4% | - | no check yet | - | 0 min ago | Australia/NZ: thedogs, GRV and Greyhound Recorder refuse robots | no date: needs a source | Australia/NZ: thedogs.com.au refuses (403), GRV FastTrack disallows robots; no free source found yet |
+| football | 1557 | 1449 | 93.1% | 34210 | 0 | 2018-12-30 | 0 min ago | line-ups: backfill from API-Football running; leagues outside API-Football | 12 Dec | line-ups 696/1323 before kick-off (811), 953/1323 with the 814 backfill. history check: 34210 Betfair settlements v football-data results, 1 differs (Union Berlin v Bochum 2024, awarded match: same match); 30 hand-checked + 244 live links scanned, 0 wrong |
 | golf | 26 | 21 | 80.8% | 3 | 0 | 2026-11-25 | 0 min ago | events missing from the free leaderboard (Victorian PGA, Grant Thornton) | no date: needs a source | paired by players on the leaderboard (60%+ of runners); result check: 3 tournaments, Betfair settled winner = leaderboard 1st, 0 differ |
-| other sports | 677 | 677 | 100.0% | - | no check yet | 2026-10-31 | 269 min ago | outside facts (injuries, box scores); now derived from Betfair fixture list + settlement only | no date: needs a source | fixtures, results, rest days DERIVED FROM BETFAIR: darts 54, esports 9, volleyball 16, boxing 12, basketball 411, ice_hockey 81, snooker 94 |
+| other sports | 676 | 676 | 100.0% | - | no check yet | 2026-10-31 | 292 min ago | outside facts (injuries, box scores); now derived from Betfair fixture list + settlement only | no date: needs a source | fixtures, results, rest days DERIVED FROM BETFAIR: darts 54, esports 9, volleyball 16, boxing 12, basketball 410, ice_hockey 81, snooker 94 |
 Floors: racing GB/IE 95%, racing overseas 35%, greyhounds GB/IE 95%, tennis singles 90%, cricket 75%, football 85%, golf 50%. State: OK. Tennis counts matches (Betfair's per-set sub-events are inside their match); racing counts WIN markets.
 
