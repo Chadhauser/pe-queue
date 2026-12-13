@@ -1,4 +1,3 @@
-
 **Live: nothing real. On forward paper from today, 13 Dec 2026: 3 minute-scale football ideas that cleared on 7.7 years of history AND on the 40-day tape. They are worth £514 a month at £50 a bet at the printed price, but £150 if every price is one tick worse, so read the lower figure. 0 forward bets settled yet; the first settle tonight.**
 Must-haves that do not fully apply: the goal signal has no history before Nov 2026, so the 2019-26 test runs each idea as written without it (fair price stand-in: the form book's projected goals). Line-ups are held for 1,453 recent matches only. Golden orders: forward bets are settled by the game-plans simulator; its golden check is 22 of 24 orders right against the raw archive.
 
