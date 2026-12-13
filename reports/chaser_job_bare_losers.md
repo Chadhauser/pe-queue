@@ -1,27 +1,27 @@
-# Chaser job bare_losers (794): the 45 bare rows, 11 Dec 2026
+# Chaser job bare_losers (794): way 69696, 13 Dec 2026
 
-Standing orders that do not apply: 8 (nothing new is left running) and the other sports' signals in 2 (44 of the 45 rows are football). "Uncapped" is not given because nothing passed.
+Not applicable: 6 (nightly back-test) and 8 (nothing left running), because this way stays off paper. The goal signal in 2 does not apply either: the trade is over before kick-off, and the signal only exists in play (95% of rows have no signal state). Line-ups and form (811) were not used; see the end.
 
-**Bottom line: nothing new goes live, so this adds £0 a month, capped or uncapped.** Live today is unchanged: way 3511 leads the shortlist, with its gate numbers met and waiting for you. I tried 12,688 versions of 44 losing ways and none beat luck. All 45 rows now carry their rule-790 line; the chaser's own check found 0 bare at 05:21 UTC.
+**Bottom line: nothing new goes live, so this adds £0 a month at the £50 cap and £0 uncapped.** What is live is unchanged: way 3511 leads the shortlist (685 forward orders, +£272.99). Way 69696 now carries its rule-790 line. The paper trader's 09:41 refresh already printed a note beside it, and the chaser's own check finds 0 bare rows.
 
-**Who pays (the idea being tested):** people betting in a hurry in thin side markets. In fact we were the ones paying.
+**Who pays (the idea):** late team news shortens Under 1.5 in the last hour, so whoever backed it an hour earlier can lay it back at a profit. Two years of history say this does not happen often enough.
 
-| Rows | What lost | Why | What was changed |
-|---|---|---|---|
-| 37 Smarkets ways | Backing "winner and both teams to score" or "winner and over/under 2.5" in play | Smarkets' gap between back and lay prices is bigger than any edge. Laying instead gets close to level at best, or is barred at 5.0+ | LEFT; off paper since 9 Dec |
-| 7 Betfair ways | Over/under 1.5, 2.5, 3.5 and 4.5, first-half 1.5, half-time result | What paid up to 27 Nov mostly stopped paying after it | LEFT |
-| GRY-FP2 (greyhound place) | Already tested on 9-10 Dec; its line was not printing | The check only looked at forward results, not the losing test | Line now prints; stays on paper |
+| What lost | Why | What was changed |
+|---|---|---|
+| Back Under 1.5 rated 20-30% an hour before, lay it back 2 minutes before | Priced right. Over 2025-26 (5,307 selections, last traded prices) the price shortened only 41% of the time and moved -0.3 per £100 on average, less than the ~2 per £100 one tick of gap costs. In 22 of 27 orders checked, no fresh lay price was there 2 minutes before, so the trade was really held to the result | LEFT. Its line now prints beside the row. The report program now always gives a note to a way whose league test loses while its paper money is up (this row's case) |
 
-**How it was tested:** chosen on days up to 27 Nov, judged on 28 Nov-9 Dec. Both sides, taken and offered, every exit, earlier and later, next price bands, goal signal, fair price, and other markets on the same match. Real prices, 2% commission.
+**Tested (297 versions):** both sides, taken and offered, every exit, earlier and later entries, the next price bands, fair price, money waiting, leagues, and the same match's other markets. Older days (to 1 Dec) chose; the unseen days (2-11 Dec) judged. Real prices, 2% commission, lays under 5.0 only.
+- Its own version: +6.9 per £100 on the older days, -11.7 on 646 unseen orders.
+- Opposite side (lay): -0.7 held, 0.0 when laid then closed 2 minutes before, on 543 unseen orders.
+- Best version chosen on older days (back only when the gap is under 5%): 213 unseen orders, -10.3 per £100, halves +4.5 / -42.8, luck line 40.9. Not clear.
+- 2 of 297 versions were up in both unseen halves: backing only when the fair price is against us, out 60 minutes into play (+5.7 on 236), and offering to lay the half-time draw (+7.4 on 133). Neither has neighbours that agree (the same filter with other exits loses), so neither qualifies for the rule-825 basket.
 
-**Nearest things to a lead (none clear of luck, none on paper):**
-- Lay over/under 1.5 selections rated 70-80%, weekends only, an hour before: 563 unseen bets, +7.9 per £100, halves +12.1 / +3.5, luck line 31.9.
-- Offer to back half-time result selections rated 40-50%, ten minutes before: 88 unseen bets, +33.0 per £100, halves +19.4 / +51.5, luck line 47.6. I found this one by looking at the unseen days, so it needs fresh days to count.
+**Checks:** my engine matches the league exactly (1,625 orders, -0.77 per £100 to 11 Dec). Golden orders: 27 of 27 on 9 days agree with the raw tape, recomputed outside the league engine. The chaser's own check on the report text: 9 rows bare when the notes are stripped, 0 with them.
 
-**Checks:** order counts match the league's on all 44 ways. Golden orders: Smarkets 28 of 28, league 34 of 34, way 3511 33 of 33.
+**Fixed on the way:** `grid/clinic790.py` printed nothing for a losing league row whose paper money was up. It now prints the clinic row, or "clinic pending, due" two days on. Backups end `.bak_794bl4`.
 
-**Limits:** Smarkets football data starts in November and is in-play only. The goal signal's record starts 24 Nov, so it had only four days to choose on. Smarkets shows no trades, so its offers count as filled only when the price later crossed ours. Over/under 1.5 has no trade record, so offers there are untested.
+**Limits / not used:** line-ups and form (811/812) were not used, because this is a one-hour price drift test. The years have last traded prices only, so they show the pattern but are not counted as money.
 
-**Fixed on the way:** a losing way that comes off paper now gets a due date that does not roll forward. Two golden checks had broken (old prices moved to the archive, and a sample that changed each run); both pass again. Backups end `.bak_794bl3`.
+**Own initiative:** I added the 2025-26 years test, which settles "priced right" better than 40 days can. Next obvious thing: the half-time draw offer joins the 784 draw-offer judgement rather than a new rule.
 
-**What I need from you:** nothing from this job.
+**What I need from you:** nothing.

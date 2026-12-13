@@ -1,6 +1,6 @@
 # Paper trades 2026-12-13 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-13 07:44 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-13 08:47 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - Way 3511: forward 685 of 100, +£272.99, +1.1 per £100, halves +7.5 / -5.0, 8 days; unseen evidence 2,546 recorded-day orders outside its forward days, +0.5 (halves +2.1 / -1.0)
 - M765-FB1: forward 69 of 100, +£64.89, +9.4 per £100, halves -0.5 / +19.0, 8 days; unseen evidence 4,875 matches 2024-26, +1.8
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 14 Dec 2026
@@ -17,8 +17,8 @@ Search book: 6 rules on paper, 5 settled today; 1 promoted to the shortlist so f
 | football | 05:36 | Yamagata v Vanraure Hachinohe | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | NORMAL 24% (22s) \| +1.4 \| - |
 | football | 05:58 | Central Coast Mariners (W) v Brisbane Roar FC (W) | Under 2.5 Goals | lay | taken | 2.64 | £30.49 | won | +£29.88 | 9082 | bet | pre-match \| -2.6 \| - |
 | football | 06:34 | Kagoshima Utd v Matsumoto | Under 2.5 Goals | back | taken | 1.15 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 24% (30s) \| - \| - |
-| football | 08:28 | Hong Kong FC v Kowloon City FC | Under 2.5 Goals | lay | taken | 2.76 | £5.59 | open | - | 9082 | bet | not stamped yet |
-| football | 08:28 | Kirivong Sok Sen Chey v Boeung Ket | Under 2.5 Goals | lay | taken | 3.05 | £7.10 | open | - | 9082 | bet | not stamped yet |
+| football | 08:28 | Hong Kong FC v Kowloon City FC | Under 2.5 Goals | lay | taken | 2.76 | £5.59 | open | - | 9082 | bet | pre-match \| - \| - |
+| football | 08:28 | Kirivong Sok Sen Chey v Boeung Ket | Under 2.5 Goals | lay | taken | 3.05 | £7.10 | open | - | 9082 | bet | pre-match \| - \| - |
 
 Today's total: +£6.34 on 5 settled of 7 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.

@@ -27,12 +27,12 @@ Luck line = two standard errors, counted by day. "Before paper" leaves out the d
 | BENCH-09 | 2026-12-13 | 6,408 | +0.0 | +0.6 / -0.5 | +1.0 | +0.1 (6,309) | not clear of luck; unseen history 6009 matches +0.17 (frozen file 6009, +0.09); own recordings 399 |
 | BENCH-10 | 2026-12-13 | 21,523 | +3.2 | +0.7 / +5.7 | +3.3 | +3.2 (21,257) | not clear of luck; unseen history 20224 matches +3.20 (frozen file 20224, +3.12); own recordings 1299 |
 | BENCH-11 | 2026-12-13 | 21,949 | +0.9 | -0.2 / +2.0 | +1.7 | +0.9 (21,689) | not clear of luck; unseen history 20765 matches +0.86 (frozen file 20765, +0.86); own recordings 1184 |
-| GRY-FP2 | 2026-12-13 | 5,382 | +0.8 | -0.7 / +2.3 | +4.5 | -0.9 (3,492) | not clear of luck |
+| GRY-FP2 | 2026-12-13 | 5,391 | +0.8 | -0.7 / +2.3 | +4.5 | -0.9 (3,492) | not clear of luck |
 | L2b-CONFIRMED | 2026-12-12 | 31 | -34.7 | -56.8 / -24.1 | +32.1 | - (0) | not clear of luck; forward days only |
 | L4-U25-INSIDE | 2026-12-12 | 597 | +5.8 | +11.1 / +1.3 | +12.8 | +13.2 (215) | not clear of luck; days before 8 Dec are stored orders |
 | M765-FB3 | 2026-12-13 | 155 | +3.6 | +2.7 / +4.5 | +23.4 | +4.3 (154) | not clear of luck; unseen history 148 matches +8.53 (frozen file 148, +8.53); own recordings 7 |
 | RAC-FP1 | 2026-12-13 | 507 | -0.8 | -2.1 / +0.4 | +5.1 | +0.7 (364) | not clear of luck |
-| RAC-FP2 | 2026-12-13 | 1,357 | +2.8 | +2.5 / +2.9 | +5.2 | +3.1 (809) | not clear of luck |
+| RAC-FP2 | 2026-12-13 | 1,358 | +2.7 | +2.5 / +2.8 | +5.2 | +3.1 (809) | not clear of luck |
 | WATCH-1 | 2026-12-12 | 1,428 | +0.1 | +1.6 / -1.3 | +8.8 | +2.8 (377) | not clear of luck; one state (v3.1 HIGH, one goal, early, held); before paper = the days it was not chosen on, from 3 Dec |
 | Way 11857 | 2026-12-11 | 551 | +8.1 | +10.8 / +5.9 | +11.2 | +10.4 (473) | not clear of luck |
 | Way 3511 | 2026-12-11 | 3,061 | +1.2 | +1.4 / +1.1 | +3.3 | +0.5 (2,546) | not clear of luck |
