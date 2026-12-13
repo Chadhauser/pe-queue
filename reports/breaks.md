@@ -669,3 +669,4 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-12T04:58 BREAK: placer (dry) stopped for the UK day 2026-12-12: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
 2026-12-12T06:20 HEALED:  committed stray edits and pulled;
 2026-12-12T06:20 BREAK: 1 jobs waiting and none run in 3 hours;
+2026-12-13T01:20 BREAK: racing silent 6 hours on stream_ticks;
