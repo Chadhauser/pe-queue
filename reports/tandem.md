@@ -1,7 +1,5 @@
-MUST-HAVES MISSED: 2 loser(s) reported bare (what was tried, what it became)
-
 # Goal signal + form book + fair price IN TANDEM (rule 827), 13 Dec 2026 21:10 UTC
-**Bottom line: £0 a month on paper from the tandem. When all three readings agree, the trade does not pay on the older seasons (Under -1.3 per £100 on 30,145; Over -1.4 on 294), so it is not chosen. The best history result, the fair gap alone (back the next Over and leave when the gap closes: +5.6 older, +5.2 on 8,875 unseen bets), FAILS on the real order book: -2.5 per £100 on 853 bets over 19 days. The match card says NOTHING everywhere, which is the honest verdict.**
+**Bottom line: £0 a month on paper from the tandem. When all three readings agree, the trade does not pay on the older seasons (Under -1.3 per £100 on 30,145; Over -1.4 on 294), so it is not chosen. The best history result, the fair gap alone (back the next Over and leave when the gap closes: +5.6 older, +5.2 on 8,875 unseen bets), FAILS on the real order book: -2.5 per £100 on 853 bets over 19 days. Turned over: both sides (Over and Under), all six exits and every one-, two- and three-reading entry were tried; none became a pay on older seasons, new seasons and the tape together. The match card says NOTHING everywhere, which is the honest verdict.**
 Must-haves: all apply, 2 in part: the live goal signal (shots, attacks) exists only from Nov 2026, so the 2019-26 test uses its price-built stand-in (below). 11: form and league goal level come from the form book; line-ups are not in the history.
 
 ## The three readings, every minute 5-85 of 149,034 matches (Jan 2019 - Sep 2026) and on the tape
@@ -23,7 +21,7 @@ Thresholds were fixed before any result (gap 0.03, signal 0.05, form 0.05) and n
 | Signal alone, Over | gap closes | -1.6 | 34,498 | -1.8 | 0/3 | -1,159 | |
 | No reading (every match at 5') | hold, Over | -0.2 | 40,990 | -0.9 | 2/3 | -697 | |
 Uncapped: not computable on the history (one-minute prints carry no money shown); on the tape the fill needs £2+ shown and stakes £50. Unders: every entry, including "no reading", goes from about -8 on older seasons to near 0 or positive on newer ones. That is a market or data change, not the readings, so nothing is chosen on it.
-**Exits (all entries, newer seasons):** hold +2.1 per £100 (£0.016 a minute held) and gap closes +1.6 beat form arrived or failed -1.0, time stop 15' -1.0, signal flips -2.3 and target +£10 -2.8. On older seasons every exit loses (-3.2 to -4.5).
+**Exits (tried on every entry, both sides; newer seasons):** hold +2.1 per £100 (£0.016 a minute held) and gap closes +1.6 beat form arrived or failed -1.0, time stop 15' -1.0, signal flips -2.3 and target +£10 -2.8. On older seasons every exit loses (-3.2 to -4.5).
 **Job 800/801 (no lift from a four-input judge on 16 days): years of data and the form book do NOT change that.** Agreement of all three does not beat one reading, and the one reading that looked best fails on the real book. Not tuned, as ordered.
 
 ## Tandem as selector for existing trades (older -> newer, per £100)
