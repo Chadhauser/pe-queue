@@ -94,3 +94,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 824 01:32 UTC 13 Dec: trader's desk alive: 1 | newest log 0 bytes  | daily timer: set 05:00 UTC | in-play arm alive: 3 | free memory 11 GB
 825 01:38 UTC 13 Dec: basket alive: 1 | newest log 0 bytes  | desk alive: 1 | in-play arm: 3 | free memory 8 GB
 826 02:05 UTC 13 Dec: form book alive: 1 | newest log 0 bytes  | FTS workbooks on server: 3 of 3 | AI sessions running: 9 | free memory 8 GB
+827 02:12 UTC 13 Dec: methods+tandem alive: 1 | newest log 0 bytes  | AI sessions running: 10 | free memory 10 GB | load: 24.30 22.68 21.72
