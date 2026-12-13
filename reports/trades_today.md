@@ -8,7 +8,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 6 rules on paper, 7 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 10 settled today; 1 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -17,16 +17,17 @@ Search book: 6 rules on paper, 7 settled today; 1 promoted to the shortlist so f
 | football | 05:36 | Yamagata v Vanraure Hachinohe | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | NORMAL 24% (22s) \| +1.4 \| - |
 | football | 05:58 | Central Coast Mariners (W) v Brisbane Roar FC (W) | Under 2.5 Goals | lay | taken | 2.64 | £30.49 | won | +£29.88 | 9082 | bet | pre-match \| -2.6 \| - |
 | football | 06:34 | Kagoshima Utd v Matsumoto | Under 2.5 Goals | back | taken | 1.15 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 24% (30s) \| - \| - |
-| football | 08:28 | Kirivong Sok Sen Chey v Boeung Ket | Under 2.5 Goals | lay | taken | 3.05 | £7.10 | open | - | 9082 | bet | pre-match \| - \| - |
 | football | 08:28 | Hong Kong FC v Kowloon City FC | Under 2.5 Goals | lay | taken | 2.76 | £5.59 | lost | -£9.84 | 9082 | bet | pre-match \| - \| - |
+| football | 08:28 | Kirivong Sok Sen Chey v Boeung Ket | Under 2.5 Goals | lay | taken | 3.05 | £7.10 | lost | -£14.55 | 9082 | bet | pre-match \| - \| - |
 | football | 08:58 | Hanthawaddy United FC v Ayeyawady United | Under 2.5 Goals | lay | taken | 2.60 | £2.00 | won | +£1.96 | 9082 | bet | pre-match \| - \| - |
-| football | 10:31 | Yangon City v Dagon FC | Under 2.5 Goals | back | taken | 1.22 | £49.58 | open | - | 924 | bet | NORMAL 26% (14s) \| - \| - |
+| football | 10:31 | Yangon City v Dagon FC | Under 2.5 Goals | back | taken | 1.22 | £49.58 | won | +£10.69 | 924 | bet | NORMAL 26% (14s) \| - \| - |
+| football | 11:01 | WSC Hertha Wels v St Polten | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | none \| - \| - |
 
-Today's total: -£1.54 on 7 settled of 9 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£1.94 on 10 settled of 10 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£1.54 on 7 settled, £263 staked (-0.6 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,173.11 on 4,637 settled, £142,942 staked (-7.1 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 18 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£1.94 on 10 settled, £377 staked (+0.5 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,169.63 on 4,640 settled, £143,057 staked (-7.1 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 18 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£1.54 on 7 settled bets, each bet once.
+Search book day figure (body only, order 801): +£1.94 on 10 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
