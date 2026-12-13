@@ -1,7 +1,7 @@
 # Grid progress - Sunday 13 December 2026, 06:07 UTC
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £235 a month at £50 a bet, £276 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-13 05:40 UTC).
+**Shortlist first, what is live (paper only, real £0): £235 a month at £50 a bet, £276 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-13 06:42 UTC).
 
 - **Way 3511**: £178 a month at £50 a bet, £214 uncapped; 685 of 100 forward paper orders, +1.1 per £100. Lay both teams to score when it is priced a 40-50% chance, ten minutes before the off, hold to...
 - **M765-FB1**: £50 a month at £50 a bet, £55 uncapped; 69 of 100 forward paper orders, +9.4 per £100. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...

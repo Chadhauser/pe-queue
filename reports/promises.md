@@ -1,6 +1,6 @@
 # Promises in the reports (13 Dec 2026, written by /root/pe-builder/promises/promise_tracker.py every 30 minutes)
 
-**0 overdue, 86 still in date, 2 moved with a reason, 3 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
+**0 overdue, 87 still in date, 2 moved with a reason, 3 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
 
 | Status | File | Promised | Due | Evidence or reason | ID |
 |---|---|---|---|---|---|
@@ -85,6 +85,7 @@
 | open | trades_2026-12-12.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending due 18 Dec | 2026-12-18 | 5 days left | c000f1ec1f |
 | open | trades_2026-12-13.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending due 18 Dec | 2026-12-18 | 5 days left | caecda60e9 |
 | open | trades_today.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending due 18 Dec | 2026-12-18 | 5 days left | ea2316642a |
+| open | head_trader.md | th sides. New Zealand loses −5.4 per £100; NZ-free versions are judged by 19 Dec | 2026-12-19 | 6 days left | 886b17d93d |
 | open | ht_asian_handicap.md | lter must not be used on AH until it gets a draw correction (next door by 19 Dec | 2026-12-19 | 6 days left | 113f436e27 |
 | open | ht_racing_abroad.md | ozen version excludes NZ yet: NZ-free versions judged on forward paper by 19 Dec | 2026-12-19 | 6 days left | 8a0765a495 |
 | open | outside_812.md | ennis, greyhound and cricket ideas now say why they are not judged yet due 19 Dec | 2026-12-19 | 6 days left | ed3964f10e |

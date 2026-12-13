@@ -243,7 +243,7 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 
 <!-- 765-FOOTBALL START -->
-## 765 football map rules — today's plan (built 13 Dec 2026 03:49 UTC; PAPER rules on forward replay, not money yet)
+## 765 football map rules — today's plan (built 13 Dec 2026 07:00 UTC; PAPER rules on forward replay, not money yet)
 
 **M765-FB1** — lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0 (sides relative to the pre-match favourite), first-half over 0.5 goals is priced 2.00-3.00, out stop 40%. History (2019-26, real-book prices): +1.8 per £100 on 4,875 confirm trades.
 
@@ -251,21 +251,19 @@ Cost if wrong: the whole liability when held to the result (per £10 liability: 
 
 | kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
 |---|---|---|---|---|---|---|
-| 04:00 | Yokohama FM v Nagasaki | Japanese J League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 04:00 | Kumamoto v Kanazawa | Japanese J League 3 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 04:00 | Yamagata v Vanraure Hachinohe | Japanese J League 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 05:00 | Hiroshima v Kashima | Japanese J League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 05:00 | Shonan v FC Imabari | Japanese J League 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 05:00 | Okayama v Kashiwa | Japanese J League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 05:00 | Iwata v Albirex Niigata | Japanese J League 2 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 05:00 | Kyoto v Jef Utd Chiba | Japanese J League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 05:00 | Tochigi SC v FC Gifu | Japanese J League 3 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 05:00 | Kochi United v Renofa Yamaguchi | Japanese J League 3 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 05:00 | Kagoshima Utd v Matsumoto | Japanese J League 3 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 05:00 | Kamatamare Sanuki v Ehime | Japanese J League 3 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 06:00 | Nagoya v Mito | Japanese J League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 06:00 | Fukuoka v FC Tokyo | Japanese J League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-| 06:00 | Urawa v Kawasaki | Japanese J League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 07:00 | Shatin SA v Southern District | Hong Kong Premier League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 07:00 | Hang Yuen FC v FC Kaohsiung | Taiwanese Football Premier League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 08:00 | Western Sydney Wanderers v Wellington Phoenix | Australian A-League Men | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 08:00 | Taichung Futuro FC v Taipower | Taiwanese Football Premier League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 08:30 | Malut United v PSM Makassar | Indonesian Super League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 08:30 | Hong Kong FC v Kowloon City FC | Hong Kong Premier League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 08:30 | PSN Ngada v Pasuruan United | Indonesian Liga 3 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 08:30 | Kirivong Sok Sen Chey v Boeung Ket | Cambodian Premier League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 08:30 | Persekabpas Pasuruan v Persikutim United | Indonesian Liga 3 | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 09:00 | Yangon City v Dagon FC | Myanmar National League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 09:00 | Hanthawaddy United FC v Ayeyawady United | Myanmar National League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 09:00 | Politehnica Timisoara v CSM Slatina | Romanian Liga II | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
+| 09:30 | WSC Hertha Wels v St Polten | Austrian Erste Liga | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
 
 **M765-FB2** — lay first-half over 1.5 goals in play, minutes 40-44 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was no pre-match price, first-half over 1.5 goals is priced 3.00-5.00, out at minute 45. History (2019-26, real-book prices): +4.5 per £100 on 894 confirm trades.
 
@@ -273,21 +271,19 @@ Cost if wrong: the whole liability when held to the result (per £10 liability: 
 
 | kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
 |---|---|---|---|---|---|---|
-| 04:00 | Yokohama FM v Nagasaki | Japanese J League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 04:00 | Kumamoto v Kanazawa | Japanese J League 3 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 04:00 | Yamagata v Vanraure Hachinohe | Japanese J League 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 05:00 | Hiroshima v Kashima | Japanese J League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 05:00 | Shonan v FC Imabari | Japanese J League 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 05:00 | Okayama v Kashiwa | Japanese J League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 05:00 | Iwata v Albirex Niigata | Japanese J League 2 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 05:00 | Kyoto v Jef Utd Chiba | Japanese J League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 05:00 | Tochigi SC v FC Gifu | Japanese J League 3 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 05:00 | Kochi United v Renofa Yamaguchi | Japanese J League 3 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 05:00 | Kagoshima Utd v Matsumoto | Japanese J League 3 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 05:00 | Kamatamare Sanuki v Ehime | Japanese J League 3 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 06:00 | Nagoya v Mito | Japanese J League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 06:00 | Fukuoka v FC Tokyo | Japanese J League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-| 06:00 | Urawa v Kawasaki | Japanese J League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 07:00 | Shatin SA v Southern District | Hong Kong Premier League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 07:00 | Hang Yuen FC v FC Kaohsiung | Taiwanese Football Premier League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 08:00 | Western Sydney Wanderers v Wellington Phoenix | Australian A-League Men | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 08:00 | Taichung Futuro FC v Taipower | Taiwanese Football Premier League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 08:30 | Malut United v PSM Makassar | Indonesian Super League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 08:30 | Hong Kong FC v Kowloon City FC | Hong Kong Premier League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 08:30 | PSN Ngada v Pasuruan United | Indonesian Liga 3 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 08:30 | Kirivong Sok Sen Chey v Boeung Ket | Cambodian Premier League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 08:30 | Persekabpas Pasuruan v Persikutim United | Indonesian Liga 3 | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 09:00 | Yangon City v Dagon FC | Myanmar National League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 09:00 | Hanthawaddy United FC v Ayeyawady United | Myanmar National League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 09:00 | Politehnica Timisoara v CSM Slatina | Romanian Liga II | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
+| 09:30 | WSC Hertha Wels v St Polten | Austrian Erste Liga | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
 
 **M765-FB3** — back over 1.5 goals in play, minutes 55-59 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was fav 2.60+, over2.5 2.40+, over 1.5 goals is priced 3.00-5.00, out stop 40%. History (2019-26, real-book prices): +8.5 per £100 on 148 confirm trades.
 
@@ -295,20 +291,18 @@ Cost if wrong: the whole stake when held to the result (per £10 stake: £10); w
 
 | kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
 |---|---|---|---|---|---|---|
-| 04:00 | Yokohama FM v Nagasaki | Japanese J League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 04:00 | Kumamoto v Kanazawa | Japanese J League 3 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 04:00 | Yamagata v Vanraure Hachinohe | Japanese J League 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 05:00 | Hiroshima v Kashima | Japanese J League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 05:00 | Shonan v FC Imabari | Japanese J League 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 05:00 | Okayama v Kashiwa | Japanese J League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 05:00 | Iwata v Albirex Niigata | Japanese J League 2 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 05:00 | Kyoto v Jef Utd Chiba | Japanese J League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 05:00 | Tochigi SC v FC Gifu | Japanese J League 3 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 05:00 | Kochi United v Renofa Yamaguchi | Japanese J League 3 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 05:00 | Kagoshima Utd v Matsumoto | Japanese J League 3 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 05:00 | Kamatamare Sanuki v Ehime | Japanese J League 3 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 06:00 | Nagoya v Mito | Japanese J League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 06:00 | Fukuoka v FC Tokyo | Japanese J League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-| 06:00 | Urawa v Kawasaki | Japanese J League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 07:00 | Shatin SA v Southern District | Hong Kong Premier League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 07:00 | Hang Yuen FC v FC Kaohsiung | Taiwanese Football Premier League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 08:00 | Western Sydney Wanderers v Wellington Phoenix | Australian A-League Men | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 08:00 | Taichung Futuro FC v Taipower | Taiwanese Football Premier League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 08:30 | Malut United v PSM Makassar | Indonesian Super League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 08:30 | Hong Kong FC v Kowloon City FC | Hong Kong Premier League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 08:30 | PSN Ngada v Pasuruan United | Indonesian Liga 3 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 08:30 | Kirivong Sok Sen Chey v Boeung Ket | Cambodian Premier League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 08:30 | Persekabpas Pasuruan v Persikutim United | Indonesian Liga 3 | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 09:00 | Yangon City v Dagon FC | Myanmar National League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 09:00 | Hanthawaddy United FC v Ayeyawady United | Myanmar National League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 09:00 | Politehnica Timisoara v CSM Slatina | Romanian Liga II | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
+| 09:30 | WSC Hertha Wels v St Polten | Austrian Erste Liga | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
 
 <!-- 765-FOOTBALL END -->
