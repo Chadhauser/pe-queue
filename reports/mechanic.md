@@ -16,3 +16,4 @@
 - 2026-12-13T02:55Z stale: shape821 - heartbeat was 32 min old (limit 30): stopped [79331 79335 ], restarted [79331 79335 ]
 - 2026-12-13T03:15Z stale: basket825 - heartbeat was 49 min old (limit 45): stopped [1499245 ], restarted [1499245 1602667 ]
 - 2026-12-13T03:25Z stale: htrunnermeta - runner_meta.heartbeat was 78 min old (limit 75): stopped [3579517 ], restarted [1622371 3579517 ]
+- 2026-12-13T03:25Z stale: shape821 - heartbeat was 62 min old (limit 30): stopped [79331 79335 ], restarted [79331 79335 ]
