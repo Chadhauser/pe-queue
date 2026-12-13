@@ -95,3 +95,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 825 01:38 UTC 13 Dec: basket alive: 1 | newest log 0 bytes  | desk alive: 1 | in-play arm: 3 | free memory 8 GB
 826 02:05 UTC 13 Dec: form book alive: 1 | newest log 0 bytes  | FTS workbooks on server: 3 of 3 | AI sessions running: 9 | free memory 8 GB
 827 02:12 UTC 13 Dec: methods+tandem alive: 1 | newest log 0 bytes  | AI sessions running: 10 | free memory 10 GB | load: 24.30 22.68 21.72
+828 02:18 UTC: research processes lowered: 51 | recorders raised: 53 | load now: 23.93 24.08 22.69 | health page: BROKEN NOW: brain_stats (last output 42 min ago (limit 30 min while events are on)); gridrec (last output 7 h 10 min ago (limit 420 min)); a program not on the list writes to the database: /root/pe-sp
