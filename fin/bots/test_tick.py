@@ -4,6 +4,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 TMP = tempfile.mkdtemp(); os.environ['FINQ_STATE'] = TMP
 import tick as T
 import pandas as pd
+T.SAFETY_ON = False   # the safety caps have their own test (fin/trader/test_trader.py)
 T.CFG_PATH = os.path.join(TMP, 'config.json')   # tests use the built-in defaults (every rule on), not the live switches
 NY = T.NY
 RES = []

@@ -22,7 +22,7 @@ class Fake:
             q = s.pos.get(path.split('/')[-1], 0); return (200, {'qty': str(q)}) if q else (404, {})
         if m == 'GET' and path == '/assets': return 200, [{'symbol': x, 'tradable': True, 'shortable': True, 'easy_to_borrow': True} for x in s.px]
         return 200, {}
-f = Fake(); T.api = f.api; T.now = lambda: f.clock[0]; T.free_gb = lambda: 100.0; T.log = lambda m: None
+T.SAFETY_ON = False; T.TRADER_RULES = '/nonexistent/rules.json'; f = Fake(); T.api = f.api; T.now = lambda: f.clock[0]; T.free_gb = lambda: 100.0; T.log = lambda m: None
 T.snapshots = lambda syms: {x: {'minuteBar': {'c': f.px[x]}} for x in syms}
 def bar(day, mi, o, c, v=1000):
     t = dt.datetime.combine(day, dt.time(9, 30), tzinfo=NY) + dt.timedelta(minutes=mi); return dict(t=t.astimezone(dt.timezone.utc).isoformat().replace('+00:00', 'Z'), o=o, h=max(o, c), l=min(o, c), c=c, v=v)
