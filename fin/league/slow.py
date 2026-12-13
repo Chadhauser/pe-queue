@@ -47,7 +47,7 @@ def frames(S):
         if f.startswith('daily_') and f.endswith('.parquet'):
             n = f[6:-8]; yield n, meta.get(n, dict(type='CFD', display=n)), pd.read_parquet(f'{S}/{f}')
 HOLDS = (1, 2, 3, 5, 10, 20)
-def build(n, m, b):
+def build(n, m, b, fin=None):
     b = b[b.volume > 200] if 'volume' in b and (b.volume > 200).sum() > 300 else b        # drop the thin stub candles some markets print on Sundays
     if len(b) < 400: return None
     o, h, l, c = b.open, b.high, b.low, b.close; adr = ((h - l) / o).rolling(20, min_periods=10).mean().shift(1)
@@ -60,21 +60,26 @@ def build(n, m, b):
                       "place in the last year's range": band('pos', ((c - lo250) / (hi250 - lo250).replace(0, np.nan)).values),
                       "today's range": band('rv', (((h - l) / o) / adr).values), 'weekday': b.index.day_name(), 'always': 'any'}, index=b.index)
     # cost: the entry spread (a full spread covers in and out at mid-to-mid prices) + financing for every night held; one cost per hold
-    base = (sp / e * 1e4).values + 0.5; fin = FIN_NIGHT.get(m['type'], 2.5)
+    # 13 Dec: each side pays (or is paid) THIS market's own nightly financing as the broker quotes it today, for every calendar night held.
+    # Where the broker quotes none, the old flat charge applies to both sides. Today's rates are applied to all of history (an approximation).
+    base = (sp / e * 1e4).values + 0.5; flat = FIN_NIGHT.get(m['type'], 2.5); r = (fin or {}).get(n)
     for k in HOLDS:
-        d[f'y{k}'] = (c.shift(-k) / e - 1).values * 1e4; d[f'c{k}'] = base + fin * k
+        nights = round(k * 7 / 5); d[f'y{k}'] = (c.shift(-k) / e - 1).values * 1e4; d[f'yS{k}'] = -d[f'y{k}']
+        d[f'cL{k}'] = base + (-r['long'] / 365 * nights * 1e4 if r else flat * k); d[f'cS{k}'] = base + (-r['short'] / 365 * nights * 1e4 if r else flat * k)
     return d.dropna(subset=['last 20 days', 'y1'])
 def test(S, outdir):
-    rows = [x for x in (build(n, m, b) for n, m, b in frames(S)) if x is not None]
+    fin = json.load(open(f'{S}/financing.json')) if os.path.exists(f'{S}/financing.json') else {}; print('broker financing rates held for', len(fin), 'markets')
+    rows = [x for x in (build(n, m, b, fin) for n, m, b in frames(S)) if x is not None]
     X = pd.concat(rows, ignore_index=True); X = X[X.date >= '2013-01-01']; days = np.sort(X.date.unique()); mid = days[len(days) // 2]
     print('S rows', len(X), 'instruments', X.sym.nunique(), X.groupby('kind').sym.nunique().to_dict(), 'days', len(days), str(days[0])[:10], 'to', str(days[-1])[:10])
     feats = ['always', 'yesterday', 'last 5 days', 'last 20 days', 'last 60 days', "place in the last 20 days' range", "place in the last year's range", "today's range", 'weekday', 'kind', 'which']
     out = []; tested = 0; names = {1: 'one day', 2: '2 days', 3: '3 days', 5: '5 days', 10: '10 days', 20: '20 days'}
     for k in HOLDS:                                                     # the cost differs by hold (financing), so each hold is scored with its own cost column
-        Xk = X.drop(columns=['cost'], errors='ignore').rename(columns={f'c{k}': 'cost'}).dropna(subset=[f'y{k}', 'cost'])
-        o_, t_ = engine.score(Xk[['date', 'time', 'cost', f'y{k}'] + feats], [(names[k], f'y{k}', 'both', k)], feats, len(days), mid, 20000.0, 6, 21, 'slow: currencies, metals, commodities, indices')
-        out += o_; tested += t_
-    engine.finish('S', out, tested, outdir, f'{X.sym.nunique()} markets, {len(days)} days, one decision a day at the daily close, entry at the next open, spread plus financing for every night held')
+        for col, cc, mode in ((f'y{k}', f'cL{k}', 'long'), (f'yS{k}', f'cS{k}', 'short')):
+            Xk = X.rename(columns={cc: 'cost'}).dropna(subset=[col, 'cost'])
+            o_, t_ = engine.score(Xk[['date', 'time', 'cost', col] + feats], [(names[k], col, mode, k)], feats, len(days), mid, 20000.0, 6, 21, 'slow: currencies, metals, commodities, indices')
+            out += o_; tested += t_
+    engine.finish('S', out, tested, outdir, f'{X.sym.nunique()} markets, {len(days)} days, one decision a day at the daily close, entry at the next open, spread plus each market\'s own nightly financing, each side, every night held')
     T = pd.DataFrame(out)
     if len(T):
         f = T.facts.apply(json.loads); T['which'] = f.apply(lambda d: d.get('which') or d.get('kind') or 'any market')

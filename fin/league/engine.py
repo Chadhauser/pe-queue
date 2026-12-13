@@ -12,11 +12,24 @@ def score(X, ycols, feats, total_days, mid, stake, maxn, days_month, universe, t
     """X: one row per possible trade with date, time, feature bands, cost (bps) and outcome columns (bps).
     ycols: [(hold name, column, mode, overlap)] mode 'both' = direction read from the data, 'long'/'short' = column is already that side.
     Every cell is reduced to one number per day first (so a busy day counts once), then judged across days."""
-    out = []; tested = 0; yraw = list(dict.fromkeys(c for _, c, _, _ in ycols)); X = X.copy(); has_x = all(c + '_x' in X.columns for c in yraw)
+    ycols = [tuple(y) + (0.0,) * (5 - len(y)) for y in ycols]                 # (hold, column, mode, overlap, extra cost for that hold: nightly financing)
+    out = []; tested = 0; yraw = list(dict.fromkeys(y[1] for y in ycols)); X = X.copy(); has_x = all(c + '_x' in X.columns for c in yraw)
     for c in yraw:
         bad = X[c].abs() >= 5000; X.loc[bad, c] = np.nan
         if has_x: X.loc[bad, c + '_x'] = np.nan
     yn = yraw + ([c + '_x' for c in yraw] if has_x else [])
+    # DOING NOTHING (13 Dec): the average of simply holding the same thing over the same hold, from the same moment of the day, on
+    # every day in the history. A way only counts if what it keeps after costs beats that. Per market where the way names one.
+    BASE = {}
+    for bf in [f for f in ('always', 'which', 'kind') if f in feats]:
+        g_ = X.dropna(subset=[bf]).groupby(['date', tkey, bf], observed=True)[yraw].mean().reset_index().groupby([tkey, bf], observed=True)[yraw].mean()
+        BASE[bf] = g_
+    def base_of(combo, k, col):
+        try:
+            for bf in ('which', 'kind'):
+                if bf in combo and bf in BASE: return float(BASE[bf].loc[(k[0], k[1 + combo.index(bf)]), col])
+            return float(BASE['always'].loc[(k[0], 'any'), col])
+        except Exception: return float('nan')
     combos = [(f,) for f in feats] + list(itertools.combinations(feats, 2))
     for combo in combos:
         if set(combo) == {'kind', 'which'} or (len(combo) == 2 and 'always' in combo): continue
@@ -28,19 +41,23 @@ def score(X, ycols, feats, total_days, mid, stake, maxn, days_month, universe, t
         m1 = dm[first].groupby(keys, observed=True)[yn].mean().reindex(m.index); m2 = dm[~first].groupby(keys, observed=True)[yn].mean().reindex(m.index)
         c1 = dm[first].groupby(keys, observed=True)['cost'].mean().reindex(m.index); c2 = dm[~first].groupby(keys, observed=True)['cost'].mean().reindex(m.index)
         cg = cn.groupby(keys, observed=True)[yn]; tot = cg.sum().reindex(m.index); cn_pos = cn.copy(); cn_pos[yn] = cn_pos[yn].replace(0, np.nan); per = cn_pos.groupby(keys, observed=True)[yn].mean().reindex(m.index)
-        for hname, rawcol, mode, overlap in ycols:
+        for hname, rawcol, mode, overlap, extra in ycols:
             col = rawcol + '_x' if has_x else rawcol
             tested += len(m) * (2 if mode == 'both' else 1)
             sgn = np.sign(m[col]) if mode == 'both' else pd.Series(1.0, index=m.index)
-            t = m[col].abs() / (sd[col] / np.sqrt(nd[col])) / math.sqrt(overlap); h1 = sgn * m1[col] - c1; h2 = sgn * m2[col] - c2
+            t = m[col].abs() / (sd[col] / np.sqrt(nd[col])) / math.sqrt(overlap); h1 = sgn * m1[col] - c1 - extra; h2 = sgn * m2[col] - c2 - extra
             ok = (nd[col] >= MIN_DAYS) & (t >= T_BAR) & (h1 > 0) & (h2 > 0) & ((m[col] > 0) if mode != 'both' else True)
-            if has_x: ok = ok & ((sgn * m1[rawcol] - c1) > 0) & ((sgn * m2[rawcol] - c2) > 0)
+            if has_x: ok = ok & ((sgn * m1[rawcol] - c1 - extra) > 0) & ((sgn * m2[rawcol] - c2 - extra) > 0)
             for key in m.index[ok.fillna(False).values]:
-                k = key if isinstance(key, tuple) else (key,); n_ = int(nd[col][key]); net = abs(m[col][key]) - c_all[key]; pdx = min(maxn, per[col][key])
+                k = key if isinstance(key, tuple) else (key,); n_ = int(nd[col][key]); net = abs(m[col][key]) - c_all[key] - extra; pdx = min(maxn, per[col][key])
+                braw = base_of(combo, k, rawcol if mode == 'both' else rawcol)          # holding = being long; for the stop/target columns it is that same exit applied every day
+                if mode == 'short': braw = -braw                                           # those columns are already the short side; holding is the opposite
+                raw_net = float(sgn[key] * m[rawcol][key] - c_all[key] - extra)
                 side = ('BUY' if sgn[key] > 0 else 'SELL SHORT') if mode == 'both' else ('BUY' if mode == 'long' else 'SELL SHORT')
                 out.append(dict(universe=universe, at=k[0], facts=json.dumps(dict(zip(combo, k[1:]))), do=side, hold=hname, days=n_, trades=int(tot[col][key]), per_day=round(float(pdx), 2),
                                 trades_month=round(float(pdx) * n_ / total_days * days_month, 1), net_bps=round(float(net), 1), half1=round(float(h1[key]), 1), half2=round(float(h2[key]), 1), t=round(float(t[key]), 2),
-                                usd_month=round(float(net) / 1e4 * stake * float(pdx) * n_ / total_days * days_month), stake=stake))
+                                usd_month=round(float(net) / 1e4 * stake * float(pdx) * n_ / total_days * days_month), stake=stake,
+                                financing_bps=extra, hold_bps=round(braw, 1), beats_holding=bool(raw_net > max(braw, 0.0)) if braw == braw else False))
     return out, tested
 def finish(name, out, tested, outdir, extra=''):
     os.makedirs(outdir, exist_ok=True); T = pd.DataFrame(out)
@@ -111,7 +128,7 @@ def run_A(outdir, fut=False):
         for c in ycs: X[c + '_x'] = X[c]; X.loc[sh, c + '_x'] = X.loc[sh, c] - mu[c]
     print('F' if fut else 'A', 'rows', len(X), 'symbols', X.sym.nunique(), 'days', len(days), str(days[0])[:10], 'to', str(days[-1])[:10])
     feats = ['always', 'move so far today', 'overnight gap', 'yesterday', 'first five minutes', "place in today's range", 'volume so far', 'market so far (S&P 500 fund)', 'against the market', 'last 30 minutes', 'weekday', 'kind']
-    ycols = [('30 minutes', 'y30', 'both', 1), ('60 minutes', 'y60', 'both', 1), ('two hours', 'y120', 'both', 1), ('to the close', 'yclose', 'both', 1), ('overnight to the next open', 'yon', 'both', 1), ('to the next day\'s close', 'ync', 'both', 2)]
+    ycols = [('30 minutes', 'y30', 'both', 1), ('60 minutes', 'y60', 'both', 1), ('two hours', 'y120', 'both', 1), ('to the close', 'yclose', 'both', 1), ('overnight to the next open', 'yon', 'both', 1, 2.5), ('to the next day\'s close', 'ync', 'both', 2, 2.5)]
     for tag, mode in (('L', 'long'), ('S', 'short')):
         ycols += [('to the close, stop at a quarter of a normal day\'s range', f'y{tag}_stop', mode, 1), ('to the close, stop at a quarter and bank at half a normal day\'s range', f'y{tag}_st', mode, 1), ('to the close, bank at half a normal day\'s range', f'y{tag}_tgt', mode, 1)]
     if fut:
@@ -149,10 +166,11 @@ def run_24(outdir, name):
     X = pd.concat(rows); cn = ctx.columns[0]; X[cn] = ctx[cn].reindex(X.index).values; X = X.reset_index(drop=True)
     days = np.sort(X.date.unique()); mid = days[len(days) // 2]; print(name, 'rows', len(X), 'days', len(days), str(days[0])[:10], 'to', str(days[-1])[:10], 'average cost', round(X.cost.mean(), 1))
     feats = ['always', 'last hour', 'last 4 hours', 'last 24 hours', "place in the last 24 hours' range", 'weekday', 'which', cn]
-    ycols = [('one hour', 'y1', 'both', 1), ('4 hours', 'y4', 'both', 1), ('12 hours', 'y12', 'both', 1.5), ('24 hours', 'y24', 'both', 2)]
+    fn = 0.0 if name == 'C' else 1.5                                   # nightly financing, hundredths of a percent: none on spot crypto; about 5.5% a year on currencies and gold, charged on either side
+    ycols = [('one hour', 'y1', 'both', 1), ('4 hours', 'y4', 'both', 1), ('12 hours', 'y12', 'both', 1.5, fn * 0.5), ('24 hours', 'y24', 'both', 2, fn)]
     feats += ['last 3 days', 'last 7 days']
     if name == 'M': ycols = ycols[:3]                                  # commodities: in and out within 12 hours only; the broker's nightly charge kills anything held longer
-    else: ycols += [('2 days', 'y48', 'both', 3), ('3 days', 'y72', 'both', 4), ('7 days', 'y168', 'both', 8)]
+    else: ycols += [('2 days', 'y48', 'both', 3, fn * 2), ('3 days', 'y72', 'both', 4, fn * 3), ('7 days', 'y168', 'both', 8, fn * 7)]
     out, tested = score(X, ycols, feats, len(days), mid, stake, 3 if name == 'C' else 6, dm, uni)
     finish(name, out, tested, outdir, f'{len(syms)} instruments, {len(days)} days, hourly decisions, entry 2 minutes after the hour, average cost {X.cost.mean():.1f} hundredths of a percent a round trip')
 if __name__ == '__main__':
