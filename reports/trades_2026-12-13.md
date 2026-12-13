@@ -37,7 +37,7 @@ Search book: 5 rules on paper, 43 settled today; 1 promoted to the shortlist so 
 | football | 16:33 | Real Murcia v Real Jaen | Under 2.5 Goals | back | taken | 1.20 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 25% (47s) \| - \| - |
 | football | 17:01 | Casa Pia v CD Nacional Funchal | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | NORMAL 22% (16s) \| +1.9 \| - |
 | football | 17:32 | Lokomotiv GO v Botev Plovdiv | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | NORMAL 21% (29s) \| - \| - |
-| football | 18:04 | Pesaro v FC Vado | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | not stamped yet |
+| football | 18:04 | Pesaro v FC Vado | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | NORMAL 27% (29s) \| +2.6 \| - |
 
 Today's total: +£51.49 on 26 settled of 26 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
