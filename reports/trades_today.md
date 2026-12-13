@@ -27,10 +27,10 @@ Search book: 6 rules on paper, 22 settled today; 1 promoted to the shortlist so 
 | football | 12:31 | Shabana v Bandari FC (Kenya) | Under 2.5 Goals | back | taken | 1.12 | £22.36 | won | +£2.63 | 924 | bet | NORMAL 19% (33s) \| - \| - |
 | football | 12:34 | Veres Rivne v Fc Kharkiv | Under 2.5 Goals | back | taken | 1.12 | £50.00 | won | +£5.88 | 924 | bet | NORMAL 24% (53s) \| -2.5 \| - |
 | football | 13:00 | Uthai Thani v BG Pathumthani United | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | NORMAL 25% (39s) \| -1.7 \| - |
-| football | 13:28 | Grazer AK v Sturm Graz | Under 2.5 Goals | lay | taken | 2.76 | £28.41 | open | - | 9082 | bet | pre-match \| -3.5 \| - |
-| football | 13:28 | Potenza v FC Giugliano | Under 2.5 Goals | lay | taken | 3.15 | £3.00 | open | - | 9082 | bet | pre-match \| -1.1 \| - |
-| football | 13:28 | Pergolettese v Desenzano Calvina | Over 2.5 Goals | lay | taken | 2.64 | £12.68 | open | - | 9082 | bet | pre-match \| - \| - |
 | football | 13:28 | FC Groningen v Feyenoord | Under 2.5 Goals | lay | taken | 3.15 | £17.77 | won | +£17.41 | 9082 | bet | pre-match \| -2.5 \| - |
+| football | 13:28 | Pergolettese v Desenzano Calvina | Over 2.5 Goals | lay | taken | 2.64 | £12.68 | open | - | 9082 | bet | pre-match \| - \| - |
+| football | 13:28 | Potenza v FC Giugliano | Under 2.5 Goals | lay | taken | 3.15 | £3.00 | open | - | 9082 | bet | pre-match \| -1.1 \| - |
+| football | 13:28 | Grazer AK v Sturm Graz | Under 2.5 Goals | lay | taken | 2.76 | £28.41 | open | - | 9082 | bet | pre-match \| -3.5 \| - |
 | football | 13:29 | KF Dukagjini v Prishtina | Under 2.5 Goals | back | taken | 1.14 | £12.00 | won | +£1.65 | 924 | bet | NORMAL 17% (0s) \| - \| - |
 | football | 13:30 | Man Utd (W) v Brighton (W) | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | NORMAL 24% (25s) \| -1.0 \| - |
 | football | 13:32 | Malisheva v KF Drita | Under 2.5 Goals | back | taken | 1.14 | £13.00 | won | +£1.78 | 924 | bet | NORMAL 17% (53s) \| - \| - |
@@ -38,13 +38,18 @@ Search book: 6 rules on paper, 22 settled today; 1 promoted to the shortlist so 
 | football | 13:33 | Zakynthos v Panthrakikos | Under 2.5 Goals | back | taken | 1.01 | £50.00 | won | +£0.49 | 924 | bet | NORMAL 24% (6s) \| - \| - |
 | football | 13:33 | Bregalnica Stip v Tikves Kavadarci | Under 2.5 Goals | back | taken | 1.11 | £50.00 | won | +£5.39 | 924 | bet | NORMAL 24% (7s) \| - \| - |
 | football | 13:43 | Cracovia Krakow v Lech Poznan | Under 2.5 Goals | lay | taken | 2.76 | £28.41 | open | - | 9082 | bet | pre-match \| -1.9 \| - |
-| football | 13:58 | Inter v Torino | Under 2.5 Goals | lay | taken | 2.92 | £26.04 | open | - | 9082 | bet | not stamped yet |
-| football | 13:58 | AGF v Brabrand | Under 2.5 Goals | lay | taken | 3.40 | £20.83 | open | - | 9082 | bet | not stamped yet |
-| football | 13:58 | FC Gandzasar v FC Noah | Under 2.5 Goals | lay | taken | 3.40 | £7.00 | open | - | 9082 | bet | not stamped yet |
+| football | 13:58 | Inter v Torino | Under 2.5 Goals | lay | taken | 2.92 | £26.04 | open | - | 9082 | bet | pre-match \| -1.7 \| - |
+| football | 13:58 | AGF v Brabrand | Under 2.5 Goals | lay | taken | 3.40 | £20.83 | open | - | 9082 | bet | pre-match \| - \| - |
+| football | 13:58 | FC Gandzasar v FC Noah | Under 2.5 Goals | lay | taken | 3.40 | £7.00 | open | - | 9082 | bet | pre-match \| - \| - |
+| football | 14:11 | Al-Thaid v Palm City FC | Under 2.5 Goals | back | taken | 1.09 | £50.00 | open | - | 924 | bet | NORMAL 22% (16s) \| - \| - |
+| football | 14:28 | FC Sabah v Shafa Baku FC | Under 2.5 Goals | lay | taken | 3.85 | £2.00 | open | - | 9082 | bet | pre-match \| - \| - |
+| football | 14:30 | Stade Tunisien v Sportive De Tunis | Under 2.5 Goals | back | taken | 1.21 | £50.00 | open | - | 924 | bet | not stamped yet |
+| football | 14:33 | AFC Leopards SC (Kenya) v Adm Police Service Bomet | Under 2.5 Goals | back | taken | 1.13 | £50.00 | open | - | 924 | bet | not stamped yet |
+| football | 14:43 | MTK Budapest v Debreceni VSC | Under 2.5 Goals | lay | taken | 2.96 | £8.00 | open | - | 9082 | bet | not stamped yet |
 
-Today's total: +£58.27 on 22 settled of 29 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£58.27 on 22 settled of 34 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£58.27 on 22 settled, £777 staked (+7.5 per £100), 7 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,113.31 on 4,652 settled, £143,456 staked (-7.0 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 18 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£58.27 on 22 settled, £777 staked (+7.5 per £100), 12 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,113.31 on 4,652 settled, £143,456 staked (-7.0 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 18 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): +£58.27 on 22 settled bets, each bet once.
 
