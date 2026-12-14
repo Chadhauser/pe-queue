@@ -21,12 +21,12 @@
    "profit_target": "none",
    "stop": "none",
    "time_limit": "sold at 15:50 on the fifth trading day after entry (ten minutes before any early close)",
-   "real_account": "UK stocks and shares ISA (long only, no borrowing): tax free",
+   "real_account": "UK spread bet account: treated as betting, so tax free; no limit on money in or out (Peter 14 Dec: no ISA)",
    "real_account_costs": {
-    "extra_round_trip_pct": 0.06,
-    "commission_usd_round_trip": 0.7,
-    "long_financing_pct_a_night": 0.0,
-    "short_borrow_pct_a_night": 0.0
+    "extra_round_trip_pct": 0.3,
+    "commission_usd_round_trip": 0.0,
+    "long_financing_pct_a_night": 0.017,
+    "short_borrow_pct_a_night": 0.005
    },
    "gate": "Reached 100 on 11 Dec 2026: profit in both halves, but five trades made most of it and the history rebuilt as traded loses. Peter 14 Dec: keep it on paper to 200 settled and show the total with and without its five best. Frozen, unchanged.",
    "judge_at": 200
@@ -43,12 +43,12 @@
    "profit_target": "none",
    "stop": "none",
    "time_limit": "sold at 09:31 the next trading day",
-   "real_account": "UK stocks and shares ISA (long only, no borrowing): tax free",
+   "real_account": "UK spread bet account: treated as betting, so tax free; no limit on money in or out (Peter 14 Dec: no ISA)",
    "real_account_costs": {
-    "extra_round_trip_pct": 0.06,
-    "commission_usd_round_trip": 0.7,
-    "long_financing_pct_a_night": 0.0,
-    "short_borrow_pct_a_night": 0.0
+    "extra_round_trip_pct": 0.2,
+    "commission_usd_round_trip": 0.0,
+    "long_financing_pct_a_night": 0.017,
+    "short_borrow_pct_a_night": 0.005
    }
   },
   {
@@ -63,12 +63,12 @@
    "profit_target": "none",
    "stop": "a quarter of the share's normal daily range below the entry price",
    "time_limit": "sold three minutes before the close, same day",
-   "real_account": "UK stocks and shares ISA (long only, no borrowing): tax free",
+   "real_account": "UK spread bet account: treated as betting, so tax free; no limit on money in or out (Peter 14 Dec: no ISA)",
    "real_account_costs": {
-    "extra_round_trip_pct": 0.06,
-    "commission_usd_round_trip": 0.7,
-    "long_financing_pct_a_night": 0.0,
-    "short_borrow_pct_a_night": 0.0
+    "extra_round_trip_pct": 0.2,
+    "commission_usd_round_trip": 0.0,
+    "long_financing_pct_a_night": 0.017,
+    "short_borrow_pct_a_night": 0.005
    }
   },
   {
@@ -83,12 +83,12 @@
    "profit_target": "none",
    "stop": "none",
    "time_limit": "sold three minutes before the close, same day",
-   "real_account": "UK stocks and shares ISA (long only, no borrowing): tax free",
+   "real_account": "UK spread bet account: treated as betting, so tax free; no limit on money in or out (Peter 14 Dec: no ISA)",
    "real_account_costs": {
-    "extra_round_trip_pct": 0.06,
-    "commission_usd_round_trip": 0.7,
-    "long_financing_pct_a_night": 0.0,
-    "short_borrow_pct_a_night": 0.0
+    "extra_round_trip_pct": 0.2,
+    "commission_usd_round_trip": 0.0,
+    "long_financing_pct_a_night": 0.017,
+    "short_borrow_pct_a_night": 0.005
    }
   }
  ],
