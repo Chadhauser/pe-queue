@@ -682,3 +682,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-14T03:40 BREAK: research session over the 3 GB memory line on 2026-12-13 (snapshot-bash-1797125045039-9j84eq.sh, 3.21 GB): research must work in blocks under 2.5 GB (nightly email, 795)
 2026-12-14T03:40 BREAK: nightly.sh over the 3 GB memory line on 2026-12-13 (3.66 GB): needs running in blocks (nightly email, 795)
 2026-12-14T03:40 BREAK: guard.sh over the 3 GB memory line on 2026-12-13 (3.01 GB): needs running in blocks (nightly email, 795)
+
+- 2026-12-14T08:35 fin: Peter 14 Dec: the five-day bounce stays on paper to 200 settled; the morning list now shows each rule total with and without its five best trades. Trader tests 13/13.

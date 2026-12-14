@@ -14,7 +14,7 @@ json.dump({'open': [], 'closed': [dict(rule='LX', sym='CCC', side='sell', qty=25
                                   dict(rule='LX', sym='DDD', side='sell', qty=25, date='2026-01-12', exit_date='2026-01-12', fill=100.0, exit_fill=101.0, pnl_usd=-25.0, exit_why='stop'),
                                   dict(rule='OTHER', sym='EEE', side='buy', qty=1, date='2026-01-12', exit_date='2026-01-12', fill=1.0, exit_fill=2.0, pnl_usd=1.0)]}, open(os.path.join(TMP, 'league', 'book.json'), 'w'))
 RB = dict(max_live=5, safety=dict(max_money_in_positions_usd=60000, daily_loss_stop_usd=1500), rules=[
-    dict(id='K4', status='live', name='Bounce', book='k4', counts_from='2026-01-01', real_account_costs=dict(extra_round_trip_pct=0.06, commission_usd_round_trip=0.70, long_financing_pct_a_night=0.0, short_borrow_pct_a_night=0.0)),
+    dict(id='K4', status='live', name='Bounce', book='k4', counts_from='2026-01-01', judge_at=200, real_account_costs=dict(extra_round_trip_pct=0.06, commission_usd_round_trip=0.70, long_financing_pct_a_night=0.0, short_borrow_pct_a_night=0.0)),
     dict(id='LX', status='live', name='Short rule', book='league:LX', counts_from='2026-01-01', real_account_costs=dict(extra_round_trip_pct=0.20, commission_usd_round_trip=0.0, long_financing_pct_a_night=0.017, short_borrow_pct_a_night=0.006)),
     dict(id='OFF', status='retired', name='Off', book='league:OTHER', counts_from='2026-01-01', real_account_costs=dict(extra_round_trip_pct=0, commission_usd_round_trip=0, long_financing_pct_a_night=0, short_borrow_pct_a_night=0))])
 k = M.trades_of(RB['rules'][0], TMP); l = M.trades_of(RB['rules'][1], TMP)
@@ -24,9 +24,13 @@ check('2 bounce: costs taken off by hand-worked figures (49.00 and -51.00)', sor
 # CCC short $2,500, one night: 0.20% = 5.00 + borrow 0.006% = 0.15 -> 5.15 -> 25 - 5.15 = 19.85 ; DDD same day: 5.00 -> -30.00
 check('3 short held overnight pays spread AND one night of borrow (19.85)', [t['net'] for t in l if t['sym'] == 'CCC'] == [19.85], l)
 check('4 same-day short pays the spread only (-30.00)', [t['net'] for t in l if t['sym'] == 'DDD'] == [-30.0], l)
+json.dump({'open': [], 'closed': [dict(rule='L7', sym=f'S{i}', side='buy', qty=10, date='2026-01-12', exit_date='2026-01-12', fill=10.0, exit_fill=10.0, pnl_usd=v, exit_why='time') for i, v in enumerate([100, 90, 80, 70, 60, -5, -15])]
+           + json.load(open(os.path.join(TMP, 'league', 'book.json')))['closed']}, open(os.path.join(TMP, 'league', 'book.json'), 'w'))
+RB['rules'].append(dict(id='L7', status='live', name='Seven', book='league:L7', counts_from='2026-01-01', real_account_costs=dict(extra_round_trip_pct=0, commission_usd_round_trip=0, long_financing_pct_a_night=0, short_borrow_pct_a_night=0)))
 md = M.build(TMP, RB)
-check('5 list shows the last closing day only, both live rules, not the retired one', 'Trades closed on 2026-01-13: 1' in md and '| Bounce | 2 of 100 |' in md and '| Short rule | 2 of 100 |' in md and 'Off' not in md, md)
-check('6 per-rule line: profit per trade, win rate, worst loss', '| Bounce | 2 of 100 | -1.00 | 50% | -51.00 | -2.00 | +49.00 / -51.00 |' in md or '| Bounce | 2 of 100 | -1.00 | 50% | -51.00 | -2.00 | -51.00 / +49.00 |' in md, [x for x in md.split('\n') if 'Bounce' in x])
+check('6b seven invented trades totalling +380: without the best five (400) the rule is at -20', '| Seven | 7 of 100 | +54.29 | 71% | -15.00 | +380.00 | -20.00 |' in md, [x for x in md.split('\n') if 'Seven' in x])
+RB['rules'].pop(); check('5 list shows the last closing day only, both live rules, not the retired one', 'Trades closed on 2026-01-13: 1' in md and '| Bounce | 2 of 200 |' in md and '| Short rule | 2 of 100 |' in md and 'Off' not in md, md)
+check('6 per-rule line: profit per trade, win rate, worst loss, total, and total without the best five (here both trades, so 0.00)', '| Bounce | 2 of 200 | -1.00 | 50% | -51.00 | -2.00 | +0.00 | +49.00 / -51.00 |' in md or '| Bounce | 2 of 200 | -1.00 | 50% | -51.00 | -2.00 | +0.00 | -51.00 / +49.00 |' in md, [x for x in md.split('\n') if 'Bounce' in x])
 # ---- safety caps with a fake account
 class Fake:
     def __init__(s): s.eq = 100000.0; s.last = 100000.0; s.pos = []; s.fail = False

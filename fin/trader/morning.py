@@ -49,12 +49,13 @@ def build(ST, RB):
         for t in sorted(y, key=lambda t: (t['rule'], t['sym'])):
             fi = f"{t['px_in']:.2f}" if isinstance(t['px_in'], (int, float)) else '?'; fo = f"{t['px_out']:.2f}" if isinstance(t['px_out'], (int, float)) else '?'
             L.append(f"| {t['side']} {t['qty']} {t['sym']} | {names[t['rule']]} | {fi} | {fo} | {held(t, None)} | {t['net']:+.2f} |")
-    L += ['', '## Each rule, on its own forward trades', '', '| rule | trades of 100 | profit per trade | win rate | worst loss | total after costs | first half / second half |', '|---|---|---|---|---|---|---|']
+    L += ['', '## Each rule, on its own forward trades', '', '| rule | trades | profit per trade | win rate | worst loss | total after costs | without its five best | first half / second half |', '|---|---|---|---|---|---|---|---|']
     for r in live:
-        ts = allt[r['id']][:100] if not r.get('count_all') else allt[r['id']]; n = len(ts)
-        if not n: L.append(f"| {r['name']} | 0 of 100 | | | | | |"); continue
+        J = int(r.get('judge_at', 100)); ts = allt[r['id']][:J]; n = len(ts)                 # judged at 100 settled unless the rule says otherwise (14 Dec: the bounce runs to 200)
+        if not n: L.append(f"| {r['name']} | 0 of {J} | | | | | | |"); continue
         nets = [t['net'] for t in ts]; h = n // 2
-        L.append(f"| {r['name']} | {min(n, 100)} of 100 | {sum(nets) / n:+.2f} | {sum(1 for x in nets if x > 0) / n:.0%} | {min(nets):+.2f} | {sum(nets):+.2f} | {sum(nets[:h]):+.2f} / {sum(nets[h:]):+.2f} |")
+        best5 = sum(sorted(nets, reverse=True)[:5])
+        L.append(f"| {r['name']} | {n} of {J} | {sum(nets) / n:+.2f} | {sum(1 for x in nets if x > 0) / n:.0%} | {min(nets):+.2f} | {sum(nets):+.2f} | {sum(nets) - best5:+.2f} | {sum(nets[:h]):+.2f} / {sum(nets[h:]):+.2f} |")
     s = RB.get('safety', {}); L += ['', f"Safety: at most ${s.get('max_money_in_positions_usd', 0):,.0f} in positions at once; no new trades after a ${s.get('daily_loss_stop_usd', 0):,.0f} loss in a day; "
                                     'every short held overnight is charged borrow in the figures above.']
     return '\n'.join(L) + '\n'

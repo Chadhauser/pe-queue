@@ -28,7 +28,8 @@
     "long_financing_pct_a_night": 0.0,
     "short_borrow_pct_a_night": 0.0
    },
-   "gate": "Reached 100 on 11 Dec 2026. Verdict 13 Dec: NO to real money (profit in both halves, but the history rebuilt as traded loses and five trades made most of the profit). Runs on, frozen, unchanged."
+   "gate": "Reached 100 on 11 Dec 2026: profit in both halves, but five trades made most of it and the history rebuilt as traded loses. Peter 14 Dec: keep it on paper to 200 settled and show the total with and without its five best. Frozen, unchanged.",
+   "judge_at": 200
   },
   {
    "id": "Ld4a100",
