@@ -1,8 +1,8 @@
-ALL RECORDING, nothing needs you
-As of 14 Dec 03:10 UK. The asker checks 109 things every 5 min, plus 54 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 7.0 GB at 01:13Z; biggest process 3.2 GB (exchange.py) at 00:25Z; kills: 0 server-wide, 1 inside a capped box (last 01:14Z python3 2.6 GB in its box); swap 3.4 GB. Research is capped at 10 GB (order 741).
+BROKEN NOW: lineups_out (last output 4 h 12 min ago (limit 240 min while events are on))
+As of 14 Dec 03:30 UK. The asker checks 109 things every 5 min, plus 54 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 6.9 GB at 03:25Z; biggest process 3.2 GB (exchange.py) at 00:25Z; kills: 0 server-wide, 1 inside a capped box (last 01:14Z python3 2.6 GB in its box); swap 3.1 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 33 breakdowns (17 critical, 16 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream ?, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: ht_hub_py 4 h 33 min. Missed target: shape821 (fixed after 62.2 min (target 60)); ht_hub_py (fixed after 273.2 min (target 60)); settle15 (first fix after 17.1 min (target 10)); settle15 (first fix after 10.9 min (target 10)); settle15 (first fix after 12.1 min (target 10)); settle15 (first fix after 13.5 min (target 10)); settle15 (first fix after 10.5 min (target 10)); gridrec (fixed after 83.0 min (target 60)); settle15 (first fix.
-TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): afevents, brain_stats, espn, gs2b, tennisscore, v3_recorder, xgstats.
+TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): afevents, brain_stats, espn, gs2b, v3_recorder, xgstats.
 Daily (the last line of each day; today updates every pass):
 - Mon 14 Dec: 33 breakdowns (17 critical, 16 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream ?, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: ht_hub_py 4 h 33 min. Missed target: shape821 (fixed after 62.2 min (target 60)); ht_hub_py (fixed after 273.2 min (target 60)); settle15 (first fix after 17.1 min (target 10)); settle15 (first fix after 10.9 min (target 10)); settle15 (first fix after 12.1 min (target 10)); settle15 (first fix after 13.5 min (target 10)); settle15 (first fix after 10.5 min (target 10)); gridrec (fixed after 83.0 min (target 60)); settle15 (first fix.
 - Sun 13 Dec: 39 breakdowns (18 critical, 21 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: ht_hub_py 4 h 33 min. Missed target: shape821 (fixed after 62.2 min (target 60)); ht_hub_py (fixed after 273.2 min (target 60)); settle15 (first fix after 17.1 min (target 10)); settle15 (first fix after 10.9 min (target 10)); settle15 (first fix after 12.1 min (target 10)); settle15 (first fix after 13.5 min (target 10)); settle15 (first fix after 10.5 min (target 10)); gridrec (fixed after 83.0 min (target 60)); settle15 (first fix.
@@ -25,12 +25,12 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- none
+- lineups_out [first seen 14 Dec 03:20, new]: last output 4 h 12 min ago (limit 240 min while events are on). Tried: session_started: minor repair session started (pid 191431, 60 min, brief /root/pe-asker/sessions/ / session_ended: repair session ended and the output is still not fresh: last output 4 h 6 min ag / session_started: minor repair session started (pid 208610, 60 min, brief /root/pe-asker/sessions/. Next: a repair session is on it now.
 - Warnings, output still flowing (a repair session starts after 2 h): league_py repeat "#-# #:#:# #-#-#: # ways tested in #s, # fille"
 
 NEXT 3 HOURS
 - tennis: 6 events start (first 04:00). Recorded now, of those inside each feed's window: tennis prices 6/6
-- cricket: 21 events start (first 03:15). Recorded now, of those inside each feed's window: cricket prices 21/21
+- cricket: 2 events start (first 04:00). Recorded now, of those inside each feed's window: cricket prices 2/2
 - Kick-offs in the last 3 h: 1 of 1 football matches had a stream price at the off (1 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
@@ -46,4 +46,4 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 58/100 connections, up since 12 Dec 05:32; disk 497 GB free; memory 10.7 GB free; clock synced yes (+0.2 s v Betfair); Betfair login 00:30.
+Checks: database 54/100 connections, up since 12 Dec 05:32; disk 497 GB free; memory 11.1 GB free; clock synced yes (+0.2 s v Betfair); Betfair login 00:30.
