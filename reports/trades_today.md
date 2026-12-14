@@ -14,7 +14,7 @@
 - RAC-IP1: forward 88 of 100, +£367.05, +37.6 per £100, halves +36.4 / +38.5, 3 days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
 - RAC-IP2: forward 165 of 100 (count met, but on 3 days only: halves not yet a fair test), +£533.37, +25.3 per £100, halves +29.8 / +20.6, 3 days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 
-Search book: 4 rules on paper, 12 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 13 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -30,13 +30,13 @@ Search book: 4 rules on paper, 12 settled today; 0 promoted to the shortlist so 
 | football | 19:31 | Pyramids v National Bank | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 924 | bet | NORMAL 25% (25s) \| +0.1 \| - |
 | football | 20:00 | Ferencvaros v Puskas Akademia | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 924 | bet | none \| - \| - |
 | football | 21:15 | Juventus v AC Monza | Under 2.5 Goals | back | taken | 1.15 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 23% (56s) \| -6.8 \| - |
-| football | 21:32 | Espanyol v Celta Vigo | Under 2.5 Goals | back | taken | 1.20 | £50.00 | open | - | 924 | bet | not stamped yet |
+| football | 21:32 | Espanyol v Celta Vigo | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | NORMAL 25% (51s) \| +3.7 \| - |
 
-Today's total: -£37.13 on 12 settled of 13 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£27.33 on 13 settled of 13 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,742.09, skipped 2,773.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£37.13 on 12 settled, £567 staked (-6.5 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,037.19 on 4,693 settled, £145,152 staked (-6.9 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 19 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£27.33 on 13 settled, £617 staked (-4.4 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,027.39 on 4,694 settled, £145,202 staked (-6.9 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 19 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£37.13 on 12 settled bets, each bet once.
+Search book day figure (body only, order 801): -£27.33 on 13 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
