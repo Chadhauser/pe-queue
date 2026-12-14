@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £59 a month at £50 a bet, £65 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-14 01:32 UTC).
+**Shortlist first, what is live (paper only, real £0): £59 a month at £50 a bet, £65 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-14 04:37 UTC).
 
 - **M765-FB1**: £52 a month at £50 a bet, £57 uncapped; 80 of 100 forward paper orders, +8.1 per £100. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
 - **M765-FB3**: £7 a month at £50 a bet, £7 uncapped; 1 of 100 forward paper orders, too early to read. Back over 1.5 goals in play, minutes 55-59 when the score is 0-0, before the off it was fav...
