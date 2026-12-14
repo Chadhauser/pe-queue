@@ -1,0 +1,40 @@
+trader tests: 16/16 PASS | robot tests: 44/44 PASS
+switches: {"ORB": false, "ORB_SPY": false, "ORB_IWM": false, "M7B": false, "K2": false, "K4": true, "E1S": false, "K7": true, "K7_NO_NEW": true, "G5": true}
+frozen rules live: ['K4', 'Ld4a100', 'Lfe5b4f', 'L23a968', 'G5']
+== forward paper trades, each at about 3,000 pounds ($3,800) a position, after spread bet charges (0.30% + a week of financing)
+                                 cut  trades  kept_pct wins  total  without_five_best  first_half  second_half  worst_trade  worst_day  most_positions
+                 most-fallen 1 a day      12      9.99  58%   4558              -1467        4375          182         -520       -520               5
+                 most-fallen 3 a day      35      7.71  51%  10249              -2777       10508         -258        -1213      -1251              15
+                 most-fallen 5 a day      56      4.52  50%   9616              -3502       10745        -1129        -1213      -2333              25
+                all (up to 10 a day)     104      4.40  53%  17397               1393       12897         4500        -1213      -2730              50
+mildest 3 a day (nearest a 15% fall)      35      4.58  54%   6095              -1350        2453         3641         -698      -1137              15
+                     mildest 5 a day      55      2.91  51%   6073              -1783        2904         3169         -698      -1415              25
+
+forward, by size of the fall:
+        trades  kept_pct wins
+fall                         
+40%+         9     15.63  67%
+30-40%      32      3.62  41%
+25-30%      18      8.08  83%
+20-25%      23      4.14  57%
+15-20%      22     -1.79  36%
+
+== history rebuilt as traded, 2021 to Nov 2026, after the same charges
+                                      cut  trades  kept_pct  first_half  second_half wins     t
+                      most-fallen 1 a day    1464     -3.26       -0.83        -5.70  36% -3.79
+                      most-fallen 3 a day    4386     -2.78       -1.32        -4.23  38% -6.24
+                     most-fallen 10 a day   14169     -1.70       -1.15        -2.23  41% -7.07
+                          mildest 3 a day    4386     -0.72       -0.89        -0.56  43% -2.86
+                         mildest 10 a day   14168     -1.02       -1.25        -0.80  42% -5.64
+every 15%+ faller, traded under $1m a day   14265     -0.28       -0.18        -0.39  44% -2.16
+          every 15%+ faller, $1m-5m a day   14730     -0.70       -0.60        -0.77  45% -5.71
+         every 15%+ faller, $5m-30m a day   18306     -0.75       -0.19        -1.11  45% -7.47
+           every 15%+ faller, $30m+ a day    5369     -1.38       -1.06        -1.79  42% -7.14
+drwxr-xr-x 2 root root    4096 Dec 14 09:42 .
+drwxr-xr-x 4 root root    4096 Dec 14 09:42 ..
+-rw-r--r-- 1 root root 1468840 Dec 14 09:42 ig_retail.xlsx
+-rw-r--r-- 1 root root 1468840 Dec 14 09:42 ig_retail.xlsx
+ig_retail.xlsx: Microsoft Excel 2007+
+cannot read the spreadsheet: ImportError('`Import openpyxl` failed.  Use pip or conda to install the openpyxl package.')
+exit=0 secs=5
+exit=0 secs=59
