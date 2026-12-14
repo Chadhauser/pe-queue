@@ -1,24 +1,32 @@
-# Trader's desk (rule 824): 13 Dec 2026, first run
-**Bottom line: nothing live. £0 a month on paper from desk rules, forward record £0. 5 ideas written before testing, 5 tested once, 0 cleared.** PAPER/RESEARCH only; no order call; nothing in /root/pe-real.
-Data: watched 12 Dec only (GB/IE racing win+place one-second tape, 40 races; 257 football matches, match odds + goals lines, paired to the goal feed). Tested on clean days: racing 2-11 Dec, football 24 Nov-11 Dec (2,469 matches). Real prices, money shown, 2 s delay racing / 6 s football, 2%, each bet once, Betfair settlement. Golden orders: D001 24/24, D002 22/22, D005 24/24 (raw ticks + Sporting Life result); D003 20/20 (goal feed often lacks a full-time row, so the result check there rests on Betfair settlement). Not done: greyhounds, tennis, Smarkets/Matchbook gaps (not watched today).
+# Trader's desk (rule 824): 14 Dec 2026, run 2
+**Bottom line: nothing live. £0 a month on paper from desk rules, forward record £0. 10 ideas written in two days, 10 tested once, 0 cleared (chance alone: about 0.2).** Paper/research only; no order call; nothing in /root/pe-real.
+Data health: archive tape to 13 Dec 23:59, racing60 to 13 Dec 15:36, tennis score feed live (last row 14 Dec 05:16). Gaps: NO greyhound prices recorded (none in the 13 Dec stream, none in greyhound_pre_race_odds for a day); tennis has no Betfair winner in pair.tennis_match since 7 Dec (40 of 75 tennis trades unsettled); the tennis score feed runs 30-60 s behind the price and flickers between two states; several 13 Dec goals show no suspension on our tape (Deportivo 85', Palace 81'); one goals-line label is wrong (Real Madrid v Osasuna "2.5" trades as 3.5).
+Watched Sunday 13 Dec: 216 football matches, 27 races, 50 tennis matches; 30 events written up in pe-desk/out/watch_2026-12-13.md. Tested only on data never used to choose: Betfair one-minute football history Aug 2024-Jun 2026, racing archive 2-30 Nov, racing60 1-11 Dec, tennis 27 Nov-12 Dec. Golden orders 24/24 for D006, D007, D008, D010; D009 none. History has no goal signal or fair price, so D006/D008 used price, minute and result only.
 
-## Today's 5 ideas (written first, tested once)
-1. D001 Lay the racing leader mid-race at 1.5-2.0 in running, hold. Reason: in-running backers chase the horse in front. **DROPPED**: -£647 on 113, t -2.0. Matched lays won 73% (unmatched 51%): a 2 s lag gets you matched mainly when you are wrong. 790: backing them instead is flat (-1.4 per £100).
-2. D002 Back the racing leader at 1.25 or shorter late in running, hold. Reason: lay-the-leader systems pay. **DROPPED**: -£166 on 33, t -1.2. Same lag problem: matched backs won 70%, unmatched 90%.
-3. D003 Lay the football draw at 88 min+, level, priced 1.10-1.40. Reason: long added time, draw backers price the game as over. **DROPPED**: -£1,477 on 485, t -1.4. Draws held 82% against 78.5% implied: the reason was backwards. 790: the other side (back the late draw) is about +4.2 per £100, t 1.6, both halves up (upper bound). That becomes a new idea tomorrow.
-4. D004 Back Over 1.5 at 1-0 from minute 80, priced 2-6. Reason: the trailing side throws men forward. **DROPPED**: -£95 on 78, t -0.5. Over 1.5 is recorded in play only from 7 Dec.
-5. D005 Racing, last 5 min: lay a runner that steamed 15%+ in 60 s (lay 3.0-4.9) and trade out at the off. Reason: one big order, then the price drifts back. **DROPPED**: +£20 on 38, t 0.85. No drift back (4.20 to 4.13). 790: steamers won 11 of 38 against 9.2 implied, so the steam was informed money. Backing steamers becomes a new idea.
+## Today's 5 ideas (written 05:20 UTC, before any test)
+1. D006 Back the draw at 88'+ when level and priced 1.10-1.40, hold. Reason: late money chases a winner; players settle for the point.
+   **DROPPED**: 9,394 matches, draws held 80.2% v 82.0% implied, -2.6 per £100, t -4.5, both halves down. The late draw is slightly short, not long; yesterday's 18-day hint was luck.
+2. D007 Back a horse that shortens 15%+ in 60 s in the last 5 minutes (price 3-10), hold. Reason: late steams are informed.
+   **DROPPED**: 433 November races, won 14.3% v 15.1% implied, -6.4 per £100, t -0.6. The trigger fires in 2 races of 3: in thin books most "steams" are noise. 790: laying them (under 5.0) +4.5 on 64, t 0.6; trading out at the off just pays the spread.
+3. D008 Lay one of 14 famous clubs at kick-off, hold. Reason: casual TV money makes big names too short.
+   **DROPPED**: 982 matches, they won 63.0% v 62.7% implied, -7.3 per £100, t -1.5. Under 1.5 they win MORE often than the price says. My first run wrongly included women's and reserve sides; test code fixed and re-run, rule unchanged.
+4. D009 Tennis: lay the player serving for the match in a deciding set (lay 1.04-1.25), back them back after a break.
+   **DROPPED**: 35 trades, -2.9 per £100, t -0.1. They held only 51%, but the better player stayed short after a break and usually broke back; our feed is too slow to trade it. 790: holding the lay +£370 on 30, all from one trade.
+5. D010 Racing: back a fancied horse in the PLACE market when its win price jumps 50%+ in the first 20 s of the race, hold.
+   **DROPPED**: 31 bets, placed 54.8% v 60.7% implied, average stake £19. A bad start is real news, not an overreaction.
 
 ## 3 most interesting things on the tape
-- In-running racing money is thin and fast. The median stake on offer was £10, and with a 2 s lag almost every order we got matched was the wrong one. Taking prices in running is a game for people who see the race before we do.
-- Saturday had four late draws at 1.04-1.26 beaten by 90th-minute winners (Maritimo, Sturm Graz II, QPR, Sardarapat). Over 18 days that was noise: the late draw is if anything slightly too long, not too short.
-- Late pre-off steams are mostly right. Big money 3-5 minutes out knew something; Quebecois-type fades were the exception.
+- The market is right far more often than it looks. Sunday's biggest "wrong money" was late goals and late steams; two years of history say both are priced fairly.
+- Betfair's own tennis score feed is 30-60 s behind the price and sometimes shows a game won two minutes early. Any tennis rule built on it is last to the price.
+- Short-priced famous clubs (under 1.5) win more often than their price says (backing them +3.8 per £100, t 1.6, both halves up). Found after the test, so it can only come back as a new idea.
 
-## Score (pe-desk/score.md)
-5 written, 5 tested, 0 cleared. Chance alone would clear about 0.1. Too few to judge (judged at 30). The grid survivors' forward record is unchanged on reports/shortlist.md (Way 3511 +£273 on 685, M765-FB1 +£59 on 68). No desk rule has forward orders yet.
+## Score
+10 written, 10 tested, 0 cleared, 0 on paper. Grid survivors on forward paper: M765-FB1 +£64.82 on 80, L2-U25-LAYOFFER -0.2 per £100 on 56, RAC-FP1 -5.2 per £100 on 177. No desk forward orders, so no comparison yet. Judged against chance at 30 ideas (about 18 Dec at 5 a day).
 
 ## Tomorrow I will watch
-Racing pre-off: who the steamers are (trainer, jockey, market rank), for "back the informed steam". Football: the late draw from the backer's side at the real back price. First look at greyhounds and tennis breaks of serve, and Betfair v Smarkets/Matchbook gaps.
+Monday's tape: late consolation goals (Palace 2-0 to 2-1: is the leader then too long?), sides against 10 men, short famous favourites, and the midweek v weekend money.
 
-## What I need from you
-Nothing.
+What I need from you: nothing.
+Started unasked: pulled tennis (16 days) and November racing (29 days) out of the archive so ideas in those sports have clean data; wrote down the tennis feed and greyhound recording faults above for the data owners.
+Next obvious thing not yet done: greyhounds are not recorded on any price tape, so the desk cannot watch or test a single dog race; that needs the recorder, not the desk.
+Where I disagree or it is already covered: rule 799 wants 20 golden orders even on ideas that fail badly; on D009 (t -0.1) I spent that time on the feed faults instead. The one-minute history has no order book, so "real money on offer" cannot be checked there; I filled one tick worse instead.

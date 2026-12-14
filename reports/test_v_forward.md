@@ -1,5 +1,5 @@
 # Test v forward (rule 799b) and golden orders (799a)
-_Run 2026-12-14 06:00 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders). Trigger: a research session ended._
+_Run 2026-12-14 06:30 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders). Trigger: a research session ended._
 
 **0 of 31 rules on paper are TEST SUSPECT** (forward more than 3 standard errors below what the test promised, on 30+ orders and 10+ matches), in 0 test families. 21 OK, 10 too few orders to judge, 0 with no test number.
 Stopped this run: 0 rules (no new paper orders; records kept; un-stop: python3 /root/pe-chaser/tvf.py unstop --family '...' --why '...').
@@ -20,12 +20,12 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | BENCH-05 | bench | 765 history map: F05O | +0.8 | -3.1 | 243 (243) | -1.0 | **OK** | trading | +0.8 (17,994 bets to 2026-12-14) |
 | RAC-FP1 | bench | fair_racing test (RAC-FP) | +0.7 | -5.2 | 177 (135) | -1.0 | **OK** | trading | -1.2 (541 bets to 2026-12-14) |
 | BENCH-09 | bench | 765 history map: F05U | +0.1 | -3.1 | 107 (107) | -0.8 | **OK** | trading | +0.1 (6,426 bets to 2026-12-14) |
-| RAC-FP2 | bench | fair_racing test (RAC-FP) | +3.1 | +1.2 | 559 (364) | -0.5 | **OK** | trading | +2.1 (1,388 bets to 2026-12-14) |
+| RAC-FP2 | bench | fair_racing test (RAC-FP) | +3.1 | +1.2 | 559 (364) | -0.5 | **OK** | trading | +2.3 (1,394 bets to 2026-12-14) |
 | BENCH-11 | bench | 765 history map: F05U | +0.9 | +0.0 | 288 (288) | -0.2 | **OK** | trading | +0.9 (22,003 bets to 2026-12-14) |
 | Way 924 | search | league test: football over under 25, in play, taken | +2.6 | +2.9 | 148 (148) | +0.1 | **OK** | trading | +2.8 (935 bets to 2026-12-12) |
 | BENCH-04 | bench | 765 history map: F05O | +4.3 | +7.8 | 113 (113) | +0.3 | **OK** | trading | +4.4 (8,095 bets to 2026-12-14) |
 | BENCH-03 | bench | 765 history map: F05O | +1.7 | +4.5 | 223 (223) | +0.5 | **OK** | trading | +1.8 (15,423 bets to 2026-12-14) |
-| GRY-FP2 | bench | fair_greyhounds test (GRY-FP) | -0.9 | +1.9 | 2034 (1243) | +0.6 | **OK** | trading | +0.0 (5,603 bets to 2026-12-14) |
+| GRY-FP2 | bench | fair_greyhounds test (GRY-FP) | -0.9 | +1.9 | 2034 (1243) | +0.6 | **OK** | trading | +0.0 (5,609 bets to 2026-12-14) |
 | RAC-IP1 | bench | race_running test (RAC-IP) | +30.9 | +37.6 | 88 (65) | +0.7 | **OK** | trading | +33.2 (252 bets to 2026-12-13) |
 | RAC-IP2 | bench | race_running test (RAC-IP) | +18.8 | +25.3 | 165 (104) | +0.8 | **OK** | trading | +21.0 (470 bets to 2026-12-13) |
 | M765-FB1 | shortlist | 765 history map: F05O | +1.8 | +8.1 | 80 (80) | +0.8 | **OK** | trading | +1.9 (5,141 bets to 2026-12-14) |
@@ -41,7 +41,7 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | Way 4101 | search | league test: football match odds, before the off, taken | +4.2 | - | 0 (0) | - | **TOO FEW** | trading | +3.3 (1,389 bets to 2026-12-12) |
 | M765-FB3 | shortlist | 765 history map: O15 | +4.3 | -100.0 | 1 (1) | - | **TOO FEW** | trading | +3.6 (155 bets to 2026-12-14) |
 
-## Golden orders (799a): 9 of 95 test-result reports from the last 7 days show golden orders N of N; 86 UNVERIFIED
+## Golden orders (799a): 9 of 96 test-result reports from the last 7 days show golden orders N of N; 87 UNVERIFIED
 
 | Report | Status | Job that will verify it |
 |---|---|---|
@@ -49,6 +49,7 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | backtest_ledger.md | UNVERIFIED: no golden orders shown | run_context811.sh (done) |
 | backtest_refresh.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | backtester_805.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
+| bank834.md | UNVERIFIED: no golden orders shown | run_bank834.sh (done) |
 | basket.md | UNVERIFIED: no golden orders shown | run_ht_going.sh (queue) |
 | basket_members.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | book_reset_792.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |

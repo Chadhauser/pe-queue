@@ -1,6 +1,6 @@
 # Promises in the reports (14 Dec 2026, written by /root/pe-builder/promises/promise_tracker.py every 30 minutes)
 
-**0 overdue, 66 still in date, 2 moved with a reason, 54 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
+**0 overdue, 68 still in date, 2 moved with a reason, 54 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
 
 | Status | File | Promised | Due | Evidence or reason | ID |
 |---|---|---|---|---|---|
@@ -14,6 +14,7 @@
 | open | pairing_814.md | nly from today (Betfair runner facts): about 80% by: 20 Dec. US/ZA gaps | 2026-12-15 | 1 days left | 6e43915622 |
 | open | racing_running_809.md | compared with forward; restarts itself. At this pace 100 settled bets | 2026-12-15 | 1 days left | 8a0a59cbe5 |
 | open | trader_797_L4.md | IDE, 0 of 100 settled; about 545 orders a month means 100 could settle | 2026-12-15 | 1 days left | 515492def5 |
+| open | bank834.md | ades on each late-goal plan (the tape should reach every day to 13 Dec | 2026-12-16 | 2 days left | b9b6510ab0 |
 | open | chaser_job_golden799.md | r yes): plans counting only goals the score feed confirms, as L2b does | 2026-12-16 | 2 days left | 5d7912b925 |
 | open | chaser_job_promises.md | on the Smarkets signal (asset_xx_smarkets, clinic due: 10 Dec) | **NOW | 2026-12-16 | 2 days left | 27a934bbca |
 | open | chaser_job_promises.md | **Open:** the two Smarkets clinic items are still | 2026-12-16 | 2 days left | f7d00eeb23 |
@@ -21,6 +22,7 @@
 | open | machine_watch_783.md | ng, under a frozen rule. Started in the same hour: forward paper. Next | 2026-12-16 | 2 days left | 9d2232a75a |
 | open | paper_forward.md | es so far); corrected 76 orders, -1.0 per £100. -> 790: clinic pending | 2026-12-16 | 2 days left | ee3a6eaa17 |
 | open | paper_forward.md | es so far); corrected 75 orders, -0.0 per £100. -> 790: clinic pending | 2026-12-16 | 2 days left | f5a5402ae9 |
+| open | bank834.md | he tape should reach every day to 13 Dec by: about 16 Dec; the check is | 2026-12-17 | 3 days left | 827a08ed9b |
 | open | paper_breakdown.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 3 days left | 95be065b1d |
 | open | paper_breakdown.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | d7cea5a721 |
 | open | paper_breakdown.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | 8f841f855b |

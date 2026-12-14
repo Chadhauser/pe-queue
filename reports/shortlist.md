@@ -18,7 +18,7 @@ Game plans: 0 issued today, 5 plan types on paper, record £31 (155 settled); be
 
 Paired data in play: 280,674 cells, 2 on paper worth £171 a month at £50, watch list 32 (reports/combo_inplay.md, 14 Dec 2026 03:32 UTC)
 
-Trader's desk: 5 ideas written, 0 on paper worth £0 a month, forward record £0 (reports/desk.md, 13 Dec 2026 06:56 UTC)
+Trader's desk: 10 ideas written, 0 on paper worth £0 a month, forward record £0 (reports/desk.md, 14 Dec 2026 06:42 UTC)
 
 Combination search: 29,385 cells tried, 0 on paper worth £0 a month, watch list 9 (reports/combo.md, 14 Dec 2026 04:36 UTC)
 
