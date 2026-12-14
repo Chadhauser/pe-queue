@@ -1,4 +1,5 @@
 **Live tonight (paper only): 5 plans: Home Gains, Staged First Goal, Half-Time 0-2 Home Favourite Over 3.5, Half-Time 1-1 Home Favourite Over 2.5, Serie A Home Lay 4.0-4.9. All five are WATCHING, NOT TRADING, so they are worth £0 a month counted: the goal detector agrees with Betfair on 68.1% of games and the gate is 95%. Back-test 3-11 Dec, £50 cap: Home Gains +£606 a month (16 trades, inside luck). The other four are negative or had too few trades; none is outside luck either way.** Must-haves not met tonight: goal-signal / fair-price splits (2) and turning losers over (4). Both need trades to split, and there are 0 counted trades. They are next, not dropped (see the end).
+Golden check: UNVERIFIED (rule 799a: trader833: 2 of 27 on 5 days agree with the tape).
 
 Tier one, trading. Job 833, the trader bot. 13 Dec 2026, 22:10 UTC.
 

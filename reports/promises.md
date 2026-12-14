@@ -1,6 +1,6 @@
 # Promises in the reports (14 Dec 2026, written by /root/pe-builder/promises/promise_tracker.py every 30 minutes)
 
-**0 overdue, 68 still in date, 2 moved with a reason, 54 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
+**0 overdue, 71 still in date, 2 moved with a reason, 54 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
 
 | Status | File | Promised | Due | Evidence or reason | ID |
 |---|---|---|---|---|---|
@@ -18,6 +18,7 @@
 | open | chaser_job_golden799.md | r yes): plans counting only goals the score feed confirms, as L2b does | 2026-12-16 | 2 days left | 5d7912b925 |
 | open | chaser_job_promises.md | on the Smarkets signal (asset_xx_smarkets, clinic due: 10 Dec) | **NOW | 2026-12-16 | 2 days left | 27a934bbca |
 | open | chaser_job_promises.md | **Open:** the two Smarkets clinic items are still | 2026-12-16 | 2 days left | f7d00eeb23 |
+| open | goals_836.md | own. Next test: a correct-score side check on the 176 wrong-side games | 2026-12-16 | 2 days left | 479eac90e5 |
 | open | ht_racing_abroad.md | nning price | test on our recorded one-second racing stream (racing60) | 2026-12-16 | 2 days left | e8b74fe700 |
 | open | machine_watch_783.md | ng, under a frozen rule. Started in the same hour: forward paper. Next | 2026-12-16 | 2 days left | 9d2232a75a |
 | open | paper_forward.md | es so far); corrected 76 orders, -1.0 per £100. -> 790: clinic pending | 2026-12-16 | 2 days left | ee3a6eaa17 |
@@ -71,7 +72,9 @@
 | open | trades_2026-12-13.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 5 days left | ae171400b0 |
 | open | trades_2026-12-14.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 5 days left | 65ea73642a |
 | open | trades_today.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 5 days left | 37b64db9e9 |
+| open | goals_836.md | s: 0 of 100 (recording started 08:01 UTC today; about 17 a day, so 100 | 2026-12-20 | 6 days left | a2a0e14ec9 |
 | open | pairing_814.md | 27 Nov 2026 | AU/NZ only from today (Betfair runner facts): about 80% | 2026-12-20 | 6 days left | 5acd78a44b |
+| open | trader.md | ptions (from 14 Dec): 0 of the 100 needed so far; the 100 are expected | 2026-12-20 | 6 days left | 98baa9466a |
 | open | breaks.md | y rules (buy and sell) did not run at all on a half day, so a position | 2026-12-24 | 10 days left | ce2f704ed8 |
 | open | backtest_ledger.md | ck history as a signal: ticks before 26 Nov were not kept; enough days | 2026-12-26 | 12 days left | 5659605d3f |
 | met | test_798.md | ts ways on the rebuilt files and the clinic takes the failed families. | 2026-12-10 | done 12 Dec (chaser_job_promises.md): 6,888 ways with 300+ orders; with no edge about 200 would pass and the best reach t 4.3 (t 5.7 at 1 in 20); our 11 passers' best is t 2.72, so none clears; the league table header now shows this every run | f64f175821 |

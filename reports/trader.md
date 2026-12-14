@@ -1,4 +1,4 @@
-# The trader (paper) - Mon 14 Dec 2026 11:13 UTC
+# The trader (paper) - Mon 14 Dec 2026 12:35 UTC
 
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
 - none: in-play plans are watching, not trading (goal detector: 0 of 100 new-subscription games measured so far)
@@ -11,7 +11,7 @@ Plans (trades of 100 | profit per game | win rate | worst loss):
 - Serie A Home Lay 4.0-4.9: 0 of 100 | - | - | -
 
 BANK: not open yet (opens at £1,000 paper on the day of the first counted forward trade; none yet: every live plan is in-play and the goal detector's gate has 0 of 100 new-subscription games (needs over 95%); 3 shadow trades so far). Rules fixed: bank/RULES.md.
-TRAINING GROUND (replay, never counts toward the 100): 17 plans replayed, tape 8 days (2026-11-02 to 2026-11-11); history 61 months. Best three waiting plans by replay: Lay The Draw Out On Favourite Goal 40 trades +£3.69 a trade (one-second tape); Back Favourite Trade First Goal 85 trades +£3.69 a trade (one-second tape); Staged Over 2.5 At 10-20-30 31 trades -£3.78 a trade (one-second tape). Table: gym/out/table.md.
+TRAINING GROUND (replay, never counts toward the 100): 17 plans replayed, tape 8 days (2026-11-02 to 2026-11-11); history 93 months. Best three waiting plans by replay: Lay The Draw Out On Favourite Goal 40 trades +£3.69 a trade (one-second tape); Back Favourite Trade First Goal 85 trades +£3.69 a trade (one-second tape); Staged Over 2.5 At 10-20-30 31 trades -£3.78 a trade (one-second tape). Table: gym/out/table.md.
 DEBRIEF (2026-12-14): The one-second tape replay has not produced a single day yet: 2 Nov crashed in gym/exchange.py (line 285, a match with no stored kick-off) and its rerun was still going at 02:30 UTC, so every plan is still judged on one biased month of the one-minute history and two shadow trades. On that month the leaks are clear but unproven: plans lose at the top of their price bands (Home Gains 2.04-2.10 -£12.82 a trade v -£5.22 at the bottom; Staged First Goal above 1.65 -£9.59 v -£1.14 below 1.46) and at their hard stops (Back Over 2.5 Early's minute-30 stop -£20.25 over 353 trades, Lay The Draw's minute-70 stop -£62.75 over 52), which is where the tape should look first.
 Proposed: nothing (tape has 0 days and forward has 2 shadow trades; every candidate, including laying the favourite as the turned-over Back Favourite Trade First Goal, rests on the one-minute history alone, which the rule forbids).
 

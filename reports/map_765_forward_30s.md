@@ -2,7 +2,7 @@
 
 Golden check: UNVERIFIED (rule 799a: map765-30s: 54 of 58 on 12 days agree with the tape).
 
-_updated 2026-12-14 10:39 UTC by map765/bin/fwd_765.py v2; one line per order in map765/out/forward_30s.csv_
+_updated 2026-12-14 11:43 UTC by map765/bin/fwd_765.py v2; one line per order in map765/out/forward_30s.csv_
 
 - **M765-FB1-30s** (frozen 2026-12-10 07:50): lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0 (sides relative to the pre-match favourite), first-half over 0.5 goals is priced 2.00-3.00, out stop 40% — **21 of 100** settled paper orders on 4 days, +32.2 per £100 (halves +55.0 / +11.5)
 - **M765-FB3-30s** (frozen 2026-12-10 07:50): back over 1.5 goals in play, minutes 55-59 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was fav 2.60+, over2.5 2.40+, over 1.5 goals is priced 3.00-5.00, out stop 40% — **1 of 100** settled paper orders on 1 days, -100.0 per £100
@@ -14,5 +14,5 @@ _updated 2026-12-14 10:39 UTC by map765/bin/fwd_765.py v2; one line per order in
 - **BENCH-06-30s** (frozen 2026-12-10 07:50): lay over 1.5 goals in play, minutes 55-59 when the score is outsider 1 up (sides relative to the pre-match favourite), before the off it was no pre-match price, priced 1.01-1.25, out at minute 90 — **1 of 100** settled paper orders on 1 days, +376.9 per £100
 - **BENCH-07-30s** (frozen 2026-12-10 07:50): lay both teams to score (yes) in play, minutes 65-69 when the score is outsider 1 up (sides relative to the pre-match favourite), before the off it was no pre-match price, priced 1.50-2.00, out target 40% or stop 20% or full time — **6 of 100** settled paper orders on 4 days, -7.4 per £100 (halves +16.8 / -31.5)
 - **BENCH-09-30s** (frozen 2026-12-10 07:50): back first-half under 0.5 goals in play, minutes 40-44 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was no pre-match price, league all other football, priced 1.01-1.25, out target 10% or stop 10% or full time — **73 of 100** settled paper orders on 5 days, +1.5 per £100 (halves -4.2 / +7.2)
-- **BENCH-10-30s** (frozen 2026-12-10 07:50): lay first-half over 0.5 goals in play, minutes 20-24 when the score is 0-0 (sides relative to the pre-match favourite), priced 1.50-2.00, out next goal (either side) — **148 of 100** settled paper orders on 4 days, +9.6 per £100 (halves +31.6 / -12.3)
-- **BENCH-11-30s** (frozen 2026-12-10 07:50): back first-half under 0.5 goals in play, minutes 30-34 when the score is 0-0 (sides relative to the pre-match favourite), priced 1.50-2.00, out stop 5% — **154 of 100** settled paper orders on 4 days, -0.1 per £100 (halves +2.7 / -3.0)
+- **BENCH-10-30s** (frozen 2026-12-10 07:50): lay first-half over 0.5 goals in play, minutes 20-24 when the score is 0-0 (sides relative to the pre-match favourite), priced 1.50-2.00, out next goal (either side) — **149 of 100** settled paper orders on 5 days, +10.4 per £100 (halves +31.6 / -10.5)
+- **BENCH-11-30s** (frozen 2026-12-10 07:50): back first-half under 0.5 goals in play, minutes 30-34 when the score is 0-0 (sides relative to the pre-match favourite), priced 1.50-2.00, out stop 5% — **155 of 100** settled paper orders on 5 days, +0.3 per £100 (halves +2.7 / -2.2)

@@ -1,6 +1,6 @@
 ## Golden times (766, frozen 2026-12-05 15:30 UTC; built 09:00 UTC; paper only)
 
-Golden check: UNVERIFIED (rule 799a: fwd766: 25 of 27 on 7 days agree with the tape).
+Golden check: golden orders 43 of 43 (rule 799a: fwd766: 43 of 43 on 9 days, checked 2026-12-14).
 
 Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick), beyond the luck line of 4.13; history chances are from Betfair last traded prices, so they are ideas until the recorded days pay. Entry = the price at which the window pays with 5% to spare after 2% commission; exit = trade out at the end of the window or hold if the goal comes.
 
