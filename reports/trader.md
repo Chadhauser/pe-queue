@@ -1,4 +1,4 @@
-# The trader (paper) - Sun 13 Dec 2026 23:10 UTC
+# The trader (paper) - Mon 14 Dec 2026 01:30 UTC
 
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
 - none: in-play plans are watching, not trading (goal detector 68.1%, needs above 95%)
@@ -9,6 +9,10 @@ Plans (trades of 100 | profit per game | win rate | worst loss):
 - Half-Time 0-2 Home Favourite Over 3.5: 0 of 100 | - | - | -
 - Half-Time 1-1 Home Favourite Over 2.5: 0 of 100 | - | - | -
 - Serie A Home Lay 4.0-4.9: 0 of 100 | - | - | -
+
+BANK: not open yet (opens at £1,000 paper on the day of the first counted forward trade; none yet: every live plan is in-play and the goal detector agrees with Betfair's settlement on 68% of matches (needs over 95%); 2 shadow trades so far). Rules fixed: bank/RULES.md.
+TRAINING GROUND (replay, never counts toward the 100): 0 plans replayed, tape 0 days; history 0 months. Best three waiting plans by replay: none has enough replay trades yet. Table: gym/out/table.md.
+DEBRIEF: none yet (first one at 03:30 UTC).
 
 ---
 
