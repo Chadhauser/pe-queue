@@ -1,4 +1,4 @@
-# Basket members (rule 825), forward beside test - 14 Dec 2026 16:10 UTC
+# Basket members (rule 825), forward beside test - 14 Dec 2026 16:42 UTC
 
 Golden check: UNVERIFIED (rule 799a: 70 of 121 live members rest on a test whose golden orders do not yet match the tape: combination search, greyhounds 23 of 24 on 5 days agree with the tape (14 members); htgoing: no golden check known for this engine (1 members); game plans 819 22 of 24 on 12 days agree with the tape (16 members); combination search, racing 0 of 0 on 0 days (needs 20 on 5 days) (36 members); combination search, tennis 24 of 24 on 4 days (needs 20 on 5 days) (3 members). Verified: combination search, football 24 of 24 on 12 days; in-play arm, football 24 of 24 on 6 days; in-play arm, greyhounds 24 of 24 on 6 days; in-play arm, racing 24 of 24 on 8 days; 811 line-ups 20 of 20 on 10 days; 809 place-lag (RAC-IP1) 26 of 26 on 10 days; vendor racing VR-A1 24 of 24 on 11 days).
 
