@@ -1,4 +1,4 @@
-# Forward paper - Monday 14 December 2026, 13:33 UTC
+# Forward paper - Monday 14 December 2026, 14:04 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-14 13:09 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - M765-FB1: forward 81 of 100, +£72.48, +8.9 per £100, halves +3.6 / +14.1, 9 days; unseen evidence 4,875 matches 2024-26, +1.8
