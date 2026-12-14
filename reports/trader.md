@@ -1,4 +1,4 @@
-# The trader (paper) - Mon 14 Dec 2026 06:17 UTC
+# The trader (paper) - Mon 14 Dec 2026 06:30 UTC
 
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
 - none: in-play plans are watching, not trading (goal detector 68.3%, needs above 95%)
