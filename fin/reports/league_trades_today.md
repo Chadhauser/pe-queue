@@ -10,4 +10,4 @@
 | 2026-12-11 | UAL | buy | 22 | 113.38 | 113.12 | time | -5.72 | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
 | 2026-12-11 | GILD | sell | 14 | 167.21 | 162.257143 | time | 69.34 | Ldf1ad9 |
 | 2026-12-14 | PEP | buy | 18 | 136.66 | 136.232778 | stop | -7.69 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-14 | TLT | buy | 30 | 81.97 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-14 | TLT | buy | 30 | 81.97 | 81.78 | stop | -5.7 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
