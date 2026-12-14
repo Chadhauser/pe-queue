@@ -1,10 +1,10 @@
-# Paper record: trades against bets - Mon 14 Dec 2026 01:21 UK
+# Paper record: trades against bets - Mon 14 Dec 2026 01:45 UK
 
-**Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,000.06 on 4,681 settled, £144,585 staked (-6.9 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 19 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
+**Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,000.06 on 4,681 settled, £144,585 staked (-6.9 per £100). [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 19 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-14 00:29 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-14 01:32 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - M765-FB1: forward 80 of 100, +£64.82, +8.1 per £100, halves +3.6 / +12.6, 8 days; unseen evidence 4,875 matches 2024-26, +1.8
-- M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: clinic pending, due 15 Dec 2026 [promise met 14 Dec: done 14 Dec: M765-FB3, 14,237 versions, none clear, stays on paper (bare_losers/clinic790_lines.json, job 794 promises)]
+- M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: tried 14,237 versions (opposite side, 0/1/2 ticks taken v offered, 25 exits, minute +-10, price band +-1, every league and pre-match shape, all 65 other map markets at the same minute and score) -> best chosen on 2019-23 then read on unseen 2024-26: over 1.5 lay minutes 55-59 at 0-0, priced 2.00-3.00, stop 40%, n 6,611, +2.0 per £100, halves +1.5 / +2.5, luck line 3.4 (not clear); the rule as frozen: unseen n 148, +12.8, halves +8.0 / +19.3, luck line 59.6 (not clear); offering instead of taking is worth at most +1.7 per £100 (every offer filled, history has no queue) -> STAYS ON PAPER (frozen, unchanged): no version chosen on 2019-23 beat it clearly on unseen data; its forward 1 order (-100.0) is too few to read. Job 794 promises, 14 Dec.
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
@@ -31,7 +31,8 @@ The record by day (body; order 801: no total is a headline):
 | Fri 11 Dec | 5 bets, £112 staked, +£70, +62.0 per £100 | 117 bets, £4,125 staked, -£401, -9.7 per £100 | 0 [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 19 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 | Sat 12 Dec | 0 bets, £0 staked, £0, - per £100 | 273 bets, £10,182 staked, -£803, -7.9 per £100 | 0 [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 19 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 | Sun 13 Dec | 0 bets, £0 staked, £0, - per £100 | 51 bets, £1,905 staked, +£172, +9.0 per £100 | 0 |
-| All | 2,211 bets, £66,321 staked, -£2,990, -4.5 per £100 | 2,470 bets, £78,264 staked, -£7,010, -9.0 per £100 | 0 [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 19 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
+| Mon 14 Dec | 0 bets, £0 staked, £0, - per £100 | 0 bets, £0 staked, £0, - per £100 | 1 |
+| All | 2,211 bets, £66,321 staked, -£2,990, -4.5 per £100 | 2,470 bets, £78,264 staked, -£7,010, -9.0 per £100 | 1 [790: a total of 152 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 19 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 
 | Sport | TRADES | BETS |
 |---|---|---|
