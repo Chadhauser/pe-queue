@@ -1,20 +1,20 @@
 # The chaser: the work checked against Peter's standing orders
-_Run 2026-12-14 06:30 UTC by /root/pe-chaser/chaser.py (job 794; daily 05:30 UK and after every research session ends). Shortlist first: see reports/shortlist.md. Each FAIL starts its fix: unused assets and a thin shortlist go straight to the back-tester's queue (no cap, plain programs); other fixes are AI sessions, at most 3 new a day and 2 open at once (rule 780). Trigger: a research session ended._
+_Run 2026-12-14 07:10 UTC by /root/pe-chaser/chaser.py (job 794; daily 05:30 UK and after every research session ends). Shortlist first: see reports/shortlist.md. Each FAIL starts its fix: unused assets and a thin shortlist go straight to the back-tester's queue (no cap, plain programs); other fixes are AI sessions, at most 3 new a day and 2 open at once (rule 780). Trigger: a research session ended._
 
 **4 of 12 checks FAIL.**
 
 | Check | Result | Evidence | What it started |
 |---|---|---|---|
 | 1 Every asset used | **FAIL** | 37 assets: 11 used by a frozen rule, 7 accounted for, 0 new (under 3 days), 19 unused over 3 days: goal signal v3 (by state) (20 d, job run_ht_xmkt.sh (queue) will); tennis next-event signal (785) (7 d, no job); Matchbook prices (xx_tape) (26 d, no job); asian handicap (1 min book) (26 d, no job); clean sheet (1 min book) (26 d, job run_ht_xmkt.sh (queue) will); draw no bet (1 min book) (26 d, job run_ht_xmkt.sh (queue) will); and 13 more (asset table below) | asset_mkt_FIRST_GOAL_SCORER: back-tester: idea 4 tested 10 Dec: TOO FEW (£2,773 matched a match); asset_mkt_FIRST_HALF_GOALS_15: back-tester: idea 5 tested 10 Dec: LEFT (£4,567 matched a match); asset_mkt_FIRST_HALF_GOALS_25: back-tester: idea 6 tested 10 Dec: LEFT (£3,061 matched a match); asset_mkt_HALF_TIME_FULL_TIME: back-tester: idea 18 tested 10 Dec: LEFT (£453 matched a match); asset_mkt_HALF_TIME_SCORE: back-tester: idea 17 tested 10 Dec: LEFT (£489 matched a match); asset_mkt_OVER_UNDER_05: back-tester: idea 9 tested 10 Dec: LEFT (£5,563 matched a match); asset_mkt_OVER_UNDER_25: back-tester: idea 555 tested 10 Dec: TOO FEW (£22,340 matched a match); asset_mkt_OVER_UNDER_35: back-tester: idea 11 tested 10 Dec: LEFT (£21,846 matched a match); asset_mkt_OVER_UNDER_45: back-tester: idea 12 tested 10 Dec: LEFT (£17,257 matched a match); asset_mkt_OVER_UNDER_55: back-tester: idea 13 tested 10 Dec: LEFT (£9,568 matched a match); asset_mkt_TEAM_A_1: back-tester: idea 14 tested 10 Dec: LEFT (£269 matched a match); asset_mkt_TEAM_B_1: back-tester: idea 15 tested 10 Dec: LEFT (£309 matched a match) |
-| 2 Every frozen rule trading (789) | **PASS** | 22 trading or not in play (M765-FB1 11, M765-FB3 0 (forward code ran; its state did not occur in 234 matches in play), BENCH-01 12, BENCH-02 6, BENCH-03 41, BENCH-04 27, BENCH-05 47, BENCH-06 2, BENCH-07 2, BENCH-08 1, BENCH-09 18, BENCH-10 72, BENCH-11 54, RAC-FP1 34, RAC-FP2 36, RAC-IP1 63, RAC-IP2 118, GRY-FP1 1, GRY-FP2 243, XX-RC1 11, XX-RC2 4, CS-LOCK1 1) | - |
+| 2 Every frozen rule trading (789) | **PASS** | 22 trading or not in play (M765-FB1 11, M765-FB3 0 (forward code ran; its state did not occur in 232 matches in play), BENCH-01 12, BENCH-02 6, BENCH-03 40, BENCH-04 27, BENCH-05 46, BENCH-06 2, BENCH-07 2, BENCH-08 1, BENCH-09 17, BENCH-10 71, BENCH-11 53, RAC-FP1 34, RAC-FP2 41, RAC-IP1 63, RAC-IP2 118, GRY-FP1 1, GRY-FP2 256, XX-RC1 11, XX-RC2 4, CS-LOCK1 1) | - |
 | 3 No loser bare (790) | **PASS** | every losing row in 4 paper reports carries its line | - |
 | 4 Enough rules | **FAIL** | shortlist 2 (needs 8), bench 20 (needs 20); next three places: tennis next-event signal (785) (owned 7 days, no rule); Matchbook prices (xx_tape) (owned 26 days, no rule); asian handicap (1 min book) (owned 26 days, no rule) | thin_rules: back-tester: 0 ideas waiting, 2 of them from its three named places |
-| 5 Reports lead with what is live; no failure repeated (770) | **PASS** | 6 Peter-facing reports open with the shortlist; no failure line repeated in the last two watch reports | - |
+| 5 Reports lead with what is live; no failure repeated (770) | **PASS** | 7 Peter-facing reports open with the shortlist; no failure line repeated in the last two watch reports | - |
 | 6 Promises kept | **PASS** | 38 promised dates still ahead; none passed unmet | - |
 | 7 Test matches reality (799b) | **PASS** | 31 rules on paper: 0 TEST SUSPECT in 0 families (); 0 stopped this run; 0 shortlist/pinned flagged and NOT stopped (-); 10 too few orders; table: reports/test_v_forward.md | - |
 | 8 Golden orders (799a) | **FAIL** | 9 of 96 test-result reports (last 7 days) show golden orders N of N; 87 UNVERIFIED, each with the job that will verify it (reports/test_v_forward.md) | golden799: job already queue (run_chaser_golden799.sh); not queued again |
-| 9 The back-tester is busy (805) | **PASS** | PASS busy; busy 16.6 of the last 24 hours; ledger: reports/backtest_ledger.md | - |
-| 10 Preflight (807) | **PASS** | today: 4 briefs checked, 3 amended (money first 3, goal signal, fair price and all history 2, trader's view 3, no loser bare 3, honest test 3, back-tested constantly 2, exchanges only 3, runs itself 3, report 3), 0 reports sent back, 0 pushed with a MISSED line | - |
+| 9 The back-tester is busy (805) | **PASS** | PASS busy; busy 17.3 of the last 24 hours; ledger: reports/backtest_ledger.md | - |
+| 10 Preflight (807) | **PASS** | today: 5 briefs checked, 3 amended (money first 3, goal signal, fair price and all history 2, trader's view 3, no loser bare 3, honest test 3, back-tested constantly 2, exchanges only 3, runs itself 3, report 3), 0 reports sent back, 0 pushed with a MISSED line | - |
 | 11 Odds still what we tested at (810) | **FAIL** | 31 rules: 18 getting their test odds, 9 too few bets, 2 DRIFTED: BENCH-09 (test 1.15, now 1.17); GRY-FP2 (test 2.72, now 3.10); table: reports/price_drift.md | - |
 | 12 Context used on every new test (811) | **PASS** | 19 football ideas finished since 811: 19 carry context (9 judged on a context split, 10 with the reason it could not); context table 1 hours old; ledger column: Best context split (811) | - |
 
@@ -38,24 +38,24 @@ _Run 2026-12-14 06:30 UTC by /root/pe-chaser/chaser.py (job 794; daily 05:30 UK 
 | Smarkets prices (xx_tape) | 2026-11-18 | XX-RC1, XX-RC2 | used |  |
 | Matchbook prices (xx_tape) | 2026-11-18 | - | UNUSED | as Smarkets |
 | asian handicap (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
-| both teams to score (1 min book) | 2026-11-18 | BENCH-07 | used |  |
+| both teams to score (1 s stream / 1 min book) | 2026-11-18 | BENCH-07 | used |  |
 | clean sheet (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market / job: run_ht_xmkt.sh (queue) |
-| correct score (1 min book) | 2026-11-18 | CS-LOCK1 | used |  |
-| double chance (1 min book) | 2026-11-18 | - | accounted | searched 10 Dec 2026 on all history and recorded days: no version clears the luck line; the price is copied from match odds, less the gap. Reopen when double chance is recorded every second in play (it stops about 2 minutes after kick-off) / job: run_ht_xmkt.sh (queue) |
+| correct score (1 s stream / 1 min book) | 2026-11-18 | CS-LOCK1 | used |  |
+| double chance (1 s stream / 1 min book) | 2026-11-18 | - | accounted | searched 10 Dec 2026 on all history and recorded days: no version clears the luck line; the price is copied from match odds, less the gap. Reopen when double chance is recorded every second in play (it stops about 2 minutes after kick-off) / job: run_ht_xmkt.sh (queue) |
 | draw no bet (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market / job: run_ht_xmkt.sh (queue) |
 | first goal scorer (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
 | first half goals 05 (1 min book) | 2026-11-18 | BENCH-01, BENCH-03, BENCH-04, BENCH-05, BENCH-09, BENCH-10, BENCH-11, M765-FB1 | used |  |
-| first half goals 15 (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
+| first half goals 15 (1 s stream / 1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
 | first half goals 25 (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
-| half time (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market / job: run_ht_xmkt.sh (queue) |
+| half time (1 s stream / 1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market / job: run_ht_xmkt.sh (queue) |
 | half time full time (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
 | half time score (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
 | match odds (1 s stream / 1 min book) | 2026-11-18 | BENCH-08 | used |  |
 | over under 05 (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
 | over under 15 (1 s stream / 1 min book) | 2026-11-18 | BENCH-02, BENCH-06, M765-FB3 | used |  |
 | over under 25 (1 s stream / 1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
-| over under 35 (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
-| over under 45 (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
+| over under 35 (1 s stream / 1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
+| over under 45 (1 s stream / 1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
 | over under 55 (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
 | team a 1 (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
 | team b 1 (1 min book) | 2026-11-18 | - | UNUSED | no frozen rule trades this market |
