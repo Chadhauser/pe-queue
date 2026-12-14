@@ -102,3 +102,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 833 20:00 UTC 13 Dec: trader bot build alive: 1 | newest log 0 bytes  | files in /root/pe-trader: 7 | judgement build alive: 0 | load: 15.17 13.03 14.92
 834 20:07 UTC 13 Dec: paper bank + training ground queued behind the trader bot build | queue: 2026-12-13 20:06:01 alive 3 queued 1 started 0  | trader build alive: 1 | files in /root/pe-trader: 12 | load: 14.32 12.86 14.10
 835 20:08 UTC 13 Dec: backwards-exchange addition written into the queued brief (lines now 16) | bank/gym session alive: 0 | queue: 2026-12-13 20:08:01 alive 3 queued 2 started 0 
+836 07:35 UTC 14 Dec: goal detector fix alive: 1 | newest log 0 bytes  | trader service: 1 | bank/gym session: 0 | queue: 2026-12-14 07:34:02 alive 3 queued 1 started 0  | load: 15.04 15.60 16.41
