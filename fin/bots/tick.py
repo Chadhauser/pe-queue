@@ -324,6 +324,8 @@ def g5_entry(st, day, op):
     share, at most 10 a day (biggest gaps first), bought back five minutes before the close. No target, no stop.
     History (data map, 0.60% round-trip cost): 1.60% kept a trade, 1.30% / 1.83% in the two halves, about 44 trades a month."""
     log('G5 entry started'); uni, ed = universe(); A = assets(); import pandas as pd
+    IG = jload(os.path.join(ROOT, 'research', 'ig', 'ig_us.json'), None)      # the real account's own list: only shares it takes new short positions in (14 Dec, before the rule's first trade)
+    if IG: uni = [s for s in uni if IG.get(s, {}).get('new_ok') and IG[s].get('short_ok')]; log(f'G5 list: {len(uni)} shares the spread bet firm accepts for new short positions')
     held = {p['sym'] for p in k4_book()['open']} | {p['sym'] for p in k7_book()['open']} | {l['sym'] for l in st.get('K2', {}).get('legs', [])}
     PC = prev_closes(uni, day)
     if len(PC) < 0.5 * len(uni): st['G5'] = dict(note=f'official prior closes for only {len(PC)} of {len(uni)} names: no trade today', new=[]); log(f"G5 {st['G5']['note']}"); return

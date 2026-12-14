@@ -97,7 +97,7 @@
    "name": "Sell at the open: jumped 5% or more after a very wide day",
    "book": "g5",
    "counts_from": "2026-12-14",
-   "trades": "US small companies (the fixed list of 1,627), priced $3 or more, not within a day of their results, shares the broker can lend",
+   "trades": "US small companies from the fixed list of 1,627 that the spread bet firm (IG, list of 14 Dec 2026) accepts for new short positions; priced $3 or more; not within a day of their results; shares the practice broker can lend",
    "entry": "At the open, sell short any that opens 5% or more above yesterday's official close when yesterday's high-to-low range was 12% or more of its close; biggest gaps first",
    "size": "$500 a share, at most 10 a day",
    "profit_target": "none",
