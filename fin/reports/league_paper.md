@@ -1,11 +1,11 @@
 # League rules on the practice account (paper only)
 
-updated 2026-12-14 09:30 New York
+updated 2026-12-14 09:35 New York
 
 | rule | in one sentence | settled trades | of 100 | profit $ | open now |
 |---|---|---|---|---|---|
-| Lfe5b4f | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is "flat" and overnight gap is "big gap up"; hold to the close, stop at a quarter of a normal day's range. | 50 | 50% | -346.96 | 0 |
+| Lfe5b4f | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is "flat" and overnight gap is "big gap up"; hold to the close, stop at a quarter of a normal day's range. | 50 | 50% | -346.96 | 2 |
 | L23a968 | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold to the close. | 37 | 37% | +299.30 | 0 |
-| Ld4a100 | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "gap up" and against the market is "much stronger than the market"; hold overnight to the next open. | 9 | 9% | -25.95 | 2 |
+| Ld4a100 | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "gap up" and against the market is "much stronger than the market"; hold overnight to the next open. | 11 | 11% | +80.40 | 0 |
 
-League rules total: -73.61
+League rules total: +32.74
