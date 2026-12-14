@@ -1,6 +1,6 @@
-# The judgement, live on paper (rule 832), 14 Dec 2026 20:26 UTC
+# The judgement, live on paper (rule 832), 14 Dec 2026 20:52 UTC
 Must-haves: all apply except 2 and 5 in part (this is a forward book from tonight: it uses no history and has no chooser/judge split; the readings were fixed from 827's years) and 6 (the back-test is 827's, rerunning on v7).
-**Bottom line: 445 ENTER, 2343 HOLD and 488 OUT verdicts today on 83 live matches (18999 match-minutes read, 12544 with a clean gap reading); 524 paper bets, 337 settled, £-138.33 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
+**Bottom line: 592 ENTER, 2575 HOLD and 643 OUT verdicts today on 83 live matches (20820 match-minutes read, 13687 with a clean gap reading); 671 paper bets, 337 settled, £-138.33 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
 £ a month if every day ran like the 2 day(s) so far: £-5,830.97 at the £50 cap, £-116,979.44 uncapped (stake = all the money shown). One evening is not a month.
 
 | Entry | Bets | Settled £ | Per £100 | Opposite side, same second |
