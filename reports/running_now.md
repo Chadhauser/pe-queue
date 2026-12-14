@@ -1,7 +1,7 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £59 a month at £50 a bet, £64 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-14 12:06 UTC).
+**Shortlist first, what is live (paper only, real £0): £59 a month at £50 a bet, £64 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-14 17:17 UTC).
 
-- **M765-FB1**: £52 a month at £50 a bet, £57 uncapped; 80 of 100 forward paper orders, +8.1 per £100. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
+- **M765-FB1**: £52 a month at £50 a bet, £57 uncapped; 82 of 100 forward paper orders, +9.4 per £100. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
 - **M765-FB3**: £7 a month at £50 a bet, £7 uncapped; 1 of 100 forward paper orders, too early to read. Back over 1.5 goals in play, minutes 55-59 when the score is 0-0, before the off it was fav...
 - **L2-U25-LAYOFFER**: £1,320 a month at £50 a bet, £1,808 uncapped (its own lane's count, not in the total); 71 of 100 forward paper orders, -0.8 per £100; turned over (71,550 versions tried, rule 790). Three minutes after a football goal that puts one team a goal ahead, offer a lay of Under 2.5...
 <!-- shortlist first: end -->
@@ -103,3 +103,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 834 20:07 UTC 13 Dec: paper bank + training ground queued behind the trader bot build | queue: 2026-12-13 20:06:01 alive 3 queued 1 started 0  | trader build alive: 1 | files in /root/pe-trader: 12 | load: 14.32 12.86 14.10
 835 20:08 UTC 13 Dec: backwards-exchange addition written into the queued brief (lines now 16) | bank/gym session alive: 0 | queue: 2026-12-13 20:08:01 alive 3 queued 2 started 0 
 836 07:35 UTC 14 Dec: goal detector fix alive: 1 | newest log 0 bytes  | trader service: 1 | bank/gym session: 0 | queue: 2026-12-14 07:34:02 alive 3 queued 1 started 0  | load: 15.04 15.60 16.41
+837 18:05 UTC 14 Dec: overdue-items session alive: 1 | trader service: 1 | gym: 5 | queue: 2026-12-14 18:04:02 alive 2 queued 0 started 0  | load: 10.15 9.85 9.59
