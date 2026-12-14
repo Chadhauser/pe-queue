@@ -1,6 +1,4 @@
-MUST-HAVES MISSED: pounds a month
-
-Live from this job: nothing on paper; worth £0 today. Arbitrage between markets is real but tiny (£34/month at £50 cap); the joint price did not beat the side markets at real prices.
+Live from this job: nothing on paper; worth £0 today. Pounds a month: arbitrage between markets £34 at the £50 cap (£336 uncapped); joint-price trades £0 (none cleared). The joint price did not beat the side markets at real prices.
 Fair price: arbitrage needs none (it wins whatever happens). Our pre-match fair_price_games (API-football ids, 2024-26) was NOT joined: no event key to the Betfair minute files yet. Goal signal v3 is a condition on every real-price order (24 Nov on); it does not exist for 2019-26.
 # Cross-market pricing, football — head trader job, 14 Dec 2026 (PAPER/research only; tier one)
 
