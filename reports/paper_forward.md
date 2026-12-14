@@ -1,11 +1,18 @@
-# Forward paper - Monday 14 December 2026, 18:07 UTC
+# Forward paper - Monday 14 December 2026, 18:45 UTC
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-14 17:17 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- M765-FB1: forward 82 of 100, +£77.14, +9.4 per £100, halves +1.1 / +17.7, 9 days; unseen evidence 4,875 matches 2024-26, +1.8
+**Shortlist first** (reports/shortlist.md, updated 2026-12-14 18:23 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- RAC-FP2: forward 598 of 100 **gate numbers met, needs Peter**, +£81.53, +1.4 per £100, halves +0.7 / +2.1, 7 days; unseen evidence recorded 27 Nov-8 Dec, put right by order 802 (final starting price, bet no bigger than the money there): 828 orders +2.89 per £100 (halves +1.9 / +3.9); was +3.31; luck line 2.32 typical / 3.14 95th in z (68 versions), z now about 2.2: NOT clear
+- BENCH-04: forward 121 of 100 **gate numbers met, needs Peter**, +£100.58, +8.3 per £100, halves +15.7 / +1.0, 8 days; unseen evidence 7,626 matches 2024-26, +4.0 (halves +1.0 / +6.7)
+- M765-FB1: forward 83 of 100, +£82.04, +9.9 per £100, halves +1.1 / +18.5, 9 days; unseen evidence 4,875 matches 2024-26, +1.8
+- BENCH-01: forward 67 of 100, +£72.54, +10.8 per £100, halves +6.6 / +14.9, 8 days; unseen evidence 5,601 matches 2024-26, +1.0 (halves +2.4 / -0.2)
+- XX-RC1: forward 82 of 100, +£53.28, +1.3 per £100, halves +0.7 / +1.9, 7 days; unseen evidence recorded Smarkets+Betfair, 27 Nov-8 Dec (all the Smarkets racing we hold): choose 27 Nov-2 Dec 96 orders +1.24 per £100 (halves +0.95 / +1.90); unseen 3-8 Dec 46 orders +1.89 (halves +2.79 / +1.54), z 3.69 v luck line 2.62 typical / 3.21 high (2,424 versions, 30 shuffle worlds): CLEAR, but the GB/IE split was picked with the unseen days visible; strict fill (quote still there 30 s later) loses
+- XX-RC2: forward 44 of 100, +£23.60, +1.4 per £100, halves +1.0 / +1.7, 7 days; unseen evidence recorded place markets 27 Nov-7 Dec: choose 60 orders +2.43 per £100 (halves +3.71 / -1.50); unseen 25 orders +3.67 (halves +3.85 / +3.60), z 2.36: NOT clear (place grid 1,492 versions); same settings as XX-RC1, not tuned on place; strict fill has 1 order
 - M765-FB3: forward 1 of 100, -£10.00, -100.0 per £100, halves - / -100.0, 1 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: tried 14,237 versions (opposite side, 0/1/2 ticks taken v offered, 25 exits, minute +-10, price band +-1, every league and pre-match shape, all 65 other map markets at the same minute and score) -> best chosen on 2019-23 then read on unseen 2024-26: over 1.5 lay minutes 55-59 at 0-0, priced 2.00-3.00, stop 40%, n 6,611, +2.0 per £100, halves +1.5 / +2.5, luck line 3.4 (not clear); the rule as frozen: unseen n 148, +12.8, halves +8.0 / +19.3, luck line 59.6 (not clear); offering instead of taking is worth at most +1.7 per £100 (every offer filled, history has no queue) -> STAYS ON PAPER (frozen, unchanged): no version chosen on 2019-23 beat it clearly on unseen data; its forward 1 order (-100.0) is too few to read. Job 794 promises, 14 Dec.
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
+- RAC-IP1: forward 88 of 100, +£367.05, +37.6 per £100, halves +36.4 / +38.5, 3 days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
+- RAC-IP2: forward 165 of 100 (count met, but on 3 days only: halves not yet a fair test), +£533.37, +25.3 per £100, halves +29.8 / +20.6, 3 days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 
 Search book: 4 rules on paper, 6 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
@@ -23,7 +30,7 @@ Stopped by rule 799 (forward far below its test; whole test family; records kept
 
 | Way | Label | Who pays | Bar | Orders | Settled | Profit | First half | Second half |
 |---|---|---|---|---|---|---|---|---|
-| 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 152 | 152 | +£202.90 | +£102.89 | +£100.01 |
+| 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 153 | 152 | +£202.90 | +£102.89 | +£100.01 |
 | 11857: In football match result markets kicking off between 11:00 and 14:00, lay the side that drew more money on its earlier matches two minutes before the start and hold it to the result. | candidate | Match-result punters over-react to early play and to big names, so prices in this band are a little wrong. | 100 | 15 | 15 | -£280.22 | -£218.53 | -£61.69 |
 | 2600 (same bets as way 4101): On Matchbook, in football match odds markets, lay a selection rated a 30-40% chance 2 minutes before and back it again in the first third of play. | candidate | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 100 | 0 | 0 | £0.00 | - | - |
 | 4101: On Matchbook, in football match odds markets, lay a selection rated a 30-40% chance 2 minutes before and back it again in the last third of play. | candidate | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 100 | 0 | 0 | £0.00 | - | - |
