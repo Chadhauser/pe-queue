@@ -686,3 +686,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 - 2026-12-14T08:35 fin: Peter 14 Dec: the five-day bounce stays on paper to 200 settled; the morning list now shows each rule total with and without its five best trades. Trader tests 13/13.
 
 - 2026-12-14T08:40 fin: Peter 14 Dec: no ISA. Real account for every live rule is now a UK spread bet account; the record charges its costs (0.15 percent each side on small companies, 0.10 on big shares, plus nightly financing).
+
+- 2026-12-14T09:30 fin: Peter 14 Dec "Start". Rule five built and frozen (G5: sell short at the open any small company up 5 percent or more on yesterday close after a 12 percent range day; $500, max 10 a day; bought back five minutes before the close) and switched on from today. Tested on six invented shares (sells the one that qualifies, result worked by hand): trader tests 16/16, robot 44/44, league robot 10/10. Three-a-day test of the bounce for spread bet minimum sizes: job fin 065.

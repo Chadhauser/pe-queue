@@ -18,12 +18,12 @@ def trades_of(rule, ST):
     def num(v):
         try: return float(v)
         except Exception: return None
-    if src == 'k4':                                                        # this book keeps the signal price and the result; where it holds no fill prices, the out price is worked back from the result
+    if src in ('k4', 'g5'):                                                # these books keep the signal price and the result; where no fill prices are held, the out price is worked back from the result
         closed = []
-        for p in jl(os.path.join(ST, 'bots', 'k4_book.json'), {}).get('closed', []):
-            fi = num(p.get('entry')) or num(p.get('ref')); fo = num(p.get('exit'))
-            if fo is None and fi and p.get('pnl_usd') is not None and p.get('qty'): fo = fi + p['pnl_usd'] / p['qty']
-            closed.append(dict(p, side='buy', fill=fi, exit_fill=fo))
+        for p in jl(os.path.join(ST, 'bots', src + '_book.json'), {}).get('closed', []):
+            side = p.get('side', 'buy'); fi = num(p.get('entry')) or num(p.get('ref')); fo = num(p.get('exit'))
+            if fo is None and fi and p.get('pnl_usd') is not None and p.get('qty'): fo = fi + p['pnl_usd'] / p['qty'] * (-1 if side == 'sell' else 1)
+            closed.append(dict(p, side=side, fill=fi, exit_fill=fo))
     else: closed = [p for p in jl(os.path.join(ST, 'league', 'book.json'), {}).get('closed', []) if p.get('rule') == src.split(':', 1)[1]]
     c = rule['real_account_costs']
     for p in closed:

@@ -47,4 +47,30 @@ f.eq = 98600.0; check('9 down $1,400: still allowed', fresh() is True)
 f.pos = [30000, -31000]; check('10 $61,000 in positions (longs and shorts both count): no new entries', fresh() is False)
 f.pos = [30000, -29000]; check('11 $59,000 in positions: allowed', fresh() is True)
 f.fail = True; check('12 account cannot be read: no new entries (fails closed)', fresh() is False)
+# ---- rule five (wide-gap short) on invented shares: which it sells, how it closes, and what the record shows
+import datetime as dt, zoneinfo
+T.BOTS = os.path.join(TMP, 'bots'); T.SAFETY_ON = False; day = dt.date(2026, 1, 14); op = dt.datetime(2026, 1, 14, 9, 30, tzinfo=zoneinfo.ZoneInfo('America/New_York'))
+for fbook in ('k4_book.json', 'k7_book.json', 'g5_book.json'): json.dump({'open': [], 'closed': []}, open(os.path.join(T.BOTS, fbook), 'w'))
+names = ['AAA', 'BBB', 'CCC', 'DDD', 'EEE', 'FFF']
+T.universe = lambda: (names, {'FFF': ['2026-01-14']}); T.assets = lambda: {s: [True, s != 'EEE'] for s in names}; T.prev_closes = lambda u, d: {'AAA': 10.0, 'BBB': 10.0, 'CCC': 10.0, 'DDD': 2.3, 'EEE': 10.0, 'FFF': 10.0}
+opens = {'AAA': 10.8, 'BBB': 10.8, 'CCC': 10.3, 'DDD': 2.5, 'EEE': 11.2, 'FFF': 10.6}
+T.snapshots = lambda u: {s: {'latestTrade': {'p': opens[s], 't': '2026-01-14T14:30:30Z'}} for s in names}
+T.official_gaps = lambda syms, d: {s: (opens[s], T.prev_closes(0, 0)[s]) for s in syms}; T.prior_range = lambda syms, d: {'AAA': 0.15, 'BBB': 0.08, 'CCC': 0.30, 'DDD': 0.20, 'EEE': 0.13, 'FFF': 0.14}
+class Brk:
+    def __init__(s): s.orders = {}; s.n = 0
+    def api(s, method, path, **kw):
+        if method == 'POST' and path == '/orders':
+            s.n += 1; j = kw['json']; o = dict(id=f'o{s.n}', symbol=j['symbol'], side=j['side'], qty=j['qty'], filled_qty=j['qty'], filled_avg_price=str(10.80 if j['side'] == 'sell' else 10.50), client_order_id=j['client_order_id']); s.orders[o['id']] = o; return 200, o
+        if method == 'GET' and path.startswith('/orders/'): return 200, s.orders[path.split('/')[-1]]
+        return 404, {}
+bk = Brk(); T.api = bk.api; st = {}
+T.g5_entry(st, day, op); g = T.g5_book()
+check('13 rule five sells only the share that gapped up 5%+ after a 12%+ range day (not: small range, small gap, under $3, cannot be shorted, results day)', [p['sym'] for p in g['open']] == ['AAA'] and g['open'][0]['qty'] == 46 and g['open'][0]['side'] == 'sell', (g['open'], st))
+T.position_qty = lambda s: -46.0; T.g5_exit(st, day); T.price_book(os.path.join(T.BOTS, 'g5_book.json')); g = T.g5_book()
+# sold 46 at 10.80, bought back at 10.50: 0.30 x 46 = +13.80
+check('14 rule five buys back before the close and the result is +13.80 by hand', g['open'] == [] and len(g['closed']) == 1 and g['closed'][0]['pnl_usd'] == 13.8 and [o['side'] for o in bk.orders.values()] == ['sell', 'buy'], g)
+r5 = dict(id='G5', status='live', name='Wide-gap short', book='g5', counts_from='2026-01-01', real_account_costs=dict(extra_round_trip_pct=0.30, commission_usd_round_trip=0.0, long_financing_pct_a_night=0.017, short_borrow_pct_a_night=0.005))
+tr = M.trades_of(r5, TMP)
+# record: signal price 10.80 x 46 = 496.80; spread bet charge 0.30% = 1.49; 13.80 - 1.49 = 12.31; out price worked back = 10.80 - 13.80/46 = 10.50
+check('15 the record charges the spread bet cost (12.31) and shows the right out price (10.50)', len(tr) == 1 and tr[0]['net'] == 12.31 and abs(tr[0]['px_out'] - 10.50) < 1e-9 and tr[0]['side'] == 'sell short', tr)
 shutil.rmtree(TMP, ignore_errors=True); print(f'{ok}/{n} PASS')

@@ -308,6 +308,64 @@ def k2_entry(st, day, op):
         legs.append(dict(sym=c['sym'], side=side, qty=qty, gap=round(c['gap'], 4), ref=c['px'], status=sc))
     st['K2'] = dict(scanned=len(G), source=src, legs=legs); log(f"K2 scanned {len(G)} legs {[(l['sym'], l['side']) for l in legs]}")
 
+# ---------------------------------------------------------------- G5: frozen rule five (14 Dec 2026)
+def g5_book(): return jload(os.path.join(BOTS, 'g5_book.json'), {'open': [], 'closed': []})
+def prior_range(syms, day):
+    """{sym: (high - low) / close of the last trading day before `day`}: the history test's 'yesterday range'."""
+    import yfinance as yf, pandas as pd
+    d = yf.download(syms, period='5d', interval='1d', auto_adjust=False, progress=False, threads=True)
+    d = d[d.index.date < day]
+    if not len(d): return {}
+    h, l, c = d['High'].iloc[-1], d['Low'].iloc[-1], d['Close'].iloc[-1]
+    return {s: float((h[s] - l[s]) / c[s]) for s in syms if s in c.index and pd.notna(c[s]) and c[s] > 0 and pd.notna(h[s]) and pd.notna(l[s])}
+def g5_entry(st, day, op):
+    """G5, written down in fin/trader/rules.json before it traded. US small companies ($3+): the share OPENS 5% or more above
+    yesterday's official close AND yesterday's high-to-low range was 12% or more of its close -> SELL SHORT at the open, $500 a
+    share, at most 10 a day (biggest gaps first), bought back five minutes before the close. No target, no stop.
+    History (data map, 0.60% round-trip cost): 1.60% kept a trade, 1.30% / 1.83% in the two halves, about 44 trades a month."""
+    log('G5 entry started'); uni, ed = universe(); A = assets(); import pandas as pd
+    held = {p['sym'] for p in k4_book()['open']} | {p['sym'] for p in k7_book()['open']} | {l['sym'] for l in st.get('K2', {}).get('legs', [])}
+    PC = prev_closes(uni, day)
+    if len(PC) < 0.5 * len(uni): st['G5'] = dict(note=f'official prior closes for only {len(PC)} of {len(uni)} names: no trade today', new=[]); log(f"G5 {st['G5']['note']}"); return
+    snap = snapshots(uni); pre = {}
+    for s_, v in snap.items():
+        try:
+            lt = v['latestTrade']; px = lt['p']
+            if pd.Timestamp(lt['t']) < pd.Timestamp(op) or s_ not in PC: continue
+            if px / PC[s_] - 1 >= 0.04: pre[s_] = px
+        except Exception: continue
+    G = with_timeout(lambda: official_gaps(sorted(pre), day), 45, {}) if pre else {}
+    src = 'official open' if len(G) >= 0.5 * len(pre) and G else 'fresh print (official opens not out yet)'; RNG = with_timeout(lambda: prior_range(sorted(pre), day), 45, {}) if pre else {}
+    cands = []
+    for s, px in pre.items():
+        try:
+            if src == 'official open':
+                if s not in G: continue
+                px = G[s][0]
+            gap = px / PC[s] - 1
+            if gap < 0.05 or px < 3 or s in held or s in ETF_SYMS or RNG.get(s, 0) < 0.12: continue
+            tr, sh = can(A, s)
+            if not tr or not sh: continue
+            if any(abs((pd.Timestamp(x).date() - day).days) <= 1 for x in ed.get(s, [])): continue
+            cands.append(dict(sym=s, px=px, gap=gap, rng=RNG[s]))
+        except Exception: continue
+    book = g5_book(); new = []
+    for c in sorted(cands, key=lambda c: -c['gap'])[:10]:
+        qty = max(1, int(500.0 // c['px']))
+        sc, res = api('POST', '/orders', json={'symbol': c['sym'], 'qty': str(qty), 'side': 'sell', 'type': 'market', 'time_in_force': 'day', 'client_order_id': f"g5-{day:%Y%m%d}-{c['sym']}"})
+        if sc < 300: book['open'].append(dict(sym=c['sym'], side='sell', date=str(day), qty=qty, ref=c['px'], gap=round(c['gap'], 4), rng=round(c['rng'], 4), order=res.get('id') if isinstance(res, dict) else None)); new.append(c['sym'])
+    jsave(os.path.join(BOTS, 'g5_book.json'), book); st['G5'] = dict(source=src, first_pass=len(pre), new=new); log(f"G5 gap source: {src}; {len(pre)} first-pass names, {len(cands)} qualify, sold {new}")
+def g5_exit(st, day):
+    """Buy back everything the rule holds, whatever day it was opened (a position left over from a failed close is closed today)."""
+    book = g5_book()
+    for p in book['open']:
+        qty = min(p['qty'], abs(position_qty(p['sym'])))
+        if qty > 0:
+            sc, res = api('POST', '/orders', json={'symbol': p['sym'], 'qty': str(int(qty)), 'side': 'buy', 'type': 'market', 'time_in_force': 'day', 'client_order_id': f"g5x-{day:%Y%m%d}-{p['sym']}"})
+            p['exit_order'] = res.get('id') if isinstance(res, dict) else None
+        p['exit_date'] = str(day); book['closed'].append(p); log(f"G5 exit {p['sym']}")
+    book['open'] = []; jsave(os.path.join(BOTS, 'g5_book.json'), book)
+
 def k4_run(st, day, entries):
     book = k4_book(); keep = []
     for p in book['open']:
@@ -439,7 +497,7 @@ def settle(st, day, op):
     res['K2'] = pnl(lambda x: x[0] in k2)
     for sd in ('sell', 'buy'):                                             # the two sides of the gap fade judged separately (data map 21 Nov)
         ks = {l['sym'] for l in st.get('K2', {}).get('legs', []) if l.get('side') == sd and l.get('status', 999) < 300}; res[f'K2_{sd}'] = pnl(lambda x, ks=ks: x[0] in ks) + (len(ks),)
-    done = price_book(os.path.join(BOTS, 'k4_book.json')); price_book(os.path.join(BOTS, 'k7_book.json')); e1done = price_book(os.path.join(BOTS, 'e1_book.json'))
+    done = price_book(os.path.join(BOTS, 'k4_book.json')); price_book(os.path.join(BOTS, 'k7_book.json')); price_book(os.path.join(BOTS, 'g5_book.json')); e1done = price_book(os.path.join(BOTS, 'e1_book.json'))
     st['settle'] = {k: ({'pnl_usd': v[0], 'fills': v[1], 'n': v[2]} if len(v) > 2 else {'pnl_usd': v[0], 'fills': v[1]}) for k, v in res.items()}; st['settle']['K4_closed_priced_today'] = done; st['settle']['E1_closed_priced_today'] = e1done
     log(f"SETTLE {st['settle']}")
 
@@ -458,8 +516,9 @@ def tick():
         except Exception: log(f'{name} ERROR ' + traceback.format_exc()[-400:])
         jsave(sp, st)
     run('stray_flat', op + dt.timedelta(seconds=5), op + dt.timedelta(minutes=3), lambda: stray_flat(st), needs_entry=False)
-    if C.get('K2'):  run('K2_prep', op - dt.timedelta(minutes=12), op - dt.timedelta(minutes=1), lambda: log(f"K2 prep: official prior closes for {len(prev_closes(universe()[0], day))} names"), needs_entry=False)
+    if C.get('K2') or C.get('G5'):  run('K2_prep', op - dt.timedelta(minutes=12), op - dt.timedelta(minutes=1), lambda: log(f"K2 prep: official prior closes for {len(prev_closes(universe()[0], day))} names"), needs_entry=False)
     if C.get('K2'):  run('K2_entry', op + dt.timedelta(minutes=1), op + dt.timedelta(minutes=15), lambda: k2_entry(st, day, op))
+    if C.get('G5'):  run('G5_entry', op + dt.timedelta(minutes=1), op + dt.timedelta(minutes=15), lambda: g5_entry(st, day, op))
     for sym, key in (('QQQ', 'ORB'), ('SPY', 'ORB_SPY'), ('IWM', 'ORB_IWM')):
         if C.get(key): run(f'{key}_entry', op + dt.timedelta(minutes=5, seconds=5), op + dt.timedelta(minutes=30), lambda s_=sym, k_=key: orb_entry(st, day, op, s_, k_))
     if orb_unprotected(st) and now() < cl - dt.timedelta(minutes=3):
@@ -476,6 +535,7 @@ def tick():
         run('K4_run', cl - dt.timedelta(minutes=10), cl - dt.timedelta(minutes=3), lambda: k4_run(st, day, full and entries_allowed()), needs_entry=False)
     if C.get('K7', True):
         run('K7_run', cl - dt.timedelta(minutes=8), cl - dt.timedelta(minutes=3), lambda: k7_run(st, day, full and not C.get('K7_NO_NEW') and entries_allowed()), needs_entry=False)   # K7_NO_NEW: retired, exits still run until its book is empty
+    if C.get('G5') or g5_book()['open']:  run('G5_exit', cl - dt.timedelta(minutes=5), cl, lambda: g5_exit(st, day), needs_entry=False)
     if C.get('K2'):  run('K2_flat', cl - dt.timedelta(minutes=5), cl, lambda: flatten_many([l['sym'] for l in st.get('K2', {}).get('legs', []) if l.get('status', 999) < 300]), needs_entry=False)
     for sym, key in (('QQQ', 'ORB'), ('SPY', 'ORB_SPY'), ('IWM', 'ORB_IWM')):
         run(f'{key}_flat', cl - dt.timedelta(minutes=2), cl, lambda s_=sym: flatten(s_), needs_entry=False)   # always: a rule switched off mid-day must still be closed (3 Dec)
