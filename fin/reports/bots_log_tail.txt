@@ -1,13 +1,3 @@
-2026-12-10 15:50:13 K4 exit NAVI
-2026-12-10 15:51:29 K4 new ['MEI', 'ALMU', 'TRDA', 'MAMA', 'DMRC', 'FBYD', 'VATE', 'NFE', 'BDSX', 'PRLD']
-2026-12-10 15:52:00 K7 exit XERS
-2026-12-10 15:52:02 K7 exit PEPG
-2026-12-10 15:52:03 K7 exit VCEL
-2026-12-10 15:52:03 K7 exit AZTA
-2026-12-10 15:53:02 K7 new []
-2026-12-10 15:55:17 GET /positions/VNDA -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-10 15:55:21 GET /positions/MATW -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-10 15:55:30 GET /positions/FRNM -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-10 15:55:31 GET /positions/GLUE -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-10 15:55:35 GET /positions/OOMA -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-10 15:58:02 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
@@ -58,3 +48,13 @@
 2026-12-14 09:31:01 G5 entry started
 2026-12-14 09:31:04 G5 list: 608 shares the spread bet firm accepts for new short positions
 2026-12-14 09:31:07 G5 gap source: official open; 5 first-pass names, 0 qualify, sold []
+2026-12-14 15:50:06 K4 exit BKV
+2026-12-14 15:50:08 K4 exit BBW
+2026-12-14 15:50:10 K4 exit AGPU
+2026-12-14 15:50:11 K4 exit IMUX
+2026-12-14 15:50:13 K4 exit KRUS
+2026-12-14 15:50:14 K4 exit ZUMZ
+2026-12-14 15:50:16 K4 exit INBK
+2026-12-14 15:50:17 K4 exit PHAT
+2026-12-14 15:50:19 K4 exit CDZI
+2026-12-14 15:50:20 K4 exit FIP
