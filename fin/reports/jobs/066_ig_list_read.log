@@ -1,0 +1,31 @@
+sheets ['xl/worksheets/sheet1.xml'] | shared strings 52796
+xl/worksheets/sheet1.xml rows 16813
+    ['14-December-26']
+    ['Reuters', 'Description', 'Country', 'New Positions', 'Can Go Short?', 'Guaranteed Stop', 'Indicative', 'Tier 1', 'Tier 1', 'Tier 2', 'Tier 2', 'Tier 2']
+    ['', '', '', 'Allowed?', '', 'Premium', 'Borrow Rate', 'Range', 'Margin Rate', 'Range', 'Margin Rate', 'Margin Rate']
+    ['', '', '', '', '', '', '', '(Amt Per Point)', '(All)', '(Amt Per Point)', '(Select)', '(Trader)']
+    ['', '', '', '', '', '', '*Rates quoted are based on recent broker data and can be subject to change', '', '', '', '*Rates only available on request', '']
+
+columns: ['', '', '', 'Allowed?', '', 'Premium', 'Borrow Rate', 'Range', 'Margin Rate', 'Range', 'Margin Rate', 'Margin Rate', 'Range', 'Margin Rate', 'Margin Rate', 'Range', 'Margin Rate'] | rows 16810
+code-like tokens 0
+bounce and rule-five list: 0 of 1627 small companies have their ticker on IG's list
+shares the bounce has traded: 0 of 142 | not found: ['ABTC', 'ABX', 'AEHL', 'AGCC', 'AGPU', 'AIIO', 'AIRO', 'ALIT', 'ALMU', 'ALOY', 'ALVO', 'AMBQ', 'ANGI', 'APPS', 'ARQQ', 'ASPN', 'ATYR', 'AUNA', 'AVTX', 'AXIL', 'BBW', 'BDSX', 'BETR', 'BKV', 'BLBD', 'BRUN', 'BTGO', 'BUUU', 'CADL', 'CAL', 'CD', 'CDNL', 'CDZI', 'CENT', 'CENTA', 'CHA', 'CHPT', 'CHRN', 'CLOV', 'CNL']
+big shares and funds: 0 of 105
+Traceback (most recent call last):
+  File "<stdin>", line 41, in <module>
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/frame.py", line 8691, in value_counts
+    counts = self.groupby(
+             ^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/util/_decorators.py", line 336, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/frame.py", line 10835, in groupby
+    return DataFrameGroupBy(
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/groupby/groupby.py", line 1095, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pandas/core/groupby/grouper.py", line 896, in get_grouper
+    raise ValueError(f"Grouper for '{name}' not 1-dimensional")
+ValueError: Grouper for 'Margin Rate' not 1-dimensional
+exit=0 secs=12
