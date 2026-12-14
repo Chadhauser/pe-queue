@@ -1,7 +1,7 @@
-# Grid progress - Monday 14 December 2026, 22:07 UTC
+# Grid progress - Monday 14 December 2026, 23:07 UTC
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £1,205 a month at £50 a bet, £1,346 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-14 21:30 UTC).
+**Shortlist first, what is live (paper only, real £0): £1,205 a month at £50 a bet, £1,346 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-14 22:31 UTC).
 
 - **RAC-FP2**: £924 a month at £50 a bet, £1,053 uncapped; 598 of 100 forward paper orders, +1.4 per £100; gate numbers met, needs Peter. Fair place chance: lay a horse in the place market at Betfair's starting price with a...
 - **BENCH-04**: £129 a month at £50 a bet, £132 uncapped; 129 of 100 forward paper orders, +6.8 per £100; gate numbers met, needs Peter. Lay first-half over 0.5 goals in play, minutes 25-29 when the score is 0-0, priced 1.50-2.00...
