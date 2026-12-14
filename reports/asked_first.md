@@ -1,6 +1,6 @@
 ALL RECORDING, nothing needs you
-As of 14 Dec 04:20 UK. The asker checks 109 things every 5 min, plus 54 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 6.4 GB at 04:17Z; biggest process 3.4 GB (hist_build.py) at 04:07Z; kills: 0 server-wide, 1 inside a capped box (last 01:14Z python3 2.6 GB in its box); swap 3.3 GB. Research is capped at 10 GB (order 741).
+As of 14 Dec 04:30 UK. The asker checks 109 things every 5 min, plus 54 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 4.4 GB at 04:28Z; biggest process 3.4 GB (hist_build.py) at 04:07Z; kills: 0 server-wide, 1 inside a capped box (last 01:14Z python3 2.6 GB in its box); swap 3.4 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 32 breakdowns (17 critical, 15 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: ht_hub_py 4 h 33 min. Missed target: ht_hub_py (fixed after 273.2 min (target 60)); settle15 (first fix after 17.1 min (target 10)); settle15 (first fix after 10.9 min (target 10)); settle15 (first fix after 12.1 min (target 10)); settle15 (first fix after 13.5 min (target 10)); settle15 (first fix after 10.5 min (target 10)); gridrec (fixed after 83.0 min (target 60)); settle15 (first fix after 12.7 min (target 10)); settle15 (first.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60.
 Daily (the last line of each day; today updates every pass):
@@ -25,13 +25,14 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- input:26997fcb1d [first seen 14 Dec 03:40, new]: breaks.md 2026-12-14T03:40: research session over the 3 GB memory line on 2026-12-13 (snapshot-bash-1797125045039-9j84eq.sh, 3.21 GB): research must w. Tried: nothing yet. Next: a repair session starts in the next free slot.
+- input:26997fcb1d [first seen 14 Dec 03:40, new]: breaks.md 2026-12-14T03:40: research session over the 3 GB memory line on 2026-12-13 (snapshot-bash-1797125045039-9j84eq.sh, 3.21 GB): research must w. Tried: session_started: minor repair session started (pid 311931, 60 min, brief /root/pe-asker/sessions/. Next: a repair session is on it now.
 - input:7d5a9dca33 [first seen 14 Dec 03:40, new]: breaks.md 2026-12-14T03:40: nightly.sh over the 3 GB memory line on 2026-12-13 (3.66 GB): needs running in blocks (nightly email, 795). Tried: nothing yet. Next: a repair session starts in the next free slot.
 - input:a432cb95fd [first seen 14 Dec 03:40, new]: breaks.md 2026-12-14T03:40: guard.sh over the 3 GB memory line on 2026-12-13 (3.01 GB): needs running in blocks (nightly email, 795). Tried: nothing yet. Next: a repair session starts in the next free slot.
+- Warnings, output still flowing (a repair session starts after 2 h): league_py repeat "#-# #:#:# #-#-#: # ways tested in #s, # fille"
 
 NEXT 3 HOURS
-- tennis: 7 events start (first 04:30). Recorded now, of those inside each feed's window: tennis prices 7/7
-- cricket: 1 events start (first 04:30). Recorded now, of those inside each feed's window: cricket prices 1/1
+- tennis: 5 events start (first 05:30). Recorded now, of those inside each feed's window: tennis prices 5/5
+- cricket: 1 events start (first 07:30). Recorded now, of those inside each feed's window: cricket prices 1/1
 - Kick-offs in the last 3 h: 1 of 1 football matches had a stream price at the off (1 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
@@ -47,5 +48,5 @@ FIRE DRILL 2026-W50 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:05:42, noticed +9.9 min, first fix +14.6 min, fixed +19.5 min: PASS
 - mbvol (minor): frozen 05:05:42, noticed +19.4 min, first fix +22.1 min, fixed +23.4 min: PASS
 
-Checks: database 60/100 connections, up since 12 Dec 05:32; disk 497 GB free; memory 9.0 GB free; clock synced yes (+0.7 s v Betfair); Betfair login 03:40.
+Checks: database 61/100 connections, up since 12 Dec 05:32; disk 497 GB free; memory 7.7 GB free; clock synced yes (+0.7 s v Betfair); Betfair login 03:40.
 Watchman/breaks lines read this pass: 3; open; open; open
