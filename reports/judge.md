@@ -1,24 +1,24 @@
-# The judgement, live on paper (rule 832), 14 Dec 2026 12:06 UTC
+# The judgement, live on paper (rule 832), 14 Dec 2026 12:34 UTC
 Must-haves: all apply except 2 and 5 in part (this is a forward book from tonight: it uses no history and has no chooser/judge split; the readings were fixed from 827's years) and 6 (the back-test is 827's, rerunning on v7).
-**Bottom line: 24 ENTER, 186 HOLD and 30 OUT verdicts today on 15 live matches (1501 match-minutes read, 988 with a clean gap reading); 103 paper bets, 94 settled, £-6.45 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
-£ a month if every day ran like the 2 day(s) so far: £+531.44 at the £50 cap, £-30,522.05 uncapped (stake = all the money shown). One evening is not a month.
+**Bottom line: 24 ENTER, 186 HOLD and 30 OUT verdicts today on 21 live matches (1960 match-minutes read, 1244 with a clean gap reading); 103 paper bets, 102 settled, £-11.92 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
+£ a month if every day ran like the 2 day(s) so far: £+302.73 at the £50 cap, £-30,939.26 uncapped (stake = all the money shown). One evening is not a month.
 
 | Entry | Bets | Settled £ | Per £100 | Opposite side, same second |
 |---|---|---|---|---|
-| JUDGE-2 draw back | 12 | £+2.85 | +2.8 | £+27.80 |
-| JUDGE-2 draw lay | 2 | £+1.96 | +5.1 | £-20.00 |
-| JUDGE-2 goals back | 79 | £-1.26 | -0.2 | £-215.71 |
+| JUDGE-2 draw back | 13 | £+2.58 | +2.3 | £+27.80 |
+| JUDGE-2 draw lay | 3 | £+1.96 | +3.8 | £-30.00 |
+| JUDGE-2 goals back | 85 | £-6.46 | -0.8 | £-254.73 |
 | JUDGE-3 goals back | 1 | £-10.00 | -100.0 | £+2.65 |
 
 | Exit (same bets) | JUDGE-3 £ | JUDGE-2 £ | All per £100 |
 |---|---|---|---|
-| live OUT (first of four) | £-10.00 | £+3.55 | -0.7 |
-| gap closed | £-10.00 | £-1.43 | -1.3 |
-| signal flipped | £-10.00 | £+6.41 | -0.4 |
-| state arrived/failed | £-10.00 | £-21.08 | -3.5 |
-| minute 85 | £-10.00 | £-125.00 | -15.3 |
-| hold to the end | £-10.00 | £-44.20 | -6.1 |
-Lost: 39 bets, £-83.02; turned over: the opposite side on them made £-119.71, best other exit £-62.17. What changed: nothing yet (rules fixed for v1).
+| live OUT (first of four) | £-10.00 | £-1.92 | -1.2 |
+| gap closed | £-10.00 | £+30.32 | +2.1 |
+| signal flipped | £-10.00 | £+0.94 | -0.9 |
+| state arrived/failed | £-10.00 | £+15.71 | +0.6 |
+| minute 85 | £-10.00 | £-136.40 | -15.3 |
+| hold to the end | £-10.00 | £-10.03 | -2.1 |
+Lost: 45 bets, £-88.49; turned over: the opposite side on them made £-159.71, best other exit £-24.47. What changed: nothing yet (rules fixed for v1).
 Golden orders (first 24): 22 of 22 settled bets agree with the tape, the live score and Betfair's result; 0 entries checked, awaiting result; 2 cannot be score-checked (no API-Football link).
 Who pays: the in-play crowd that prices the next goal off the clock and score alone; when our fair price, the live shots/attacks signal and the sides' form all say the line is wrong, they are on the other side. Test v forward: daily against 827's v7 test once it lands.
 Live card: reports/judge_card.md (every match: gap, signal, form, verdict, six-word reason). Rules fixed before any result: /root/pe-judge/RULES.md.
