@@ -14,5 +14,5 @@
 | 2026-12-14 | SMCI | buy | 114 | 21.919649 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-14 | CRM | buy | 14 | 167.164286 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-14 | GOOGL | buy | 9 | 272.17 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-14 | CSCO | buy | 20 |  | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
-| 2026-12-14 | SNOW | buy | 8 |  | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
+| 2026-12-14 | CSCO | buy | 20 | 120.6045 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
+| 2026-12-14 | SNOW | buy | 8 | 279.63875 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
