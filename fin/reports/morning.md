@@ -1,6 +1,6 @@
 # Morning list: financial trader (paper only)
 
-updated 2026-12-13 20:44 UTC
+updated 2026-12-14 08:28 UTC
 
 Frozen rules live: 4 of at most 5. Real money: OFF. Profit is after each rule's real-account costs.
 
@@ -34,11 +34,11 @@ Frozen rules live: 4 of at most 5. Real money: OFF. Profit is after each rule's 
 
 ## Each rule, on its own forward trades
 
-| rule | trades of 100 | profit per trade | win rate | worst loss | total after costs | first half / second half |
-|---|---|---|---|---|---|---|
-| Five-day bounce | 100 of 100 | +25.10 | 53% | -158.30 | +2510.38 | +1679.51 / +830.87 |
-| Gapped up and much stronger than the market at 12:30, buy overnight | 9 of 100 | -5.05 | 33% | -28.48 | -45.43 | -19.03 / -26.40 |
-| Big gap up and flat since, buy at 09:35 | 50 of 100 | -9.06 | 20% | -50.71 | -453.01 | -241.53 / -211.48 |
-| Down yesterday, stronger than the market at 11:00, buy to the close | 37 of 100 | +5.95 | 51% | -82.52 | +220.19 | +109.35 / +110.84 |
+| rule | trades | profit per trade | win rate | worst loss | total after costs | without its five best | first half / second half |
+|---|---|---|---|---|---|---|---|
+| Five-day bounce | 104 of 200 | +22.90 | 53% | -158.30 | +2381.64 | +285.01 | +1744.29 / +637.35 |
+| Gapped up and much stronger than the market at 12:30, buy overnight | 9 of 100 | -5.05 | 33% | -28.48 | -45.43 | -84.29 | -19.03 / -26.40 |
+| Big gap up and flat since, buy at 09:35 | 50 of 100 | -9.06 | 20% | -50.71 | -453.01 | -673.97 | -241.53 / -211.48 |
+| Down yesterday, stronger than the market at 11:00, buy to the close | 37 of 100 | +5.95 | 51% | -82.52 | +220.19 | -225.19 | +109.35 / +110.84 |
 
 Safety: at most $60,000 in positions at once; no new trades after a $1,500 loss in a day; every short held overnight is charged borrow in the figures above.
