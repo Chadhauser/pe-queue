@@ -1,0 +1,40 @@
+sheets ['xl/worksheets/sheet1.xml'] | shared strings 52796
+xl/worksheets/sheet1.xml rows 16813
+    ['14-December-26']
+    ['Reuters', 'Description', 'Country', 'New Positions', 'Can Go Short?', 'Guaranteed Stop', 'Indicative', 'Tier 1', 'Tier 1', 'Tier 2', 'Tier 2', 'Tier 2']
+    ['', '', '', 'Allowed?', '', 'Premium', 'Borrow Rate', 'Range', 'Margin Rate', 'Range', 'Margin Rate', 'Margin Rate']
+    ['', '', '', '', '', '', '', '(Amt Per Point)', '(All)', '(Amt Per Point)', '(Select)', '(Trader)']
+    ['', '', '', '', '', '', '*Rates quoted are based on recent broker data and can be subject to change', '', '', '', '*Rates only available on request', '']
+shares on IG spread bet list: 16808
+{'UNITED STATES': 5930, 'UNITED KINGDOM': 3227, 'AUSTRALIA': 2220, 'JAPAN': 1519, 'HONG KONG': 655, 'GERMANY': 565, 'SWEDEN': 482, 'CANADA': 401}
+US shares: 5930
+            ric                                   name        country new_ok short_ok    gs borrow tier1_range tier1_margin     tk
+10877  ACLLY.PK          Accelleron Industries Ltd ADR  UNITED STATES    Yes       No  0.3%  3.25%       0 - 2          25%  ACLLY
+10878    BDRY.P                Amplify Commodity Trust  UNITED STATES     No  Call In  0.3%  12.2%     0 - 334          20%   BDRY
+10879    IPAY.P           Amplify Digital Payments ETF  UNITED STATES     No      Yes  0.3%   5.1%      0 - 28          20%   IPAY
+10880    AZIO.O                   Azio AI Holdings Inc  UNITED STATES     No  Call In  0.3%     1%      0 - 63          25%   AZIO
+10881      CP.N   Canadian Pacific Kansas City Limited  UNITED STATES    Yes      Yes    1%   0.8%     0 - 168          20%     CP
+
+the 1,627 small companies (bounce and rule five): 1182 of 1627 are on IG's list | new positions allowed 434 | can be sold short 991
+  deposit asked (first tier): {'20%': 613, '25%': 566, '50%': 2, '30%': 1}
+  new_ok values {'No': 501, 'Yes': 434, 'Yes - No CR': 247} | short values {'Yes': 991, 'No': 118, 'Call In': 73}
+  borrow rate quoted on 1182 | median 0.8 | 90th percentile 4.045
+
+shares the bounce has actually traded: 125 of 142 are on IG's list | new positions allowed 19 | can be sold short 91
+  deposit asked (first tier): {'25%': 76, '20%': 48, '50%': 1}
+  new_ok values {'No': 84, 'Yes - No CR': 22, 'Yes': 19} | short values {'Yes': 91, 'Call In': 21, 'No': 13}
+  borrow rate quoted on 125 | median 1.2 | 90th percentile 12.862
+  not on the list: ['AGCC', 'AUNA', 'AXIL', 'BUUU', 'CHA', 'CNL', 'FBYD', 'FGI', 'LQDT', 'MAMA', 'NANO', 'OCC', 'OMEX', 'PICS', 'SLGL', 'SUPX', 'TMS']
+
+the 105 big shares and funds: 87 of 105 are on IG's list | new positions allowed 69 | can be sold short 84
+  deposit asked (first tier): {'20%': 85, '50%': 2}
+  new_ok values {'Yes': 69, 'Yes - No CR': 18} | short values {'Yes': 84, 'Call In': 2, 'No': 1}
+  borrow rate quoted on 87 | median 0.8 | 90th percentile 0.8
+         ric                           name        country new_ok short_ok    gs borrow tier1_range tier1_margin
+tk                                                                                                              
+BLBD  BLBD.O          Blue Bird Corporation  UNITED STATES    Yes      Yes  0.3%   0.8%      0 - 75          20%
+OXM    OXM.N          Oxford Industries Inc  UNITED STATES    Yes      Yes  0.3%   0.8%      0 - 13          20%
+CTRN  CTRN.O                Citi Trends Inc  UNITED STATES    Yes      Yes  0.3%   0.8%      0 - 33          20%
+HPP    HPP.N  Hudson Pacific Properties Inc  UNITED STATES    Yes      Yes  0.3%   0.8%      0 - 28          20%
+AAPL  AAPL.O                      Apple Inc  UNITED STATES    Yes      Yes  0.3%   0.8%      0 - 73          20%
+exit=0 secs=11
