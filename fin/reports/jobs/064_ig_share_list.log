@@ -1,0 +1,4 @@
+-rw-r--r-- 1 root root 1468840 Dec 14 09:42 ig_retail.xlsx
+ig_retail.xlsx: Microsoft Excel 2007+
+cannot read the spreadsheet: ImportError('`Import openpyxl` failed.  Use pip or conda to install the openpyxl package.')
+exit=0 secs=5

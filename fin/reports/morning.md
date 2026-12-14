@@ -1,8 +1,8 @@
 # Morning list: financial trader (paper only)
 
-updated 2026-12-14 08:36 UTC
+updated 2026-12-14 09:11 UTC
 
-Frozen rules live: 4 of at most 5. Real money: OFF. Profit is after each rule's real-account costs.
+Frozen rules live: 5 of at most 5. Real money: OFF. Profit is after each rule's real-account costs.
 
 ## Trades closed on 2026-12-11: 23, total -425.73
 
@@ -40,5 +40,6 @@ Frozen rules live: 4 of at most 5. Real money: OFF. Profit is after each rule's 
 | Gapped up and much stronger than the market at 12:30, buy overnight | 9 of 100 | -8.18 | 33% | -31.55 | -73.62 | -96.70 | -31.40 / -42.22 |
 | Big gap up and flat since, buy at 09:35 | 50 of 100 | -11.67 | 20% | -53.38 | -583.68 | -790.99 | -307.32 / -276.36 |
 | Down yesterday, stronger than the market at 11:00, buy to the close | 37 of 100 | +3.30 | 46% | -85.19 | +121.94 | -309.65 | +62.71 / +59.23 |
+| Sell at the open: jumped 5% or more after a very wide day | 0 of 100 | | | | | | |
 
 Safety: at most $60,000 in positions at once; no new trades after a $1,500 loss in a day; every short held overnight is charged borrow in the figures above.
