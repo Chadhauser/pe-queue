@@ -1,4 +1,4 @@
-# What is still alive (14 Dec 2026 01:59 UTC)
+# What is still alive (14 Dec 2026 06:32 UTC)
 
 <!-- shortlist first: start -->
 **Shortlist first, what is live (paper only, real £0): £59 a month at £50 a bet, £65 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-14 05:43 UTC).
@@ -30,9 +30,9 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 | Over/under 2.5 at 90 min after the start, back what is rated 65-70% after a 7-20% drift (trial) **(too few to judge: under 30 orders)** | 21 | 8 | +21.8 | +45.6 / +13.9 | £19 | 107 | forward |
 | Line-up news: when either team's usual scorer is not starting, back under 3.5 goals when the line-up reaches us, hold (three doors, forward replay; unproven) **(too few to judge: under 30 orders)** | 27 | 1 | +1.4 | +1.4 / - | £15 | 11 | forward |
 
-- **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 22 scored days, after a LOW call goals came 7.3 points less often than normal (46,095 calls), after a HIGH +4.8 points (92,761), after a HIGH from minute 75 +11.9 points (12,607). A scorecard, not money: it earns only through the rules that read it.
+- **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 23 scored days, after a LOW call goals came 7.4 points less often than normal (49,366 calls), after a HIGH +4.9 points (98,004), after a HIGH from minute 75 +12.2 points (13,256). A scorecard, not money: it earns only through the rules that read it.
 
-- **Improver, 12 Dec (rule 755, day 11). 0 kept of 6 tries (141 since 2 Dec).** Repaired: the goal signal's 1-second yardstick had been losing its oldest day every morning (the price table keeps ~14 days); restored to 21 days and fixed. Goal signal v3 BEATS the calibrated 1-second over/under 2.5 price (1,231 matches, -0.0067); minute 0-15 now level. Pre-match expected goals as a v3 input (job 810): level, frozen. Back-test targets: both frozen fixes level on 11 Dec. GV3-OU25-BACK: the signal's gain is smaller than the spread plus commission; 2.67 standard errors under its test (stops at 3). Racing in-play place lay: 64 of 64 orders match the tape, about +£1 after Betfair's delay; watched only.
+- **Improver, 14 Dec (rule 755, day 12; 13 Dec's run never started). 2 kept, 0 of 5 new tries kept (146 since 2 Dec).** KEPT: goal signal v3.2 (the 11 Dec recalibration R2) beats v3 on 9-13 Dec (-2.41 thousandths, range -3.60 to -1.24, 635 matches, every day below zero); in-play match-odds fair price A3 (the market, nudged) beats our stamped price (-6.28, 426 matches), level with the market. Repaired: the back-tester had no fair price for 12-13 Dec (empty day caches, now guarded); the results recorder gave up after 200 asks (245 markets, now retried). Not kept: goals form for the over 2.5 price (WORSE on 775 recorded matches), shape, line-ups (level).
 - **Goal signal v3.1 forward from 2 Dec (12 days, 139,003 calls; points against v3's fixed normal):** v3.1 LOW +14.3 (29,361), HIGH +9.9 (58,135), late HIGH +11.3 (6,863); v3 on the same calls LOW +14.9 (28,924), HIGH +9.7 (50,189), late HIGH +10.6 (6,202).
 - **Fair price, off-stream watch (FP-OFF; STOPPED by rule 755 on 3 Dec 19:47, no BEATS split, takes no new paper orders; record kept):** 0 bets on 0 days, no settled day yet; measured 17 Nov-2 Dec +63.1 per £100 on 561 (range crosses zero; mostly backs at 10-100).
 
