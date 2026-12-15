@@ -1,4 +1,4 @@
-# Trades on the BEATS splits (rule 755, deliverable 3), 14 Dec 2026 23:51 UTC
+# Trades on the BEATS splits (rule 755, deliverable 3), 15 Dec 2026 04:35 UTC
 
 Paper only, historical replay on recorded prices, no order call. Decisions use only the 1-second book at the moment. Results are Betfair's own. 2% commission on winnings. Stake £10 back, or £10 liability on a lay; no lay at 5.0 or longer. TAKEN = the best price on offer, only if the money shown covers the stake. OFFERED = rest our price just inside fair value for 120 s. It fills only if a later recorded trade goes THROUGH our price and the traded money since posting covers the queue ahead plus our stake (bin/fill755.py, 7 hand-worked checks pass). Declared margin M = 0.03 (fair x price at least 1+M to back, at most 1-M to lay). 0.02 and 0.05 are shown beside it, not chosen after the fact.
 
@@ -200,5 +200,5 @@ GV3-OU25-BACK: football in play, 0-2 goals in, back Over 2.5 at the best price o
 
 | method | days | settled orders (of 100) | profit £ | per £100 | first half £ | second half £ |
 |---|---|---|---|---|---|---|
-| offered | 11 | 239 | -416.56 | -17.4 | -175.85 | -240.71 |
-| taken | 11 | 1387 | -1,802.74 | -13.0 | -1,562.87 | -239.87 |
+| offered | 12 | 256 | -394.25 | -15.4 | -228.14 | -166.11 |
+| taken | 12 | 1469 | -1,546.95 | -10.5 | -1,276.28 | -270.67 |

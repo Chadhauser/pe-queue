@@ -1,4 +1,4 @@
-# The trader (paper) - Tue 15 Dec 2026 04:06 UTC
+# The trader (paper) - Tue 15 Dec 2026 04:46 UTC
 
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
 - none: in-play plans are watching, not trading (goal detector: 0 of 100 new-subscription games measured so far)
@@ -11,7 +11,7 @@ Plans (trades of 100 | profit per game | win rate | worst loss):
 - Serie A Home Lay 4.0-4.9: 0 of 100 | - | - | -
 
 BANK: not open yet (opens at £1,000 paper on the day of the first counted forward trade; none yet: every live plan is in-play and the goal detector's gate has 0 of 100 new-subscription games (needs over 95%); 6 shadow trades so far). Rules fixed: bank/RULES.md.
-TRAINING GROUND (replay, never counts toward the 100): 18 plans replayed, tape 36 days (2026-11-02 to 2026-12-07); history 93 months. Best three waiting plans by replay: Second-Half Goal Over 0.5 At 60 69 trades +£5.72 a trade (one-second tape); Back Favourite Trade First Goal 405 trades +£1.46 a trade (one-second tape); Back Over 2.5 Early Trade First Goal 26 trades +£0.75 a trade (one-second tape). Table: gym/out/table.md.
+TRAINING GROUND (replay, never counts toward the 100): 18 plans replayed, tape 37 days (2026-11-02 to 2026-12-08); history 93 months. Best three waiting plans by replay: Second-Half Goal Over 0.5 At 60 72 trades +£5.24 a trade (one-second tape); Back Favourite Trade First Goal 419 trades +£1.19 a trade (one-second tape); Back Over 2.5 Early Trade First Goal 26 trades +£0.75 a trade (one-second tape). Table: gym/out/table.md.
 DEBRIEF (2026-12-15): The new "goal pending" safety exit (engine note 836) never gets matched while the market is suspended and is never retried, so every Staged First Goal shadow trade last night (Atalanta, Juventus, Benfica, +£32.18) and 471 of 1,266 tape trades (37%) were therefore held to the result instead of closed at the next real price, against Peter's order. Until the builder makes that exit retry and re-runs the tape, no plan's record (forward or tape) can be read as the plan as written, and a new plan tested tonight would be judged by a faulty replay.
 Proposed: nothing (the training ground leaves 76% of goal-pending exits unfilled and seems to block 0-0 entries, so any test tonight would be judged by a faulty replay; first candidate after the fix: Back Favourite Trade First Goal, 1.65-1.95 middle band only).
 
@@ -59,7 +59,7 @@ Goal gate by what each plan needs (837, measured 2026-12-14 18:48 UTC, days 2026
 | Racing Back To Lay Front Runner | racing: no goals | - | - | not a goal plan |
 | Tennis Back The Break Down Server | tennis: no goals | - | - | not a goal plan |
 
-Waiting: Half-Time 0-0 Over 0.5 and 1.5, Back Favourite Out At 60, Second-Half Goals After 55, Late Goal 78, Second-Half Goal Over 0.5 At 60, Back Favourite Trade First Goal, Back Over 2.5 Early Trade First Goal, Staged Over 2.5 At 10-20-30, Late Goal 80 Next Line, Lay The Draw Out On Favourite Goal, Lay Under 2.5 Out At 60, Under 1.5 Time Decay Scalp, Lay Correct Score 0-0, Racing Pre-Off Scalp, Racing Back-To-Lay Front-Runner, Tennis Back The Break-Down Server, Live Judgement Fixed Rule.
+Waiting: Half-Time 0-0 Over 0.5 and 1.5, Back Favourite Out At 60, Second-Half Goals After 55, Late Goal 78, Second-Half Goal Over 0.5 At 60, Back Favourite Trade First Goal, Back Over 2.5 Early Trade First Goal, Late Goal 80 Next Line, Staged Over 2.5 At 10-20-30, Lay The Draw Out On Favourite Goal, Lay Under 2.5 Out At 60, Under 1.5 Time Decay Scalp, Lay Correct Score 0-0, Racing Pre-Off Scalp, Racing Back-To-Lay Front-Runner, Tennis Back The Break-Down Server, Live Judgement Fixed Rule.
 
 Chosen by builder (change any of these as a new plan):
 - Home Gains, price ceiling: "about 2.0, accept 1.90 up" read as 1.90 to 2.10
@@ -80,8 +80,7 @@ Chosen by builder (change any of these as a new plan):
 - Serie A Home Lay 4.0-4.9, stop: none written beyond the home goal exit
 - Serie A Home Lay 4.0-4.9, time limit: none: if the home side never scores the lay is won at the end
 
-Watching only, not counted (4 in the last 24 hours; 6 in all, +£69.37):
-- Guadalajara v Cruz Azul | Home Gains | in 2.10 | out 1.42 | 78 min | +£23.46 | market would have taken £160
+Watching only, not counted (3 in the last 24 hours; 6 in all, +£69.37):
 - Atalanta v Genoa | Staged First Goal | in 1.39 | out held to the result | 7 min | +£12.74 | market would have taken £3,516
 - Juventus v AC Monza | Staged First Goal | in 1.46 | out held to the result | 15 min | +£15.03 | market would have taken £1,929
 - Benfica v Braga | Staged First Goal | in 1.27 | out held to the result | 2 min | +£4.41 | market would have taken £3,122

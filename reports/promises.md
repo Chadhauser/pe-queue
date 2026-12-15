@@ -1,9 +1,10 @@
 # Promises in the reports (15 Dec 2026, written by /root/pe-builder/promises/promise_tracker.py every 30 minutes)
 
-**4 overdue, 81 still in date, 3 moved with a reason, 54 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
+**5 overdue, 85 still in date, 3 moved with a reason, 54 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
 
 | Status | File | Promised | Due | Evidence or reason | ID |
 |---|---|---|---|---|---|
+| OVERDUE | chaser_job_promises.md | romises.md (chaser_job_thin_rules, gate_800, shortlist, wider_793; all | 2026-12-14 | 1 days late | c8a3146ea6 |
 | OVERDUE | chaser_job_thin_rules.md | e lines we can trade already price what v3.1 knows. Offered-order test | 2026-12-14 | 1 days late | b1ad478723 |
 | OVERDUE | gate_800.md | ready, as in 793). The losing rules' own 790 rows: clinic, 108 pending | 2026-12-14 | 1 days late | b0b9b51708 |
 | OVERDUE | shortlist.md | line +16.5 per £100 over 6374 versions: NOT clear. 790: clinic pending | 2026-12-14 | 1 days late | 71aec73a77 |
@@ -20,6 +21,8 @@
 | open | chaser_job_golden799.md | r yes): plans counting only goals the score feed confirms, as L2b does | 2026-12-16 | 1 days left | 5d7912b925 |
 | open | chaser_job_promises.md | on the Smarkets signal (asset_xx_smarkets, clinic due: 10 Dec) | **NOW | 2026-12-16 | 1 days left | 27a934bbca |
 | open | chaser_job_promises.md | **Open:** the two Smarkets clinic items are still | 2026-12-16 | 1 days left | f7d00eeb23 |
+| open | chaser_job_promises.md | Dec 10:58 and 15 Dec 00:07 UTC, so the 42 are treated on the next one | 2026-12-16 | 1 days left | 05a21fd48d |
+| open | chaser_job_promises.md | 790:** none of the 52 is called a loser here. Each is "clinic pending | 2026-12-16 | 1 days left | 5563741a72 |
 | open | goals_836.md | own. Next test: a correct-score side check on the 176 wrong-side games | 2026-12-16 | 1 days left | 479eac90e5 |
 | open | ht_racing_abroad.md | nning price | test on our recorded one-second racing stream (racing60) | 2026-12-16 | 1 days left | e8b74fe700 |
 | open | machine_watch_783.md | ng, under a frozen rule. Started in the same hour: forward paper. Next | 2026-12-16 | 1 days left | 9d2232a75a |
@@ -50,6 +53,8 @@
 | open | trades_today.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 2 days left | ff9a4392df |
 | open | trades_today.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | 68f5b7f9dd |
 | open | trades_today.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | 9b0efc63fb |
+| open | chaser_job_promises.md | d lay-offer halves before turning them over. That code is not written. | 2026-12-18 | 3 days left | bc15ee3552 |
+| open | clinic_779.md | eat yet (242, 243, 283, 311, 11187, 11190, 11191, 11216, 11219, 11223) | 2026-12-18 | 3 days left | 4c8096006d |
 | open | paper_breakdown.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 3 days left | 3b5eb5e8d7 |
 | open | trades_2026-12-07.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 3 days left | a25275221c |
 | open | trades_2026-12-08.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 3 days left | 1937c328e6 |

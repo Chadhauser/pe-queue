@@ -1,8 +1,8 @@
-**Live: nothing real. On forward paper since 13 Dec 2026: 3 minute-scale football ideas (G1-G3) that cleared on 7.7 years of history and the 40-day tape; years figure £514 a month at £50 (£150 one tick worse). Forward so far: 91 bets settled, £-41.80 at £50 (ledger below, 15 Dec 03:45 UTC).**
+**Live: nothing real. On forward paper since 13 Dec 2026: 3 minute-scale football ideas (G1-G3) that cleared on 7.7 years of history and the 40-day tape; years figure £514 a month at £50 (£150 one tick worse). Forward so far: 91 bets settled, £-41.80 at £50 (ledger below, 15 Dec 04:46 UTC).**
 Must-haves that do not fully apply: the goal signal has no history before Nov 2026, so the 2019-26 test runs each idea as written without it (fair price stand-in: the form book's projected goals). Line-ups are held for 1,453 recent matches only. Golden orders: forward bets are settled by the game-plans simulator; its golden check is 22 of 24 orders right against the raw archive.
 
 <!-- forward ledger 837: start -->
-## Forward ledger (updated 15 Dec 03:45 UTC, every hour; a day settles once its tape is built, about 06:00 UTC next morning)
+## Forward ledger (updated 15 Dec 04:46 UTC, every hour; a day settles once its tape is built, about 06:00 UTC next morning)
 
 Tape days settled: 2026-12-13. Matches: 65. Each staged third is its own bet.
 
