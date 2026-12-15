@@ -699,3 +699,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-15T03:40 BREAK: snapshot-bash-1797206532366-gvgtk1.sh over the 3 GB memory line on 2026-12-14 (3.64 GB): needs running in blocks (nightly email, 795)
 2026-12-15T03:40 BREAK: run_grid_recorded.sh over the 3 GB memory line on 2026-12-14 (3.17 GB): needs running in blocks (nightly email, 795)
 2026-12-15T11:20 BREAK: racing silent 6 hours on stream_ticks;
+2026-12-15T11:58 BREAK: placer (dry) stopped for the UK day 2026-12-15: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+2026-12-15T12:20 BREAK: racing silent 6 hours on stream_ticks;
