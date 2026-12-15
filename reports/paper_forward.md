@@ -1,4 +1,4 @@
-# Forward paper - Tuesday 15 December 2026, 10:02 UTC
+# Forward paper - Tuesday 15 December 2026, 10:11 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-15 09:59 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - BENCH-04: forward 129 of 100 **gate numbers met, needs Peter**, +£87.60, +6.8 per £100, halves +11.9 / +1.8, 8 days; unseen evidence 7,626 matches 2024-26, +4.0 (halves +1.0 / +6.7)
@@ -29,7 +29,7 @@ Stopped by rule 799 (forward far below its test; whole test family; records kept
 
 | Way | Label | Who pays | Bar | Orders | Settled | Profit | First half | Second half |
 |---|---|---|---|---|---|---|---|---|
-| 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 159 | 159 | +£207.78 | +£127.83 | +£79.96 |
+| 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 160 | 159 | +£207.78 | +£127.83 | +£79.96 |
 | 67512 (same bets as way 69585): On Betfair, in football over or under 1.5 goals markets, lay a selection rated a 80-90% chance in the middle third of play and back it again in the last third of play. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 19 | 18 | -£170.81 | -£115.26 | -£55.55 |
 | 69585: On Betfair, in football over or under 1.5 goals markets, lay every selection rated a 80-90% chance in the middle third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 19 | 18 | -£215.32 | -£124.75 | -£90.58 |
 | 11857: In football match result markets kicking off between 11:00 and 14:00, lay the side that drew more money on its earlier matches two minutes before the start and hold it to the result. | candidate | Match-result punters over-react to early play and to big names, so prices in this band are a little wrong. | 100 | 15 | 15 | -£280.22 | -£218.53 | -£61.69 |
