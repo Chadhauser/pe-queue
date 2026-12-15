@@ -1,13 +1,17 @@
 # Morning list: financial trader (paper only)
 
-updated 2026-12-15 20:50 UTC
+updated 2026-12-15 20:58 UTC
 
 Frozen rules live: 5 of at most 5. Real money: OFF. Profit is after each rule's real-account costs.
 
-## Trades closed on 2026-12-15: 7, total -190.38
+## Trades closed on 2026-12-15: 11, total -366.99
 
 | what | rule | in | out | held | profit after costs |
 |---|---|---|---|---|---|
+| buy 3 MU | Down yesterday, stronger than the market at 11:00, buy to the close | 765.47 | 744.01 | same day, to its time limit | -68.97 |
+| buy 13 PLTR | Down yesterday, stronger than the market at 11:00, buy to the close | 179.04 | 178.27 | same day, to its time limit | -14.67 |
+| buy 15 TGT | Down yesterday, stronger than the market at 11:00, buy to the close | 161.88 | 158.36 | same day, to its time limit | -57.66 |
+| buy 16 XOM | Down yesterday, stronger than the market at 11:00, buy to the close | 148.73 | 146.82 | same day, to its time limit | -35.31 |
 | buy 20 CSCO | Gapped up and much stronger than the market at 12:30, buy overnight | 120.60 | 119.43 | 1 night | -28.77 |
 | buy 8 SNOW | Gapped up and much stronger than the market at 12:30, buy overnight | 279.64 | 277.54 | 1 night | -21.64 |
 | buy 30 DAL | Big gap up and flat since, buy at 09:35 | 83.18 | 82.25 | same day, stopped out | -32.89 |
@@ -23,7 +27,7 @@ Frozen rules live: 5 of at most 5. Real money: OFF. Profit is after each rule's 
 | Five-day bounce | 114 of 200 | +14.44 | 50% | -450.68 | +1645.69 | -444.59 | +1853.69 / -208.00 |
 | Gapped up and much stronger than the market at 12:30, buy overnight | 13 of 100 | -2.31 | 31% | -31.55 | -30.01 | -170.25 | -90.71 / +60.70 |
 | Big gap up and flat since, buy at 09:35 | 57 of 100 | -13.10 | 18% | -53.38 | -746.88 | -954.19 | -254.85 / -492.03 |
-| Down yesterday, stronger than the market at 11:00, buy to the close | 40 of 100 | -1.32 | 42% | -85.19 | -52.79 | -484.38 | +38.48 / -91.27 |
+| Down yesterday, stronger than the market at 11:00, buy to the close | 44 of 100 | -5.21 | 39% | -85.19 | -229.40 | -660.99 | +62.33 / -291.73 |
 | Sell at the open: jumped 5% or more after a very wide day | 0 of 100 | | | | | | |
 
 Safety: at most $60,000 in positions at once; no new trades after a $1,500 loss in a day; every short held overnight is charged borrow in the figures above.
