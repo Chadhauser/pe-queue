@@ -11,3 +11,9 @@
 | 2026-12-15 | DIS | buy | 18 | 133.680556 | 132.87 | stop | -14.59 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-15 | UAL | buy | 22 | 111.147728 | 109.77 | stop | -30.31 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-15 | META | buy | 3 | 669.28 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-15 | PLTR | buy | 13 | 179.04 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-15 | XOM | buy | 16 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-15 | TGT | buy | 15 | 161.88 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-15 | MU | buy | 3 | 765.47 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-15 | WMT | buy | 20 |  | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-15 | RIOT | buy | 153 | 16.29 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
