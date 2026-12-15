@@ -1,9 +1,8 @@
-# Grid progress - Tuesday 15 December 2026, 08:07 UTC
+# Grid progress - Tuesday 15 December 2026, 09:07 UTC
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £1,205 a month at £50 a bet, £1,346 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-15 07:53 UTC).
+**Shortlist first, what is live (paper only, real £0): £281 a month at £50 a bet, £293 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-15 08:56 UTC).
 
-- **RAC-FP2**: £924 a month at £50 a bet, £1,053 uncapped; 625 of 100 forward paper orders, +1.3 per £100; gate numbers met, needs Peter. Fair place chance: lay a horse in the place market at Betfair's starting price with a...
 - **BENCH-04**: £129 a month at £50 a bet, £132 uncapped; 129 of 100 forward paper orders, +6.8 per £100; gate numbers met, needs Peter. Lay first-half over 0.5 goals in play, minutes 25-29 when the score is 0-0, priced 1.50-2.00...
 - **M765-FB1**: £52 a month at £50 a bet, £57 uncapped; 87 of 100 forward paper orders, +11.9 per £100. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
 - **BENCH-01**: £32 a month at £50 a bet, £34 uncapped; 71 of 100 forward paper orders, +13.3 per £100. Back first-half under 0.5 goals in play, minutes 35-39 when the score is 0-0, priced...
@@ -15,7 +14,7 @@
 - **L2-U25-LAYOFFER**: £1,320 a month at £50 a bet, £1,808 uncapped (its own lane's count, not in the total); 86 of 100 forward paper orders, +0.9 per £100. Three minutes after a football goal that puts one team a goal ahead, offer a lay of Under 2.5...
 <!-- shortlist first: end -->
 
-League of ways of earning (last run 15 Dec 00:06 UTC): 14,850 ways in the registry, 14,724 tested, 11,859 tested this week, 12 passing (300 or more filled orders and profit after commission in both halves), 6 on forward paper.
+League of ways of earning (last run 15 Dec 00:06 UTC): 14,850 ways in the registry, 14,724 tested, 11,873 tested this week, 12 passing (300 or more filled orders and profit after commission in both halves), 6 on forward paper.
 New ways this week: 0 from traders' methods (a), 201 from our own data (b), 0 from other ideas (c).
 Distinct effects passing: 9 (passing rows that are the same bets are counted once).
 Every figure below is at real prices on offer with real fills and 2% commission. Paper only: nothing here is real money. Full table: reports/league_table.md.
@@ -50,4 +49,4 @@ Every figure below is at real prices on offer with real fills and 2% commission.
 - History files (last traded prices, not money): 60,168 slices scanned; 143 of the strongest pre-start slices entered the league as ideas, tested there at real prices only.
 - Recorded-prices grid days finished: betfair 44, matchbook 41, smarkets 41; its slices with 100 or more bets entered the league as ways (source b).
 - Days of recorded prices ready for the one test: betfair 44 (2026-10-31 to 2026-12-13), matchbook 41 (2026-11-03 to 2026-12-13), smarkets 41 (2026-11-03 to 2026-12-13).
-- Grid and league programs running now: 6.
+- Grid and league programs running now: 5.
