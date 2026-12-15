@@ -1,6 +1,6 @@
 Figures before 30 Nov 2026 were overstated for every rule that reads the money matched in a market (338 with a money limit, 72 with a depth band): the figure added in other runners' LATER money, so a market looked busier than it was at the moment of the decision. Fixed 30 Nov (order 736); those rules were re-tested on every cached day and this table is from the corrected figures.
 
-Rules tested: 14,724
+Rules tested: 14,738
 Rules passing: 12
 
 Top 10:
