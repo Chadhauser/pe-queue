@@ -1,4 +1,4 @@
-# Asian handicap nightly (15 Dec 2026 03:04 UTC)
+# Asian handicap nightly (15 Dec 2026 12:54 UTC)
 
 Golden check: UNVERIFIED (rule 799a: 39 of 39 recorded orders agree with the tape over 3 day(s); 20+ over 5+ days, all agreeing, are needed).
 

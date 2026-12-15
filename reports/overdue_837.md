@@ -1,4 +1,5 @@
 MUST-HAVES MISSED: pounds a month
+Golden check: UNVERIFIED (rule 799a: plans819: 22 of 24 on 12 days agree with the tape; goals-line-offers: no golden orders built).
 
 # 837 Overdue items and the goal gate by need - 14 Dec 2026 (tier one, paper/data only)
 Must-haves that do not apply: (1) £ a month: jobs 1, 2 and 6 are measurement and repair, not trades, so £0 either way; (2) goal signal / fair price, (3) who-pays, (5) luck line: they apply to the trade judgements (jobs 3-5) and are given there, not to a detector measure.

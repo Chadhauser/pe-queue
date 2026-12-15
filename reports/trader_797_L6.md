@@ -1,6 +1,6 @@
 # Trader 797, lane L6: tennis point swings (8 Dec 2026)
 
-Golden check: UNVERIFIED (rule 799a: this report places no test bets: nothing to check).
+Golden check: UNVERIFIED (rule 799a: its 2,112 unseen test orders (tennis point swings) were never checked against the tape; the result is LEFT (all 24 versions lose), so no rule rests on it (corrected by job golden799, 15 Dec: it does place test orders)).
 
 **Bottom line: LEFT, no trade built.** Our tennis score feed is **behind** Betfair's price. The price moves first on 89% of points. The median lag is **+5.4 s** and the 90th percentile is **+14.3 s** (76,572 points, 712 matches, 27 Nov to 8 Dec). About **93% of each point's price move is already done** when our feed shows the point. If we trade on this feed, *we* are the slow punter who pays.
 Does this move us closer to real money? No. It closes the cheap version of a door, and the next doors are named below with dates.

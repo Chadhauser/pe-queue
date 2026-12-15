@@ -1,4 +1,4 @@
-# Gate 800: orders blocked by the goal signal (judged daily, rule 799b) - 15 Dec 2026 09:00 UTC
+# Gate 800: orders blocked by the goal signal (judged daily, rule 799b) - 15 Dec 2026 13:02 UTC
 
 Golden check: golden orders 20 of 20 (rule 799a: gate800: 20 of 20 on 5 days, checked 2026-12-10).
 
@@ -11,5 +11,6 @@ Gate GATE-800 v1 live since 2026-12-09T09:23:10+00:00. It blocks a goals lay whi
 | 2026-12-11 | 5 | 5 | £+29.10 | +13.7 |
 | 2026-12-12 | 5 | 5 | £-15.21 | -6.1 |
 | 2026-12-13 | 4 | 4 | £+21.45 | +13.7 |
+| 2026-12-15 | 1 | 0 | £+0.00 | +0.0 |
 
 All settled blocked bets: 17, they would have made £+69.64 (+9.1 per £100); mean per £1 +0.049, +0.5 standard errors from zero. A positive figure means the gate cost money. A negative one means it saved money.
