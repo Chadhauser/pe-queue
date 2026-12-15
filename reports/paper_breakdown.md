@@ -1,8 +1,8 @@
-# Paper record: trades against bets - Tue 15 Dec 2026 17:16 UK
+# Paper record: trades against bets - Tue 15 Dec 2026 17:45 UK
 
-**Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£154.22 on 17 settled, £505 staked (-30.5 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,352.41 on 4,729 settled, £146,242 staked (-7.1 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
+**Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£154.22 on 17 settled, £505 staked (-30.5 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,352.41 on 4,729 settled, £146,242 staked (-7.1 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-15 16:18 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-15 17:21 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - BENCH-03: forward 245 of 100 **gate numbers met, needs Peter**, +£117.58, +4.8 per £100, halves +0.3 / +9.3, 9 days; unseen evidence 14,490 matches 2024-26, +1.7 (halves +0.2 / +3.0)
 - M765-FB1: forward 87 of 100, +£103.39, +11.9 per £100, halves -0.1 / +23.6, 9 days; unseen evidence 4,875 matches 2024-26, +1.8
 - BENCH-01: forward 71 of 100, +£94.20, +13.3 per £100, halves +9.2 / +17.2, 8 days; unseen evidence 5,601 matches 2024-26, +1.0 (halves +2.4 / -0.2)
@@ -39,8 +39,8 @@ The record by day (body; order 801: no total is a headline):
 | Sat 12 Dec | 0 bets, £0 staked, £0, - per £100 | 273 bets, £10,182 staked, -£803, -7.9 per £100 | 0 [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 | Sun 13 Dec | 0 bets, £0 staked, £0, - per £100 | 51 bets, £1,905 staked, +£172, +9.0 per £100 | 0 |
 | Mon 14 Dec | 18 bets, £535 staked, -£171, -31.9 per £100 | 13 bets, £617 staked, -£27, -4.4 per £100 | 0 [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
-| Tue 15 Dec | 11 bets, £205 staked, -£146, -71.4 per £100 | 6 bets, £300 staked, -£8, -2.6 per £100 | 1 [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
-| All | 2,240 bets, £67,061 staked, -£3,308, -4.9 per £100 | 2,489 bets, £79,181 staked, -£7,045, -8.9 per £100 | 1 [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
+| Tue 15 Dec | 11 bets, £205 staked, -£146, -71.4 per £100 | 6 bets, £300 staked, -£8, -2.6 per £100 | 2 [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
+| All | 2,240 bets, £67,061 staked, -£3,308, -4.9 per £100 | 2,489 bets, £79,181 staked, -£7,045, -8.9 per £100 | 2 [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 
 | Sport | TRADES | BETS |
 |---|---|---|
