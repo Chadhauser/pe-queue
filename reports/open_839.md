@@ -20,7 +20,7 @@ BOTTOM LINE: Half-Time 0-2 Home Favourite Over 3.5 and Half-Time 1-1 Home Favour
    Head trader's and desk's briefs now open with "RULE 839: ONE JOB" (the where-was-the-price-wrong map, at most one frozen plan a night, in WAITING).
    Freed load: little now (the paused loops were idle). It removes about 1-1.5 hours of search a day, 2-3 research sessions and 16 empty launches a day.
 <!-- TONIGHT839 -->
-Tonight's check runs at 23:05 UTC: games read, the first counted trade or why none qualified.
+Tonight (2026-12-15, checked 23:05 UTC, from the trader's own state): the two half-time plans were read on 107 games (214 skipped). No entry: not enough money matched on match odds (190); match state unknown (goal pending) (14); half-time score (10).
 <!-- /TONIGHT839 -->
 (a) Started unasked: replaying single games instead of whole days. A whole-day replay ran out of memory in the shared 6 GB group the live trader sits in, so I stopped it to keep the trader safe.
 (b) Next obvious thing not done: run the racing replay nightly against forward results (must-have 6); build a live racing engine if you swap it in.
