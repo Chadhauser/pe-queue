@@ -9,5 +9,5 @@
 | 2026-12-15 | DAL | buy | 30 | 83.18 | 82.25 | stop | -27.9 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-15 | LUV | buy | 58 | 42.76 | 42.34 | stop | -24.36 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-15 | DIS | buy | 18 | 133.680556 | 132.87 | stop | -14.59 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
-| 2026-12-15 | UAL | buy | 22 | 111.147728 | open | stop |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-15 | UAL | buy | 22 | 111.147728 | 109.77 | stop | -30.31 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-15 | META | buy | 3 | 669.28 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
