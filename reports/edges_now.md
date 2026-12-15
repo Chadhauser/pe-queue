@@ -1,4 +1,4 @@
-# What is still alive (15 Dec 2026 01:39 UTC)
+# What is still alive (15 Dec 2026 06:33 UTC)
 
 <!-- shortlist first: start -->
 **Shortlist first, what is live (paper only, real £0): £1,205 a month at £50 a bet, £1,346 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-15 05:47 UTC).
@@ -39,7 +39,7 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 
 - **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 24 scored days, after a LOW call goals came 7.5 points less often than normal (50,571 calls), after a HIGH +4.9 points (100,551), after a HIGH from minute 75 +12.1 points (13,595). A scorecard, not money: it earns only through the rules that read it.
 
-- **Improver, 14 Dec (rule 755, day 12; 13 Dec's run never started). 2 kept, 0 of 5 new tries kept (146 since 2 Dec).** KEPT: goal signal v3.2 (the 11 Dec recalibration R2) beats v3 on 9-13 Dec (-2.41 thousandths, range -3.60 to -1.24, 635 matches, every day below zero); in-play match-odds fair price A3 (the market, nudged) beats our stamped price (-6.28, 426 matches), level with the market. Repaired: the back-tester had no fair price for 12-13 Dec (empty day caches, now guarded); the results recorder gave up after 200 asks (245 markets, now retried). Not kept: goals form for the over 2.5 price (WORSE on 775 recorded matches), shape, line-ups (level).
+- **Improver, 15 Dec (rule 755, day 13). 0 of 9 new tries kept (155 since 2 Dec); A3 and v3.2 hold on new days.** Goal signal v3.2 BEATS the calibrated 1-second over/under price on days its fit never saw (9-14 Dec: -0.0087, range -0.0112 to -0.0064, 697 matches), so GV32 (GV3's rule on v3.2) goes on forward paper beside GV3. Replay 9-14 Dec: -1.7 per £100 taken (SE 10.6), against GV3 -4.2; not yet clear of costs. Fair price: in play, the market is the better fair price (A3: -7.80 against our stamp, 371 matches; half time: the weight on our stamp fits to 0). Tennis set betting: our model under-says straight sets (33.9% said, 41.8% came); S4 frozen. Fixed: the database guard was killing the goal calibration; tennis now reads archived days.
 - **Goal signal v3.1 forward from 2 Dec (13 days, 145,158 calls; points against v3's fixed normal):** v3.1 LOW +14.3 (30,722), HIGH +9.8 (61,074), late HIGH +10.9 (7,244); v3 on the same calls LOW +14.9 (30,257), HIGH +9.6 (52,742), late HIGH +10.2 (6,541).
 - **Fair price, off-stream watch (FP-OFF; STOPPED by rule 755 on 3 Dec 19:47, no BEATS split, takes no new paper orders; record kept):** 0 bets on 0 days, no settled day yet; measured 17 Nov-2 Dec +63.1 per £100 on 561 (range crosses zero; mostly backs at 10-100).
 
