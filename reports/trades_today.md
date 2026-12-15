@@ -1,6 +1,6 @@
 # Paper trades 2026-12-15 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-15 08:56 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-15 09:59 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - BENCH-04: forward 129 of 100 **gate numbers met, needs Peter**, +£87.60, +6.8 per £100, halves +11.9 / +1.8, 8 days; unseen evidence 7,626 matches 2024-26, +4.0 (halves +1.0 / +6.7)
 - M765-FB1: forward 87 of 100, +£103.39, +11.9 per £100, halves -0.1 / +23.6, 9 days; unseen evidence 4,875 matches 2024-26, +1.8
 - BENCH-01: forward 71 of 100, +£94.20, +13.3 per £100, halves +9.2 / +17.2, 8 days; unseen evidence 5,601 matches 2024-26, +1.0 (halves +2.4 / -0.2)
@@ -17,7 +17,7 @@ Search book: 6 rules on paper, 0 settled today; 0 promoted to the shortlist so f
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| football | 09:25 | Adelaide United v Brisbane Roar | Over 1.5 Goals | lay | taken | 1.19 | £33.09 | open | - | 67512 | trade | not stamped yet |
+| football | 09:25 | Adelaide United v Brisbane Roar | Over 1.5 Goals | lay | taken | 1.19 | £33.09 | open | - | 67512 | trade | none \| - \| - |
 
 Today's total: £0.00 on 0 settled of 1 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,574.90, skipped 2,780.
