@@ -1,16 +1,15 @@
-Live: nothing new, worth £0 on its own (maintenance job). Nothing changed: orders 824, 825, 826 and 827 were already in Peter's must-haves list and on its COVERS line when this job started, so research is not held. (13 Dec 2026)
+Changed: the DATE line in Peter's must-haves list now says 15 Dec 2026 (it said 13 Dec). That was the only edit. Order 839 was already on line 30 and on the COVERS line, so research is no longer held. Live: nothing new. This is a maintenance job, worth £0 on its own. (15 Dec 2026)
 
-What I found in /root/pe-builder/MUST_HAVES.md:
-- 824 is line 20 (the trader's desk). 825 is lines 21 and 22 (near misses as a basket on paper, and own initiative). 826 is line 23 (the form book and the years of in-play history). 827 is lines 24 and 25 (best of every trader, and in tandem). Each one is short, in Peter's words, with its number.
-- DATE already says 13 Dec 2026, which is the date of all four orders. COVERS already lists 823 824 825 826 827.
-- Another session did this at 05:36 CET today and left a backup at MUST_HAVES.md.bak_ht1213. Its diff against yesterday's backup (MUST_HAVES.md.bak_20261213) shows lines 20 to 25 added, the DATE/COVERS line updated and nothing removed.
-- I did not edit the file and made no new backup, because there was nothing to change.
+What I did to /root/pe-builder/MUST_HAVES.md:
+- Saved a backup first: MUST_HAVES.md.bak_20261215.
+- 839 (one route to money, data leads; Peter, 15 Dec 2026: "we keep on looking at new strategies when really we should be letting the data lead us") was already on line 30, short, in his words, with its number. 839 was already on the COVERS line too. The DATE line was the only thing out of date, and that was why preflight held research.
+- Changed only line 2, "DATE: 13 Dec 2026." to "DATE: 15 Dec 2026.". Nothing was removed. Both files are 33 lines, and diff shows that one line changed.
 
-Check: `python3 /root/pe-preflight/preflight.py stale` printed nothing and exited 0 (run 09:59 CET).
+Check: `python3 /root/pe-preflight/preflight.py stale` printed nothing and exited 0 (run 14:18 CET). Before the edit it printed "839".
 
 Worth knowing:
-- The job ran late. preflight queued it at 02:31 CET (log: /root/pe-preflight/state/log.jsonl, fold_job 824). It did not start until about 10:00 CET, seven and a half hours later, behind other jobs in queue780. The fold was done by hand in the meantime. If a fold job sits in the queue that long, research is held for the whole wait. preflight.py should check `stale` again when the job starts and stop if it prints nothing, or the fold job should jump the queue. I left preflight.py alone because this job may only touch MUST_HAVES.md and this report.
-- I disagree with part of the brief: it still says "fold into the line of the ten" and "add a line 11 only if none fits". The list now has 25 lines because each new order gets its own line. BRIEF_league.md points at those line numbers ("See MUST_HAVES line 20"), so merging them back into the first ten would break those pointers. I left the layout as it is. The brief template in preflight.py needs rewording to match.
-- Line 1 still says "his standing orders 755-806", which is out of date. I left it alone because this job only adds.
+- The job's instructions still say "fold into the line of the ten" and "add a line 11 only if none fits". The list now has 30 lines, and BRIEF_league.md refers to them by number ("See MUST_HAVES line 30"), so I kept that layout. I raised the same point on 13 Dec. The wording comes from the template in preflight.py (fold_job), and this job may not touch that file.
+- Whoever added line 30 put 839 on the COVERS line but left the DATE unchanged. That one-line slip is enough to hold research. The fix is for the session that adds an order to update DATE in the same edit.
+- COVERS also lists 837 and 838. BRIEF_league.md has no headed entry for either one, so the stale check never looks at them. I left them in because this job only adds.
 
 What I need from you: nothing.
