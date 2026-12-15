@@ -1,5 +1,4 @@
 # 839: half-time plans trading on paper; racing place lag ready; research narrowed (15 Dec 2026)
-
 Must-haves: 1 and 4 apply only to the racing plan (no half-time trade has lost yet). 2: the half-time plans are your frozen plans, not a new test; racing has no in-running signal of its own, so its result is split by distance under fair price. 6: the racing replay does not run nightly yet (see (b)).
 
 BOTTOM LINE: Half-Time 0-2 Home Favourite Over 3.5 and Half-Time 1-1 Home Favourite Over 2.5 now TRADE on paper, counted toward their 100. The trader has run this code since 07:55 UTC. Bank: £0 so far, opens at £1,000 on the first counted trade. Expect few trades: on 14 Dec the trader read 106 games for these plans and none qualified (198 of 212 runs had too little money matched).
@@ -20,11 +19,9 @@ BOTTOM LINE: Half-Time 0-2 Home Favourite Over 3.5 and Half-Time 1-1 Home Favour
    To restart: rm /root/pe-builder/PAUSED839; uncomment the 7 "#PAUSED839" cron lines; move queue780/paused839/* back to queue/.
    Head trader's and desk's briefs now open with "RULE 839: ONE JOB" (the where-was-the-price-wrong map, at most one frozen plan a night, in WAITING).
    Freed load: little now (the paused loops were idle). It removes about 1-1.5 hours of search a day, 2-3 research sessions and 16 empty launches a day.
-
 <!-- TONIGHT839 -->
 Tonight's check runs at 23:05 UTC: games read, the first counted trade or why none qualified.
 <!-- /TONIGHT839 -->
-
 (a) Started unasked: replaying single games instead of whole days. A whole-day replay ran out of memory in the shared 6 GB group the live trader sits in, so I stopped it to keep the trader safe.
 (b) Next obvious thing not done: run the racing replay nightly against forward results (must-have 6); build a live racing engine if you swap it in.
 (c) Disagree: grid/league.py (biggest load, about 2 GB) and a head-trader session on a new strategy were left running, because league.py also keeps RAC-IP1's forward paper. Say if they should stop.
