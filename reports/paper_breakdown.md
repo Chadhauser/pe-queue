@@ -1,10 +1,10 @@
-# Paper record: trades against bets - Tue 15 Dec 2026 23:13 UK
+# Paper record: trades against bets - Tue 15 Dec 2026 23:52 UK
 
 **Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£301.72 on 31 settled, £1,106 staked (-27.3 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,499.91 on 4,743 settled, £146,843 staked (-7.2 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-15 22:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-15 23:34 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - BENCH-03: forward 262 of 100 **gate numbers met, needs Peter**, +£123.72, +4.7 per £100, halves +3.4 / +6.0, 9 days; unseen evidence 14,490 matches 2024-26, +1.7 (halves +0.2 / +3.0)
-- BENCH-11: forward 334 of 100 **gate numbers met, needs Peter**, +£44.58, +1.3 per £100, halves +0.6 / +2.1, 9 days; unseen evidence 20,765 matches 2024-26, +0.9 (halves +0.0 / +1.7)
+- BENCH-11: forward 335 of 100 **gate numbers met, needs Peter**, +£52.32, +1.6 per £100, halves +0.6 / +2.6, 9 days; unseen evidence 20,765 matches 2024-26, +0.9 (halves +0.0 / +1.7)
 - M765-FB1: forward 89 of 100, +£98.29, +11.0 per £100, halves +0.9 / +21.0, 10 days; unseen evidence 4,875 matches 2024-26, +1.8
 - BENCH-01: forward 75 of 100, +£98.61, +13.1 per £100, halves +12.1 / +14.1, 9 days; unseen evidence 5,601 matches 2024-26, +1.0 (halves +2.4 / -0.2)
 - XX-RC1: forward 83 of 100, +£54.39, +1.3 per £100, halves +0.7 / +1.9, 8 days; unseen evidence recorded Smarkets+Betfair, 27 Nov-8 Dec (all the Smarkets racing we hold): choose 27 Nov-2 Dec 96 orders +1.24 per £100 (halves +0.95 / +1.90); unseen 3-8 Dec 46 orders +1.89 (halves +2.79 / +1.54), z 3.69 v luck line 2.62 typical / 3.21 high (2,424 versions, 30 shuffle worlds): CLEAR, but the GB/IE split was picked with the unseen days visible; strict fill (quote still there 30 s later) loses
