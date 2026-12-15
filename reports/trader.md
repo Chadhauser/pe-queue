@@ -1,4 +1,4 @@
-# The trader (paper) - Tue 15 Dec 2026 04:46 UTC
+# The trader (paper) - Tue 15 Dec 2026 05:56 UTC
 
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
 - none: in-play plans are watching, not trading (goal detector: 0 of 100 new-subscription games measured so far)
@@ -11,18 +11,18 @@ Plans (trades of 100 | profit per game | win rate | worst loss):
 - Serie A Home Lay 4.0-4.9: 0 of 100 | - | - | -
 
 BANK: not open yet (opens at £1,000 paper on the day of the first counted forward trade; none yet: every live plan is in-play and the goal detector's gate has 0 of 100 new-subscription games (needs over 95%); 6 shadow trades so far). Rules fixed: bank/RULES.md.
-TRAINING GROUND (replay, never counts toward the 100): 18 plans replayed, tape 37 days (2026-11-02 to 2026-12-08); history 93 months. Best three waiting plans by replay: Second-Half Goal Over 0.5 At 60 72 trades +£5.24 a trade (one-second tape); Back Favourite Trade First Goal 419 trades +£1.19 a trade (one-second tape); Back Over 2.5 Early Trade First Goal 26 trades +£0.75 a trade (one-second tape). Table: gym/out/table.md.
+TRAINING GROUND (replay, never counts toward the 100): 18 plans replayed, tape 39 days (2026-11-02 to 2026-12-10); history 93 months. Best three waiting plans by replay: Second-Half Goal Over 0.5 At 60 84 trades +£3.80 a trade (one-second tape); Back Over 2.5 Early Trade First Goal 26 trades +£0.75 a trade (one-second tape); Back Favourite Trade First Goal 451 trades +£0.73 a trade (one-second tape). Table: gym/out/table.md.
 DEBRIEF (2026-12-15): The new "goal pending" safety exit (engine note 836) never gets matched while the market is suspended and is never retried, so every Staged First Goal shadow trade last night (Atalanta, Juventus, Benfica, +£32.18) and 471 of 1,266 tape trades (37%) were therefore held to the result instead of closed at the next real price, against Peter's order. Until the builder makes that exit retry and re-runs the tape, no plan's record (forward or tape) can be read as the plan as written, and a new plan tested tonight would be judged by a faulty replay.
 Proposed: nothing (the training ground leaves 76% of goal-pending exits unfilled and seems to block 0-0 entries, so any test tonight would be judged by a faulty replay; first candidate after the fix: Back Favourite Trade First Goal, 1.65-1.95 middle band only).
 
 ---
 
-Goal detector (836: Betfair's own settlements first): the gate counts qualifying games (£20,000+ matched) recorded under the new subscriptions (from 14 Dec): 0 of the 100 needed so far; the 100 are expected by 2026-12-20 at about 17 a day, but the same kind of game on the tape before (lines recorded) agrees 87.6% of 202, so at today's accuracy the gate stays shut. In-play plans: WATCHING, NOT TRADING until above 95%.
-Beside it (not the gate): every recorded match 70.5% of 6,627 (2026-11-02 to 2026-12-13; before 836 68.3%); matches with the goals lines' own definitions recorded 83.3% of 1,518; correct score alone 72.0%.
-Where it disagrees (every match): missed goal(s) 1062; goal given to wrong side 533; extra goal(s) 296; settlement inconsistent 60; half-time split wrong 6.
+Goal detector (836: Betfair's own settlements first): the gate counts qualifying games (£20,000+ matched) recorded under the new subscriptions (from 14 Dec): 0 of the 100 needed so far; the 100 are expected by 2026-12-20 at about 17 a day, but the same kind of game on the tape before (lines recorded) agrees 88.4% of 233, so at today's accuracy the gate stays shut. In-play plans: WATCHING, NOT TRADING until above 95%.
+Beside it (not the gate): every recorded match 70.7% of 6,949 (2026-11-02 to 2026-12-13; before 836 68.6%); matches with the goals lines' own definitions recorded 82.8% of 1,740; correct score alone 72.4%.
+Where it disagrees (every match): missed goal(s) 1077; goal given to wrong side 573; extra goal(s) 317; settlement inconsistent 60; half-time split wrong 8.
 During play (replayed second by second as the trader sees it, 2026-12-09 to 2026-12-13 (12-12 tape missing)): a goal shown CONFIRMED that was not there in 5 of 40 games; a real goal is shown CONFIRMED a median 26 s after Betfair suspends (PENDING from the first second).
 
-Goal gate by what each plan needs (837, measured 2026-12-14 18:48 UTC, days 2026-12-03 to 2026-12-14; the gate itself is unchanged: no in-play plan trades until (d) is above 95% on 100+ new-subscription qualifying games):
+Goal gate by what each plan needs (837, measured 2026-12-15 05:45 UTC, days 2026-12-03 to 2026-12-14; the gate itself is unchanged: no in-play plan trades until (d) is above 95% on 100+ new-subscription qualifying games):
 
 | reading, against Betfair settlement | all lines | £20k+ | new-sub | new-sub £20k+ |
 |---|---|---|---|---|
@@ -59,7 +59,7 @@ Goal gate by what each plan needs (837, measured 2026-12-14 18:48 UTC, days 2026
 | Racing Back To Lay Front Runner | racing: no goals | - | - | not a goal plan |
 | Tennis Back The Break Down Server | tennis: no goals | - | - | not a goal plan |
 
-Waiting: Half-Time 0-0 Over 0.5 and 1.5, Back Favourite Out At 60, Second-Half Goals After 55, Late Goal 78, Second-Half Goal Over 0.5 At 60, Back Favourite Trade First Goal, Back Over 2.5 Early Trade First Goal, Late Goal 80 Next Line, Staged Over 2.5 At 10-20-30, Lay The Draw Out On Favourite Goal, Lay Under 2.5 Out At 60, Under 1.5 Time Decay Scalp, Lay Correct Score 0-0, Racing Pre-Off Scalp, Racing Back-To-Lay Front-Runner, Tennis Back The Break-Down Server, Live Judgement Fixed Rule.
+Waiting: Half-Time 0-0 Over 0.5 and 1.5, Back Favourite Out At 60, Second-Half Goals After 55, Late Goal 78, Second-Half Goal Over 0.5 At 60, Back Over 2.5 Early Trade First Goal, Back Favourite Trade First Goal, Late Goal 80 Next Line, Staged Over 2.5 At 10-20-30, Lay Under 2.5 Out At 60, Lay The Draw Out On Favourite Goal, Under 1.5 Time Decay Scalp, Lay Correct Score 0-0, Racing Pre-Off Scalp, Racing Back-To-Lay Front-Runner, Tennis Back The Break-Down Server, Live Judgement Fixed Rule.
 
 Chosen by builder (change any of these as a new plan):
 - Home Gains, price ceiling: "about 2.0, accept 1.90 up" read as 1.90 to 2.10
