@@ -1,4 +1,4 @@
-# Forward paper - Monday 14 December 2026, 23:43 UTC
+# Forward paper - Tuesday 15 December 2026, 00:07 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-14 23:33 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - RAC-FP2: forward 598 of 100 **gate numbers met, needs Peter**, +£81.53, +1.4 per £100, halves +0.7 / +2.1, 7 days; unseen evidence recorded 27 Nov-8 Dec, put right by order 802 (final starting price, bet no bigger than the money there): 828 orders +2.89 per £100 (halves +1.9 / +3.9); was +3.31; luck line 2.32 typical / 3.14 95th in z (68 versions), z now about 2.2: NOT clear
@@ -14,7 +14,7 @@
 - RAC-IP1: forward 88 of 100, +£367.05, +37.6 per £100, halves +36.4 / +38.5, 3 days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
 - RAC-IP2: forward 165 of 100 (count met, but on 3 days only: halves not yet a fair test), +£533.37, +25.3 per £100, halves +29.8 / +20.6, 3 days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 
-Search book: 4 rules on paper, 13 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 0 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 **ORDER 775 (Peter, 6 Dec 2026): forward paper is never empty.** Every way that passes the league's test (300+ filled orders, profit after commission in both halves) is on forward paper the same day as a CANDIDATE, with one line saying who pays. A way whose trade is a lay at 5.0 or longer is barred (listed below, not traded), and no single lay at 5.0 or longer is ever placed on paper. The 21 Nov entry rule (three slices, fluke bar) now decides what a way is CALLED, not whether it is papered: no way here has passed it, so every one is a candidate, and nothing is proven. The gate to real money is unchanged.
 
@@ -22,11 +22,11 @@ Wide book restarted 07 Dec 2026 19:50 UK (order 792); trades and totals count fr
 
 Counted from the paper trades (grid.paper_trades), written every 10 minutes from the day's recorded prices by the same one test. Proof gate: the way's bar of settled paper orders (1,000 for a way that backs selections priced 5.0 or longer, 100 for every other way), profit after commission overall and in each half, in line with the test, then Peter's yes. The same bet given by two ways is counted for each way. Paper only.
 
-**The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-14; 223 since it started, 223 settled.
+**The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-15; 223 since it started, 223 settled.
 
 Stopped by rule 799 (forward far below its test; whole test family; records kept): 18 rules: Way 10881, Way 10882, Way 10883, Way 10902, Way 10903, Way 10904, Way 11016, Way 11017, Way 11018, Way 11022, Way 11023, Way 11024, Way 11028, Way 11029, Way 11030, Way 11037, Way 11038, Way 11039. Table: reports/test_v_forward.md.
 
-**4 ways on forward paper as candidates** (3 distinct effects). Columns: way | label | who pays | bar | orders | settled | profit | first half | second half.
+**6 ways on forward paper as candidates** (4 distinct effects). Columns: way | label | who pays | bar | orders | settled | profit | first half | second half.
 
 | Way | Label | Who pays | Bar | Orders | Settled | Profit | First half | Second half |
 |---|---|---|---|---|---|---|---|---|
@@ -34,17 +34,19 @@ Stopped by rule 799 (forward far below its test; whole test family; records kept
 | 11857: In football match result markets kicking off between 11:00 and 14:00, lay the side that drew more money on its earlier matches two minutes before the start and hold it to the result. | candidate | Match-result punters over-react to early play and to big names, so prices in this band are a little wrong. | 100 | 15 | 15 | -£280.22 | -£218.53 | -£61.69 |
 | 2600 (same bets as way 4101): On Matchbook, in football match odds markets, lay a selection rated a 30-40% chance 2 minutes before and back it again in the first third of play. | candidate | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 100 | 0 | 0 | £0.00 | - | - |
 | 4101: On Matchbook, in football match odds markets, lay a selection rated a 30-40% chance 2 minutes before and back it again in the last third of play. | candidate | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 100 | 0 | 0 | £0.00 | - | - |
+| 67512 (same bets as way 69585): On Betfair, in football over or under 1.5 goals markets, lay a selection rated a 80-90% chance in the middle third of play and back it again in the last third of play. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 0 | 0 | £0.00 | - | - |
+| 69585: On Betfair, in football over or under 1.5 goals markets, lay every selection rated a 80-90% chance in the middle third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 0 | 0 | £0.00 | - | - |
 
 Barred by ORDER 775 (77 passing ways whose trade is a lay at 5.0 or longer; not traded, record kept):
-- way 27050: The opposite of way 1137, one of the 50 worst rows on 20 November: lay where it says back, at the same moments (way 1137: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 10-20% chance in the middle third of play and hold it to the result), tested only on days after 20 November 2026 (it was chosen from the days before). Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 1043: On Betfair, in British and Irish horse racing win markets, in-play, last third, offer to lay a selection rated a 0-10% chance one tick inside the best price and hold it to the result if it is matched. Barred: its trade is a lay at 5.0 or longer (its own price filter).
+- way 27050: The opposite of way 1137, one of the 50 worst rows on 20 November: lay where it says back, at the same moments (way 1137: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 10-20% chance in the middle third of play and hold it to the result), tested only on days after 20 November 2026 (it was chosen from the days before). Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 460: On Betfair, in football over or under 2.5 goals markets, lay every selection rated a 10-20% chance in the middle third of play and hold it to the result. Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 393: On Betfair, in tennis match result markets, lay every selection rated a 10-20% chance in the middle third of play and hold it to the result. Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 549: On Betfair, in football over or under 2.5 goals markets, in-play, middle third, offer to lay a selection rated a 10-20% chance one tick inside the best price and hold it to the result if it is matched. Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 576: On Betfair, in football correct score markets, in-play, middle third, offer to lay a selection rated a 0-10% chance one tick inside the best price and hold it to the result if it is matched. Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 1923: On Betfair, in football half-time result markets, lay a selection rated a 10-20% chance 2 minutes before and back it again in the middle third of play. Barred: its trade is a lay at 5.0 or longer (its own price filter).
-- way 691: On Betfair, in football over or under 2.5 goals markets, lay every selection rated a 10-20% chance in the last third of play and hold it to the result. Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 2032: On Betfair, in football first-half goals over or under 2.5 markets, 10 minutes before, offer to lay a selection rated a 10-20% chance one tick inside the best price and hold it to the result if it is matched. Barred: its trade is a lay at 5.0 or longer (its own price filter).
+- way 691: On Betfair, in football over or under 2.5 goals markets, lay every selection rated a 10-20% chance in the last third of play and hold it to the result. Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 778: On Betfair, in tennis match result markets, in-play, middle third, offer to lay a selection rated a 10-20% chance one tick inside the best price and hold it to the result if it is matched. Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 1129: On Betfair, in football match result markets, in-play, first third, offer to lay a selection rated a 0-10% chance one tick inside the best price and hold it to the result if it is matched. Barred: its trade is a lay at 5.0 or longer (its own price filter).
 - way 2704: On Betfair, in football half-time result markets, lay every selection rated a 10-20% chance 2 minutes before and hold it to the result. Barred: its trade is a lay at 5.0 or longer (its own price filter).
