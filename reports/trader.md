@@ -1,4 +1,4 @@
-# The trader (paper) - Tue 15 Dec 2026 05:56 UTC
+# The trader (paper) - Tue 15 Dec 2026 06:31 UTC
 
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
 - none: in-play plans are watching, not trading (goal detector: 0 of 100 new-subscription games measured so far)
@@ -22,7 +22,7 @@ Beside it (not the gate): every recorded match 70.7% of 6,949 (2026-11-02 to 202
 Where it disagrees (every match): missed goal(s) 1077; goal given to wrong side 573; extra goal(s) 317; settlement inconsistent 60; half-time split wrong 8.
 During play (replayed second by second as the trader sees it, 2026-12-09 to 2026-12-13 (12-12 tape missing)): a goal shown CONFIRMED that was not there in 5 of 40 games; a real goal is shown CONFIRMED a median 26 s after Betfair suspends (PENDING from the first second).
 
-Goal gate by what each plan needs (837, measured 2026-12-15 05:45 UTC, days 2026-12-03 to 2026-12-14; the gate itself is unchanged: no in-play plan trades until (d) is above 95% on 100+ new-subscription qualifying games):
+Goal gate by what each plan needs (837, measured 2026-12-15 06:00 UTC, days 2026-12-03 to 2026-12-14; the gate itself is unchanged: no in-play plan trades until (d) is above 95% on 100+ new-subscription qualifying games):
 
 | reading, against Betfair settlement | all lines | £20k+ | new-sub | new-sub £20k+ |
 |---|---|---|---|---|
@@ -85,4 +85,4 @@ Watching only, not counted (3 in the last 24 hours; 6 in all, +£69.37):
 - Juventus v AC Monza | Staged First Goal | in 1.46 | out held to the result | 15 min | +£15.03 | market would have taken £1,929
 - Benfica v Braga | Staged First Goal | in 1.27 | out held to the result | 2 min | +£4.41 | market would have taken £3,122
 
-Back-test on the tape 2026-12-03 to 2026-12-13 (never counts toward the 100): Home Gains 18 trades +£8.38 a trade; Serie A Home Lay 4.0-4.9 1 trades -£75.74 a trade; Half-Time 1-1 Home Favourite Over 2.5 9 trades -£4.14 a trade; Staged First Goal 53 trades -£1.86 a trade.
+Back-test on the tape 2026-12-03 to 2026-12-13 (never counts toward the 100): Home Gains 20 trades +£7.58 a trade; Serie A Home Lay 4.0-4.9 1 trades -£75.74 a trade; Half-Time 1-1 Home Favourite Over 2.5 9 trades -£4.14 a trade; Staged First Goal 68 trades -£1.89 a trade.
