@@ -1,6 +1,6 @@
 # The fair-price model before the start: accuracy on eight seasons (accuracy only, never money)
 
-Built 14 Dec 2026 18:07 UTC by /root/pe-sports/grid/prematch.py. Data: api-football results, 29 leagues, 104,483 matches; expected goals from 2023.
+Built 15 Dec 2026 06:39 UTC by /root/pe-sports/grid/prematch.py. Data: api-football results, 29 leagues, 104,492 matches; expected goals from 2023.
 Coefficients fitted on 2017-2021 only, so 2022-2025 are out of sample. Lower 'miss score' (log loss) is better; 'base' = always the average home/draw/away split.
 
 | Year | Matches | Result miss score: model | base | Over 2.5 miss score: model | base | Most likely result right | |
@@ -11,22 +11,22 @@ Coefficients fitted on 2017-2021 only, so 2022-2025 are out of sample. Lower 'mi
 | 2021 | 10,698 | 1.0312 | 1.0795 | 0.6863 | 0.6932 | 47.9% | in sample |
 | 2022 | 9,676 | 1.0246 | 1.0758 | 0.6868 | 0.6932 | 48.7% | out of sample |
 | 2023 | 9,940 | 1.0091 | 1.0676 | 0.6835 | 0.6931 | 50.1% | out of sample |
-| 2024 | 9,671 | 1.0210 | 1.0749 | 0.6840 | 0.6930 | 48.5% | out of sample |
+| 2024 | 9,671 | 1.0210 | 1.0749 | 0.6840 | 0.6930 | 48.4% | out of sample |
 | 2025 | 9,988 | 1.0196 | 1.0724 | 0.6852 | 0.6931 | 49.6% | out of sample |
 
 Home win, what the model said against what happened (all years):
 
 | Model said | Matches | Said on average | Happened |
 |---|---|---|---|
-| 0-10% | 306 | 8.2% | 10.1% |
-| 10-20% | 3,276 | 16.3% | 15.1% |
-| 20-30% | 10,883 | 25.8% | 26.3% |
-| 30-40% | 23,757 | 35.4% | 35.5% |
-| 40-50% | 29,520 | 44.9% | 44.1% |
-| 50-60% | 19,942 | 54.4% | 53.4% |
-| 60-70% | 8,979 | 64.3% | 64.4% |
-| 70-80% | 3,262 | 74.1% | 76.9% |
-| 80-90% | 867 | 83.4% | 86.2% |
+| 0-10% | 306 | 8.2% | 9.8% |
+| 10-20% | 3,277 | 16.3% | 15.1% |
+| 20-30% | 10,883 | 25.8% | 26.2% |
+| 30-40% | 23,752 | 35.4% | 35.5% |
+| 40-50% | 29,531 | 44.9% | 44.1% |
+| 50-60% | 19,946 | 54.4% | 53.4% |
+| 60-70% | 8,975 | 64.3% | 64.4% |
+| 70-80% | 3,263 | 74.1% | 76.9% |
+| 80-90% | 868 | 83.4% | 86.2% |
 | 90-100% | 23 | 91.3% | 91.3% |
 
 Coefficients used for our tape days (fitted on everything before 1 Jul 2026): home [0.224, 0.259, 0.463], away [0.179, 0.284, 0.443].

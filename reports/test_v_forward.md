@@ -1,5 +1,5 @@
 # Test v forward (rule 799b) and golden orders (799a)
-_Run 2026-12-15 05:30 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders)._
+_Run 2026-12-15 07:50 UTC by /root/pe-chaser/tvf.py (chaser checks 7 and 8; daily 05:30 UK and when a rule passes 30 forward orders). Trigger: a research session ended._
 
 **0 of 32 rules on paper are TEST SUSPECT** (forward more than 3 standard errors below what the test promised, on 30+ orders and 10+ matches), in 0 test families. 21 OK, 11 too few orders to judge, 0 with no test number.
 Stopped this run: 0 rules (no new paper orders; records kept; un-stop: python3 /root/pe-chaser/tvf.py unstop --family '...' --why '...').
@@ -10,7 +10,7 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | Rule | Tier | Test family | Test promise per £100 | Forward per £100 | Forward orders (matches) | Gap in standard errors | Verdict | Paper | Re-tested, all days (805a) |
 |---|---|---|---|---|---|---|---|---|---|
 | BENCH-02 | bench | 765 history map: O15 | +4.9 | -54.1 | 35 (35) | -2.7 | **OK** | trading | +2.7 (954 bets to 2026-12-15) |
-| L4-U25-INSIDE | bench | 797 lane test (L4) | +13.2 | -20.4 | 95 (89) | -2.5 | **OK** | trading | +5.8 (621 bets to 2026-12-13) |
+| L4-U25-INSIDE | bench | 797 lane test (L4) | +13.2 | -19.9 | 102 (96) | -2.6 | **OK** | trading | +5.6 (628 bets to 2026-12-14) |
 | XX-RC2 | bench | xx_smarkets test (XX-RC) | +3.7 | +1.4 | 44 (37) | -2.4 | **OK** | trading | - |
 | L2-U25-LAYOFFER | shortlist | 797 lane test (L2) | +31.2 | +0.9 | 86 (81) | -2.3 | **OK** | trading | +23.6 (511 bets to 2026-12-14) |
 | WATCH-1 | shortlist | goal signal v3 watch test (WATCH-1) | +2.8 | -9.1 | 223 (146) | -1.5 | **OK** | trading | -0.3 (1,601 bets to 2026-12-14) |
@@ -18,10 +18,10 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | BENCH-10 | bench | 765 history map: F05O | +3.2 | -4.1 | 336 (336) | -1.2 | **OK** | trading | +3.2 (21,622 bets to 2026-12-15) |
 | L2b-CONFIRMED | bench | 797 lane test (L2b) | +11.8 | -5.0 | 53 (52) | -1.1 | **OK** | trading | -5.0 (53 bets to 2026-12-14) |
 | XX-RC1 | bench | xx_smarkets test (XX-RC) | +1.9 | +1.3 | 82 (75) | -1.1 | **OK** | trading | - |
-| RAC-FP2 | bench | fair_racing test (RAC-FP) | +3.1 | +0.7 | 605 (397) | -0.7 | **OK** | trading | +2.1 (1,437 bets to 2026-12-15) |
 | BENCH-05 | bench | 765 history map: F05O | +0.8 | -1.7 | 257 (257) | -0.7 | **OK** | trading | +0.8 (18,009 bets to 2026-12-15) |
 | BENCH-09 | bench | 765 history map: F05U | +0.1 | -1.9 | 115 (115) | -0.6 | **OK** | trading | +0.1 (6,434 bets to 2026-12-15) |
-| GRY-FP2 | bench | fair_greyhounds test (GRY-FP) | -0.9 | -0.5 | 2362 (1440) | +0.1 | **OK** | trading | -0.9 (5,938 bets to 2026-12-15) |
+| RAC-FP2 | bench | fair_racing test (RAC-FP) | +3.1 | +1.5 | 620 (407) | -0.5 | **OK** | trading | +2.3 (1,452 bets to 2026-12-15) |
+| GRY-FP2 | bench | fair_greyhounds test (GRY-FP) | -0.9 | -0.9 | 2396 (1460) | -0.0 | **OK** | trading | -0.9 (5,976 bets to 2026-12-15) |
 | Way 924 | search | league test: football over under 25, in play, taken | +2.6 | +2.9 | 159 (159) | +0.1 | **OK** | trading | +3.0 (974 bets to 2026-12-13) |
 | BENCH-11 | bench | 765 history map: F05U | +0.9 | +1.5 | 307 (307) | +0.1 | **OK** | trading | +0.9 (22,022 bets to 2026-12-15) |
 | BENCH-04 | bench | 765 history map: F05O | +4.3 | +6.8 | 129 (129) | +0.3 | **OK** | trading | +4.4 (8,111 bets to 2026-12-15) |
@@ -42,7 +42,7 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | Way 4101 | search | league test: football match odds, before the off, taken | +4.2 | - | 0 (0) | - | **TOO FEW** | trading | +3.4 (1,450 bets to 2026-12-13) |
 | M765-FB3 | shortlist | 765 history map: O15 | +4.3 | -100.0 | 1 (1) | - | **TOO FEW** | trading | +3.6 (155 bets to 2026-12-15) |
 
-## Golden orders (799a): 14 of 90 test-result reports from the last 7 days show golden orders N of N; 76 UNVERIFIED
+## Golden orders (799a): 13 of 90 test-result reports from the last 7 days show golden orders N of N; 77 UNVERIFIED
 
 | Report | Status | Job that will verify it |
 |---|---|---|
@@ -51,19 +51,19 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | backtest_refresh.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | backtester_805.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | bank834.md | UNVERIFIED: no golden orders shown | run_bank834.sh (done) |
-| basket.md | UNVERIFIED: no golden orders shown | run_ht_morning.sh (queue) |
-| basket_members.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
+| basket.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (queue) |
+| basket_members.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (queue) |
 | breaks.md | UNVERIFIED: no golden orders shown | run_ht_ctx.sh (done) |
-| calibration.md | N/A: places no orders (no money claimed), so golden orders cannot exist | - |
+| calibration.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | clinic_779.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
-| coherence_paper.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (done) |
+| coherence_paper.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | combo.md | UNVERIFIED: no golden orders shown | run_combo816.sh (done) |
 | combo_inplay.md | UNVERIFIED: no golden orders shown | run_inplay823.sh (done) |
 | context_811.md | golden orders 20 of 20 | - |
-| crosses_today.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (done) |
-| desk.md | UNVERIFIED: no golden orders shown | run_ht_ctx.sh (done) |
+| crosses_today.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
+| desk.md | UNVERIFIED: no golden orders shown | run_open839.sh (queue) |
 | diag_831.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
-| drip_forward.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (done) |
+| drip_forward.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | edges_now.md | UNVERIFIED: no golden orders shown | run_chaser_reports_lead.sh (done) |
 | feed_808.md | golden orders 33 of 33 | - |
 | fix_802.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
@@ -76,27 +76,27 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | goals6_today.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | golden_card.md | golden orders 43 of 43 | - |
 | golden_forward.md | golden orders 43 of 43 | - |
-| golf_trial.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (done) |
+| golf_trial.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | grid_progress.md | UNVERIFIED: no golden orders shown | run_chaser_reports_lead.sh (done) |
 | grid_recorded.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
-| head_trader.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
-| ht_ah_nightly.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
+| head_trader.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (queue) |
+| ht_ah_nightly.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (queue) |
 | ht_asian_handicap.md | UNVERIFIED: golden orders 0 of 20 (needs N of N, N >= 20) | run_ht_ah.sh (done) |
 | ht_context_lanes.md | UNVERIFIED: no golden orders shown | run_ht_ctx.sh (done) |
-| ht_cross_market.md | UNVERIFIED: golden orders 28 of 30 (needs N of N, N >= 20) | run_ht_fhoffer.sh (queue) |
+| ht_cross_market.md | UNVERIFIED: golden orders 28 of 30 (needs N of N, N >= 20) | run_ht_fhoffer.sh (running) |
 | ht_going.md | UNVERIFIED: no golden orders shown | run_ht_morning.sh (queue) |
 | ht_hub_ratings.md | UNVERIFIED: no golden orders shown | run_ht_hub.sh (done) |
 | ht_racing_abroad.md | UNVERIFIED: no golden orders shown | run_ht_hub.sh (done) |
 | improver.md | UNVERIFIED: no golden orders shown | run_chaser_reports_lead.sh (done) |
 | improver_targets.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
-| judge.md | UNVERIFIED: no golden orders shown | run_ht_morning.sh (queue) |
+| judge.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (queue) |
 | league_table.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | league_top10.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | map_765_forward.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | map_765_forward_30s.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | methods.md | UNVERIFIED: no golden orders shown | run_methods827.sh (done) |
 | outside_812.md | UNVERIFIED: no golden orders shown | run_outside812.sh (done) |
-| overdue_837.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
+| overdue_837.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (queue) |
 | paper_breakdown.md | UNVERIFIED: no golden orders shown | run_chaser_bare_losers.sh (done) |
 | paper_forward.md | UNVERIFIED: no golden orders shown | run_gate800.sh (done) |
 | preflight_807.md | N/A: places no orders (no money claimed), so golden orders cannot exist | - |
@@ -104,23 +104,23 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | racing60_day.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | racing_running_809.md | golden orders 52 of 52 | - |
 | refine_769.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
-| rerun_forward.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
+| rerun_forward.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (queue) |
 | rules_stopped_755.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | season_810.md | UNVERIFIED: no golden orders shown | run_season810.sh (done) |
 | shape_821.md | UNVERIFIED: no golden orders shown | run_shape821.sh (done) |
-| shortlist.md | UNVERIFIED: no golden orders shown | run_chaser_promises.sh (done) |
+| shortlist.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (queue) |
 | sports_table.md | N/A: places no orders (no money claimed), so golden orders cannot exist | - |
-| tandem.md | UNVERIFIED: no golden orders shown | run_ht_ctx.sh (done) |
+| tandem.md | UNVERIFIED: no golden orders shown | run_open839.sh (queue) |
 | test_798.md | UNVERIFIED: no golden orders shown | run_chaser_promises.sh (done) |
-| trader.md | UNVERIFIED: no golden orders shown | run_ht_morning.sh (queue) |
-| trader_797.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
+| trader.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (queue) |
+| trader_797.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (queue) |
 | trader_797_L1.md | golden orders 33 of 33 | - |
-| trader_797_L2.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
+| trader_797_L2.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (queue) |
 | trader_797_L3.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | trader_797_L4.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | trader_797_L5.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
-| trader_797_L6.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
-| trader_833_first.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (done) |
+| trader_797_L6.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (queue) |
+| trader_833_first.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
 | trades_2026-12-07.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | trades_2026-12-08.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | trades_2026-12-09.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
@@ -134,5 +134,5 @@ Gap = (forward - test) / standard error of forward, counted by match. Worst gap 
 | trades_today.md | UNVERIFIED: no golden orders shown | run_test798.sh (done) |
 | trial_today.md | golden orders 34 of 34 | - |
 | two_pound_test_803.md | golden orders 60 of 60 | - |
-| v3_paper.md | UNVERIFIED: no golden orders shown | golden799 (chaser gap; whether it is queued: chaser.md check 8) |
+| v3_paper.md | UNVERIFIED: no golden orders shown | run_chaser_golden799.sh (queue) |
 | watch_card.md | golden orders 43 of 43 | - |
