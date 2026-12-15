@@ -19,7 +19,7 @@ Search book: 6 rules on paper, 2 settled today; 0 promoted to the shortlist so f
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | football | 09:25 | Adelaide United v Brisbane Roar | Over 1.5 Goals | lay | taken | 1.19 | £33.09 | won | +£9.99 | 67512 | trade | none \| - \| - |
 | football | 10:00 | Adelaide United v Brisbane Roar | Under 2.5 Goals | back | taken | 1.24 | £50.00 | won | +£11.76 | 924 | bet | NORMAL 28% (32s) \| +1.3 \| - |
-| football | 11:56 | Sisaket United v Samui United | Over 1.5 Goals | lay | taken | 1.20 | £22.42 | open | - | 67512 | trade | none \| - \| - |
+| football | 11:56 | Sisaket United v Samui United | Over 1.5 Goals | lay | taken | 1.20 | £22.42 | closed at 1.75, waiting for the result | - | 67512 | trade | none \| - \| - |
 
 Today's total: +£21.75 on 2 settled of 3 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£9.99, bank now £1,584.89, skipped 2,780.

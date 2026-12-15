@@ -1,4 +1,4 @@
-# Paper record: trades against bets - Tue 15 Dec 2026 12:11 UK
+# Paper record: trades against bets - Tue 15 Dec 2026 12:44 UK
 
 **Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£21.75 on 2 settled, £56 staked (+38.6 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,176.44 on 4,714 settled, £145,793 staked (-7.0 per £100). [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
 
@@ -121,6 +121,6 @@ Ten bets that made most:
   - way 69520: On Betfair, in football double chance markets, 1 hour before, offer to lay a selection rated a 70-80% chance one tick inside the best price and hold it to the result if it is matched. BET; 41 orders, £416 staked, +£210; league test +2.2 per £100.
 
 Of the total -£10,176: BETS -£7,025; outsiders (entry price 5.0 or longer, trades and bets) -£1,915; trades whose exit was missed -£4,045. (These overlap: an outsider can be a bet.)
-TRADES: 54% of 2,223 exits filled (613 only in part); a position was open 53 minutes on average (19 when the exit filled, 93 when it was held to the result).
+TRADES: 54% of 2,224 exits filled (614 only in part); a position was open 53 minutes on average (19 when the exit filled, 93 when it was held to the result).
 
 Bank book (£2,000, TRADES only, limits on), by day placed: Mon 07 -£28.22 (41 taken, 0 open, 161 skipped); Tue 08 -£77.48 (94 taken, 0 open, 2481 skipped); Wed 09 -£114.02 (38 taken, 0 open, 131 skipped); Thu 10 -£124.73 (7 taken, 0 open, 0 skipped); Fri 11 +£86.55 (5 taken, 0 open, 0 skipped); Mon 14 -£167.19 (11 taken, 0 open, 7 skipped); Tue 15 +£9.99 (2 taken, 1 open, 0 skipped). Bank now £1,584.89.
