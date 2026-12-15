@@ -15,8 +15,8 @@
 | 2026-12-15 | XOM | buy | 16 | 148.729375 | 146.82 | time | -30.55 | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-15 | TGT | buy | 15 | 161.88 | 158.36 | time | -52.8 | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-15 | MU | buy | 3 | 765.47 | 744.01 | time | -64.38 | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-15 | WMT | buy | 20 | 121.6235 | open | time |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
-| 2026-12-15 | RIOT | buy | 153 | 16.29 | open | time |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-15 | WMT | buy | 20 | 121.6235 | 120.582 | time | -20.83 | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-15 | RIOT | buy | 153 | 16.29 | 16.28 | time | -1.53 | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
 | 2026-12-15 | ARM | buy | 15 | 162.12 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
 | 2026-12-15 | SHOP | buy | 14 | 170.02 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
 | 2026-12-15 | GLD | buy | 7 | 339.315714 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
