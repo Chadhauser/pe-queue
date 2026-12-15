@@ -112,3 +112,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 836 07:35 UTC 14 Dec: goal detector fix alive: 1 | newest log 0 bytes  | trader service: 1 | bank/gym session: 0 | queue: 2026-12-14 07:34:02 alive 3 queued 1 started 0  | load: 15.04 15.60 16.41
 837 18:05 UTC 14 Dec: overdue-items session alive: 1 | trader service: 1 | gym: 5 | queue: 2026-12-14 18:04:02 alive 2 queued 0 started 0  | load: 10.15 9.85 9.59
 838 07:35 UTC 15 Dec: exit-retry fix alive: 1 | trader service: 1 | queue: 2026-12-15 07:34:01 alive 3 queued 2 started 0  | load: 18.06 17.57 16.76
+839 07:49 UTC 15 Dec: half-time plans opening, session alive: 1 | exit fix 838 alive: 1 | trader service: 1 | load: 18.34 17.57 16.99
