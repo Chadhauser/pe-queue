@@ -4,39 +4,39 @@ Golden check: golden orders 43 of 43 (rule 799a: fwd766: 43 of 43 on 9 days, che
 
 £10 back stake (v3 lays: £10 liability, below 5.0 only); 2% commission; fills only from recorded trades; gate = 100 settled orders, profit overall and in each half.
 
-Days 2026-12-05 to 2026-12-13 (9); halves split at 2026-12-09.
+Days 2026-12-05 to 2026-12-14 (10); halves split at 2026-12-10.
 
 | who | trade | inside a frozen window | how | exit | settled (of 100) | £ | per £100 | first half £ | second half £ |
 |---|---|---|---|---|---|---|---|---|---|
-| golden layer (next-goal line) | OVER | no | offered | held | 326 | -530.61 | -16.3 | -49.13 | -481.48 |
-| golden layer (next-goal line) | OVER | no | offered | traded out | 326 | -522.65 | -16.0 | -91.41 | -431.24 |
-| golden layer (next-goal line) | OVER | no | taken | held | 520 | -840.05 | -16.2 | -244.25 | -595.80 |
-| golden layer (next-goal line) | OVER | no | taken | traded out | 520 | -660.43 | -12.7 | -234.90 | -425.54 |
-| golden layer (next-goal line) | OVER | yes | offered | held | 208 | -146.76 | -7.1 | -21.58 | -125.18 |
-| golden layer (next-goal line) | OVER | yes | offered | traded out | 208 | -226.17 | -10.9 | -95.21 | -130.96 |
-| golden layer (next-goal line) | OVER | yes | taken | held | 346 | -488.18 | -14.1 | -193.69 | -294.49 |
-| golden layer (next-goal line) | OVER | yes | taken | traded out | 346 | -416.52 | -12.0 | -164.57 | -251.95 |
-| golden layer (next-goal line) | UNDER | no | offered | held | 56 | -77.73 | -13.9 | -35.23 | -42.51 |
-| golden layer (next-goal line) | UNDER | no | offered | traded out | 56 | -88.35 | -15.8 | -15.47 | -72.88 |
-| golden layer (next-goal line) | UNDER | no | taken | held | 357 | -49.02 | -1.4 | -119.29 | +70.27 |
-| golden layer (next-goal line) | UNDER | no | taken | traded out | 357 | -283.95 | -8.0 | -153.85 | -130.10 |
-| golden layer (next-goal line) | UNDER | yes | offered | held | 58 | -10.74 | -1.9 | -43.16 | +32.42 |
-| golden layer (next-goal line) | UNDER | yes | offered | traded out | 58 | -5.38 | -0.9 | -40.26 | +34.88 |
-| golden layer (next-goal line) | UNDER | yes | taken | held | 277 | +94.75 | +3.4 | -31.69 | +126.44 |
-| golden layer (next-goal line) | UNDER | yes | taken | traded out | 277 | +41.74 | +1.5 | -53.88 | +95.62 |
-| v3 call (over 2.5) | v3 HIGH: back over 2.5 | no | offered | held | 846 | -540.66 | -6.4 | -117.09 | -423.57 |
-| v3 call (over 2.5) | v3 HIGH: back over 2.5 | no | offered | traded out | 846 | -355.57 | -4.2 | -129.95 | -225.62 |
-| v3 call (over 2.5) | v3 HIGH: back over 2.5 | no | taken | held | 3149 | +227.66 | +0.7 | +90.79 | +136.87 |
-| v3 call (over 2.5) | v3 HIGH: back over 2.5 | no | taken | traded out | 3149 | -169.27 | -0.5 | -151.21 | -18.06 |
-| v3 call (over 2.5) | v3 HIGH: back over 2.5 | yes | offered | held | 168 | +26.74 | +1.6 | -8.78 | +35.52 |
-| v3 call (over 2.5) | v3 HIGH: back over 2.5 | yes | offered | traded out | 168 | +24.57 | +1.5 | -21.61 | +46.19 |
-| v3 call (over 2.5) | v3 HIGH: back over 2.5 | yes | taken | held | 331 | -226.04 | -6.8 | -55.97 | -170.07 |
-| v3 call (over 2.5) | v3 HIGH: back over 2.5 | yes | taken | traded out | 331 | -64.90 | -2.0 | -2.01 | -62.89 |
-| v3 call (over 2.5) | v3 LOW: lay over 2.5 | no | offered | held | 67 | -27.82 | -4.2 | -7.42 | -20.40 |
-| v3 call (over 2.5) | v3 LOW: lay over 2.5 | no | offered | traded out | 67 | +6.76 | +1.0 | +8.08 | -1.32 |
-| v3 call (over 2.5) | v3 LOW: lay over 2.5 | no | taken | held | 1151 | +384.34 | +3.3 | +119.12 | +265.22 |
-| v3 call (over 2.5) | v3 LOW: lay over 2.5 | no | taken | traded out | 1151 | +46.06 | +0.4 | +121.37 | -75.31 |
-| v3 call (over 2.5) | v3 LOW: lay over 2.5 | yes | offered | held | 23 | +15.64 | +6.8 | +20.56 | -4.91 |
-| v3 call (over 2.5) | v3 LOW: lay over 2.5 | yes | offered | traded out | 23 | +4.46 | +1.9 | +11.79 | -7.32 |
-| v3 call (over 2.5) | v3 LOW: lay over 2.5 | yes | taken | held | 139 | +56.63 | +4.1 | +1.26 | +55.37 |
-| v3 call (over 2.5) | v3 LOW: lay over 2.5 | yes | taken | traded out | 139 | -12.17 | -0.9 | -29.61 | +17.44 |
+| golden layer (next-goal line) | OVER | no | offered | held | 355 | -485.49 | -13.7 | -95.25 | -390.24 |
+| golden layer (next-goal line) | OVER | no | offered | traded out | 355 | -495.85 | -14.0 | -151.48 | -344.36 |
+| golden layer (next-goal line) | OVER | no | taken | held | 558 | -835.52 | -15.0 | -335.86 | -499.66 |
+| golden layer (next-goal line) | OVER | no | taken | traded out | 558 | -662.49 | -11.9 | -335.79 | -326.69 |
+| golden layer (next-goal line) | OVER | yes | offered | held | 230 | -218.45 | -9.5 | -68.17 | -150.28 |
+| golden layer (next-goal line) | OVER | yes | offered | traded out | 230 | -300.44 | -13.1 | -146.08 | -154.36 |
+| golden layer (next-goal line) | OVER | yes | taken | held | 384 | -540.69 | -14.1 | -285.29 | -255.40 |
+| golden layer (next-goal line) | OVER | yes | taken | traded out | 384 | -466.27 | -12.1 | -250.75 | -215.53 |
+| golden layer (next-goal line) | UNDER | no | offered | held | 61 | -92.15 | -15.1 | -64.06 | -28.09 |
+| golden layer (next-goal line) | UNDER | no | offered | traded out | 61 | -92.75 | -15.2 | -33.23 | -59.52 |
+| golden layer (next-goal line) | UNDER | no | taken | held | 395 | -65.16 | -1.6 | -110.12 | +44.96 |
+| golden layer (next-goal line) | UNDER | no | taken | traded out | 395 | -319.68 | -8.1 | -159.14 | -160.53 |
+| golden layer (next-goal line) | UNDER | yes | offered | held | 63 | -21.63 | -3.4 | -63.16 | +41.54 |
+| golden layer (next-goal line) | UNDER | yes | offered | traded out | 63 | -16.27 | -2.6 | -48.68 | +32.42 |
+| golden layer (next-goal line) | UNDER | yes | taken | held | 306 | +72.28 | +2.4 | -39.46 | +111.73 |
+| golden layer (next-goal line) | UNDER | yes | taken | traded out | 306 | +8.40 | +0.3 | -54.21 | +62.61 |
+| v3 call (over 2.5) | v3 HIGH: back over 2.5 | no | offered | held | 900 | -306.90 | -3.4 | -167.51 | -139.39 |
+| v3 call (over 2.5) | v3 HIGH: back over 2.5 | no | offered | traded out | 900 | -264.18 | -2.9 | -168.45 | -95.73 |
+| v3 call (over 2.5) | v3 HIGH: back over 2.5 | no | taken | held | 3320 | +467.81 | +1.4 | +9.16 | +458.66 |
+| v3 call (over 2.5) | v3 HIGH: back over 2.5 | no | taken | traded out | 3320 | -190.65 | -0.6 | -125.68 | -64.97 |
+| v3 call (over 2.5) | v3 HIGH: back over 2.5 | yes | offered | held | 177 | +11.13 | +0.6 | -30.67 | +41.81 |
+| v3 call (over 2.5) | v3 HIGH: back over 2.5 | yes | offered | traded out | 177 | +1.14 | +0.1 | -15.40 | +16.54 |
+| v3 call (over 2.5) | v3 HIGH: back over 2.5 | yes | taken | held | 354 | -218.24 | -6.2 | -154.33 | -63.90 |
+| v3 call (over 2.5) | v3 HIGH: back over 2.5 | yes | taken | traded out | 354 | -78.67 | -2.2 | -38.42 | -40.25 |
+| v3 call (over 2.5) | v3 LOW: lay over 2.5 | no | offered | held | 72 | +6.97 | +1.0 | -27.18 | +34.16 |
+| v3 call (over 2.5) | v3 LOW: lay over 2.5 | no | offered | traded out | 72 | +19.94 | +2.8 | -16.63 | +36.56 |
+| v3 call (over 2.5) | v3 LOW: lay over 2.5 | no | taken | held | 1212 | +207.22 | +1.7 | +103.30 | +103.92 |
+| v3 call (over 2.5) | v3 LOW: lay over 2.5 | no | taken | traded out | 1212 | -1.64 | -0.0 | +71.53 | -73.17 |
+| v3 call (over 2.5) | v3 LOW: lay over 2.5 | yes | offered | held | 24 | +5.64 | +2.4 | +10.56 | -4.91 |
+| v3 call (over 2.5) | v3 LOW: lay over 2.5 | yes | offered | traded out | 24 | -5.54 | -2.3 | +1.79 | -7.32 |
+| v3 call (over 2.5) | v3 LOW: lay over 2.5 | yes | taken | held | 146 | +25.35 | +1.7 | -26.36 | +51.71 |
+| v3 call (over 2.5) | v3 LOW: lay over 2.5 | yes | taken | traded out | 146 | -44.88 | -3.1 | -57.75 | +12.87 |
