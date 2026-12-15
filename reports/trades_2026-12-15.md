@@ -13,16 +13,16 @@
 - RAC-IP1: forward 107 of 100 (count met, but on 4 days only: halves not yet a fair test), +£393.98, +34.8 per £100, halves +37.2 / +32.6, 4 days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
 - RAC-IP2: forward 199 of 100 (count met, but on 4 days only: halves not yet a fair test), +£628.03, +24.4 per £100, halves +30.2 / +18.0, 4 days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 
-Search book: 6 rules on paper, 0 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 2 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| football | 09:25 | Adelaide United v Brisbane Roar | Over 1.5 Goals | lay | taken | 1.19 | £33.09 | closed at 1.72, waiting for the result | - | 67512 | trade | none \| - \| - |
-| football | 10:00 | Adelaide United v Brisbane Roar | Under 2.5 Goals | back | taken | 1.24 | £50.00 | open | - | 924 | bet | NORMAL 28% (32s) \| +1.3 \| - |
+| football | 09:25 | Adelaide United v Brisbane Roar | Over 1.5 Goals | lay | taken | 1.19 | £33.09 | won | +£9.99 | 67512 | trade | none \| - \| - |
+| football | 10:00 | Adelaide United v Brisbane Roar | Under 2.5 Goals | back | taken | 1.24 | £50.00 | won | +£11.76 | 924 | bet | NORMAL 28% (32s) \| +1.3 \| - |
 
-Today's total: £0.00 on 0 settled of 2 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,574.90, skipped 2,780.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,198.20 on 4,712 settled, £145,737 staked (-7.0 per £100). [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: +£21.75 on 2 settled of 2 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£9.99, bank now £1,584.89, skipped 2,780.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£21.75 on 2 settled, £56 staked (+38.6 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,176.44 on 4,714 settled, £145,793 staked (-7.0 per £100). [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): £0.00 on 0 settled bets, each bet once.
+Search book day figure (body only, order 801): +£21.75 on 2 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-15; 223 since it started, 223 settled.

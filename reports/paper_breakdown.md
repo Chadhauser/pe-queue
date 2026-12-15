@@ -1,6 +1,6 @@
-# Paper record: trades against bets - Tue 15 Dec 2026 10:11 UK
+# Paper record: trades against bets - Tue 15 Dec 2026 10:41 UK
 
-**Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,198.20 on 4,712 settled, £145,737 staked (-7.0 per £100). [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
+**Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£21.75 on 2 settled, £56 staked (+38.6 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,176.44 on 4,714 settled, £145,793 staked (-7.0 per £100). [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-15 09:59 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - BENCH-04: forward 129 of 100 **gate numbers met, needs Peter**, +£87.60, +6.8 per £100, halves +11.9 / +1.8, 8 days; unseen evidence 7,626 matches 2024-26, +4.0 (halves +1.0 / +6.7)
@@ -15,7 +15,7 @@
 - RAC-IP1: forward 107 of 100 (count met, but on 4 days only: halves not yet a fair test), +£393.98, +34.8 per £100, halves +37.2 / +32.6, 4 days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
 - RAC-IP2: forward 199 of 100 (count met, but on 4 days only: halves not yet a fair test), +£628.03, +24.4 per £100, halves +30.2 / +18.0, 4 days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 
-Search book: 6 rules on paper, 0 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 2 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 Counted from the wide book's restart (07 Dec 2026 19:50 UK) only. Wide book restarted 7 Dec 2026 19:50 UK (order 792); the 21 Nov-7 Dec record is archived (paper_archive.*_21nov_to_7dec), not shown. Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
 
@@ -39,12 +39,12 @@ The record by day (body; order 801: no total is a headline):
 | Sat 12 Dec | 0 bets, £0 staked, £0, - per £100 | 273 bets, £10,182 staked, -£803, -7.9 per £100 | 0 [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 | Sun 13 Dec | 0 bets, £0 staked, £0, - per £100 | 51 bets, £1,905 staked, +£172, +9.0 per £100 | 0 |
 | Mon 14 Dec | 18 bets, £535 staked, -£171, -31.9 per £100 | 13 bets, £617 staked, -£27, -4.4 per £100 | 0 [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
-| Tue 15 Dec | 0 bets, £0 staked, £0, - per £100 | 0 bets, £0 staked, £0, - per £100 | 2 |
-| All | 2,229 bets, £66,856 staked, -£3,161, -4.7 per £100 | 2,483 bets, £78,881 staked, -£7,037, -8.9 per £100 | 2 [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
+| Tue 15 Dec | 1 bets, £6 staked, +£10, +158.9 per £100 | 1 bets, £50 staked, +£12, +23.5 per £100 | 0 |
+| All | 2,230 bets, £66,862 staked, -£3,151, -4.7 per £100 | 2,484 bets, £78,931 staked, -£7,025, -8.9 per £100 | 0 [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 
 | Sport | TRADES | BETS |
 |---|---|---|
-| football | 2,075 bets, £61,098 staked, -£1,615, -2.6 per £100 | 2,349 bets, £73,340 staked, -£6,796, -9.3 per £100 [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
+| football | 2,076 bets, £61,104 staked, -£1,605, -2.6 per £100 | 2,350 bets, £73,390 staked, -£6,784, -9.2 per £100 [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 | horse racing | 154 bets, £5,758 staked, -£1,547, -26.9 per £100 | 87 bets, £3,631 staked, +£42, +1.2 per £100 [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 | tennis | 0 bets, £0 staked, £0, - per £100 | 47 bets, £1,910 staked, -£283, -14.8 per £100 [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 
@@ -115,12 +115,12 @@ Ten bets that made most:
   - way 670: On Betfair, in football match result markets, back every selection rated a 40-50% chance in the first third of play and hold it to the result. BET; 31 orders, £1,018 staked, +£222; league test +5.4 per £100.
 - one bet, 1 way: 14 distinct bets, £571 staked, +£220 (each bet once)
   - way 9442: In football over or under 2.5 goals markets, lay every selection priced from 2.5 to 4.0 60 seconds after it starts and hold it to the result. BET; 14 orders, £571 staked, +£220; league test +0.8 per £100.
+- one bet, 1 way: 160 distinct bets, £7,132 staked, +£220 (each bet once)
+  - way 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. BET; 160 orders, £7,132 staked, +£220; league test +2.5 per £100.
 - one bet, 1 way: 41 distinct bets, £416 staked, +£210 (each bet once)
   - way 69520: On Betfair, in football double chance markets, 1 hour before, offer to lay a selection rated a 70-80% chance one tick inside the best price and hold it to the result if it is matched. BET; 41 orders, £416 staked, +£210; league test +2.2 per £100.
-- one bet, 1 way: 159 distinct bets, £7,082 staked, +£208 (each bet once)
-  - way 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. BET; 159 orders, £7,082 staked, +£208; league test +2.5 per £100.
 
-Of the total -£10,198: BETS -£7,037; outsiders (entry price 5.0 or longer, trades and bets) -£1,915; trades whose exit was missed -£4,045. (These overlap: an outsider can be a bet.)
+Of the total -£10,176: BETS -£7,025; outsiders (entry price 5.0 or longer, trades and bets) -£1,915; trades whose exit was missed -£4,045. (These overlap: an outsider can be a bet.)
 TRADES: 54% of 2,223 exits filled (613 only in part); a position was open 53 minutes on average (19 when the exit filled, 93 when it was held to the result).
 
-Bank book (£2,000, TRADES only, limits on), by day placed: Mon 07 -£28.22 (41 taken, 0 open, 161 skipped); Tue 08 -£77.48 (94 taken, 0 open, 2481 skipped); Wed 09 -£114.02 (38 taken, 0 open, 131 skipped); Thu 10 -£124.73 (7 taken, 0 open, 0 skipped); Fri 11 +£86.55 (5 taken, 0 open, 0 skipped); Mon 14 -£167.19 (11 taken, 0 open, 7 skipped); Tue 15 £0.00 (1 taken, 1 open, 0 skipped). Bank now £1,574.90.
+Bank book (£2,000, TRADES only, limits on), by day placed: Mon 07 -£28.22 (41 taken, 0 open, 161 skipped); Tue 08 -£77.48 (94 taken, 0 open, 2481 skipped); Wed 09 -£114.02 (38 taken, 0 open, 131 skipped); Thu 10 -£124.73 (7 taken, 0 open, 0 skipped); Fri 11 +£86.55 (5 taken, 0 open, 0 skipped); Mon 14 -£167.19 (11 taken, 0 open, 7 skipped); Tue 15 +£9.99 (1 taken, 0 open, 0 skipped). Bank now £1,584.89.
