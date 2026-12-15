@@ -1,4 +1,4 @@
-# Forward paper - Tuesday 15 December 2026, 02:53 UTC
+# Forward paper - Tuesday 15 December 2026, 03:40 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-15 02:39 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - RAC-FP2: forward 600 of 100 **gate numbers met, needs Peter**, +£61.53, +1.0 per £100, halves +0.8 / +1.3, 8 days; unseen evidence recorded 27 Nov-8 Dec, put right by order 802 (final starting price, bet no bigger than the money there): 828 orders +2.89 per £100 (halves +1.9 / +3.9); was +3.31; luck line 2.32 typical / 3.14 95th in z (68 versions), z now about 2.2: NOT clear
