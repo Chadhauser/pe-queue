@@ -1,6 +1,6 @@
 ALL RECORDING, nothing needs you
-As of 15 Dec 01:30 UK. The asker checks 114 things every 5 min, plus 55 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 8.6 GB at 00:03Z; biggest process 1.7 GB (refresh.py) at 00:01Z; kills: 0 server-wide, 0 inside a capped box; swap 3.2 GB. Research is capped at 10 GB (order 741).
+As of 15 Dec 01:50 UK. The asker checks 114 things every 5 min, plus 55 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 8.6 GB at 00:03Z; biggest process 1.7 GB (refresh.py) at 00:01Z; kills: 0 server-wide, 0 inside a capped box; swap 3.3 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 38 breakdowns (18 critical, 20 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 3, Smarkets 0, Matchbook 0, order book 0, live events 2, ESPN facts 0. Slowest fix: lineups_out 7 h 51 min. Missed target: judge832 (noticed after 385.4 min (target 30); fixed after 389.6 min (target 60)); lineups_out (noticed after 306.7 min (target 30); fixed after 471.6 min (target 60)); lineups_out (fixed after 86.7 min (target 60)); ht_weather_py (fixed after 80.5 min (target 60)); settle_py (fixed after 75.1 min (target 60)); settle15 (first fix after 11.2 min (target 10)); public_tennis_results_2026 (fixed afte. Fire drill: 3 freezes on purpose (0 missed a target); their minutes are inside the lost counts.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, v3_recorder, xgstats.
 Daily (the last line of each day; today updates every pass):
@@ -45,4 +45,4 @@ FIRE DRILL 2026-W51 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:00:28, noticed +9.7 min, first fix +10.0 min, fixed +20.0 min: PASS
 - mbvol (minor): frozen 05:00:28, noticed +19.8 min, first fix +20.0 min, fixed +24.9 min: PASS
 
-Checks: database 57/100 connections, up since 12 Dec 05:32; disk 489 GB free; memory 10.6 GB free; clock synced yes (+0.0 s v Betfair); Betfair login 00:40.
+Checks: database 57/100 connections, up since 12 Dec 05:32; disk 488 GB free; memory 11.8 GB free; clock synced yes (+0.0 s v Betfair); Betfair login 00:40.
