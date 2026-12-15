@@ -1,14 +1,14 @@
-# Calibration table (rule 755, deliverable 2), 15 Dec 2026 06:32 UTC
+# Calibration table (rule 755, deliverable 2), 15 Dec 2026 07:14 UTC
 
 Golden check: UNVERIFIED (rule 799a: this compares a fair price or signal with the market price and the result; it places no orders, so there are no orders to check against the tape).
 
-Paper only; no order call. Each row: our fair price (or signal) against the market's own price AT THE SAME MOMENT, on settled runners from events the model was not fitted on, settled from Betfair's own results. Log loss and Brier: lower is closer to the truth. Difference = ours minus market (negative = we are closer), with a 95% range from resampling whole events. **BEATS** = the whole range below zero; **WORSE** = the whole range above zero; **LEVEL** = it crosses zero; **TOO FEW** = under 30 events. 577 rows are tested, so about 14 false BEATS are expected by chance alone: a single BEATS row with no neighbours is treated as chance until it repeats on new days.
+Paper only; no order call. Each row: our fair price (or signal) against the market's own price AT THE SAME MOMENT, on settled runners from events the model was not fitted on, settled from Betfair's own results. Log loss and Brier: lower is closer to the truth. Difference = ours minus market (negative = we are closer), with a 95% range from resampling whole events. **BEATS** = the whole range below zero; **WORSE** = the whole range above zero; **LEVEL** = it crosses zero; **TOO FEW** = under 30 events. 578 rows are tested, so about 14 false BEATS are expected by chance alone: a single BEATS row with no neighbours is treated as chance until it repeats on new days.
 
 | sport | rows | BEATS | LEVEL | WORSE | TOO FEW | in one line |
 |---|---|---|---|---|---|---|
 | football fair price | 69 | 1 | 58 | 8 | 2 | 15 Dec: one BEATS row before the off (draw no bet). In play, A3 (the market's own price nudged toward our goal clock, kept 14 Dec) holds on new days: against our stamped price -7.80 thousandths on 11-14 Dec (range -13.34 to -2.51, 371 matches), and level with the market (+0.33): the market is the better in-play fair price. Half time (back-test target 2): the fitted weight on our stamp is 0, so the market wins there too (only 34 unseen matches stored, re-checked). Refine: shape (job 821) in lead states, not kept. |
 | football goal signal | 77 | 52 | 23 | 1 | 1 | 15 Dec: v3.2 (kept 14 Dec, pinned) BEATS the calibrated 1-second price on 9-14 Dec, days its fit never saw (-0.0087, range -0.0112 to -0.0064, 697 matches; v3 on the same rows -0.0074). New paper row GV32 (GV3's rule on v3.2) from 15 Dec; replay 9-14 Dec -1.7 per £100 taken (SE 10.6) v GV3 -4.2. v3 minute 0-15 now WORSE (+0.0041). The goal cache keeps days older than 14 days again (24 days, 2,989 matches). |
-| tennis | 85 | 0 | 69 | 6 | 10 | 15 Dec: no BEATS row. Set betting (worst row): our model under-says straight sets (said 33.9%, market 39.6%, came 41.8%, 1-14 Dec). S1-S3 WORSE; S4 (straight-sets factor 0.65, fitted 1-9 Dec) level but on the right side of the market on 10-14 Dec (-0.0044, range -0.0138 to +0.0066): frozen, judged from 15 Dec. cal_tennis now reads days older than 14 from the checked archive (bin/tick_src.py). |
+| tennis | 86 | 1 | 68 | 6 | 11 | 15 Dec: no BEATS row. Set betting (worst row): our model under-says straight sets (said 33.9%, market 39.6%, came 41.8%, 1-14 Dec). S1-S3 WORSE; S4 (straight-sets factor 0.65, fitted 1-9 Dec) level but on the right side of the market on 10-14 Dec (-0.0044, range -0.0138 to +0.0066): frozen, judged from 15 Dec. cal_tennis now reads days older than 14 from the checked archive (bin/tick_src.py). |
 | horse racing | 113 | 0 | 52 | 57 | 4 | 15 Dec: in-play place lay at 2-3 (frozen 10 Dec, watch only): golden 10 of 10 on 14 Dec (106 of 106 since 6 Dec). After Betfair's 1.2 s delay: +£12.38 on 4 (14 Dec); since 6 Dec about -£24 on 60. Racing calibration reads racing.snap, which is never moved out, so it keeps all its days. |
 | cricket | 49 | 1 | 21 | 19 | 8 | Level before the start (fair price v2, 8 Dec) and in play (9 Dec tries); form alone is worse. No new try since. |
 | golf | 52 | 0 | 10 | 12 | 30 | Fair price v2 (9 Dec, the market recalibrated per market kind) is level; form adds nothing. No new try since. |
@@ -19,18 +19,19 @@ Paper only; no order call. Each row: our fair price (or signal) against the mark
 
 | sport | split | value | events | runners | our log loss | market log loss | difference (95% range) | our Brier | market Brier | verdict |
 |---|---|---|---|---|---|---|---|---|---|---|
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | baseline: fitted before 2026-12-01, judged 2026-12-01 on | 1,231 | 79,965 | 0.5385 | 0.5452 | -0.0067 (-0.0086 to -0.0045) | 0.1782 | 0.1804 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | shuffled outcomes (one of 20; mean diff of the 20 = +0.0166, best +0.0153) | 1,231 | 79,965 | 0.5708 | 0.5541 | +0.0167 (+0.0151 to +0.0183) | 0.1881 | 0.1838 | **WORSE** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | live calls only (149,628 of 161,498) | 1,231 | 79,965 | 0.5385 | 0.5451 | -0.0066 (-0.0085 to -0.0045) | 0.1782 | 0.1803 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 16 Nov (price model fitted on the other weeks) | 433 | 27,107 | 0.5411 | 0.5412 | -0.0001 (-0.0039 to +0.0039) | 0.1787 | 0.1784 | **LEVEL** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 23 Nov (price model fitted on the other weeks) | 790 | 50,516 | 0.5497 | 0.5555 | -0.0058 (-0.0083 to -0.0033) | 0.1830 | 0.1848 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 30 Nov (price model fitted on the other weeks) | 899 | 58,590 | 0.5343 | 0.5412 | -0.0069 (-0.0092 to -0.0043) | 0.1764 | 0.1786 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 07 Dec (price model fitted on the other weeks) | 394 | 25,285 | 0.5478 | 0.5534 | -0.0057 (-0.0092 to -0.0024) | 0.1823 | 0.1841 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | best five matches removed | 1,226 | 79,738 | 0.5381 | 0.5444 | -0.0062 (-0.0083 to -0.0042) | 0.1780 | 0.1800 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | other half: price model fitted 2026-12-01 on, judged before 2026-12-01 | 1,284 | 81,533 | 0.5462 | 0.5504 | -0.0043 (-0.0062 to -0.0022) | 0.1813 | 0.1826 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 30 s AFTER the call | 1,231 | 78,185 | 0.5355 | 0.5410 | -0.0055 (-0.0075 to -0.0037) | 0.1769 | 0.1785 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 60 s AFTER the call | 1,231 | 77,230 | 0.5334 | 0.5341 | -0.0007 (-0.0026 to +0.0013) | 0.1760 | 0.1757 | **LEVEL** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 30 s BEFORE the call | 1,231 | 78,398 | 0.5392 | 0.5470 | -0.0079 (-0.0098 to -0.0059) | 0.1785 | 0.1810 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | baseline: fitted before 2026-12-03, judged 2026-12-03 on | 1,497 | 94,424 | 0.5383 | 0.5453 | -0.0070 (-0.0088 to -0.0052) | 0.1782 | 0.1804 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | shuffled outcomes (one of 20; mean diff of the 20 = +0.0174, best +0.0154) | 1,497 | 94,424 | 0.5700 | 0.5536 | +0.0164 (+0.0150 to +0.0178) | 0.1878 | 0.1835 | **WORSE** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | live calls only (178,267 of 190,137) | 1,497 | 94,424 | 0.5383 | 0.5453 | -0.0070 (-0.0087 to -0.0053) | 0.1782 | 0.1804 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 16 Nov (price model fitted on the other weeks) | 433 | 27,107 | 0.5411 | 0.5414 | -0.0003 (-0.0041 to +0.0037) | 0.1787 | 0.1784 | **LEVEL** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 23 Nov (price model fitted on the other weeks) | 790 | 50,516 | 0.5497 | 0.5553 | -0.0056 (-0.0081 to -0.0031) | 0.1830 | 0.1848 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 30 Nov (price model fitted on the other weeks) | 899 | 58,590 | 0.5343 | 0.5411 | -0.0067 (-0.0091 to -0.0043) | 0.1764 | 0.1786 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 07 Dec (price model fitted on the other weeks) | 805 | 49,832 | 0.5447 | 0.5505 | -0.0059 (-0.0083 to -0.0033) | 0.1809 | 0.1828 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 14 Dec (price model fitted on the other weeks) | 63 | 4,092 | 0.5493 | 0.5623 | -0.0130 (-0.0215 to -0.0047) | 0.1843 | 0.1886 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | best five matches removed | 1,492 | 94,192 | 0.5379 | 0.5445 | -0.0066 (-0.0084 to -0.0047) | 0.1780 | 0.1801 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | other half: price model fitted 2026-12-03 on, judged before 2026-12-03 | 1,492 | 95,713 | 0.5465 | 0.5516 | -0.0051 (-0.0071 to -0.0032) | 0.1814 | 0.1830 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 30 s AFTER the call | 1,497 | 92,223 | 0.5352 | 0.5440 | -0.0088 (-0.0111 to -0.0067) | 0.1769 | 0.1797 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 60 s AFTER the call | 1,497 | 91,003 | 0.5328 | 0.5371 | -0.0043 (-0.0067 to -0.0020) | 0.1758 | 0.1767 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 30 s BEFORE the call | 1,497 | 92,511 | 0.5390 | 0.5503 | -0.0114 (-0.0135 to -0.0095) | 0.1785 | 0.1824 | **BEATS** |
 
 
 ## Every row
@@ -183,81 +184,82 @@ Paper only; no order call. Each row: our fair price (or signal) against the mark
 | football goal signal v3 v calibrated 1-s price, same rows 09-14 Dec | v3 call | HIGH | 590 | 17,284 | 0.6035 | 0.6085 | -0.0049 (-0.0087 to -0.0010) | 0.2068 | 0.2087 | **BEATS** |
 | football goal signal v3 v calibrated 1-s price, same rows 09-14 Dec | v3 call | LOW | 602 | 5,682 | 0.3476 | 0.3864 | -0.0388 (-0.0492 to -0.0265) | 0.0992 | 0.1105 | **BEATS** |
 | football goal signal v3 v calibrated 1-s price, same rows 09-14 Dec | v3 call | NORMAL | 686 | 20,066 | 0.5459 | 0.5464 | -0.0005 (-0.0040 to +0.0032) | 0.1803 | 0.1806 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | market | match odds (with our serve/return ratings) | 766 | 1,529 | 0.5650 | 0.5575 | +0.0074 (-0.0035 to +0.0194) | 0.1913 | 0.1877 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | market | set 1 winner | 370 | 691 | 0.6264 | 0.6273 | -0.0009 (-0.0067 to +0.0044) | 0.2182 | 0.2184 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | market | set 2 winner | 249 | 445 | 0.6297 | 0.6294 | +0.0003 (-0.0083 to +0.0088) | 0.2193 | 0.2188 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | market | set betting | 362 | 785 | 0.5771 | 0.5574 | +0.0198 (+0.0057 to +0.0337) | 0.1948 | 0.1873 | **WORSE** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): price band | 1-1.5 | 449 | 449 | 0.4850 | 0.4780 | +0.0070 (-0.0071 to +0.0222) | 0.1551 | 0.1518 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): price band | 1.5-2 | 315 | 315 | 0.6791 | 0.6708 | +0.0083 (-0.0095 to +0.0269) | 0.2429 | 0.2389 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): price band | 2-3 | 314 | 314 | 0.6822 | 0.6739 | +0.0082 (-0.0086 to +0.0269) | 0.2444 | 0.2405 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): price band | 3-5 | 256 | 256 | 0.5437 | 0.5287 | +0.0150 (-0.0032 to +0.0360) | 0.1795 | 0.1733 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): price band | 5-10 | 127 | 127 | 0.4673 | 0.4782 | -0.0109 (-0.0421 to +0.0185) | 0.1463 | 0.1493 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): price band | 10+ | 68 | 68 | 0.2849 | 0.2765 | +0.0084 (-0.0034 to +0.0257) | 0.0736 | 0.0700 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): tour | doubles | 34 | 68 | 0.6282 | 0.6300 | -0.0018 (-0.0069 to +0.0014) | 0.2197 | 0.2205 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): tour | men | 478 | 955 | 0.5512 | 0.5434 | +0.0078 (-0.0075 to +0.0239) | 0.1854 | 0.1815 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): tour | women | 254 | 506 | 0.5824 | 0.5744 | +0.0080 (-0.0087 to +0.0262) | 0.1985 | 0.1950 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): competition level | Challenger | 487 | 973 | 0.5566 | 0.5489 | +0.0077 (-0.0084 to +0.0226) | 0.1879 | 0.1840 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): competition level | ITF | 199 | 396 | 0.5638 | 0.5584 | +0.0054 (-0.0093 to +0.0248) | 0.1901 | 0.1886 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): competition level | WTA | 65 | 130 | 0.6349 | 0.6211 | +0.0139 (-0.0265 to +0.0531) | 0.2221 | 0.2139 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | market | match odds (with our serve/return ratings) | 815 | 1,627 | 0.5661 | 0.5595 | +0.0065 (-0.0040 to +0.0182) | 0.1916 | 0.1885 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | market | set 1 winner | 403 | 752 | 0.6331 | 0.6352 | -0.0020 (-0.0071 to +0.0028) | 0.2213 | 0.2220 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | market | set 2 winner | 277 | 493 | 0.6372 | 0.6390 | -0.0018 (-0.0099 to +0.0056) | 0.2228 | 0.2232 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | market | set betting | 394 | 839 | 0.5818 | 0.5634 | +0.0184 (+0.0058 to +0.0324) | 0.1965 | 0.1899 | **WORSE** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): price band | 1-1.5 | 481 | 481 | 0.4887 | 0.4822 | +0.0064 (-0.0075 to +0.0210) | 0.1565 | 0.1536 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): price band | 1.5-2 | 332 | 332 | 0.6785 | 0.6714 | +0.0071 (-0.0094 to +0.0259) | 0.2427 | 0.2393 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): price band | 2-3 | 331 | 331 | 0.6814 | 0.6743 | +0.0070 (-0.0106 to +0.0250) | 0.2441 | 0.2407 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): price band | 3-5 | 270 | 270 | 0.5448 | 0.5304 | +0.0144 (-0.0045 to +0.0345) | 0.1798 | 0.1738 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): price band | 5-10 | 139 | 139 | 0.4922 | 0.5022 | -0.0100 (-0.0429 to +0.0202) | 0.1555 | 0.1588 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): price band | 10+ | 74 | 74 | 0.2657 | 0.2608 | +0.0049 (-0.0065 to +0.0184) | 0.0679 | 0.0649 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): tour | doubles | 35 | 70 | 0.6185 | 0.6203 | -0.0018 (-0.0064 to +0.0014) | 0.2152 | 0.2160 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): tour | men | 517 | 1,033 | 0.5496 | 0.5446 | +0.0050 (-0.0103 to +0.0191) | 0.1851 | 0.1822 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): tour | women | 263 | 524 | 0.5915 | 0.5808 | +0.0107 (-0.0055 to +0.0291) | 0.2013 | 0.1975 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): competition level | Challenger | 526 | 1,051 | 0.5546 | 0.5497 | +0.0049 (-0.0094 to +0.0185) | 0.1874 | 0.1845 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): competition level | ITF | 202 | 402 | 0.5596 | 0.5543 | +0.0053 (-0.0092 to +0.0240) | 0.1882 | 0.1867 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): competition level | WTA | 72 | 144 | 0.6713 | 0.6482 | +0.0232 (-0.0165 to +0.0651) | 0.2338 | 0.2246 | **LEVEL** |
 | tennis, before the off (days 2026-12-01 on; fitted before) | match odds (with our serve/return ratings): competition level | other | 15 | 30 | 0.5484 | 0.5485 | -0.0001 (-0.0005 to +0.0004) | 0.1832 | 0.1832 | **TOO FEW** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: price band | 1-1.5 | 142 | 142 | 0.5181 | 0.5187 | -0.0006 (-0.0146 to +0.0105) | 0.1681 | 0.1681 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: price band | 1.5-2 | 217 | 217 | 0.6746 | 0.6747 | -0.0001 (-0.0037 to +0.0033) | 0.2409 | 0.2410 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: price band | 2-3 | 211 | 216 | 0.6836 | 0.6860 | -0.0024 (-0.0069 to +0.0028) | 0.2452 | 0.2464 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: price band | 3-5 | 90 | 90 | 0.5563 | 0.5500 | +0.0063 (-0.0071 to +0.0182) | 0.1833 | 0.1801 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: price band | 5-10 | 25 | 25 | 0.6003 | 0.6257 | -0.0254 (-0.0740 to +0.0187) | 0.2044 | 0.2121 | **TOO FEW** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: price band | 1-1.5 | 157 | 157 | 0.5280 | 0.5296 | -0.0016 (-0.0138 to +0.0090) | 0.1729 | 0.1733 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: price band | 1.5-2 | 234 | 234 | 0.6775 | 0.6780 | -0.0005 (-0.0038 to +0.0031) | 0.2423 | 0.2426 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: price band | 2-3 | 228 | 234 | 0.6844 | 0.6869 | -0.0026 (-0.0074 to +0.0019) | 0.2456 | 0.2468 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: price band | 3-5 | 99 | 99 | 0.5835 | 0.5820 | +0.0015 (-0.0122 to +0.0140) | 0.1959 | 0.1945 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: price band | 5-10 | 27 | 27 | 0.6153 | 0.6441 | -0.0287 (-0.0771 to +0.0126) | 0.2117 | 0.2209 | **TOO FEW** |
 | tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: price band | 10+ | 1 | 1 | 0.1651 | 0.1037 | +0.0613 | 0.0232 | 0.0097 | **TOO FEW** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: tour | doubles | 10 | 20 | 0.5680 | 0.5749 | -0.0069 (-0.0121 to -0.0014) | 0.1906 | 0.1937 | **TOO FEW** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: tour | men | 310 | 575 | 0.6189 | 0.6177 | +0.0011 (-0.0042 to +0.0060) | 0.2147 | 0.2142 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: tour | women | 50 | 96 | 0.6840 | 0.6958 | -0.0118 (-0.0349 to +0.0079) | 0.2449 | 0.2486 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: competition level | Challenger | 315 | 585 | 0.6174 | 0.6164 | +0.0010 (-0.0042 to +0.0062) | 0.2139 | 0.2135 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: competition level | WTA | 55 | 106 | 0.6764 | 0.6879 | -0.0115 (-0.0329 to +0.0060) | 0.2415 | 0.2453 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: price band | 1-1.5 | 111 | 111 | 0.5615 | 0.5606 | +0.0009 (-0.0189 to +0.0185) | 0.1863 | 0.1848 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: price band | 1.5-2 | 138 | 138 | 0.6730 | 0.6733 | -0.0003 (-0.0055 to +0.0051) | 0.2400 | 0.2401 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: price band | 2-3 | 126 | 126 | 0.6755 | 0.6772 | -0.0017 (-0.0085 to +0.0055) | 0.2412 | 0.2419 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: price band | 3-5 | 52 | 52 | 0.6065 | 0.5991 | +0.0074 (-0.0151 to +0.0284) | 0.2078 | 0.2049 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: price band | 5-10 | 18 | 18 | 0.4636 | 0.4697 | -0.0061 (-0.0815 to +0.0540) | 0.1432 | 0.1437 | **TOO FEW** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: tour | men | 205 | 359 | 0.6267 | 0.6233 | +0.0034 (-0.0052 to +0.0118) | 0.2175 | 0.2158 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: tour | women | 44 | 86 | 0.6419 | 0.6546 | -0.0127 (-0.0387 to +0.0124) | 0.2264 | 0.2314 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: competition level | Challenger | 205 | 359 | 0.6267 | 0.6233 | +0.0034 (-0.0052 to +0.0118) | 0.2175 | 0.2158 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: competition level | WTA | 44 | 86 | 0.6419 | 0.6546 | -0.0127 (-0.0387 to +0.0124) | 0.2264 | 0.2314 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: price band | 1-1.5 | 46 | 46 | 0.6577 | 0.5600 | +0.0977 (-0.0268 to +0.2821) | 0.2135 | 0.1856 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: price band | 1.5-2 | 85 | 85 | 0.7041 | 0.6769 | +0.0272 (-0.0087 to +0.0576) | 0.2554 | 0.2418 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: price band | 2-3 | 187 | 187 | 0.7112 | 0.6917 | +0.0194 (+0.0008 to +0.0369) | 0.2582 | 0.2492 | **WORSE** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: price band | 3-5 | 178 | 252 | 0.5703 | 0.5584 | +0.0119 (-0.0034 to +0.0275) | 0.1899 | 0.1857 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: price band | 5-10 | 133 | 189 | 0.3965 | 0.3820 | +0.0145 (-0.0042 to +0.0308) | 0.1154 | 0.1113 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: price band | 10+ | 16 | 26 | 0.4353 | 0.4600 | -0.0247 (-0.0595 to +0.0098) | 0.1322 | 0.1357 | **TOO FEW** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: tour | doubles | 16 | 30 | 0.6530 | 0.6396 | +0.0134 (-0.0210 to +0.0402) | 0.2297 | 0.2252 | **TOO FEW** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: tour | men | 296 | 601 | 0.5779 | 0.5578 | +0.0201 (+0.0091 to +0.0305) | 0.1967 | 0.1879 | **WORSE** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: tour | women | 50 | 154 | 0.5594 | 0.5396 | +0.0197 (-0.0253 to +0.0830) | 0.1806 | 0.1779 | **LEVEL** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: competition level | Challenger | 303 | 614 | 0.5799 | 0.5597 | +0.0202 (+0.0097 to +0.0308) | 0.1975 | 0.1887 | **WORSE** |
-| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: competition level | WTA | 59 | 171 | 0.5673 | 0.5490 | +0.0183 (-0.0236 to +0.0777) | 0.1850 | 0.1824 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | all live score updates | all | 726 | 144,704 | 0.4886 | 0.4802 | +0.0084 (-0.0056 to +0.0240) | 0.1597 | 0.1572 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | set | set 1 | 722 | 64,619 | 0.5307 | 0.5203 | +0.0104 (-0.0046 to +0.0250) | 0.1767 | 0.1730 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | set | set 2 | 714 | 59,622 | 0.4280 | 0.4269 | +0.0010 (-0.0151 to +0.0153) | 0.1373 | 0.1355 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | set | set 3 | 279 | 20,144 | 0.5312 | 0.5125 | +0.0186 (-0.0114 to +0.0653) | 0.1735 | 0.1724 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | set | set 4 | 41 | 287 | 0.6739 | 0.2440 | +0.4299 (-0.2818 to +2.5117) | 0.0488 | 0.0530 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: tour | doubles | 11 | 22 | 0.5490 | 0.5551 | -0.0061 (-0.0115 to -0.0011) | 0.1815 | 0.1842 | **TOO FEW** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: tour | men | 337 | 624 | 0.6214 | 0.6205 | +0.0009 (-0.0039 to +0.0056) | 0.2159 | 0.2156 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: tour | women | 55 | 106 | 0.7196 | 0.7382 | -0.0187 (-0.0406 to +0.0010) | 0.2615 | 0.2679 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: competition level | Challenger | 342 | 634 | 0.6200 | 0.6192 | +0.0008 (-0.0042 to +0.0055) | 0.2152 | 0.2149 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 1 winner: competition level | WTA | 61 | 118 | 0.7036 | 0.7211 | -0.0174 (-0.0376 to -0.0009) | 0.2541 | 0.2602 | **BEATS** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: price band | 1-1.5 | 126 | 126 | 0.5920 | 0.5969 | -0.0049 (-0.0236 to +0.0128) | 0.2009 | 0.2018 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: price band | 1.5-2 | 150 | 150 | 0.6670 | 0.6670 | -0.0000 (-0.0051 to +0.0051) | 0.2370 | 0.2370 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: price band | 2-3 | 139 | 140 | 0.6692 | 0.6698 | -0.0006 (-0.0074 to +0.0059) | 0.2381 | 0.2384 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: price band | 3-5 | 57 | 57 | 0.6292 | 0.6277 | +0.0016 (-0.0206 to +0.0222) | 0.2185 | 0.2180 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: price band | 5-10 | 19 | 19 | 0.5151 | 0.5317 | -0.0166 (-0.0864 to +0.0444) | 0.1664 | 0.1705 | **TOO FEW** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: price band | 10+ | 1 | 1 | 0.1541 | 0.0922 | +0.0619 | 0.0204 | 0.0078 | **TOO FEW** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: tour | men | 229 | 399 | 0.6326 | 0.6309 | +0.0017 (-0.0063 to +0.0089) | 0.2203 | 0.2193 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: tour | women | 48 | 94 | 0.6566 | 0.6730 | -0.0164 (-0.0434 to +0.0076) | 0.2333 | 0.2396 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: competition level | Challenger | 229 | 399 | 0.6326 | 0.6309 | +0.0017 (-0.0063 to +0.0089) | 0.2203 | 0.2193 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set 2 winner: competition level | WTA | 48 | 94 | 0.6566 | 0.6730 | -0.0164 (-0.0434 to +0.0076) | 0.2333 | 0.2396 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: price band | 1-1.5 | 54 | 54 | 0.6462 | 0.5618 | +0.0844 (-0.0177 to +0.2536) | 0.2111 | 0.1877 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: price band | 1.5-2 | 91 | 91 | 0.7060 | 0.6897 | +0.0163 (-0.0176 to +0.0478) | 0.2564 | 0.2481 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: price band | 2-3 | 200 | 200 | 0.7164 | 0.6965 | +0.0199 (+0.0004 to +0.0378) | 0.2606 | 0.2515 | **WORSE** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: price band | 3-5 | 191 | 269 | 0.5671 | 0.5582 | +0.0088 (-0.0063 to +0.0237) | 0.1887 | 0.1856 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: price band | 5-10 | 139 | 196 | 0.4017 | 0.3848 | +0.0169 (-0.0003 to +0.0336) | 0.1168 | 0.1121 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: price band | 10+ | 18 | 29 | 0.4974 | 0.5081 | -0.0107 (-0.0496 to +0.0284) | 0.1500 | 0.1517 | **TOO FEW** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: tour | doubles | 17 | 31 | 0.6551 | 0.6393 | +0.0157 (-0.0188 to +0.0439) | 0.2307 | 0.2250 | **TOO FEW** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: tour | men | 322 | 639 | 0.5805 | 0.5624 | +0.0182 (+0.0072 to +0.0290) | 0.1979 | 0.1900 | **WORSE** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: tour | women | 55 | 169 | 0.5730 | 0.5535 | +0.0195 (-0.0192 to +0.0776) | 0.1847 | 0.1829 | **LEVEL** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: competition level | Challenger | 329 | 652 | 0.5823 | 0.5641 | +0.0183 (+0.0076 to +0.0280) | 0.1987 | 0.1908 | **WORSE** |
+| tennis, before the off (days 2026-12-01 on; fitted before) | set betting: competition level | WTA | 65 | 187 | 0.5798 | 0.5612 | +0.0186 (-0.0217 to +0.0697) | 0.1887 | 0.1867 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | all live score updates | all | 767 | 153,722 | 0.4900 | 0.4832 | +0.0068 (-0.0071 to +0.0220) | 0.1606 | 0.1585 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | set | set 1 | 763 | 68,345 | 0.5332 | 0.5236 | +0.0096 (-0.0045 to +0.0236) | 0.1779 | 0.1747 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | set | set 2 | 755 | 63,459 | 0.4270 | 0.4262 | +0.0008 (-0.0144 to +0.0142) | 0.1370 | 0.1351 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | set | set 3 | 293 | 21,598 | 0.5369 | 0.5260 | +0.0108 (-0.0200 to +0.0589) | 0.1765 | 0.1775 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | set | set 4 | 42 | 288 | 0.6716 | 0.2434 | +0.4282 (-0.2847 to +2.6610) | 0.0486 | 0.0528 | **LEVEL** |
 | tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | set | set 5 | 3 | 31 | 0.0000 | 0.4101 | -0.4101 (-0.4301 to -0.0630) | 0.0000 | 0.1161 | **TOO FEW** |
 | tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | set | set 6 | 1 | 1 | 0.0000 | 1.7834 | -1.7834 | 0.0000 | 0.6921 | **TOO FEW** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | games (server view) | games level | 726 | 47,140 | 0.5162 | 0.5115 | +0.0046 (-0.0109 to +0.0223) | 0.1703 | 0.1686 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | games (server view) | server ahead in games | 713 | 39,749 | 0.4611 | 0.4499 | +0.0112 (-0.0027 to +0.0260) | 0.1499 | 0.1461 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | games (server view) | server behind in games | 720 | 57,815 | 0.4850 | 0.4754 | +0.0096 (-0.0060 to +0.0253) | 0.1578 | 0.1555 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | server | pre-match favourite serving | 724 | 71,055 | 0.4919 | 0.4822 | +0.0097 (-0.0048 to +0.0254) | 0.1611 | 0.1582 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | server | underdog serving | 726 | 73,649 | 0.4854 | 0.4782 | +0.0072 (-0.0081 to +0.0220) | 0.1583 | 0.1562 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | point state (break point = signal) | break point | 722 | 15,191 | 0.4868 | 0.4785 | +0.0083 (-0.0051 to +0.0218) | 0.1598 | 0.1563 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | point state (break point = signal) | game point to server | 723 | 25,241 | 0.4886 | 0.4809 | +0.0077 (-0.0079 to +0.0234) | 0.1599 | 0.1577 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | point state (break point = signal) | other points | 725 | 100,238 | 0.4877 | 0.4785 | +0.0092 (-0.0067 to +0.0251) | 0.1591 | 0.1565 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | point state (break point = signal) | tiebreak | 188 | 4,034 | 0.5170 | 0.5224 | -0.0054 (-0.0262 to +0.0156) | 0.1722 | 0.1743 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | price band | 1-1.25 | 463 | 36,819 | 0.2703 | 0.2654 | +0.0049 (-0.0094 to +0.0179) | 0.0737 | 0.0714 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | price band | 1.25-1.5 | 466 | 19,273 | 0.5333 | 0.5320 | +0.0013 (-0.0178 to +0.0211) | 0.1758 | 0.1741 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | price band | 1.5-2 | 466 | 22,856 | 0.6715 | 0.6574 | +0.0141 (-0.0139 to +0.0469) | 0.2338 | 0.2324 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | price band | 2-3 | 447 | 21,512 | 0.6960 | 0.6843 | +0.0117 (-0.0119 to +0.0371) | 0.2488 | 0.2456 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | price band | 3-5 | 419 | 18,175 | 0.5785 | 0.5558 | +0.0227 (-0.0087 to +0.0590) | 0.1918 | 0.1848 | **LEVEL** |
-| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | price band | 5+ | 372 | 26,069 | 0.3696 | 0.3685 | +0.0010 (-0.0320 to +0.0270) | 0.1084 | 0.1078 | **LEVEL** |
-| tennis, in play, BREAK TEST: market price 15 s BEFORE the score update | all live score updates | all | 724 | 140,678 | 0.4912 | 0.4856 | +0.0056 (-0.0107 to +0.0227) | 0.1608 | 0.1593 | **LEVEL** |
-| tennis, in play, BREAK TEST: market price 15 s BEFORE the score update | point state | break point | 720 | 14,685 | 0.4889 | 0.4852 | +0.0037 (-0.0101 to +0.0185) | 0.1611 | 0.1591 | **LEVEL** |
-| tennis, in play, BREAK TEST: market price 15 s BEFORE the score update | point state | game point to server | 723 | 24,686 | 0.4937 | 0.4878 | +0.0059 (-0.0099 to +0.0227) | 0.1618 | 0.1602 | **LEVEL** |
-| tennis, in play, BREAK TEST: market price 15 s BEFORE the score update | point state | other points | 724 | 97,391 | 0.4898 | 0.4831 | +0.0068 (-0.0096 to +0.0243) | 0.1601 | 0.1583 | **LEVEL** |
-| tennis, in play, BREAK TEST: market price 15 s BEFORE the score update | point state | tiebreak | 188 | 3,916 | 0.5170 | 0.5348 | -0.0178 (-0.0391 to +0.0049) | 0.1722 | 0.1789 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | games (server view) | games level | 767 | 50,065 | 0.5155 | 0.5113 | +0.0042 (-0.0098 to +0.0202) | 0.1702 | 0.1687 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | games (server view) | server ahead in games | 754 | 42,279 | 0.4655 | 0.4559 | +0.0096 (-0.0043 to +0.0232) | 0.1520 | 0.1486 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | games (server view) | server behind in games | 761 | 61,378 | 0.4861 | 0.4790 | +0.0071 (-0.0073 to +0.0218) | 0.1586 | 0.1570 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | server | pre-match favourite serving | 765 | 75,399 | 0.4930 | 0.4849 | +0.0081 (-0.0066 to +0.0224) | 0.1619 | 0.1594 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | server | underdog serving | 767 | 78,323 | 0.4872 | 0.4815 | +0.0057 (-0.0086 to +0.0204) | 0.1593 | 0.1577 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | point state (break point = signal) | break point | 763 | 16,013 | 0.4874 | 0.4803 | +0.0071 (-0.0060 to +0.0201) | 0.1602 | 0.1570 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | point state (break point = signal) | game point to server | 764 | 26,916 | 0.4910 | 0.4853 | +0.0057 (-0.0085 to +0.0203) | 0.1612 | 0.1595 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | point state (break point = signal) | other points | 766 | 106,503 | 0.4894 | 0.4819 | +0.0075 (-0.0067 to +0.0236) | 0.1601 | 0.1580 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | point state (break point = signal) | tiebreak | 200 | 4,290 | 0.5099 | 0.5134 | -0.0035 (-0.0221 to +0.0177) | 0.1695 | 0.1709 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | price band | 1-1.25 | 488 | 39,325 | 0.2709 | 0.2675 | +0.0035 (-0.0099 to +0.0159) | 0.0742 | 0.0723 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | price band | 1.25-1.5 | 492 | 20,862 | 0.5396 | 0.5406 | -0.0010 (-0.0188 to +0.0164) | 0.1787 | 0.1780 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | price band | 1.5-2 | 494 | 24,471 | 0.6714 | 0.6597 | +0.0117 (-0.0157 to +0.0445) | 0.2342 | 0.2335 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | price band | 2-3 | 475 | 22,753 | 0.6969 | 0.6845 | +0.0124 (-0.0096 to +0.0359) | 0.2493 | 0.2457 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | price band | 3-5 | 443 | 18,870 | 0.5779 | 0.5546 | +0.0233 (-0.0053 to +0.0552) | 0.1914 | 0.1842 | **LEVEL** |
+| tennis, in play, match odds v 1-second stream (days 2026-12-01 on) | price band | 5+ | 399 | 27,441 | 0.3725 | 0.3752 | -0.0027 (-0.0351 to +0.0228) | 0.1102 | 0.1105 | **LEVEL** |
+| tennis, in play, BREAK TEST: market price 15 s BEFORE the score update | all live score updates | all | 765 | 149,570 | 0.4928 | 0.4888 | +0.0040 (-0.0106 to +0.0179) | 0.1618 | 0.1607 | **LEVEL** |
+| tennis, in play, BREAK TEST: market price 15 s BEFORE the score update | point state | break point | 761 | 15,501 | 0.4896 | 0.4871 | +0.0025 (-0.0110 to +0.0155) | 0.1615 | 0.1599 | **LEVEL** |
+| tennis, in play, BREAK TEST: market price 15 s BEFORE the score update | point state | game point to server | 764 | 26,338 | 0.4961 | 0.4921 | +0.0040 (-0.0104 to +0.0191) | 0.1630 | 0.1620 | **LEVEL** |
+| tennis, in play, BREAK TEST: market price 15 s BEFORE the score update | point state | other points | 765 | 103,561 | 0.4917 | 0.4867 | +0.0050 (-0.0107 to +0.0202) | 0.1611 | 0.1598 | **LEVEL** |
+| tennis, in play, BREAK TEST: market price 15 s BEFORE the score update | point state | tiebreak | 200 | 4,170 | 0.5099 | 0.5260 | -0.0161 (-0.0356 to +0.0067) | 0.1695 | 0.1755 | **LEVEL** |
 | tennis, before the off, NEW COVER from the same model (improver 4 Dec, re-judged 12 Dec with the newest day added; days 2026-12-01 on) | game handicap | all | 6 | 9 | 0.7224 | 0.6613 | +0.0611 (-0.0711 to +0.2598) | 0.2630 | 0.2342 | **TOO FEW** |
 | tennis, before the off, NEW COVER from the same model (improver 4 Dec, re-judged 12 Dec with the newest day added; days 2026-12-01 on) | total games | all | 39 | 125 | 0.7082 | 0.6947 | +0.0135 (-0.0607 to +0.0952) | 0.2563 | 0.2507 | **LEVEL** |
 | tennis, before the off, set betting v2 = 0.6 ours + 0.4 market in log-odds, weight fitted before 1 Dec (improver 4 Dec, re-judged 12 Dec with the newest day added; days 2026-12-01 on) | set betting | all | 306 | 690 | 0.5551 | 0.5457 | +0.0093 (+0.0018 to +0.0172) | 0.1858 | 0.1819 | **WORSE** |
