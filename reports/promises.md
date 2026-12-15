@@ -1,82 +1,97 @@
-# Promises in the reports (14 Dec 2026, written by /root/pe-builder/promises/promise_tracker.py every 30 minutes)
+# Promises in the reports (15 Dec 2026, written by /root/pe-builder/promises/promise_tracker.py every 30 minutes)
 
-**0 overdue, 71 still in date, 2 moved with a reason, 54 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
+**4 overdue, 81 still in date, 3 moved with a reason, 54 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
 
 | Status | File | Promised | Due | Evidence or reason | ID |
 |---|---|---|---|---|---|
+| OVERDUE | chaser_job_thin_rules.md | e lines we can trade already price what v3.1 knows. Offered-order test | 2026-12-14 | 1 days late | b1ad478723 |
+| OVERDUE | gate_800.md | ready, as in 793). The losing rules' own 790 rows: clinic, 108 pending | 2026-12-14 | 1 days late | b0b9b51708 |
+| OVERDUE | shortlist.md | line +16.5 per £100 over 6374 versions: NOT clear. 790: clinic pending | 2026-12-14 | 1 days late | 71aec73a77 |
+| OVERDUE | wider_793.md | :** trades on these lines were first recorded today at 15:28 UTC. Test | 2026-12-14 | 1 days late | a0005c2f4a |
 | moved | chaser_job_asset_xx_smarkets.md | t unseen was 64 orders +13.2, z 1.6 -> LEFT: not clear of luck. Clinic | 2026-12-10 | now due: 2026-12-16: the clinic only takes league ways and never took this chaser lane; it needs its own job, which only the chaser may queue (flagged in chaser_job_promises.md) | 30e34dfa24 |
 | moved | chaser_job_asset_xx_smarkets.md | not be checked); offering on Betfair using the Smarkets signal (clinic | 2026-12-10 | now due: 2026-12-16: the clinic only takes league ways and never took this chaser lane; it needs its own job, which only the chaser may queue (flagged in chaser_job_promises.md) | 28ba8b99e4 |
-| open | chaser_job_thin_rules.md | e lines we can trade already price what v3.1 knows. Offered-order test | 2026-12-14 | 0 days left | b1ad478723 |
-| open | gate_800.md | ready, as in 793). The losing rules' own 790 rows: clinic, 108 pending | 2026-12-14 | 0 days left | b0b9b51708 |
-| open | shortlist.md | line +16.5 per £100 over 6374 versions: NOT clear. 790: clinic pending | 2026-12-14 | 0 days left | 71aec73a77 |
-| open | test_798.md | er family | 111 | 0 | all fail; clinic takes each in its nightly cycle | 2026-12-14 | 0 days left | ea245dc67d |
-| open | wider_793.md | :** trades on these lines were first recorded today at 15:28 UTC. Test | 2026-12-14 | 0 days left | a0005c2f4a |
-| open | pairing_814.md | nly from today (Betfair runner facts): about 80% by: 20 Dec. US/ZA gaps | 2026-12-15 | 1 days left | 6e43915622 |
-| open | racing_running_809.md | compared with forward; restarts itself. At this pace 100 settled bets | 2026-12-15 | 1 days left | 8a0a59cbe5 |
-| open | trader_797_L4.md | IDE, 0 of 100 settled; about 545 orders a month means 100 could settle | 2026-12-15 | 1 days left | 515492def5 |
-| open | bank834.md | ades on each late-goal plan (the tape should reach every day to 13 Dec | 2026-12-16 | 2 days left | b9b6510ab0 |
-| open | chaser_job_golden799.md | r yes): plans counting only goals the score feed confirms, as L2b does | 2026-12-16 | 2 days left | 5d7912b925 |
-| open | chaser_job_promises.md | on the Smarkets signal (asset_xx_smarkets, clinic due: 10 Dec) | **NOW | 2026-12-16 | 2 days left | 27a934bbca |
-| open | chaser_job_promises.md | **Open:** the two Smarkets clinic items are still | 2026-12-16 | 2 days left | f7d00eeb23 |
-| open | goals_836.md | own. Next test: a correct-score side check on the 176 wrong-side games | 2026-12-16 | 2 days left | 479eac90e5 |
-| open | ht_racing_abroad.md | nning price | test on our recorded one-second racing stream (racing60) | 2026-12-16 | 2 days left | e8b74fe700 |
-| open | machine_watch_783.md | ng, under a frozen rule. Started in the same hour: forward paper. Next | 2026-12-16 | 2 days left | 9d2232a75a |
-| open | paper_forward.md | es so far); corrected 76 orders, -1.0 per £100. -> 790: clinic pending | 2026-12-16 | 2 days left | ee3a6eaa17 |
-| open | paper_forward.md | es so far); corrected 75 orders, -0.0 per £100. -> 790: clinic pending | 2026-12-16 | 2 days left | f5a5402ae9 |
-| open | bank834.md | he tape should reach every day to 13 Dec by: about 16 Dec; the check is | 2026-12-17 | 3 days left | 827a08ed9b |
-| open | paper_breakdown.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 3 days left | 95be065b1d |
-| open | paper_breakdown.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | d7cea5a721 |
-| open | paper_breakdown.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | 8f841f855b |
-| open | trades_2026-12-07.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 3 days left | 2232ac4fe1 |
-| open | trades_2026-12-07.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | 810b411abd |
-| open | trades_2026-12-07.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | 49577fa1f1 |
-| open | trades_2026-12-08.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 3 days left | c50be2f588 |
-| open | trades_2026-12-08.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | 4d3166d200 |
-| open | trades_2026-12-08.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | 3d4e653f73 |
-| open | trades_2026-12-09.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 3 days left | a4c0a17862 |
-| open | trades_2026-12-09.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | c359ffc809 |
-| open | trades_2026-12-09.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | cd6fef0fd0 |
-| open | trades_2026-12-10.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 3 days left | 88a7500516 |
-| open | trades_2026-12-10.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | 77ee2cd529 |
-| open | trades_2026-12-10.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | 36e2ad42ac |
-| open | trades_2026-12-11.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 3 days left | ed5e34cb9e |
-| open | trades_2026-12-11.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | f44d1fa6c5 |
-| open | trades_2026-12-11.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | 13af03d53d |
-| open | trades_2026-12-12.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 3 days left | 0916f7e802 |
-| open | trades_2026-12-12.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | 1ed10f3433 |
-| open | trades_2026-12-12.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | cce7bb3bab |
-| open | trades_today.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 3 days left | ff9a4392df |
-| open | trades_today.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | 68f5b7f9dd |
-| open | trades_today.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 3 days left | 9b0efc63fb |
-| open | paper_breakdown.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 4 days left | 3b5eb5e8d7 |
-| open | trades_2026-12-07.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 4 days left | a25275221c |
-| open | trades_2026-12-08.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 4 days left | 1937c328e6 |
-| open | trades_2026-12-09.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 4 days left | b9263c2eb9 |
-| open | trades_2026-12-10.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 4 days left | 2d9e8d310a |
-| open | trades_2026-12-11.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 4 days left | 6856fe8282 |
-| open | trades_2026-12-12.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 4 days left | c000f1ec1f |
-| open | trades_2026-12-13.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 4 days left | caecda60e9 |
-| open | trades_today.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 4 days left | ea2316642a |
-| open | head_trader.md | th sides. New Zealand loses −5.4 per £100; NZ-free versions are judged | 2026-12-19 | 5 days left | 886b17d93d |
-| open | ht_asian_handicap.md | lter must not be used on AH until it gets a draw correction (next door | 2026-12-19 | 5 days left | 113f436e27 |
-| open | ht_racing_abroad.md | ozen version excludes NZ yet: NZ-free versions judged on forward paper | 2026-12-19 | 5 days left | 8a0765a495 |
-| open | outside_812.md | ennis, greyhound and cricket ideas now say why they are not judged yet | 2026-12-19 | 5 days left | ed3964f10e |
-| open | paper_breakdown.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 5 days left | b906f46673 |
-| open | paper_forward.md | e +16.5 per £100 over 6374 versions: NOT clear. -> 790: clinic pending | 2026-12-19 | 5 days left | facde41f86 |
-| open | trades_2026-12-07.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 5 days left | c227d7237f |
-| open | trades_2026-12-08.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 5 days left | 07677a811d |
-| open | trades_2026-12-09.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 5 days left | 21343c2faf |
-| open | trades_2026-12-10.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 5 days left | 899e594618 |
-| open | trades_2026-12-11.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 5 days left | 84f508869c |
-| open | trades_2026-12-12.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 5 days left | 0a097ab622 |
-| open | trades_2026-12-13.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 5 days left | ae171400b0 |
-| open | trades_2026-12-14.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 5 days left | 65ea73642a |
-| open | trades_today.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 5 days left | 37b64db9e9 |
-| open | goals_836.md | s: 0 of 100 (recording started 08:01 UTC today; about 17 a day, so 100 | 2026-12-20 | 6 days left | a2a0e14ec9 |
-| open | pairing_814.md | 27 Nov 2026 | AU/NZ only from today (Betfair runner facts): about 80% | 2026-12-20 | 6 days left | 5acd78a44b |
-| open | trader.md | ptions (from 14 Dec): 0 of the 100 needed so far; the 100 are expected | 2026-12-20 | 6 days left | 98baa9466a |
-| open | breaks.md | y rules (buy and sell) did not run at all on a half day, so a position | 2026-12-24 | 10 days left | ce2f704ed8 |
-| open | backtest_ledger.md | ck history as a signal: ticks before 26 Nov were not kept; enough days | 2026-12-26 | 12 days left | 5659605d3f |
+| moved | test_798.md | er family | 111 | 0 | all fail; clinic takes each in its nightly cycle | 2026-12-14 | now due: 2026-12-16: 52 of 344 failed ways were never admitted (clinic skipped never-on-paper ways, cut at 200, dropped both-sides ways); fixed 15 Dec, 42 in clinic779/backlog.json for the next automatic cycle; the 10 both-sides ways due: 18 Dec | ea245dc67d |
+| open | overdue_837.md | so it fits. Not subscribed today (recorder restart during live games) | 2026-12-15 | 0 days left | 6d65bfe770 |
+| open | overdue_837.md | days left at ~13-40 min each, lowest priority, one at a time: through | 2026-12-15 | 0 days left | b1ff4b48a0 |
+| open | pairing_814.md | nly from today (Betfair runner facts): about 80% by: 20 Dec. US/ZA gaps | 2026-12-15 | 0 days left | 6e43915622 |
+| open | racing_running_809.md | compared with forward; restarts itself. At this pace 100 settled bets | 2026-12-15 | 0 days left | 8a0a59cbe5 |
+| open | trader_797_L4.md | IDE, 0 of 100 settled; about 545 orders a month means 100 could settle | 2026-12-15 | 0 days left | 515492def5 |
+| open | bank834.md | ades on each late-goal plan (the tape should reach every day to 13 Dec | 2026-12-16 | 1 days left | b9b6510ab0 |
+| open | chaser_job_golden799.md | r yes): plans counting only goals the score feed confirms, as L2b does | 2026-12-16 | 1 days left | 5d7912b925 |
+| open | chaser_job_promises.md | on the Smarkets signal (asset_xx_smarkets, clinic due: 10 Dec) | **NOW | 2026-12-16 | 1 days left | 27a934bbca |
+| open | chaser_job_promises.md | **Open:** the two Smarkets clinic items are still | 2026-12-16 | 1 days left | f7d00eeb23 |
+| open | goals_836.md | own. Next test: a correct-score side check on the 176 wrong-side games | 2026-12-16 | 1 days left | 479eac90e5 |
+| open | ht_racing_abroad.md | nning price | test on our recorded one-second racing stream (racing60) | 2026-12-16 | 1 days left | e8b74fe700 |
+| open | machine_watch_783.md | ng, under a frozen rule. Started in the same hour: forward paper. Next | 2026-12-16 | 1 days left | 9d2232a75a |
+| open | paper_forward.md | es so far); corrected 76 orders, -1.0 per £100. -> 790: clinic pending | 2026-12-16 | 1 days left | ee3a6eaa17 |
+| open | paper_forward.md | es so far); corrected 75 orders, -0.0 per £100. -> 790: clinic pending | 2026-12-16 | 1 days left | f5a5402ae9 |
+| open | bank834.md | he tape should reach every day to 13 Dec by: about 16 Dec; the check is | 2026-12-17 | 2 days left | 827a08ed9b |
+| open | paper_breakdown.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 2 days left | 95be065b1d |
+| open | paper_breakdown.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | d7cea5a721 |
+| open | paper_breakdown.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | 8f841f855b |
+| open | trades_2026-12-07.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 2 days left | 2232ac4fe1 |
+| open | trades_2026-12-07.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | 810b411abd |
+| open | trades_2026-12-07.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | 49577fa1f1 |
+| open | trades_2026-12-08.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 2 days left | c50be2f588 |
+| open | trades_2026-12-08.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | 4d3166d200 |
+| open | trades_2026-12-08.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | 3d4e653f73 |
+| open | trades_2026-12-09.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 2 days left | a4c0a17862 |
+| open | trades_2026-12-09.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | c359ffc809 |
+| open | trades_2026-12-09.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | cd6fef0fd0 |
+| open | trades_2026-12-10.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 2 days left | 88a7500516 |
+| open | trades_2026-12-10.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | 77ee2cd529 |
+| open | trades_2026-12-10.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | 36e2ad42ac |
+| open | trades_2026-12-11.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 2 days left | ed5e34cb9e |
+| open | trades_2026-12-11.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | f44d1fa6c5 |
+| open | trades_2026-12-11.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | 13af03d53d |
+| open | trades_2026-12-12.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 2 days left | 0916f7e802 |
+| open | trades_2026-12-12.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | 1ed10f3433 |
+| open | trades_2026-12-12.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | cce7bb3bab |
+| open | trades_today.md | rule: 137 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-17 | 2 days left | ff9a4392df |
+| open | trades_today.md | rule: 137 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | 68f5b7f9dd |
+| open | trades_today.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-17 | 2 days left | 9b0efc63fb |
+| open | paper_breakdown.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 3 days left | 3b5eb5e8d7 |
+| open | trades_2026-12-07.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 3 days left | a25275221c |
+| open | trades_2026-12-08.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 3 days left | 1937c328e6 |
+| open | trades_2026-12-09.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 3 days left | b9263c2eb9 |
+| open | trades_2026-12-10.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 3 days left | 2d9e8d310a |
+| open | trades_2026-12-11.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 3 days left | 6856fe8282 |
+| open | trades_2026-12-12.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 3 days left | c000f1ec1f |
+| open | trades_2026-12-13.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 3 days left | caecda60e9 |
+| open | trades_today.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-18 | 3 days left | ea2316642a |
+| open | head_trader.md | th sides. New Zealand loses −5.4 per £100; NZ-free versions are judged | 2026-12-19 | 4 days left | 886b17d93d |
+| open | ht_asian_handicap.md | lter must not be used on AH until it gets a draw correction (next door | 2026-12-19 | 4 days left | 113f436e27 |
+| open | ht_racing_abroad.md | ozen version excludes NZ yet: NZ-free versions judged on forward paper | 2026-12-19 | 4 days left | 8a0765a495 |
+| open | outside_812.md | ennis, greyhound and cricket ideas now say why they are not judged yet | 2026-12-19 | 4 days left | ed3964f10e |
+| open | paper_breakdown.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 4 days left | b906f46673 |
+| open | paper_forward.md | e +16.5 per £100 over 6374 versions: NOT clear. -> 790: clinic pending | 2026-12-19 | 4 days left | facde41f86 |
+| open | trades_2026-12-07.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 4 days left | c227d7237f |
+| open | trades_2026-12-08.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 4 days left | 07677a811d |
+| open | trades_2026-12-09.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 4 days left | 21343c2faf |
+| open | trades_2026-12-10.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 4 days left | 899e594618 |
+| open | trades_2026-12-11.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 4 days left | 84f508869c |
+| open | trades_2026-12-12.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 4 days left | 0a097ab622 |
+| open | trades_2026-12-13.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 4 days left | ae171400b0 |
+| open | trades_2026-12-14.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 4 days left | 65ea73642a |
+| open | trades_2026-12-15.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 4 days left | d29fc657af |
+| open | trades_today.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 4 days left | 37b64db9e9 |
+| open | goals_836.md | s: 0 of 100 (recording started 08:01 UTC today; about 17 a day, so 100 | 2026-12-20 | 5 days left | a2a0e14ec9 |
+| open | overdue_837.md | oon kick-offs. Expected date above 95%: none yet; 100 qualifying games | 2026-12-20 | 5 days left | 815bfda180 |
+| open | pairing_814.md | 27 Nov 2026 | AU/NZ only from today (Betfair runner facts): about 80% | 2026-12-20 | 5 days left | 5acd78a44b |
+| open | paper_breakdown.md | rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending | 2026-12-20 | 5 days left | 95b28d575d |
+| open | trader.md | ptions (from 14 Dec): 0 of the 100 needed so far; the 100 are expected | 2026-12-20 | 5 days left | 98baa9466a |
+| open | trades_2026-12-07.md | rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending | 2026-12-20 | 5 days left | 2438507022 |
+| open | trades_2026-12-08.md | rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending | 2026-12-20 | 5 days left | aa7f489429 |
+| open | trades_2026-12-09.md | rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending | 2026-12-20 | 5 days left | cd91e65508 |
+| open | trades_2026-12-10.md | rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending | 2026-12-20 | 5 days left | b8175e24bd |
+| open | trades_2026-12-11.md | rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending | 2026-12-20 | 5 days left | 9f9173463e |
+| open | trades_2026-12-12.md | rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending | 2026-12-20 | 5 days left | ef462f9abb |
+| open | trades_2026-12-13.md | rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending | 2026-12-20 | 5 days left | 3f187b7794 |
+| open | trades_2026-12-14.md | rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending | 2026-12-20 | 5 days left | c97491b5c2 |
+| open | trades_2026-12-15.md | rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending | 2026-12-20 | 5 days left | c16e76a7c2 |
+| open | trades_today.md | rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending | 2026-12-20 | 5 days left | 21fcc8ba36 |
+| open | breaks.md | y rules (buy and sell) did not run at all on a half day, so a position | 2026-12-24 | 9 days left | ce2f704ed8 |
+| open | backtest_ledger.md | ck history as a signal: ticks before 26 Nov were not kept; enough days | 2026-12-26 | 11 days left | 5659605d3f |
 | met | test_798.md | ts ways on the rebuilt files and the clinic takes the failed families. | 2026-12-10 | done 12 Dec (chaser_job_promises.md): 6,888 ways with 300+ orders; with no edge about 200 would pass and the best reach t 4.3 (t 5.7 at 1 in 20); our 11 passers' best is t 2.72, so none clears; the league table header now shows this every run | f64f175821 |
 | met | gate_800.md | 26 minute history, so the gate can be judged on years rather than days | 2026-12-11 | done 12 Dec (chaser_job_promises.md): GATE-800 v1 judged on 62 months the signal never saw (Aug 2021-Sep 2026, 1.17m orders, 133k matches, v3's history half): it lifts goals lays +0.39 and goals backs +0.53 per £100, both halves, every exit, clear of the luck line (+0.04 / +0.34); gate stays as frozen. Map rules' exact second and market id also done 12 Dec: when765.py, golden 24 of 24, 729 stamps redone (old ones were 3-4 min late) | a79a727070 |
 | met | trader_797.md | he in-running move on racing60 (1 s delay) and place market in running | 2026-12-11 | done 11 Dec by: job 809 (racing_running_809.md): the in-running move tested at 0.2/1/2/5 s (backing shorteners -2 to -10 per £100, left) and the place market in running gave RAC-IP1 and RAC-IP2, now on the shortlist | a0c7bcc0fa |

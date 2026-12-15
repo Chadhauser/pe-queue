@@ -1,28 +1,29 @@
-# Chaser job: promises (14 Dec 2026, paper and research only)
+# Chaser job: promises (15 Dec 2026, chaser 794; paper and research only; the 14 Dec version is in git, def7e285)
+**Live:** real money £0. On paper the nearest is RAC-FP2: 602 of 100 settled, +£56.58, +1.0 per £100 in both halves, but its unseen test (z about 2.2) is NOT clear of the luck line. This job changes none of that. Not applied this time: goal signal, fair price, golden orders, nightly back-test. No new strategy test was run; this job was a missed promise and the program that dropped it.
 
-**Live: real money £0. The five rows this job dealt with stay on paper. If each holds its test, they are worth £887 a month at £50 a bet (£1,149 uncapped): RAC-FP1 £515, L2b £320 (its own lane, not counted in the shortlist total), BENCH-02 £39, M765-FB3 £7, BENCH-09 £6.** Must-haves not done here: the clinic runs split by minute, score, price, league and pre-match shape, but not by goal-signal state or fair-price gap. There are no golden orders because the map history has no tape. The nightly back-test belongs to the back-tester, not this job.
+**Bottom line.** test_798's promise "the clinic takes every other failed family by 14 Dec" was MISSED. Of the 344 ways that failed the corrected test on 9 Dec, the clinic had treated 292, and none of those was repaired to a pass. **52 were never admitted.** The new date is **16 Dec** for the 42 one-sided ways and **18 Dec** for the 10 both-sides ways. Both dates are written on the test_798.md line and in the promise ledger (moved, ID ea245dc67d).
 
-**Bottom line: 0 promises overdue (there were 18), and the chaser's own check now finds 0 broken.** The work promised for 13 Dec was done today, one day late, and nothing is reported as a loser without its rule-790 line. The reason the dates slipped is fixed too: the programs had written "due tomorrow" again on every rebuild.
+**Why 52 were missed (the clinic's automatic admission, clinic779/groups779.py):**
+1. A cycle took at most 200 patients and then moved its "since" mark on, so the overflow was lost for good. On 9 Dec, 202 qualified and 2 were lost.
+2. Ways that quote both sides were skipped without a line.
+3. Ways that failed while still in testing (never on paper) were never looked at.
 
-**Who pays (rule 757a, the same as when each rule was frozen):** traders who pay a time price that is already gone (the map rules); punters who take the place price at SP without checking it against the win market (RAC-FP1); traders in a hurry to lock in profit on Under 2.5 after the first goal (L2b).
+**What was changed (files backed up as groups779.py.bak_chaser794_*, report779.py.bak_chaser794, test_clinic.py.bak_chaser794):**
+- Admission now splits ways three ways: admit now, carry to the next cycle, or list as "not treatable". Nothing is dropped.
+- A backlog file (clinic779/backlog.json) is admitted every cycle. It now holds the 42 one-sided ways; the 10 both-sides ways are on the not-treatable list (clinic779/extra.json).
+- The backlog is only cleared after treatment, so a crash mid-cycle keeps the patients owed. My own run found this: its child was killed and the first version of my fix had emptied the backlog.
+- clinic_779.md now carries a "Tracked, not yet treated" line every cycle, with the due date, until each way is done.
+- Tests: clinic tests ALL PASS (`python3 test_clinic.py`), including a new known-answer test. With 7 candidates, 1 seen and a cap of 2, it gives admit [1,2], carry [4], list [3,6,7]. groups779.py and report779.py compile.
+- Still open: reason 3 is covered for these 52 through the backlog only. A way that fails in testing in future still needs adding to the backlog by hand.
 
-| Row (promise IDs) | What was done | Best on unseen data | Now |
-|---|---|---|---|
-| M765-FB3 (11 IDs: shortlist, paper_forward, paper_breakdown, 8 trades files) | 790 set, 14,237 versions | lay over 1.5 instead (the opposite side), 6,611 orders +2.0 per £100, halves +1.5 / +2.5; luck line 3.4, so not clear | ON PAPER; 1 forward order is too few to read |
-| BENCH-02 (4dd5918c30) | 790 set, 12,247 versions | the rule itself, 828 orders +6.9; luck line 29.4 | ON PAPER; forward -48.2 on 31 orders, 1.6 standard errors, noise |
-| BENCH-09 (16d261be54) | 790 set, 15,462 versions | the rule itself, 5,976 orders +1.3; luck line 1.9 | ON PAPER; forward -3.1 on 107 orders, 1.3 standard errors |
-| RAC-FP1 (67595ab5c1) | 790 set, 1,806 versions (5,838 counted) | 0 clear; history 12,212 orders +1.4, recorded days 385 orders -0.6 | ON PAPER; forward -5.2 on 177 orders, 1.1 standard errors |
-| L2b-CONFIRMED (53af188f94) | L2's 71,550-version turnover covers it (the same trade) | same 3 days: L2b -34.7, L2 -35.6; 20 lays lost where the prices expected 15.8 | ON PAPER; the feed filter is not what lost |
-| BENCH-03, GRY-FP1 (f2ef4b50ab, 3064b185e4) | nothing owed | now winning on paper (+4.7, +3.5 per £100) | ON PAPER |
-| Way 3511 (434ca6338e) | done today by job zero_Way_3511 (42 versions, LEFT) | its line now also reaches paper_forward | OFF paper since 12 Dec |
+**Done now v not done:** I started the clinic on them at 03:44 UTC. It admitted 42 as 32 patients and listed 10 as not treatable (42 + 10 = 52). On the 7 Nov football match-odds block it was killed by this session's memory limit (6 GB cgroup, shared with this session). The league loop starts the clinic itself after each full run, in its own memory slot. The last runs were 14 Dec 10:58 and 15 Dec 00:07 UTC, so the 42 are treated on the next one, by 16 Dec.
 
-**Why the dates slipped, and what was changed (each file backed up as .bak_promises794):**
-1. Five places in four programs wrote a rolling date ("due tomorrow" or "due in 2 days") on every rebuild: shortlist.py, paper_entry.py, lead789.py and clinic790.py (note, way_note, and the nightly pending list). Now `grid/due790.py` keeps the first date it gives each rule. Once that date passes, the line says "LATE n days" until the clinic line arrives or someone moves the date with a reason (`due790.py --move`).
-2. promise_tracker.py printed each promise's 'due' phrase inside promises.md, so the chaser counted that list as promises too. All 8 lines of evidence in this job's gap came from promises.md. The date now appears only in the Due column.
-3. Way 3511's line was copied into ways790_lines.json, because paper_forward still said "clinic pending".
+**Rule 790:** none of the 52 is called a loser here. Each is "clinic pending, due 16 Dec" (both-sides: 18 Dec).
+- On the corrected test, before any repair: the best both-sides way is 283, both teams to score quoted both sides. It made +4.6 per £100 on 474 orders, with profit in both halves, about £444 a month at the £50 cap. But it is only t 1.1, so it is not clear of luck. Uncapped £ was not computed.
+- The 10 both-sides ways need the clinic to split each into its back-offer and lay-offer halves before turning them over. That code is not written. Due 18 Dec.
 
-**Tests:** new test_due790.py 23 of 23 PASS; the existing suites test_790 (10), test_lines (7), test_lead789 (12) and test_promise_tracker (12) all PASS. Two of those tests had been writing to the live date store; they now point at a test store, and the junk keys were removed. The shortlist was rebuilt: 0 "clinic pending" rows. The tracker loop was restarted and reports 0 overdue. The chaser's check, re-run by hand over the reports, finds 0 broken.
+**Closer to real money?** Not directly. It closes a leak: failed ways had been leaving the repair line without a trace. Any repair that passes goes to forward paper the same day through the clinic's own registration.
 
-**Open:** the two Smarkets clinic items are still due 16 Dec, and they need their own job, which only the chaser may queue. For M765-FB3, the clinic's arithmetic gives +12.8 on 148 unseen orders, but the shortlist shows +8.5; this was not resolved here. The over 1.5 lay lead was added to IDEAS.md for the back-tester. It needs tape and signal checks before any paper. Closer to real money? No new trade; but no promised date can roll forward quietly any more, and none of the five rows is a bare loser.
+**Seen, not mine:** 4 other promises are overdue on promises.md (chaser_job_thin_rules, gate_800, shortlist, wider_793; all due 14 Dec). They are left to the chaser.
 
 **What I need from you:** nothing.

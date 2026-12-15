@@ -691,3 +691,10 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 
 - 2026-12-14T09:40 fin: IG public spread bet list read (16,808 shares, 5,930 US): 1,182 of the 1,627 small companies listed, new positions allowed on 681. Rule five now trades only shares IG accepts for new short positions (set before its first trade). Job fin 068 writes the list file and shows the bounce on IG-accepted shares.
 2026-12-14T11:58 BREAK: placer (dry) stopped for the UK day 2026-12-14: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+2026-12-15T03:40 BREAK: memory: research loop over 3 GB on 2026-12-14: snapshot-bash-1797271346457-1tpe0a.sh 3.9 GB at 18:07Z (today837.py); nightly.sh 3.7 GB at 04:07Z (hist_build.py); snapshot-bash-1797206532366-gvgtk1.sh 3.6 GB at 00:25Z (exchange.py); run_grid_recorded.sh 3.2 GB at 08:14Z (settle.py); snapshot-bash-1797233171082-hmdydv.sh 3.1 GB at 07:34Z (arb_scan.py) (order 741 nightly check)
+2026-12-15T03:40 BREAK: shortlist: RAC-FP2 gate numbers met: the auditor has no check of its own for this rule: no email until it has (nightly email, 795)
+2026-12-15T03:40 BREAK: shortlist: BENCH-04 gate numbers met: the auditor has no check of its own for this rule: no email until it has (nightly email, 795)
+2026-12-15T03:40 BREAK: research session over the 3 GB memory line on 2026-12-14 (snapshot-bash-1797233171082-hmdydv.sh, 3.13 GB): research must work in blocks under 2.5 GB (nightly email, 795)
+2026-12-15T03:40 BREAK: nightly.sh over the 3 GB memory line on 2026-12-14 (3.66 GB): needs running in blocks (nightly email, 795)
+2026-12-15T03:40 BREAK: snapshot-bash-1797206532366-gvgtk1.sh over the 3 GB memory line on 2026-12-14 (3.64 GB): needs running in blocks (nightly email, 795)
+2026-12-15T03:40 BREAK: run_grid_recorded.sh over the 3 GB memory line on 2026-12-14 (3.17 GB): needs running in blocks (nightly email, 795)

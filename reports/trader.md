@@ -1,4 +1,4 @@
-# The trader (paper) - Mon 14 Dec 2026 12:35 UTC
+# The trader (paper) - Tue 15 Dec 2026 04:06 UTC
 
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
 - none: in-play plans are watching, not trading (goal detector: 0 of 100 new-subscription games measured so far)
@@ -10,10 +10,10 @@ Plans (trades of 100 | profit per game | win rate | worst loss):
 - Half-Time 1-1 Home Favourite Over 2.5: 0 of 100 | - | - | -
 - Serie A Home Lay 4.0-4.9: 0 of 100 | - | - | -
 
-BANK: not open yet (opens at £1,000 paper on the day of the first counted forward trade; none yet: every live plan is in-play and the goal detector's gate has 0 of 100 new-subscription games (needs over 95%); 3 shadow trades so far). Rules fixed: bank/RULES.md.
-TRAINING GROUND (replay, never counts toward the 100): 17 plans replayed, tape 8 days (2026-11-02 to 2026-11-11); history 93 months. Best three waiting plans by replay: Lay The Draw Out On Favourite Goal 40 trades +£3.69 a trade (one-second tape); Back Favourite Trade First Goal 85 trades +£3.69 a trade (one-second tape); Staged Over 2.5 At 10-20-30 31 trades -£3.78 a trade (one-second tape). Table: gym/out/table.md.
-DEBRIEF (2026-12-14): The one-second tape replay has not produced a single day yet: 2 Nov crashed in gym/exchange.py (line 285, a match with no stored kick-off) and its rerun was still going at 02:30 UTC, so every plan is still judged on one biased month of the one-minute history and two shadow trades. On that month the leaks are clear but unproven: plans lose at the top of their price bands (Home Gains 2.04-2.10 -£12.82 a trade v -£5.22 at the bottom; Staged First Goal above 1.65 -£9.59 v -£1.14 below 1.46) and at their hard stops (Back Over 2.5 Early's minute-30 stop -£20.25 over 353 trades, Lay The Draw's minute-70 stop -£62.75 over 52), which is where the tape should look first.
-Proposed: nothing (tape has 0 days and forward has 2 shadow trades; every candidate, including laying the favourite as the turned-over Back Favourite Trade First Goal, rests on the one-minute history alone, which the rule forbids).
+BANK: not open yet (opens at £1,000 paper on the day of the first counted forward trade; none yet: every live plan is in-play and the goal detector's gate has 0 of 100 new-subscription games (needs over 95%); 6 shadow trades so far). Rules fixed: bank/RULES.md.
+TRAINING GROUND (replay, never counts toward the 100): 18 plans replayed, tape 36 days (2026-11-02 to 2026-12-07); history 93 months. Best three waiting plans by replay: Second-Half Goal Over 0.5 At 60 69 trades +£5.72 a trade (one-second tape); Back Favourite Trade First Goal 405 trades +£1.46 a trade (one-second tape); Back Over 2.5 Early Trade First Goal 26 trades +£0.75 a trade (one-second tape). Table: gym/out/table.md.
+DEBRIEF (2026-12-15): The new "goal pending" safety exit (engine note 836) never gets matched while the market is suspended and is never retried, so every Staged First Goal shadow trade last night (Atalanta, Juventus, Benfica, +£32.18) and 471 of 1,266 tape trades (37%) were therefore held to the result instead of closed at the next real price, against Peter's order. Until the builder makes that exit retry and re-runs the tape, no plan's record (forward or tape) can be read as the plan as written, and a new plan tested tonight would be judged by a faulty replay.
+Proposed: nothing (the training ground leaves 76% of goal-pending exits unfilled and seems to block 0-0 entries, so any test tonight would be judged by a faulty replay; first candidate after the fix: Back Favourite Trade First Goal, 1.65-1.95 middle band only).
 
 ---
 
@@ -22,7 +22,44 @@ Beside it (not the gate): every recorded match 70.5% of 6,627 (2026-11-02 to 202
 Where it disagrees (every match): missed goal(s) 1062; goal given to wrong side 533; extra goal(s) 296; settlement inconsistent 60; half-time split wrong 6.
 During play (replayed second by second as the trader sees it, 2026-12-09 to 2026-12-13 (12-12 tape missing)): a goal shown CONFIRMED that was not there in 5 of 40 games; a real goal is shown CONFIRMED a median 26 s after Betfair suspends (PENDING from the first second).
 
-Waiting: Half-Time 0-0 Over 0.5 and 1.5, Back Favourite Out At 60, Second-Half Goals After 55, Late Goal 78, Lay The Draw Out On Favourite Goal, Back Favourite Trade First Goal, Staged Over 2.5 At 10-20-30, Under 1.5 Time Decay Scalp, Back Over 2.5 Early Trade First Goal, Second-Half Goal Over 0.5 At 60, Lay Under 2.5 Out At 60, Late Goal 80 Next Line, Lay Correct Score 0-0, Racing Pre-Off Scalp, Racing Back-To-Lay Front-Runner, Tennis Back The Break-Down Server, Live Judgement Fixed Rule.
+Goal gate by what each plan needs (837, measured 2026-12-14 18:48 UTC, days 2026-12-03 to 2026-12-14; the gate itself is unchanged: no in-play plan trades until (d) is above 95% on 100+ new-subscription qualifying games):
+
+| reading, against Betfair settlement | all lines | £20k+ | new-sub | new-sub £20k+ |
+|---|---|---|---|---|
+| (a) number of goals | 95.0% of 1740 | 95.3% of 233 | 100.0% of 50 | - |
+| (a) number + each goal in the right 15-min band | 91.4% of 1740 | 93.6% of 233 | 100.0% of 50 | - |
+| (b) first goal seen (within 2 min of Betfair) | 93.8% of 1617 | 95.5% of 223 | 97.7% of 44 | - |
+| (b) shown as CONFIRMED, seconds after Betfair suspends (median / 90%) | 22.9 / 103.5 | 22.6 / 106.9 | 22.9 / 60.0 | - |
+| (b) false first goal (shown, not there) | 98 of 1740 | 10 of 233 | 1 of 50 | - |
+| (c) half-time score with sides | 97.9% of 1735 | 99.6% of 231 | 100.0% of 50 | - |
+| (d) full score with sides, every goal by half (the gate) | 82.8% of 1740 | 88.4% of 233 | 92.0% of 50 | - |
+
+| plan | entry needs | exit needs | depends on | that reading, £20k+ games |
+|---|---|---|---|---|
+| Home Gains | pre-off price only | home side leads (every goal with its side) | d | (d) 88.4% of 233 |
+| Staged First Goal | still 0-0 at 20/27/35 | first goal | b | (b) 95.5% of 223, false first goal 10 of 233 |
+| Half Time 0 2 Home Favourite Over 3 5 | half-time 0-2 (sides) | held to settlement | c | (c) 99.6% of 231 |
+| Half Time 1 1 Home Favourite Over 2 5 | half-time 1-1 (sides: not 2-0 or 0-2) | held to settlement | c | (c) 99.6% of 231 |
+| Serie A Home Lay 4 0 4 9 | pre-off price only | a home goal (side of each goal) | d | (d) 88.4% of 233 |
+| Half Time 0 0 Over 0 5 and 1 5 | half-time 0-0 (no goal in the first half) | held to settlement | c | (c) 99.6% of 231 |
+| Back Favourite Out At 60 | pre-off price only | home goal; home leading at 60 | d | (d) 88.4% of 233 |
+| Second Half Goals After 55 | half-time 1-0/0-1/1-1 (sides), no goal since | next goals line (count) | c+a | (c) 99.6% of 231 ; (a) 93.6% of 233 |
+| Late Goal 78 | goals so far at 78 (count) | held to settlement | a | (a) 93.6% of 233 |
+| Lay The Draw Out On Favourite Goal | pre-off price only | first goal | b | (b) 95.5% of 223, false first goal 10 of 233 |
+| Back Favourite Trade First Goal | pre-off price only | first goal | b | (b) 95.5% of 223, false first goal 10 of 233 |
+| Back Over 2 5 Early Trade First Goal | pre-off price only | first goal | b | (b) 95.5% of 223, false first goal 10 of 233 |
+| Under 1 5 Time Decay Scalp | still 0-0 at 15 | first goal | b | (b) 95.5% of 223, false first goal 10 of 233 |
+| Lay Correct Score 0 0 | pre-off price only | first goal | b | (b) 95.5% of 223, false first goal 10 of 233 |
+| Second Half Goal Over 0 5 At 60 | level at 60 (sides) | next goal (count) | d+a | (d) 88.4% of 233 ; (a) 93.6% of 233 |
+| Late Goal 80 Next Line | within one goal at 80 (sides), goals so far | next goal (count) | d+a | (d) 88.4% of 233 ; (a) 93.6% of 233 |
+| Staged Over 2 5 At 10 20 30 | still 0-0 at 10/20/30 | first goal | b | (b) 95.5% of 223, false first goal 10 of 233 |
+| Lay Under 2 5 Out At 60 | still 0-0 at 20 | first goal | b | (b) 95.5% of 223, false first goal 10 of 233 |
+| Live Judgement Fixed Rule | the score with sides (judge reads it) | judge verdict | d | (d) 88.4% of 233 |
+| Racing Pre Off Scalp | racing: no goals | - | - | not a goal plan |
+| Racing Back To Lay Front Runner | racing: no goals | - | - | not a goal plan |
+| Tennis Back The Break Down Server | tennis: no goals | - | - | not a goal plan |
+
+Waiting: Half-Time 0-0 Over 0.5 and 1.5, Back Favourite Out At 60, Second-Half Goals After 55, Late Goal 78, Second-Half Goal Over 0.5 At 60, Back Favourite Trade First Goal, Back Over 2.5 Early Trade First Goal, Staged Over 2.5 At 10-20-30, Late Goal 80 Next Line, Lay The Draw Out On Favourite Goal, Lay Under 2.5 Out At 60, Under 1.5 Time Decay Scalp, Lay Correct Score 0-0, Racing Pre-Off Scalp, Racing Back-To-Lay Front-Runner, Tennis Back The Break-Down Server, Live Judgement Fixed Rule.
 
 Chosen by builder (change any of these as a new plan):
 - Home Gains, price ceiling: "about 2.0, accept 1.90 up" read as 1.90 to 2.10
@@ -43,9 +80,10 @@ Chosen by builder (change any of these as a new plan):
 - Serie A Home Lay 4.0-4.9, stop: none written beyond the home goal exit
 - Serie A Home Lay 4.0-4.9, time limit: none: if the home side never scores the lay is won at the end
 
-Watching only, not counted (3 in the last 24 hours; 3 in all, +£37.19):
-- Porto v Club Football Estrela | Staged First Goal | in 1.32 | out 1.07 | 10 min | +£7.63 | market would have taken £101
-- Macara v Aucas | Staged First Goal | in 2.06 | out 1.50 | 12 min | +£6.10 | market would have taken £256
+Watching only, not counted (4 in the last 24 hours; 6 in all, +£69.37):
 - Guadalajara v Cruz Azul | Home Gains | in 2.10 | out 1.42 | 78 min | +£23.46 | market would have taken £160
+- Atalanta v Genoa | Staged First Goal | in 1.39 | out held to the result | 7 min | +£12.74 | market would have taken £3,516
+- Juventus v AC Monza | Staged First Goal | in 1.46 | out held to the result | 15 min | +£15.03 | market would have taken £1,929
+- Benfica v Braga | Staged First Goal | in 1.27 | out held to the result | 2 min | +£4.41 | market would have taken £3,122
 
 Back-test on the tape 2026-12-03 to 2026-12-13 (never counts toward the 100): Home Gains 18 trades +£8.38 a trade; Serie A Home Lay 4.0-4.9 1 trades -£75.74 a trade; Half-Time 1-1 Home Favourite Over 2.5 9 trades -£4.14 a trade; Staged First Goal 53 trades -£1.86 a trade.

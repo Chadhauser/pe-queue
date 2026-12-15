@@ -1,8 +1,9 @@
-# The clinic (rule 779) - Tue 15 Dec 2026 00:08 UTC
+# The clinic (rule 779) - Tue 15 Dec 2026 04:07 UTC
 
 **Bottom line.** No failed way was repaired well enough to clear the luck line on days it never saw; none goes on paper from the clinic today. 286 patients seen: 223 NO EDGE ANYWHERE, 1 REPAIRED, 62 TOO FEW. 588 repairs tried in the clinic in all, every one written down before it was judged and every one counted in the luck line.
 This moves us no closer to real money today; it does tell us where these ways lose (the second column), so the improver stops spending time on them and the league stops re-papering their exit variants.
 FIRST CHECK FOR THE NEXT SESSION: the league's test gives correct-score outsider OFFERS (ways 4124, 2716) +45 and +10 per £100 on 35 recorded days, but forward paper lost -57 per £100 on 246 orders (4124: 9 wins at an average price 42; history wins 4.8% at an average 50, 2.4x what the price says). That looks like a fill or result flaw in the test for long-priced correct-score offers, not an edge: every correct-score offer passer on paper needs re-checking. The clinic now runs by itself after every league cycle (first automatic cycle 09:33 today).
+Tracked, not yet treated: 42 carried to the next cycle; 10 both-sides quoting ways the clinic cannot treat yet (242, 243, 283, 311, 11187, 11190, 11191, 11216, 11219, 11223) - due 18 Dec 2026 (needs the clinic to split each into its back-offer and lay-offer halves; best of them, 283, is +4.6 per £100 at t 1.1).
 
 How it judges: a repair is chosen from the older two thirds of a way's recorded days only, then judged on the newest third it never saw (a repair judged on its own fitting data is refused). 'Clear of luck line' = better than the typical best of that many no-edge versions of the same orders, with profit in both halves of the unseen days. £ per £100 at risk, after the gap and 2% commission.
 

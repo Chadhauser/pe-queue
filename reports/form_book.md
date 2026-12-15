@@ -1,5 +1,22 @@
-**Live: nothing real. On forward paper from today, 13 Dec 2026: 3 minute-scale football ideas that cleared on 7.7 years of history AND on the 40-day tape. They are worth £514 a month at £50 a bet at the printed price, but £150 if every price is one tick worse, so read the lower figure. 0 forward bets settled yet; the first settle tonight.**
+**Live: nothing real. On forward paper since 13 Dec 2026: 3 minute-scale football ideas (G1-G3) that cleared on 7.7 years of history and the 40-day tape; years figure £514 a month at £50 (£150 one tick worse). Forward so far: 91 bets settled, £-41.80 at £50 (ledger below, 15 Dec 03:45 UTC).**
 Must-haves that do not fully apply: the goal signal has no history before Nov 2026, so the 2019-26 test runs each idea as written without it (fair price stand-in: the form book's projected goals). Line-ups are held for 1,453 recent matches only. Golden orders: forward bets are settled by the game-plans simulator; its golden check is 22 of 24 orders right against the raw archive.
+
+<!-- forward ledger 837: start -->
+## Forward ledger (updated 15 Dec 03:45 UTC, every hour; a day settles once its tape is built, about 06:00 UTC next morning)
+
+Tape days settled: 2026-12-13. Matches: 65. Each staged third is its own bet.
+
+| idea | day | bets | £ at £50 | £ at risk | per £100 | years per £100 | years £ a month at £50 |
+|---|---|---|---|---|---|---|---|
+| G2 | 2026-12-13 | 32 | -25.24 | 778 | -3.2 | | |
+| **G2 all** | from 13 Dec | **32** of 100 | **-25.24** | 778 | **-3.2** | +3.36 | £245 |
+| G3 | 2026-12-13 | 30 | +83.38 | 663 | +12.6 | | |
+| **G3 all** | from 13 Dec | **30** of 100 | **+83.38** | 663 | **+12.6** | +1.99 | £146 |
+| G1 | 2026-12-13 | 29 | -99.93 | 663 | -15.1 | | |
+| **G1 all** | from 13 Dec | **29** of 100 | **-99.93** | 663 | **-15.1** | +1.29 | £123 |
+
+Together: 91 forward bets, -41.80 at £50. One day is far too few to judge any of the three; each is judged alone at 100 settled.
+<!-- forward ledger 837: end -->
 
 # Form book and the years of in-play history (rule 826), 13 Dec 2026 10:30 UTC
 **Who pays:** in-play over/under traders who sell the clock early in 0-0 games the pre-match market expected goals from. Our lay of Under 2.5 at 2.1-2.6 (minutes 10-30) wins when goals arrive, and it gets out at 60 before the late decay. Everything else (form gaps, ELO gaps, half-time systems, vendor systems) priced fairly on the years: both sides lose about the commission plus the spread.
