@@ -21,10 +21,12 @@ Search book: 6 rules on paper, 3 settled today; 0 promoted to the shortlist so f
 | football | 10:00 | Adelaide United v Brisbane Roar | Under 2.5 Goals | back | taken | 1.24 | £50.00 | won | +£11.76 | 924 | bet | NORMAL 28% (32s) \| +1.3 \| - |
 | football | 11:56 | Sisaket United v Samui United | Over 1.5 Goals | lay | taken | 1.20 | £22.42 | won | +£1.38 | 67512 | trade | none \| - \| - |
 | football | 12:58 | Maccabi Nujeidat Ahmad v Ironi Baka El Garbiya | Over 1.5 Goals | lay | taken | 1.24 | £3.11 | open | - | 67512 | trade | none \| - \| - |
+| football | 13:25 | Al Jubail v Al-Washm | Under 2.5 Goals | back | taken | 1.19 | £50.00 | open | - | 924 | bet | none \| - \| - |
+| football | 13:26 | Mohammedan Dhaka v City Club | Over 1.5 Goals | lay | taken | 1.16 | £5.40 | open | - | 67512 | trade | none \| - \| - |
 
-Today's total: +£23.13 on 3 settled of 4 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£11.37, bank now £1,586.27, skipped 2,781.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£23.13 on 3 settled, £61 staked (+38.1 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,175.07 on 4,715 settled, £145,797 staked (-7.0 per £100). [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: +£23.13 on 3 settled of 6 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£11.37, bank now £1,586.27, skipped 2,782.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£23.13 on 3 settled, £61 staked (+38.1 per £100), 3 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,175.07 on 4,715 settled, £145,797 staked (-7.0 per £100). [790: a total of 154 losing rules, not one rule: 138 have a clinic row (reports/clinic_779.md), 16 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): +£23.13 on 3 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-15; 223 since it started, 223 settled.
