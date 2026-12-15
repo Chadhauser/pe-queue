@@ -1,4 +1,4 @@
-# Fin paper bots — UNVERIFIED-PAPER (Alpaca paper, $) — updated 2026-12-14 16:12 NY — disk free 488 GB (entries stop under 25)
+# Fin paper bots — UNVERIFIED-PAPER (Alpaca paper, $) — updated 2026-12-15 16:12 NY — disk free 481 GB (entries stop under 25)
 
 Gate for real money: 100 settled paper trades per strategy, profitable overall and in each half, in line with the backtest, and Peter's yes.
 
@@ -9,9 +9,9 @@ Gate for real money: 100 settled paper trades per strategy, profitable overall a
 | ORB_IWM | 10 | 10% | -504.38 |
 | M7B | 5 | 5% | +148.96 |
 | K2 | 70 | 70% | -270.26 |
-| K4 | 114 | 100% | +1890.97 |
+| K4 | 124 | 100% | +1867.69 |
 | E1S | 1 | 1% | -8.55 |
-| K7 | 27 | 27% | -392.53 |
+| K7 | 28 | 28% | -367.69 |
 
 K2 gap fade by side (parts of the K2 row above):
 
