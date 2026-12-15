@@ -14,7 +14,7 @@
 - RAC-IP1: forward 107 of 100 (count met, but on 4 days only: halves not yet a fair test), +£393.98, +34.8 per £100, halves +37.2 / +32.6, 4 days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
 - RAC-IP2: forward 199 of 100 (count met, but on 4 days only: halves not yet a fair test), +£628.03, +24.4 per £100, halves +30.2 / +18.0, 4 days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 
-Search book: 6 rules on paper, 25 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 27 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -43,12 +43,16 @@ Search book: 6 rules on paper, 25 settled today; 0 promoted to the shortlist so 
 | football | 19:00 | Durban City v Marumo Gallants FC | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | NORMAL 20% (60s) \| +1.6 \| - |
 | football | 19:01 | Chippa Utd v AmaZulu | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 20% (16s) \| +0.6 \| - |
 | football | 19:31 | Olympic El Qanal v Al Ittihad (EGY) | Under 2.5 Goals | back | taken | 1.17 | £50.00 | won | +£8.33 | 924 | bet | NORMAL 20% (10s) \| - \| - |
-| football | 19:56 | Aston Villa U21 v Borussia Dortmund U21 | Over 1.5 Goals | lay | taken | 1.14 | £18.37 | closed at 1.54, waiting for the result | - | 67512 | trade | none \| - \| - |
-| football | 20:41 | Cove Rangers v East Kilbride | Over 1.5 Goals | lay | taken | 1.18 | £261.92 | open | - | 67512 | trade | not stamped yet |
+| football | 19:56 | Aston Villa U21 v Borussia Dortmund U21 | Over 1.5 Goals | lay | taken | 1.14 | £18.37 | won | +£4.68 | 67512 | trade | none \| - \| - |
+| football | 20:41 | Cove Rangers v East Kilbride | Over 1.5 Goals | lay | taken | 1.18 | £261.92 | closed at 1.71, waiting for the result | - | 67512 | trade | none \| - \| - |
+| football | 20:55 | Antequera CF v Villarreal | Over 1.5 Goals | lay | taken | 1.20 | £250.00 | lost | -£50.00 | 67512 | trade | none \| - \| - |
+| football | 20:55 | FC Cartagena v Sevilla | Over 1.5 Goals | lay | taken | 1.22 | £227.27 | open | - | 67512 | trade | none \| - \| - |
+| football | 21:10 | Sporting Lisbon U23 v Famalicao U23 | Over 1.5 Goals | lay | taken | 1.20 | £8.12 | open | - | 67512 | trade | not stamped yet |
+| football | 21:15 | Doncaster v Oxford Utd | Under 2.5 Goals | back | taken | 1.15 | £50.00 | open | - | 924 | bet | not stamped yet |
 
-Today's total: -£207.67 on 25 settled of 27 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£54.78, bank now £1,520.12, skipped 2,788.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£207.67 on 25 settled, £905 staked (-22.9 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,405.86 on 4,737 settled, £146,642 staked (-7.1 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£252.99 on 27 settled of 31 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£54.78, bank now £1,520.12, skipped 2,791.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£252.99 on 27 settled, £958 staked (-26.4 per £100), 4 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,451.19 on 4,739 settled, £146,694 staked (-7.1 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£207.67 on 25 settled bets, each bet once.
+Search book day figure (body only, order 801): -£252.99 on 27 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-15; 223 since it started, 223 settled.
