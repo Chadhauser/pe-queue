@@ -1,6 +1,6 @@
 ALL RECORDING, nothing needs you
-As of 15 Dec 04:11 UK. The asker checks 114 things every 5 min, plus 55 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 6.2 GB at 04:03Z; biggest process 2.2 GB (refresh.py) at 03:41Z; kills: 0 server-wide, 1 inside a capped box (last 04:04Z python3 1.3 GB in its box); swap 3.8 GB. Research is capped at 10 GB (order 741).
+As of 15 Dec 04:21 UK. The asker checks 114 things every 5 min, plus 55 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 5.0 GB at 04:15Z; biggest process 2.2 GB (refresh.py) at 03:41Z; kills: 0 server-wide, 3 inside a capped box (last 04:17Z python3 1.5 GB in its box); swap 3.7 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 36 breakdowns (19 critical, 17 minor; 0 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 3, Smarkets 0, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: pair814_floor 5 h 28 min. Missed target: ht_weather_py (fixed after 80.5 min (target 60)); settle_py (fixed after 75.1 min (target 60)); settle15 (first fix after 11.2 min (target 10)); public_tennis_results_2026 (fixed after 270.0 min (target 60)); settle15 (first fix after 22.8 min (target 10)); settle15 (first fix after 10.8 min (target 10)); settle15 (first fix after 17.5 min (target 10)); settle15 (first fix after 12.0 min (target 1. Fire drill: 3 freezes on purpose (0 missed a target); their minutes are inside the lost counts.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): bookrec.
 Daily (the last line of each day; today updates every pass):
@@ -47,5 +47,5 @@ FIRE DRILL 2026-W51 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:00:28, noticed +9.7 min, first fix +10.0 min, fixed +20.0 min: PASS
 - mbvol (minor): frozen 05:00:28, noticed +19.8 min, first fix +20.0 min, fixed +24.9 min: PASS
 
-Checks: database 65/100 connections, up since 12 Dec 05:32; disk 484 GB free; memory 7.9 GB free; clock synced yes (+0.4 s v Betfair); Betfair login 03:50.
+Checks: database 62/100 connections, up since 12 Dec 05:32; disk 484 GB free; memory 8.8 GB free; clock synced yes (+0.4 s v Betfair); Betfair login 03:50.
 Watchman/breaks lines read this pass: 6; ack; open; open; ack; open; open
