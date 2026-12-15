@@ -1,4 +1,4 @@
-# The trader (paper) - Tue 15 Dec 2026 08:15 UTC
+# The trader (paper) - Tue 15 Dec 2026 09:04 UTC
 
 TRADING on paper (counts toward the 100): Half-Time 0-2 Home Favourite Over 3.5, Half-Time 1-1 Home Favourite Over 2.5. Why: they need only the half-time score with sides, which agrees with Betfair 99.6% of 231 qualifying games, at or above 95% (Peter's yes, 15 Dec).
 WATCHING, not counted: Home Gains, Staged First Goal, Serie A Home Lay 4.0-4.9. Why: they need every goal with its side, which must agree with Betfair above 95%: full goal agreement measured on 0 of the 100 new-subscription games needed; the same kind of game on the older tape agrees 88.4%.
@@ -84,9 +84,9 @@ Chosen by builder (change any of these as a new plan):
 - Serie A Home Lay 4.0-4.9, stop: none written beyond the home goal exit
 - Serie A Home Lay 4.0-4.9, time limit: none: if the home side never scores the lay is won at the end
 
-Watching only, not counted (3 in the last 24 hours; 6 in all, +£69.37):
-- Atalanta v Genoa | Staged First Goal | in 1.39 | out held to the result | 7 min | +£12.74 | market would have taken £3,516
-- Juventus v AC Monza | Staged First Goal | in 1.46 | out held to the result | 15 min | +£15.03 | market would have taken £1,929
-- Benfica v Braga | Staged First Goal | in 1.27 | out held to the result | 2 min | +£4.41 | market would have taken £3,122
+Watching only, not counted (3 in the last 24 hours; 6 in all, +£24.68):
+- Atalanta v Genoa | Staged First Goal | in 1.39 | out 1.13 | 7 min | +£7.55 | market would have taken £3,516 | exit retried: +£9.30 against the price just before the suspension (re-run on today's engine; first recorded out held to the result, +£12.74)
+- Juventus v AC Monza | Staged First Goal | in 1.46 | out 1.20 | 15 min | +£7.08 | market would have taken £1,929 | exit retried: +£11.24 against the price just before the suspension (re-run on today's engine; first recorded out held to the result, +£15.03)
+- Benfica v Braga | Staged First Goal | in 1.27 | out 1.08 | 2 min | +£2.87 | market would have taken £3,122 | exit retried: +£3.44 against the price just before the suspension (re-run on today's engine; first recorded out held to the result, +£4.41)
 
 Back-test on the tape 2026-12-03 to 2026-12-13 (never counts toward the 100): Home Gains 20 trades +£7.58 a trade; Serie A Home Lay 4.0-4.9 1 trades -£75.74 a trade; Half-Time 1-1 Home Favourite Over 2.5 9 trades -£4.14 a trade; Staged First Goal 68 trades -£1.89 a trade.
