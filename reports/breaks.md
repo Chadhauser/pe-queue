@@ -703,3 +703,4 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-15T12:20 BREAK: racing silent 6 hours on stream_ticks;
 2026-12-15T13:20 BREAK: racing silent 6 hours on stream_ticks;
 2026-12-15T14:20 BREAK: racing silent 6 hours on stream_ticks;
+2026-12-15T15:20 BREAK: racing silent 6 hours on stream_ticks;
