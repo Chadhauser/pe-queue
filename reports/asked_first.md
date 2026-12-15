@@ -1,5 +1,5 @@
 ALL RECORDING, nothing needs you
-As of 15 Dec 19:15 UK. The asker checks 116 things every 5 min, plus 56 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 15 Dec 19:25 UK. The asker checks 116 things every 5 min, plus 56 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 3.2 GB at 06:48Z; biggest process 3.4 GB (python3, killed) at 06:14Z; kills: 0 server-wide, 22 inside a capped box (last 16:52Z python3 2.4 GB in its box); swap 2.3 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 45 breakdowns (18 critical, 27 minor; 7 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 2, live events 3, ESPN facts 0. Slowest fix: lineups_out 3 h 59 min. Missed target: settle15 (first fix after 12.8 min (target 10)); settle15 (first fix after 14.0 min (target 10)); judge832 (noticed after 168.3 min (target 30); fixed after 173.4 min (target 60)); s755fbou (noticed after 30.1 min (target 30)); lineups_out (noticed after 208.5 min (target 30); fixed after 239.1 min (target 60)); tennisscore (noticed after 34.8 min (target 30)); ht_greyhound_bsp (fixed after 195.1 .
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn.
@@ -29,8 +29,8 @@ COULD NOT FIX
 - none
 
 NEXT 3 HOURS
-- football: 17 events start (first 19:45). Recorded now, of those inside each feed's window: fast stream 16/16; order book 17/17; extra market types 15/15
-- racing: 1 events start (first 19:30). Recorded now, of those inside each feed's window: racing recorder 1/1
+- football: 17 events start (first 19:45). Recorded now, of those inside each feed's window: fast stream 16/16; order book 17/17; extra market types 16/16
+- racing: 1 events start (first 19:30). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 1/1
 - tennis: 8 events start (first 19:30). Recorded now, of those inside each feed's window: tennis prices 8/8
 - In play now (football match odds): fast stream 9/9; order book 9/9
 - For information (they do not list every match): Smarkets 0/17; Matchbook 5/17; live facts 16/16
@@ -49,4 +49,4 @@ FIRE DRILL 2026-W51 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:00:28, noticed +9.7 min, first fix +10.0 min, fixed +20.0 min: PASS
 - mbvol (minor): frozen 05:00:28, noticed +19.8 min, first fix +20.0 min, fixed +24.9 min: PASS
 
-Checks: database 57/100 connections, up since 12 Dec 05:32; disk 482 GB free; memory 11.3 GB free; clock synced yes (+0.9 s v Betfair); Betfair login 18:45.
+Checks: database 59/100 connections, up since 12 Dec 05:32; disk 482 GB free; memory 10.7 GB free; clock synced yes (+0.9 s v Betfair); Betfair login 18:45.
