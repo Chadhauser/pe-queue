@@ -1,10 +1,10 @@
 # Morning list: financial trader (paper only)
 
-updated 2026-12-16 14:56 UTC
+updated 2026-12-16 15:00 UTC
 
 Frozen rules live: 5 of at most 5. Real money: OFF. Profit is after each rule's real-account costs.
 
-## Trades closed on 2026-12-16: 9, total -209.17
+## Trades closed on 2026-12-16: 10, total -251.93
 
 | what | rule | in | out | held | profit after costs |
 |---|---|---|---|---|---|
@@ -12,6 +12,7 @@ Frozen rules live: 5 of at most 5. Real money: OFF. Profit is after each rule's 
 | buy 7 GLD | Gapped up and much stronger than the market at 12:30, buy overnight | 339.32 | 333.91 | 1 night | -43.01 |
 | buy 28 PDD | Gapped up and much stronger than the market at 12:30, buy overnight | 88.04 | 86.78 | 1 night | -40.62 |
 | buy 14 SHOP | Gapped up and much stronger than the market at 12:30, buy overnight | 170.02 | 169.12 | 1 night | -17.77 |
+| buy 5 AMD | Big gap up and flat since, buy at 09:35 | 438.19 | 430.51 | same day, stopped out | -42.76 |
 | buy 14 ARM | Big gap up and flat since, buy at 09:35 | 170.09 | 166.98 | same day, stopped out | -48.30 |
 | buy 6 AVGO | Big gap up and flat since, buy at 09:35 | 363.74 | 359.48 | same day, stopped out | -29.95 |
 | buy 4 CAT | Big gap up and flat since, buy at 09:35 | 551.08 | 547.08 | same day, stopped out | -20.42 |
@@ -24,7 +25,7 @@ Frozen rules live: 5 of at most 5. Real money: OFF. Profit is after each rule's 
 |---|---|---|---|---|---|---|---|
 | Five-day bounce | 124 of 200 | +12.92 | 49% | -450.68 | +1601.93 | -488.35 | +2492.68 / -890.75 |
 | Gapped up and much stronger than the market at 12:30, buy overnight | 17 of 100 | -2.29 | 29% | -43.01 | -38.89 | -280.92 | -74.95 / +36.06 |
-| Big gap up and flat since, buy at 09:35 | 62 of 100 | -15.28 | 16% | -53.38 | -947.17 | -1154.48 | -286.12 / -661.05 |
+| Big gap up and flat since, buy at 09:35 | 63 of 100 | -15.71 | 16% | -53.38 | -989.93 | -1197.24 | -286.12 / -703.81 |
 | Down yesterday, stronger than the market at 11:00, buy to the close | 46 of 100 | -5.69 | 37% | -85.19 | -261.60 | -693.19 | +41.19 / -302.79 |
 | Sell at the open: jumped 5% or more after a very wide day | 1 of 100 | -41.26 | 0% | -41.26 | -41.26 | +0.00 | +0.00 / -41.26 |
 
