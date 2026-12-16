@@ -14,7 +14,7 @@
 - RAC-IP1: forward 109 of 100 **gate numbers met, needs Peter**, +£383.10, +33.2 per £100, halves +36.9 / +29.7, 5 days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
 - RAC-IP2: forward 204 of 100 **gate numbers met, needs Peter**, +£621.16, +23.6 per £100, halves +27.0 / +19.7, 5 days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 
-Search book: 6 rules on paper, 5 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 10 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -22,16 +22,17 @@ Search book: 6 rules on paper, 5 settled today; 0 promoted to the shortlist so f
 | football | 10:00 | Mekelle 70 Enderta v Shashemene Kenema | Under 2.5 Goals | back | taken | 1.11 | £50.00 | won | +£5.39 | 924 | bet | none \| - \| - |
 | football | 10:55 | Lecce U20 v Como U20 | Over 1.5 Goals | lay | taken | 1.20 | £250.00 | lost | -£40.95 | 67512 | trade | none \| - \| - |
 | football | 11:33 | Kashima v FC Machida | Under 2.5 Goals | back | taken | 1.12 | £50.00 | won | +£5.88 | 924 | bet | NORMAL 23% (52s) \| -1.2 \| - |
-| football | 11:57 | Manila Digger FC v Buriram Utd | Over 1.5 Goals | lay | taken | 1.25 | £200.00 | closed at 2.06, waiting for the result | - | 67512 | trade | none \| - \| - |
+| football | 11:57 | Manila Digger FC v Buriram Utd | Over 1.5 Goals | lay | taken | 1.25 | £200.00 | won | +£147.00 | 67512 | trade | none \| - \| - |
 | football | 11:57 | Cordoba U19 v Calavera CF U19 | Over 1.5 Goals | lay | taken | 1.20 | £250.00 | lost | -£50.00 | 67512 | trade | none \| - \| - |
-| football | 12:29 | Posta Rangers v Migori Youth | Under 2.5 Goals | back | taken | 1.15 | £50.00 | open | - | 924 | bet | NORMAL 20% (60s) \| - \| - |
-| football | 12:30 | Nam Dinh v Bac Ninh FC | Under 2.5 Goals | back | taken | 1.15 | £50.00 | open | - | 924 | bet | NORMAL 23% (24s) \| -7.3 \| - |
-| football | 12:32 | Manila Digger FC v Buriram Utd | Under 2.5 Goals | back | taken | 1.16 | £32.46 | open | - | 924 | bet | NORMAL 23% (15s) \| -4.1 \| - |
-| football | 12:55 | Pusamania Borneo FC v Ratchaburi | Over 1.5 Goals | lay | taken | 1.19 | £164.54 | open | - | 67512 | trade | none \| - \| - |
+| football | 12:29 | Posta Rangers v Migori Youth | Under 2.5 Goals | back | taken | 1.15 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 20% (60s) \| - \| - |
+| football | 12:30 | Nam Dinh v Bac Ninh FC | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | NORMAL 23% (24s) \| -7.3 \| - |
+| football | 12:32 | Manila Digger FC v Buriram Utd | Under 2.5 Goals | back | taken | 1.16 | £32.46 | won | +£5.09 | 924 | bet | NORMAL 23% (15s) \| -4.1 \| - |
+| football | 12:55 | Pusamania Borneo FC v Ratchaburi | Over 1.5 Goals | lay | taken | 1.19 | £164.54 | lost | -£31.26 | 67512 | trade | none \| - \| - |
+| football | 13:35 | Muranga Seal v Kakamega Homeboyz | Under 2.5 Goals | back | taken | 1.18 | £50.00 | open | - | 924 | bet | NORMAL 22% (18s) \| - \| - |
 
-Today's total: -£78.86 on 5 settled of 10 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£54.80, bank now £1,465.32, skipped 2,792.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£78.86 on 5 settled, £205 staked (-38.5 per £100), 5 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,578.77 on 4,748 settled, £147,048 staked (-7.2 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£0.68 on 10 settled of 11 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£33.12, bank now £1,553.24, skipped 2,792.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£0.68 on 10 settled, £419 staked (-0.2 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,500.59 on 4,753 settled, £147,262 staked (-7.1 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£78.86 on 5 settled bets, each bet once.
+Search book day figure (body only, order 801): -£0.68 on 10 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-16; 223 since it started, 223 settled.
