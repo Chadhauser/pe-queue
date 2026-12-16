@@ -104,6 +104,7 @@ def exit_plan(r, day, cl):
     p = dict(at=(cl - dt.timedelta(minutes=3)).isoformat())
     if 'stop at a quarter' in h: p['stop'] = 0.25
     if 'bank at half' in h: p['target'] = 0.5
+    if 'bank at a quarter' in h: p['target'] = 0.25
     return p
 def enter(day, op, cl, st):
     rs = [r for r in rules() if r['id'] not in st['done']]; due = [r for r in rs if 0 <= (T.now() - T.at(day, *map(int, r['at'].split(':')))).total_seconds() < 150]

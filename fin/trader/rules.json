@@ -53,7 +53,7 @@
   },
   {
    "id": "Lfe5b4f",
-   "status": "live",
+   "status": "retired",
    "name": "Big gap up and flat since, buy at 09:35",
    "book": "league:Lfe5b4f",
    "counts_from": "2026-11-27",
@@ -69,7 +69,8 @@
     "commission_usd_round_trip": 0.0,
     "long_financing_pct_a_night": 0.017,
     "short_borrow_pct_a_night": 0.005
-   }
+   },
+   "gate": "Retired 16 Dec 2026 at 64 trades: stopped out on 84% of them, -1,040 after costs; it could not reach profit by 100. Its mirror runs from 17 Dec as a new rule with its own record."
   },
   {
    "id": "L23a968",
@@ -111,6 +112,27 @@
     "short_borrow_pct_a_night": 0.005
    },
    "history": "League search: 1.60% kept a trade after 0.60% cost, 1.30% / 1.83% in the two halves, about 44 trades a month"
+  },
+  {
+   "id": "Mfe5b4f",
+   "status": "live",
+   "name": "Big gap up and flat since, sell short at 09:35",
+   "book": "league:Mfe5b4f",
+   "counts_from": "2026-12-17",
+   "trades": "the 105 big US shares and funds",
+   "entry": "At 09:35 New York time, sell short any that opened with a big gap up and has been flat since the open",
+   "size": "$2,500 a share, at most 10 a day",
+   "profit_target": "a quarter of the share's normal daily range below the entry price",
+   "stop": "none",
+   "time_limit": "bought back three minutes before the close, same day",
+   "real_account": "UK spread bet account: treated as betting, so tax free; no limit on money in or out",
+   "real_account_costs": {
+    "extra_round_trip_pct": 0.2,
+    "commission_usd_round_trip": 0.0,
+    "long_financing_pct_a_night": 0.017,
+    "short_borrow_pct_a_night": 0.005
+   },
+   "history": "No history pass of its own. It is the exact other side of the retired buy rule, which lost on 54 of 64 forward trades; judged on its own forward trades only."
   }
  ],
  "open_slots": 0,
