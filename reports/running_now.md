@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £384 a month at £50 a bet, £397 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-16 04:43 UTC).
+**Shortlist first, what is live (paper only, real £0): £384 a month at £50 a bet, £397 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-16 06:47 UTC).
 
 - **BENCH-03**: £133 a month at £50 a bet, £136 uncapped; 263 of 100 forward paper orders, +4.3 per £100; gate numbers met, needs Peter. Lay first-half over 0.5 goals in play, minutes 30-34 when the score is 0-0, league all other...
 - **BENCH-11**: £100 a month at £50 a bet, £103 uncapped; 336 of 100 forward paper orders, +1.3 per £100; gate numbers met, needs Peter. Back first-half under 0.5 goals in play, minutes 30-34 when the score is 0-0, priced...
@@ -114,3 +114,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 838 07:35 UTC 15 Dec: exit-retry fix alive: 1 | trader service: 1 | queue: 2026-12-15 07:34:01 alive 3 queued 2 started 0  | load: 18.06 17.57 16.76
 839 07:49 UTC 15 Dec: half-time plans opening, session alive: 1 | exit fix 838 alive: 1 | trader service: 1 | load: 18.34 17.57 16.99
 840 18:02 UTC 15 Dec: trades-a-week question added to the nightly debrief | debrief files: 13 | trader service: 1 | exit re-measure table present: yes | load: 7.84 6.71 7.38
+841 07:35 UTC 16 Dec: all-plans-concurrent session alive: 1 | trader service: 1 | load: 15.40 13.79 12.68
