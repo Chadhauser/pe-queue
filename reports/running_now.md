@@ -116,3 +116,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 840 18:02 UTC 15 Dec: trades-a-week question added to the nightly debrief | debrief files: 13 | trader service: 1 | exit re-measure table present: yes | load: 7.84 6.71 7.38
 841 07:35 UTC 16 Dec: all-plans-concurrent session alive: 1 | trader service: 1 | load: 15.40 13.79 12.68
 842 18:06 UTC 16 Dec: finish-841 session alive: 1 | 841 alive: 0 | trader service: 1 | load: 12.37 11.15 10.13
+843 18:19 UTC 16 Dec: cases session alive: 1 | finish-841 alive: 1 | trader service: 1 | load: 11.37 12.70 11.89
