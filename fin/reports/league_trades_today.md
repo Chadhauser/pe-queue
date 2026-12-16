@@ -15,3 +15,9 @@
 | 2026-12-16 | MU | buy | 3 | 795.986667 | 780.543333 | stop | -46.33 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-16 | AMD | buy | 5 | 438.186 | 430.51 | stop | -38.38 | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
 | 2026-12-16 | TQQQ | buy | 55 | 44.62 | open |  |  | At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is |
+| 2026-12-16 | RCL | buy | 8 | 307.75125 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-16 | F | buy | 220 | 11.37 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-16 | NFLX | buy | 42 | 59.234048 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-16 | LLY | buy | 1 | 1337.17 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-16 | T | buy | 113 | 22.09 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
+| 2026-12-16 | NKE | buy | 73 | 33.92 | open |  |  | At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down d |
