@@ -50,12 +50,18 @@ def build(ST, RB):
             fi = f"{t['px_in']:.2f}" if isinstance(t['px_in'], (int, float)) else '?'; fo = f"{t['px_out']:.2f}" if isinstance(t['px_out'], (int, float)) else '?'
             L.append(f"| {t['side']} {t['qty']} {t['sym']} | {names[t['rule']]} | {fi} | {fo} | {held(t, None)} | {t['net']:+.2f} |")
     L += ['', '## Each rule, on its own forward trades', '', '| rule | trades | profit per trade | win rate | worst loss | total after costs | without its five best | first half / second half |', '|---|---|---|---|---|---|---|---|']
+    def row(name, ts, J):
+        n = len(ts)
+        if not n: return f"| {name} | 0 of {J} | | | | | | |"
+        nets = [t['net'] for t in ts]; h = n // 2; best5 = sum(sorted(nets, reverse=True)[:5])
+        return f"| {name} | {n} of {J} | {sum(nets) / n:+.2f} | {sum(1 for x in nets if x > 0) / n:.0%} | {min(nets):+.2f} | {sum(nets):+.2f} | {sum(nets) - best5:+.2f} | {sum(nets[:h]):+.2f} / {sum(nets[h:]):+.2f} |"
     for r in live:
-        J = int(r.get('judge_at', 100)); ts = allt[r['id']][:J]; n = len(ts)                 # judged at 100 settled unless the rule says otherwise (14 Dec: the bounce runs to 200)
-        if not n: L.append(f"| {r['name']} | 0 of {J} | | | | | | |"); continue
-        nets = [t['net'] for t in ts]; h = n // 2
-        best5 = sum(sorted(nets, reverse=True)[:5])
-        L.append(f"| {r['name']} | {n} of {J} | {sum(nets) / n:+.2f} | {sum(1 for x in nets if x > 0) / n:.0%} | {min(nets):+.2f} | {sum(nets):+.2f} | {sum(nets) - best5:+.2f} | {sum(nets[:h]):+.2f} / {sum(nets[h:]):+.2f} |")
+        J = int(r.get('judge_at', 100)); ts = allt[r['id']][:J]; L.append(row(r['name'], ts, J))   # judged at 100 settled unless the rule says otherwise (14 Dec: the bounce runs to 200)
+        s2 = r.get('second_line')                                                              # 16 Dec: the same trades, only those the real account would accept (reporting only; the rule itself is unchanged)
+        if s2:
+            lst = jl(os.path.join(ST, s2['list']), None)
+            if lst is None: L.append(f"| {s2['name']} | list not readable | | | | | | |")
+            else: L.append(row(s2['name'], [t for t in ts if all(lst.get(t['sym'], {}).get(f) for f in s2['flags'])], J))
     s = RB.get('safety', {}); L += ['', f"Safety: at most ${s.get('max_money_in_positions_usd', 0):,.0f} in positions at once; no new trades after a ${s.get('daily_loss_stop_usd', 0):,.0f} loss in a day; "
                                     'every short held overnight is charged borrow in the figures above.']
     return '\n'.join(L) + '\n'

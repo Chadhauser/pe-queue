@@ -31,6 +31,11 @@ md = M.build(TMP, RB)
 check('6b seven invented trades totalling +380: without the best five (400) the rule is at -20', '| Seven | 7 of 100 | +54.29 | 71% | -15.00 | +380.00 | -20.00 |' in md, [x for x in md.split('\n') if 'Seven' in x])
 RB['rules'].pop(); check('5 list shows the last closing day only, both live rules, not the retired one', 'Trades closed on 2026-01-13: 1' in md and '| Bounce | 2 of 200 |' in md and '| Short rule | 2 of 100 |' in md and 'Off' not in md, md)
 check('6 per-rule line: profit per trade, win rate, worst loss, total, and total without the best five (here both trades, so 0.00)', '| Bounce | 2 of 200 | -1.00 | 50% | -51.00 | -2.00 | +0.00 | +49.00 / -51.00 |' in md or '| Bounce | 2 of 200 | -1.00 | 50% | -51.00 | -2.00 | +0.00 | -51.00 / +49.00 |' in md, [x for x in md.split('\n') if 'Bounce' in x])
+# second line (16 Dec): the same bounce trades, only those on the real account's accepted list. Invented list: AAA accepted, BBB not.
+os.makedirs(os.path.join(TMP, 'research', 'ig')); json.dump({'AAA': dict(new_ok=True, short_ok=False), 'BBB': dict(new_ok=False, short_ok=False)}, open(os.path.join(TMP, 'research', 'ig', 'acc.json'), 'w'))
+RB['rules'][0]['second_line'] = dict(name='Bounce accepted only', list='research/ig/acc.json', flags=['new_ok']); md2 = M.build(TMP, RB)
+check('6c second line counts only the accepted share (AAA, +49.00), the main line is unchanged', '| Bounce accepted only | 1 of 200 | +49.00 | 100% | +49.00 | +49.00 | +0.00 |' in md2 and '| Bounce | 2 of 200 | -1.00 |' in md2, [x for x in md2.split('\n') if 'Bounce' in x])
+RB['rules'][0]['second_line']['list'] = 'research/ig/missing.json'; check('6d list missing: the line says so rather than showing a figure', '| Bounce accepted only | list not readable |' in M.build(TMP, RB)); del RB['rules'][0]['second_line']
 # ---- safety caps with a fake account
 class Fake:
     def __init__(s): s.eq = 100000.0; s.last = 100000.0; s.pos = []; s.fail = False

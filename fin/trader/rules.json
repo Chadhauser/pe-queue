@@ -29,7 +29,14 @@
     "short_borrow_pct_a_night": 0.005
    },
    "gate": "Reached 100 on 11 Dec 2026: profit in both halves, but five trades made most of it and the history rebuilt as traded loses. Peter 14 Dec: keep it on paper to 200 settled and show the total with and without its five best. Frozen, unchanged.",
-   "judge_at": 200
+   "judge_at": 200,
+   "second_line": {
+    "name": "Five-day bounce, only shares the spread bet firm accepts",
+    "list": "research/ig/ig_us.json",
+    "flags": [
+     "new_ok"
+    ]
+   }
   },
   {
    "id": "Ld4a100",
