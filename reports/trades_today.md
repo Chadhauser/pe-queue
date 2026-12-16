@@ -1,6 +1,6 @@
 # Paper trades 2026-12-16 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-16 08:53 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-16 09:55 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - BENCH-03: forward 263 of 100 **gate numbers met, needs Peter**, +£113.72, +4.3 per £100, halves +3.4 / +5.2, 10 days; unseen evidence 14,490 matches 2024-26, +1.7 (halves +0.2 / +3.0)
 - BENCH-11: forward 336 of 100 **gate numbers met, needs Peter**, +£42.32, +1.3 per £100, halves +0.9 / +1.6, 10 days; unseen evidence 20,765 matches 2024-26, +0.9 (halves +0.0 / +1.7)
 - M765-FB1: forward 89 of 100, +£98.29, +11.0 per £100, halves +0.9 / +21.0, 10 days; unseen evidence 4,875 matches 2024-26, +1.8
@@ -19,10 +19,11 @@ Search book: 6 rules on paper, 1 settled today; 0 promoted to the shortlist so f
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | football | 02:00 | America de Cali S.A v Once Caldas | Under 2.5 Goals | back | taken | 1.17 | £4.93 | won | +£0.82 | 924 | bet | NORMAL 23% (12s) \| +2.6 \| - |
+| football | 10:00 | Mekelle 70 Enderta v Shashemene Kenema | Under 2.5 Goals | back | taken | 1.11 | £50.00 | open | - | 924 | bet | none \| - \| - |
 
-Today's total: +£0.82 on 1 settled of 1 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£0.82 on 1 settled of 2 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,520.12, skipped 2,791.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£0.82 on 1 settled, £5 staked (+16.7 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,499.09 on 4,744 settled, £146,848 staked (-7.1 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£0.82 on 1 settled, £5 staked (+16.7 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,499.09 on 4,744 settled, £146,848 staked (-7.1 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): +£0.82 on 1 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-16; 223 since it started, 223 settled.
