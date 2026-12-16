@@ -1,4 +1,4 @@
-# The trader (paper) - Wed 16 Dec 2026 05:15 UTC
+# The trader (paper) - Wed 16 Dec 2026 06:31 UTC
 
 TRADING on paper (counts toward the 100): Half-Time 0-2 Home Favourite Over 3.5, Half-Time 1-1 Home Favourite Over 2.5. Why: they need only the half-time score with sides, which agrees with Betfair 99.6% of 231 qualifying games, at or above 95% (Peter's yes, 15 Dec).
 WATCHING, not counted: Home Gains, Staged First Goal, Serie A Home Lay 4.0-4.9. Why: they need every goal with its side, which must agree with Betfair above 95%: full goal agreement measured on 0 of the 100 new-subscription games needed; the same kind of game on the older tape agrees 88.4%.
@@ -26,7 +26,7 @@ Beside it (not the gate): every recorded match 70.7% of 6,949 (2026-11-02 to 202
 Where it disagrees (every match): missed goal(s) 1077; goal given to wrong side 573; extra goal(s) 317; settlement inconsistent 60; half-time split wrong 8.
 During play (replayed second by second as the trader sees it, 2026-12-09 to 2026-12-13 (12-12 tape missing)): a goal shown CONFIRMED that was not there in 5 of 40 games; a real goal is shown CONFIRMED a median 26 s after Betfair suspends (PENDING from the first second).
 
-Goal gate by what each plan needs (837, measured 2026-12-15 06:00 UTC, days 2026-12-03 to 2026-12-14; the gate itself is unchanged: no in-play plan trades until (d) is above 95% on 100+ new-subscription qualifying games):
+Goal gate by what each plan needs (837, measured 2026-12-16 05:43 UTC, days 2026-12-03 to 2026-12-14; the gate itself is unchanged: no in-play plan trades until (d) is above 95% on 100+ new-subscription qualifying games):
 
 | reading, against Betfair settlement | all lines | £20k+ | new-sub | new-sub £20k+ |
 |---|---|---|---|---|
