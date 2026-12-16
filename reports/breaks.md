@@ -707,3 +707,4 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-16T03:40 BREAK: shortlist: BENCH-11 gate numbers met: the auditor has no check of its own for this rule: no email until it has (nightly email, 795)
 
 - 2026-12-16T18:15 fin: the 09:35 gap-up buy rule retired at 64 trades (stopped out on 84 percent). Its exact other side (sell short, bank at a quarter of the daily range, else out at the close) takes the slot as a new frozen rule from 17 Dec with its own record. Daily 07:45 update into the chat set up at Peter request. Job fin 069.
+2026-12-16T18:21 BREAK: failed jobs 842_finish_841_and_say_why;
