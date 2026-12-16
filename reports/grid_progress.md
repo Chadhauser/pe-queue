@@ -1,7 +1,7 @@
-# Grid progress - Wednesday 16 December 2026, 05:07 UTC
+# Grid progress - Wednesday 16 December 2026, 06:07 UTC
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £384 a month at £50 a bet, £397 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-16 04:43 UTC).
+**Shortlist first, what is live (paper only, real £0): £384 a month at £50 a bet, £397 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-16 05:45 UTC).
 
 - **BENCH-03**: £133 a month at £50 a bet, £136 uncapped; 263 of 100 forward paper orders, +4.3 per £100; gate numbers met, needs Peter. Lay first-half over 0.5 goals in play, minutes 30-34 when the score is 0-0, league all other...
 - **BENCH-11**: £100 a month at £50 a bet, £103 uncapped; 336 of 100 forward paper orders, +1.3 per £100; gate numbers met, needs Peter. Back first-half under 0.5 goals in play, minutes 30-34 when the score is 0-0, priced...
@@ -50,4 +50,4 @@ Every figure below is at real prices on offer with real fills and 2% commission.
 - History files (last traded prices, not money): 60,168 slices scanned; 143 of the strongest pre-start slices entered the league as ideas, tested there at real prices only.
 - Recorded-prices grid days finished: betfair 45, matchbook 42, smarkets 42; its slices with 100 or more bets entered the league as ways (source b).
 - Days of recorded prices ready for the one test: betfair 45 (2026-10-31 to 2026-12-14), matchbook 42 (2026-11-03 to 2026-12-14), smarkets 42 (2026-11-03 to 2026-12-14).
-- Grid and league programs running now: 5.
+- Grid and league programs running now: 0.
