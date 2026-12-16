@@ -14,7 +14,7 @@
 - RAC-IP1: forward 109 of 100 **gate numbers met, needs Peter**, +£383.10, +33.2 per £100, halves +36.9 / +29.7, 5 days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
 - RAC-IP2: forward 204 of 100 **gate numbers met, needs Peter**, +£621.16, +23.6 per £100, halves +27.0 / +19.7, 5 days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 
-Search book: 6 rules on paper, 19 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 25 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -37,16 +37,20 @@ Search book: 6 rules on paper, 19 settled today; 0 promoted to the shortlist so 
 | football | 15:27 | CD Roda U19 v FC Cartagena U19 | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | lost | -£50.00 | 67512 | trade | none \| - \| - |
 | football | 15:40 | Al-Shabab (KSA) v NEOM Sports Club | Over 1.5 Goals | lay | taken | 1.21 | £238.10 | lost | -£50.00 | 67512 | trade | none \| - \| - |
 | football | 16:00 | Al-Adalh v Hajer Club | Under 2.5 Goals | back | taken | 1.18 | £50.00 | lost | -£50.00 | 924 | bet | LOW 16% (59s) \| +1.4 \| - |
-| football | 16:05 | Majees v Al Shabab | Over 1.5 Goals | lay | taken | 1.26 | £6.00 | open | - | 67512 | trade | none \| - \| - |
-| football | 16:11 | Al-Wahda (KSA) v Al-Ula FC | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | open | - | 67512 | trade | none \| - \| - |
-| football | 16:24 | Mérida U19 v CF Rayo Majadahonda U19 | Over 1.5 Goals | lay | taken | 1.30 | £5.00 | open | - | 67512 | trade | not stamped yet |
-| football | 16:27 | Elche CF U19 v Penya Arrabal U19 | Over 1.5 Goals | lay | taken | 1.21 | £178.86 | open | - | 67512 | trade | not stamped yet |
+| football | 16:05 | Majees v Al Shabab | Over 1.5 Goals | lay | taken | 1.26 | £6.00 | won | +£1.33 | 67512 | trade | none \| - \| - |
+| football | 16:11 | Al-Wahda (KSA) v Al-Ula FC | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | lost | -£50.00 | 67512 | trade | none \| - \| - |
+| football | 16:24 | Mérida U19 v CF Rayo Majadahonda U19 | Over 1.5 Goals | lay | taken | 1.30 | £5.00 | lost | -£1.50 | 67512 | trade | none \| - \| - |
+| football | 16:27 | Elche CF U19 v Penya Arrabal U19 | Over 1.5 Goals | lay | taken | 1.21 | £178.86 | lost | -£37.56 | 67512 | trade | none \| - \| - |
+| football | 16:31 | Al Mokawloon v Modern Sport FC | Under 2.5 Goals | back | taken | 1.23 | £50.00 | lost | -£50.00 | 924 | bet | LOW 15% (31s) \| - \| - |
+| football | 16:40 | Majees v Al Shabab | Under 2.5 Goals | back | taken | 1.23 | £48.67 | lost | -£48.67 | 924 | bet | not stamped yet |
+| football | 16:55 | Paris St-G v Mamelodi Sundowns | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | open | - | 67512 | trade | not stamped yet |
+| football | 16:57 | CA Osasuna U19 v CF Damm U19 | Over 1.5 Goals | lay | taken | 1.22 | £101.18 | open | - | 67512 | trade | not stamped yet |
 
-Today's total: -£36.14 on 19 settled of 23 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£33.12, bank now £1,553.24, skipped 2,800.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£36.14 on 19 settled, £825 staked (-4.4 per £100), 4 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,536.05 on 4,762 settled, £147,668 staked (-7.1 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£222.54 on 25 settled of 27 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£33.12, bank now £1,553.24, skipped 2,802.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£222.54 on 25 settled, £1,014 staked (-21.9 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,722.45 on 4,768 settled, £147,857 staked (-7.3 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£36.14 on 19 settled bets, each bet once.
+Search book day figure (body only, order 801): -£222.54 on 25 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
