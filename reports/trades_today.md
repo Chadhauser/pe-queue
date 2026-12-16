@@ -1,12 +1,12 @@
 # Paper trades 2026-12-16 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-16 16:15 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- BENCH-03: forward 271 of 100 **gate numbers met, needs Peter**, +£128.65, +4.7 per £100, halves +2.6 / +6.9, 10 days; unseen evidence 14,490 matches 2024-26, +1.7 (halves +0.2 / +3.0)
-- BENCH-11: forward 346 of 100 **gate numbers met, needs Peter**, +£37.60, +1.1 per £100, halves +0.7 / +1.5, 10 days; unseen evidence 20,765 matches 2024-26, +0.9 (halves +0.0 / +1.7)
-- M765-FB1: forward 92 of 100, +£82.95, +9.0 per £100, halves +3.1 / +15.0, 11 days; unseen evidence 4,875 matches 2024-26, +1.8
-- BENCH-01: forward 77 of 100, +£78.61, +10.2 per £100, halves +14.0 / +6.5, 10 days; unseen evidence 5,601 matches 2024-26, +1.0 (halves +2.4 / -0.2)
-- XX-RC1: forward 87 of 100, +£56.24, +1.3 per £100, halves +0.8 / +1.9, 9 days; unseen evidence recorded Smarkets+Betfair, 27 Nov-8 Dec (all the Smarkets racing we hold): choose 27 Nov-2 Dec 96 orders +1.24 per £100 (halves +0.95 / +1.90); unseen 3-8 Dec 46 orders +1.89 (halves +2.79 / +1.54), z 3.69 v luck line 2.62 typical / 3.21 high (2,424 versions, 30 shuffle worlds): CLEAR, but the GB/IE split was picked with the unseen days visible; strict fill (quote still there 30 s later) loses
-- XX-RC2: forward 47 of 100, +£22.86, +1.2 per £100, halves +1.2 / +1.3, 8 days; unseen evidence recorded place markets 27 Nov-7 Dec: choose 60 orders +2.43 per £100 (halves +3.71 / -1.50); unseen 25 orders +3.67 (halves +3.85 / +3.60), z 2.36: NOT clear (place grid 1,492 versions); same settings as XX-RC1, not tuned on place; strict fill has 1 order
+**Shortlist first** (reports/shortlist.md, updated 2026-12-16 17:17 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- BENCH-03: forward 272 of 100 **gate numbers met, needs Peter**, +£118.65, +4.4 per £100, halves +3.0 / +5.7, 10 days; unseen evidence 14,490 matches 2024-26, +1.7 (halves +0.2 / +3.0)
+- BENCH-11: forward 347 of 100 **gate numbers met, needs Peter**, +£27.60, +0.8 per £100, halves +0.7 / +0.9, 10 days; unseen evidence 20,765 matches 2024-26, +0.9 (halves +0.0 / +1.7)
+- M765-FB1: forward 93 of 100, +£72.95, +7.8 per £100, halves +3.1 / +12.5, 11 days; unseen evidence 4,875 matches 2024-26, +1.8
+- BENCH-01: forward 78 of 100, +£68.61, +8.8 per £100, halves +15.0 / +2.5, 10 days; unseen evidence 5,601 matches 2024-26, +1.0 (halves +2.4 / -0.2)
+- XX-RC1: forward 88 of 100, +£58.40, +1.4 per £100, halves +0.8 / +1.9, 9 days; unseen evidence recorded Smarkets+Betfair, 27 Nov-8 Dec (all the Smarkets racing we hold): choose 27 Nov-2 Dec 96 orders +1.24 per £100 (halves +0.95 / +1.90); unseen 3-8 Dec 46 orders +1.89 (halves +2.79 / +1.54), z 3.69 v luck line 2.62 typical / 3.21 high (2,424 versions, 30 shuffle worlds): CLEAR, but the GB/IE split was picked with the unseen days visible; strict fill (quote still there 30 s later) loses
+- XX-RC2: forward 48 of 100, +£26.54, +1.4 per £100, halves +0.8 / +2.0, 8 days; unseen evidence recorded place markets 27 Nov-7 Dec: choose 60 orders +2.43 per £100 (halves +3.71 / -1.50); unseen 25 orders +3.67 (halves +3.85 / +3.60), z 2.36: NOT clear (place grid 1,492 versions); same settings as XX-RC1, not tuned on place; strict fill has 1 order
 - M765-FB3: forward 2 of 100, -£20.00, -100.0 per £100, halves -100.0 / -100.0, 2 days; unseen evidence 148 matches 2024-26, +8.5 -> 790: tried 14,237 versions (opposite side, 0/1/2 ticks taken v offered, 25 exits, minute +-10, price band +-1, every league and pre-match shape, all 65 other map markets at the same minute and score) -> best chosen on 2019-23 then read on unseen 2024-26: over 1.5 lay minutes 55-59 at 0-0, priced 2.00-3.00, stop 40%, n 6,611, +2.0 per £100, halves +1.5 / +2.5, luck line 3.4 (not clear); the rule as frozen: unseen n 148, +12.8, halves +8.0 / +19.3, luck line 59.6 (not clear); offering instead of taking is worth at most +1.7 per £100 (every offer filled, history has no queue) -> STAYS ON PAPER (frozen, unchanged): no version chosen on 2019-23 beat it clearly on unseen data; its forward 1 order (-100.0) is too few to read. Job 794 promises, 14 Dec.
 - M765-FB2: forward 0 of 100, +£0.00, - per £100, halves - / -, 0 days; unseen evidence 894 matches 2024-26, +4.5
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
@@ -14,7 +14,7 @@
 - RAC-IP1: forward 109 of 100 **gate numbers met, needs Peter**, +£383.10, +33.2 per £100, halves +36.9 / +29.7, 5 days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
 - RAC-IP2: forward 204 of 100 **gate numbers met, needs Peter**, +£621.16, +23.6 per £100, halves +27.0 / +19.7, 5 days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 
-Search book: 6 rules on paper, 25 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 26 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -42,19 +42,19 @@ Search book: 6 rules on paper, 25 settled today; 0 promoted to the shortlist so 
 | football | 16:24 | Mérida U19 v CF Rayo Majadahonda U19 | Over 1.5 Goals | lay | taken | 1.30 | £5.00 | lost | -£1.50 | 67512 | trade | none \| - \| - |
 | football | 16:27 | Elche CF U19 v Penya Arrabal U19 | Over 1.5 Goals | lay | taken | 1.21 | £178.86 | lost | -£37.56 | 67512 | trade | none \| - \| - |
 | football | 16:31 | Al Mokawloon v Modern Sport FC | Under 2.5 Goals | back | taken | 1.23 | £50.00 | lost | -£50.00 | 924 | bet | LOW 15% (31s) \| - \| - |
-| football | 16:40 | Majees v Al Shabab | Under 2.5 Goals | back | taken | 1.23 | £48.67 | lost | -£48.67 | 924 | bet | not stamped yet |
-| football | 16:55 | Paris St-G v Mamelodi Sundowns | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | open | - | 67512 | trade | not stamped yet |
-| football | 16:57 | CA Osasuna U19 v CF Damm U19 | Over 1.5 Goals | lay | taken | 1.22 | £101.18 | open | - | 67512 | trade | not stamped yet |
+| football | 16:40 | Majees v Al Shabab | Under 2.5 Goals | back | taken | 1.23 | £48.67 | lost | -£48.67 | 924 | bet | NORMAL 24% (38s) \| - \| - |
+| football | 16:55 | Paris St-G v Mamelodi Sundowns | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | closed at 1.60, waiting for the result | - | 67512 | trade | none \| - \| - |
+| football | 16:57 | CA Osasuna U19 v CF Damm U19 | Over 1.5 Goals | lay | taken | 1.22 | £101.18 | lost | -£22.26 | 67512 | trade | none \| - \| - |
 
-Today's total: -£222.54 on 25 settled of 27 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£244.80 on 26 settled of 27 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£33.12, bank now £1,553.24, skipped 2,802.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£222.54 on 25 settled, £1,014 staked (-21.9 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,722.45 on 4,768 settled, £147,857 staked (-7.3 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£244.80 on 26 settled, £1,036 staked (-23.6 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,744.71 on 4,769 settled, £147,879 staked (-7.3 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£222.54 on 25 settled bets, each bet once.
+Search book day figure (body only, order 801): -£244.80 on 26 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
 | What lost | Bets | Per £100 | Why (from the stamps at the second of each order) | What has been changed |
 |---|---|---|---|---|
-| goals lay, in play | 1 | -100.0 | not enough stamped bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
+| goals lay, in play | 2 | -100.0 | not enough stamped bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-16; 223 since it started, 223 settled.
