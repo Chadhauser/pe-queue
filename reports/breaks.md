@@ -704,3 +704,4 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-15T13:20 BREAK: racing silent 6 hours on stream_ticks;
 2026-12-15T14:20 BREAK: racing silent 6 hours on stream_ticks;
 2026-12-15T15:20 BREAK: racing silent 6 hours on stream_ticks;
+2026-12-16T03:40 BREAK: shortlist: BENCH-11 gate numbers met: the auditor has no check of its own for this rule: no email until it has (nightly email, 795)
