@@ -1,4 +1,4 @@
-# Basket members (rule 825), forward beside test - 16 Dec 2026 04:42 UTC
+# Basket members (rule 825), forward beside test - 16 Dec 2026 05:18 UTC
 
 Golden check: UNVERIFIED (rule 799a: 20 of 140 live members rest on a test whose golden orders do not yet match the tape: game plans 819 22 of 24 on 12 days agree with the tape (20 members). Verified: combination search, football 24 of 24 on 14 days; combination search, greyhounds 24 of 24 on 5 days; first-half offers HTFH 28 of 28 on 10 days; HT-GOING-1 going/sire 24 of 24 on 6 days; in-play arm, football 24 of 24 on 6 days; in-play arm, greyhounds 24 of 24 on 6 days; in-play arm, racing 24 of 24 on 8 days; 811 line-ups 20 of 20 on 10 days; combination search, racing 24 of 24 on 21 days; combination search, tennis 24 of 24 on 6 days; vendor racing VR-A1 24 of 24 on 11 days).
 
@@ -38,7 +38,7 @@ Golden check: UNVERIFIED (rule 799a: 20 of 140 live members rest on a test whose
 | B825-131 | Football in play | ON PAPER | lay over 2.5 d2s hold: f_px=2-3 | 125, +13.9 | 184, +3.5 (+2.0 / +4.7) | £433 / £433 | 0 | - | £0 | 823 in-play arm watch list | verified |
 | B825-007 | Greyhounds | PROMOTED | back win at SP (limit 1+): trainer_g=cold & age_g=2 & rank1_g=2nd-3rd at 1 min | 244, +30.7 | 162, +17.6 (+5.6 / +28.5) | £2,744 / £432 | 45 | +35.6 | £79 | 816 combination search watch list | verified |
 | B825-114 | Football in play | ON PAPER | lay Under 2.5 Goals (OU25): while 0-0 at (10, 20, 30) min, price 3.5-5, all, exit goal/None/t75/30 | 136, +7.7 | 127, +7.1 (+7.1 / +7.1) | £414 / £414 | 6 | -6.9 | -£4 | 819 game plans (up on unseen days) | UNVERIFIED |
-| B825-096 | Horse racing in play | ON PAPER | back d2s hold: f_stage=early & f_band=5-20 & f_runs=1-2 runs held | 189, +61.2 | 123, +17.5 (+0.1 / +42.0) | £400 / £400 | 13 | -100.0 | -£75 | 823 in-play arm watch list | verified |
+| B825-096 | Horse racing in play | ON PAPER | back d2s hold: f_stage=early & f_band=5-20 & f_runs=1-2 runs held | 189, +61.2 | 123, +17.5 (+0.1 / +42.0) | £400 / £400 | 14 | -100.0 | -£85 | 823 in-play arm watch list | verified |
 | B825-122 | Greyhounds in play | PROMOTED | back at SP hold: f_pace_g=2nd-3rd best time & f_trainer_g=cold | 427, +36.2 | 331, +7.1 (+14.5 / +0.9) | £2,227 / £399 | 30 | +72.8 | £159 | 823 in-play arm watch list | verified |
 | B825-071 | Football in play | ON PAPER | lay Under 2.5 Goals (OU25): while 0-0 at (10, 20, 30) min, price 3.5-5, all, exit goal/0.2/t75/30 | 136, +7.7 | 117, +7.0 (+7.1 / +6.8) | £398 / £398 | 15 | +8.8 | £11 | 819 game plans (up on unseen days) | UNVERIFIED |
 | B825-086 | Greyhounds in play | ON PAPER | back at SP hold: f_grade_g=D sprint & f_pace_g=2nd-3rd best time & f_rank1_g=outsider at 1 min | 245, +72.0 | 183, +21.3 (+21.5 / +21.2) | £2,038 / £396 | 54 | -31.0 | -£125 | 823 in-play arm watch list | verified |
