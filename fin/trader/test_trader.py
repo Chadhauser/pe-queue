@@ -55,7 +55,7 @@ f.fail = True; check('12 account cannot be read: no new entries (fails closed)',
 # ---- rule five (wide-gap short) on invented shares: which it sells, how it closes, and what the record shows
 import datetime as dt, zoneinfo
 T.BOTS = os.path.join(TMP, 'bots'); T.SAFETY_ON = False; day = dt.date(2026, 1, 14); op = dt.datetime(2026, 1, 14, 9, 30, tzinfo=zoneinfo.ZoneInfo('America/New_York'))
-for fbook in ('k4_book.json', 'k7_book.json', 'g5_book.json'): json.dump({'open': [], 'closed': []}, open(os.path.join(T.BOTS, fbook), 'w'))
+for fbook in ('k4_book.json', 'k7_book.json', 'g5_book.json', 'g6_book.json'): json.dump({'open': [], 'closed': []}, open(os.path.join(T.BOTS, fbook), 'w'))
 names = ['AAA', 'BBB', 'CCC', 'DDD', 'EEE', 'FFF']
 T.universe = lambda: (names, {'FFF': ['2026-01-14']}); T.assets = lambda: {s: [True, s != 'EEE'] for s in names}; T.prev_closes = lambda u, d: {'AAA': 10.0, 'BBB': 10.0, 'CCC': 10.0, 'DDD': 2.3, 'EEE': 10.0, 'FFF': 10.0}
 opens = {'AAA': 10.8, 'BBB': 10.8, 'CCC': 10.3, 'DDD': 2.5, 'EEE': 11.2, 'FFF': 10.6}
@@ -78,4 +78,30 @@ r5 = dict(id='G5', status='live', name='Wide-gap short', book='g5', counts_from=
 tr = M.trades_of(r5, TMP)
 # record: signal price 10.80 x 46 = 496.80; spread bet charge 0.30% = 1.49; 13.80 - 1.49 = 12.31; out price worked back = 10.80 - 13.80/46 = 10.50
 check('15 the record charges the spread bet cost (12.31) and shows the right out price (10.50)', len(tr) == 1 and tr[0]['net'] == 12.31 and abs(tr[0]['px_out'] - 10.50) < 1e-9 and tr[0]['side'] == 'sell short', tr)
+# ---- the gap-down buy (16 Dec) on invented shares. Yesterday's closes and today's opens:
+#   GGG 10.00 -> 9.30 (-7%), thin: BUY.   HHH 10.00 -> 9.70 (-3%): gap too small.   III 10.00 -> 8.80 (-12%): gap too big.
+#   JJJ 10.00 -> 9.30 but trades $5m a day: too busy.   KKK 2.80 -> 2.60: under $3.   LLL 10.00 -> 9.20 (-8%) but not on the accepted list.
+#   MMM 20.00 -> 18.40 (-8%), thin: BUY, and ranked first (bigger fall).
+n6 = ['GGG', 'HHH', 'III', 'JJJ', 'KKK', 'LLL', 'MMM']; pc6 = dict(GGG=10.0, HHH=10.0, III=10.0, JJJ=10.0, KKK=2.8, LLL=10.0, MMM=20.0); op6 = dict(GGG=9.3, HHH=9.7, III=8.8, JJJ=9.3, KKK=2.6, LLL=9.2, MMM=18.4)
+T.ROOT = TMP; json.dump({s: dict(new_ok=s != 'LLL', short_ok=False) for s in n6}, open(os.path.join(TMP, 'research', 'ig', 'ig_us.json'), 'w'))
+T.universe = lambda: (n6, {}); T.assets = lambda: {s: [True, False] for s in n6}; T.prev_closes = lambda u, d: {s: pc6[s] for s in u}
+T.snapshots = lambda u: {s: {'latestTrade': {'p': op6[s], 't': '2026-01-14T14:30:30Z'}} for s in u}; T.official_gaps = lambda syms, d: {s: (op6[s], pc6[s]) for s in syms}
+T.prior_money = lambda syms, d: {s: (5e6 if s == 'JJJ' else 4e5) for s in syms}
+class Brk6(Brk):
+    def api(s, method, path, **kw):
+        if method == 'POST' and path == '/orders':
+            s.n += 1; j = kw['json']; px = {('GGG', 'buy'): 9.30, ('GGG', 'sell'): 9.60, ('MMM', 'buy'): 18.40, ('MMM', 'sell'): 18.00}[(j['symbol'], j['side'])]
+            o = dict(id=f'o{s.n}', symbol=j['symbol'], side=j['side'], qty=j['qty'], filled_qty=j['qty'], filled_avg_price=str(px), client_order_id=j['client_order_id']); s.orders[o['id']] = o; return 200, o
+        return Brk.api(s, method, path, **kw)
+b6 = Brk6(); T.api = b6.api; st6 = {}; T.g6_entry(st6, day, op); g = T.g6_book()
+check('16 gap-down buy takes only the two thin, accepted shares that opened 5 to 10% lower, biggest fall first (MMM 27 shares, GGG 53)', [(p['sym'], p['qty'], p['side']) for p in g['open']] == [('MMM', 27, 'buy'), ('GGG', 53, 'buy')], (g['open'], st6))
+T.position_qty = lambda s: {'GGG': 53.0, 'MMM': 27.0}[s]; T.g6_exit(st6, day); T.price_book(os.path.join(T.BOTS, 'g6_book.json')); g = T.g6_book(); res = {p['sym']: p['pnl_usd'] for p in g['closed']}
+# GGG bought 53 at 9.30, sold at 9.60: +15.90.   MMM bought 27 at 18.40, sold at 18.00: -10.80
+check('17 it sells both before the close; results +15.90 and -10.80 by hand', g['open'] == [] and res == {'GGG': 15.9, 'MMM': -10.8} and [o['side'] for o in b6.orders.values()] == ['buy', 'buy', 'sell', 'sell'], (res, g))
+r6 = dict(id='G6', status='live', name='Gap-down buy', book='g6', counts_from='2026-01-01', real_account_costs=dict(extra_round_trip_pct=0.30, commission_usd_round_trip=0.0, long_financing_pct_a_night=0.017, short_borrow_pct_a_night=0.005))
+tr = {x['sym']: x for x in M.trades_of(r6, TMP)}
+# record: GGG 9.30 x 53 = 492.90, charge 0.30% = 1.48 -> 15.90 - 1.48 = 14.42.   MMM 18.40 x 27 = 496.80, charge 1.49 -> -10.80 - 1.49 = -12.29. Same day: no financing.
+check('18 the record takes the spread bet charge off both (14.42 and -12.29), no financing on a same-day trade', tr['GGG']['net'] == 14.42 and tr['MMM']['net'] == -12.29 and tr['GGG']['side'] == 'buy' and tr['GGG']['nights'] == 0, tr)
+json.dump({}, open(os.path.join(TMP, 'research', 'ig', 'ig_us.json'), 'w')); json.dump({'open': [], 'closed': []}, open(os.path.join(T.BOTS, 'g6_book.json'), 'w')); b7 = Brk6(); T.api = b7.api; T.g6_entry({}, day, op)
+check('19 accepted-share list empty or unreadable: it buys nothing', T.g6_book()['open'] == [] and b7.n == 0)
 shutil.rmtree(TMP, ignore_errors=True); print(f'{ok}/{n} PASS')

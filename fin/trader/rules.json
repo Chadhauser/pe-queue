@@ -81,7 +81,7 @@
   },
   {
    "id": "L23a968",
-   "status": "live",
+   "status": "retired",
    "name": "Down yesterday, stronger than the market at 11:00, buy to the close",
    "book": "league:L23a968",
    "counts_from": "2026-11-27",
@@ -97,7 +97,8 @@
     "commission_usd_round_trip": 0.0,
     "long_financing_pct_a_night": 0.017,
     "short_borrow_pct_a_night": 0.005
-   }
+   },
+   "gate": "Retired 16 Dec 2026 at 46 trades: -262 after costs, -693 without its five best, second half -303. Its slot went to the gap-down buy found on the shares the real account accepts."
   },
   {
    "id": "G5",
@@ -140,6 +141,27 @@
     "short_borrow_pct_a_night": 0.005
    },
    "history": "No history pass of its own. It is the exact other side of the retired buy rule, which lost on 54 of 64 forward trades; judged on its own forward trades only."
+  },
+  {
+   "id": "G6",
+   "status": "live",
+   "name": "Buy at the open: thinly traded share opens 5% to 10% lower",
+   "book": "g6",
+   "counts_from": "2026-12-17",
+   "trades": "US small companies the spread bet firm accepts for new positions, yesterday's close $3 or more, average money traded under $2 million a day over the last 20 days",
+   "entry": "At the open, buy any that opens more than 5% and less than 10% below yesterday's official close; biggest falls first",
+   "size": "$500 a share, at most 10 a day",
+   "profit_target": "none",
+   "stop": "none",
+   "time_limit": "sold in the last five minutes before the close, same day; no entries on half days",
+   "real_account": "UK spread bet account: treated as betting, so tax free; no limit on money in or out",
+   "real_account_costs": {
+    "extra_round_trip_pct": 0.3,
+    "commission_usd_round_trip": 0.0,
+    "long_financing_pct_a_night": 0.017,
+    "short_borrow_pct_a_night": 0.005
+   },
+   "history": "16 Dec 2026 search on only the 681 accepted shares, 2021 to Nov 2026, at 0.90% a round trip: 1.80% kept a trade, 2.03% / 1.45% in the two halves, about 14 trades a month on 616 separate days. A shuffled control passed nothing."
   }
  ],
  "open_slots": 0,

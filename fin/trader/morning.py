@@ -18,7 +18,7 @@ def trades_of(rule, ST):
     def num(v):
         try: return float(v)
         except Exception: return None
-    if src in ('k4', 'g5'):                                                # these books keep the signal price and the result; where no fill prices are held, the out price is worked back from the result
+    if src in ('k4', 'g5', 'g6'):                                                # these books keep the signal price and the result; where no fill prices are held, the out price is worked back from the result
         closed = []
         for p in jl(os.path.join(ST, 'bots', src + '_book.json'), {}).get('closed', []):
             side = p.get('side', 'buy'); fi = num(p.get('entry')) or num(p.get('ref')); fo = num(p.get('exit'))
