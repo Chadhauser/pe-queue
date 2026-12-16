@@ -13,7 +13,7 @@
 - RAC-IP1: forward 109 of 100 **gate numbers met, needs Peter**, +£383.10, +33.2 per £100, halves +36.9 / +29.7, 5 days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
 - RAC-IP2: forward 204 of 100 **gate numbers met, needs Peter**, +£621.16, +23.6 per £100, halves +27.0 / +19.7, 5 days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 
-Search book: 6 rules on paper, 36 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 43 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -51,24 +51,26 @@ Search book: 6 rules on paper, 36 settled today; 0 promoted to the shortlist so 
 | football | 19:31 | ENPPI v El Geish | Under 2.5 Goals | back | taken | 1.11 | £50.00 | won | +£5.39 | 924 | bet | NORMAL 18% (59s) \| - \| - |
 | football | 19:56 | KFCO Beerschot Wilrijk v Club Brugge B | Over 1.5 Goals | lay | taken | 1.19 | £263.16 | lost | -£50.00 | 67512 | trade | LOW 5% (45s) \| -20.6 \| - |
 | football | 20:30 | Jagiellonia Bialystock v Pogon Szczecin | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | NORMAL 25% (55s) \| -3.0 \| - |
-| football | 20:43 | Southall v Raynes Park Vale | Over 1.5 Goals | lay | taken | 1.14 | £89.57 | closed at 1.49, waiting for the result | - | 67512 | trade | none \| - \| - |
+| football | 20:43 | Southall v Raynes Park Vale | Over 1.5 Goals | lay | taken | 1.14 | £89.57 | lost | -£10.09 | 67512 | trade | none \| - \| - |
 | football | 20:55 | Arosa FC v Atletico Madrid | Over 1.5 Goals | lay | taken | 1.16 | £312.50 | lost | -£50.00 | 67512 | trade | none \| - \| - |
-| football | 20:55 | Napoli v Fiorentina | Over 1.5 Goals | lay | taken | 1.19 | £263.16 | open | - | 67512 | trade | none \| - \| - |
-| football | 20:55 | Paris St-G (W) v Juventus FC (W) | Over 1.5 Goals | lay | taken | 1.26 | £192.31 | open | - | 67512 | trade | none \| - \| - |
-| football | 20:55 | Lyon (W) v BK Hacken (W) | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | open | - | 67512 | trade | none \| - \| - |
+| football | 20:55 | Napoli v Fiorentina | Over 1.5 Goals | lay | taken | 1.19 | £263.16 | lost | -£21.50 | 67512 | trade | none \| - \| - |
+| football | 20:55 | Paris St-G (W) v Juventus FC (W) | Over 1.5 Goals | lay | taken | 1.26 | £192.31 | won | +£188.46 | 67512 | trade | none \| - \| - |
+| football | 20:55 | Lyon (W) v BK Hacken (W) | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | lost | -£15.00 | 67512 | trade | none \| - \| - |
 | football | 20:56 | UE Sant Andreu v Valencia | Over 1.5 Goals | lay | taken | 1.22 | £227.27 | lost | -£50.00 | 67512 | trade | none \| - \| - |
-| football | 20:59 | Chapelton v Mount Pleasant FC | Over 1.5 Goals | lay | taken | 1.14 | £140.49 | open | - | 67512 | trade | none \| - \| - |
-| football | 21:00 | Crystal Palace v Sunderland | Under 2.5 Goals | back | taken | 1.21 | £50.00 | open | - | 924 | bet | NORMAL 25% (10s) \| -1.2 \| - |
+| football | 20:59 | Chapelton v Mount Pleasant FC | Over 1.5 Goals | lay | taken | 1.14 | £140.49 | lost | -£19.67 | 67512 | trade | none \| - \| - |
+| football | 21:00 | Crystal Palace v Sunderland | Under 2.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 924 | bet | NORMAL 25% (10s) \| -1.2 \| - |
+| football | 21:32 | Mirandes v Deportivo | Under 2.5 Goals | back | taken | 1.21 | £14.40 | lost | -£14.40 | 924 | bet | NORMAL 23% (18s) \| -1.7 \| - |
+| football | 22:00 | CF Acodetti U19 v Union Viera U19 | Over 1.5 Goals | lay | taken | 1.24 | £4.02 | open | - | 67512 | trade | not stamped yet |
 
-Today's total: -£395.85 on 36 settled of 42 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£33.12, bank now £1,553.24, skipped 2,812.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£395.85 on 36 settled, £1,405 staked (-28.2 per £100), 6 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,895.77 on 4,779 settled, £148,248 staked (-7.3 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£277.76 on 43 settled of 44 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£33.12, bank now £1,553.24, skipped 2,813.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£277.76 on 43 settled, £1,652 staked (-16.8 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,777.68 on 4,786 settled, £148,495 staked (-7.3 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£395.85 on 36 settled bets, each bet once.
+Search book day figure (body only, order 801): -£277.76 on 43 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
 | What lost | Bets | Per £100 | Why (from the stamps at the second of each order) | What has been changed |
 |---|---|---|---|---|
-| goals lay, in play | 6 | -95.4 | not enough stamped bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
+| goals lay, in play | 7 | -95.7 | not enough stamped bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-16; 223 since it started, 223 settled.
