@@ -1,7 +1,7 @@
 # Daily improver: fair price and goal signal (newest first, 14 days kept)
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £384 a month at £50 a bet, £397 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-16 04:43 UTC).
+**Shortlist first, what is live (paper only, real £0): £384 a month at £50 a bet, £397 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-16 05:45 UTC).
 
 - **BENCH-03**: £133 a month at £50 a bet, £136 uncapped; 263 of 100 forward paper orders, +4.3 per £100; gate numbers met, needs Peter. Lay first-half over 0.5 goals in play, minutes 30-34 when the score is 0-0, league all other...
 - **BENCH-11**: £100 a month at £50 a bet, £103 uncapped; 336 of 100 forward paper orders, +1.3 per £100; gate numbers met, needs Peter. Back first-half under 0.5 goals in play, minutes 30-34 when the score is 0-0, priced...
@@ -14,6 +14,61 @@
 - **RAC-IP2**: pounds a month not sized yet; 204 of 100 forward paper orders, +23.6 per £100; gate numbers met, needs Peter. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **L2-U25-LAYOFFER**: £1,320 a month at £50 a bet, £1,808 uncapped (its own lane's count, not in the total); 96 of 100 forward paper orders, +5.3 per £100. Three minutes after a football goal that puts one team a goal ahead, offer a lay of Under 2.5...
 <!-- shortlist first: end -->
+
+## 16 Dec 2026 - day 14 (rule 755 order)
+**Money: real £0; paper shortlist £384 a month at £50 a bet (£397 uncapped) if its edges hold (block above). My own work today put no new paper rule on; it kept better racing and greyhound fair prices (v2, below), which place no bet yet.** Who pays, racing and dogs: place-market layers and backers who price a place from the win price by habit. Our price now comes close to theirs (racing 80%, dogs 77% of the gap closed) but is still a little worse, so nobody pays us yet. Must-haves 1 and 5 apply to GV3, GV32 and the racing watch rule (below). Golden check today: 51 of 51 orders match the tape. Exchanges only (Betfair).
+**Nightly refine (order 769): ran clean, done 03:49 UTC** (32 football days to 15 Dec, 93 of 93 fair-value months, 26 map months, 25 racing and 19 tennis months mapped). 1,519 hills, none clear of luck. **Improvement tried, not kept:** goals a game in both sides' last six matches (job 811's hgf6/hga6/agf6/aga6, read from earlier matches) as an in-play match-odds input: a goal rate, not form. Unseen Jul 2024-Jun 2025: -0.04 thousandths (range -0.11 to +0.02, 27,476 matches); Jul 2025-Jun 2026: +0.01 (-0.06 to +0.08, 22,577). Level both years; only 28% of rows could be linked. Shuffled between matches it does the same (-0.01). Nothing confirmed, so nothing to freeze. Watch card unchanged.
+
+**Repaired today:**
+- **Basketball calibration had not run since 12 Dec.** It was killed for memory twice on 15 Dec: it held every other-exchange price row (up to 750,000 a day) in memory. It now keeps only rows with both sides quoted (the others never reached the comparison) and looks each event up once. Two date-type crashes this exposed are fixed too. Archive copy kept. It now runs to 16 Dec: 566 Betfair-to-other-exchange market pairs, up from 435.
+- **Tennis calibration was killed for memory at 05:09 UTC** on 1 Dec, the first tennis day to leave the live price table. Reading a moved day streamed the whole archive day (every sport) in large blocks, several times per run. Now each moved day's in-play tennis match-odds rows are cut out once into a small file (brief755/out/tick_cache; archive copy of tick_src.py kept). Known-answer test on 10 Dec (a day both live and archived): cache = archive = live, 161,394 rows for the day and 11,874 in a 2-hour window (bin/test_tick_src.py PASS). Cached: 27 Nov to 1 Dec. Tennis was re-run after the fix (see the table).
+- **Racing fair price v2 now shows in calibration.md** (build_reports reads a new out/cal_racing_tries.json; archive copy of build_reports.py kept).
+
+**Recording gaps: none in the seven sports.** Heartbeats 04:11 UTC (s755 stream, racing place), results 04:06. Every s755 market that started on 15 Dec has Betfair's result: football over/under 0.5, 1.5, 3.5 and 4.5: 102 of 102 each (2.5 is settled too: all 50 golden GV3/GV32 orders found Betfair's result), greyhounds 239 win + 237 place, racing 117 win + 97 place + 42 other place, basketball 53, cricket 11, darts 23, snooker 16, ice hockey 10, American football 3. Tennis results 1,737 markets. Golf: golf.bf recording (7 markets, last tick 5 min old); nothing settled on a Tuesday.
+
+**Calibration, every sport re-run to 15 Dec (BEATS / LEVEL / WORSE):**
+| sport | 16 Dec | 15 Dec | 3 Dec (day 1) |
+|---|---|---|---|
+| football fair price | 1 / 58 / 8 | 1 / 58 / 8 | 0 / 51 / 7 |
+| football goal signal | 54 / 21 / 1 | 52 / 23 / 1 | 31 / 11 / 0 |
+| tennis | 0 / 70 / 5 | 1 / 68 / 6 | 0 / 51 / 6 |
+| horse racing | 0 / 53 / 74 | 0 / 52 / 57 | 1 / 66 / 33 |
+| cricket | 1 / 21 / 19 | 1 / 21 / 19 | 0 / 3 / 19 |
+| golf | 0 / 10 / 12 | 0 / 10 / 12 | 0 / 4 / 12 |
+| greyhounds | 0 / 36 / 52 | 0 / 33 / 44 | 2 / 35 / 32 |
+| basketball | 1 / 37 / 0 | 0 / 38 / 0 | 0 / 29 / 2 |
+Horse racing and greyhounds gain their v2 rows (19 and 12; below). Against the market most are WORSE, which is why their WORSE counts rise; against the old price they win. Tennis's one BEATS row of 15 Dec (WTA set 1 winner) is level again: chance. Basketball's one BEATS row is about what chance gives. Goal signal: minute 0-15 is still WORSE for v3 (+0.0039); v3.2 is level there.
+
+**Back-test targets (top line of each list, judged on days after their dates):**
+- **Fair price, match odds minutes 60-75 (+31 worse than the price):** A3 (kept 14 Dec) holds. Against our stamped price on 11-15 Dec: -8.0 thousandths over all minutes (range -13.3 to -2.8, 400 matches); in the 60-75 bucket -8.0 (range -18.4 to +1.6, 271 matches), level. On 15 Dec alone it is level (24 matches). Against the market it is +0.45 (range -0.78 to +1.60): the market is the better in-play fair price, and A3 is that market. Nothing new to try here until the stamp itself changes.
+- **Goal signal, NORMAL, minutes 0-30, level score, "2.7 points too low":** on 9-15 Dec (413 matches) v3 said 20.4% and 21.8% came, so the gap is 1.4 points. v3.2 says 23.2% and overshoots by 1.4. The two bucket fixes from yesterday stay level with 15 Dec added (B1 -0.72, range -5.26 to +3.81). Nothing to change; v3.2 is the version in use.
+
+**Tried today: 7 new (162 since 2 Dec; at 1 in 20 about 8 false passes would be expected by luck). 2 kept: racing and greyhound fair price v2.**
+1-3. **Horse racing** (first sport in order with no BEATS row on the 15 Dec table, where tennis had one; tennis's own try, S4, is judged below; its worst family is the place market priced from the win market before the off, +0.0102 worse than the market). Job 813's recalibration, judged on our own recorded days (2,890 races, 27 Nov-16 Dec), which no fit had seen:
+ - **R1, KEPT as racing fair price v2:** power-Harville 0.8 from the win mid, then a logistic recalibration fitted on 674,104 overseas runners (Dec 2024-Sep 2026). Beats the old Harville price by 0.0083 (range 0.0063 to 0.0102), and on the second half of the days alone by 0.0086. Against the market it is now +0.0019 worse (range +0.0011 to +0.0026), was +0.0102. Level with the market in GB (506 races), Ireland, South Africa, 2-place and 4-place markets, and 15-30 minutes before the off. Still worse in Australia, France, NZ and 3-place markets. Most of the gain is the power 0.8 (alone -0.0079); the recalibration adds a little. Break test: best five races removed, still +0.0021 against the market (so no few races carry it).
+ - R2 (a slope per country and places paid): worse than R1 (+0.0035 against the market). R3 (the same recalibration fitted on our own first half): the same as R1. Not kept.
+4-6. **Greyhounds** (0 BEATS; next in order after racing; job 813 item 5). The same three tries, history = Betfair Australia dog races 2022 to 26 Nov 2026 (1.6 million runners), judged on our recorded days from 27 Nov (4,586 races, unseen):
+ - **R2, KEPT as greyhound fair price v2:** power-Harville 0.8, recalibrated with a slope per places paid (2 or 3). Beats the old Harville price by 0.0099 (range 0.0080 to 0.0119); second half of the days alone by 0.0105. Against the market +0.0029 worse (range +0.0020 to +0.0038), was +0.0128. Worse than the market in both Britain (2,413 races) and Australia (2,171). Best five races removed: still worse than the market (+0.0039 for R1).
+ - R1 (one slope): beats Harville by 0.0091, a little behind R2. R3 (fitted on our own first half): the same as R1. Not kept.
+7. **Refine: goal rate from the last six matches** (above): not kept.
+8. **Tennis S4 re-judge** (frozen 15 Dec): first unseen day (15 Dec, 24 matches): worse than the market (+0.0197, range +0.0053 to +0.0356), too few to judge (it needs 150). Straight sets came 30.6% of the time; S4 said 42.3%, the market 39.5%, our raw model 33.8%. The 10-14 Dec number reproduces exactly (-0.0044), so nothing drifted. It stays frozen; one day the wrong way after five the right way is not a verdict.
+
+**Signals:** v3 against the calibrated 1-second over/under 2.5 price: -0.0072, range -0.0090 to -0.0055, 1,555 matches, BEATS. v3.1: -0.0111, range -0.0125 to -0.0098, 1,650 matches, BEATS. **v3.2 on days its fit never saw (9-15 Dec): -0.0093, range -0.0114 to -0.0072, 755 matches, BEATS** (v3 on the same rows -0.0079). v3.2 BEATS at every minute band from 15 on and on HIGH and LOW calls; NORMAL and minutes 0-15 are level. The goal cache kept 11 older days from the archive copy (they have left the live price table), so the yardstick did not shrink. Break tests: today's break_goal re-run comes after tennis (see Already started); the 15 Dec breaks stand: shuffled outcomes go WORSE (+0.0164), best five removed -0.0066, the other half -0.0051, each week but one BEATS, price read 60 s late still BEATS (-0.0043).
+
+**Trades:** GV3-OU25-BACK (back Over 2.5 when v3 says 3% above fair, £10). 15 Dec: 88 taken, -£70.10; 20 offered, +£14.64. All 13 days: 1,557 taken, -10.4 per £100 (first half -£1,276, second -£341); 276 offered, -13.8 per £100. In pounds a month at the 13-day rate: about -£3,700 at £10 a bet, -£18,700 at £50 (the same uncapped). What lost: the signal beats the price, but by less than the spread plus 2% commission. It is 2.07 standard errors under its test (2.03 yesterday); at 3 it stops. Already turned over (lay side, offers, exits, narrowing): all lose or are level.
+**GV32-OU25-BACK, first forward day (15 Dec):** 74 taken, -£131.93 (-17.8 per £100); 16 offered, -£35.82. GV3 on the same day: -8.0 per £100. One day is far too few to choose between them (a single day's standard error is about 23 per £100). Replay 9-14 Dec stays -1.7 per £100 taken. Golden check: 25 of 25 GV3 and 25 of 25 GV32 orders on 15 Dec match the tape (price, money shown, spread, Betfair's result, profit). No lay at 5.0 or longer.
+**Racing in-play place lay at 2-3 (frozen 10 Dec, watch only):** 15 Dec, 1 order (one GB evening meeting); golden 1 of 1; it did not survive Betfair's 1.2 s delay, so £0. Since 6 Dec after the delay: about -£24 on 60 orders, about -£80 a month at £10 liability.
+
+**Rules:** none stopped, none restarted (STOPPED_755.txt unchanged, 27 lines). GV3 runs on: its split still BEATS (-0.0072). GV32 runs on: its split still BEATS (-0.0093). Racing and greyhound fair price v2 place no orders; no rule is built on them, as neither BEATS the market.
+
+**Next three, 17 Dec:**
+1. Racing and greyhound v2 on the in-play place rows, and the dogs' trap (box) number as an input, judged on unseen recorded days.
+2. GV32 against GV3 with more forward days; v3.2 on break_goal's shifted-time check.
+3. Tennis S4 until 150 new matches; football half-time fair price once the back-tester stores orders after 9 Dec (its stored orders still stop at 9 Dec).
+
+**Already started:** break_goal, the goal signal's break tests on all days to 15 Dec (brief755/logs/break_goal_d16.log), then a rebuild of calibration.md committed by itself (d16/after_break_d16.sh, log d16/after_break_d16.log). GV32 forward paper (d15/run_fwd_v32.sh, every 30 min after 07:00 UTC) beside GV3's own loop. The refine nightly runs after 02:30 UTC; the clinic runs on.
+
+**What I need from you: nothing.**
 
 ## 15 Dec 2026 - day 13 (rule 755 order)
 **Money: real £0; paper shortlist £1,205 a month at £50 a bet (£1,346 uncapped) if its edges hold (block above). My own work today added one paper row, GV32 (below); it is not in profit yet and adds £0 to that figure.** Who pays: on GV32, in-play over/under 2.5 quoters who price the next goal from the clock and score and miss what the goal signal sees. The signal beats their price, but on the replay not yet by more than the spread plus 2% commission. Must-haves 1 and 5 apply to GV3, GV32 and the racing test below. Golden check today: 35 of 35 orders match the tape. Exchanges only (Betfair).
