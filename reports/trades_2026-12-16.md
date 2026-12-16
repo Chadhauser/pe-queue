@@ -14,7 +14,7 @@
 - RAC-IP1: forward 109 of 100 **gate numbers met, needs Peter**, +£383.10, +33.2 per £100, halves +36.9 / +29.7, 5 days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
 - RAC-IP2: forward 204 of 100 **gate numbers met, needs Peter**, +£621.16, +23.6 per £100, halves +27.0 / +19.7, 5 days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 
-Search book: 6 rules on paper, 10 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 13 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -28,14 +28,14 @@ Search book: 6 rules on paper, 10 settled today; 0 promoted to the shortlist so 
 | football | 12:30 | Nam Dinh v Bac Ninh FC | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | NORMAL 23% (24s) \| -7.3 \| - |
 | football | 12:32 | Manila Digger FC v Buriram Utd | Under 2.5 Goals | back | taken | 1.16 | £32.46 | won | +£5.09 | 924 | bet | NORMAL 23% (15s) \| -4.1 \| - |
 | football | 12:55 | Pusamania Borneo FC v Ratchaburi | Over 1.5 Goals | lay | taken | 1.19 | £164.54 | lost | -£31.26 | 67512 | trade | none \| - \| - |
-| football | 13:35 | Muranga Seal v Kakamega Homeboyz | Under 2.5 Goals | back | taken | 1.18 | £50.00 | open | - | 924 | bet | NORMAL 22% (18s) \| - \| - |
-| football | 14:01 | Team FC v Haras El Hodood | Under 2.5 Goals | back | taken | 1.17 | £30.55 | open | - | 924 | bet | none \| - \| - |
-| football | 14:03 | El-Obour SC v Gomhoryet Shebin | Under 2.5 Goals | back | taken | 1.18 | £50.00 | open | - | 924 | bet | none \| - \| - |
-| football | 14:10 | Fanja v Al-Nasr | Under 2.5 Goals | back | taken | 1.13 | £50.00 | open | - | 924 | bet | not stamped yet |
+| football | 13:35 | Muranga Seal v Kakamega Homeboyz | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | NORMAL 22% (18s) \| - \| - |
+| football | 14:01 | Team FC v Haras El Hodood | Under 2.5 Goals | back | taken | 1.17 | £30.55 | won | +£5.09 | 924 | bet | none \| - \| - |
+| football | 14:03 | El-Obour SC v Gomhoryet Shebin | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | none \| - \| - |
+| football | 14:10 | Fanja v Al-Nasr | Under 2.5 Goals | back | taken | 1.13 | £50.00 | open | - | 924 | bet | NORMAL 21% (15s) \| - \| - |
 
-Today's total: -£0.68 on 10 settled of 14 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£22.05 on 13 settled of 14 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£33.12, bank now £1,553.24, skipped 2,792.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£0.68 on 10 settled, £419 staked (-0.2 per £100), 4 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,500.59 on 4,753 settled, £147,262 staked (-7.1 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£22.05 on 13 settled, £549 staked (+4.0 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,477.86 on 4,756 settled, £147,392 staked (-7.1 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£0.68 on 10 settled bets, each bet once.
+Search book day figure (body only, order 801): +£22.05 on 13 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-16; 223 since it started, 223 settled.
