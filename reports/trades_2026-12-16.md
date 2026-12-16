@@ -1,8 +1,8 @@
 # Paper trades 2026-12-16 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-16 14:07 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
-- BENCH-03: forward 267 of 100 **gate numbers met, needs Peter**, +£137.61, +5.2 per £100, halves +1.8 / +8.4, 10 days; unseen evidence 14,490 matches 2024-26, +1.7 (halves +0.2 / +3.0)
-- BENCH-11: forward 341 of 100 **gate numbers met, needs Peter**, +£56.33, +1.7 per £100, halves +0.6 / +2.7, 10 days; unseen evidence 20,765 matches 2024-26, +0.9 (halves +0.0 / +1.7)
+**Shortlist first** (reports/shortlist.md, updated 2026-12-16 15:13 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+- BENCH-03: forward 269 of 100 **gate numbers met, needs Peter**, +£148.65, +5.5 per £100, halves +2.3 / +8.8, 10 days; unseen evidence 14,490 matches 2024-26, +1.7 (halves +0.2 / +3.0)
+- BENCH-11: forward 344 of 100 **gate numbers met, needs Peter**, +£57.60, +1.7 per £100, halves +0.4 / +3.0, 10 days; unseen evidence 20,765 matches 2024-26, +0.9 (halves +0.0 / +1.7)
 - M765-FB1: forward 91 of 100, +£92.95, +10.2 per £100, halves +1.9 / +18.3, 11 days; unseen evidence 4,875 matches 2024-26, +1.8
 - BENCH-01: forward 76 of 100, +£88.61, +11.7 per £100, halves +14.0 / +9.4, 10 days; unseen evidence 5,601 matches 2024-26, +1.0 (halves +2.4 / -0.2)
 - XX-RC1: forward 85 of 100, +£53.99, +1.3 per £100, halves +0.7 / +1.8, 9 days; unseen evidence recorded Smarkets+Betfair, 27 Nov-8 Dec (all the Smarkets racing we hold): choose 27 Nov-2 Dec 96 orders +1.24 per £100 (halves +0.95 / +1.90); unseen 3-8 Dec 46 orders +1.89 (halves +2.79 / +1.54), z 3.69 v luck line 2.62 typical / 3.21 high (2,424 versions, 30 shuffle worlds): CLEAR, but the GB/IE split was picked with the unseen days visible; strict fill (quote still there 30 s later) loses
@@ -14,7 +14,7 @@
 - RAC-IP1: forward 109 of 100 **gate numbers met, needs Peter**, +£383.10, +33.2 per £100, halves +36.9 / +29.7, 5 days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
 - RAC-IP2: forward 204 of 100 **gate numbers met, needs Peter**, +£621.16, +23.6 per £100, halves +27.0 / +19.7, 5 days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 
-Search book: 6 rules on paper, 13 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 14 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -31,11 +31,14 @@ Search book: 6 rules on paper, 13 settled today; 0 promoted to the shortlist so 
 | football | 13:35 | Muranga Seal v Kakamega Homeboyz | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | NORMAL 22% (18s) \| - \| - |
 | football | 14:01 | Team FC v Haras El Hodood | Under 2.5 Goals | back | taken | 1.17 | £30.55 | won | +£5.09 | 924 | bet | none \| - \| - |
 | football | 14:03 | El-Obour SC v Gomhoryet Shebin | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | none \| - \| - |
-| football | 14:10 | Fanja v Al-Nasr | Under 2.5 Goals | back | taken | 1.13 | £50.00 | open | - | 924 | bet | NORMAL 21% (15s) \| - \| - |
+| football | 14:10 | Fanja v Al-Nasr | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | NORMAL 21% (15s) \| - \| - |
+| football | 14:55 | Odisha v Sporting Club Delhi | Over 1.5 Goals | lay | taken | 1.14 | £182.84 | open | - | 67512 | trade | none \| - \| - |
+| football | 15:25 | Al-Fateh (KSA) v Al-Kholood Club | Over 1.5 Goals | lay | taken | 1.23 | £217.39 | open | - | 67512 | trade | not stamped yet |
+| football | 15:27 | CD Roda U19 v FC Cartagena U19 | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | open | - | 67512 | trade | not stamped yet |
 
-Today's total: +£22.05 on 13 settled of 14 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£33.12, bank now £1,553.24, skipped 2,792.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£22.05 on 13 settled, £549 staked (+4.0 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,477.86 on 4,756 settled, £147,392 staked (-7.1 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: +£28.42 on 14 settled of 17 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£33.12, bank now £1,553.24, skipped 2,795.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£28.42 on 14 settled, £599 staked (+4.7 per £100), 3 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,471.49 on 4,757 settled, £147,442 staked (-7.1 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£22.05 on 13 settled bets, each bet once.
+Search book day figure (body only, order 801): +£28.42 on 14 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-16; 223 since it started, 223 settled.
