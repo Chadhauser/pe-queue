@@ -1,6 +1,6 @@
 # Morning list: financial trader (paper only)
 
-updated 2026-12-16 18:08 UTC
+updated 2026-12-16 20:09 UTC
 
 Frozen rules live: 5 of at most 5. Real money: OFF. Profit is after each rule's real-account costs.
 
@@ -18,6 +18,7 @@ Frozen rules live: 5 of at most 5. Real money: OFF. Profit is after each rule's 
 | rule | trades | profit per trade | win rate | worst loss | total after costs | without its five best | first half / second half |
 |---|---|---|---|---|---|---|---|
 | Five-day bounce | 124 of 200 | +12.92 | 49% | -450.68 | +1601.93 | -488.35 | +2492.68 / -890.75 |
+| Five-day bounce, only shares the spread bet firm accepts | 38 of 200 | +2.18 | 42% | -123.04 | +82.92 | -500.48 | +373.95 / -291.03 |
 | Gapped up and much stronger than the market at 12:30, buy overnight | 17 of 100 | -2.29 | 29% | -43.01 | -38.89 | -280.92 | -74.95 / +36.06 |
 | Down yesterday, stronger than the market at 11:00, buy to the close | 46 of 100 | -5.69 | 37% | -85.19 | -261.60 | -693.19 | +41.19 / -302.79 |
 | Sell at the open: jumped 5% or more after a very wide day | 1 of 100 | -41.26 | 0% | -41.26 | -41.26 | +0.00 | +0.00 / -41.26 |
