@@ -1,0 +1,7 @@
+tests: trader 22/22 PASS | robot 44/44 PASS | league 10/10 PASS
+switches: {"ORB": false, "ORB_SPY": false, "ORB_IWM": false, "M7B": false, "K2": false, "K4": true, "E1S": false, "K7": true, "K7_NO_NEW": true, "G5": true, "G6": true}
+frozen rules live: [('K4', 'Five-day bounce'), ('Ld4a100', 'Gapped up and much stronger than the market at 12:30, buy overnight'), ('G5', 'Sell at the open: jumped 5% or more after a very wide day'), ('Mfe5b4f', 'Big gap up and flat since, sell short at 09:35'), ('G6', 'Buy at the open: thinly trade
+league rules the robot will run: ['Ld4a100', 'Mfe5b4f']
+accepted small companies: 681 | money-traded figure read for 681 | under $2m a day (the rule can trade these): 73 | examples: [('ACIC', 1902195), ('ACRE', 1942635), ('ACTG', 705303), ('AEF', 961194)]
+official prior closes readable for 681 of 681
+exit=0 secs=210
