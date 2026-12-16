@@ -32,13 +32,14 @@ Search book: 6 rules on paper, 14 settled today; 0 promoted to the shortlist so 
 | football | 14:01 | Team FC v Haras El Hodood | Under 2.5 Goals | back | taken | 1.17 | £30.55 | won | +£5.09 | 924 | bet | none \| - \| - |
 | football | 14:03 | El-Obour SC v Gomhoryet Shebin | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | none \| - \| - |
 | football | 14:10 | Fanja v Al-Nasr | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | NORMAL 21% (15s) \| - \| - |
-| football | 14:55 | Odisha v Sporting Club Delhi | Over 1.5 Goals | lay | taken | 1.14 | £182.84 | open | - | 67512 | trade | none \| - \| - |
-| football | 15:25 | Al-Fateh (KSA) v Al-Kholood Club | Over 1.5 Goals | lay | taken | 1.23 | £217.39 | open | - | 67512 | trade | not stamped yet |
-| football | 15:27 | CD Roda U19 v FC Cartagena U19 | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | open | - | 67512 | trade | not stamped yet |
+| football | 14:55 | Odisha v Sporting Club Delhi | Over 1.5 Goals | lay | taken | 1.14 | £182.84 | closed at 1.61, waiting for the result | - | 67512 | trade | none \| - \| - |
+| football | 15:25 | Al-Fateh (KSA) v Al-Kholood Club | Over 1.5 Goals | lay | taken | 1.23 | £217.39 | open | - | 67512 | trade | none \| - \| - |
+| football | 15:27 | CD Roda U19 v FC Cartagena U19 | Over 1.5 Goals | lay | taken | 1.18 | £277.78 | open | - | 67512 | trade | none \| - \| - |
+| football | 15:40 | Al-Shabab (KSA) v NEOM Sports Club | Over 1.5 Goals | lay | taken | 1.21 | £238.10 | open | - | 67512 | trade | none \| - \| - |
 
-Today's total: +£28.42 on 14 settled of 17 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£33.12, bank now £1,553.24, skipped 2,795.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£28.42 on 14 settled, £599 staked (+4.7 per £100), 3 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,471.49 on 4,757 settled, £147,442 staked (-7.1 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: +£28.42 on 14 settled of 18 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£33.12, bank now £1,553.24, skipped 2,796.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£28.42 on 14 settled, £599 staked (+4.7 per £100), 4 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,471.49 on 4,757 settled, £147,442 staked (-7.1 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): +£28.42 on 14 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-16; 223 since it started, 223 settled.

@@ -1,4 +1,4 @@
-# Forward paper - Wednesday 16 December 2026, 15:38 UTC
+# Forward paper - Wednesday 16 December 2026, 16:10 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-16 15:13 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - BENCH-03: forward 269 of 100 **gate numbers met, needs Peter**, +£148.65, +5.5 per £100, halves +2.3 / +8.8, 10 days; unseen evidence 14,490 matches 2024-26, +1.7 (halves +0.2 / +3.0)
@@ -31,8 +31,8 @@ Stopped by rule 799 (forward far below its test; whole test family; records kept
 | Way | Label | Who pays | Bar | Orders | Settled | Profit | First half | Second half |
 |---|---|---|---|---|---|---|---|---|
 | 924: On Betfair, in football over or under 2.5 goals markets, back every selection rated a 80-90% chance in the last third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 182 | 182 | +£257.45 | +£159.45 | +£98.01 |
-| 67512 (same bets as way 69585): On Betfair, in football over or under 1.5 goals markets, lay a selection rated a 80-90% chance in the middle third of play and back it again in the last third of play. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 43 | 40 | -£493.78 | -£159.44 | -£334.33 |
-| 69585: On Betfair, in football over or under 1.5 goals markets, lay every selection rated a 80-90% chance in the middle third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 43 | 40 | -£568.21 | -£187.38 | -£380.83 |
+| 67512 (same bets as way 69585): On Betfair, in football over or under 1.5 goals markets, lay a selection rated a 80-90% chance in the middle third of play and back it again in the last third of play. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 44 | 40 | -£493.78 | -£159.44 | -£334.33 |
+| 69585: On Betfair, in football over or under 1.5 goals markets, lay every selection rated a 80-90% chance in the middle third of play and hold it to the result. | candidate | Goal-line markets are priced from the match odds by formula and backers of goals over-pay for them. | 100 | 44 | 40 | -£568.21 | -£187.38 | -£380.83 |
 | 11857: In football match result markets kicking off between 11:00 and 14:00, lay the side that drew more money on its earlier matches two minutes before the start and hold it to the result. | candidate | Match-result punters over-react to early play and to big names, so prices in this band are a little wrong. | 100 | 15 | 15 | -£280.22 | -£218.53 | -£61.69 |
 | 2600 (same bets as way 4101): On Matchbook, in football match odds markets, lay a selection rated a 30-40% chance 2 minutes before and back it again in the first third of play. | candidate | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 100 | 0 | 0 | £0.00 | - | - |
 | 4101: On Matchbook, in football match odds markets, lay a selection rated a 30-40% chance 2 minutes before and back it again in the last third of play. | candidate | Not known: no plain reason yet who loses this money; reported as a number, not as an edge. | 100 | 0 | 0 | £0.00 | - | - |
