@@ -1,29 +1,30 @@
-# Trader's desk (rule 824): 15 Dec 2026
-**Bottom line: nothing live. £0 a month on paper from desk rules, forward record £0. 15 ideas written in three days, 15 tested once, 0 cleared (chance alone: about 0.3). One on watch: D015, laying fancied horses back from a long break (about £99 a month on its test, t 1.1).** Paper/research only; no order call; nothing in /root/pe-real.
-Data health: archive tape to 14 Dec 23:59; racing60 to 14 Dec; tennis score feed live. Gaps: still no greyhound prices on any tape. NEW: the 2019-26 one-minute football grid has no Betfair result for most of Jul-Sep 2026, so those matches are settled from prices that miss goals. Its price-read score also puts late goals on the wrong side in about 1 in 5 late-lead triggers. Both are corrected in today's tests (below) and reported to the grid's owner here.
-Watched Monday 14 Dec: 109 football matches, 33 races, 47 tennis matches; 30 events in pe-desk/out/watch_2026-12-14.md. Football tested on the 2019-26 grid (Betfair-settled bets only; no order book there, so filled one tick worse and money on offer not checked). Racing tested on Sporting Life rides joined to Betfair SP files, Jan 2024-Sep 2026. Golden orders 20/20 for all five.
+# Trader's desk (rules 824 + 839): 16 Dec 2026
+**Bottom line: nothing live and £0 a month from desk rules (forward record £0). Tonight's map of where the price was wrong (8,122 matches with real scores) found nothing beyond chance: 8 strong-looking spots against about 14 expected by luck alone. Tonight's one plan, "Back The Draw At 80 When 2-2", is written, frozen and WAITING. Its replay on the season it never saw made +2.9 per £100 (t 0.5): not yet.** Paper/research only; no order call; nothing in /root/pe-real.
+Data health: one-minute Betfair files Aug 2024-Jun 2026, paired to API-Football goals and red cards (27 leagues, about 780 of 1,000 matches a month). 19 wrong pairs out of 16,560 were found against Betfair's own result and dropped. No money on offer in these files, so the stake the market would take is unknown here.
+Context used: score, minute, time since last goal, red cards, kick-off favourite. Not used tonight: form, line-ups, the goal signal and fair price (rule 839 pauses form/shape back-tests as bets; adding the goal signal as a map dimension is a next step).
 
-## Today's 5 ideas (written 05:07 UTC, before any test)
-1. D011: back a famous club under 1.50 at kick-off, hold. Reason: "oppose the hype" layers plus short prices being slightly too long. Owed from D008.
-   **DROPPED**: 514 bets on months D008 never saw. They won 76.7% v 78.6% implied (-2.9 per £100, t -1.2). Yesterday's "under 1.5 wins more" slice was luck. 790: laying them +1.5 per £100, t 0.2: priced right.
-2. D012: back the leader after a late consolation goal (2-goal lead cut to 1 from minute 75), hold. Reason: panic layers after the goal.
-   **DROPPED**: 1,427 bets: leaders held 79.8% v 81.6% implied (-2.7 per £100, t -2.0, both halves down). The comeback is slightly under-priced, the opposite of my reason. Before the two data fixes it showed a false +£79k.
-3. D013: lay a 1.30-1.70 favourite that trails by one at half-time, hold. Reason: fans back big sides to come back at the break.
-   **DROPPED**: 379 bets: came back 32.4% v 33.3% implied (t -0.1). 790: backing them instead is also flat. Priced right.
-4. D014: lay the Under at 85+ when one side leads by two (Under 1.10-1.30). Reason: dead games bring late goals at both ends.
-   **DROPPED**: 10,636 bets: a goal came in 18.3% v 18.6% implied (t -1.5). Backing the Under loses too (t -3.5): both sides just pay the spread and 2%.
-5. D015: racing GB/IE: lay at Betfair SP a horse back from 180+ days off whose SP is under 4.0, hold. Reason: SP money reads old form, not fitness.
-   **WATCH (re-judge 22 Dec)**: 161 bets, +7.5 per £100, t 1.1, both halves up (+£422 / +£181). Won 32.9% v 38.2% implied. Only 186 days of form history held so far.
+## The map (rule 839's one job)
+- Built on the trader's own one-minute loader and clock, with real goal times instead of goals guessed from prices. Prices are filled one tick worse than the print, with 2% commission. Data: pe-desk/data/map839, tools/map839.py and rank839.py.
+- Choosing year Aug 2024-Jun 2025: 426,000 priced moments in 1,190 cells. 8 cells are 2 standard errors up with both halves up; chance alone would give about 14. None clears the luck line (t 4.10). At this level of detail the late-game football prices are fair.
+- Fault found in the trader's training ground. Its one-minute fill cancels an order if a goal comes before the next minute print. That throws away the goals that beat no-goal bets. Lay Over the next line from minute 55: +1.4 per £100 with its fill, -1.6 with an honest one. Back the draw when level from minute 70: +4.0 against +2.0. That replay orders the WAITING queue, so no-goal plans are ranked too high. The builder should fix it; I did not touch the trader's code.
 
-## 3 most interesting things on the tape
-- The worst-priced racing money on Monday was in-running backers of all-weather leaders who folded: Lady Milton 4.6 to 1.50, Butterfly Beach 5.6 to 1.51, Port Of London 1.56; all lost. Yet D001 (lay 1.5-2.0 in running) lost, so the cue has to be run style, not price.
-- Football's late-game prices held up again on 7 years: late leaders, dead games and trailing favourites are all within 2 points of fair. The edge is not in the obvious late swings.
-- Atalanta v Genoa: £50k traded on Under 2.5 at 1.16-1.24 in stoppage at 2-0, then 3-0. Watching it, it looked like lazy money; over 10,636 such games it was fair.
+## Tonight's plan (one only, written at 05:11 UTC before its replay)
+D016 Back The Draw At 80 When 2-2 (plans/Back_The_Draw_At_80_When_2_2, hash 0aa27372, queue 24, WAITING): at 80 minutes, 2-2, back the draw with £50 and hold it.
+Reason: four goals make the game look open, so late-winner money prices the last ten minutes on the match's own goal rate, while both sides on a point play for it.
+Chosen on: 294 bets +12.9 per £100, t 2.2, both halves up. It was not clear of the luck line.
+Replayed once on Jul 2025-Jun 2026: 253 bets (21 a month), won 61.7% against 60.0% implied, +2.9 per £100, t 0.53, halves -£190 / +£561, about £31 a month. 4 of 4 bets hand-checked against raw prints, real goals and Betfair's result.
+Rule 790: laying the draw instead loses -3.9. At 85 minutes +6.2 (t 1.0), at 75 minutes +0.3. At 1-1 -2.6, at 0-0 +1.3. Where it wins: away side favourite at kick-off, +29.0 on 84 bets (t 2.6). I found that after the test, so it can only be a new plan on a later night. The trader's own replay of D016 is queued (gym/requests).
 
-## Tomorrow I will watch
-Tuesday's midweek tape (Champions League-type money v Monday's), all-weather in-running leaders with their Sporting Life run style beside the price, and the place market when a leader folds.
+## 3 most interesting things in the map
+- Backing Over on the next goals line within 5 minutes of a goal: +3.1 per £100 on 3,927 bets (t 1.85). The only "after a goal" lean, and the engine has no "minutes since the last goal" term yet.
+- Laying the away side once it is down to 10 men (prices under 5.0): +21.4 per £100 on 378 bets (t 1.55). Backing a 10-man side loses heavily at every price.
+- Draws when level late: honest fills halved the apparent edge. 0-0 and 1-1 are fair; only 2-2 leaned, and that did not hold up on the unseen season.
+
+## Tomorrow
+Rank the map on both seasons (2024-26) and judge on Jul-Dec 2026 and the one-second tape (with money on offer). Top candidates: next-goal Over just after a goal, or lay the 10-man away side. Both need an engine term (minutes since last goal; red cards) before they can be frozen. I will ask the builder rather than write a plan the trader cannot run.
+I did not read yesterday's one-second tape event by event tonight. The map took the run; rule 839 puts it first.
 
 What I need from you: nothing.
-Started unasked: a racing test that joins Sporting Life form to Betfair SP history (99.9% result agreement), which other racing ideas can reuse. Found and fixed the two grid-data faults above, which would have shown false profits for any late-goal rule.
-Next obvious thing not yet done: tell the grid's owner (/root/pe-sports/playbook764) to load Betfair's Jul-Sep 2026 results and check its score reading. Any rule chosen there on 2026 months may be wrong.
-Where I disagree or it is already covered: rule 805e asks every football test to use the goal signal and fair price, but the 2019-26 grid holds neither, so today's football tests used price, score and minute only. Rule 799's golden orders cannot catch a wrong score on the grid, because the settlement is right even when the trigger is wrong. I caught it from the impossible prices.
+Started unasked: replaced the trader's price-read goals with real goal times from API-Football for the map (the price-read goals agree with Betfair on only about half the matches, mostly low-scoring ones). Measured the training ground's fill fault above.
+Next obvious thing not yet done: the builder should fix the training ground's one-minute fill, re-rank the WAITING queue, and add "minutes since last goal" and "red cards" to the engine's entry conditions.
+Where I disagree or it is already covered: rule 839 says the top moments become frozen plans, but the map's top cells are no better than chance, so a nightly plan will often be a coin-flip. I write it anyway because WAITING costs nothing and the unseen replay judges it. D016 should not take a slot.
