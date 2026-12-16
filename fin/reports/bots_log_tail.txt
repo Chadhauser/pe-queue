@@ -1,4 +1,3 @@
-2026-12-14 15:50:14 K4 exit ZUMZ
 2026-12-14 15:50:16 K4 exit INBK
 2026-12-14 15:50:17 K4 exit PHAT
 2026-12-14 15:50:19 K4 exit CDZI
@@ -58,3 +57,4 @@
 2026-12-16 15:55:04 G5 exit KODK
 2026-12-16 15:58:02 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-16 15:58:03 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-16 15:58:04 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
