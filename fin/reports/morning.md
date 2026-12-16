@@ -1,10 +1,10 @@
 # Morning list: financial trader (paper only)
 
-updated 2026-12-16 15:00 UTC
+updated 2026-12-16 16:06 UTC
 
 Frozen rules live: 5 of at most 5. Real money: OFF. Profit is after each rule's real-account costs.
 
-## Trades closed on 2026-12-16: 10, total -251.93
+## Trades closed on 2026-12-16: 11, total -302.49
 
 | what | rule | in | out | held | profit after costs |
 |---|---|---|---|---|---|
@@ -18,6 +18,7 @@ Frozen rules live: 5 of at most 5. Real money: OFF. Profit is after each rule's 
 | buy 4 CAT | Big gap up and flat since, buy at 09:35 | 551.08 | 547.08 | same day, stopped out | -20.42 |
 | buy 46 INTC | Big gap up and flat since, buy at 09:35 | 54.18 | 53.19 | same day, stopped out | -50.51 |
 | buy 3 MU | Big gap up and flat since, buy at 09:35 | 795.99 | 780.54 | same day, stopped out | -51.11 |
+| buy 55 TQQQ | Big gap up and flat since, buy at 09:35 | 44.62 | 43.79 | same day, stopped out | -50.56 |
 
 ## Each rule, on its own forward trades
 
@@ -25,7 +26,7 @@ Frozen rules live: 5 of at most 5. Real money: OFF. Profit is after each rule's 
 |---|---|---|---|---|---|---|---|
 | Five-day bounce | 124 of 200 | +12.92 | 49% | -450.68 | +1601.93 | -488.35 | +2492.68 / -890.75 |
 | Gapped up and much stronger than the market at 12:30, buy overnight | 17 of 100 | -2.29 | 29% | -43.01 | -38.89 | -280.92 | -74.95 / +36.06 |
-| Big gap up and flat since, buy at 09:35 | 63 of 100 | -15.71 | 16% | -53.38 | -989.93 | -1197.24 | -286.12 / -703.81 |
+| Big gap up and flat since, buy at 09:35 | 64 of 100 | -16.26 | 16% | -53.38 | -1040.49 | -1247.80 | -301.21 / -739.28 |
 | Down yesterday, stronger than the market at 11:00, buy to the close | 46 of 100 | -5.69 | 37% | -85.19 | -261.60 | -693.19 | +41.19 / -302.79 |
 | Sell at the open: jumped 5% or more after a very wide day | 1 of 100 | -41.26 | 0% | -41.26 | -41.26 | +0.00 | +0.00 / -41.26 |
 
