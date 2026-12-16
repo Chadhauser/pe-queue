@@ -1,4 +1,4 @@
-# Watch card — Tue 15 Dec 2026 (built 16:30 UK)
+# Watch card — Wed 16 Dec 2026 (built 09:30 UK)
 
 Paper only, no trade instructions. Biggest games by money matched on Betfair (we hold no TV listings). The machine answers every question itself at its moment from our live figures; Peter's answer is logged beside it: `record_eye.py answer <team> <Q> yes|no`.
 
@@ -8,40 +8,40 @@ Paper only, no trade instructions. Biggest games by money matched on Betfair (we
 - **QHT_00** at half-time, if 0-0: has it been open, real chances at both ends? Yes: over 1.5 landed 52% v 44% priced, +22.7.
 *Comes back* = avoided defeat after conceding first; *folds* = failed to win after scoring first; *late* = share of goals after 75 min.
 
-## Man City v Bradford — 20:00 UK, English Football League Cup, £130,754
-- **Form v price:** Man City 92% v 85%, draw 6% v 10%, Bradford 2% v 5% (form v price). Price rates Man City 7 pts below form.
-- **In play (2 seasons):** Man City comes back 36%, folds 28%, late goals 19% for / 24% against. Bradford comes back 31%, folds 25%, late goals 22% for / 20% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Man City on top at 25 min? · QHT_LEVEL if level at half-time, has Man City made clearly the better chances? · QHT_00 if 0-0, open game?
+## Crystal Palace v Sunderland — 19:30 UK, English Football League Cup, £39,378
+- **Form v price:** Crystal Palace 36% v 47%, draw 29% v 26%, Sunderland 36% v 26% (form v price). Price rates Crystal Palace 12 pts above form — the kind of gap where the priced side has beaten even its price.
+- **In play (2 seasons):** Crystal Palace comes back 39%, folds 44%, late goals 27% for / 24% against. Sunderland comes back 38%, folds 34%, late goals 26% for / 18% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Crystal Palace on top at 25 min? · QHT_LEVEL if level at half-time, has Crystal Palace made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Bologna v Palermo — 20:00 UK, Italian Coppa Italia, £27,572
-- **Form v price:** Bologna 61% v 59%, draw 23% v 23%, Palermo 16% v 19% (form v price). Price rates Palermo 3 pts above form.
-- **In play (2 seasons):** Bologna comes back 45%, folds 33%, late goals 18% for / 22% against. Palermo comes back 52%, folds 22%, late goals 20% for / 25% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Bologna on top at 25 min? · QHT_LEVEL if level at half-time, has Bologna made clearly the better chances? · QHT_00 if 0-0, open game?
+## Mirandes v Deportivo — 20:00 UK, Spanish Copa del Rey, £27,804
+- **Form v price:** Mirandes 29% v 22%, draw 29% v 27%, Deportivo 42% v 51% (form v price). Price rates Deportivo 9 pts above form.
+- **In play (2 seasons):** Mirandes comes back 12%, folds 32%, late goals 8% for / 19% against. Deportivo comes back 46%, folds 38%, late goals 26% for / 23% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Deportivo on top at 25 min? · QHT_LEVEL if level at half-time, has Deportivo made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Barnsley v MK Dons — 19:45 UK, English Sky Bet League 1, £19,513
-- **Form v price:** Barnsley 31% v 31%, draw 27% v 24%, MK Dons 42% v 45% (form v price). Price rates MK Dons 2 pts above form.
-- **In play (2 seasons):** Barnsley comes back 29%, folds 44%, late goals 19% for / 23% against. MK Dons comes back 42%, folds 33%, late goals 21% for / 24% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is MK Dons on top at 25 min? · QHT_LEVEL if level at half-time, has MK Dons made clearly the better chances? · QHT_00 if 0-0, open game?
+## Liverpool v Bournemouth — 20:00 UK, English Football League Cup, £26,932
+- **Form v price:** Liverpool 42% v 48%, draw 29% v 25%, Bournemouth 29% v 27% (form v price). Price rates Liverpool 6 pts above form.
+- **In play (2 seasons):** Liverpool comes back 43%, folds 25%, late goals 23% for / 29% against. Bournemouth comes back 52%, folds 40%, late goals 26% for / 22% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Liverpool on top at 25 min? · QHT_LEVEL if level at half-time, has Liverpool made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Doncaster v Oxford Utd — 19:45 UK, English Sky Bet League 1, £14,256
-- **Form v price:** Doncaster 28% v 30%, draw 26% v 26%, Oxford Utd 47% v 44% (form v price). Price rates Oxford Utd 3 pts below form.
-- **In play (2 seasons):** Doncaster comes back 25%, folds 32%, late goals 27% for / 22% against. Oxford Utd comes back 32%, folds 39%, late goals 22% for / 18% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Oxford Utd on top at 25 min? · QHT_LEVEL if level at half-time, has Oxford Utd made clearly the better chances? · QHT_00 if 0-0, open game?
+## CF Rayo Majadahonda v Osasuna — 20:00 UK, Spanish Copa del Rey, £11,836
+- **Form v price:** CF Rayo Majadahonda 49% v 18%, draw 28% v 26%, Osasuna 24% v 56% (form v price). Price rates Osasuna 32 pts above form — the kind of gap where the priced side has beaten even its price.
+- **In play (2 seasons):** CF Rayo Majadahonda comes back 36%, folds 42%, late goals 16% for / 25% against. Osasuna comes back 38%, folds 42%, late goals 33% for / 23% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Osasuna on top at 25 min? · QHT_LEVEL if level at half-time, has Osasuna made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Peterborough v Notts Co — 19:45 UK, English Sky Bet League 1, £6,305
-- **Form v price:** Peterborough 33% v 38%, draw 29% v 28%, Notts Co 38% v 34% (form v price). Price rates Peterborough 5 pts above form.
-- **In play (2 seasons):** Peterborough comes back 24%, folds 38%, late goals 25% for / 18% against. Notts Co comes back 36%, folds 25%, late goals 24% for / 23% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Peterborough on top at 25 min? · QHT_LEVEL if level at half-time, has Peterborough made clearly the better chances? · QHT_00 if 0-0, open game?
+## Napoli v Fiorentina — 20:00 UK, Italian Coppa Italia, £5,037
+- **Form v price:** Napoli 60% v 57%, draw 24% v 22%, Fiorentina 15% v 20% (form v price). Price rates Fiorentina 5 pts above form.
+- **In play (2 seasons):** Napoli comes back 43%, folds 23%, late goals 17% for / 26% against. Fiorentina comes back 37%, folds 45%, late goals 17% for / 17% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Napoli on top at 25 min? · QHT_LEVEL if level at half-time, has Napoli made clearly the better chances? · QHT_00 if 0-0, open game?
 
-## Colchester v Port Vale — 19:45 UK, English Sky Bet League 2, £4,614
-- **Form v price:** Colchester 37% v 27%, draw 29% v 28%, Port Vale 34% v 45% (form v price). Price rates Port Vale 11 pts above form — the kind of gap where the priced side has beaten even its price.
-- **In play (2 seasons):** Colchester comes back 40%, folds 30%, late goals 21% for / 33% against. Port Vale comes back 29%, folds 24%, late goals 21% for / 23% against. (All teams: comes back 33%, folds 33%, late 23%.)
-- **Watch:** Q25 is Port Vale on top at 25 min? · QHT_LEVEL if level at half-time, has Port Vale made clearly the better chances? · QHT_00 if 0-0, open game?
+## Girona v Alaves — 18:00 UK, Spanish Copa del Rey, £3,777
+- **Form v price:** Girona 25% v 34%, draw 27% v 27%, Alaves 48% v 39% (form v price). Price rates Girona 10 pts above form.
+- **In play (2 seasons):** Girona comes back 34%, folds 43%, late goals 29% for / 28% against. Alaves comes back 37%, folds 42%, late goals 27% for / 27% against. (All teams: comes back 33%, folds 33%, late 23%.)
+- **Watch:** Q25 is Alaves on top at 25 min? · QHT_LEVEL if level at half-time, has Alaves made clearly the better chances? · QHT_00 if 0-0, open game?
 
 
 *Value per question is a first estimate from 1,634 top-five-league matches (Aug 2024 - May 2026, shot-by-shot expected goals, Betfair last traded prices at that minute): ideas, not money. The score sheet (football_form.eye_calls) measures it on real prices from today.*
 
-## Golden times (766, frozen 2026-12-05 15:30 UTC; built 16:15 UTC; paper only)
+## Golden times (766, frozen 2026-12-05 15:30 UTC; built 09:00 UTC; paper only)
 
 Golden check: golden orders 43 of 43 (rule 799a: fwd766: 43 of 43 on 9 days, checked 2026-12-14).
 
@@ -49,7 +49,23 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 
 **UNCONFIRMED: at real one-second prices (21 Nov-4 Dec) these windows lost: dead-time Under -4.9 per £100 on 363, golden Over -4.3 on 497. Watch only, no paper rule; measured nightly in reports/golden_forward.md.**
 
-**Zaragoza v Barcelona** 20:00 UTC, Spanish Copa del Rey (favourite 88%, over 2.5 86%)
+**Crystal Palace v Sunderland** 19:30 UTC, English Football League Cup (favourite 47%, over 2.5 53%)
+| window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
+|---|---|---|---|---|---|---|
+| 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
+| 66-70 min, next 15 | two+ | GOLDEN | 41% | 41% | back next-goal Over at 1.71 or more | £4.03 per £10 if no goal (traded out); £10 if held to full time |
+| 71-75 min, next 15 | two+ | GOLDEN | 42% | 41% | back next-goal Over at 1.89 or more | £5.43 per £10 if no goal (traded out); £10 if held to full time |
+| 76-80 min, next 10 | two+ | GOLDEN | 30% | 30% | back next-goal Over at 2.23 or more | £4.65 per £10 if no goal (traded out); £10 if held to full time |
+| 81-85 min, next 5 | two+ | GOLDEN | 17% | 17% | back next-goal Over at 2.87 or more | £3.27 per £10 if no goal (traded out); £10 if held to full time |
+| 86-90 min, next 15 | 0-0 | DEAD | 17% | 25% | back next-goal Under at 1.26 or more, hold to the end | £10 if a goal comes (history: 17% of the time) |
+| 86-90 min, next 15 | level | DEAD | 20% | 25% | back next-goal Under at 1.31 or more, hold to the end | £10 if a goal comes (history: 20% of the time) |
+| 86-90 min, next 15 | one goal | DEAD | 22% | 25% | back next-goal Under at 1.35 or more, hold to the end | £10 if a goal comes (history: 22% of the time) |
+| added time after 90 min, next 15 | 0-0 | DEAD | 9% | 16% | back next-goal Under at 1.15 or more, hold to the end | £10 if a goal comes (history: 9% of the time) |
+| added time after 90 min, next 15 | level | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
+| added time after 90 min, next 15 | one goal | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
+| added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
+
+**Paris St-G v Mamelodi Sundowns** 16:00 UTC, FIFA Intercontinental Cup (favourite 89%, over 2.5 74%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
@@ -66,24 +82,71 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
-**Man City v Bradford** 20:00 UTC, English Football League Cup (favourite 84%, over 2.5 74%)
+**Mirandes v Deportivo** 20:00 UTC, Spanish Copa del Rey (favourite 50%, over 2.5 55%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
-| 61-65 min, next 15 | two+ | GOLDEN | 46% | 45% | back next-goal Over at 1.46 or more | £3.02 per £10 if no goal (traded out); £10 if held to full time |
+| 66-70 min, next 15 | two+ | GOLDEN | 41% | 41% | back next-goal Over at 1.71 or more | £4.03 per £10 if no goal (traded out); £10 if held to full time |
+| 71-75 min, next 15 | two+ | GOLDEN | 42% | 41% | back next-goal Over at 1.89 or more | £5.43 per £10 if no goal (traded out); £10 if held to full time |
+| 76-80 min, next 10 | two+ | GOLDEN | 30% | 30% | back next-goal Over at 2.23 or more | £4.65 per £10 if no goal (traded out); £10 if held to full time |
+| 81-85 min, next 5 | two+ | GOLDEN | 17% | 17% | back next-goal Over at 2.87 or more | £3.27 per £10 if no goal (traded out); £10 if held to full time |
+| 86-90 min, next 15 | 0-0 | DEAD | 17% | 25% | back next-goal Under at 1.26 or more, hold to the end | £10 if a goal comes (history: 17% of the time) |
+| 86-90 min, next 15 | level | DEAD | 20% | 25% | back next-goal Under at 1.31 or more, hold to the end | £10 if a goal comes (history: 20% of the time) |
+| 86-90 min, next 15 | one goal | DEAD | 22% | 25% | back next-goal Under at 1.35 or more, hold to the end | £10 if a goal comes (history: 22% of the time) |
+| added time after 90 min, next 15 | 0-0 | DEAD | 9% | 16% | back next-goal Under at 1.15 or more, hold to the end | £10 if a goal comes (history: 9% of the time) |
+| added time after 90 min, next 15 | level | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
+| added time after 90 min, next 15 | one goal | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
+| added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
+
+**Liverpool v Bournemouth** 20:00 UTC, English Football League Cup (favourite 48%, over 2.5 62%)
+| window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
+|---|---|---|---|---|---|---|
+| 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
 | 66-70 min, next 15 | two+ | GOLDEN | 47% | 46% | back next-goal Over at 1.55 or more | £3.96 per £10 if no goal (traded out); £10 if held to full time |
 | 71-75 min, next 15 | two+ | GOLDEN | 47% | 45% | back next-goal Over at 1.71 or more | £5.37 per £10 if no goal (traded out); £10 if held to full time |
 | 76-80 min, next 10 | two+ | GOLDEN | 35% | 33% | back next-goal Over at 2.00 or more | £4.61 per £10 if no goal (traded out); £10 if held to full time |
 | 81-85 min, next 5 | two+ | GOLDEN | 19% | 18% | back next-goal Over at 2.65 or more | £3.28 per £10 if no goal (traded out); £10 if held to full time |
-| 86-90 min, next 15 | 0-0 | DEAD | 18% | 25% | back next-goal Under at 1.29 or more, hold to the end | £10 if a goal comes (history: 18% of the time) |
+| 86-90 min, next 15 | 0-0 | DEAD | 17% | 25% | back next-goal Under at 1.26 or more, hold to the end | £10 if a goal comes (history: 17% of the time) |
 | 86-90 min, next 15 | level | DEAD | 24% | 25% | back next-goal Under at 1.38 or more, hold to the end | £10 if a goal comes (history: 24% of the time) |
 | 86-90 min, next 15 | one goal | DEAD | 25% | 25% | back next-goal Under at 1.39 or more, hold to the end | £10 if a goal comes (history: 25% of the time) |
-| added time after 90 min, next 15 | 0-0 | DEAD | 10% | 16% | back next-goal Under at 1.17 or more, hold to the end | £10 if a goal comes (history: 10% of the time) |
-| added time after 90 min, next 15 | level | DEAD | 12% | 16% | back next-goal Under at 1.19 or more, hold to the end | £10 if a goal comes (history: 12% of the time) |
+| added time after 90 min, next 15 | 0-0 | DEAD | 9% | 16% | back next-goal Under at 1.15 or more, hold to the end | £10 if a goal comes (history: 9% of the time) |
+| added time after 90 min, next 15 | level | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
 | added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
-| added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
+| added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 
-**Bologna v Palermo** 20:00 UTC, Italian Coppa Italia (favourite 59%, over 2.5 57%)
+**G-Osaka v Kashiwa** 10:00 UTC, Japanese J League (favourite 50%, over 2.5 55%)
+| window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
+|---|---|---|---|---|---|---|
+| 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
+| 66-70 min, next 15 | two+ | GOLDEN | 41% | 41% | back next-goal Over at 1.71 or more | £4.03 per £10 if no goal (traded out); £10 if held to full time |
+| 71-75 min, next 15 | two+ | GOLDEN | 42% | 41% | back next-goal Over at 1.89 or more | £5.43 per £10 if no goal (traded out); £10 if held to full time |
+| 76-80 min, next 10 | two+ | GOLDEN | 30% | 30% | back next-goal Over at 2.23 or more | £4.65 per £10 if no goal (traded out); £10 if held to full time |
+| 81-85 min, next 5 | two+ | GOLDEN | 17% | 17% | back next-goal Over at 2.87 or more | £3.27 per £10 if no goal (traded out); £10 if held to full time |
+| 86-90 min, next 15 | 0-0 | DEAD | 17% | 25% | back next-goal Under at 1.26 or more, hold to the end | £10 if a goal comes (history: 17% of the time) |
+| 86-90 min, next 15 | level | DEAD | 20% | 25% | back next-goal Under at 1.31 or more, hold to the end | £10 if a goal comes (history: 20% of the time) |
+| 86-90 min, next 15 | one goal | DEAD | 22% | 25% | back next-goal Under at 1.35 or more, hold to the end | £10 if a goal comes (history: 22% of the time) |
+| added time after 90 min, next 15 | 0-0 | DEAD | 9% | 16% | back next-goal Under at 1.15 or more, hold to the end | £10 if a goal comes (history: 9% of the time) |
+| added time after 90 min, next 15 | level | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
+| added time after 90 min, next 15 | one goal | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
+| added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
+
+**Kashima v FC Machida** 10:00 UTC, Japanese J League (favourite 40%, over 2.5 44%)
+| window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
+|---|---|---|---|---|---|---|
+| 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
+| 66-70 min, next 15 | two+ | GOLDEN | 39% | 38% | back next-goal Over at 1.77 or more | £4.12 per £10 if no goal (traded out); £10 if held to full time |
+| 71-75 min, next 15 | two+ | GOLDEN | 34% | 34% | back next-goal Over at 2.22 or more | £5.54 per £10 if no goal (traded out); £10 if held to full time |
+| 76-80 min, next 10 | two+ | GOLDEN | 25% | 25% | back next-goal Over at 2.67 or more | £4.73 per £10 if no goal (traded out); £10 if held to full time |
+| 81-85 min, next 5 | two+ | GOLDEN | 13% | 13% | back next-goal Over at 3.59 or more | £3.29 per £10 if no goal (traded out); £10 if held to full time |
+| 86-90 min, next 15 | 0-0 | DEAD | 16% | 25% | back next-goal Under at 1.25 or more, hold to the end | £10 if a goal comes (history: 16% of the time) |
+| 86-90 min, next 15 | level | DEAD | 20% | 25% | back next-goal Under at 1.31 or more, hold to the end | £10 if a goal comes (history: 20% of the time) |
+| 86-90 min, next 15 | one goal | DEAD | 19% | 25% | back next-goal Under at 1.30 or more, hold to the end | £10 if a goal comes (history: 19% of the time) |
+| added time after 90 min, next 15 | 0-0 | DEAD | 8% | 16% | back next-goal Under at 1.15 or more, hold to the end | £10 if a goal comes (history: 8% of the time) |
+| added time after 90 min, next 15 | level | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
+| added time after 90 min, next 15 | one goal | DEAD | 10% | 16% | back next-goal Under at 1.17 or more, hold to the end | £10 if a goal comes (history: 10% of the time) |
+| added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
+
+**CF Rayo Majadahonda v Osasuna** 20:00 UTC, Spanish Copa del Rey (favourite 56%, over 2.5 54%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
@@ -99,39 +162,74 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
-**Barnsley v MK Dons** 19:45 UTC, English Sky Bet League 1 (favourite 44%, over 2.5 65%)
+**UE Sant Andreu v Valencia** 20:00 UTC, Spanish Copa del Rey (favourite 53%, over 2.5 51%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
+| 66-70 min, next 15 | two+ | GOLDEN | 38% | 38% | back next-goal Over at 1.80 or more | £4.10 per £10 if no goal (traded out); £10 if held to full time |
+| 71-75 min, next 15 | two+ | GOLDEN | 38% | 38% | back next-goal Over at 2.01 or more | £5.47 per £10 if no goal (traded out); £10 if held to full time |
+| 76-80 min, next 10 | two+ | GOLDEN | 28% | 28% | back next-goal Over at 2.40 or more | £4.65 per £10 if no goal (traded out); £10 if held to full time |
+| 81-85 min, next 5 | two+ | GOLDEN | 15% | 15% | back next-goal Over at 3.16 or more | £3.27 per £10 if no goal (traded out); £10 if held to full time |
+| 86-90 min, next 15 | 0-0 | DEAD | 18% | 25% | back next-goal Under at 1.29 or more, hold to the end | £10 if a goal comes (history: 18% of the time) |
+| 86-90 min, next 15 | level | DEAD | 21% | 25% | back next-goal Under at 1.33 or more, hold to the end | £10 if a goal comes (history: 21% of the time) |
+| 86-90 min, next 15 | one goal | DEAD | 21% | 25% | back next-goal Under at 1.33 or more, hold to the end | £10 if a goal comes (history: 21% of the time) |
+| added time after 90 min, next 15 | 0-0 | DEAD | 10% | 16% | back next-goal Under at 1.17 or more, hold to the end | £10 if a goal comes (history: 10% of the time) |
+| added time after 90 min, next 15 | level | DEAD | 12% | 16% | back next-goal Under at 1.19 or more, hold to the end | £10 if a goal comes (history: 12% of the time) |
+| added time after 90 min, next 15 | one goal | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
+| added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
+
+**Lyon (W) v BK Hacken (W)** 20:00 UTC, UEFA Women's Champions League (favourite 96%, over 2.5 86%)
+| window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
+|---|---|---|---|---|---|---|
+| 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
+| 61-65 min, next 15 | two+ | GOLDEN | 46% | 45% | back next-goal Over at 1.46 or more | £3.02 per £10 if no goal (traded out); £10 if held to full time |
 | 66-70 min, next 15 | two+ | GOLDEN | 47% | 46% | back next-goal Over at 1.55 or more | £3.96 per £10 if no goal (traded out); £10 if held to full time |
 | 71-75 min, next 15 | two+ | GOLDEN | 47% | 45% | back next-goal Over at 1.71 or more | £5.37 per £10 if no goal (traded out); £10 if held to full time |
 | 76-80 min, next 10 | two+ | GOLDEN | 35% | 33% | back next-goal Over at 2.00 or more | £4.61 per £10 if no goal (traded out); £10 if held to full time |
 | 81-85 min, next 5 | two+ | GOLDEN | 19% | 18% | back next-goal Over at 2.65 or more | £3.28 per £10 if no goal (traded out); £10 if held to full time |
-| 86-90 min, next 15 | 0-0 | DEAD | 17% | 25% | back next-goal Under at 1.26 or more, hold to the end | £10 if a goal comes (history: 17% of the time) |
+| 86-90 min, next 15 | 0-0 | DEAD | 18% | 25% | back next-goal Under at 1.29 or more, hold to the end | £10 if a goal comes (history: 18% of the time) |
 | 86-90 min, next 15 | level | DEAD | 24% | 25% | back next-goal Under at 1.38 or more, hold to the end | £10 if a goal comes (history: 24% of the time) |
 | 86-90 min, next 15 | one goal | DEAD | 25% | 25% | back next-goal Under at 1.39 or more, hold to the end | £10 if a goal comes (history: 25% of the time) |
-| added time after 90 min, next 15 | 0-0 | DEAD | 9% | 16% | back next-goal Under at 1.15 or more, hold to the end | £10 if a goal comes (history: 9% of the time) |
-| added time after 90 min, next 15 | level | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
+| added time after 90 min, next 15 | 0-0 | DEAD | 10% | 16% | back next-goal Under at 1.17 or more, hold to the end | £10 if a goal comes (history: 10% of the time) |
+| added time after 90 min, next 15 | level | DEAD | 12% | 16% | back next-goal Under at 1.19 or more, hold to the end | £10 if a goal comes (history: 12% of the time) |
 | added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
-| added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
+| added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
-**Doncaster v Oxford Utd** 19:45 UTC, English Sky Bet League 1 (favourite 44%, over 2.5 57%)
+**Arosa FC v Atletico Madrid** 20:00 UTC, Spanish Copa del Rey (favourite 89%, over 2.5 74%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
+| 61-65 min, next 15 | two+ | GOLDEN | 46% | 45% | back next-goal Over at 1.46 or more | £3.02 per £10 if no goal (traded out); £10 if held to full time |
+| 66-70 min, next 15 | two+ | GOLDEN | 47% | 46% | back next-goal Over at 1.55 or more | £3.96 per £10 if no goal (traded out); £10 if held to full time |
+| 71-75 min, next 15 | two+ | GOLDEN | 47% | 45% | back next-goal Over at 1.71 or more | £5.37 per £10 if no goal (traded out); £10 if held to full time |
+| 76-80 min, next 10 | two+ | GOLDEN | 35% | 33% | back next-goal Over at 2.00 or more | £4.61 per £10 if no goal (traded out); £10 if held to full time |
+| 81-85 min, next 5 | two+ | GOLDEN | 19% | 18% | back next-goal Over at 2.65 or more | £3.28 per £10 if no goal (traded out); £10 if held to full time |
+| 86-90 min, next 15 | 0-0 | DEAD | 18% | 25% | back next-goal Under at 1.29 or more, hold to the end | £10 if a goal comes (history: 18% of the time) |
+| 86-90 min, next 15 | level | DEAD | 24% | 25% | back next-goal Under at 1.38 or more, hold to the end | £10 if a goal comes (history: 24% of the time) |
+| 86-90 min, next 15 | one goal | DEAD | 25% | 25% | back next-goal Under at 1.39 or more, hold to the end | £10 if a goal comes (history: 25% of the time) |
+| added time after 90 min, next 15 | 0-0 | DEAD | 10% | 16% | back next-goal Under at 1.17 or more, hold to the end | £10 if a goal comes (history: 10% of the time) |
+| added time after 90 min, next 15 | level | DEAD | 12% | 16% | back next-goal Under at 1.19 or more, hold to the end | £10 if a goal comes (history: 12% of the time) |
+| added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
+| added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
+
+**Nam Dinh v Bac Ninh FC** 11:00 UTC, Vietnamese V-League (favourite 69%, over 2.5 54%)
+| window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
+|---|---|---|---|---|---|---|
+| 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
+| 61-65 min, next 15 | two+ | GOLDEN | 46% | 45% | back next-goal Over at 1.46 or more | £3.02 per £10 if no goal (traded out); £10 if held to full time |
 | 66-70 min, next 15 | two+ | GOLDEN | 41% | 41% | back next-goal Over at 1.71 or more | £4.03 per £10 if no goal (traded out); £10 if held to full time |
 | 71-75 min, next 15 | two+ | GOLDEN | 42% | 41% | back next-goal Over at 1.89 or more | £5.43 per £10 if no goal (traded out); £10 if held to full time |
 | 76-80 min, next 10 | two+ | GOLDEN | 30% | 30% | back next-goal Over at 2.23 or more | £4.65 per £10 if no goal (traded out); £10 if held to full time |
 | 81-85 min, next 5 | two+ | GOLDEN | 17% | 17% | back next-goal Over at 2.87 or more | £3.27 per £10 if no goal (traded out); £10 if held to full time |
-| 86-90 min, next 15 | 0-0 | DEAD | 17% | 25% | back next-goal Under at 1.26 or more, hold to the end | £10 if a goal comes (history: 17% of the time) |
-| 86-90 min, next 15 | level | DEAD | 20% | 25% | back next-goal Under at 1.31 or more, hold to the end | £10 if a goal comes (history: 20% of the time) |
+| 86-90 min, next 15 | 0-0 | DEAD | 18% | 25% | back next-goal Under at 1.29 or more, hold to the end | £10 if a goal comes (history: 18% of the time) |
+| 86-90 min, next 15 | level | DEAD | 21% | 25% | back next-goal Under at 1.33 or more, hold to the end | £10 if a goal comes (history: 21% of the time) |
 | 86-90 min, next 15 | one goal | DEAD | 22% | 25% | back next-goal Under at 1.35 or more, hold to the end | £10 if a goal comes (history: 22% of the time) |
-| added time after 90 min, next 15 | 0-0 | DEAD | 9% | 16% | back next-goal Under at 1.15 or more, hold to the end | £10 if a goal comes (history: 9% of the time) |
-| added time after 90 min, next 15 | level | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
+| added time after 90 min, next 15 | 0-0 | DEAD | 10% | 16% | back next-goal Under at 1.17 or more, hold to the end | £10 if a goal comes (history: 10% of the time) |
+| added time after 90 min, next 15 | level | DEAD | 12% | 16% | back next-goal Under at 1.19 or more, hold to the end | £10 if a goal comes (history: 12% of the time) |
 | added time after 90 min, next 15 | one goal | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
-| added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
+| added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
-**FC Cartagena v Sevilla** 20:00 UTC, Spanish Copa del Rey (favourite 61%, over 2.5 64%)
+**Napoli v Fiorentina** 20:00 UTC, Italian Coppa Italia (favourite 57%, over 2.5 62%)
 | window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
 |---|---|---|---|---|---|---|
 | 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
@@ -147,130 +245,4 @@ Windows found on 2019-2023 history, confirmed on 2024-2026 (never used to pick),
 | added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 | added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
 
-**CE Europa v Malaga** 18:00 UTC, Spanish Copa del Rey (favourite 43%, over 2.5 57%)
-| window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
-|---|---|---|---|---|---|---|
-| 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
-| 66-70 min, next 15 | two+ | GOLDEN | 41% | 41% | back next-goal Over at 1.71 or more | £4.03 per £10 if no goal (traded out); £10 if held to full time |
-| 71-75 min, next 15 | two+ | GOLDEN | 42% | 41% | back next-goal Over at 1.89 or more | £5.43 per £10 if no goal (traded out); £10 if held to full time |
-| 76-80 min, next 10 | two+ | GOLDEN | 30% | 30% | back next-goal Over at 2.23 or more | £4.65 per £10 if no goal (traded out); £10 if held to full time |
-| 81-85 min, next 5 | two+ | GOLDEN | 17% | 17% | back next-goal Over at 2.87 or more | £3.27 per £10 if no goal (traded out); £10 if held to full time |
-| 86-90 min, next 15 | 0-0 | DEAD | 17% | 25% | back next-goal Under at 1.26 or more, hold to the end | £10 if a goal comes (history: 17% of the time) |
-| 86-90 min, next 15 | level | DEAD | 20% | 25% | back next-goal Under at 1.31 or more, hold to the end | £10 if a goal comes (history: 20% of the time) |
-| 86-90 min, next 15 | one goal | DEAD | 22% | 25% | back next-goal Under at 1.35 or more, hold to the end | £10 if a goal comes (history: 22% of the time) |
-| added time after 90 min, next 15 | 0-0 | DEAD | 9% | 16% | back next-goal Under at 1.15 or more, hold to the end | £10 if a goal comes (history: 9% of the time) |
-| added time after 90 min, next 15 | level | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
-| added time after 90 min, next 15 | one goal | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
-| added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
 
-**Zamora v Betis** 18:00 UTC, Spanish Copa del Rey (favourite 70%, over 2.5 63%)
-| window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
-|---|---|---|---|---|---|---|
-| 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
-| 61-65 min, next 15 | two+ | GOLDEN | 46% | 45% | back next-goal Over at 1.46 or more | £3.02 per £10 if no goal (traded out); £10 if held to full time |
-| 66-70 min, next 15 | two+ | GOLDEN | 47% | 46% | back next-goal Over at 1.55 or more | £3.96 per £10 if no goal (traded out); £10 if held to full time |
-| 71-75 min, next 15 | two+ | GOLDEN | 47% | 45% | back next-goal Over at 1.71 or more | £5.37 per £10 if no goal (traded out); £10 if held to full time |
-| 76-80 min, next 10 | two+ | GOLDEN | 35% | 33% | back next-goal Over at 2.00 or more | £4.61 per £10 if no goal (traded out); £10 if held to full time |
-| 81-85 min, next 5 | two+ | GOLDEN | 19% | 18% | back next-goal Over at 2.65 or more | £3.28 per £10 if no goal (traded out); £10 if held to full time |
-| 86-90 min, next 15 | 0-0 | DEAD | 18% | 25% | back next-goal Under at 1.29 or more, hold to the end | £10 if a goal comes (history: 18% of the time) |
-| 86-90 min, next 15 | level | DEAD | 24% | 25% | back next-goal Under at 1.38 or more, hold to the end | £10 if a goal comes (history: 24% of the time) |
-| 86-90 min, next 15 | one goal | DEAD | 25% | 25% | back next-goal Under at 1.39 or more, hold to the end | £10 if a goal comes (history: 25% of the time) |
-| added time after 90 min, next 15 | 0-0 | DEAD | 10% | 16% | back next-goal Under at 1.17 or more, hold to the end | £10 if a goal comes (history: 10% of the time) |
-| added time after 90 min, next 15 | level | DEAD | 12% | 16% | back next-goal Under at 1.19 or more, hold to the end | £10 if a goal comes (history: 12% of the time) |
-| added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
-| added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
-
-**Omonia FC Aradippou v Omonia** 17:00 UTC, Cypriot 1st Division (favourite 82%, over 2.5 63%)
-| window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
-|---|---|---|---|---|---|---|
-| 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
-| 61-65 min, next 15 | two+ | GOLDEN | 46% | 45% | back next-goal Over at 1.46 or more | £3.02 per £10 if no goal (traded out); £10 if held to full time |
-| 66-70 min, next 15 | two+ | GOLDEN | 47% | 46% | back next-goal Over at 1.55 or more | £3.96 per £10 if no goal (traded out); £10 if held to full time |
-| 71-75 min, next 15 | two+ | GOLDEN | 47% | 45% | back next-goal Over at 1.71 or more | £5.37 per £10 if no goal (traded out); £10 if held to full time |
-| 76-80 min, next 10 | two+ | GOLDEN | 35% | 33% | back next-goal Over at 2.00 or more | £4.61 per £10 if no goal (traded out); £10 if held to full time |
-| 81-85 min, next 5 | two+ | GOLDEN | 19% | 18% | back next-goal Over at 2.65 or more | £3.28 per £10 if no goal (traded out); £10 if held to full time |
-| 86-90 min, next 15 | 0-0 | DEAD | 18% | 25% | back next-goal Under at 1.29 or more, hold to the end | £10 if a goal comes (history: 18% of the time) |
-| 86-90 min, next 15 | level | DEAD | 24% | 25% | back next-goal Under at 1.38 or more, hold to the end | £10 if a goal comes (history: 24% of the time) |
-| 86-90 min, next 15 | one goal | DEAD | 25% | 25% | back next-goal Under at 1.39 or more, hold to the end | £10 if a goal comes (history: 25% of the time) |
-| added time after 90 min, next 15 | 0-0 | DEAD | 10% | 16% | back next-goal Under at 1.17 or more, hold to the end | £10 if a goal comes (history: 10% of the time) |
-| added time after 90 min, next 15 | level | DEAD | 12% | 16% | back next-goal Under at 1.19 or more, hold to the end | £10 if a goal comes (history: 12% of the time) |
-| added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
-| added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
-
-**Concordia Chiajna v CSA Steaua Bucuresti** 17:00 UTC, Romanian Liga II (favourite 45%, over 2.5 60%)
-| window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
-|---|---|---|---|---|---|---|
-| 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
-| 66-70 min, next 15 | two+ | GOLDEN | 41% | 41% | back next-goal Over at 1.71 or more | £4.03 per £10 if no goal (traded out); £10 if held to full time |
-| 71-75 min, next 15 | two+ | GOLDEN | 42% | 41% | back next-goal Over at 1.89 or more | £5.43 per £10 if no goal (traded out); £10 if held to full time |
-| 76-80 min, next 10 | two+ | GOLDEN | 30% | 30% | back next-goal Over at 2.23 or more | £4.65 per £10 if no goal (traded out); £10 if held to full time |
-| 81-85 min, next 5 | two+ | GOLDEN | 17% | 17% | back next-goal Over at 2.87 or more | £3.27 per £10 if no goal (traded out); £10 if held to full time |
-| 86-90 min, next 15 | 0-0 | DEAD | 17% | 25% | back next-goal Under at 1.26 or more, hold to the end | £10 if a goal comes (history: 17% of the time) |
-| 86-90 min, next 15 | level | DEAD | 20% | 25% | back next-goal Under at 1.31 or more, hold to the end | £10 if a goal comes (history: 20% of the time) |
-| 86-90 min, next 15 | one goal | DEAD | 22% | 25% | back next-goal Under at 1.35 or more, hold to the end | £10 if a goal comes (history: 22% of the time) |
-| added time after 90 min, next 15 | 0-0 | DEAD | 9% | 16% | back next-goal Under at 1.15 or more, hold to the end | £10 if a goal comes (history: 9% of the time) |
-| added time after 90 min, next 15 | level | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
-| added time after 90 min, next 15 | one goal | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
-| added time after 90 min, next 15 | two+ | DEAD | 13% | 16% | back next-goal Under at 1.21 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
-
-**Antequera CF v Villarreal** 20:00 UTC, Spanish Copa del Rey (favourite 74%, over 2.5 68%)
-| window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
-|---|---|---|---|---|---|---|
-| 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
-| 61-65 min, next 15 | two+ | GOLDEN | 46% | 45% | back next-goal Over at 1.46 or more | £3.02 per £10 if no goal (traded out); £10 if held to full time |
-| 66-70 min, next 15 | two+ | GOLDEN | 47% | 46% | back next-goal Over at 1.55 or more | £3.96 per £10 if no goal (traded out); £10 if held to full time |
-| 71-75 min, next 15 | two+ | GOLDEN | 47% | 45% | back next-goal Over at 1.71 or more | £5.37 per £10 if no goal (traded out); £10 if held to full time |
-| 76-80 min, next 10 | two+ | GOLDEN | 35% | 33% | back next-goal Over at 2.00 or more | £4.61 per £10 if no goal (traded out); £10 if held to full time |
-| 81-85 min, next 5 | two+ | GOLDEN | 19% | 18% | back next-goal Over at 2.65 or more | £3.28 per £10 if no goal (traded out); £10 if held to full time |
-| 86-90 min, next 15 | 0-0 | DEAD | 18% | 25% | back next-goal Under at 1.29 or more, hold to the end | £10 if a goal comes (history: 18% of the time) |
-| 86-90 min, next 15 | level | DEAD | 24% | 25% | back next-goal Under at 1.38 or more, hold to the end | £10 if a goal comes (history: 24% of the time) |
-| 86-90 min, next 15 | one goal | DEAD | 25% | 25% | back next-goal Under at 1.39 or more, hold to the end | £10 if a goal comes (history: 25% of the time) |
-| added time after 90 min, next 15 | 0-0 | DEAD | 10% | 16% | back next-goal Under at 1.17 or more, hold to the end | £10 if a goal comes (history: 10% of the time) |
-| added time after 90 min, next 15 | level | DEAD | 12% | 16% | back next-goal Under at 1.19 or more, hold to the end | £10 if a goal comes (history: 12% of the time) |
-| added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
-| added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
-
-**Exeter City U21 v Bristol City U21** 19:00 UTC, English U21 Premier League Cup (favourite 56%, over 2.5 71%)
-| window | if score | kind | goal chance (history) | the price said (history) | entry | cost if wrong |
-|---|---|---|---|---|---|---|
-| 1-5 min, next 15 | one goal | GOLDEN | 34% | 27% | back next-goal Over at 1.19 or more | £0.24 per £10 if no goal (traded out); £10 if held to full time |
-| 66-70 min, next 15 | two+ | GOLDEN | 47% | 46% | back next-goal Over at 1.55 or more | £3.96 per £10 if no goal (traded out); £10 if held to full time |
-| 71-75 min, next 15 | two+ | GOLDEN | 47% | 45% | back next-goal Over at 1.71 or more | £5.37 per £10 if no goal (traded out); £10 if held to full time |
-| 76-80 min, next 10 | two+ | GOLDEN | 35% | 33% | back next-goal Over at 2.00 or more | £4.61 per £10 if no goal (traded out); £10 if held to full time |
-| 81-85 min, next 5 | two+ | GOLDEN | 19% | 18% | back next-goal Over at 2.65 or more | £3.28 per £10 if no goal (traded out); £10 if held to full time |
-| 86-90 min, next 15 | 0-0 | DEAD | 18% | 25% | back next-goal Under at 1.29 or more, hold to the end | £10 if a goal comes (history: 18% of the time) |
-| 86-90 min, next 15 | level | DEAD | 24% | 25% | back next-goal Under at 1.38 or more, hold to the end | £10 if a goal comes (history: 24% of the time) |
-| 86-90 min, next 15 | one goal | DEAD | 25% | 25% | back next-goal Under at 1.39 or more, hold to the end | £10 if a goal comes (history: 25% of the time) |
-| added time after 90 min, next 15 | 0-0 | DEAD | 11% | 16% | back next-goal Under at 1.18 or more, hold to the end | £10 if a goal comes (history: 11% of the time) |
-| added time after 90 min, next 15 | level | DEAD | 12% | 16% | back next-goal Under at 1.19 or more, hold to the end | £10 if a goal comes (history: 12% of the time) |
-| added time after 90 min, next 15 | one goal | DEAD | 13% | 16% | back next-goal Under at 1.20 or more, hold to the end | £10 if a goal comes (history: 13% of the time) |
-| added time after 90 min, next 15 | two+ | DEAD | 14% | 16% | back next-goal Under at 1.22 or more, hold to the end | £10 if a goal comes (history: 14% of the time) |
-
-<!-- 765-FOOTBALL START -->
-## 765 football map rules — today's plan (built 16 Dec 2026 04:19 UTC; PAPER rules on forward replay, not money yet)
-
-**M765-FB1** — lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0 (sides relative to the pre-match favourite), first-half over 0.5 goals is priced 2.00-3.00, out stop 40%. History (2019-26, real-book prices): +1.8 per £100 on 4,875 confirm trades.
-
-Cost if wrong: the whole liability when held to the result (per £10 liability: £10); with a target/stop exit, the move from entry to exit price.
-
-| kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
-|---|---|---|---|---|---|---|
-| 06:00 | NIB FC v Lideta Kefleketema | Ethiopian Higher League | minutes 35-39, if the state holds | first-half over 0.5 goals 2.00-3.00 | stop 40% | £10 |
-
-**M765-FB2** — lay first-half over 1.5 goals in play, minutes 40-44 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was no pre-match price, first-half over 1.5 goals is priced 3.00-5.00, out at minute 45. History (2019-26, real-book prices): +4.5 per £100 on 894 confirm trades.
-
-Cost if wrong: the whole liability when held to the result (per £10 liability: £10); with a target/stop exit, the move from entry to exit price.
-
-| kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
-|---|---|---|---|---|---|---|
-| 06:00 | NIB FC v Lideta Kefleketema | Ethiopian Higher League | minutes 40-44, if the state holds | first-half over 1.5 goals 3.00-5.00 | at minute 45 | £10 |
-
-**M765-FB3** — back over 1.5 goals in play, minutes 55-59 when the score is 0-0 (sides relative to the pre-match favourite), before the off it was fav 2.60+, over2.5 2.40+, over 1.5 goals is priced 3.00-5.00, out stop 40%. History (2019-26, real-book prices): +8.5 per £100 on 148 confirm trades.
-
-Cost if wrong: the whole stake when held to the result (per £10 stake: £10); with a target/stop exit, the move from entry to exit price.
-
-| kick-off (UTC) | match | competition | entry | price | exit | cost if wrong per £10 |
-|---|---|---|---|---|---|---|
-| 06:00 | NIB FC v Lideta Kefleketema | Ethiopian Higher League | minutes 55-59, if the state holds | over 1.5 goals 3.00-5.00 | stop 40% | £10 |
-
-<!-- 765-FOOTBALL END -->
