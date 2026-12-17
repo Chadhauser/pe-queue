@@ -1,4 +1,4 @@
-# The trader (paper) - Thu 17 Dec 2026 04:38 UTC
+# The trader (paper) - Thu 17 Dec 2026 06:30 UTC
 
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
 - G-Osaka v Kashiwa | Half-Time 0-0 Over 0.5 and 1.5 | in 1.74 | out held to the result (plan rule) | to the final whistle | -£18.14 | market would have taken £165
@@ -50,11 +50,11 @@ Plans (trades of 100 | profit per game | win rate | worst loss):
 - Staged Over 2.5 At 10-20-30: 1 of 100 | -£1.90 a game | 0% | worst -£1.90
 - Lay Under 2.5 Out At 60: 1 of 100 | +£11.83 a game | 100% | worst +£11.83
 - Racing In-Running Place Lag: 5 of 100 | +£6.67 a game | 80% | worst -£5.38
-- TRADING, no trade yet: Half-Time 0-2 Home Favourite Over 3.5, Half-Time 0-2 Home Favourite Over 3.5 (10k floor), Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time), Lay Correct Score 0-0 (the first goal is seen in 95.8% of 239 busy games (at or above 95%); the half-time score on one piece of evidence agrees 98.3% of 231 with £20,000+ matched, at or above 95%; the half-time score with sides agrees 99.3% of 298 with £10,000+ matched, at or above 95%; the half-time score with sides agrees 99.6% of 247 with £20,000+ matched, at or above 95%)
-- WATCHING, needs every goal with its side: Home Gains, Serie A Home Lay 4.0-4.9, Back Favourite Out At 60 (that reading agrees 100.0% of 16 new-subscription games, needs above 95%)
-- WATCHING, needs every goal with its side and goals so far at a minute: Second-Half Goal Over 0.5 At 60, Late Goal 80 Next Line, Back The Draw At 80 When 2-2 (that reading agrees 100.0% of 16 new-subscription games, needs above 95%)
-- WATCHING, needs goals so far at a minute: Late Goal 78 (that reading agrees 94.0% of 249, under 95%)
-- WATCHING, needs the half-time score with sides and goals so far at a minute: Second-Half Goals After 55 (that reading agrees 94.0% of 249, under 95%)
+- TRADING, no trade yet: Half-Time 0-2 Home Favourite Over 3.5, Half-Time 0-2 Home Favourite Over 3.5 (10k floor), Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time), Lay Correct Score 0-0 (the first goal is seen in 96.0% of 253 busy games (at or above 95%); the half-time score on one piece of evidence agrees 98.5% of 261 with £20,000+ matched, at or above 95%; the half-time score with sides agrees 99.3% of 298 with £10,000+ matched, at or above 95%; the half-time score with sides agrees 99.6% of 261 with £20,000+ matched, at or above 95%)
+- WATCHING, needs every goal with its side: Home Gains, Serie A Home Lay 4.0-4.9, Back Favourite Out At 60, Lay Over 3.5 At 65 When Away Leads 2-1 (that reading agrees 100.0% of 30 new-subscription games, needs above 95%)
+- WATCHING, needs every goal with its side and goals so far at a minute: Second-Half Goal Over 0.5 At 60, Late Goal 80 Next Line, Back The Draw At 80 When 2-2 (that reading agrees 100.0% of 30 new-subscription games, needs above 95%)
+- WATCHING, needs goals so far at a minute: Late Goal 78 (that reading agrees 94.3% of 263, under 95%)
+- WATCHING, needs the half-time score with sides and goals so far at a minute: Second-Half Goals After 55 (that reading agrees 94.3% of 263, under 95%)
 - WAITING, engine not built: Racing Pre-Off Scalp, Racing Back-To-Lay Front-Runner, Tennis Back The Break-Down Server, Live Judgement Fixed Rule
 
 Trades a week and date to 100 (forward once a plan has 7 days of counted trades; replay before that, never counted):
@@ -82,6 +82,7 @@ Trades a week and date to 100 (forward once a plan has 7 days of counted trades;
 | Home Gains | WATCHING | 11.9 | tape replay 75 in 44 days | never while watching |
 | Late Goal 78 | WATCHING | 28.5 | tape replay 179 in 44 days | never while watching |
 | Late Goal 80 Next Line | WATCHING | 16.7 | tape replay 105 in 44 days | never while watching |
+| Lay Over 3.5 At 65 When Away Leads 2-1 | WATCHING | - | no replay yet | never while watching |
 | Second-Half Goal Over 0.5 At 60 | WATCHING | 15.8 | tape replay 99 in 44 days | never while watching |
 | Second-Half Goals After 55 | WATCHING | 0.5 | tape replay 3 in 44 days | never while watching |
 | Serie A Home Lay 4.0-4.9 | WATCHING | 0.2 | tape replay 1 in 44 days | never while watching |
@@ -93,22 +94,22 @@ Proposed: nothing (no new tape day since last night's verdict, and one forward n
 
 ---
 
-Goal detector (836: Betfair's own settlements first): the gate counts qualifying games (£20,000+ matched) recorded under the new subscriptions (from 14 Dec): 16 of the 100 needed so far, agreeing 100.0%; the 100 are expected by 2026-12-20 at about 21.3 a day, but the same kind of game on the tape before (lines recorded) agrees 88.4% of 233, so at today's accuracy the gate stays shut. In-play plans that need every goal: WATCHING, NOT TRADING until above 95% (the half-time-only plans have their own gate, see the top).
-Beside it (not the gate): every recorded match 71.2% of 7,158 (2026-11-02 to 2026-12-15; before 836 68.7%); matches with the goals lines' own definitions recorded 83.5% of 1,944; correct score alone 73.2%.
-Where it disagrees (every match): missed goal(s) 1082; goal given to wrong side 589; extra goal(s) 319; settlement inconsistent 60; half-time split wrong 8.
+Goal detector (836: Betfair's own settlements first): the gate counts qualifying games (£20,000+ matched) recorded under the new subscriptions (from 14 Dec): 30 of the 100 needed so far, agreeing 100.0%; the 100 are expected by 2026-12-20 at about 23.6 a day, but the same kind of game on the tape before (lines recorded) agrees 88.4% of 233, so at today's accuracy the gate stays shut. In-play plans that need every goal: WATCHING, NOT TRADING until above 95% (the half-time-only plans have their own gate, see the top).
+Beside it (not the gate): every recorded match 71.6% of 7,293 (2026-11-02 to 2026-12-16; before 836 68.8%); matches with the goals lines' own definitions recorded 84.0% of 2,079; correct score alone 73.6%.
+Where it disagrees (every match): missed goal(s) 1084; goal given to wrong side 600; extra goal(s) 319; settlement inconsistent 60; half-time split wrong 8.
 During play (replayed second by second as the trader sees it, 2026-12-09 to 2026-12-13 (12-12 tape missing)): a goal shown CONFIRMED that was not there in 5 of 40 games; a real goal is shown CONFIRMED a median 26 s after Betfair suspends (PENDING from the first second).
 
-Goal gate by what each plan needs (837, measured 2026-12-16 18:40 UTC, days 2026-12-03 to 2026-12-15; the gate itself is unchanged: no in-play plan trades until (d) is above 95% on 100+ new-subscription qualifying games):
+Goal gate by what each plan needs (837, measured 2026-12-17 05:40 UTC, days 2026-12-03 to 2026-12-16; the gate itself is unchanged: no in-play plan trades until (d) is above 95% on 100+ new-subscription qualifying games):
 
 | reading, against Betfair settlement | all lines | £20k+ | new-sub | new-sub £20k+ |
 |---|---|---|---|---|
-| (a) number of goals | 95.0% of 1740 | 95.3% of 233 | 98.0% of 203 | 100.0% of 16 |
-| (a) number + each goal in the right 15-min band | 91.4% of 1740 | 93.6% of 233 | 97.0% of 203 | 100.0% of 16 |
-| (b) first goal seen (within 2 min of Betfair) | 93.8% of 1617 | 95.5% of 223 | 97.3% of 187 | 100.0% of 16 |
-| (b) shown as CONFIRMED, seconds after Betfair suspends (median / 90%) | 22.9 / 103.5 | 22.6 / 106.9 | 22.7 / 60.0 | 22.9 / 57.7 |
-| (b) false first goal (shown, not there) | 98 of 1740 | 10 of 233 | 4 of 203 | 0 of 16 |
-| (c) half-time score with sides | 97.9% of 1735 | 99.6% of 231 | 99.5% of 203 | 100.0% of 16 |
-| (d) full score with sides, every goal by half (the gate) | 82.8% of 1740 | 88.4% of 233 | 90.6% of 203 | 100.0% of 16 |
+| (a) number of goals | 95.0% of 1740 | 95.3% of 233 | 98.2% of 338 | 100.0% of 30 |
+| (a) number + each goal in the right 15-min band | 91.4% of 1740 | 93.6% of 233 | 97.3% of 338 | 100.0% of 30 |
+| (b) first goal seen (within 2 min of Betfair) | 93.8% of 1617 | 95.5% of 223 | 97.8% of 313 | 100.0% of 30 |
+| (b) shown as CONFIRMED, seconds after Betfair suspends (median / 90%) | 22.9 / 103.5 | 22.6 / 106.9 | 22.8 / 60.0 | 22.5 / 35.8 |
+| (b) false first goal (shown, not there) | 98 of 1740 | 10 of 233 | 6 of 338 | 0 of 30 |
+| (c) half-time score with sides | 97.9% of 1735 | 99.6% of 231 | 99.7% of 338 | 100.0% of 30 |
+| (d) full score with sides, every goal by half (the gate) | 82.8% of 1740 | 88.4% of 233 | 90.5% of 338 | 100.0% of 30 |
 
 | plan | entry needs | exit needs | depends on | that reading, £20k+ games |
 |---|---|---|---|---|
