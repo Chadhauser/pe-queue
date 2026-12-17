@@ -1,9 +1,9 @@
-# Grid progress - Thursday 17 December 2026, 02:07 UTC
+# Grid progress - Thursday 17 December 2026, 03:07 UTC
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £280 a month at £50 a bet, £289 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-17 01:39 UTC).
+**Shortlist first, what is live (paper only, real £0): £280 a month at £50 a bet, £289 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-17 02:41 UTC).
 
-- **BENCH-03**: £131 a month at £50 a bet, £134 uncapped; 281 of 100 forward paper orders, +2.8 per £100; gate numbers met, needs Peter. Lay first-half over 0.5 goals in play, minutes 30-34 when the score is 0-0, league all other...
+- **BENCH-03**: £131 a month at £50 a bet, £134 uncapped; 282 of 100 forward paper orders, +2.4 per £100; gate numbers met, needs Peter. Lay first-half over 0.5 goals in play, minutes 30-34 when the score is 0-0, league all other...
 - **M765-FB1**: £49 a month at £50 a bet, £54 uncapped; 100 of 100 forward paper orders, +8.2 per £100; gate numbers met, needs Peter. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
 - **BENCH-01**: £30 a month at £50 a bet, £32 uncapped; 86 of 100 forward paper orders, +7.9 per £100. Back first-half under 0.5 goals in play, minutes 35-39 when the score is 0-0, priced...
 - **XX-RC1**: £32 a month at £50 a bet, £32 uncapped; 90 of 100 forward paper orders, +1.3 per £100. Smarkets prices against Betfair, British and Irish horse meetings, win market, last 31 minutes...
@@ -49,4 +49,4 @@ Every figure below is at real prices on offer with real fills and 2% commission.
 - History files (last traded prices, not money): 60,168 slices scanned; 143 of the strongest pre-start slices entered the league as ideas, tested there at real prices only.
 - Recorded-prices grid days finished: betfair 46, matchbook 43, smarkets 43; its slices with 100 or more bets entered the league as ways (source b).
 - Days of recorded prices ready for the one test: betfair 46 (2026-10-31 to 2026-12-15), matchbook 43 (2026-11-03 to 2026-12-15), smarkets 43 (2026-11-03 to 2026-12-15).
-- Grid and league programs running now: 0.
+- Grid and league programs running now: 1.
