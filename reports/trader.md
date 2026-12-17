@@ -1,4 +1,4 @@
-# The trader (paper) - Thu 17 Dec 2026 18:10 UTC
+# The trader (paper) - Thu 17 Dec 2026 19:16 UTC
 
 ## Evening edition, Thu 17 Dec 18:10 UTC: today's counted trades so far (game | plan | in | out | held | profit | stake the market would have taken)
 - Catterick 12:04 (other place, runner 54937049) | Racing In-Running Place Lag | in 2.92 | out held to the result | to the result | -£1.92 | market would have taken £1
@@ -96,21 +96,25 @@ Last night's trades (game | plan | in | out | held | profit | stake the market w
 - Exeter 15:45 (place, runner 72781661) | Racing In-Running Place Lag | in 2.68 | out held to the result | to the result | +£3.81 | market would have taken £4
 - Exeter 15:45 (place, runner 79471562) | Racing In-Running Place Lag | in 4.20 | out held to the result | to the result | +£15.31 | market would have taken £30
 - Chelmsford City 17:30 (other place, runner 105252208) | Racing In-Running Place Lag | in 2.88 | out held to the result | to the result | -£5.75 | market would have taken £3
+- Al-Hilal v Abha | Staged First Goal | in 1.17 | out 1.20 | 4 min | -£0.42 | market would have taken £3,914 | exit retried: +£0.00 against the price just before the suspension
+- Al-Hilal v Abha | Staged Over 2.5 At 10-20-30 | in 1.58 | out 1.65 | 4 min | -£0.90 | market would have taken £166 | exit retried: -£0.29 against the price just before the suspension
+- Chelmsford City 18:00 (place, runner 106253543) | Racing In-Running Place Lag | in 3.50 | out held to the result | to the result | +£14.70 | market would have taken £15
+- Chelmsford City 18:30 (other place, runner 956371) | Racing In-Running Place Lag | in 3.15 | out held to the result | to the result | +£2.70 | market would have taken £3
 
 Plans (trades of 100 | profit per game | win rate | worst loss):
-- Staged First Goal: 6 of 100 | +£3.27 a game | 67% | worst -£5.73
+- Staged First Goal: 7 of 100 | +£2.74 a game | 57% | worst -£5.73
 - Half-Time 1-1 Home Favourite Over 2.5: 1 of 100 | +£11.76 a game | 100% | worst +£11.76
 - Half-Time 0-0 Over 0.5 and 1.5: 2 of 100 | -£17.65 a game | 0% | worst -£18.14
 - Half-Time 1-1 Home Favourite Over 2.5 (10k floor): 1 of 100 | +£11.76 a game | 100% | worst +£11.76
 - Half-Time 0-0 Over 0.5 and 1.5 (10k floor): 2 of 100 | -£17.65 a game | 0% | worst -£18.14
 - Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time): 1 of 100 | +£11.76 a game | 100% | worst +£11.76
-- Lay The Draw Out On Favourite Goal: 3 of 100 | -£13.75 a game | 0% | worst -£23.57 | in a trade now
-- Back Favourite Trade First Goal: 5 of 100 | -£14.46 a game | 20% | worst -£33.86 | in a trade now
-- Back Over 2.5 Early Trade First Goal: 5 of 100 | -£8.47 a game | 20% | worst -£22.19 | in a trade now
+- Lay The Draw Out On Favourite Goal: 3 of 100 | -£13.75 a game | 0% | worst -£23.57
+- Back Favourite Trade First Goal: 5 of 100 | -£14.46 a game | 20% | worst -£33.86
+- Back Over 2.5 Early Trade First Goal: 5 of 100 | -£8.47 a game | 20% | worst -£22.19
 - Under 1.5 Time Decay Scalp: 1 of 100 | +£10.27 a game | 100% | worst +£10.27
-- Staged Over 2.5 At 10-20-30: 1 of 100 | -£1.90 a game | 0% | worst -£1.90
+- Staged Over 2.5 At 10-20-30: 2 of 100 | -£1.40 a game | 0% | worst -£1.90
 - Lay Under 2.5 Out At 60: 1 of 100 | +£11.83 a game | 100% | worst +£11.83
-- Racing In-Running Place Lag: 37 of 100 | -£0.46 a game | 62% | worst -£49.98 | in a trade now
+- Racing In-Running Place Lag: 39 of 100 | +£0.01 a game | 64% | worst -£49.98 | in a trade now
 - TRADING, no trade yet: Half-Time 0-2 Home Favourite Over 3.5, Half-Time 0-2 Home Favourite Over 3.5 (10k floor), Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time), Lay Correct Score 0-0 (the first goal is seen in 96.0% of 253 busy games (at or above 95%); the half-time score on one piece of evidence agrees 98.5% of 261 with £20,000+ matched, at or above 95%; the half-time score with sides agrees 99.3% of 298 with £10,000+ matched, at or above 95%; the half-time score with sides agrees 99.6% of 261 with £20,000+ matched, at or above 95%)
 - WATCHING, needs every goal with its side: Home Gains, Serie A Home Lay 4.0-4.9, Back Favourite Out At 60, Lay Over 3.5 At 65 When Away Leads 2-1 (that reading agrees 100.0% of 30 new-subscription games, needs above 95%)
 - WATCHING, needs every goal with its side and goals so far at a minute: Second-Half Goal Over 0.5 At 60, Late Goal 80 Next Line, Back The Draw At 80 When 2-2 (that reading agrees 100.0% of 30 new-subscription games, needs above 95%)
@@ -123,7 +127,7 @@ Trades a week and date to 100 (forward once a plan has 7 days of counted trades;
 |---|---|---|---|---|
 | Back Favourite Trade First Goal | TRADING (5 counted) | 78.4 | tape replay 493 in 44 days | 26 Dec 2026 |
 | Back Over 2.5 Early Trade First Goal | TRADING (5 counted) | 7.5 | tape replay 47 in 44 days | 16 Mar 2027 |
-| Half-Time 0-0 Over 0.5 and 1.5 | TRADING (2 counted) | 1.8 | tape replay 11 in 43 days | 04 Jan 2028 |
+| Half-Time 0-0 Over 0.5 and 1.5 | TRADING (2 counted) | 1.8 | tape replay 11 in 43 days | 05 Jan 2028 |
 | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | TRADING (2 counted) | 2.9 | tape replay 18 in 43 days | 08 Aug 2027 |
 | Half-Time 0-2 Home Favourite Over 3.5 | TRADING | 0.0 | tape replay 0 in 43 days | no rate yet |
 | Half-Time 0-2 Home Favourite Over 3.5 (10k floor) | TRADING | 0.0 | tape replay 0 in 43 days | no rate yet |
@@ -134,9 +138,9 @@ Trades a week and date to 100 (forward once a plan has 7 days of counted trades;
 | Lay Correct Score 0-0 | TRADING | - | no replay yet | no rate yet |
 | Lay The Draw Out On Favourite Goal | TRADING (3 counted) | 39.1 | tape replay 246 in 44 days | 04 Jan 2027 |
 | Lay Under 2.5 Out At 60 | TRADING (1 counted) | 9.1 | tape replay 57 in 44 days | 04 Mar 2027 |
-| Racing In-Running Place Lag | TRADING (37 counted) | 166.5 | honest replay 333 in 14 days | 20 Dec 2026 |
-| Staged First Goal | TRADING (6 counted) | 13.2 | tape replay 83 in 44 days | 05 Feb 2027 |
-| Staged Over 2.5 At 10-20-30 | TRADING (1 counted) | 29.3 | tape replay 184 in 44 days | 10 Jan 2027 |
+| Racing In-Running Place Lag | TRADING (39 counted) | 166.5 | honest replay 333 in 14 days | 20 Dec 2026 |
+| Staged First Goal | TRADING (7 counted) | 13.2 | tape replay 83 in 44 days | 05 Feb 2027 |
+| Staged Over 2.5 At 10-20-30 | TRADING (2 counted) | 29.3 | tape replay 184 in 44 days | 10 Jan 2027 |
 | Under 1.5 Time Decay Scalp | TRADING (1 counted) | 1.4 | tape replay 9 in 44 days | 14 Apr 2028 |
 | Back Favourite Out At 60 | WATCHING | 23.9 | tape replay 150 in 44 days | never while watching |
 | Back The Draw At 80 When 2-2 | WATCHING | 2.5 | tape replay 16 in 44 days | never while watching |
@@ -231,10 +235,7 @@ Chosen by builder, plans now TRADING (change any of these as a new plan):
 - Racing In-Running Place Lag, dead heats: settled as Betfair settles; the replay does not apply dead-heat reductions
 - Racing In-Running Place Lag, more than one horse per race: allowed (research did), one bet per horse
 
-Watching only, not counted (30 in the last 24 hours; 52 in all, -£245.53):
-- CD Castellon v Albacete | Lay The Draw Out On Favourite Goal | in 4.60 | out 5.66 | 9 min | +£9.18 | market would have taken £238 | exit retried: +£14.13 against the price just before the suspension
-- CD Castellon v Albacete | Back Favourite Trade First Goal | in 1.71 | out 1.38 | 8 min | +£11.80 | market would have taken £282 | exit retried: +£13.47 against the price just before the suspension
-- Crystal Palace v Sunderland | Second-Half Goals After 55 | in 2.05 | out held to the result (plan rule) | to the final whistle | -£50.00 | market would have taken £208
+Watching only, not counted (25 in the last 24 hours; 55 in all, -£242.17):
 - Crystal Palace v Sunderland | Late Goal 78 | in 2.26 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £3,420
 - Crystal Palace v Sunderland | Late Goal 80 Next Line | in 2.42 | out exit due, never matched (market did not reopen before settling) | to the final whistle | -£50.00 | market would have taken £968 | exit retried: -£2.20 against the price just before the suspension
 - Liverpool v Bournemouth | Home Gains | in 2.08 | out 2.04 | 21 min | +£0.96 | market would have taken £4,387 | exit retried: +£0.49 against the price just before the suspension
@@ -247,5 +248,8 @@ Watching only, not counted (30 in the last 24 hours; 52 in all, -£245.53):
 - Mirandes v Deportivo | Late Goal 78 | in 2.34 | out held to the result (plan rule) | to the final whistle | +£32.83 | market would have taken £237
 - Mirandes v Deportivo | Second-Half Goal Over 0.5 At 60 | in 1.49 | out exit due, never matched (market did not reopen before settling) | to the final whistle | +£24.01 | market would have taken £101 | exit retried: +£29.89 against the price just before the suspension
 - Mirandes v Deportivo | Late Goal 80 Next Line | in 2.60 | out 3.06 | 2 min | -£7.56 | market would have taken £175 | exit retried: -£1.78 against the price just before the suspension
+- Al-Hilal v Abha | Late Goal 78 | in 2.66 | out held to the result (plan rule) | to the final whistle | -£13.48 | market would have taken £262
+- Al-Hilal v Abha | Second-Half Goal Over 0.5 At 60 | in 1.17 | out 1.48 | 18 min | -£10.60 | market would have taken £4,660 | exit retried: -£0.40 against the price just before the suspension
+- Al-Hilal v Abha | Late Goal 80 Next Line | in 1.56 | out exit due, never matched (market did not reopen before settling) | to the final whistle | +£27.44 | market would have taken £329 | exit retried: +£47.77 against the price just before the suspension
 
 Back-test on the tape 2026-12-03 to 2026-12-13 (never counts toward the 100): Back Favourite Trade First Goal 131 trades -£1.38 a trade; Home Gains 20 trades +£7.58 a trade; Late Goal 78 121 trades -£7.95 a trade; Late Goal 80 Next Line 49 trades -£6.15 a trade; Lay The Draw Out On Favourite Goal 68 trades +£2.08 a trade; Staged Over 2.5 At 10-20-30 55 trades -£0.82 a trade; Back Favourite Out At 60 55 trades -£0.25 a trade; Second-Half Goal Over 0.5 At 60 44 trades -£0.06 a trade; Serie A Home Lay 4.0-4.9 1 trades -£75.74 a trade; Half-Time 1-1 Home Favourite Over 2.5 9 trades -£4.14 a trade; Lay Under 2.5 Out At 60 18 trades -£1.36 a trade; Staged First Goal 68 trades -£1.89 a trade; Under 1.5 Time Decay Scalp 5 trades +£4.82 a trade; Half-Time 0-0 Over 0.5 and 1.5 10 trades -£1.11 a trade.
