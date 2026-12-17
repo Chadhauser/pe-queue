@@ -14,4 +14,4 @@
 | 2026-12-17 | META | sell | 3 | 689.72 | open |  |  | At 09:35 New York time, sell short any of the 105 big shares and funds where move so far t |
 | 2026-12-17 | AVGO | sell | 6 | 370.495 | open |  |  | At 09:35 New York time, sell short any of the 105 big shares and funds where move so far t |
 | 2026-12-17 | XOM | sell | 16 | 148.81625 | open |  |  | At 09:35 New York time, sell short any of the 105 big shares and funds where move so far t |
-| 2026-12-17 | INTC | buy | 43 |  | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
+| 2026-12-17 | INTC | buy | 43 | 57.832326 | open |  |  | At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "ga |
