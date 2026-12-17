@@ -11,17 +11,17 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 6 rules on paper, 2 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 3 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | football | 09:26 | Dire Dawa Kenema v Homosha Shenga | Over 1.5 Goals | lay | taken | 1.27 | £86.88 | won | +£85.14 | 69585 | bet | none \| - \| - |
 | football | 10:01 | Dire Dawa Kenema v Homosha Shenga | Under 2.5 Goals | back | taken | 1.20 | £13.73 | won | +£2.69 | 924 | bet | none \| - \| - |
-| football | 10:57 | Zaqatala v Karvan Evlakh | Under 1.5 Goals | back | taken | 5.10 | £19.62 | open | - | 67483 | trade | none \| - \| - |
+| football | 10:57 | Zaqatala v Karvan Evlakh | Under 1.5 Goals | back | taken | 5.10 | £19.62 | lost | -£19.62 | 67483 | trade | none \| - \| - |
 
-Today's total: +£87.83 on 2 settled of 3 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,493.18, skipped 2,814.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£87.83 on 2 settled, £37 staked (+236.2 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,397.38 on 4,790 settled, £148,476 staked (-7.0 per £100). [790: a total of 155 losing rules, not one rule: 141 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 22 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: +£68.21 on 3 settled of 3 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£19.62, bank now £1,473.56, skipped 2,814.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£68.21 on 3 settled, £57 staked (+120.1 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,417.00 on 4,791 settled, £148,495 staked (-7.0 per £100). [790: a total of 155 losing rules, not one rule: 141 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 22 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£87.83 on 2 settled bets, each bet once.
+Search book day figure (body only, order 801): +£68.21 on 3 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-17; 223 since it started, 223 settled.
