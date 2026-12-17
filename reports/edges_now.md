@@ -1,7 +1,7 @@
-# What is still alive (17 Dec 2026 01:58 UTC)
+# What is still alive (17 Dec 2026 05:53 UTC)
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £280 a month at £50 a bet, £289 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-17 03:43 UTC).
+**Shortlist first, what is live (paper only, real £0): £280 a month at £50 a bet, £289 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-17 05:49 UTC).
 
 - **BENCH-03**: £131 a month at £50 a bet, £134 uncapped; 282 of 100 forward paper orders, +2.4 per £100; gate numbers met, needs Peter. Lay first-half over 0.5 goals in play, minutes 30-34 when the score is 0-0, league all other...
 - **M765-FB1**: £49 a month at £50 a bet, £54 uncapped; 100 of 100 forward paper orders, +8.2 per £100; gate numbers met, needs Peter. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -38,7 +38,7 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 
 - **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 26 scored days, after a LOW call goals came 7.5 points less often than normal (52,794 calls), after a HIGH +4.9 points (105,622), after a HIGH from minute 75 +12.2 points (14,152). A scorecard, not money: it earns only through the rules that read it.
 
-- **Improver, 16 Dec (rule 755, day 14). 2 of 7 new tries kept (162 since 2 Dec): racing and greyhound fair price v2.** Place-from-win with power-Harville 0.8, recalibrated on 25 months of overseas history (job 813), beats the old Harville price on 2,890 unseen recorded races by 0.0083 (range 0.0063 to 0.0102) and closes about 80% of the gap to the place market (now +0.0019 worse; level in GB and Ireland); the same for greyhounds on 4,586 races (beats Harville by 0.0099, still +0.0029 worse than the market). Goal signal v3.2 BEATS on 9-15 Dec unseen (-0.0093, 755 matches). GV32's first forward day -17.8 per £100 (GV3 -8.0); one day decides nothing. In play the market stays the better match-odds fair price (A3). Refine: goal rate from the last six matches, not kept. Fixed: basketball calibration (out of memory since 12 Dec).
+- **Improver, 17 Dec (rule 755, day 15). 1 of 7 new tries kept (169 since 2 Dec): greyhound fair price v3 (the trap number).** Adding the trap to the place-from-win price, fitted on 1.6 million Australian dog runners, beats v2 on 4,864 unseen recorded races by 0.00026 (range 0.00001 to 0.00051), same way in Britain and Australia; still +0.0025 worse than the market. Tennis set betting from the Set 1 and Set 2 Winner prices: not kept (the market's own set-betting price is better). Refine: partial pooling of fill weights, not kept (+10.5% fill error). Goal signal v3.2 BEATS on 9-16 Dec unseen (-0.0086, 823 matches). GV3 16 Dec +£299 on 69 taken (14 days -8.1 per £100, 1.71 SE under its test); GV32 two days +8.4 per £100.
 - **Goal signal v3.1 forward from 2 Dec (15 days, 156,841 calls; points against v3's fixed normal):** v3.1 LOW +14.5 (33,210), HIGH +9.7 (66,791), late HIGH +10.9 (7,888); v3 on the same calls LOW +15.0 (32,707), HIGH +9.6 (57,818), late HIGH +10.4 (7,098).
 - **Fair price, off-stream watch (FP-OFF; STOPPED by rule 755 on 3 Dec 19:47, no BEATS split, takes no new paper orders; record kept):** 0 bets on 0 days, no settled day yet; measured 17 Nov-2 Dec +63.1 per £100 on 561 (range crosses zero; mostly backs at 10-100).
 

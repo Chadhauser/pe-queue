@@ -1,7 +1,7 @@
 # Daily improver: fair price and goal signal (newest first, 14 days kept)
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £280 a month at £50 a bet, £289 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-17 03:43 UTC).
+**Shortlist first, what is live (paper only, real £0): £280 a month at £50 a bet, £289 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-17 05:49 UTC).
 
 - **BENCH-03**: £131 a month at £50 a bet, £134 uncapped; 282 of 100 forward paper orders, +2.4 per £100; gate numbers met, needs Peter. Lay first-half over 0.5 goals in play, minutes 30-34 when the score is 0-0, league all other...
 - **M765-FB1**: £49 a month at £50 a bet, £54 uncapped; 100 of 100 forward paper orders, +8.2 per £100; gate numbers met, needs Peter. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -13,6 +13,54 @@
 - **RAC-IP2**: pounds a month not sized yet; 244 of 100 forward paper orders, +21.0 per £100; gate numbers met, needs Peter. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **L2-U25-LAYOFFER**: £1,320 a month at £50 a bet, £1,808 uncapped (its own lane's count, not in the total); 103 of 100 forward paper orders, +3.8 per £100. Three minutes after a football goal that puts one team a goal ahead, offer a lay of Under 2.5...
 <!-- shortlist first: end -->
+
+## 17 Dec 2026 - day 15 (rule 755 order)
+**Money: real £0; paper shortlist £280 a month at £50 a bet (£289 uncapped) if its edges hold (block above). My own work today put no new paper rule on; it kept a slightly better greyhound fair price (v3: the trap number), which places no bet yet.** Who pays, dogs: place-market layers who copy the win price into a place price; trap 1 dogs place more often than their win price says (Australia, 16 days: market 48.1%, came 50.9%). Our price is still a little worse than the market's, so nobody pays us yet. Must-haves 1 and 5 apply to GV3, GV32 and the racing watch rule (below). Golden check today: 56 of 56 orders match the tape. Exchanges only (Betfair).
+**Nightly refine (order 769): ran clean, done 03:59 UTC** (33 football days to 16 Dec, 93 of 93 fair-value months, 26 map months, 25 racing and 19 tennis months mapped). 1,489 hills, none clear of luck, none confirmed. **Improvement tried, not kept:** the offer map's fill weights shrunk toward the cell above them (partial pooling) instead of the hard 200-order cut. Strength chosen on older days only (14 Nov-5 Dec: every strength was a little worse; the weakest, m=50, chosen), judged once on unseen 6-16 Dec (29.2 million offers): squared error of the fills +10.5% WORSE (range +9.1% to +11.9%), pounds held to result +3.8% worse (+2.3% to +6.2%); both halves worse; only pre-play edged better (-1.2% in pounds), not enough to keep a split chosen after the fact. Shuffled cells far worse (+125%), as they should be. The hard cut stays. Watch card unchanged.
+
+**Recording gaps: none in the seven sports.** Heartbeats 04:11-04:12 UTC (s755 stream, racing place), results 04:11. Every s755 market that started on 16 Dec has Betfair's result: football over/under 0.5, 1.5, 3.5 and 4.5: 136-137 of 136-137 each (2.5 too: all 50 golden GV3/GV32 orders found Betfair's result), greyhounds 293 win + 291 place, racing 157 win + 139 place + 136 other place, basketball 90, cricket 29, darts 23, snooker 16, ice hockey 17, volleyball 5, American football 1. Tennis results 907 markets; tennis scores live (last 03:47). Golf: golf.bf recording (7 markets, last tick 1 min old); nothing settles midweek.
+
+**Calibration, every sport re-run to 16 Dec (BEATS / LEVEL / WORSE):**
+| sport | 17 Dec | 16 Dec | 3 Dec (day 1) |
+|---|---|---|---|
+| football fair price | 0 / 59 / 8 | 1 / 58 / 8 | 0 / 51 / 7 |
+| football goal signal | 54 / 21 / 1 | 54 / 21 / 1 | 31 / 11 / 0 |
+| tennis | 0 / 70 / 6 | 0 / 70 / 5 | 0 / 51 / 6 |
+| horse racing | 0 / 54 / 75 | 0 / 53 / 74 | 1 / 66 / 33 |
+| cricket | 1 / 21 / 19 | 1 / 21 / 19 | 0 / 3 / 19 |
+| golf | 0 / 10 / 12 | 0 / 10 / 12 | 0 / 4 / 12 |
+| greyhounds | 0 / 33 / 56 | 0 / 36 / 52 | 2 / 35 / 32 |
+| basketball | 0 / 40 / 0 | 1 / 37 / 0 | 0 / 29 / 2 |
+What moved, all by one day's data at the edge of the range: football's one BEATS row (draw-no-bet before the off, -0.0017) is now level (range reaches +0.0001); basketball's one (Matchbook 120+ minutes) is level; tennis set betting at 2-3 and two greyhound Harville rows (10-30, Harlow) tip from level to just WORSE. Greyhounds gain the v3 row (below). Goal signal: minute 0-15 and NORMAL calls stay level for v3 and v3.2; every other band BEATS.
+
+**Back-test targets (the list is unchanged since 12 Dec; top line of each, judged on days after their dates, now with 16 Dec):**
+- **Fair price, match odds minutes 60-75 (+31 worse than the price):** A3 (kept 14 Dec, frozen) still holds against our stamped price on 11-16 Dec: -6.8 thousandths over all minutes (range -12.0 to -1.6, 435 matches); in the 60-75 bucket -7.2 (range -16.4 to +2.5, 295 matches), level. Against the market +0.25 (range -0.90 to +1.40): level, because A3 is the market nudged. Nothing new to try until the stamp changes.
+- **Goal signal, NORMAL, minutes 0-30, level score, "2.7 points too low":** 9-16 Dec (443 matches): v3 said 20.3%, 21.6% came (gap 1.3 points); v3.2 says 23.2% (1.6 over). Bucket fix B1 stays level with 16 Dec added (+0.01, range -4.23 to +4.28; shuffled -0.43). Nothing to change; v3.2 is the version in use.
+
+**Tried today: 7 new (169 since 2 Dec; at 1 in 20 about 8 false passes are expected by luck). 1 kept: greyhound fair price v3.**
+1-3. **Tennis** (first sport in order with no BEATS row; weakest family set betting before the off). New input: the other pre-off markets on the same match, Set 1 Winner and Set 2 Winner, at the same moment. Fitted 27 Nov-8 Dec (192 matches), judged 9-16 Dec (75 matches, unseen). X1 (sets independent): WORSE than the market by +0.136 (range +0.014 to +0.279); shuffled between matches +0.169, so the input carries something but far too little. X2 (plus a carry-over term, k=0.25): +0.074, level, still WORSE on the fit days. X3 (blended with the set-betting price): the fit gives the cross-market price no weight (0.000 against 0.96 for the market), so it is the market (+0.004, level). Not kept. What it shows: straight sets came 49% of the time on the judge days, the market said 44%, independent sets say 29%: sets are strongly linked, and the set-winner prices do not tell us how much.
+4-6. **Greyhounds** (yesterday's next 1; job 813 item 5 named the box). Trap number added to v2 (power-Harville 0.8, recalibrated by places paid), fitted only on 1.6 million AU dog runners before 27 Nov, judged on our recorded days from 27 Nov (4,864 races, 43,207 runners, unseen):
+ - **G1, KEPT as greyhound fair price v3:** beats v2 by 0.00026 (range 0.00001 to 0.00051). Same direction in Britain (-0.00030) and Australia (-0.00020) and in both halves (-0.00013, -0.00040); each alone is level. Break test: traps shuffled within each race make it WORSE than v2 (+0.00018). Against the market it is still +0.0025 worse (v2 +0.0028), so it closes about a tenth of the remaining gap. Small and only just past the range: watched, not traded.
+ - G2 (trap moves the slope too, -0.00028) and G3 (plus field size, -0.00028): no better than G1. Not kept.
+7. **Refine: fill weights by partial pooling** (above): not kept.
+**Tennis S4 re-judge** (frozen 15 Dec, set betting): its re-judge with 16 Dec added is still running (see Already started).
+
+**Signals:** v3 against the calibrated 1-second over/under 2.5 price: -0.0067, range -0.0087 to -0.0048, 1,557 matches, BEATS. v3.1: -0.0109, range -0.0123 to -0.0095, 1,718 matches, BEATS. **v3.2 on days its fit never saw (9-16 Dec): -0.0086, range -0.0109 to -0.0064, 823 matches, BEATS** (v3 on the same rows -0.0072). v3.2 BEATS at every minute band from 15 on and on HIGH and LOW calls; NORMAL and minutes 0-15 are level. Break tests: today's break_goal re-run comes last (see Already started); the 16 Dec breaks stand (price read 30 s before the call still BEATS, -0.0138).
+
+**Trades:** GV3-OU25-BACK (back Over 2.5 when v3 says 3% above fair, £10). 16 Dec: 69 taken, +£298.56; 8 offered, +£16.93. All 14 days: 1,626 taken, -8.1 per £100 (first half -£1,340, second +£21); 284 offered, -12.8 per £100. In pounds a month at the 14-day rate: about -£2,800 at £10 a bet, -£14,100 at £50 (the same uncapped). What lost: the signal beats the price, but by less than the spread plus 2% commission. It is 1.71 standard errors under its test (2.07 yesterday); at 3 it stops. Already turned over (lay side, offers, exits, narrowing): all lose or are level.
+**GV32-OU25-BACK (v3.2), 2 forward days:** 142 taken, +£118.97 (+8.4 per £100; 15 Dec -£131.93, 16 Dec +£250.90); 20 offered, +£21.51. Two days decide nothing (a day's standard error is about 23 per £100); at this rate it would be about +£1,800 a month at £10, but treat that as noise: its first half is still -£131.93, and the gate needs profit in both halves. Replay 9-14 Dec -1.7 per £100 taken. Golden check: 25 of 25 GV3 and 25 of 25 GV32 orders on 16 Dec match the tape (price, money shown, spread, Betfair's result, profit). No lay at 5.0 or longer.
+**Racing in-play place lay at 2-3 (frozen 10 Dec, watch only):** 16 Dec, 6 orders (Newbury, Ayr, Kempton); golden 6 of 6; 4 survived Betfair's 1.2 s delay, +£12.32 (all 6 +£8.85). Since 6 Dec after the delay: about -£12 on 64 orders, about -£35 a month at £10 liability.
+
+**Rules:** none stopped, none restarted (STOPPED_755.txt unchanged, 27 lines). GV3 runs on: its split still BEATS (-0.0067). GV32 runs on: its split still BEATS (-0.0086, unseen days). Greyhound fair price v3 places no orders: it does not BEAT the market.
+
+**Next three, 18 Dec:**
+1. Racing v2 and greyhound v3 on the in-play place rows (in-running place markets), judged on unseen recorded days.
+2. Tennis set betting: fit the set-to-set carry-over from our own tennis.score history (who won set 1, then set 2) instead of the market's set-winner prices.
+3. GV32 against GV3 with more forward days; v3.2 on break_goal's shifted-time check.
+
+**Already started:** the rest of today's chain (improver/cal_chain_d17.sh, log cal_chain_d17.log): tennis full-match tries (ten_d4), then break_goal, the goal signal's break tests on all days to 16 Dec (brief755/logs/break_goal_d17.log), then calibration.md rebuilt; after it, tennis set-betting rows to 16 Dec and the S4 re-judge (d17/q17d.sh, output d17/ten_s4_judge_d17.json); then calibration.md is committed by itself (d17/after_break_d17.sh, log d17/after_break_d17.log). GV32 forward paper (d15/run_fwd_v32.sh) beside GV3's own loop. The refine nightly runs after 02:30 UTC; the clinic runs on.
+
+**What I need from you: nothing.**
 
 ## 16 Dec 2026 - day 14 (rule 755 order)
 **Money: real £0; paper shortlist £384 a month at £50 a bet (£397 uncapped) if its edges hold (block above). My own work today put no new paper rule on; it kept better racing and greyhound fair prices (v2, below), which place no bet yet.** Who pays, racing and dogs: place-market layers and backers who price a place from the win price by habit. Our price now comes close to theirs (racing 80%, dogs 77% of the gap closed) but is still a little worse, so nobody pays us yet. Must-haves 1 and 5 apply to GV3, GV32 and the racing watch rule (below). Golden check today: 51 of 51 orders match the tape. Exchanges only (Betfair).
@@ -585,45 +633,3 @@ How much of the goal signal is already in the price (record): LOW 6.7, HIGH 4.0 
 1. FP-OFF fill check: off-stream thin prices have no 1-second record, so check whether each price was still on offer at the next 2-minute book. Then try the opposite side, and the same matches on Smarkets and Matchbook (rule 708).
 2. Fair price at the moment the line-up arrives (D1A's timing, 3-90 minutes before) instead of 2-5 minutes before, where the market had already absorbed it.
 3. v3.1 as C's exit: close when HIGH appears, priced on the stream's in-play over/under 2.5 (C's 2.5-line orders only). Plus read CG31 and v3.1 against v3 on 3 Dec.
-
-## 2 Dec 2026 - day 1, the baseline
-Tier one. £0 real; paper and scorecard only; no order call made. Data health: books recorded to 1 Dec (fair-price set: 992 matches, 17 Nov-1 Dec); goal scorecard built to 1 Dec (1,538 matches, 21 Nov-1 Dec); frozen fair-price paper heartbeat 20 s old; v3 live.
-
-**Getting better? Day 1, so no line yet.** These are the starting numbers every later day is measured against, with the same yardsticks.
-
-**Fair price, 1 Dec (yesterday):** 2,702 settled thin runners, 63 matches. Log loss 0.3622 against the market's own price 0.3614: slightly worse than the market. Trading its 2%+ gaps at real prices: **-£137 on 317 bets, -20.8 per £100** (range -52 to +9). The frozen paper itself: -£113 on 52.
-**Fair price, whole record (17 Nov-1 Dec):** 37,964 runners. **Exactly as accurate as the market (0.37804 v 0.37804)** in every family and price band, and well calibrated (it expected 3,684 winners above 70%, and 3,707 came in). Gaps traded: **+£319 on 4,304 bets, +3.5 per £100** (range -9.4 to +16.9), £21 a day. Where it loses: backing over/under lines, -£292 on 422 bets (-34.6 per £100), and half-time score backs (-41). Where it gains: correct-score backs, +£557 on 1,491 (+18.7, long prices, mostly luck per the 1 Dec audit), and half-time/full-time backs (+£117, +19.7).
-**Goal signal v3, 1 Dec:** LOW: a goal followed 6.9% of the time against 18.0% normal (**11.2 points below**, range 8.3-13.7). HIGH: 31.2% against 23.4% (**+7.7**, 3.8-11.7). Late HIGH: **+13.3** (3.8-22.6). Against the price alone: LOW 9.8, HIGH 7.2.
-**Goal signal v3, record (11 days, 137,737 calls):** LOW **8.2 below** (7.3-9.0), HIGH **+4.3** (3.2-5.4), late HIGH **+9.1** (6.6-11.7). Against what the price already holds: LOW 6.7, HIGH 4.0, late HIGH 8.4, so most of it is not in the price. (Normal here = the same 15 minutes, score and half pooled over all 11 days. The nightly scorecard's own normal differs slightly: 6.8 / 4.4 / 11.1.)
-
-**Weakest points, from the errors:** fair price - it adds nothing over the market's mid (it is a two-number Poisson fit off the same deep prices the thin markets are already quoted from), and its over/under and half-time score backs lose. Goal signal - the first half when level, where v3 barely beats normal (log loss 0.531 v 0.535).
-
-**Tried today (12 changes, each fitted on older days and judged on unseen days):**
-Fair price, fitted 17-25 Nov and judged 26 Nov-1 Dec. **None kept:**
-1. Low-score adjustment (rho +0.03): log loss +0.0001 (range -0.0001 to +0.0004), so not proven. Paper +2.5 per £100 against -1.5 (+£135 on 2,581). Closest miss: judged again as days arrive.
-2. First-half share of goals 0.40 instead of 0.45: worse.
-3. Recalibration per market family: log loss worse (overfits). Paper +1.8 (range -6.6 to +10.5), not enough.
-4. Blend with the market per family: log loss worse. Paper +1.8 (range -6.6 to +11.5).
-5. One global recalibration: a=1.01, b=0.01, so it was already calibrated; paper worse.
-6. Trade only the cells that were positive on the older days: -4.9 per £100 against -1.5 for the current price.
-7. Small gaps only (2-5%): +2.3 against -1.5, range -19 to +24. Not proven, but it was positive on both older (+15.2) and newer days. This is what the data supports.
-8. Rules 6 and 7 together: -2.7.
-9. Rates fitted to the 1.5, 2.5 and 3.5 lines: +0.00004, noise.
-Goal signal, fitted 21-26 Nov and judged 27 Nov-1 Dec:
-10. **v3 plus a price-only model (v3.1): KEPT.** Log loss better by 0.0019 (range 0.0005-0.0033). At v3's own call counts: HIGH +6.4 against +5.4, late HIGH +11.6 against +9.8, LOW level (8.9). Caveat: across 12 tries about one would pass by luck, so the forward run is the real test.
-11. Plus shots, corners, red cards and over-price drift: the same gain as v3.1, so not kept (simpler wins).
-12. Separate weights for first half, 45-75 and 75+: range crosses zero, so not kept.
-
-**Kept and running from today (new rows; nothing replaced):** goal signal v3.1 scores every new day beside v3 (improver/gs_forward.py, frozen in gs_v31.pkl). v3 and the trial's use of it are untouched. Loop: improver/run_improver_fwd.sh, registered with the mechanic as improverfwd.
-
-**Used with the live candidates:**
-- **v3.1 as a filter on C (late under, the top row):** C's 1,153 settled orders from 24 Nov to 1 Dec. When v3.1 said HIGH, 267 orders lost £105 (-0.9 per £100). On LOW, 82 orders made **+£381 (+10.8, range +3.7 to +16.7)**. The 446 orders in matches with no signal call lost £200. Keeping only "has a call and not HIGH": **+£1,069 on 440 orders, +5.6 per £100** (range +2.2 to +9.1), against C's +£764 on all 1,153. Both halves are positive (+3.8, +6.2). v3's own bands do worse as this filter (+4.5; its HIGH orders made +£93). **On forward paper from 2 Dec as CG31** on edges_now.md, labelled as a filter on C and not extra money.
-- M7 and M5: 35 and 14 orders could be joined, too few to judge.
-- Fair price with the candidates: not tried today (first in tomorrow's list).
-
-**Worth on paper:** fair price **£0 a day** (nothing kept). Goal signal via CG31: **about +£34 a day over C** (+£12 from skipping HIGH, +£22 from skipping matches with no call). The second part is a coverage effect found after the fact, not the signal. Unproven until CG31 has 300 forward orders, which at 55 a day is about 8 Dec.
-
-**Next three, tomorrow (3 Dec):**
-1. Give the fair price information the market lacks: line-up news (a usual scorer missing, the D1A data) moving the goal rates, judged on the thin markets 2-5 minutes before kick-off. Then run the fair price as a filter on D1A and D3L.
-2. Price the gap against staleness, not the model: the thin price against a deep line that has moved in the last 30-120 s (the 1-second stream and Smarkets/Matchbook deep prices). The 2-5% gaps are the cell to watch.
-3. Goal signal: CG31's next door is C staked by v3.1 (LOW double, HIGH skip), plus v3.1 as C's exit (close when HIGH appears), on C's forward orders. Read v3.1 against v3 on 2 Dec.
