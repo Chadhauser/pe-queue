@@ -1,5 +1,3 @@
-2026-12-15 15:50:20 K4 exit SLGL
-2026-12-15 15:50:21 K4 exit RNAC
 2026-12-15 15:51:51 K4 new ['ABSI', 'XPRO', 'YEXT', 'MBC', 'WNC', 'NX', 'NAT', 'COTY', 'RMT', 'LZB']
 2026-12-15 15:52:01 K7 exit ATEN
 2026-12-15 15:52:01 K7 new []
@@ -58,3 +56,5 @@
 2026-12-17 15:52:19 K7 new []
 2026-12-17 15:55:03 G5 exit BRUN
 2026-12-17 15:55:05 G5 exit CCOI
+2026-12-17 15:58:02 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-17 15:58:03 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
