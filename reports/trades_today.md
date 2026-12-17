@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -; joins when built
 
-Search book: 6 rules on paper, 4 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 6 rules on paper, 5 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -19,11 +19,12 @@ Search book: 6 rules on paper, 4 settled today; 0 promoted to the shortlist so f
 | football | 10:01 | Dire Dawa Kenema v Homosha Shenga | Under 2.5 Goals | back | taken | 1.20 | £13.73 | won | +£2.69 | 924 | bet | none \| - \| - |
 | football | 10:57 | Zaqatala v Karvan Evlakh | Under 1.5 Goals | back | taken | 5.10 | £19.62 | lost | -£19.62 | 67483 | trade | none \| - \| - |
 | football | 13:10 | Cong An Ha Noi v Hai Phong | Under 1.5 Goals | back | taken | 6.20 | £33.29 | lost | -£33.29 | 67483 | trade | none \| - \| - |
-| football | 13:27 | El Daklyeh v La Viena FC | Over 1.5 Goals | back | taken | 5.70 | £50.00 | open | - | 67483 | trade | none \| - \| - |
+| football | 13:27 | El Daklyeh v La Viena FC | Over 1.5 Goals | back | taken | 5.70 | £50.00 | closed at 2.50, waiting for the result | - | 67483 | trade | none \| - \| - |
+| football | 13:59 | Menge Belashangul v Yeka FC | Under 2.5 Goals | back | taken | 1.11 | £6.80 | lost | -£6.80 | 924 | bet | none \| - \| - |
 
-Today's total: +£34.92 on 4 settled of 5 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£28.12 on 5 settled of 6 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£49.09, bank now £1,444.09, skipped 2,814.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£34.92 on 4 settled, £90 staked (+38.8 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,450.29 on 4,792 settled, £148,529 staked (-7.0 per £100). [790: a total of 156 losing rules, not one rule: 141 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 22 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£28.12 on 5 settled, £97 staked (+29.0 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,457.09 on 4,793 settled, £148,535 staked (-7.0 per £100). [790: a total of 156 losing rules, not one rule: 141 have a clinic row (reports/clinic_779.md), 15 clinic pending, due 22 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£34.92 on 4 settled bets, each bet once.
+Search book day figure (body only, order 801): +£28.12 on 5 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-17; 223 since it started, 223 settled.
