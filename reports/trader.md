@@ -1,13 +1,42 @@
-# The trader (paper) - Thu 17 Dec 2026 06:30 UTC
+# The trader (paper) - Thu 17 Dec 2026 18:10 UTC
+
+## Evening edition, Thu 17 Dec 18:10 UTC: today's counted trades so far (game | plan | in | out | held | profit | stake the market would have taken)
+- Catterick 12:04 (other place, runner 54937049) | Racing In-Running Place Lag | in 2.92 | out held to the result | to the result | -£1.92 | market would have taken £1
+- Ffos Las 12:21 (other place, runner 62331925) | Racing In-Running Place Lag | in 4.50 | out held to the result | to the result | +£1.95 | market would have taken £2
+- Ffos Las 12:21 (place, runner 79039854) | Racing In-Running Place Lag | in 4.00 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Ffos Las 12:21 (other place, runner 78957384) | Racing In-Running Place Lag | in 3.65 | out held to the result | to the result | +£7.84 | market would have taken £8
+- Catterick 17th Dec 12:34 (place, runner 1520327) | Racing In-Running Place Lag | in 1.30 | out held to the result | to the result | +£4.90 | market would have taken £5
+- Lingfield 17th Dec 12:40 (other place, runner 99181591) | Racing In-Running Place Lag | in 2.88 | out held to the result | to the result | +£0.98 | market would have taken £1
+- Lingfield 17th Dec 12:40 (other place, runner 101498420) | Racing In-Running Place Lag | in 3.20 | out held to the result | to the result | +£2.67 | market would have taken £3
+- Lingfield 17th Dec 12:40 (place, runner 100834065) | Racing In-Running Place Lag | in 2.00 | out held to the result | to the result | -£25.00 | market would have taken £25
+- Ffos Las 12:51 (other place, runner 96350791) | Racing In-Running Place Lag | in 4.20 | out held to the result | to the result | -£3.20 | market would have taken £1
+- Lingfield 17th Dec 13:10 (other place, runner 106253580) | Racing In-Running Place Lag | in 2.82 | out held to the result | to the result | -£5.44 | market would have taken £3
+- Lingfield 17th Dec 13:10 (other place, runner 104192815) | Racing In-Running Place Lag | in 1.61 | out held to the result | to the result | +£2.00 | market would have taken £2
+- Ffos Las 13:21 (other place, runner 74504588) | Racing In-Running Place Lag | in 3.30 | out held to the result | to the result | -£49.98 | market would have taken £45
+- Lingfield 17th Dec 13:40 (place, runner 75281332) | Racing In-Running Place Lag | in 1.90 | out held to the result | to the result | -£8.05 | market would have taken £9
+- Lingfield 17th Dec 13:40 (place, runner 61300887) | Racing In-Running Place Lag | in 3.35 | out held to the result | to the result | +£1.23 | market would have taken £1
+- Lingfield 17th Dec 13:40 (place, runner 84879192) | Racing In-Running Place Lag | in 1.90 | out held to the result | to the result | -£1.72 | market would have taken £2
+- Exeter 13:45 (other place, runner 58253) | Racing In-Running Place Lag | in 3.05 | out held to the result | to the result | -£6.83 | market would have taken £3
+- Exeter 13:45 (place, runner 99858700) | Racing In-Running Place Lag | in 1.67 | out held to the result | to the result | -£6.70 | market would have taken £10
+- Catterick 17th Dec 14:04 (other place, runner 53458176) | Racing In-Running Place Lag | in 3.75 | out held to the result | to the result | -£7.95 | market would have taken £3
+- Catterick 17th Dec 14:04 (place, runner 15203) | Racing In-Running Place Lag | in 3.40 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Ffos Las 14:21 (place, runner 81082929) | Racing In-Running Place Lag | in 3.60 | out held to the result | to the result | +£4.90 | market would have taken £5
+- Ffos Las 14:21 (place, runner 42717114) | Racing In-Running Place Lag | in 4.20 | out held to the result | to the result | +£15.31 | market would have taken £30
+- Lingfield 14:40 (other place, runner 76728350) | Racing In-Running Place Lag | in 3.40 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Ffos Las 14:51 (other place, runner 96312523) | Racing In-Running Place Lag | in 3.95 | out held to the result | to the result | +£2.00 | market would have taken £2
+- Ffos Las 14:51 (other place, runner 89760738) | Racing In-Running Place Lag | in 4.90 | out held to the result | to the result | +£1.78 | market would have taken £2
+- Ffos Las 14:51 (other place, runner 94621646) | Racing In-Running Place Lag | in 1.95 | out held to the result | to the result | -£4.53 | market would have taken £5
+- Ffos Las 14:51 (other place, runner 62186860) | Racing In-Running Place Lag | in 2.72 | out held to the result | to the result | -£5.47 | market would have taken £3
+- Punchestown 14:57 (place, runner 40980814) | Racing In-Running Place Lag | in 3.20 | out held to the result | to the result | +£6.63 | market would have taken £7
+- Punchestown 14:57 (place, runner 85644925) | Racing In-Running Place Lag | in 3.65 | out held to the result | to the result | +£4.12 | market would have taken £4
+- Punchestown 15:27 (other place, runner 104647324) | Racing In-Running Place Lag | in 4.40 | out held to the result | to the result | +£0.98 | market would have taken £1
+- Exeter 15:45 (place, runner 72781661) | Racing In-Running Place Lag | in 2.68 | out held to the result | to the result | +£3.81 | market would have taken £4
+- Exeter 15:45 (place, runner 79471562) | Racing In-Running Place Lag | in 4.20 | out held to the result | to the result | +£15.31 | market would have taken £30
+- Chelmsford City 17:30 (other place, runner 105252208) | Racing In-Running Place Lag | in 2.88 | out held to the result | to the result | -£5.75 | market would have taken £3
+Today so far: 32 counted trades, -£50.25, 19 won, worst -£49.98.
+- Racing In-Running Place Lag: 32 today, -£50.25
 
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
-- G-Osaka v Kashiwa | Half-Time 0-0 Over 0.5 and 1.5 | in 1.74 | out held to the result (plan rule) | to the final whistle | -£18.14 | market would have taken £165
-- G-Osaka v Kashiwa | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.74 | out held to the result (plan rule) | to the final whistle | -£18.14 | market would have taken £165
-- Kashima v FC Machida | Half-Time 0-0 Over 0.5 and 1.5 | in 1.87 | out held to the result (plan rule) | to the final whistle | -£17.16 | market would have taken £671
-- Kashima v FC Machida | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.87 | out held to the result (plan rule) | to the final whistle | -£17.16 | market would have taken £671
-- Southwell 16th Dec 14:00 (other place, runner 59924229) | Racing In-Running Place Lag | in 3.15 | out held to the result | to the result | -£5.38 | market would have taken £2
-- Newbury 16th Dec 15:20 (place, runner 105573946) | Racing In-Running Place Lag | in 3.50 | out held to the result | to the result | +£1.47 | market would have taken £2
-- Ayr 16th Dec 15:32 (other place, runner 104476045) | Racing In-Running Place Lag | in 1.87 | out held to the result | to the result | +£34.30 | market would have taken £35
 - CD Castellon v Albacete | Half-Time 1-1 Home Favourite Over 2.5 | in 1.24 | out held to the result (plan rule) | to the final whistle | +£11.76 | market would have taken £1,185
 - CD Castellon v Albacete | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.24 | out held to the result (plan rule) | to the final whistle | +£11.76 | market would have taken £1,185
 - CD Castellon v Albacete | Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | in 1.24 | out held to the result (plan rule) | to the final whistle | +£11.76 | market would have taken £1,185
@@ -35,6 +64,38 @@ Last night's trades (game | plan | in | out | held | profit | stake the market w
 - Mirandes v Deportivo | Lay The Draw Out On Favourite Goal | in 3.90 | out 2.65 | 50 min | -£23.57 | market would have taken £165 | exit retried: +£0.86 against the price just before the suspension
 - Mirandes v Deportivo | Back Favourite Trade First Goal | in 1.90 | out 2.30 | 51 min | -£8.70 | market would have taken £359 | exit retried: +£0.36 against the price just before the suspension
 - Mirandes v Deportivo | Back Over 2.5 Early Trade First Goal | in 1.78 | out 3.20 | 31 min | -£22.19 | market would have taken £642
+- Catterick 12:04 (other place, runner 54937049) | Racing In-Running Place Lag | in 2.92 | out held to the result | to the result | -£1.92 | market would have taken £1
+- Ffos Las 12:21 (other place, runner 62331925) | Racing In-Running Place Lag | in 4.50 | out held to the result | to the result | +£1.95 | market would have taken £2
+- Ffos Las 12:21 (place, runner 79039854) | Racing In-Running Place Lag | in 4.00 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Ffos Las 12:21 (other place, runner 78957384) | Racing In-Running Place Lag | in 3.65 | out held to the result | to the result | +£7.84 | market would have taken £8
+- Catterick 17th Dec 12:34 (place, runner 1520327) | Racing In-Running Place Lag | in 1.30 | out held to the result | to the result | +£4.90 | market would have taken £5
+- Lingfield 17th Dec 12:40 (other place, runner 99181591) | Racing In-Running Place Lag | in 2.88 | out held to the result | to the result | +£0.98 | market would have taken £1
+- Lingfield 17th Dec 12:40 (other place, runner 101498420) | Racing In-Running Place Lag | in 3.20 | out held to the result | to the result | +£2.67 | market would have taken £3
+- Lingfield 17th Dec 12:40 (place, runner 100834065) | Racing In-Running Place Lag | in 2.00 | out held to the result | to the result | -£25.00 | market would have taken £25
+- Ffos Las 12:51 (other place, runner 96350791) | Racing In-Running Place Lag | in 4.20 | out held to the result | to the result | -£3.20 | market would have taken £1
+- Lingfield 17th Dec 13:10 (other place, runner 106253580) | Racing In-Running Place Lag | in 2.82 | out held to the result | to the result | -£5.44 | market would have taken £3
+- Lingfield 17th Dec 13:10 (other place, runner 104192815) | Racing In-Running Place Lag | in 1.61 | out held to the result | to the result | +£2.00 | market would have taken £2
+- Ffos Las 13:21 (other place, runner 74504588) | Racing In-Running Place Lag | in 3.30 | out held to the result | to the result | -£49.98 | market would have taken £45
+- Lingfield 17th Dec 13:40 (place, runner 75281332) | Racing In-Running Place Lag | in 1.90 | out held to the result | to the result | -£8.05 | market would have taken £9
+- Lingfield 17th Dec 13:40 (place, runner 61300887) | Racing In-Running Place Lag | in 3.35 | out held to the result | to the result | +£1.23 | market would have taken £1
+- Lingfield 17th Dec 13:40 (place, runner 84879192) | Racing In-Running Place Lag | in 1.90 | out held to the result | to the result | -£1.72 | market would have taken £2
+- Exeter 13:45 (other place, runner 58253) | Racing In-Running Place Lag | in 3.05 | out held to the result | to the result | -£6.83 | market would have taken £3
+- Exeter 13:45 (place, runner 99858700) | Racing In-Running Place Lag | in 1.67 | out held to the result | to the result | -£6.70 | market would have taken £10
+- Catterick 17th Dec 14:04 (other place, runner 53458176) | Racing In-Running Place Lag | in 3.75 | out held to the result | to the result | -£7.95 | market would have taken £3
+- Catterick 17th Dec 14:04 (place, runner 15203) | Racing In-Running Place Lag | in 3.40 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Ffos Las 14:21 (place, runner 81082929) | Racing In-Running Place Lag | in 3.60 | out held to the result | to the result | +£4.90 | market would have taken £5
+- Ffos Las 14:21 (place, runner 42717114) | Racing In-Running Place Lag | in 4.20 | out held to the result | to the result | +£15.31 | market would have taken £30
+- Lingfield 14:40 (other place, runner 76728350) | Racing In-Running Place Lag | in 3.40 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Ffos Las 14:51 (other place, runner 96312523) | Racing In-Running Place Lag | in 3.95 | out held to the result | to the result | +£2.00 | market would have taken £2
+- Ffos Las 14:51 (other place, runner 89760738) | Racing In-Running Place Lag | in 4.90 | out held to the result | to the result | +£1.78 | market would have taken £2
+- Ffos Las 14:51 (other place, runner 94621646) | Racing In-Running Place Lag | in 1.95 | out held to the result | to the result | -£4.53 | market would have taken £5
+- Ffos Las 14:51 (other place, runner 62186860) | Racing In-Running Place Lag | in 2.72 | out held to the result | to the result | -£5.47 | market would have taken £3
+- Punchestown 14:57 (place, runner 40980814) | Racing In-Running Place Lag | in 3.20 | out held to the result | to the result | +£6.63 | market would have taken £7
+- Punchestown 14:57 (place, runner 85644925) | Racing In-Running Place Lag | in 3.65 | out held to the result | to the result | +£4.12 | market would have taken £4
+- Punchestown 15:27 (other place, runner 104647324) | Racing In-Running Place Lag | in 4.40 | out held to the result | to the result | +£0.98 | market would have taken £1
+- Exeter 15:45 (place, runner 72781661) | Racing In-Running Place Lag | in 2.68 | out held to the result | to the result | +£3.81 | market would have taken £4
+- Exeter 15:45 (place, runner 79471562) | Racing In-Running Place Lag | in 4.20 | out held to the result | to the result | +£15.31 | market would have taken £30
+- Chelmsford City 17:30 (other place, runner 105252208) | Racing In-Running Place Lag | in 2.88 | out held to the result | to the result | -£5.75 | market would have taken £3
 
 Plans (trades of 100 | profit per game | win rate | worst loss):
 - Staged First Goal: 6 of 100 | +£3.27 a game | 67% | worst -£5.73
@@ -43,13 +104,13 @@ Plans (trades of 100 | profit per game | win rate | worst loss):
 - Half-Time 1-1 Home Favourite Over 2.5 (10k floor): 1 of 100 | +£11.76 a game | 100% | worst +£11.76
 - Half-Time 0-0 Over 0.5 and 1.5 (10k floor): 2 of 100 | -£17.65 a game | 0% | worst -£18.14
 - Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time): 1 of 100 | +£11.76 a game | 100% | worst +£11.76
-- Lay The Draw Out On Favourite Goal: 3 of 100 | -£13.75 a game | 0% | worst -£23.57
-- Back Favourite Trade First Goal: 5 of 100 | -£14.46 a game | 20% | worst -£33.86
-- Back Over 2.5 Early Trade First Goal: 5 of 100 | -£8.47 a game | 20% | worst -£22.19
+- Lay The Draw Out On Favourite Goal: 3 of 100 | -£13.75 a game | 0% | worst -£23.57 | in a trade now
+- Back Favourite Trade First Goal: 5 of 100 | -£14.46 a game | 20% | worst -£33.86 | in a trade now
+- Back Over 2.5 Early Trade First Goal: 5 of 100 | -£8.47 a game | 20% | worst -£22.19 | in a trade now
 - Under 1.5 Time Decay Scalp: 1 of 100 | +£10.27 a game | 100% | worst +£10.27
 - Staged Over 2.5 At 10-20-30: 1 of 100 | -£1.90 a game | 0% | worst -£1.90
 - Lay Under 2.5 Out At 60: 1 of 100 | +£11.83 a game | 100% | worst +£11.83
-- Racing In-Running Place Lag: 5 of 100 | +£6.67 a game | 80% | worst -£5.38
+- Racing In-Running Place Lag: 37 of 100 | -£0.46 a game | 62% | worst -£49.98 | in a trade now
 - TRADING, no trade yet: Half-Time 0-2 Home Favourite Over 3.5, Half-Time 0-2 Home Favourite Over 3.5 (10k floor), Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time), Lay Correct Score 0-0 (the first goal is seen in 96.0% of 253 busy games (at or above 95%); the half-time score on one piece of evidence agrees 98.5% of 261 with £20,000+ matched, at or above 95%; the half-time score with sides agrees 99.3% of 298 with £10,000+ matched, at or above 95%; the half-time score with sides agrees 99.6% of 261 with £20,000+ matched, at or above 95%)
 - WATCHING, needs every goal with its side: Home Gains, Serie A Home Lay 4.0-4.9, Back Favourite Out At 60, Lay Over 3.5 At 65 When Away Leads 2-1 (that reading agrees 100.0% of 30 new-subscription games, needs above 95%)
 - WATCHING, needs every goal with its side and goals so far at a minute: Second-Half Goal Over 0.5 At 60, Late Goal 80 Next Line, Back The Draw At 80 When 2-2 (that reading agrees 100.0% of 30 new-subscription games, needs above 95%)
@@ -60,7 +121,7 @@ Plans (trades of 100 | profit per game | win rate | worst loss):
 Trades a week and date to 100 (forward once a plan has 7 days of counted trades; replay before that, never counted):
 | plan | now | trades a week | from | date to 100 |
 |---|---|---|---|---|
-| Back Favourite Trade First Goal | TRADING (5 counted) | 78.4 | tape replay 493 in 44 days | 25 Dec 2026 |
+| Back Favourite Trade First Goal | TRADING (5 counted) | 78.4 | tape replay 493 in 44 days | 26 Dec 2026 |
 | Back Over 2.5 Early Trade First Goal | TRADING (5 counted) | 7.5 | tape replay 47 in 44 days | 16 Mar 2027 |
 | Half-Time 0-0 Over 0.5 and 1.5 | TRADING (2 counted) | 1.8 | tape replay 11 in 43 days | 04 Jan 2028 |
 | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | TRADING (2 counted) | 2.9 | tape replay 18 in 43 days | 08 Aug 2027 |
@@ -71,24 +132,24 @@ Trades a week and date to 100 (forward once a plan has 7 days of counted trades;
 | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | TRADING (1 counted) | 1.8 | tape replay 11 in 43 days | 08 Jan 2028 |
 | Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | TRADING (1 counted) | 0.2 | tape replay 1 in 44 days | 20 Nov 2038 |
 | Lay Correct Score 0-0 | TRADING | - | no replay yet | no rate yet |
-| Lay The Draw Out On Favourite Goal | TRADING (3 counted) | 39.1 | tape replay 246 in 44 days | 03 Jan 2027 |
-| Lay Under 2.5 Out At 60 | TRADING (1 counted) | 9.1 | tape replay 57 in 44 days | 03 Mar 2027 |
-| Racing In-Running Place Lag | TRADING (5 counted) | 166.5 | honest replay 333 in 14 days | 21 Dec 2026 |
+| Lay The Draw Out On Favourite Goal | TRADING (3 counted) | 39.1 | tape replay 246 in 44 days | 04 Jan 2027 |
+| Lay Under 2.5 Out At 60 | TRADING (1 counted) | 9.1 | tape replay 57 in 44 days | 04 Mar 2027 |
+| Racing In-Running Place Lag | TRADING (37 counted) | 166.5 | honest replay 333 in 14 days | 20 Dec 2026 |
 | Staged First Goal | TRADING (6 counted) | 13.2 | tape replay 83 in 44 days | 05 Feb 2027 |
-| Staged Over 2.5 At 10-20-30 | TRADING (1 counted) | 29.3 | tape replay 184 in 44 days | 09 Jan 2027 |
+| Staged Over 2.5 At 10-20-30 | TRADING (1 counted) | 29.3 | tape replay 184 in 44 days | 10 Jan 2027 |
 | Under 1.5 Time Decay Scalp | TRADING (1 counted) | 1.4 | tape replay 9 in 44 days | 14 Apr 2028 |
 | Back Favourite Out At 60 | WATCHING | 23.9 | tape replay 150 in 44 days | never while watching |
 | Back The Draw At 80 When 2-2 | WATCHING | 2.5 | tape replay 16 in 44 days | never while watching |
 | Home Gains | WATCHING | 11.9 | tape replay 75 in 44 days | never while watching |
 | Late Goal 78 | WATCHING | 28.5 | tape replay 179 in 44 days | never while watching |
 | Late Goal 80 Next Line | WATCHING | 16.7 | tape replay 105 in 44 days | never while watching |
-| Lay Over 3.5 At 65 When Away Leads 2-1 | WATCHING | - | no replay yet | never while watching |
+| Lay Over 3.5 At 65 When Away Leads 2-1 | WATCHING | 0.8 | tape replay 5 in 44 days | never while watching |
 | Second-Half Goal Over 0.5 At 60 | WATCHING | 15.8 | tape replay 99 in 44 days | never while watching |
 | Second-Half Goals After 55 | WATCHING | 0.5 | tape replay 3 in 44 days | never while watching |
 | Serie A Home Lay 4.0-4.9 | WATCHING | 0.2 | tape replay 1 in 44 days | never while watching |
 
 BANK 2026-12-17: £987.55 (yesterday -£12.45), high-water £1,002.47, worst drawdown £19.50 (1.9%); trading: Staged First Goal 1.0%, Half-Time 0-2 Home Favourite Over 3.5 1.0%, Half-Time 1-1 Home Favourite Over 2.5 1.0%, Half-Time 0-0 Over 0.5 and 1.5 1.0%, Half-Time 0-2 Home Favourite Over 3.5 (10k floor) 1.0%, Half-Time 1-1 Home Favourite Over 2.5 (10k floor) 1.0%, Half-Time 0-0 Over 0.5 and 1.5 (10k floor) 1.0%, Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) 1.0%, Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time) 1.0%, Lay The Draw Out On Favourite Goal 1.0%, Back Favourite Trade First Goal 1.0%, Back Over 2.5 Early Trade First Goal 1.0%, Under 1.5 Time Decay Scalp 1.0%, Staged Over 2.5 At 10-20-30 1.0%, Lay Under 2.5 Out At 60 1.0%, Racing In-Running Place Lag 1.0%, Lay Correct Score 0-0 1.0%; resting: none; stepped up: none
-TRAINING GROUND (replay, never counts toward the 100): 22 plans replayed, tape 44 days (2026-11-02 to 2026-12-16); history 93 months. Best three waiting plans by replay: Second-Half Goal Over 0.5 At 60 99 trades +£3.49 a trade (one-second tape); Late Goal 80 Next Line 105 trades -£1.52 a trade (one-second tape); Home Gains 75 trades -£1.92 a trade (one-second tape). Table: gym/out/table.md.
+TRAINING GROUND (replay, never counts toward the 100): 23 plans replayed, tape 44 days (2026-11-02 to 2026-12-16); history 93 months. Best three waiting plans by replay: Second-Half Goal Over 0.5 At 60 99 trades +£3.49 a trade (one-second tape); Late Goal 80 Next Line 105 trades -£1.52 a trade (one-second tape); Home Gains 75 trades -£1.92 a trade (one-second tape). Table: gym/out/table.md.
 DEBRIEF (2026-12-17): The per-reading gate opened the first-goal and half-time plans to counted paper trading at about 18:00 UTC on 16 Dec, and the first counted night (30 separate bets for -£106.30, of which racing made +£33.33) lost exactly where the tape says these plans lose: underdog goals into thin cup-tie exit books and Back Over 2.5 Early's minute-30 stop. The replay of the same games matched 32 of 48 trades to the penny, and the gaps come from live exits with no bet delay (4 flagged) and one live lay matched at a pre-goal price (PSG), which are builder checks, not plan faults.
 Proposed: nothing (no new tape day since last night's verdict, and one forward night of 30 bets cannot choose; next door 23 Dec: Lay The Draw under 4.1, Second-Half Goal at 1.48 and up, and Staged First Goal in £1,000+ markets, with 7 to 15 Dec choosing and 16 to 22 Dec judging).
 
@@ -170,7 +231,7 @@ Chosen by builder, plans now TRADING (change any of these as a new plan):
 - Racing In-Running Place Lag, dead heats: settled as Betfair settles; the replay does not apply dead-heat reductions
 - Racing In-Running Place Lag, more than one horse per race: allowed (research did), one bet per horse
 
-Watching only, not counted (40 in the last 24 hours; 52 in all, -£245.53):
+Watching only, not counted (30 in the last 24 hours; 52 in all, -£245.53):
 - CD Castellon v Albacete | Lay The Draw Out On Favourite Goal | in 4.60 | out 5.66 | 9 min | +£9.18 | market would have taken £238 | exit retried: +£14.13 against the price just before the suspension
 - CD Castellon v Albacete | Back Favourite Trade First Goal | in 1.71 | out 1.38 | 8 min | +£11.80 | market would have taken £282 | exit retried: +£13.47 against the price just before the suspension
 - Crystal Palace v Sunderland | Second-Half Goals After 55 | in 2.05 | out held to the result (plan rule) | to the final whistle | -£50.00 | market would have taken £208
