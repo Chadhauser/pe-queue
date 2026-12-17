@@ -713,3 +713,8 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 
 - 2026-12-16T20:40 fin: the 11:00 buy rule retired at 46 trades (-262 after costs). New frozen rule G6 (buy at the open a thinly traded accepted small company that opens 5 to 10 percent lower, sell before the close) takes the slot from 17 Dec with its own record. Five live: bounce, 12:30 overnight buy, rule five, 09:35 short, gap-down buy. Job fin 071.
 2026-12-17T02:20 BREAK: racing silent 6 hours on stream_ticks;
+2026-12-17T03:40 BREAK: memory: research loop over 3 GB on 2026-12-16: snapshot-bash-1797395407696-oowybh.sh 3.3 GB at 04:51Z (rank.py); snapshot-bash-1797394218665-tsgiz2.sh 3.1 GB at 05:22Z (bc16.py) (order 741 nightly check)
+2026-12-17T03:40 BREAK: shortlist: BENCH-03 gate numbers met: the auditor has no check of its own for this rule: no email until it has (nightly email, 795)
+2026-12-17T03:40 BREAK: shortlist: M765-FB1 gate numbers met: the auditor has no check of its own for this rule: no email until it has (nightly email, 795)
+2026-12-17T03:40 BREAK: shortlist: RAC-IP2 gate numbers met: the auditor has no check of its own for this rule: no email until it has (nightly email, 795)
+2026-12-17T03:40 BREAK: research session over the 3 GB memory line on 2026-12-16 (snapshot-bash-1797394218665-tsgiz2.sh, 3.15 GB): research must work in blocks under 2.5 GB (nightly email, 795)
