@@ -1,4 +1,4 @@
-# Grid progress - Thursday 17 December 2026, 12:07 UTC
+# Grid progress - Thursday 17 December 2026, 13:07 UTC
 
 <!-- shortlist first: start -->
 **Shortlist first, what is live (paper only, real £0): £644 a month at £50 a bet, £644 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-17 12:08 UTC).
@@ -10,7 +10,7 @@
 - **L2-U25-LAYOFFER**: £10 a month at £50 a bet, £298 uncapped (its own lane's count, not in the total); 89 of 100 forward paper orders, +7.0 honest (record +3.8) per £100. Three minutes after a football goal that puts one team a goal ahead, offer a lay of Under 2.5...
 <!-- shortlist first: end -->
 
-League of ways of earning (last run 17 Dec 00:35 UTC): 14,993 ways in the registry, 14,867 tested, 12,010 tested this week, 11 passing (300 or more filled orders and profit after commission in both halves), 6 on forward paper.
+League of ways of earning (last run 17 Dec 12:11 UTC): 14,993 ways in the registry, 14,867 tested, 12,010 tested this week, 11 passing (300 or more filled orders and profit after commission in both halves), 6 on forward paper.
 New ways this week: 0 from traders' methods (a), 330 from our own data (b), 0 from other ideas (c).
 Distinct effects passing: 10 (passing rows that are the same bets are counted once).
 Every figure below is at real prices on offer with real fills and 2% commission. Paper only: nothing here is real money. Full table: reports/league_table.md.
@@ -45,4 +45,4 @@ Every figure below is at real prices on offer with real fills and 2% commission.
 - History files (last traded prices, not money): 60,168 slices scanned; 143 of the strongest pre-start slices entered the league as ideas, tested there at real prices only.
 - Recorded-prices grid days finished: betfair 46, matchbook 43, smarkets 43; its slices with 100 or more bets entered the league as ways (source b).
 - Days of recorded prices ready for the one test: betfair 46 (2026-10-31 to 2026-12-15), matchbook 43 (2026-11-03 to 2026-12-15), smarkets 43 (2026-11-03 to 2026-12-15).
-- Grid and league programs running now: 3.
+- Grid and league programs running now: 2.
