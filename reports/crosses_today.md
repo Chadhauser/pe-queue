@@ -4,7 +4,7 @@ Golden check: UNVERIFIED (rule 799a: the dry taker is stopped under rule 755 sin
 
 **DRY: 0 crosses the taker would have taken today, £0.00 locked after 2% commission** (none yet). On Smarkets' Pro tier (1% per bet, compulsory above 1,500 bets a month) £0.00; on its Select tier (3%) £0.00. Nothing was sent: no account exists.
 
-*17 Dec 2026 11:40 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 11:40:18 UTC) and the Betfair racing stream from 60 minutes before the off (alive 11:40:42 UTC, 33 markets held, 6249 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
+*17 Dec 2026 12:41 UTC. Tier one. £0 real. Reads only our own tapes: Smarkets/Matchbook prices (last poll 12:40:48 UTC) and the Betfair racing stream from 60 minutes before the off (alive 12:40:50 UTC, 43 markets held, 10499 price changes in the last minute). Their prices are polled from 30 minutes before the off (their recorder's window). A cross must hold against Betfair's worst price for 6 s, 200 ms late; lay legs under 5.0; £25 back, £50 liability, never more than shown. Each row's two orders are stored as the exact payloads (table xxdry.crosses, column orders), theirs first, then Betfair fill-or-kill.*
 
 **Before any account: Smarkets' API terms forbid "latency arbitrage", which is what this is. Matchbook needs express permission. See the measurement below.**
 
