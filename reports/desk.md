@@ -1,30 +1,28 @@
-# Trader's desk (rules 824 + 839): 16 Dec 2026
-**Bottom line: nothing live and £0 a month from desk rules (forward record £0). Tonight's map of where the price was wrong (8,122 matches with real scores) found nothing beyond chance: 8 strong-looking spots against about 14 expected by luck alone. Tonight's one plan, "Back The Draw At 80 When 2-2", is written, frozen and WAITING. Its replay on the season it never saw made +2.9 per £100 (t 0.5): not yet.** Paper/research only; no order call; nothing in /root/pe-real.
-Data health: one-minute Betfair files Aug 2024-Jun 2026, paired to API-Football goals and red cards (27 leagues, about 780 of 1,000 matches a month). 19 wrong pairs out of 16,560 were found against Betfair's own result and dropped. No money on offer in these files, so the stake the market would take is unknown here.
-Context used: score, minute, time since last goal, red cards, kick-off favourite. Not used tonight: form, line-ups, the goal signal and fair price (rule 839 pauses form/shape back-tests as bets; adding the goal signal as a map dimension is a next step).
+# Trader's desk (rules 824 + 839): 17 Dec 2026
+**Bottom line: nothing live, £0 a month from desk rules, forward record £0. Tonight's one plan, "Lay Over 3.5 At 65 When Away Leads 2-1" (D017), is written, frozen and WAITING. On the months it never saw it made +£112.50 on 31 bets (t 0.47): NOT YET. The Nov-Dec 2026 tape months point the other way (72% of these games went over 3.5, against about 64% priced in). I expect it to fail.** Paper and research only. No order call, nothing in /root/pe-real.
+Data health: one-minute Betfair files Aug 2024-Sep 2026 paired to API-Football goals. Aug 2026 has no Betfair settlement (2 of 859 matches usable), so the unseen months are mostly Jul and Sep. The tape runs 2 Nov-16 Dec (1,605 games). Sport facts used: score, minute and kick-off favourite only (rule 839).
 
-## The map (rule 839's one job)
-- Built on the trader's own one-minute loader and clock, with real goal times instead of goals guessed from prices. Prices are filled one tick worse than the print, with 2% commission. Data: pe-desk/data/map839, tools/map839.py and rank839.py.
-- Choosing year Aug 2024-Jun 2025: 426,000 priced moments in 1,190 cells. 8 cells are 2 standard errors up with both halves up; chance alone would give about 14. None clears the luck line (t 4.10). At this level of detail the late-game football prices are fair.
-- Fault found in the trader's training ground. Its one-minute fill cancels an order if a goal comes before the next minute print. That throws away the goals that beat no-goal bets. Lay Over the next line from minute 55: +1.4 per £100 with its fill, -1.6 with an honest one. Back the draw when level from minute 70: +4.0 against +2.0. That replay orders the WAITING queue, so no-goal plans are ranked too high. The builder should fix it; I did not touch the trader's code.
+## The map, re-ranked on both seasons (Aug 2024-Jun 2026, 16,003 matches, 841,000 priced moments)
+- 1,614 cells. 21 are 2 standard errors up with both halves up; chance alone gives about 18. The only cells over the luck line (t 4.17) back a 3-0 leader at 1.01: a penny per pound, worth nothing.
+- One pattern held at every minute. With the away side 2-1 up, laying Over the next line paid +15, +10, +12, +7, +6 and +2 per £100 at minutes 55 to 80. At every other score laying Over lost or broke even, including the mirror case of the home side 2-1 up.
 
-## Tonight's plan (one only, written at 05:11 UTC before its replay)
-D016 Back The Draw At 80 When 2-2 (plans/Back_The_Draw_At_80_When_2_2, hash 0aa27372, queue 24, WAITING): at 80 minutes, 2-2, back the draw with £50 and hold it.
-Reason: four goals make the game look open, so late-winner money prices the last ten minutes on the match's own goal rate, while both sides on a point play for it.
-Chosen on: 294 bets +12.9 per £100, t 2.2, both halves up. It was not clear of the luck line.
-Replayed once on Jul 2025-Jun 2026: 253 bets (21 a month), won 61.7% against 60.0% implied, +2.9 per £100, t 0.53, halves -£190 / +£561, about £31 a month. 4 of 4 bets hand-checked against raw prints, real goals and Betfair's result.
-Rule 790: laying the draw instead loses -3.9. At 85 minutes +6.2 (t 1.0), at 75 minutes +0.3. At 1-1 -2.6, at 0-0 +1.3. Where it wins: away side favourite at kick-off, +29.0 on 84 bets (t 2.6). I found that after the test, so it can only be a new plan on a later night. The trader's own replay of D016 is queued (gym/requests).
+## Tonight's plan (one only, frozen at 05:03 UTC before its replay)
+D017: at 65 minutes with the away side 2-1 up, lay Over 3.5 (£50 backer's stake, never at 5.0 or longer) and hold. Hash ea657903, queue 30, WAITING.
+Reason: Over backers price a home side 2-1 down as if it will lay siege, but an away side leading late drops deep and kills the game.
+Chosen on: 733 bets, +12.1 per £100 of liability, t 2.66, both halves up. Not clear of the luck line.
+Replayed once on Jul-Sep 2026: 31 bets, over 3.5 hit 61% against 65% priced in. Profit +£112.50, t 0.47; first half +£229, second half -£116. About £37 a month if it held.
+Rule 790: backing Over instead lost 9.8 per £100. The neighbouring minutes did NOT repeat on the unseen months (60 min -8.5, 75 min -4.6, 80 min -3.5). With the home side favourite at kick-off: +15.5 on 15 bets, far too few to mean anything.
+The gym's one-second tape replay of D017 is running (3 of 45 days done). It will be read tomorrow.
 
-## 3 most interesting things in the map
-- Backing Over on the next goals line within 5 minutes of a goal: +3.1 per £100 on 3,927 bets (t 1.85). The only "after a goal" lean, and the engine has no "minutes since the last goal" term yet.
-- Laying the away side once it is down to 10 men (prices under 5.0): +21.4 per £100 on 378 bets (t 1.55). Backing a 10-man side loses heavily at every price.
-- Draws when level late: honest fills halved the apparent edge. 0-0 and 1-1 are fair; only 2-2 leaned, and that did not hold up on the unseen season.
+## 3 most interesting things
+- Nov-Dec 2026, true goals: 60 matches sat at 1-2 on 65 minutes and 43 went over 3.5 (72%). Later goals split home 43, away 32, so away sides kept attacking. That cuts against D017's reason.
+- Yesterday's D016 ("Back The Draw At 80 When 2-2") in the gym: tape +£6.61 a trade on 16 trades; one-minute history +£21-30 a trade. My replay with true goals: +£1.45 a trade. The gym's one-minute replay misreads half the goals, which flatters every "no more goals" plan. Its queue ranking still rests on that.
+- The map is fair at this level of detail. Two seasons of strong-looking cells came in at roughly the chance count.
 
 ## Tomorrow
-Rank the map on both seasons (2024-26) and judge on Jul-Dec 2026 and the one-second tape (with money on offer). Top candidates: next-goal Over just after a goal, or lay the 10-man away side. Both need an engine term (minutes since last goal; red cards) before they can be frozen. I will ask the builder rather than write a plan the trader cannot run.
-I did not read yesterday's one-second tape event by event tonight. The map took the run; rule 839 puts it first.
+Read D017's tape replay. Re-judge D015 on 22 Dec. Take the next plan from the two-season map only if its reason holds at the neighbouring minutes. Nov-Dec stays judge-only, so it must not be used to choose.
 
 What I need from you: nothing.
-Started unasked: replaced the trader's price-read goals with real goal times from API-Football for the map (the price-read goals agree with Betfair on only about half the matches, mostly low-scoring ones). Measured the training ground's fill fault above.
-Next obvious thing not yet done: the builder should fix the training ground's one-minute fill, re-rank the WAITING queue, and add "minutes since last goal" and "red cards" to the engine's entry conditions.
-Where I disagree or it is already covered: rule 839 says the top moments become frozen plans, but the map's top cells are no better than chance, so a nightly plan will often be a coin-flip. I write it anyway because WAITING costs nothing and the unseen replay judges it. D016 should not take a slot.
+Started unasked: checked the Nov-Dec true goals for tonight's game state before the tape replay finished, so a failing plan is flagged a day early. Fixed the score sheet, which was counting WAITING plans as dropped.
+Next obvious thing not yet done: the builder should fix the gym's one-minute goal reading (51% agreement with settlement) or re-rank WAITING on true goals. It should also add "minutes since last goal" and "red cards" as entry terms.
+Where I disagree or it is already covered: rule 839 asks for a plan a night, but two seasons of the map hold about the chance count of edges. A nightly plan is mostly a coin flip; WAITING costs nothing, so I keep writing them and none should take a slot. No new line proposed, so nothing to stop.
