@@ -1,6 +1,6 @@
 ALL RECORDING, nothing needs you
-As of 17 Dec 04:15 UK. The asker checks 116 things every 5 min, plus 56 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 8.3 GB at 03:32Z; biggest process 2.2 GB (refresh.py) at 04:01Z; kills: 0 server-wide, 0 inside a capped box; swap 3.8 GB. Research is capped at 10 GB (order 741).
+As of 17 Dec 04:26 UK. The asker checks 116 things every 5 min, plus 56 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 7.1 GB at 04:16Z; biggest process 2.9 GB (python3, killed) at 04:17Z; kills: 0 server-wide, 1 inside a capped box (last 04:17Z python3 2.9 GB in its box); swap 3.7 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 21 breakdowns (16 critical, 5 minor; 29 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: racingfacts 61 min. Missed target: settle15 (first fix after 14.3 min (target 10)); settle15 (first fix after 16.1 min (target 10)); settle15 (first fix after 14.2 min (target 10)); racingfacts (fixed after 61.2 min (target 60)); settle15 (first fix after 10.2 min (target 10)); settle15 (first fix after 20.2 min (target 10)).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): afevents, espn.
 Daily (the last line of each day; today updates every pass):
@@ -49,5 +49,5 @@ FIRE DRILL 2026-W51 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:00:28, noticed +9.7 min, first fix +10.0 min, fixed +20.0 min: PASS
 - mbvol (minor): frozen 05:00:28, noticed +19.8 min, first fix +20.0 min, fixed +24.9 min: PASS
 
-Checks: database 58/100 connections, up since 12 Dec 05:32; disk 468 GB free; memory 8.7 GB free; clock synced yes (+0.3 s v Betfair); Betfair login 01:45.
-Watchman/breaks lines read this pass: 5; open; ack; open; open; open
+Checks: database 60/100 connections, up since 12 Dec 05:32; disk 468 GB free; memory 10.8 GB free; clock synced yes (+0.3 s v Betfair); Betfair login 01:45.
+Watchman/breaks lines read this pass: 4; ack; ack; open; open
