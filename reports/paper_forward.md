@@ -1,4 +1,4 @@
-# Forward paper - Thursday 17 December 2026, 01:45 UTC
+# Forward paper - Thursday 17 December 2026, 02:25 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-17 01:39 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - BENCH-03: forward 281 of 100 **gate numbers met, needs Peter**, +£78.98, +2.8 per £100, halves +2.3 / +3.3, 10 days; unseen evidence 14,490 matches 2024-26, +1.7 (halves +0.2 / +3.0)
