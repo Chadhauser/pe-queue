@@ -6,7 +6,7 @@ Golden check: UNVERIFIED (rule 799a: map765: code changed since the check (fwd_7
 
 **Tandem (827):** entries when all three agree pay under -1.3 older / +4.9 newer on 13,589, over -1.4 / -1.1 on 81 (not chosen) per £100 on 13670 bets over 3 unseen (24/25-26/27; chosen on 6 older) seasons; best exit: hold (+2.1 per GBP100 on newer seasons; every exit loses on older ones); fair gap alone fails the real-book tape (-2.5 on 853) (reports/tandem.md)
 
-**Judgement (live):** 56 ENTER verdicts today (369 HOLD/OUT), 1223 settled, £-303.44; best exit so far: hold to the end (£+1,726.44, all bets; repeats on one match inflate it: one bet per match-market and the split at the top of reports/judge.md) (reports/judge.md)
+**Judgement (live):** 59 ENTER verdicts today (395 HOLD/OUT), 1225 settled, £-300.04; best exit so far: hold to the end (£+1,709.64, all bets; repeats on one match inflate it: one bet per match-market and the split at the top of reports/judge.md) (reports/judge.md)
 
 **Form book (826):** 695 teams, 44,661 horses, 9,533 dogs, 2,713 tennis players, 1,686 cricket sides; minute-scale ideas tested on 7.7 years (Jan 2019-Sep 2026): 39 run, 4 clear on the years, 3 of them agree with the 40-day tape and are on forward paper from 13 Dec (G2, G3, G1: lay/back over-under 2.5 while 0-0 at 10/20/30): 91 forward bets, £-42 at £50 (reports/form_book.md)
 
