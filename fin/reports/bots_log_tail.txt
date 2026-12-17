@@ -1,13 +1,3 @@
-2026-12-15 09:30:07 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-15 09:30:07 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-15 09:30:09 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-15 09:31:01 G5 entry started
-2026-12-15 09:31:05 G5 list: 608 shares the spread bet firm accepts for new short positions
-2026-12-15 09:31:11 G5 gap source: official open; 3 first-pass names, 1 qualify, sold ['PLAY']
-2026-12-15 15:50:06 K4 exit VEEA
-2026-12-15 15:50:08 K4 exit CUE
-2026-12-15 15:50:10 K4 exit BRUN
-2026-12-15 15:50:11 K4 exit ALOY
 2026-12-15 15:50:13 K4 exit CHPT
 2026-12-15 15:50:14 K4 exit STRO
 2026-12-15 15:50:16 K4 exit AVTX
@@ -58,3 +48,13 @@
 2026-12-17 09:31:11 G6 entry started
 2026-12-17 09:31:11 G6 list: 681 shares the spread bet firm accepts for new positions
 2026-12-17 09:31:14 G6 gap source: official open; 5 first-pass names, 0 qualify, bought []
+2026-12-17 15:50:06 K4 exit MEI
+2026-12-17 15:50:08 K4 exit ALMU
+2026-12-17 15:50:10 K4 exit TRDA
+2026-12-17 15:50:12 K4 exit MAMA
+2026-12-17 15:50:13 K4 exit DMRC
+2026-12-17 15:50:15 K4 exit FBYD
+2026-12-17 15:50:16 K4 exit VATE
+2026-12-17 15:50:17 K4 exit NFE
+2026-12-17 15:50:19 K4 exit BDSX
+2026-12-17 15:50:20 K4 exit PRLD
