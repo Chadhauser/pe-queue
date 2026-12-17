@@ -2,7 +2,7 @@
 
 **0 matches. The model alone is worth nothing yet against Betfair's price, so this is a list to look at, not bets; it is now one of the conditions the back-tester tries on every idea.**
 
-_Written 2026-12-16 04:07 UTC by season810/stamps810.py. Projected = the home side's last six home games and the away side's last six away games against the league average. Last six = goals a game in each side's last six, any ground. Only matches already played are used. Pounds a month: none claimed. Goal signal and fair price: the model adds nothing to the fair price; see season_810.md._
+_Written 2026-12-17 04:07 UTC by season810/stamps810.py. Projected = the home side's last six home games and the away side's last six away games against the league average. Last six = goals a game in each side's last six, any ground. Only matches already played are used. Pounds a month: none claimed. Goal signal and fair price: the model adds nothing to the fair price; see season_810.md._
 
 | Kick-off UTC | Match | Projected goals | Last six | Newsletter angle |
 |---|---|---|---|---|
