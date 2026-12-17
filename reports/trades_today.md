@@ -1,6 +1,6 @@
 # Paper trades 2026-12-17 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-16 23:35 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-17 00:37 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - BENCH-03: forward 281 of 100 **gate numbers met, needs Peter**, +£78.98, +2.8 per £100, halves +2.3 / +3.3, 10 days; unseen evidence 14,490 matches 2024-26, +1.7 (halves +0.2 / +3.0)
 - M765-FB1: forward 100 of 100 **gate numbers met, needs Peter**, +£81.82, +8.2 per £100, halves +7.1 / +9.2, 11 days; unseen evidence 4,875 matches 2024-26, +1.8
 - BENCH-01: forward 86 of 100, +£67.52, +7.9 per £100, halves +11.3 / +4.4, 10 days; unseen evidence 5,601 matches 2024-26, +1.0 (halves +2.4 / -0.2)
@@ -18,6 +18,6 @@ Search book: 6 rules on paper, 0 settled today; 0 promoted to the shortlist so f
 No paper trades today yet: ORDER 775 - if ways are on paper and their markets were open, this is a breakdown (the asker repairs it). Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
 
 Today's total: £0.00 on 0 settled of 0 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,553.24, skipped 2,813.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,766.58 on 4,788 settled, £148,546 staked (-7.2 per £100). [790: a total of 154 losing rules, not one rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 20 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,493.18, skipped 2,814.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,485.21 on 4,788 settled, £148,438 staked (-7.1 per £100). [790: a total of 155 losing rules, not one rule: 141 have a clinic row (reports/clinic_779.md), 14 clinic pending, due 22 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-17; 223 since it started, 223 settled.
