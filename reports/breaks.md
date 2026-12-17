@@ -712,3 +712,4 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 - 2026-12-16T20:10 fin: league test rerun on only the small companies the spread bet firm accepts (new file fin/league/small_ig.py, universe G, daily prices, that account costs, shuffled control); second bounce line (accepted shares only) added to the morning list, reporting only, rule unchanged. Job fin 070.
 
 - 2026-12-16T20:40 fin: the 11:00 buy rule retired at 46 trades (-262 after costs). New frozen rule G6 (buy at the open a thinly traded accepted small company that opens 5 to 10 percent lower, sell before the close) takes the slot from 17 Dec with its own record. Five live: bounce, 12:30 overnight buy, rule five, 09:35 short, gap-down buy. Job fin 071.
+2026-12-17T02:20 BREAK: racing silent 6 hours on stream_ticks;
