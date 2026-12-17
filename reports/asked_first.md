@@ -1,8 +1,8 @@
 ALL RECORDING, nothing needs you
-As of 17 Dec 11:35 UK. The asker checks 116 things every 5 min, plus 56 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 5.2 GB at 07:06Z; biggest process 3.4 GB (python3, killed) at 04:34Z; kills: 0 server-wide, 9 inside a capped box (last 08:04Z python3 2.6 GB in its box); swap 3.6 GB. Research is capped at 10 GB (order 741).
+As of 17 Dec 11:55 UK. The asker checks 116 things every 5 min, plus 56 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 5.2 GB at 07:06Z; biggest process 3.4 GB (python3, killed) at 04:34Z; kills: 0 server-wide, 9 inside a capped box (last 08:04Z python3 2.6 GB in its box); swap 3.4 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 23 breakdowns (16 critical, 7 minor; 26 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 2, ESPN facts 0. Slowest fix: lineups_out 70 min. Missed target: settle15 (first fix after 14.3 min (target 10)); settle15 (first fix after 16.1 min (target 10)); settle15 (first fix after 14.2 min (target 10)); racingfacts (fixed after 61.2 min (target 60)); settle15 (first fix after 10.2 min (target 10)); settle15 (first fix after 20.2 min (target 10)); lineups_out (fixed after 70.0 min (target 60)).
-TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn, xgstats.
+TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn.
 Daily (the last line of each day; today updates every pass):
 - Thu 17 Dec: 23 breakdowns (16 critical, 7 minor; 26 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 2, ESPN facts 0. Slowest fix: lineups_out 70 min. Missed target: settle15 (first fix after 14.3 min (target 10)); settle15 (first fix after 16.1 min (target 10)); settle15 (first fix after 14.2 min (target 10)); racingfacts (fixed after 61.2 min (target 60)); settle15 (first fix after 10.2 min (target 10)); settle15 (first fix after 20.2 min (target 10)); lineups_out (fixed after 70.0 min (target 60)).
 - Wed 16 Dec: 25 breakdowns (16 critical, 9 minor; 42 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: racingfacts 61 min. Missed target: settle15 (first fix after 14.3 min (target 10)); settle15 (first fix after 16.1 min (target 10)); settle15 (first fix after 14.2 min (target 10)); racingfacts (fixed after 61.2 min (target 60)); settle15 (first fix after 10.2 min (target 10)); settle15 (first fix after 20.2 min (target 10)).
@@ -30,17 +30,17 @@ COULD NOT FIX
 - Warnings, output still flowing (a repair session starts after 2 h): league_py repeat "#-# #:#:# #-#-#: # ways tested in #s, # fille"
 
 NEXT 3 HOURS
-- football: 23 events start (first 12:00). Recorded now, of those inside each feed's window: fast stream 17/17; order book 19/19; extra market types 11/11
-- racing: 5 events start (first 11:40). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 1/1
+- football: 24 events start (first 12:00). Recorded now, of those inside each feed's window: fast stream 17/17; order book 23/23; extra market types 12/12
+- racing: 5 events start (first 12:04). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 3/3
 - tennis: 18 events start (first 12:00). Recorded now, of those inside each feed's window: tennis prices 18/18
 - cricket: 2 events start (first 13:00). Recorded now, of those inside each feed's window: cricket prices 2/2
-- In play now (football match odds): fast stream 10/10; order book 10/10
-- For information (they do not list every match): Smarkets 0/23; Matchbook 6/23; live facts 12/12
+- In play now (football match odds): fast stream 7/7; order book 7/7
+- For information (they do not list every match): Smarkets 0/24; Matchbook 6/24; live facts 15/15
 - Kick-offs in the last 3 h: 10 of 10 football matches had a stream price at the off (10 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
-- 14 Dec: 98 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 14 Dec: 95 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 15 Dec: 107 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 16 Dec: 143 on time, 0 late, 1 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 17 Dec: 25 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
@@ -51,4 +51,4 @@ FIRE DRILL 2026-W51 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:00:28, noticed +9.7 min, first fix +10.0 min, fixed +20.0 min: PASS
 - mbvol (minor): frozen 05:00:28, noticed +19.8 min, first fix +20.0 min, fixed +24.9 min: PASS
 
-Checks: database 58/100 connections, up since 12 Dec 05:32; disk 467 GB free; memory 11.5 GB free; clock synced yes (+0.3 s v Betfair); Betfair login 10:55.
+Checks: database 58/100 connections, up since 12 Dec 05:32; disk 467 GB free; memory 11.9 GB free; clock synced yes (+0.3 s v Betfair); Betfair login 10:55.
