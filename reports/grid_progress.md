@@ -1,7 +1,7 @@
-# Grid progress - Thursday 17 December 2026, 20:07 UTC
+# Grid progress - Thursday 17 December 2026, 21:07 UTC
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £644 a month at £50 a bet, £644 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-17 19:23 UTC).
+**Shortlist first, what is live (paper only, real £0): £644 a month at £50 a bet, £644 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-17 20:29 UTC).
 
 - **RAC-IP2**: £363 a month at £50 a bet, £363 uncapped; 189 of 100 forward paper orders, +17.2 honest (record +21.0) per £100; gate numbers met, needs Peter. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **RAC-IP1**: £281 a month at £50 a bet, £281 uncapped; 126 of 100 forward paper orders, +28.9 honest (record +28.9) per £100; gate numbers met, needs Peter. In running, when a horse's win price jumps out 20% in 2 seconds and its place price is still...
@@ -10,7 +10,7 @@
 - **L2-U25-LAYOFFER**: £10 a month at £50 a bet, £298 uncapped (its own lane's count, not in the total); 89 of 100 forward paper orders, +7.0 honest (record +3.8) per £100. Three minutes after a football goal that puts one team a goal ahead, offer a lay of Under 2.5...
 <!-- shortlist first: end -->
 
-League of ways of earning (last run 17 Dec 12:11 UTC): 14,993 ways in the registry, 14,867 tested, 12,110 tested this week, 11 passing (300 or more filled orders and profit after commission in both halves), 6 on forward paper.
+League of ways of earning (last run 17 Dec 12:11 UTC): 14,993 ways in the registry, 14,867 tested, 12,118 tested this week, 11 passing (300 or more filled orders and profit after commission in both halves), 6 on forward paper.
 New ways this week: 0 from traders' methods (a), 438 from our own data (b), 0 from other ideas (c).
 Distinct effects passing: 10 (passing rows that are the same bets are counted once).
 Every figure below is at real prices on offer with real fills and 2% commission. Paper only: nothing here is real money. Full table: reports/league_table.md.
