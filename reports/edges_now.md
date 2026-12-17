@@ -1,7 +1,7 @@
-# What is still alive (17 Dec 2026 05:53 UTC)
+# What is still alive (17 Dec 2026 06:56 UTC)
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £280 a month at £50 a bet, £289 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-17 05:49 UTC).
+**Shortlist first, what is live (paper only, real £0): £280 a month at £50 a bet, £289 uncapped, if every rule keeps its unseen edge.** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-17 06:54 UTC).
 
 - **BENCH-03**: £131 a month at £50 a bet, £134 uncapped; 282 of 100 forward paper orders, +2.4 per £100; gate numbers met, needs Peter. Lay first-half over 0.5 goals in play, minutes 30-34 when the score is 0-0, league all other...
 - **M765-FB1**: £49 a month at £50 a bet, £54 uncapped; 100 of 100 forward paper orders, +8.2 per £100; gate numbers met, needs Peter. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
