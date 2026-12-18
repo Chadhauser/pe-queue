@@ -128,3 +128,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 857 18:04 UTC 18 Dec: racing-down-days and where-we-are-first session alive: 1 | two 856 alive: 0 | trader service: 1 | queue: 2026-12-18 18:04:02 alive 2 queued 0 started 0 | load: 8.44 7.10 7.05
 858 18:28 UTC 18 Dec: plan written and idea-cards session alive: 1 | PLAN.md lines: 4 | first 857 alive: 1 | load: 9.36 11.34 11.30
 859 18:34 UTC 18 Dec: Peter's own trading card is a dated line on the plan (23 Dec) and a card on the football desk | PLAN deliverables: 1
+860 18:36 UTC 18 Dec: the screen Peter trades from is a dated line on the plan (21 Dec) and first card on the football desk | match-card service alive: 0 | PLAN deliverables: 2
