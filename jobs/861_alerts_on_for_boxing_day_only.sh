@@ -1,0 +1,8 @@
+#!/bin/bash
+# 861 (Fri 18 Dec 18:40 UTC): Peter, 18:36, in answer to "alerts on for Boxing Day, or screen only": "Ok then Boxing Day".
+B=/root/pe-builder
+cat >> $B/PLAN.md <<'EOF'
+ADDITION TO "THE SCREEN PETER TRADES FROM" (Peter, 18 Dec 2026 18:36, answering "alerts on for Boxing Day, or screen only": "Ok then Boxing Day"; read as: phone alerts ON for Saturday 26 Dec 2026 ONLY). An exception to his no-notifications rule for that one day and nothing else: alerts only for GET IN and GET OUT on the plans on his card, through the existing web push to his iPhone Home Screen page (the channel he chose on 16 Oct; never email, never Telegram, never the Claude app). He stopped alerts in October because he could not read the detail, so the WHOLE instruction must be in the alert's own text, readable without opening anything: game, market, BACK or LAY, price to ask and worst price, stake; for an exit: game, GET OUT at X or better, reason. No other alert of any kind (no health, no digest, no goal signal on its own). A test alert on 22 or 23 Dec during the live try-out, announced to Peter beforehand in chat, to prove it lands and reads whole on his lock screen. The switch is dated in code: on at 00:00 and off at 23:59 UK time on 26 Dec; off again by itself; any other day needs Peter's own word.
+EOF
+echo "861 $(date -u '+%H:%M UTC %d %b'): Boxing-Day-only alerts written onto the plan (exception dated 26 Dec, off by itself) | lines: $(grep -c 'Ok then Boxing Day' $B/PLAN.md)" >> /root/pe-queue/reports/running_now.md
+cd /root/pe-queue && git add reports/running_now.md && git commit -q -m "861 sent" && git pull -q --no-rebase --no-edit; git push -q
