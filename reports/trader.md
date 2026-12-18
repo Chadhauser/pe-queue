@@ -1,4 +1,4 @@
-# The trader (paper) - Fri 18 Dec 2026 04:26 UTC
+# The trader (paper) - Fri 18 Dec 2026 05:52 UTC
 
 ## Evening edition, Thu 17 Dec 18:10 UTC: today's counted trades so far (game | plan | in | out | held | profit | stake the market would have taken)
 - Catterick 12:04 (other place, runner 54937049) | Racing In-Running Place Lag | in 2.92 | out held to the result | to the result | -£1.92 | market would have taken £1
@@ -120,55 +120,58 @@ Last night's trades (game | plan | in | out | held | profit | stake the market w
 - Granada v Athletic Bilbao | Back Favourite Trade First Goal | in 1.45 | out 1.20 | 12 min | +£10.03 | market would have taken £1,450 | exit retried: +£11.25 against the price just before the suspension
 
 Plans (trades of 100 | profit per game | win rate | worst loss):
-- Staged First Goal: 18 of 100 | +£2.33 a game | 67% | worst -£5.73
-- Half-Time 1-1 Home Favourite Over 2.5: 1 of 100 | +£11.76 a game | 100% | worst +£11.76
-- Half-Time 0-0 Over 0.5 and 1.5: 2 of 100 | -£17.65 a game | 0% | worst -£18.14
-- Half-Time 1-1 Home Favourite Over 2.5 (10k floor): 1 of 100 | +£11.76 a game | 100% | worst +£11.76
-- Half-Time 0-0 Over 0.5 and 1.5 (10k floor): 2 of 100 | -£17.65 a game | 0% | worst -£18.14
-- Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time): 1 of 100 | +£11.76 a game | 100% | worst +£11.76
-- Lay The Draw Out On Favourite Goal: 8 of 100 | -£8.40 a game | 12% | worst -£33.33
-- Back Favourite Trade First Goal: 15 of 100 | -£7.09 a game | 40% | worst -£33.86
-- Back Over 2.5 Early Trade First Goal: 16 of 100 | -£3.57 a game | 38% | worst -£22.70
-- Under 1.5 Time Decay Scalp: 1 of 100 | +£10.27 a game | 100% | worst +£10.27
-- Staged Over 2.5 At 10-20-30: 3 of 100 | -£0.31 a game | 33% | worst -£1.90
-- Lay Under 2.5 Out At 60: 2 of 100 | +£13.67 a game | 100% | worst +£11.83
-- Racing In-Running Place Lag: 45 of 100 | -£0.01 a game | 62% | worst -£49.98
+- Staged First Goal: 18 of 100 | +£2.33 a game | 67% | worst -£5.73 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 18 of 30, days 2 of 5; no clear honest replay, so it still needs the full 100: 18 of 100
+- Half-Time 1-1 Home Favourite Over 2.5: 1 of 100 | +£11.76 a game | 100% | worst +£11.76 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 1 of 30, days 1 of 5; no clear honest replay, so it still needs the full 100: 1 of 100
+- Half-Time 0-0 Over 0.5 and 1.5: 2 of 100 | -£17.65 a game | 0% | worst -£18.14 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 2 of 30, days 1 of 5; no clear honest replay, so it still needs the full 100: 2 of 100
+- Half-Time 1-1 Home Favourite Over 2.5 (10k floor): 1 of 100 | +£11.76 a game | 100% | worst +£11.76 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 1 of 30, days 1 of 5; no clear honest replay, so it still needs the full 100: 1 of 100
+- Half-Time 0-0 Over 0.5 and 1.5 (10k floor): 2 of 100 | -£17.65 a game | 0% | worst -£18.14 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 2 of 30, days 1 of 5; no clear honest replay, so it still needs the full 100: 2 of 100
+- Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time): 1 of 100 | +£11.76 a game | 100% | worst +£11.76 | new gate (33): honest past replay: not clear (not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 1 of 30, days 1 of 5; no clear honest replay, so it still needs the full 100: 1 of 100
+- Lay The Draw Out On Favourite Goal: 8 of 100 | -£8.40 a game | 12% | worst -£33.33 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 8 of 30, days 2 of 5; no clear honest replay, so it still needs the full 100: 8 of 100
+- Back Favourite Trade First Goal: 15 of 100 | -£7.09 a game | 40% | worst -£33.86 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 15 of 30, days 2 of 5; no clear honest replay, so it still needs the full 100: 15 of 100
+- Back Over 2.5 Early Trade First Goal: 16 of 100 | -£3.57 a game | 38% | worst -£22.70 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 16 of 30, days 2 of 5; no clear honest replay, so it still needs the full 100: 16 of 100
+- Under 1.5 Time Decay Scalp: 1 of 100 | +£10.27 a game | 100% | worst +£10.27 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 1 of 30, days 1 of 5; no clear honest replay, so it still needs the full 100: 1 of 100
+- Staged Over 2.5 At 10-20-30: 3 of 100 | -£0.31 a game | 33% | worst -£1.90 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 3 of 30, days 2 of 5; no clear honest replay, so it still needs the full 100: 3 of 100
+- Lay Under 2.5 Out At 60: 2 of 100 | +£13.67 a game | 100% | worst +£11.83 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 2 of 30, days 2 of 5; no clear honest replay, so it still needs the full 100: 2 of 100
+- Racing In-Running Place Lag: 45 of 100 | -£0.01 a game | 62% | worst -£49.98 | new gate (33): honest past replay: not clear (luck line t 1.95 not clear of the 509 versions it was chosen from (843)); live honest paper: 45 of 30, days 2 of 5; no clear honest replay, so it still needs the full 100: 45 of 100
 - TRADING, no trade yet: Half-Time 0-2 Home Favourite Over 3.5, Half-Time 0-2 Home Favourite Over 3.5 (10k floor), Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time), Lay Correct Score 0-0 (the first goal is seen in 96.0% of 253 busy games (at or above 95%); the half-time score on one piece of evidence agrees 98.5% of 261 with £20,000+ matched, at or above 95%; the half-time score with sides agrees 99.3% of 298 with £10,000+ matched, at or above 95%; the half-time score with sides agrees 99.6% of 261 with £20,000+ matched, at or above 95%)
-- WATCHING, needs every goal with its side: Home Gains, Serie A Home Lay 4.0-4.9, Back Favourite Out At 60, Lay Over 3.5 At 65 When Away Leads 2-1 (that reading agrees 100.0% of 30 new-subscription games, needs above 95%)
-- WATCHING, needs every goal with its side and goals so far at a minute: Second-Half Goal Over 0.5 At 60, Late Goal 80 Next Line, Back The Draw At 80 When 2-2 (that reading agrees 100.0% of 30 new-subscription games, needs above 95%)
+- WATCHING, needs every goal with its side: Home Gains, Serie A Home Lay 4.0-4.9, Back Favourite Out At 60, Lay Over 3.5 At 65 When Away Leads 2-1, Back Over 2.5 At 65 When 1-1 (that reading agrees 96.2% of 53 new-subscription games, needs above 95%)
+- WATCHING, needs every goal with its side and goals so far at a minute: Second-Half Goal Over 0.5 At 60, Late Goal 80 Next Line, Back The Draw At 80 When 2-2 (that reading agrees 96.2% of 53 new-subscription games, needs above 95%)
 - WATCHING, needs goals so far at a minute: Late Goal 78 (that reading agrees 94.3% of 263, under 95%)
 - WATCHING, needs the half-time score with sides and goals so far at a minute: Second-Half Goals After 55 (that reading agrees 94.3% of 263, under 95%)
 - WAITING, engine not built: Racing Pre-Off Scalp, Racing Back-To-Lay Front-Runner, Tennis Back The Break-Down Server, Live Judgement Fixed Rule
 
-Trades a week and date to 100 (forward once a plan has 7 days of counted trades; replay before that, never counted):
-| plan | now | trades a week | from | date to 100 |
-|---|---|---|---|---|
-| Back Favourite Trade First Goal | TRADING (15 counted) | 78.2 | tape replay 503 in 45 days | 25 Dec 2026 |
-| Back Over 2.5 Early Trade First Goal | TRADING (16 counted) | 9.3 | tape replay 60 in 45 days | 19 Feb 2027 |
-| Half-Time 0-0 Over 0.5 and 1.5 | TRADING (2 counted) | 1.8 | tape replay 11 in 43 days | 05 Jan 2028 |
-| Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | TRADING (2 counted) | 2.9 | tape replay 18 in 43 days | 09 Aug 2027 |
-| Half-Time 0-2 Home Favourite Over 3.5 | TRADING | 0.0 | tape replay 0 in 43 days | no rate yet |
-| Half-Time 0-2 Home Favourite Over 3.5 (10k floor) | TRADING | 0.0 | tape replay 0 in 43 days | no rate yet |
-| Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time) | TRADING | - | no replay yet | no rate yet |
-| Half-Time 1-1 Home Favourite Over 2.5 | TRADING (1 counted) | 1.6 | tape replay 10 in 43 days | 16 Feb 2028 |
-| Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | TRADING (1 counted) | 1.8 | tape replay 11 in 43 days | 09 Jan 2028 |
-| Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | TRADING (1 counted) | 0.2 | tape replay 1 in 45 days | 28 Feb 2039 |
-| Lay Correct Score 0-0 | TRADING | - | no replay yet | no rate yet |
-| Lay The Draw Out On Favourite Goal | TRADING (8 counted) | 39.0 | tape replay 251 in 45 days | 03 Jan 2027 |
-| Lay Under 2.5 Out At 60 | TRADING (2 counted) | 9.0 | tape replay 58 in 45 days | 04 Mar 2027 |
-| Racing In-Running Place Lag | TRADING (45 counted) | 166.5 | honest replay 333 in 14 days | 20 Dec 2026 |
-| Staged First Goal | TRADING (18 counted) | 14.9 | tape replay 96 in 45 days | 25 Jan 2027 |
-| Staged Over 2.5 At 10-20-30 | TRADING (3 counted) | 28.9 | tape replay 186 in 45 days | 10 Jan 2027 |
-| Under 1.5 Time Decay Scalp | TRADING (1 counted) | 1.4 | tape replay 9 in 45 days | 26 Apr 2028 |
-| Back Favourite Out At 60 | WATCHING | 23.8 | tape replay 153 in 45 days | never while watching |
-| Back The Draw At 80 When 2-2 | WATCHING | 2.5 | tape replay 16 in 45 days | never while watching |
-| Home Gains | WATCHING | 12.0 | tape replay 77 in 45 days | never while watching |
-| Late Goal 78 | WATCHING | 29.9 | tape replay 192 in 45 days | never while watching |
-| Late Goal 80 Next Line | WATCHING | 17.3 | tape replay 111 in 45 days | never while watching |
-| Lay Over 3.5 At 65 When Away Leads 2-1 | WATCHING | 0.8 | tape replay 5 in 45 days | never while watching |
-| Second-Half Goal Over 0.5 At 60 | WATCHING | 15.9 | tape replay 102 in 45 days | never while watching |
-| Second-Half Goals After 55 | WATCHING | 0.5 | tape replay 3 in 45 days | never while watching |
-| Serie A Home Lay 4.0-4.9 | WATCHING | 0.2 | tape replay 1 in 45 days | never while watching |
+New paper proof gate (849; Peter, 18 Dec 2026 05:26): a plan reaches Peter when its honest replay on past data it was not chosen on is clear (up overall and in each half, clear of its luck line, golden orders 18+ of 20) AND 30 live honest paper trades on 5+ separate days are up and in line with it. Plans ready for Peter's decision on that route today: 0. A plan with no clear honest past replay still needs the full 100.
+
+Trades a week, date to 30 (new gate) and date to 100 (forward once a plan has 7 days of counted trades; replay before that, never counted):
+| plan | now | trades a week | from | honest past replay | date to 30 on 5 days | date to 100 |
+|---|---|---|---|---|---|---|
+| Back Favourite Trade First Goal | TRADING (15 counted) | 78.2 | tape replay 503 in 45 days | not clear | 21 Dec 2026 (counts only once a replay clears) | 25 Dec 2026 |
+| Back Over 2.5 Early Trade First Goal | TRADING (16 counted) | 9.3 | tape replay 60 in 45 days | not clear | 28 Dec 2026 (counts only once a replay clears) | 19 Feb 2027 |
+| Half-Time 0-0 Over 0.5 and 1.5 | TRADING (2 counted) | 1.8 | tape replay 11 in 43 days | not clear | 06 Apr 2027 (counts only once a replay clears) | 05 Jan 2028 |
+| Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | TRADING (2 counted) | 2.9 | tape replay 18 in 43 days | not clear | 23 Feb 2027 (counts only once a replay clears) | 09 Aug 2027 |
+| Half-Time 0-2 Home Favourite Over 3.5 | TRADING | 0.0 | tape replay 0 in 43 days | none | no rate yet (counts only once a replay clears) | no rate yet |
+| Half-Time 0-2 Home Favourite Over 3.5 (10k floor) | TRADING | 0.0 | tape replay 0 in 43 days | none | no rate yet (counts only once a replay clears) | no rate yet |
+| Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time) | TRADING | - | no replay yet | none | no rate yet (counts only once a replay clears) | no rate yet |
+| Half-Time 1-1 Home Favourite Over 2.5 | TRADING (1 counted) | 1.6 | tape replay 10 in 43 days | not clear | 21 Apr 2027 (counts only once a replay clears) | 16 Feb 2028 |
+| Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | TRADING (1 counted) | 1.8 | tape replay 11 in 43 days | not clear | 10 Apr 2027 (counts only once a replay clears) | 09 Jan 2028 |
+| Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | TRADING (1 counted) | 0.2 | tape replay 1 in 45 days | not clear | 15 Jul 2030 (counts only once a replay clears) | 28 Feb 2039 |
+| Lay Correct Score 0-0 | TRADING | - | no replay yet | none | no rate yet (counts only once a replay clears) | no rate yet |
+| Lay The Draw Out On Favourite Goal | TRADING (8 counted) | 39.0 | tape replay 251 in 45 days | not clear | 22 Dec 2026 (counts only once a replay clears) | 03 Jan 2027 |
+| Lay Under 2.5 Out At 60 | TRADING (2 counted) | 9.0 | tape replay 58 in 45 days | not clear | 08 Jan 2027 (counts only once a replay clears) | 04 Mar 2027 |
+| Racing In-Running Place Lag | TRADING (45 counted) | 166.5 | honest replay 333 in 14 days | not clear | 21 Dec 2026 (counts only once a replay clears) | 20 Dec 2026 |
+| Staged First Goal | TRADING (18 counted) | 14.9 | tape replay 96 in 45 days | not clear | 23 Dec 2026 (counts only once a replay clears) | 25 Jan 2027 |
+| Staged Over 2.5 At 10-20-30 | TRADING (3 counted) | 28.9 | tape replay 186 in 45 days | not clear | 24 Dec 2026 (counts only once a replay clears) | 10 Jan 2027 |
+| Under 1.5 Time Decay Scalp | TRADING (1 counted) | 1.4 | tape replay 9 in 45 days | not clear | 12 May 2027 (counts only once a replay clears) | 26 Apr 2028 |
+| Back Favourite Out At 60 | WATCHING | 23.8 | tape replay 153 in 45 days | not clear | never while watching | never while watching |
+| Back Over 2.5 At 65 When 1-1 | WATCHING | - | no replay yet | none | never while watching | never while watching |
+| Back The Draw At 80 When 2-2 | WATCHING | 2.5 | tape replay 16 in 45 days | not clear | never while watching | never while watching |
+| Home Gains | WATCHING | 12.0 | tape replay 77 in 45 days | not clear | never while watching | never while watching |
+| Late Goal 78 | WATCHING | 29.9 | tape replay 192 in 45 days | not clear | never while watching | never while watching |
+| Late Goal 80 Next Line | WATCHING | 17.3 | tape replay 111 in 45 days | not clear | never while watching | never while watching |
+| Lay Over 3.5 At 65 When Away Leads 2-1 | WATCHING | 0.8 | tape replay 5 in 45 days | not clear | never while watching | never while watching |
+| Second-Half Goal Over 0.5 At 60 | WATCHING | 15.9 | tape replay 102 in 45 days | not clear | never while watching | never while watching |
+| Second-Half Goals After 55 | WATCHING | 0.5 | tape replay 3 in 45 days | not clear | never while watching | never while watching |
+| Serie A Home Lay 4.0-4.9 | WATCHING | 0.2 | tape replay 1 in 45 days | not clear | never while watching | never while watching |
 
 BANK 2026-12-18: £953.28 (yesterday -£34.27), high-water £1,002.47, worst drawdown £49.19 (4.9%); trading: Staged First Goal 1.0%, Half-Time 0-2 Home Favourite Over 3.5 1.0%, Half-Time 1-1 Home Favourite Over 2.5 1.0%, Half-Time 0-0 Over 0.5 and 1.5 1.0%, Half-Time 0-2 Home Favourite Over 3.5 (10k floor) 1.0%, Half-Time 1-1 Home Favourite Over 2.5 (10k floor) 1.0%, Half-Time 0-0 Over 0.5 and 1.5 (10k floor) 1.0%, Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) 1.0%, Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time) 1.0%, Lay The Draw Out On Favourite Goal 1.0%, Back Favourite Trade First Goal 1.0%, Back Over 2.5 Early Trade First Goal 1.0%, Under 1.5 Time Decay Scalp 1.0%, Staged Over 2.5 At 10-20-30 1.0%, Lay Under 2.5 Out At 60 1.0%, Racing In-Running Place Lag 1.0%, Lay Correct Score 0-0 1.0%; resting: none; stepped up: none
 TRAINING GROUND (replay, never counts toward the 100): 23 plans replayed, tape 45 days (2026-11-02 to 2026-12-17); history 93 months. Best three waiting plans by replay: Second-Half Goal Over 0.5 At 60 102 trades +£2.95 a trade (one-second tape); Late Goal 80 Next Line 111 trades -£1.82 a trade (one-second tape); Home Gains 77 trades -£1.90 a trade (one-second tape). Table: gym/out/table.md.
@@ -177,9 +180,9 @@ Proposed: nothing (each of the 23 Dec doors has one judging trade, so a plan now
 
 ---
 
-Goal detector (836: Betfair's own settlements first): the gate counts qualifying games (£20,000+ matched) recorded under the new subscriptions (from 14 Dec): 30 of the 100 needed so far, agreeing 100.0%; the 100 are expected by 2026-12-20 at about 23.6 a day, but the same kind of game on the tape before (lines recorded) agrees 88.4% of 233, so at today's accuracy the gate stays shut. In-play plans that need every goal: WATCHING, NOT TRADING until above 95% (the half-time-only plans have their own gate, see the top).
-Beside it (not the gate): every recorded match 71.6% of 7,293 (2026-11-02 to 2026-12-16; before 836 68.8%); matches with the goals lines' own definitions recorded 84.0% of 2,079; correct score alone 73.6%.
-Where it disagrees (every match): missed goal(s) 1084; goal given to wrong side 600; extra goal(s) 319; settlement inconsistent 60; half-time split wrong 8.
+Goal detector (836: Betfair's own settlements first): the gate counts qualifying games (£20,000+ matched) recorded under the new subscriptions (from 14 Dec): 53 of the 100 needed so far, agreeing 96.2%; the 100 are expected by 2026-12-20 at about 24.1 a day, but the same kind of game on the tape before (lines recorded) agrees 88.4% of 233, so at today's accuracy the gate stays shut. In-play plans that need every goal: WATCHING, NOT TRADING until above 95% (the half-time-only plans have their own gate, see the top).
+Beside it (not the gate): every recorded match 71.9% of 7,378 (2026-11-02 to 2026-12-17; before 836 68.8%); matches with the goals lines' own definitions recorded 84.4% of 2,163; correct score alone 73.9%.
+Where it disagrees (every match): missed goal(s) 1084; goal given to wrong side 606; extra goal(s) 319; settlement inconsistent 60; half-time split wrong 8.
 During play (replayed second by second as the trader sees it, 2026-12-09 to 2026-12-13 (12-12 tape missing)): a goal shown CONFIRMED that was not there in 5 of 40 games; a real goal is shown CONFIRMED a median 26 s after Betfair suspends (PENDING from the first second).
 
 Goal gate by what each plan needs (837, measured 2026-12-17 05:40 UTC, days 2026-12-03 to 2026-12-16; the gate itself is unchanged: no in-play plan trades until (d) is above 95% on 100+ new-subscription qualifying games):
