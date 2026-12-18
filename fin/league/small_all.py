@@ -27,7 +27,11 @@ dead_syms = D[D.dead].sym.nunique(); sp = (D.close / D.rc); chg = (sp / sp.group
 print(f'shares {D.sym.nunique()} | of which stopped trading before the end (dead) {dead_syms} | days {D.date.nunique()} {str(D.date.min())[:10]} to {str(end)[:10]} | small-company band ${lo/1e6:.1f}m to ${hi/1e6:.0f}m a day | small on an average day {int(D.groupby("date").small.sum().mean())} | old list {len(old)}')
 def fut(k):                                                                         # the close k trading days on; a share that has stopped trading is closed at its last price
     f = sh('close', -k); return f.where(f.notna() | ~D.dead, D.lastc)
-cap = lambda y: y.clip(-4999, 4999)
+# 18 Dec, second correction: capping every move at 50% flattered short sales (a share that trebles against a short lost only 50% in the
+# first run). Limits now: a buy can lose at most 100% and is credited at most 100%; a short can gain at most 100% and can LOSE up to 300%.
+E.YMAX = 1e9
+capL = lambda r: r.clip(-10000, 10000)          # r = the share's move, hundredths of a percent; result = a buyer's outcome
+capS = lambda r: (-r).clip(-30000, 10000)       # a short seller's outcome
 def cut(s, edges, names): return pd.Series(pd.cut(s, [-np.inf] + edges + [np.inf], labels=names).astype(object), index=s.index)
 UPDN = ['down 10% or more', 'down 4 to 10%', 'down 1 to 4%', 'flat', 'up 1 to 4%', 'up 4 to 10%', 'up 10% or more']
 F = pd.DataFrame(index=D.index)
@@ -53,7 +57,7 @@ for ti, (tname, entry, holds, feats, okk) in enumerate([('at the close, act at t
     for side in ('long', 'short'):
         X = feats.copy(); X['date'] = D.date; X['sym'] = D.sym; X['time'] = tname; X['cost'] = BASE; keep = okk & entry.notna() & (entry > 0); yc = []
         for i, (nm, px, n, ov) in enumerate(holds):
-            c = f'y{i}'; r = cap((px / entry - 1) * 1e4); X[c] = r if side == 'long' else -r
+            c = f'y{i}'; r = (px / entry - 1) * 1e4; X[c] = capL(r) if side == 'long' else capS(r)
             nn = float(np.nanmean(n[keep])) if not np.isscalar(n) else float(n); yc.append((nm, c, side, ov, round(nn * (LN if side == 'long' else SN), 1)))
         X = X[keep].reset_index(drop=True); fe = [f for f in X.columns if f not in ('date', 'sym', 'time', 'cost') and f not in {y[1] for y in yc}]
         nm = f'H{ti}{side[0]}'; E.split_run(nm, X, yc, fe, 3800.0, 10, 21, 'small companies, living and dead', OUT, 0.0, 'small companies including the later delisted, daily prices, 0.90% a round trip + financing')
@@ -73,9 +77,19 @@ def rule(name, mask, rank, asc, y, cost):
         dm = S.groupby('date').y.mean(); net = dm - cost; t = dm.mean() / (dm.std(ddof=1) / math.sqrt(len(dm))) if len(dm) > 2 else 0
         print(f'  {name} | {lab}: trades {len(S)} on {len(dm)} days | kept a trade after charges {((S.y - cost).mean() / 100):+.2f}% | per-day average {net.mean() / 100:+.2f}% | wins {(S.y > cost).mean():.0%} | t {t:.2f} | trades a month {len(S) / max(1, S.date.nunique()) * S.date.nunique() / max(1, (S.date.max() - S.date.min()).days) * 30.4:.0f}')
 print('THE THREE WRITTEN RULES with dead shares included:')
+IGL = json.load(open(P('SMALL_IG', '/root/pe-finq/state/research/ig/ig_us.json'))) if os.path.exists(P('SMALL_IG', '/root/pe-finq/state/research/ig/ig_us.json')) else {}
+acc_s = D.sym.map(lambda s: bool(IGL.get(s, {}).get('short_ok'))); acc_b = D.sym.map(lambda s: bool(IGL.get(s, {}).get('new_ok')))
 r5 = D.close / sh('close', 5) - 1
-rule('Five-day bounce (ten most fallen, down 15%+, hold five days)', D.small & (r5 <= -0.15) & (D.rc >= 3), r5, True, cap((fut(5) / D.close - 1) * 1e4), 90 + 12)
+rule('Five-day bounce (ten most fallen, down 15%+, hold five days)', D.small & (r5 <= -0.15) & (D.rc >= 3), r5, True, capL((fut(5) / D.close - 1) * 1e4), 90 + 12)
 gap = D.open / pc - 1; prng = sh('high', 1) / pc - sh('low', 1) / pc
-rule('Sell at the open after a 5% jump and a very wide day', smallB & (gap >= 0.05) & (prng >= 0.12) & (D.ro >= 3), gap, False, cap(-(D.close / D.open - 1) * 1e4), 90)
-rule('Buy at the open after a 5 to 10% gap down, thinly traded', smallB & (gap > -0.10) & (gap <= -0.05) & (sh('dv20', 1) < 2e6) & (sh('rc', 1) >= 3), gap, True, cap((D.close / D.open - 1) * 1e4), 90)
-rule('Buy at the open after a 5 to 10% gap down, any small company', smallB & (gap > -0.10) & (gap <= -0.05) & (sh('rc', 1) >= 3), gap, True, cap((D.close / D.open - 1) * 1e4), 90)
+rule('Sell at the open after a 5% jump and a very wide day', smallB & (gap >= 0.05) & (prng >= 0.12) & (D.ro >= 3), gap, False, capS((D.close / D.open - 1) * 1e4), 90)
+rule('Buy at the open after a 5 to 10% gap down, thinly traded', smallB & (gap > -0.10) & (gap <= -0.05) & (sh('dv20', 1) < 2e6) & (sh('rc', 1) >= 3), gap, True, capL((D.close / D.open - 1) * 1e4), 90)
+rule('Buy at the open after a 5 to 10% gap down, any small company', smallB & (gap > -0.10) & (gap <= -0.05) & (sh('rc', 1) >= 3), gap, True, capL((D.close / D.open - 1) * 1e4), 90)
+print('THE GAP-UP SHORT IDEA, plain versions, all small companies then only shares the spread bet firm accepts for short sales today:')
+for lab, m in (('all', smallB), ('accepted for shorts', smallB & acc_s)):
+    rule(f'Short at the open after a gap up of 10% or more, out at the next close [{lab}]', m & (gap >= 0.10) & (D.ro >= 3), gap, False, capS((fut(1) / D.open - 1) * 1e4), 90 + 0.5)
+    rule(f'Short at the open after a gap up of 10% or more, out at the same close [{lab}]', m & (gap >= 0.10) & (D.ro >= 3), gap, False, capS((D.close / D.open - 1) * 1e4), 90)
+    rule(f'Short at the open after a gap up of 5 to 10%, out at the same close [{lab}]', m & (gap >= 0.05) & (gap < 0.10) & (D.ro >= 3), gap, False, capS((D.close / D.open - 1) * 1e4), 90)
+rule('Sell at the open after a 5% jump and a very wide day [accepted for shorts]', smallB & acc_s & (gap >= 0.05) & (prng >= 0.12) & (D.ro >= 3), gap, False, capS((D.close / D.open - 1) * 1e4), 90)
+rule('Buy at the open after a 5 to 10% gap down, thinly traded [accepted]', smallB & acc_b & (gap > -0.10) & (gap <= -0.05) & (sh('dv20', 1) < 2e6) & (sh('rc', 1) >= 3), gap, True, capL((D.close / D.open - 1) * 1e4), 90)
+rule('Five-day bounce [accepted]', D.small & acc_b & (r5 <= -0.15) & (D.rc >= 3), r5, True, capL((fut(5) / D.close - 1) * 1e4), 90 + 12)
