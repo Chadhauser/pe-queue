@@ -119,3 +119,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 848 05:31 UTC 18 Dec: judged-on-the-past session alive: 1 | led 847 alive: 1 | load: 19.93 16.84 13.73
 849 05:33 UTC 18 Dec: gate-change session alive: 1 | past 848 alive: 1 | led 847 alive: 1 | load: 16.75 17.35 14.49
 850 05:34 UTC 18 Dec: main function is the first thing in the must-haves (1) and the league brief (1) | covers line still there: 1
+851 07:20 UTC 18 Dec: where-the-other-bots-trade session queued, alive: 0 | queue: 2026-12-18 07:20:02 alive 2 queued 1 started 0 | load: 26.76 26.49 27.60
