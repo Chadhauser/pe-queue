@@ -22,7 +22,7 @@ for s in sorted(x for x in os.listdir('/root/pe-data/alpaca') if 'USD' not in x)
         i_dn = first((ev - W) >= q); i_up = first((W - ev) >= q)                      # price a quarter-range below / above the entry
         px = lambda i: W[r, np.minimum(np.where(i < 10 ** 6, i, 0) + 2, nW - 1)]
         plain = -(last / e.values - 1)
-        d = pd.DataFrame({'date': pd.to_datetime(P.index), 'sym': s, 'gap': gap.values, 'mv': mv.values, 'cost': 3.0 if s in FUNDS else 6.0,
+        d = pd.DataFrame({'date': pd.to_datetime(P.index), 'sym': s, 'gap': np.asarray(gap), 'mv': np.asarray(mv), 'cost': 3.0 if s in FUNDS else 6.0,
                           'short_bank_quarter': np.where(i_dn < 10 ** 6, -(px(i_dn) / e.values - 1), plain) * 1e4, 'short_to_close': plain * 1e4,
                           'buy_stop_quarter': np.where(i_dn < 10 ** 6, px(i_dn) / e.values - 1, -plain) * 1e4,
                           'banked': i_dn < 10 ** 6})
