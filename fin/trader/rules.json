@@ -169,7 +169,7 @@
   },
   {
    "id": "GA",
-   "status": "live",
+   "status": "retired",
    "name": "Thin gap-up short: sell at the open, buy back at the close",
    "book": "ga",
    "counts_from": "2026-12-21",
@@ -180,7 +180,7 @@
    "profit_target": "none",
    "stop": "none",
    "time_limit": "bought back at the closing auction the same day; a market order in the last three minutes if the auction order is refused; no entries on half days",
-   "gate": "Clear replay (done 18 Dec 2026, dead shares included) plus 30 paper trades on 10 separate days",
+   "gate": "Retired 18 Dec 2026 before its first trade, on the independent audit. The sums reproduce, but the back test sells at the opening price that also gives the signal, which cannot be had: in 22% of held-back trades the open was the day's high and those carry all the profit; entering 0.5% worse leaves +0.10% a trade, 1% worse -0.40%. Profit sits only in shares trading under $0.5m a day and in shares that cannot be borrowed; the held-back year is not distinguishable from zero (t 1.56). So it does not have a clear replay.",
    "real_account": "NOT the spread bet account: on the shares that firm lends this way loses after its charges. Candidate for a direct share account (taxable), not chosen; this paper run measures the true cost",
    "real_account_costs": {
     "extra_round_trip_pct": 0.0,
@@ -239,5 +239,6 @@
    "record": "closed"
   }
  ],
- "gate_rule": "18 Dec 2026 (Peter): a rule joins only after a clear replay (search to a cut-off, frozen, judged once on the held-back year at real charges, dead shares included); then 30 paper trades on 10 separate days. No cap on how many run at once."
+ "gate_rule": "18 Dec 2026 (Peter): a rule joins only after a clear replay (search to a cut-off, frozen, judged once on the held-back year at real charges, dead shares included); then 30 paper trades on 10 separate days. No cap on how many run at once.",
+ "audit_standard": "18 Dec 2026, from the independent audit: (1) a rule may not be filled at the same price that gives its signal; signals at the open are tested with an entry at least a minute later from minute prices, or as an order placed before the open; (2) the broker's history has almost no dead shares after 2022, so 'dead shares included' may only be claimed for 2021-22 until another source is added; (3) every clearing rule is re-run on neighbouring settings, on shares that can be borrowed, and with a liquidity floor, and must hold on each; (4) an independent agent re-derives any rule before it goes on paper."
 }
