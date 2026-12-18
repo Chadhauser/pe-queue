@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 17 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 20 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -32,10 +32,15 @@ Search book: 4 rules on paper, 17 settled today; 0 promoted to the shortlist so 
 | football | 17:55 | Nice v Toulouse | Under 1.5 Goals | back | taken | 6.20 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
 | football | 17:55 | Bursaspor v Umraniyespor | Under 1.5 Goals | back | taken | 5.40 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
 | football | 18:25 | Nurnberg v VfL Osnabruck | Under 1.5 Goals | back | taken | 5.40 | £11.11 | lost | -£11.11 | 67483 | trade | none \| - \| - |
+| football | 19:30 | Viktoria Koln v Waldhof Mannheim | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | not stamped yet |
+| football | 19:54 | NAC Breda v Roda JC | Under 1.5 Goals | back | taken | 5.40 | £50.00 | open | - | 67483 | trade | not stamped yet |
+| football | 19:55 | Stoke U21 v Blackburn U21 | Under 1.5 Goals | back | taken | 6.60 | £50.00 | lost | -£50.00 | 67483 | trade | not stamped yet |
+| football | 19:55 | Jong PSV Eindhoven v FC Eindhoven | Under 1.5 Goals | back | taken | 7.40 | £50.00 | lost | -£50.00 | 67483 | trade | not stamped yet |
+| football | 19:56 | De Graafschap v Heracles | Under 1.5 Goals | back | taken | 7.20 | £2.00 | open | - | 67483 | trade | not stamped yet |
 
-Today's total: -£155.50 on 17 settled of 17 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£77.49, bank now £1,473.46, skipped 2,823.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£155.50 on 17 settled, £562 staked (-27.7 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,643.17 on 4,826 settled, £149,689 staked (-7.1 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£248.15 on 20 settled of 22 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£77.49, bank now £1,473.46, skipped 2,827.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£248.15 on 20 settled, £712 staked (-34.8 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,735.82 on 4,829 settled, £149,839 staked (-7.2 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£155.50 on 17 settled bets, each bet once.
+Search book day figure (body only, order 801): -£248.15 on 20 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-18; 223 since it started, 223 settled.
