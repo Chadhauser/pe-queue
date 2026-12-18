@@ -189,6 +189,29 @@
     "short_borrow_pct_a_night": 0.0
    },
    "history": "Replay 18 Dec 2026: searched to 17 Dec 2025 with dead shares, prices as traded, a short able to lose up to 300%; after 0.90% a round trip +0.40% a trade in the searched years (1,838 trades), +0.66% in the held-back year (425 trades, about 36 a month on 16 days). Shuffled control passed nothing."
+  },
+  {
+   "id": "GB",
+   "status": "built, not switched on",
+   "name": "Big gap-up short: sell two minutes after the open, buy back at the close",
+   "book": "gb",
+   "counts_from": "2026-12-21",
+   "judge_at": 30,
+   "trades": "US companies the spread bet firm accepts for new short positions and the practice broker lends: last close $3 or more, average money traded $29m or more a day over 60 days; funds excluded",
+   "entry": "Two minutes after the open, sell short any that opened 10% or more above yesterday's close; biggest gaps first",
+   "size": "$300 a share, at most 10 a day",
+   "profit_target": "none",
+   "stop": "none",
+   "time_limit": "bought back at the closing auction the same day; a market order in the last three minutes if the auction order is refused; no entries on half days",
+   "gate": "Clear replay + independent audit + 30 paper trades on 10 separate days. Switched on only when the independent audit does not fail it.",
+   "real_account": "UK spread bet account: treated as betting, so tax free",
+   "real_account_costs": {
+    "extra_round_trip_pct": 0.3,
+    "commission_usd_round_trip": 0.0,
+    "long_financing_pct_a_night": 0.017,
+    "short_borrow_pct_a_night": 0.005
+   },
+   "history": "18 Dec 2026, entered at 09:32 from minute prices, shares the firm lends only, after 0.30%: +0.36% a trade in the searched years (sample of 1,184), +0.43% in the held-back year (717 trades, about 60 a month on 16 days). At the official open: +0.68% and +0.58%. Positive every year since 2021 but only just in 2023 and 2024. Bigger gaps pay more. Not yet statistically firm on lendable shares."
   }
  ],
  "open_slots": null,

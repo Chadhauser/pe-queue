@@ -55,7 +55,7 @@ f.fail = True; check('12 account cannot be read: no new entries (fails closed)',
 # ---- rule five (wide-gap short) on invented shares: which it sells, how it closes, and what the record shows
 import datetime as dt, zoneinfo
 T.BOTS = os.path.join(TMP, 'bots'); T.SAFETY_ON = False; day = dt.date(2026, 1, 14); op = dt.datetime(2026, 1, 14, 9, 30, tzinfo=zoneinfo.ZoneInfo('America/New_York'))
-for fbook in ('k4_book.json', 'k7_book.json', 'g5_book.json', 'g6_book.json', 'ga_book.json'): json.dump({'open': [], 'closed': []}, open(os.path.join(T.BOTS, fbook), 'w'))
+for fbook in ('k4_book.json', 'k7_book.json', 'g5_book.json', 'g6_book.json', 'ga_book.json', 'gb_book.json'): json.dump({'open': [], 'closed': []}, open(os.path.join(T.BOTS, fbook), 'w'))
 names = ['AAA', 'BBB', 'CCC', 'DDD', 'EEE', 'FFF']
 T.universe = lambda: (names, {'FFF': ['2026-01-14']}); T.assets = lambda: {s: [True, s != 'EEE'] for s in names}; T.prev_closes = lambda u, d: {'AAA': 10.0, 'BBB': 10.0, 'CCC': 10.0, 'DDD': 2.3, 'EEE': 10.0, 'FFF': 10.0}
 opens = {'AAA': 10.8, 'BBB': 10.8, 'CCC': 10.3, 'DDD': 2.5, 'EEE': 11.2, 'FFF': 10.6}
@@ -113,7 +113,7 @@ Bx = dict(LLA=[(d, 10.0, 100000) for d in D40], LLB=[(d, 10.0, 150000) for d in 
 pk = T.ga_pick(Bx); check('20 the list takes only the thinly traded small company ($1.5m a day, $10, full history, priced on the last day)', list(pk) == ['LLB'] and pk['LLB'] == dict(pc=10.0, dv20=1500000, dv60=1500000), pk)
 # the open: all five on the list closed at 10.00.  GA1 opens 10.70 (+7%): SELL.  GA2 10.40 (+4%): too small.  GA3 11.20 (+12%): too big.  GA4 10.90 (+9%): SELL, ranked first.  GA5 10.50 (exactly +5%): not more than 5%.
 lst = {s: dict(pc=10.0, dv20=1500000, dv60=1500000) for s in ('GA1', 'GA2', 'GA3', 'GA4', 'GA5')}; opn = dict(GA1=10.7, GA2=10.4, GA3=11.2, GA4=10.9, GA5=10.5)
-T.ga_prep = lambda d: lst; T.official_gaps = lambda syms, d: {s: (opn[s], 10.0) for s in syms}
+T.ga_prep = lambda d, sp=None: lst; T.official_gaps = lambda syms, d: {s: (opn[s], 10.0) for s in syms}
 class BrkA(Brk):
     def __init__(s): Brk.__init__(s); s.refuse = set()
     def api(s, method, path, **kw):
@@ -137,5 +137,30 @@ ra = dict(id='GA', status='live', name='Thin gap-up short', book='ga', counts_fr
 RBa = dict(max_live=99, safety=dict(max_money_in_positions_usd=60000, daily_loss_stop_usd=1500), rules=[ra]); mda = M.build(TMP, RBa)
 # getting in: GA1 official open 10.70, sold at 10.65 = 0.47% worse; GA4 10.90 sold at 10.90 = 0.00%; average +0.23%
 check('26 the morning list shows 2 of 30, the total +1.60, and the cost of getting in against the official open (+0.23% over 2 trades on 1 day)', '| Thin gap-up short | 2 of 30 |' in mda and '| +1.60 |' in mda and 'getting in cost +0.23% against the official open on average over 2 trades' in mda and 'on 1 separate days' in mda, [x for x in mda.split('\n') if 'Thin' in x])
-T.ga_prep = lambda d: {}; json.dump({'open': [], 'closed': []}, open(os.path.join(T.BOTS, 'ga_book.json'), 'w')); bz = BrkA(); T.api = bz.api; T.ga_entry({}, day, op); check('27 no list for the day: it sells nothing', bz.n == 0 and T.ga_book()['open'] == [])
+T.ga_prep = lambda d, sp=None: {}; json.dump({'open': [], 'closed': []}, open(os.path.join(T.BOTS, 'ga_book.json'), 'w')); bz = BrkA(); T.api = bz.api; T.ga_entry({}, day, op); check('27 no list for the day: it sells nothing', bz.n == 0 and T.ga_book()['open'] == [])
+# ---- the big gap-up short (18 Dec) on invented shares
+# its list test: BGA 50.00 x 1,000,000 = $50m a day: ON.   BGB 50.00 x 500,000 = $25m: under $29m.   BGC 2.00 x 20,000,000 = $40m but under $3.
+Bg = dict(BGA=[(d, 50.0, 1000000) for d in D40], BGB=[(d, 50.0, 500000) for d in D40], BGC=[(d, 2.0, 20000000) for d in D40])
+pg = T.ga_pick(Bg, 29e6, 1e18, None); check('28 the big list takes only the $50m-a-day company', list(pg) == ['BGA'], pg)
+# the open: all closed at 100.00 yesterday.  GB1 opens 112 (+12%) and is trading there: SELL.  GB2 opens 110 (exactly +10%): SELL (10% or more).  GB3 opens 109.5 (+9.5%): too small.
+# GB4 opened +15% officially but its only print is from before the open (not trading yet at 09:32): not looked at.  GB5 trading +2%: not looked at.
+lsb = {s: dict(pc=100.0, dv20=5e7, dv60=5e7) for s in ('GB1', 'GB2', 'GB3', 'GB4', 'GB5')}; opb = dict(GB1=112.0, GB2=110.0, GB3=109.5, GB4=115.0, GB5=102.0)
+T.ga_prep = lambda d, sp=None: lsb; T.official_gaps = lambda syms, d: {s: (opb[s], 100.0) for s in syms}; asked = []
+def snapb(u): asked.append(len(u)); return {s: {'latestTrade': {'p': opb[s], 't': '2026-01-14T14:20:00Z' if s == 'GB4' else '2026-01-14T14:31:30Z'}} for s in u}
+T.snapshots = snapb
+class BrkB(Brk):
+    def api(s, method, path, **kw):
+        if method == 'POST' and path == '/orders':
+            j = kw['json']; s.n += 1; px = {('GB1', 'sell'): 111.0, ('GB2', 'sell'): 109.0, ('GB1', 'buy'): 105.0, ('GB2', 'buy'): 112.0}[(j['symbol'], j['side'])]
+            o = dict(id=f'o{s.n}', symbol=j['symbol'], side=j['side'], qty=j['qty'], filled_qty=j['qty'], filled_avg_price=str(px), client_order_id=j['client_order_id'], status='accepted', tif=j['time_in_force']); s.orders[o['id']] = o; return 200, o
+        return Brk.api(s, method, path, **kw)
+bb = BrkB(); T.api = bb.api; stb = {}; T.ga_entry(stb, day, op, T.GAP['GB']); g = T.gap_book(T.GAP['GB'])
+check('29 it sells the two that opened 10% or more and are trading (GB1 2 shares, then GB2 2 shares), into its own book, with its own order names', [(p['sym'], p['qty'], p['off_open']) for p in g['open']] == [('GB1', 2, 112.0), ('GB2', 2, 110.0)] and all(o['client_order_id'].startswith('gb-') for o in bb.orders.values()) and T.ga_book()['open'] == [], (g['open'], stb))
+T.position_qty = lambda s: -2.0; T.ga_close(stb, day, T.GAP['GB']); T.ga_fallback(stb, day, T.GAP['GB']); T.price_book(os.path.join(T.BOTS, 'gb_book.json')); g = T.gap_book(T.GAP['GB'])
+# GB1 sold 2 at 111, bought at 105: +12.00.   GB2 sold 2 at 109, bought at 112: -6.00.   Both through the closing auction, nothing at the market.
+check('30 both are bought back in the closing auction only; results +12.00 and -6.00 by hand', {p['sym']: p['pnl_usd'] for p in g['closed']} == {'GB1': 12.0, 'GB2': -6.0} and [o['tif'] for o in bb.orders.values() if o['side'] == 'buy'] == ['cls', 'cls'], g['closed'])
+rb = dict(id='GB', status='live', name='Big gap-up short', book='gb', counts_from='2026-01-01', judge_at=30, real_account_costs=dict(extra_round_trip_pct=0.30, commission_usd_round_trip=0.0, long_financing_pct_a_night=0.017, short_borrow_pct_a_night=0.005))
+trb = {x['sym']: x for x in M.trades_of(rb, TMP)}
+# spread bet charge 0.30% of the money sold: GB1 111 x 2 = 222 -> 0.67, so 12.00 - 0.67 = 11.33.   GB2 109 x 2 = 218 -> 0.65, so -6.00 - 0.65 = -6.65
+check('31 the record takes the spread bet charge off both (11.33 and -6.65)', trb['GB1']['net'] == 11.33 and trb['GB2']['net'] == -6.65, trb)
 shutil.rmtree(TMP, ignore_errors=True); print(f'{ok}/{n} PASS')
