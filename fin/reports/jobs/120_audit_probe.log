@@ -1,0 +1,33 @@
+daily_all2 files 154 bytes 254603475
+{'sym': <StringDtype(na_value=nan)>, 'date': <StringDtype(na_value=nan)>, 'open': dtype('float64'), 'high': dtype('float64'), 'low': dtype('float64'), 'close': dtype('float64'), 'volume': dtype('int64')}
+     sym        date   open  high    low   close  volume
+0  AACOW  2026-04-15  0.150  0.20  0.150  0.2000    1508
+1  AACOW  2026-04-16  0.230  0.24  0.230  0.2400   24101
+2  AACOW  2026-04-17  0.241  0.30  0.232  0.2999  126566
+rows first file 86411 syms 97
+daily_raw2 files 154 bytes 281339983
+{'sym': <StringDtype(na_value=nan)>, 'date': <StringDtype(na_value=nan)>, 'open': dtype('float64'), 'high': dtype('float64'), 'low': dtype('float64'), 'close': dtype('float64'), 'volume': dtype('int64')}
+    sym        date     open     high      low    close  volume
+0  AAAD  2026-06-03  49.9318  49.9318  49.9318  49.9318       2
+1  AAAD  2026-06-04  49.9901  49.9901  49.9901  49.9901       2
+2  AAAD  2026-06-05  49.8101  49.8101  49.8101  49.8101       2
+rows first file 86411 syms 97
+assets type list 33597
+[{'sym': 'FRCIL', 'name': 'FIRST REP BK SAN FRANCISCO CALIF DEP SHS REPSTG 1/40TH INT PERP PFD SER I', 'status': 'active', 'exchange': 'OTC'}, {'sym': 'NVNIF', 'name': 'Nvni Group Limited Shs New US$0.00001', 'status': 'active', 'exchange': 'OTC'}]
+ig type dict 5930
+[('ACLLY', {'new_ok': True, 'short_ok': False, 'borrow_pct_year': 3.25, 'margin': '25%'}), ('BDRY', {'new_ok': False, 'short_ok': False, 'borrow_pct_year': 12.2, 'margin': '20%'})]
+ig new_ok 3130 short_ok 4433
+universe (1627, 3) ['adv', 'px', 'days']
+               adv     px  days
+sym                            
+AOMR  1.002708e+06   5.89   250
+JOF   1.004061e+06  10.90   250
+WENN  1.005563e+06  10.48   250
+adv quantiles {0.0: 1002707.9625120164, 0.01: 1064819.8149118158, 0.05: 1234817.888496855, 0.5: 5611121.069810105, 0.95: 25129591.700755265, 0.99: 28955010.66726761, 1.0: 29998892.656786345}
+               total        used        free      shared  buff/cache   available
+Mem:           17984        6663        5590        1582        7669       11320
+Swap:           4095        2329        1766
+6
+-rw-r--r-- 1 root root 72878 Nov 15 16:24 /root/pe-data/crumbs/universe_small.csv
+
+exit=0 secs=2
