@@ -1,13 +1,3 @@
-2026-12-15 15:55:03 G5 exit PLAY
-2026-12-15 15:58:02 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-15 15:58:03 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-15 15:58:04 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-15 16:10:12 SETTLE {'ORB': {'pnl_usd': None, 'fills': 0}, 'ORB_SPY': {'pnl_usd': None, 'fills': 0}, 'ORB_IWM': {'pnl_usd': None, 'fills': 0}, 'M7B': {'pnl_usd': None, 'fills': 0}, 'K2': {'pnl_usd': None, 'fills': 0}, 'K2_sell': {'pnl_usd': None, 'fills': 0, 'n': 0}, 'K2_buy': {'pnl_usd': None, 'fills': 0, 'n': 0}, 'K4_closed_priced_today': 10, 'E1_closed_priced_today': 0}
-2026-12-16 09:20:21 K2 prep: official prior closes for 1615 names
-2026-12-16 09:30:06 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-16 09:30:08 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-16 09:30:09 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
-2026-12-16 09:30:09 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-16 09:31:01 G5 entry started
 2026-12-16 09:31:05 G5 list: 608 shares the spread bet firm accepts for new short positions
 2026-12-16 09:31:11 G5 gap source: official open; 9 first-pass names, 1 qualify, sold ['KODK']
@@ -58,3 +48,13 @@
 2026-12-17 15:58:04 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-17 16:10:12 SETTLE {'ORB': {'pnl_usd': None, 'fills': 0}, 'ORB_SPY': {'pnl_usd': None, 'fills': 0}, 'ORB_IWM': {'pnl_usd': None, 'fills': 0}, 'M7B': {'pnl_usd': None, 'fills': 0}, 'K2': {'pnl_usd': None, 'fills': 0}, 'K2_sell': {'pnl_usd': None, 'fills': 0, 'n': 0}, 'K2_buy': {'pnl_usd': None, 'fills': 0, 'n': 0}, 'K4_closed_priced_today': 10, 'E1_closed_priced_today': 0}
 2026-12-18 09:18:59 K2 prep: official prior closes for 1614 names
+2026-12-18 09:30:06 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-18 09:30:07 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-18 09:30:09 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-18 09:30:09 GET /positions/QQQM -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-18 09:31:00 G5 entry started
+2026-12-18 09:31:03 G5 list: 608 shares the spread bet firm accepts for new short positions
+2026-12-18 09:31:06 G5 gap source: official open; 5 first-pass names, 0 qualify, sold []
+2026-12-18 09:31:06 G6 entry started
+2026-12-18 09:31:06 G6 list: 681 shares the spread bet firm accepts for new positions
+2026-12-18 09:31:08 G6 gap source: official open; 2 first-pass names, 0 qualify, bought []
