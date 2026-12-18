@@ -1,0 +1,28 @@
+trades: searched years 2470, held-back year 1104 | open was the day's HIGH in 4% of held-back trades | open was the day's LOW in 1%
+AT THE OFFICIAL OPEN (what the replay assumed), after 0.30%:
+  searched years: 2470 trades on 862 days | kept a trade +0.80% | median +0.84% | wins 56% | t per trade 3.82, per day 3.20 | without best 1% +0.46%
+  held-back year: 1104 trades on 215 days | kept a trade +0.95% | median +1.15% | wins 58% | t per trade 3.50, per day 2.88 | without best 1% +0.60%
+  held-back, shares the firm lends: 720 trades on 189 days | kept a trade +0.58% | median +0.83% | wins 56% | t per trade 1.96, per day 1.08 | without best 1% +0.28%
+  searched, shares the firm lends: 1817 trades on 742 days | kept a trade +0.68% | median +0.79% | wins 56% | t per trade 3.16, per day 2.47 | without best 1% +0.35%
+  year 2021: 456 trades on 167 days | kept a trade +2.97% | median +2.72% | wins 66% | t per trade 5.38, per day 4.76 | without best 1% +2.60%
+  year 2022: 371 trades on 156 days | kept a trade +0.59% | median +0.76% | wins 54% | t per trade 1.25, per day 1.97 | without best 1% +0.15%
+  year 2023: 318 trades on 137 days | kept a trade +0.13% | median +0.31% | wins 52% | t per trade 0.28, per day -1.64 | without best 1% -0.12%
+  year 2024: 555 trades on 191 days | kept a trade +0.10% | median +0.28% | wins 52% | t per trade 0.20, per day 1.01 | without best 1% -0.25%
+  year 2025: 781 trades on 217 days | kept a trade +0.40% | median +0.96% | wins 55% | t per trade 1.16, per day 0.67 | without best 1% +0.09%
+  year 2026: 1093 trades on 209 days | kept a trade +0.96% | median +1.14% | wins 58% | t per trade 3.52, per day 2.88 | without best 1% +0.63%
+  held-back, gap 7.5 to 10% (neighbour): 1008 trades on 192 days | kept a trade -0.01% | median +0.56% | wins 55% | t per trade -0.04, per day -1.26 | without best 1% -0.23%
+  held-back, gap 10 to 15%: 639 trades on 180 days | kept a trade +0.74% | median +0.91% | wins 58% | t per trade 2.58, per day 3.09 | without best 1% +0.44%
+  held-back, gap 15% or more: 465 trades on 164 days | kept a trade +1.25% | median +1.46% | wins 58% | t per trade 2.43, per day 1.60 | without best 1% +0.82%
+minute prices found for 2687 of 3304 trades (fetched 2694) | minute-bar open agrees with the daily open within 1% on 99% | minutes 23.0
+by 09:32 the price had moved against a short seller by +0.27% on average in the held-back year (median +0.36%)
+ENTERED AT 09:32 INSTEAD OF THE OPENING PRINT, after 0.30%:
+  searched years (sample): 1586 trades on 716 days | kept a trade +0.43% | median +0.47% | wins 53% | t per trade 1.63, per day 1.44 | without best 1% +0.09%
+  held-back year: 1101 trades on 215 days | kept a trade +0.68% | median +0.79% | wins 56% | t per trade 2.61, per day 2.57 | without best 1% +0.30%
+  held-back, shares the firm lends: 717 trades on 189 days | kept a trade +0.43% | median +0.55% | wins 54% | t per trade 1.54, per day 1.09 | without best 1% +0.12%
+  searched (sample), shares the firm lends: 1184 trades on 607 days | kept a trade +0.36% | median +0.52% | wins 53% | t per trade 1.40, per day 1.01 | without best 1% +0.06%
+  held-back, over $200m a day: 403 trades on 128 days | kept a trade +0.25% | median +0.42% | wins 54% | t per trade 0.81, per day 1.69 | without best 1% +0.02%
+  held-back, $29m to $200m a day: 698 trades on 204 days | kept a trade +0.93% | median +1.04% | wins 57% | t per trade 2.51, per day 2.35 | without best 1% +0.53%
+same trades at the official open, for comparison:
+  held-back year: 1101 trades on 215 days | kept a trade +0.95% | median +1.15% | wins 58% | t per trade 3.49, per day 2.83 | without best 1% +0.60%
+  searched years (sample): 1586 trades on 716 days | kept a trade +0.71% | median +0.82% | wins 55% | t per trade 2.57, per day 2.24 | without best 1% +0.36%
+exit=0 secs=1386
