@@ -124,3 +124,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 853 07:35 UTC 18 Dec: trade-what-the-readings-know session alive: 1 | past 848 alive: 1 | footprints 851 alive: 0 | queue: 2026-12-18 07:34:02 alive 3 queued 1 started 0 | sessions log: gate 849 session ended 2026-12-18 05:53 exit 0;improver session ended 2026-12-18 05:55 exit 0;led 847 session ended 2026-12-18 07:06 exit 0; | load: 29.12 26.96 26.58
 854 08:35 UTC 18 Dec: cricket-golf-and-slow-sports session alive: 1 | know 853 alive: 1 | footprints 851 alive: 0 | load: 24.36 21.44 26.06
 855 08:41 UTC 18 Dec: desks-and-portfolio session alive: 1 | slow 854 alive: 1 | know 853 alive: 1 | footprints 851 alive: 0 | load: 30.40 26.59 26.79
+856 12:26 UTC 18 Dec: two-seasons-and-lock session alive: 1 | lock rule 35 in must-haves: 1 | other sessions alive: know 0 slow 0 desks 0 bots 0 | load: 10.33 9.32 10.35
