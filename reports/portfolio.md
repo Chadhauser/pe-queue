@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (never), Baseball (never), Rugby (union and league) (never).** Idea cards past their date: none.
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Fri 18 Dec 2026 18:35 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Fri 18 Dec 2026 18:37 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Making money at honest fills (paper): no row yet. Trading on paper but not up yet: Football, Horse racing (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
@@ -12,9 +12,9 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - honest tests, last 7 days: 41
 - plans on paper: 27 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 20 of 30 on 3 days (Staged First Goal)
-- pounds a month at honest fills: -£1,893 (78 bets in 2 d)
+- pounds a month at honest fills: -£1,892 (78 bets in 2 d)
 - days since anyone worked on it: 0 (2026-12-18, session know853)
-- ideas open: 35 (ideas/football.md)
+- ideas open: 36 (ideas/football.md)
 - next attempt due: 2026-12-19 (FB-21)
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-20
 
