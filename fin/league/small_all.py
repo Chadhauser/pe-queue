@@ -10,15 +10,21 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else '/root/pe-finq/state/league'; P = la
 SRC = P('SMALL_SRC', '/root/pe-data/crumbs/daily_all2'); D = pd.concat([pd.read_parquet(f) for f in sorted(glob.glob(SRC + '/batch_*.parquet'))], ignore_index=True)
 A = {a['sym']: a for a in json.load(open(SRC + '/assets.json'))}; FUND = re.compile(r'\b(ETF|ETN|FUND|TRUST|ISHARES|PROSHARES|SPDR|VANGUARD|DIREXION|INVESCO|INDEX|PORTFOLIO|SHARES|ACQUISITION|WARRANT|UNIT|RIGHT|NOTES|PREFERRED|DEPOSITARY SH)', re.I)
 D = D[~D.sym.map(lambda s: bool(FUND.search(A.get(s, {}).get('name', ''))))]
+# 18 Dec, after the first run: adjusted prices are rewritten for every later share consolidation, so "price $3 or more" or "over $40"
+# on adjusted prices quietly picks the shares that went on to collapse. Price levels and money traded therefore come from the prices as
+# they actually traded (raw); only the returns use adjusted prices.
+RAW = P('SMALL_RAW', '/root/pe-data/crumbs/daily_raw2'); R = pd.concat([pd.read_parquet(f, columns=['sym', 'date', 'open', 'close', 'volume']) for f in sorted(glob.glob(RAW + '/batch_*.parquet'))], ignore_index=True).rename(columns={'open': 'ro', 'close': 'rc', 'volume': 'rv'})
+D = D.merge(R.drop_duplicates(['sym', 'date']), on=['sym', 'date'], how='inner'); del R
 D['date'] = pd.to_datetime(D.date); D = D.sort_values(['sym', 'date']).drop_duplicates(['sym', 'date']); n = D.groupby('sym').date.transform('size'); D = D[n >= 60].reset_index(drop=True)
 end = D.date.max(); last = D.groupby('sym').date.transform('max'); D['dead'] = last < end - pd.Timedelta(days=10); D['lastc'] = D.groupby('sym').close.transform('last')
 old = pd.read_csv(P('SMALL_UNI', '/root/pe-data/crumbs/universe_small.csv'), index_col=0); lo, hi = (float(old.adv.quantile(0.01)), float(old.adv.quantile(0.99))) if 'adv' in old.columns else (1e6, 1e8)
 g = D.groupby('sym'); sh = lambda c, k: g[c].shift(k); pc = sh('close', 1)
-D['dv'] = D.close * D.volume; D['dv60'] = g.dv.transform(lambda s: s.rolling(60, min_periods=30).mean()); D['dv20'] = g.dv.transform(lambda s: s.rolling(20, min_periods=10).mean()); D['v20'] = g.volume.transform(lambda s: s.rolling(20, min_periods=10).mean())
+D['dv'] = D.rc * D.rv; D['dv60'] = g.dv.transform(lambda s: s.rolling(60, min_periods=30).mean()); D['dv20'] = g.dv.transform(lambda s: s.rolling(20, min_periods=10).mean()); D['v20'] = g.volume.transform(lambda s: s.rolling(20, min_periods=10).mean())
 D['adr'] = ((D.high - D.low) / D.close).groupby(D.sym).transform(lambda s: s.rolling(20, min_periods=10).mean())
 g = D.groupby('sym'); sh = lambda c, k: g[c].shift(k); pc = sh('close', 1)
-D['small'] = (D.dv60 >= lo) & (D.dv60 <= hi) & (D.close >= 3)                      # known at that day's close
-dead_syms = D[D.dead].sym.nunique(); print(f'shares {D.sym.nunique()} | of which stopped trading before the end (dead) {dead_syms} | days {D.date.nunique()} {str(D.date.min())[:10]} to {str(end)[:10]} | small-company band ${lo/1e6:.1f}m to ${hi/1e6:.0f}m a day | small on an average day {int(D.groupby("date").small.sum().mean())} | old list {len(old)}')
+D['small'] = (D.dv60 >= lo) & (D.dv60 <= hi) & (D.rc >= 3)                      # known at that day's close
+dead_syms = D[D.dead].sym.nunique(); sp = (D.close / D.rc); chg = (sp / sp.groupby(D.sym).shift(1) - 1).abs() > 0.2; print('shares with a consolidation or split in the period:', int(D[chg].sym.nunique()))
+print(f'shares {D.sym.nunique()} | of which stopped trading before the end (dead) {dead_syms} | days {D.date.nunique()} {str(D.date.min())[:10]} to {str(end)[:10]} | small-company band ${lo/1e6:.1f}m to ${hi/1e6:.0f}m a day | small on an average day {int(D.groupby("date").small.sum().mean())} | old list {len(old)}')
 def fut(k):                                                                         # the close k trading days on; a share that has stopped trading is closed at its last price
     f = sh('close', -k); return f.where(f.notna() | ~D.dead, D.lastc)
 cap = lambda y: y.clip(-4999, 4999)
@@ -31,7 +37,7 @@ F['last twenty days'] = cut(D.close / sh('close', 20) - 1, [-0.30, -0.10, 0.10, 
 F["today's range against normal"] = cut(((D.high - D.low) / D.close) / sh('adr', 1), [0.6, 1.5, 3.0], ['narrow', 'normal', 'wide', 'very wide'])
 F["where it closed in today's range"] = cut((D.close - D.low) / (D.high - D.low).replace(0, np.nan), [0.2, 0.8], ['near the low', 'in the middle', 'near the high'])
 F['volume against normal'] = cut(D.volume / sh('v20', 1), [0.6, 1.5, 3.0], ['quiet', 'normal', 'busy', 'very busy'])
-F['price'] = cut(D.close, [5, 15, 40], ['$3 to $5', '$5 to $15', '$15 to $40', 'over $40'])
+F['price'] = cut(D.rc, [5, 15, 40], ['$3 to $5', '$5 to $15', '$15 to $40', 'over $40'])
 F['money traded a day'] = cut(D.dv20, [2e6, 10e6, 50e6], ['under $2m', '$2m to $10m', '$10m to $50m', 'over $50m'])
 F['weekday'] = D.date.dt.day_name(); F['always'] = 'any'; FE = list(F.columns)
 o1 = sh('open', -1); BASE = 90.0; LN, SN = 1.7, 0.5
@@ -68,8 +74,8 @@ def rule(name, mask, rank, asc, y, cost):
         print(f'  {name} | {lab}: trades {len(S)} on {len(dm)} days | kept a trade after charges {((S.y - cost).mean() / 100):+.2f}% | per-day average {net.mean() / 100:+.2f}% | wins {(S.y > cost).mean():.0%} | t {t:.2f} | trades a month {len(S) / max(1, S.date.nunique()) * S.date.nunique() / max(1, (S.date.max() - S.date.min()).days) * 30.4:.0f}')
 print('THE THREE WRITTEN RULES with dead shares included:')
 r5 = D.close / sh('close', 5) - 1
-rule('Five-day bounce (ten most fallen, down 15%+, hold five days)', D.small & (r5 <= -0.15) & (D.close >= 3), r5, True, cap((fut(5) / D.close - 1) * 1e4), 90 + 12)
+rule('Five-day bounce (ten most fallen, down 15%+, hold five days)', D.small & (r5 <= -0.15) & (D.rc >= 3), r5, True, cap((fut(5) / D.close - 1) * 1e4), 90 + 12)
 gap = D.open / pc - 1; prng = sh('high', 1) / pc - sh('low', 1) / pc
-rule('Sell at the open after a 5% jump and a very wide day', smallB & (gap >= 0.05) & (prng >= 0.12) & (D.open >= 3), gap, False, cap(-(D.close / D.open - 1) * 1e4), 90)
-rule('Buy at the open after a 5 to 10% gap down, thinly traded', smallB & (gap > -0.10) & (gap <= -0.05) & (sh('dv20', 1) < 2e6) & (pc >= 3), gap, True, cap((D.close / D.open - 1) * 1e4), 90)
-rule('Buy at the open after a 5 to 10% gap down, any small company', smallB & (gap > -0.10) & (gap <= -0.05) & (pc >= 3), gap, True, cap((D.close / D.open - 1) * 1e4), 90)
+rule('Sell at the open after a 5% jump and a very wide day', smallB & (gap >= 0.05) & (prng >= 0.12) & (D.ro >= 3), gap, False, cap(-(D.close / D.open - 1) * 1e4), 90)
+rule('Buy at the open after a 5 to 10% gap down, thinly traded', smallB & (gap > -0.10) & (gap <= -0.05) & (sh('dv20', 1) < 2e6) & (sh('rc', 1) >= 3), gap, True, cap((D.close / D.open - 1) * 1e4), 90)
+rule('Buy at the open after a 5 to 10% gap down, any small company', smallB & (gap > -0.10) & (gap <= -0.05) & (sh('rc', 1) >= 3), gap, True, cap((D.close / D.open - 1) * 1e4), 90)

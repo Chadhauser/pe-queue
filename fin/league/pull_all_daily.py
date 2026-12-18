@@ -3,7 +3,8 @@
 # broker knows, active AND inactive, in batches that can be resumed. Read-only at the broker. Usage: python3 pull_all_daily.py [minutes]
 import sys, os, json, time, re, requests, pandas as pd
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'bots')); import tick as T
-T.H = T._creds(); OUT = '/root/pe-data/crumbs/daily_all2'; os.makedirs(OUT, exist_ok=True); t0 = time.time(); LIMIT = float(sys.argv[1]) * 60 if len(sys.argv) > 1 else 1500
+ADJ = sys.argv[2] if len(sys.argv) > 2 else 'all'                      # 'raw' = prices as they actually traded (needed for any price-level test: adjusted prices know about later share consolidations)
+T.H = T._creds(); OUT = '/root/pe-data/crumbs/daily_all2' if ADJ == 'all' else '/root/pe-data/crumbs/daily_raw2'; os.makedirs(OUT, exist_ok=True); t0 = time.time(); LIMIT = float(sys.argv[1]) * 60 if len(sys.argv) > 1 else 1500
 ap = os.path.join(OUT, 'assets.json')
 if not os.path.exists(ap):
     A = []
@@ -18,7 +19,7 @@ for i, b in enumerate(B):
     if time.time() - t0 > LIMIT: break
     rows = []; tok = None
     while True:
-        prm = {'symbols': ','.join(b), 'timeframe': '1Day', 'start': '2021-01-01', 'end': '2026-12-16', 'adjustment': 'all', 'feed': 'sip', 'limit': 10000}
+        prm = {'symbols': ','.join(b), 'timeframe': '1Day', 'start': '2021-01-01', 'end': '2026-12-16', 'adjustment': ADJ, 'feed': 'sip', 'limit': 10000}
         if tok: prm['page_token'] = tok
         r = requests.get(T.DATA + '/stocks/bars', params=prm, headers=T.H, timeout=60)
         if r.status_code == 429: time.sleep(3); continue

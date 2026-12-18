@@ -40,7 +40,7 @@
   },
   {
    "id": "Ld4a100",
-   "status": "live",
+   "status": "retired",
    "name": "Gapped up and much stronger than the market at 12:30, buy overnight",
    "book": "league:Ld4a100",
    "counts_from": "2026-12-07",
@@ -56,7 +56,8 @@
     "commission_usd_round_trip": 0.0,
     "long_financing_pct_a_night": 0.017,
     "short_borrow_pct_a_night": 0.005
-   }
+   },
+   "gate": "Retired 18 Dec 2026 at 17 trades (-39 after costs): its whole market failed the replay. Big shares searched to 17 Dec 2025 gave a frozen list of 253; none cleared the year since at the spread bet charge, and at practice-account charges only 7 did against about 6 expected by luck."
   },
   {
    "id": "Lfe5b4f",
@@ -165,7 +166,7 @@
    "history": "16 Dec 2026 search on only the 681 accepted shares, 2021 to Nov 2026, at 0.90% a round trip: 1.80% kept a trade, 2.03% / 1.45% in the two halves, about 14 trades a month on 616 separate days. A shuffled control passed nothing."
   }
  ],
- "open_slots": 1,
+ "open_slots": 2,
  "retired_on_2026-12-13": [
   {
    "id": "Ld71dd6",
