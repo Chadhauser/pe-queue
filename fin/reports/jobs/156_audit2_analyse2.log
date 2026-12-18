@@ -1,0 +1,103 @@
+4 short_ok at 09:32 by year
+  2021: 312 tr 135 d 193 sy | mean +2.18% med +1.81% win 62% | tT 3.45 tD 2.91 | dayeq +2.30%
+  2022: 291 tr 131 d 212 sy | mean +0.62% med +0.69% win 54% | tT 1.43 tD 1.75 | dayeq +1.13%
+  2023: 248 tr 123 d 187 sy | mean -0.13% med -0.09% win 48% | tT -0.32 tD -1.74 | dayeq -0.84%
+  2024: 415 tr 166 d 279 sy | mean -0.26% med -0.45% win 47% | tT -0.71 tD -0.20 | dayeq -0.10%
+  2025: 535 tr 190 d 342 sy | mean +0.21% med +0.61% win 54% | tT 0.55 tD -0.23 | dayeq -0.13%
+  2026: 708 tr 182 d 430 sy | mean +0.45% med +0.56% win 54% | tT 1.61 tD 1.18 | dayeq +0.73%
+  held-back short_ok: 713 tr 186 d 432 sy | mean +0.46% med +0.57% win 54% | tT 1.66 tD 1.24 | dayeq +0.75%
+  searched short_ok: 1796 tr 741 d 680 sy | mean +0.46% med +0.43% win 53% | tT 2.25 tD 1.51 | dayeq +0.41%
+  searched short_ok 2022 on: 1484 tr 606 d 608 sy | mean +0.09% med +0.17% win 51% | tT 0.45 tD -0.02 | dayeq -0.01%
+  searched short_ok 2023 on: 1193 tr 475 d 537 sy | mean -0.03% med +0.01% win 50% | tT -0.15 tD -1.02 | dayeq -0.32%
+  held short_ok: total +329 pts over 713 trades | best 10 days 166% of profit | best 20 trades 119% | worst 20 trades -129% | without best 1% trades mean +0.19%
+    best days: [('2026-11-23', 118, 189.7), ('2026-04-08', 27, 66.0), ('2026-07-15', 4, 54.3), ('2026-07-31', 7, 51.6), ('2026-07-02', 1, 50.1)] worst days: [('2026-07-01', 1, -67.7), ('2026-07-30', 31, -99.8), ('2026-11-06', 24, -100.7)]
+    day resample (2000): per-trade mean 2.5%..97.5% = -0.42% .. +1.19% median +0.45% share at or below zero 15.3% | day-equal -0.44% .. +1.88% share <=0 11.9%
+  searched short_ok: total +819 pts over 1796 trades | best 10 days 77% of profit | best 20 trades 74% | worst 20 trades -85% | without best 1% trades mean +0.16%
+    best days: [('2021-02-25', 6, 104.7), ('2025-04-08', 12, 93.7), ('2023-03-14', 10, 74.7), ('2024-05-14', 3, 55.7), ('2025-03-03', 5, 54.5)] worst days: [('2021-02-17', 5, -72.4), ('2021-06-02', 2, -92.3), ('2022-11-10', 20, -93.3)]
+    day resample (2000): per-trade mean 2.5%..97.5% = -0.01% .. +0.94% median +0.46% share at or below zero 2.8% | day-equal -0.11% .. +0.95% share <=0 6.2%
+  held all: total +759 pts over 1097 trades | best 10 days 126% of profit | best 20 trades 75% | worst 20 trades -80% | without best 1% trades mean +0.36%
+    best days: [('2026-11-23', 181, 379.1), ('2026-04-08', 40, 118.4), ('2026-04-13', 6, 69.4), ('2026-10-05', 8, 67.5), ('2026-07-31', 11, 64.7)] worst days: [('2026-05-28', 10, -84.7), ('2026-11-06', 31, -110.4), ('2026-07-30', 38, -135.5)]
+    day resample (2000): per-trade mean 2.5%..97.5% = -0.20% .. +1.44% median +0.68% share at or below zero 7.3% | day-equal +0.40% .. +2.49% share <=0 0.3%
+  busiest held day 2026-11-23:
+  held short_ok that day: 118 tr 1 d 118 sy | mean +1.61% med +1.35% win 68% | tT 5.90 tD nan | dayeq +1.61%
+  held short_ok WITHOUT that day: 595 tr 185 d 396 sy | mean +0.23% med +0.25% win 52% | tT 0.72 tD 1.22 | dayeq +0.74%
+  held all without that day: 916 tr 212 d 569 sy | mean +0.41% med +0.38% win 53% | tT 1.34 tD 2.74 | dayeq +1.43%
+  held short_ok without that day, official open: 598 tr 185 d 398 sy | mean +0.21% med +0.12% win 51% | tT 0.61 tD 1.23 | dayeq +0.74%
+  held short_ok days with 10+ trades: 270 tr 10 d 201 sy | mean +0.31% med +0.71% win 56% | tT 0.95 tD -0.12 | dayeq -0.09%
+  held short_ok days with under 10 trades: 443 tr 176 d 316 sy | mean +0.55% med +0.42% win 53% | tT 1.38 tD 1.25 | dayeq +0.80%
+  held short_ok capped at 5 biggest gaps a day: 462 tr 186 d 324 sy | mean +0.50% med +0.38% win 53% | tT 1.29 tD 1.22 | dayeq +0.74%
+5 splits at 09:32
+  held short_ok $29-100m: 306 tr 143 d 213 sy | mean +0.73% med +0.51% win 54% | tT 1.42 tD 1.56 | dayeq +1.27%
+  held short_ok $100-500m: 289 tr 117 d 191 sy | mean +0.32% med +0.57% win 55% | tT 0.84 tD 1.11 | dayeq +0.60%
+  held short_ok $500m+: 118 tr 55 d 76 sy | mean +0.13% med +0.38% win 53% | tT 0.30 tD -0.60 | dayeq -0.40%
+  held short_ok px 3-10: 96 tr 59 d 70 sy | mean +1.21% med +1.51% win 58% | tT 1.66 tD -0.16 | dayeq -0.16%
+  held short_ok px 10-50: 265 tr 125 d 179 sy | mean +0.46% med +1.11% win 58% | tT 0.83 tD 0.97 | dayeq +0.79%
+  held short_ok px 50+: 352 tr 124 d 229 sy | mean +0.26% med -0.02% win 50% | tT 0.79 tD 2.09 | dayeq +1.28%
+  held short_ok prev day up 10%+: 24 tr 18 d 19 sy | mean +7.26% med +4.66% win 88% | tT 2.64 tD 2.21 | dayeq +7.96%
+  held short_ok prev day not: 689 tr 183 d 427 sy | mean +0.22% med +0.40% win 53% | tT 0.84 tD 0.45 | dayeq +0.25%
+  held short_ok gap 10-15: 425 tr 144 d 316 sy | mean -0.22% med -0.05% win 50% | tT -0.75 tD 0.08 | dayeq +0.04%
+  held short_ok gap 15+: 288 tr 121 d 219 sy | mean +1.47% med +1.70% win 61% | tT 2.83 tD 1.66 | dayeq +1.59%
+  searched short_ok $29-100m: 909 tr 521 d 468 sy | mean +0.75% med +0.60% win 53% | tT 2.47 tD 2.56 | dayeq +0.96%
+  searched short_ok $100-500m: 652 tr 412 d 291 sy | mean +0.25% med +0.22% win 52% | tT 0.89 tD 0.56 | dayeq +0.19%
+  searched short_ok $500m+: 235 tr 181 d 98 sy | mean -0.14% med +0.43% win 54% | tT -0.23 tD 0.03 | dayeq +0.02%
+  searched short_ok px 3-10: 279 tr 224 d 115 sy | mean +1.01% med +1.76% win 56% | tT 1.32 tD 2.04 | dayeq +1.64%
+  searched short_ok px 10-50: 784 tr 478 d 364 sy | mean +0.87% med +0.88% win 54% | tT 2.74 tD 2.37 | dayeq +0.89%
+  searched short_ok px 50+: 733 tr 425 d 352 sy | mean -0.20% med +0.03% win 50% | tT -0.92 tD -1.30 | dayeq -0.33%
+  searched short_ok prev day up 10%+: 146 tr 116 d 88 sy | mean +6.30% med +6.42% win 71% | tT 5.14 tD 5.03 | dayeq +6.30%
+  searched short_ok prev day not: 1650 tr 708 d 665 sy | mean -0.06% med +0.20% win 51% | tT -0.32 tD -0.87 | dayeq -0.21%
+  searched short_ok gap 10-15: 1084 tr 567 d 553 sy | mean +0.23% med +0.31% win 52% | tT 1.04 tD 1.63 | dayeq +0.44%
+  searched short_ok gap 15+: 712 tr 443 d 372 sy | mean +0.81% med +0.69% win 54% | tT 2.07 tD 1.10 | dayeq +0.52%
+  held all $29-100m: 501 tr 181 d 332 sy | mean +0.80% med +0.71% win 54% | tT 1.69 tD 1.81 | dayeq +1.40%
+  held all $100-500m: 406 tr 146 d 256 sy | mean +0.79% med +1.05% win 59% | tT 2.18 tD 2.77 | dayeq +1.45%
+  held all $500m+: 190 tr 76 d 102 sy | mean +0.21% med +0.48% win 54% | tT 0.56 tD -0.38 | dayeq -0.22%
+  held all px 3-10: 200 tr 107 d 131 sy | mean +2.64% med +2.38% win 65% | tT 3.65 tD 1.79 | dayeq +1.95%
+  held all px 10-50: 418 tr 158 d 272 sy | mean +0.40% med +1.11% win 57% | tT 0.85 tD 0.72 | dayeq +0.54%
+  held all px 50+: 479 tr 145 d 295 sy | mean +0.13% med +0.08% win 51% | tT 0.44 tD 1.71 | dayeq +0.95%
+  held all prev day up 10%+: 69 tr 48 d 49 sy | mean +5.21% med +4.66% win 71% | tT 2.49 tD 2.04 | dayeq +5.74%
+  held all prev day not: 1028 tr 207 d 609 sy | mean +0.39% med +0.63% win 55% | tT 1.63 tD 1.79 | dayeq +0.79%
+  held all gap 10-15: 637 tr 179 d 455 sy | mean +0.41% med +0.46% win 54% | tT 1.52 tD 2.70 | dayeq +1.20%
+  held all gap 15+: 460 tr 162 d 334 sy | mean +1.08% med +1.66% win 59% | tT 2.17 tD 1.65 | dayeq +1.42%
+6 break-even round-trip cost (gross mean per trade)
+  held short_ok: 09:32 0.76% | 09:32 bar low -0.33% | 09:35 0.44%
+  searched short_ok: 09:32 0.76% | 09:32 bar low -0.42% | 09:35 0.55%
+  searched short_ok 2022 on: 09:32 0.39% | 09:32 bar low -0.75% | 09:35 0.21%
+  held short_ok excl busiest day: 09:32 0.53% | 09:32 bar low -0.68% | 09:35 0.23%
+  held short_ok prev day not up: 09:32 0.52% | 09:32 bar low -0.51% | 09:35 0.23%
+7 exclusions at 09:32
+  held short_ok clean symbols only: 690 tr 181 d 423 sy | mean +0.36% med +0.48% win 54% | tT 1.33 tD 0.90 | dayeq +0.55%
+  held short_ok the removed: 23 tr 20 d 9 sy | mean +3.46% med +7.07% win 70% | tT 1.28 tD 0.97 | dayeq +3.02%
+  searched short_ok clean symbols only: 1732 tr 724 d 666 sy | mean +0.39% med +0.39% win 53% | tT 1.98 tD 0.91 | dayeq +0.24%
+  searched short_ok the removed: 64 tr 60 d 14 sy | mean +2.35% med +2.30% win 61% | tT 1.12 tD 1.26 | dayeq +2.64%
+9 extras
+  held short_ok: 09:32 minute bar range mean 2.16% median 1.86% | $ traded in that minute median 2,716,158 under $100k: 6% under $25k: 2%
+  searched short_ok: 09:32 minute bar range mean 2.31% median 1.98% | $ traded in that minute median 4,989,524 under $100k: 4% under $25k: 1%
+  ig keys ['borrow_pct_year', 'margin', 'new_ok', 'short_ok']
+  held short_ok: new_ok share 0.86 | margin {'20%': 583, '25%': 129, '50%': 4} | borrow %/yr quantiles {0.1: 0.8, 0.5: 0.8, 0.9: 1.35, 0.99: 4.15} missing 0
+  held short_ok AND new_ok: 614 tr 160 d 372 sy | mean +0.29% med +0.38% win 53% | tT 1.20 tD 0.70 | dayeq +0.27%
+  held short_ok but NOT new_ok: 99 tr 75 d 60 sy | mean +1.54% med +2.41% win 60% | tT 1.15 tD 1.06 | dayeq +1.75%
+  held short_ok cheap-borrow half: 605 tr 166 d 390 sy | mean +0.32% med +0.36% win 53% | tT 1.27 tD 2.37 | dayeq +0.92%
+  held short_ok dear-borrow half: 108 tr 70 d 42 sy | mean +1.24% med +2.74% win 61% | tT 1.07 tD 0.73 | dayeq +1.22%
+  held NOT short_ok (cannot be traded): 384 tr 149 d 188 sy | mean +1.12% med +1.26% win 59% | tT 2.08 tD 1.42 | dayeq +1.29%
+  searched NOT short_ok: 646 tr 443 d 238 sy | mean +0.82% med +0.53% win 54% | tT 1.69 tD 2.06 | dayeq +1.09%
+  quotes held short_ok: n 711 | spread at 09:32:00 mean 1.13% median 0.69% 75th 1.39% 90th 2.57% | share with spread over 0.3%: 76% over 1%: 38%
+  held short_ok same trades at 09:32 bar open: 711 tr 185 d 432 sy | mean +0.39% med +0.56% win 54% | tT 1.43 tD 0.88 | dayeq +0.48%
+  held short_ok sold at the BID at 09:32:00 (still charged 0.30%): 711 tr 185 d 432 sy | mean -0.21% med -0.04% win 50% | tT -0.78 tD -0.09 | dayeq -0.05%
+  held short_ok at the mid at 09:32:00: 711 tr 185 d 432 sy | mean +0.36% med +0.48% win 54% | tT 1.33 tD 0.82 | dayeq +0.45%
+  held short_ok sold at bid, bought back at close plus half the 09:32 spread, no other cost: 711 tr 185 d 432 sy | mean -0.49% med -0.32% win 48% | tT -1.74 tD -0.45 | dayeq -0.25%
+  held short_ok spread up to 0.3%, at bid: 174 tr 89 d 118 sy | mean +0.12% med +0.56% win 55% | tT 0.25 tD -0.32 | dayeq -0.19%
+  held short_ok spread over 0.3%, at bid: 537 tr 164 d 351 sy | mean -0.32% med -0.22% win 48% | tT -0.99 tD -0.03 | dayeq -0.02%
+  quotes held all: n 1088 | spread at 09:32:00 mean 1.07% median 0.65% 75th 1.34% 90th 2.42% | share with spread over 0.3%: 74% over 1%: 35%
+  held all same trades at 09:32 bar open: 1088 tr 212 d 620 sy | mean +0.74% med +0.81% win 56% | tT 2.89 tD 3.07 | dayeq +1.43%
+  held all sold at the BID at 09:32:00 (still charged 0.30%): 1088 tr 212 d 620 sy | mean +0.16% med +0.27% win 52% | tT 0.61 tD 1.96 | dayeq +0.92%
+  held all at the mid at 09:32:00: 1088 tr 212 d 620 sy | mean +0.70% med +0.75% win 56% | tT 2.76 tD 3.00 | dayeq +1.40%
+  held all sold at bid, bought back at close plus half the 09:32 spread, no other cost: 1088 tr 212 d 620 sy | mean -0.08% med +0.08% win 51% | tT -0.32 tD 1.56 | dayeq +0.74%
+  held all spread up to 0.3%, at bid: 284 tr 124 d 190 sy | mean +0.52% med +0.76% win 58% | tT 1.27 tD 1.61 | dayeq +0.96%
+  held all spread over 0.3%, at bid: 804 tr 197 d 499 sy | mean +0.03% med +0.02% win 50% | tT 0.09 tD 1.14 | dayeq +0.73%
+  quotes searched short_ok sample: n 696 | spread at 09:32:00 mean 0.68% median 0.43% 75th 0.81% 90th 1.36% | share with spread over 0.3%: 64% over 1%: 19%
+  searched short_ok sample same trades at 09:32 bar open: 696 tr 426 d 412 sy | mean +0.64% med +0.43% win 54% | tT 1.96 tD 2.43 | dayeq +0.93%
+  searched short_ok sample sold at the BID at 09:32:00 (still charged 0.30%): 696 tr 426 d 412 sy | mean +0.32% med +0.26% win 52% | tT 0.97 tD 1.69 | dayeq +0.65%
+  searched short_ok sample at the mid at 09:32:00: 696 tr 426 d 412 sy | mean +0.66% med +0.53% win 54% | tT 2.03 tD 2.49 | dayeq +0.96%
+  searched short_ok sample sold at bid, bought back at close plus half the 09:32 spread, no other cost: 696 tr 426 d 412 sy | mean +0.27% med +0.32% win 52% | tT 0.84 tD 1.68 | dayeq +0.65%
+  searched short_ok sample spread up to 0.3%, at bid: 248 tr 210 d 155 sy | mean +1.32% med +0.85% win 56% | tT 2.22 tD 2.23 | dayeq +1.44%
+  searched short_ok sample spread over 0.3%, at bid: 448 tr 297 d 308 sy | mean -0.24% med -0.04% win 50% | tT -0.63 tD 0.33 | dayeq +0.14%
+exit=0 secs=15
