@@ -1,0 +1,12 @@
+Y0 heldback trades 423 mean net % 0.597
+Y0 sample n 150 broker mean net % -0.717 dead in sample 1
+Y1 fetched 146 of 150 | not fetched: dead 1 living 3 syms ['XTND', 'COEP', 'XTND', 'XTND']
+Y2 gap within 1pt of audited (adjusted) gap 1.0 within 1pt of broker UNADJUSTED gap 1.0 median abs diff pts 0.0
+Y3 open-to-close within 1pt 1.0 median abs diff pts 0.0 within 3pt 1.0
+Y4 on fetched sample: broker mean net % -0.644 Yahoo mean net % -0.646 broker median 0.56 Yahoo median 0.559 n 146
+Y5 trades that still qualify on Yahoo gap (5-10%) 144 of 146 | Yahoo net on those % -0.76 | Yahoo gap <2% 0 | Yahoo net on non-qualifiers 7.535 broker net on non-qualifiers 7.535
+Y6 open: broker raw open vs Yahoo open, abs diff % quantiles {0.5: 0.0, 0.75: 0.0, 0.9: 0.0, 0.95: 0.0, 1.0: 200.0} | close diff {0.5: 0.0, 0.75: 0.0, 0.9: 0.0, 0.95: 0.0, 1.0: 200.0} | prev close diff {0.5: 0.0, 0.75: 0.0, 0.9: 0.0, 0.95: 0.0, 1.0: 200.0}
+Y7 broker volume / Yahoo volume quantiles {0.05: 1.0, 0.25: 1.0, 0.5: 1.0, 0.75: 1.001, 0.95: 1.009} | Yahoo $ traded that day median 1567796
+Y8 signed open diff (broker open above Yahoo open) mean % 0.718 share broker open higher by >0.5% 0.007 lower by >0.5% 0.007
+Y9 worst mismatches [['2026-08-20', 'HYPD', 3.04, 3.04, 3.21, 3.21, 3.13, 3.14, 1007997.0, 1016500.0], ['2026-05-08', 'GOAI', 3.6, 3.6, 3.82, 3.82, 3.575, 3.58, 78153.0, 78100.0], ['2026-03-05', 'AEYE', 7.67, 7.67, 8.175, 8.18, 7.87, 7.87, 574058.0, 569100.0], ['2026-09-29', 'ERNA', 3.47, 3.47, 3.738, 3.74, 3.16, 3.16, 61870.0, 61400.0], ['2026-02-20', 'NRC', 12.45, 12.45, 13.36, 13.36, 13.67, 13.67, 135564.0, 135600.0], ['2026-09-10', 'MYFW', 30.74, 30.74, 33.185, 33.19, 31.0, 31.0, 71732.0, 71700.0], ['2026-02-12', 'ATNI', 25.88, 25.88, 27.26, 27.26, 29.11, 29.11, 135559.0, 135600.0], ['2026-10-08', 'MRBK', 18.61, 18.61, 19.605, 19.605, 18.7, 18.7, 64786.0, 64800.0]]
+exit=0 secs=65
