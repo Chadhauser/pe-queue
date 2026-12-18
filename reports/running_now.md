@@ -118,3 +118,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 847 05:27 UTC 18 Dec: football-led-by-readings session alive: 1 | engine fix 846 alive: 0 | trader service: 1 | load: 17.67 15.23 12.54
 848 05:31 UTC 18 Dec: judged-on-the-past session alive: 1 | led 847 alive: 1 | load: 19.93 16.84 13.73
 849 05:33 UTC 18 Dec: gate-change session alive: 1 | past 848 alive: 1 | led 847 alive: 1 | load: 16.75 17.35 14.49
+850 05:34 UTC 18 Dec: main function is the first thing in the must-haves (1) and the league brief (1) | covers line still there: 1
