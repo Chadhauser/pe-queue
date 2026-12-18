@@ -2,6 +2,20 @@
 
 Golden check: UNVERIFIED (rule 799a: this report places no test bets: nothing to check).
 
+## 18 Dec 2026 update (daily improver, read 04:10-07:00 UTC): the seven sports in rule 755 order
+
+| sport | recorded now? | results stored? (17 Dec) | fair price built? | calibrated 18 Dec (BEATS / LEVEL / WORSE / TOO FEW) | signal? |
+|---|---|---|---|---|---|
+| Football | yes: s755 and over/under recording | yes, over/under 0.5-4.5 85 per line, all | yes; in play: FP-A3 (= the market, nudged; BEATS our stamp at 60-75 on 11-17 Dec); refine long-price fill cell: not kept | fair price 1 / 58 / 8 / 2 | v3 / v3.1 / v3.2 BEAT (53 / 22 / 1 / 1); GV3 and GV32 on paper |
+| Tennis | yes: 1 s stream, tennis.score (live) | yes, tennis.result 1,043 | yes; set betting S4 frozen, judged from 15 Dec; carry-over from our set history T1: level, not kept | 1 / 68 / 7 / 11 | break point: level |
+| Horse racing | yes: s755 1 s WIN and PLACE | yes, 222 win / 158 place / 121 other (all) | yes: v2 = power-Harville 0.8 recalibrated (kept 16 Dec; in play: level, not kept there) | 0 / 55 / 74 / 7 | none |
+| Cricket | yes: s755 1 s | 10 of 13 (3 still open on Betfair) | yes: v2 | 1 / 21 / 19 / 8 | none |
+| Golf | yes: golf.bf (5 min) | none settled 17 Dec (Thursday) | yes: v2 | 0 / 10 / 12 / 30 | G2 stopped |
+| Greyhounds | yes: s755 1 s | yes, 274 win / 273 place (all) | yes: v3 = v2 + trap number (kept 17 Dec) | 0 / 35 / 54 / 4 | none |
+| Basketball | yes: s755 1 s | yes, 47 of 47 | yes, other exchanges' prices | 0 / 40 / 0 / 12 | none: no score or clock |
+
+Small sports settled in full on 17 Dec: darts 30, snooker 8, ice hockey 6, volleyball 6, American football 1.
+
 ## 17 Dec 2026 update (daily improver, read 04:10-07:00 UTC): the seven sports in rule 755 order
 
 | sport | recorded now? | results stored? (16 Dec) | fair price built? | calibrated 17 Dec (BEATS / LEVEL / WORSE / TOO FEW) | signal? |
