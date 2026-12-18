@@ -1,4 +1,4 @@
-# Forward paper - Friday 18 December 2026, 04:20 UTC
+# Forward paper - Friday 18 December 2026, 04:37 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-18 03:46 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - RAC-IP2: forward 189 of 100 **gate numbers met (honest fills, counted once), needs Peter** (record: 292 of 100); golden 20 of 20; price: raw place ticks (racing stream); 55 bets are the same position as RAC-IP1, counted there, ££405 honest (record +636.30), +17.2 honest (record +17.5) per £100, halves +21.3 / +12.2 honest (record +23.2 / +11.2), 5 full (record 7) days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
