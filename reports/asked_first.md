@@ -1,6 +1,6 @@
-BROKEN NOW: pair814 (last output 57 min ago (limit 45 min))
-As of 18 Dec 13:32 UK. The asker checks 119 things every 5 min, plus 56 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 2.0 GB at 07:34Z; biggest process 7.2 GB (engine.py) at 12:54Z; kills: 0 server-wide, 116 inside a capped box (last 09:10Z python3 1.1 GB in its box); swap 1.9 GB. Research is capped at 10 GB (order 741).
+BROKEN NOW: pair814 (last output 77 min ago (limit 45 min))
+As of 18 Dec 13:52 UK. The asker checks 119 things every 5 min, plus 56 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 2.0 GB at 07:34Z; biggest process 7.2 GB (engine.py) at 12:54Z; kills: 0 server-wide, 116 inside a capped box (last 09:10Z python3 1.1 GB in its box); swap 2.0 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 34 breakdowns (9 critical, 25 minor; 27 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 17, Matchbook 0, order book 1, live events 0, ESPN facts 0. Slowest fix: judge832 9 h 29 min. Missed target: settle15 (first fix after 13.6 min (target 10)); mbvol (fixed after 214.9 min (target 60)); judge832 (noticed after 567.0 min (target 30); fixed after 569.3 min (target 60)); slow_ticks (fixed after 82.9 min (target 60)).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): brain_stats, espn.
 Daily (the last line of each day; today updates every pass):
@@ -26,15 +26,15 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- pair814 [first seen 18 Dec 13:20, new]: last output 57 min ago (limit 45 min). Tried: fix_tried: ran its restart command: nohup setsid /root/pe-sports/pair814/run_pair_loop.sh >. Next: restarted, checking it came back.
+- pair814 [first seen 18 Dec 13:20, new]: last output 77 min ago (limit 45 min). Tried: fix_tried: ran its restart command: nohup setsid /root/pe-sports/pair814/run_pair_loop.sh > / fix_failed: still not fresh 20 min after: ran its restart command: nohup setsid /root/pe-spo. Next: a repair session starts in the next free slot.
 
 NEXT 3 HOURS
-- football: 23 events start (first 14:00). Recorded now, of those inside each feed's window: fast stream 14/14; order book 23/23; extra market types 6/6
-- racing: 5 events start (first 13:35). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 3/3
-- tennis: 14 events start (first 14:00). Recorded now, of those inside each feed's window: tennis prices 14/14
+- football: 24 events start (first 14:00). Recorded now, of those inside each feed's window: fast stream 14/14; order book 23/23; extra market types 7/7
+- racing: 5 events start (first 13:58). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 3/3
+- tennis: 13 events start (first 14:00). Recorded now, of those inside each feed's window: tennis prices 13/13
 - cricket: 1 events start (first 14:30). Recorded now, of those inside each feed's window: cricket prices 1/1
-- In play now (football match odds): fast stream 27/27; order book 27/27
-- For information (they do not list every match): Smarkets 0/23; Matchbook 6/23; live facts 7/7
+- In play now (football match odds): fast stream 22/22; order book 22/22
+- For information (they do not list every match): Smarkets 0/24; Matchbook 6/24; live facts 14/14
 - Kick-offs in the last 3 h: 34 of 34 football matches had a stream price at the off (32 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
@@ -50,4 +50,4 @@ FIRE DRILL 2026-W51 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:00:28, noticed +9.7 min, first fix +10.0 min, fixed +20.0 min: PASS
 - mbvol (minor): frozen 05:00:28, noticed +19.8 min, first fix +20.0 min, fixed +24.9 min: PASS
 
-Checks: database 59/100 connections, up since 12 Dec 05:32; disk 448 GB free; memory 11.2 GB free; clock synced yes (+0.1 s v Betfair); Betfair login 12:32.
+Checks: database 58/100 connections, up since 12 Dec 05:32; disk 450 GB free; memory 11.1 GB free; clock synced yes (+0.1 s v Betfair); Betfair login 12:32.
