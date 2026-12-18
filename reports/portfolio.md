@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (never), Baseball (never), Rugby (union and league) (never).** Idea cards past their date: none.
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Fri 18 Dec 2026 19:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Fri 18 Dec 2026 20:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Making money at honest fills (paper): no row yet. Trading on paper but not up yet: Football, Horse racing (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
@@ -11,8 +11,8 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - fair price / signal: calibrated: goal signal beats 53/level 22/worse 1; fair price beats 1/level 58/worse 8
 - honest tests, last 7 days: 41
 - plans on paper: 27 frozen on the trader (1 waiting: engine not built); 17 older paper rules
-- live honest paper bets: 22 of 30 on 3 days (Staged First Goal)
-- pounds a month at honest fills: -£2,687 (87 bets in 2 d)
+- live honest paper bets: 23 of 30 on 3 days (Staged First Goal)
+- pounds a month at honest fills: -£3,411 (94 bets in 2 d)
 - days since anyone worked on it: 0 (2026-12-18, session know853)
 - ideas open: 36 (ideas/football.md)
 - next attempt due: 2026-12-19 (FB-21)
@@ -24,8 +24,8 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - fair price / signal: calibrated: horse racing beats 0/level 55/worse 74
 - honest tests, last 7 days: 4
 - plans on paper: 3 frozen on the trader (2 waiting: engine not built); 4 older paper rules
-- live honest paper bets: 70 of 30 on 3 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: -£823 (70 bets in 2 d)
+- live honest paper bets: 72 of 30 on 3 days (Racing In-Running Place Lag)
+- pounds a month at honest fills: -£638 (72 bets in 2 d)
 - days since anyone worked on it: 0 (2026-12-18, session know853)
 - ideas open: 8 (ideas/racing.md)
 - next attempt due: 2026-12-20 (RC-07)
@@ -188,7 +188,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-18
 
 **Volleyball** · desk: Volleyball: nothing live, £0 a month (no bets yet, so count-once, the nightly re-test and the no-lay-at-5.0 rule have nothing to act on yet); no goal signal used (volleyball has no goals: its live reading will be the point and set score, recorder started today) and no fair price used (none built yet: it comes from the paired set scores and form at step d); the page was wrong that we hold no prices: every volleyball price change has been recorded since 3 Dec (32 matches, 77,314 changes), and today 258 Champions League matches back to Sep 2024 were paired to outside results with set scores, 0 wrong.
-- one-second days: 0; fixtures only (62 in 30 d), no prices
+- one-second days: 0; fixtures only (61 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
