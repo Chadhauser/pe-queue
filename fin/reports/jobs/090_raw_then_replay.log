@@ -1,0 +1,37 @@
+symbols 30773 (active 14474, inactive 19124) | batches done 154 of 154 | bars this run 0 | minutes 0.0
+COMPLETE
+shares with a consolidation or split in the period: 867
+shares 4584 | of which stopped trading before the end (dead) 289 | days 1496 2021-01-04 to 2026-12-16 | small-company band $1.1m to $29m a day | small on an average day 1345 | old list 1627
+universe H0l_pre: searched 2021-02-16 to 2025-12-17 (1217 days) | ways tested 2574 | frozen list 0 | judged once on 2025-12-18 to 2026-12-15 (249 days) at +0.0 real charge | CLEAR 0 | by luck about 0.0
+universe H0s_pre: searched 2021-02-16 to 2025-12-17 (1217 days) | ways tested 2574 | frozen list 1 | judged once on 2025-12-18 to 2026-12-15 (249 days) at +0.0 real charge | CLEAR 0 | by luck about 0.0
+  frozen list, held-back year: positive after charges 0 | negative 1 | median kept -48.9
+Empty DataFrame
+Columns: [at, facts, do, hold, net_bps, t, post_trades, post_days, post_net_bps, post_h1, post_h2, post_t, post_trades_month, post_days_month]
+Index: []
+universe H1l_pre: searched 2021-02-17 to 2025-12-17 (1216 days) | ways tested 3498 | frozen list 0 | judged once on 2025-12-18 to 2026-12-16 (250 days) at +0.0 real charge | CLEAR 0 | by luck about 0.0
+universe H1s_pre: searched 2021-02-17 to 2025-12-17 (1216 days) | ways tested 3498 | frozen list 28 | judged once on 2025-12-18 to 2026-12-16 (250 days) at +0.0 real charge | CLEAR 11 | by luck about 0.6
+  frozen list, held-back year: positive after charges 23 | negative 5 | median kept 144.1
+SMALL COMPANIES, ALL SETS: frozen list 29 | cleared the held-back year 11 | by luck about 0.7 | positive after charges 23
+THE THREE WRITTEN RULES with dead shares included:
+  Five-day bounce (ten most fallen, down 15%+, hold five days) | searched years: trades 11568 on 1217 days | kept a trade after charges -2.11% | per-day average -2.15% | wins 41% | t -5.45 | trades a month 199
+  Five-day bounce (ten most fallen, down 15%+, hold five days) | held-back year: trades 2441 on 245 days | kept a trade after charges -2.79% | per-day average -2.80% | wins 39% | t -3.57 | trades a month 208
+  Sell at the open after a 5% jump and a very wide day | searched years: trades 2708 on 979 days | kept a trade after charges +1.26% | per-day average +1.31% | wins 60% | t 6.12 | trades a month 47
+  Sell at the open after a 5% jump and a very wide day | held-back year: trades 771 on 224 days | kept a trade after charges +0.46% | per-day average +1.09% | wins 57% | t 2.59 | trades a month 65
+  Buy at the open after a 5 to 10% gap down, thinly traded | searched years: trades 1179 on 624 days | kept a trade after charges +0.21% | per-day average -0.09% | wins 54% | t 2.64 | trades a month 20
+  Buy at the open after a 5 to 10% gap down, thinly traded | held-back year: trades 327 on 157 days | kept a trade after charges +0.72% | per-day average +0.82% | wins 55% | t 2.83 | trades a month 27
+  Buy at the open after a 5 to 10% gap down, any small company | searched years: trades 5672 on 1167 days | kept a trade after charges -0.89% | per-day average -1.10% | wins 47% | t -1.23 | trades a month 98
+  Buy at the open after a 5 to 10% gap down, any small company | held-back year: trades 1447 on 245 days | kept a trade after charges +0.10% | per-day average +0.23% | wins 50% | t 3.53 | trades a month 121
+frozen 29 by side {'SELL SHORT': 29} | cleared 11 by side {'SELL SHORT': 11}
+         at                                                                                          facts         do                                        hold  net_bps  post_trades  post_days  post_net_bps  post_h1  post_h2  post_t  post_trades_month  post_days_month
+at the open                          {"money traded a day": "under $2m", "gap at the open": "up 5 to 10%"} SELL SHORT                 open to the close, same day     65.8          449        194         140.6     67.2    214.0    5.06               37.7             16.3
+at the open                                                          {"gap at the open": "up 10% or more"} SELL SHORT       from the open to the next day's close    112.8          983        231         304.8    294.1    315.4    3.69               82.6             19.4
+at the open                             {"yesterday": "down 10% or more", "gap at the open": "up 2 to 5%"} SELL SHORT                 open to the close, same day      8.3          545        171          94.8     50.4    138.7    3.54               45.8             14.4
+at the open                      {"last twenty days": "down 30% or more", "gap at the open": "up 2 to 5%"} SELL SHORT                 open to the close, same day     10.6         1030        211          22.8    -15.8     60.9    3.11               86.5             17.7
+at the open {"where it closed in yesterday's range": "in the middle", "gap at the open": "up 10% or more"} SELL SHORT       from the open to the next day's close    128.5          535        195         337.3    264.2    409.6    2.98               44.9             16.4
+at the open               {"yesterday's volume against normal": "quiet", "gap at the open": "up 5 to 10%"} SELL SHORT                 open to the close, same day     29.6          485        195          62.6    -14.8    139.1    2.84               40.7             16.4
+at the open                       {"last twenty days": "down 10 to 30%", "gap at the open": "up 5 to 10%"} SELL SHORT                 open to the close, same day     24.8          753        192          21.9    -65.7    109.5    2.82               63.3             16.1
+at the open        {"yesterday's volume against normal": "very busy", "gap at the open": "up 10% or more"} SELL SHORT from the open to the close three days later    721.2          155        117         974.9    753.2   1192.7    2.72               13.0              9.8
+at the open                           {"yesterday": "up 10% or more", "gap at the open": "up 10% or more"} SELL SHORT from the open to the close three days later    880.5          129         95        1172.3   1112.1   1231.3    2.51               10.8              8.0
+at the open        {"yesterday's volume against normal": "very busy", "gap at the open": "up 10% or more"} SELL SHORT       from the open to the next day's close    550.6          156        118         531.2    619.6    442.7    2.30               13.1              9.9
+at the open                            {"yesterday": "down 10% or more", "gap at the open": "up 5 to 10%"} SELL SHORT                 open to the close, same day    153.0          185         92         147.7     97.3    198.0    2.16               15.5              7.7
+exit=0 secs=481
