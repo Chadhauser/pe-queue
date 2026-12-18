@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (never), Baseball (never), Darts (never), Snooker (never), Rugby (union and league) (never), Ice hockey (never), Boxing and MMA (never), Volleyball (never), Esports (never), Smarkets (exchange) (10 d), Cross-exchange (Betfair v Smarkets v Matchbook) (10 d), Matchbook (exchange) (8 d).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Fri 18 Dec 2026 08:55 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Fri 18 Dec 2026 08:58 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Making money at honest fills (paper): no row yet. Trading on paper but not up yet: Football, Horse racing (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
@@ -12,9 +12,9 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - honest tests, last 7 days: 41
 - plans on paper: 27 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 18 of 30 on 2 days (Staged First Goal)
-- pounds a month at honest fills: -£2,975 (70 bets in 2 d)
+- pounds a month at honest fills: -£2,972 (70 bets in 2 d)
 - days since anyone worked on it: 0 (2026-12-18, session know853)
-- next step: (g) keep it honest daily: live against replay, why any down day; date: not yet on the rota
+- next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-20
 
 **Horse racing**
 - one-second days: 14 (from 2026-12-04)
@@ -25,7 +25,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 45 of 30 on 2 days (Racing In-Running Place Lag)
 - pounds a month at honest fills: -£5 (45 bets in 2 d)
 - days since anyone worked on it: 0 (2026-12-18, session know853)
-- next step: (g) keep it honest daily: live against replay, why any down day; date: not yet on the rota
+- next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-20
 
 **Greyhounds**
 - one-second days: 3 (from 2026-12-15)
@@ -36,7 +36,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: 1 (2026-12-17, improver tried it)
-- next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: not yet on the rota
+- next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-19
 
 **Tennis**
 - one-second days: 15 (from 2026-12-04)
@@ -47,7 +47,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: 0 (2026-12-18, session slow854)
-- next step: (f) a frozen plan on the trader with its own record; date: not yet on the rota
+- next step: (f) a frozen plan on the trader with its own record; date: 2026-12-20
 
 **Cricket**
 - one-second days: 0; 22 d at 2-3 s in play
@@ -58,7 +58,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: 0 (2026-12-18, session slow854)
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-20
 
 **Golf**
 - one-second days: 0; 1 d on 854's recorder
@@ -69,7 +69,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: 0 (2026-12-18, session slow854)
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-20
 
 **American football**
 - one-second days: 0; nothing recorded
@@ -80,7 +80,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: never (no record of any work) **STALE**
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-19
 
 **Basketball**
 - one-second days: 0; only Smarkets/Matchbook snapshots (matchbook, smarkets)
@@ -91,7 +91,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: 2 (2026-12-16, calibration re-dated)
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-19
 
 **Baseball**
 - one-second days: 0; nothing recorded
@@ -102,7 +102,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: never (no record of any work) **STALE**
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-19
 
 **Darts**
 - one-second days: 0; fixtures only (302 in 30 d), no prices
@@ -113,7 +113,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: never (no record of any work) **STALE**
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-18
 
 **Snooker**
 - one-second days: 0; fixtures only (324 in 30 d), no prices
@@ -124,7 +124,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: never (no record of any work) **STALE**
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-18
 
 **Rugby (union and league)**
 - one-second days: 0; nothing recorded
@@ -135,7 +135,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: never (no record of any work) **STALE**
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-19
 
 **Ice hockey**
 - one-second days: 0; fixtures only (453 in 30 d), no prices
@@ -146,7 +146,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: never (no record of any work) **STALE**
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-18
 
 **Boxing and MMA**
 - one-second days: 0; fixtures only (42 in 30 d), no prices
@@ -157,7 +157,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: never (no record of any work) **STALE**
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-18
 
 **Volleyball**
 - one-second days: 0; fixtures only (64 in 30 d), no prices
@@ -168,7 +168,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: never (no record of any work) **STALE**
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-18
 
 **Esports**
 - one-second days: 0; fixtures only (135 in 30 d), no prices
@@ -179,7 +179,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: never (no record of any work) **STALE**
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-18
 
 **Smarkets (exchange)**
 - one-second days: 0; snapshots every 15-60 s, not one-second
@@ -190,7 +190,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: 10 (2026-12-08, session chaser_asset_xx_smarkets) **STALE**
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-18
 
 **Matchbook (exchange)**
 - one-second days: 0; snapshots every 15-60 s, not one-second
@@ -201,7 +201,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: 8 (2026-12-10, improver tried it) **STALE**
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-19
 
 **Cross-exchange (Betfair v Smarkets v Matchbook)**
 - one-second days: 0; snapshots every 15-60 s, not one-second
@@ -212,7 +212,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
 - days since anyone worked on it: 10 (2026-12-08, session chaser_asset_xx_smarkets) **STALE**
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: not yet on the rota
+- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-18
 
 ## What we own and do not use
 From the chaser's asset list (reports/chaser.md, check 1, run 2026-12-15 07:50 UTC). Each now has a desk that owns it; that desk's next step covers it.
