@@ -1,0 +1,11 @@
+wanted 8910 cached 4036 todo 4874
+ok 500 secs 171
+ok 1000 secs 342
+ok 1500 secs 513
+ok 2000 secs 684
+ok 2500 secs 856
+ok 3000 secs 1027
+ok 3500 secs 1198
+ok 4000 secs 1368
+done {'ok': 4039, 'err': 0, '429': 0} cache lines 8075 remaining 835 secs 1382
+exit=0 secs=1385
