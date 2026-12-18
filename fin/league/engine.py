@@ -15,7 +15,7 @@ def score(X, ycols, feats, total_days, mid, stake, maxn, days_month, universe, t
     ycols = [tuple(y) + (0.0,) * (5 - len(y)) for y in ycols]                 # (hold, column, mode, overlap, extra cost for that hold: nightly financing)
     out = []; tested = 0; yraw = list(dict.fromkeys(y[1] for y in ycols)); X = X.copy(); has_x = all(c + '_x' in X.columns for c in yraw)
     for c in yraw:
-        bad = X[c].abs() >= 5000; X.loc[bad, c] = np.nan
+        bad = X[c].abs() >= YMAX; X.loc[bad, c] = np.nan
         if has_x: X.loc[bad, c + '_x'] = np.nan
     yn = yraw + ([c + '_x' for c in yraw] if has_x else [])
     # DOING NOTHING (13 Dec): the average of simply holding the same thing over the same hold, from the same moment of the day, on
@@ -63,6 +63,7 @@ def score(X, ycols, feats, total_days, mid, stake, maxn, days_month, universe, t
 # FIN_CUTOFF=2025-12-18 : ways are found on days before the date only; each passer is then scored on the days from that date on, at
 #   the real account's charges, with no second look. FIN_SHUFFLE=1 : each day's outcomes are dealt to a different day (the facts stay
 #   where they were), so nothing real is left to find; whatever still passes is what luck alone produces under this test.
+YMAX = 5000.0                                                       # moves this big are treated as bad prices and dropped; small_all.py raises it and applies its own honest limits
 CUT = pd.Timestamp(os.environ['FIN_CUTOFF']) if os.environ.get('FIN_CUTOFF') else None; SHUF = os.environ.get('FIN_SHUFFLE')
 def shuffle_days(X, seed=11):
     ycs = [c for c in X.columns if c.startswith('y') and c not in ('yesterday',) and not c.startswith("yesterday's")]
@@ -80,13 +81,13 @@ def judge(P, T, ycols, real_extra, tkey='time'):
         sgn = (1.0 if r.do == 'BUY' else -1.0) if mode == 'both' else 1.0
         A = P[P[tkey] == r.at]; S = A
         for k, v in f.items(): S = S[S[k] == v]
-        yv = S[col].where(S[col].abs() < 5000); ok = yv.notna(); S = S[ok]; yv = yv[ok] * sgn
+        yv = S[col].where(S[col].abs() < YMAX); ok = yv.notna(); S = S[ok]; yv = yv[ok] * sgn
         if not len(S): res.append(dict(post_trades=0, post_days=0)); continue
         g = pd.DataFrame({'d': S.date.values, 'y': yv.values, 'c': S.cost.values}).groupby('d'); dm = g.y.mean(); net = dm - g.c.mean() - extra - real_extra; nd = len(dm)
         B = A
         for k in ('which', 'kind'):
             if k in f: B = B[B[k] == f[k]]
-        base = B[col].where(B[col].abs() < 5000).groupby(B.date).mean().mean() * (1.0 if mode != 'short' else -1.0)
+        base = B[col].where(B[col].abs() < YMAX).groupby(B.date).mean().mean() * (1.0 if mode != 'short' else -1.0)
         t = float(dm.mean() / (dm.std(ddof=1) / math.sqrt(nd)) / math.sqrt(ov)) if nd > 2 and dm.std(ddof=1) > 0 else 0.0; h = nd // 2
         res.append(dict(post_trades=int(len(S)), post_days=nd, post_net_bps=round(float(net.mean()), 1), post_h1=round(float(net.iloc[:h].mean()), 1) if h else None, post_h2=round(float(net.iloc[h:].mean()), 1), post_t=round(t, 2),
                         post_hold_bps=round(float(base), 1), post_trades_month=round(len(S) / ndays * 21, 1), post_days_month=round(nd / ndays * 21, 1),
