@@ -18,7 +18,7 @@ for i, b in enumerate(B):
     if time.time() - t0 > LIMIT: break
     rows = []; tok = None
     while True:
-        prm = {'symbols': ','.join(b), 'timeframe': '1Day', 'start': '2021-01-01', 'end': '2026-12-18', 'adjustment': 'all', 'feed': 'sip', 'limit': 10000}
+        prm = {'symbols': ','.join(b), 'timeframe': '1Day', 'start': '2021-01-01', 'end': '2026-12-16', 'adjustment': 'all', 'feed': 'sip', 'limit': 10000}
         if tok: prm['page_token'] = tok
         r = requests.get(T.DATA + '/stocks/bars', params=prm, headers=T.H, timeout=60)
         if r.status_code == 429: time.sleep(3); continue
