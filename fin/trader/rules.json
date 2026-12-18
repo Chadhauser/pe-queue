@@ -1,6 +1,6 @@
 {
  "about": "THE TRADER'S FROZEN RULE BOOK (Peter, 13 Dec 2026). The trader runs only what is written here and never re-fits it. At most five live at once. No versions: a changed idea is a new rule with a new id and its own record from zero. The researcher (the league search) cannot write to this file.",
- "max_live": 5,
+ "max_live": 99,
  "frozen_on": "2026-12-13",
  "safety": {
   "max_money_in_positions_usd": 60000,
@@ -28,7 +28,7 @@
     "long_financing_pct_a_night": 0.017,
     "short_borrow_pct_a_night": 0.005
    },
-   "gate": "Reached 100 on 11 Dec 2026: profit in both halves, but five trades made most of it and the history rebuilt as traded loses. Peter 14 Dec: keep it on paper to 200 settled and show the total with and without its five best. Frozen, unchanged.",
+   "gate": "FAILED the 18 Dec 2026 replay with dead shares: -1.86% a trade in the searched years, -2.36% in the held-back year (accepted shares only: -0.61% and -0.95%). Still trading on paper to 200 only because Peter ordered that on 14 Dec; not a candidate for real money.",
    "judge_at": 200,
    "second_line": {
     "name": "Five-day bounce, only shares the spread bet firm accepts",
@@ -103,7 +103,7 @@
   },
   {
    "id": "G5",
-   "status": "live",
+   "status": "retired",
    "name": "Sell at the open: jumped 5% or more after a very wide day",
    "book": "g5",
    "counts_from": "2026-12-14",
@@ -120,7 +120,8 @@
     "long_financing_pct_a_night": 0.017,
     "short_borrow_pct_a_night": 0.005
    },
-   "history": "League search: 1.60% kept a trade after 0.60% cost, 1.30% / 1.83% in the two halves, about 44 trades a month"
+   "history": "League search: 1.60% kept a trade after 0.60% cost, 1.30% / 1.83% in the two halves, about 44 trades a month",
+   "gate": "Retired 18 Dec 2026 at 4 trades (-163): failed the replay with dead shares and honest limits on losses. Searched years +0.88% a trade, held-back year -0.15%; on shares the spread bet firm lends, +0.37% then -0.77%."
   },
   {
    "id": "Mfe5b4f",
@@ -146,7 +147,7 @@
   },
   {
    "id": "G6",
-   "status": "live",
+   "status": "retired",
    "name": "Buy at the open: thinly traded share opens 5% to 10% lower",
    "book": "g6",
    "counts_from": "2026-12-17",
@@ -163,10 +164,11 @@
     "long_financing_pct_a_night": 0.017,
     "short_borrow_pct_a_night": 0.005
    },
-   "history": "16 Dec 2026 search on only the 681 accepted shares, 2021 to Nov 2026, at 0.90% a round trip: 1.80% kept a trade, 2.03% / 1.45% in the two halves, about 14 trades a month on 616 separate days. A shuffled control passed nothing."
+   "history": "16 Dec 2026 search on only the 681 accepted shares, 2021 to Nov 2026, at 0.90% a round trip: 1.80% kept a trade, 2.03% / 1.45% in the two halves, about 14 trades a month on 616 separate days. A shuffled control passed nothing.",
+   "gate": "Retired 18 Dec 2026 before its first trade: failed the replay on shares the real account accepts (207 trades in five years, about 4 a month; held-back year 28 trades at -4.30%). It could not reach 30 paper trades in under ten months."
   }
  ],
- "open_slots": 2,
+ "open_slots": null,
  "retired_on_2026-12-13": [
   {
    "id": "Ld71dd6",
@@ -213,5 +215,6 @@
    "why": "too few trades to reach 100 in a year (5 and 1)",
    "record": "closed"
   }
- ]
+ ],
+ "gate_rule": "18 Dec 2026 (Peter): a rule joins only after a clear replay (search to a cut-off, frozen, judged once on the held-back year at real charges, dead shares included); then 30 paper trades on 10 separate days. No cap on how many run at once."
 }
