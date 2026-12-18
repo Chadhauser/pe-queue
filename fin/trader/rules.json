@@ -123,7 +123,7 @@
   },
   {
    "id": "Mfe5b4f",
-   "status": "live",
+   "status": "retired",
    "name": "Big gap up and flat since, sell short at 09:35",
    "book": "league:Mfe5b4f",
    "counts_from": "2026-12-17",
@@ -140,7 +140,8 @@
     "long_financing_pct_a_night": 0.017,
     "short_borrow_pct_a_night": 0.005
    },
-   "history": "No history pass of its own. It is the exact other side of the retired buy rule, which lost on 54 of 64 forward trades; judged on its own forward trades only."
+   "history": "No history pass of its own. It is the exact other side of the retired buy rule, which lost on 54 of 64 forward trades; judged on its own forward trades only.",
+   "gate": "Retired 18 Dec 2026 after one day (10 trades, all lost, -678). It had gone live without a history test; the test run on 18 Dec (6,444 trades, 1,344 days, 2020 to 2026) loses 0.49% a trade after the real account's charges, in both halves and in every year. Neither side of this signal survives the real account's costs: the buy keeps 0.18% on the practice account and -0.02% after the spread bet charge."
   },
   {
    "id": "G6",
@@ -164,7 +165,7 @@
    "history": "16 Dec 2026 search on only the 681 accepted shares, 2021 to Nov 2026, at 0.90% a round trip: 1.80% kept a trade, 2.03% / 1.45% in the two halves, about 14 trades a month on 616 separate days. A shuffled control passed nothing."
   }
  ],
- "open_slots": 0,
+ "open_slots": 1,
  "retired_on_2026-12-13": [
   {
    "id": "Ld71dd6",

@@ -720,3 +720,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-17T03:40 BREAK: research session over the 3 GB memory line on 2026-12-16 (snapshot-bash-1797394218665-tsgiz2.sh, 3.15 GB): research must work in blocks under 2.5 GB (nightly email, 795)
 2026-12-18T03:40 BREAK: shortlist: RAC-IP1 gate numbers met: the auditor has no check of its own for this rule: no email until it has (nightly email, 795)
 2026-12-18T06:21 BREAK: failed jobs 847_football_led_by_the_signal_not_by_rules;
+
+- 2026-12-18T08:40 fin: the 09:35 short (Mfe5b4f) retired before its second day. It went live 17 Dec without a history test (my error) and lost on all ten trades; the history test run today loses 0.49 percent a trade after real-account charges in every year. Standing practice from now: no rule joins the frozen list without its own history pass at the real account costs. Slot left empty until the bounce verdict. Jobs fin 072-074.
