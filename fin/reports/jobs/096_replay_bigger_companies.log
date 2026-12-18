@@ -1,0 +1,19 @@
+shares with a consolidation or split in the period: 867
+shares 4584 | of which stopped trading before the end (dead) 289 | days 1496 2021-01-04 to 2026-12-16 | small-company band $29.0m to $1000000000m a day | small on an average day 1283 | old list 1627
+universe H0l_pre: searched 2021-02-16 to 2025-12-17 (1217 days) | ways tested 2694 | frozen list 0 | judged once on 2025-12-18 to 2026-12-15 (249 days) at +0.0 real charge | CLEAR 0 | by luck about 0.0
+universe H0s_pre: searched 2021-02-16 to 2025-12-17 (1217 days) | ways tested 2694 | frozen list 2 | judged once on 2025-12-18 to 2026-12-15 (249 days) at +0.0 real charge | CLEAR 0 | by luck about 0.0
+  frozen list, held-back year: positive after charges 0 | negative 2 | median kept -43.1
+universe H1l_pre: searched 2021-02-17 to 2025-12-17 (1216 days) | ways tested 3639 | frozen list 0 | judged once on 2025-12-18 to 2026-12-16 (250 days) at +0.0 real charge | CLEAR 0 | by luck about 0.0
+universe H1s_pre: searched 2021-02-17 to 2025-12-17 (1216 days) | ways tested 3639 | frozen list 12 | judged once on 2025-12-18 to 2026-12-16 (250 days) at +0.0 real charge | CLEAR 6 | by luck about 0.3
+  frozen list, held-back year: positive after charges 8 | negative 4 | median kept 162.9
+SMALL COMPANIES, ALL SETS: frozen list 14 | cleared the held-back year 6 | by luck about 0.3 | positive after charges 8
+shares the firm lends today that are in the small-company band on the last day: 1300 | of those thinly traded (under $2m): 0
+frozen 14 by side {'SELL SHORT': 14} | cleared 6 by side {'SELL SHORT': 6}
+         at                                                                                          facts         do                                  hold  net_bps  post_trades  post_days  post_net_bps  post_h1  post_h2  post_t  post_trades_month  post_days_month
+at the open                      {"money traded a day": "over $200m", "gap at the open": "up 10% or more"} SELL SHORT           open to the close, same day    124.5          409        139         173.3    162.1    184.4    3.57               34.4             11.7
+at the open                                                          {"gap at the open": "up 10% or more"} SELL SHORT           open to the close, same day     87.5         1104        215         152.6    149.2    156.1    3.44               92.7             18.1
+at the open                    {"last twenty days": "down 10 to 30%", "gap at the open": "up 10% or more"} SELL SHORT           open to the close, same day    264.3          280         94         205.7    346.3     65.0    3.07               23.5              7.9
+at the open                    {"last twenty days": "down 10 to 30%", "gap at the open": "up 10% or more"} SELL SHORT from the open to the next day's close    299.0          280         94         286.6    351.3    221.8    2.49               23.5              7.9
+at the open {"where it closed in yesterday's range": "near the high", "gap at the open": "up 10% or more"} SELL SHORT           open to the close, same day    204.1          203        109         119.0    199.8     39.7    2.27               17.1              9.2
+at the open                           {"yesterday": "up 10% or more", "gap at the open": "up 10% or more"} SELL SHORT           open to the close, same day    520.0           71         50         497.0     76.5    917.4    2.04                6.0              4.2
+exit=0 secs=577
