@@ -1,0 +1,15 @@
+== currencies and gold
+D rows 201257 days 1794 2020-01-13 to 2026-12-17 average cost 2.2
+universe D_pre: searched 2020-01-13 to 2025-12-17 (1539 days) | ways tested 283584 | frozen list 13 | judged once on 2025-12-18 to 2026-12-17 (255 days) at +0.0 real charge | CLEAR 0 | by luck about 0.3
+  frozen list, held-back year: positive after charges 1 | negative 12 | median kept -2.4
+Empty DataFrame
+Columns: [at, facts, do, hold, net_bps, t, post_trades, post_days, post_net_bps, post_h1, post_h2, post_t, post_trades_month, post_days_month]
+Index: []
+== commodities
+M rows 213544 days 1659 2020-01-14 to 2026-12-09 average cost 11.9
+universe M_pre: searched 2020-01-14 to 2025-12-17 (1426 days) | ways tested 126564 | frozen list 3 | judged once on 2025-12-18 to 2026-12-09 (233 days) at +0.0 real charge | CLEAR 0 | by luck about 0.1
+  frozen list, held-back year: positive after charges 0 | negative 3 | median kept -1.8
+Empty DataFrame
+Columns: [at, facts, do, hold, net_bps, t, post_trades, post_days, post_net_bps, post_h1, post_h2, post_t, post_trades_month, post_days_month]
+Index: []
+exit=0 secs=111
