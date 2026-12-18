@@ -116,3 +116,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 845 07:35 UTC 17 Dec: honest-fills session alive: 1 | trader service: 1 | load: 17.14 16.93 17.06
 846 18:04 UTC 17 Dec: engine-fix session alive: 1 | honest 845 alive: 1 | trader service: 1 | load: 5.69 6.50 6.22
 847 05:27 UTC 18 Dec: football-led-by-readings session alive: 1 | engine fix 846 alive: 0 | trader service: 1 | load: 17.67 15.23 12.54
+848 05:31 UTC 18 Dec: judged-on-the-past session alive: 1 | led 847 alive: 1 | load: 19.93 16.84 13.73
