@@ -18,7 +18,7 @@ def trades_of(rule, ST):
     def num(v):
         try: return float(v)
         except Exception: return None
-    if src in ('k4', 'g5', 'g6'):                                                # these books keep the signal price and the result; where no fill prices are held, the out price is worked back from the result
+    if src in ('k4', 'g5', 'g6', 'ga'):                                                # these books keep the signal price and the result; where no fill prices are held, the out price is worked back from the result
         closed = []
         for p in jl(os.path.join(ST, 'bots', src + '_book.json'), {}).get('closed', []):
             side = p.get('side', 'buy'); fi = num(p.get('entry')) or num(p.get('ref')); fo = num(p.get('exit'))
@@ -62,6 +62,11 @@ def build(ST, RB):
             lst = jl(os.path.join(ST, s2['list']), None)
             if lst is None: L.append(f"| {s2['name']} | list not readable | | | | | | |")
             else: L.append(row(s2['name'], [t for t in ts if all(lst.get(t['sym'], {}).get(f) for f in s2['flags'])], J))
+    for r in live:                                                                             # 18 Dec: rules that record the official open show what getting in actually cost
+        if r.get('book') in ('k4', 'g5', 'g6', 'ga'):
+            sl = [((p['off_open'] - p['entry']) if p.get('side') == 'sell' else (p['entry'] - p['off_open'])) / p['off_open'] * 100 for p in jl(os.path.join(ST, 'bots', r['book'] + '_book.json'), {}).get('closed', [])
+                  if p.get('off_open') and p.get('entry') and p.get('date', '') >= r.get('counts_from', '')]
+            if sl: L += ['', f"{r['name']}: getting in cost {sum(sl) / len(sl):+.2f}% against the official open on average over {len(sl)} trades (plus is worse than the history assumed), on {len({p['date'] for p in jl(os.path.join(ST, 'bots', r['book'] + '_book.json'), {}).get('closed', []) if p.get('off_open') and p.get('entry')})} separate days."]
     s = RB.get('safety', {}); L += ['', f"Safety: at most ${s.get('max_money_in_positions_usd', 0):,.0f} in positions at once; no new trades after a ${s.get('daily_loss_stop_usd', 0):,.0f} loss in a day; "
                                     'every short held overnight is charged borrow in the figures above.']
     return '\n'.join(L) + '\n'

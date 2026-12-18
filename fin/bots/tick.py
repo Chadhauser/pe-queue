@@ -527,6 +527,93 @@ def g6_exit(st, day):
         p['exit_date'] = str(day); book['closed'].append(p); log(f"G6 exit {p['sym']}")
     book['open'] = []; jsave(os.path.join(BOTS, 'g6_book.json'), book)
 
+# ---------------------------------------------------------------- GA: thin gap-up short (18 Dec 2026), the one way left by the replay with dead shares
+GA_FUND = None
+def ga_book(): return jload(os.path.join(BOTS, 'ga_book.json'), {'open': [], 'closed': []})
+def ga_bars(syms, start, end):
+    """{sym: [(close, volume), ...]} of daily bars as they actually traded (no adjustment), oldest first."""
+    out = {}
+    for i in range(0, len(syms), 200):
+        tok = None
+        while True:
+            prm = {'symbols': ','.join(syms[i:i + 200]), 'timeframe': '1Day', 'start': str(start), 'end': str(end), 'adjustment': 'raw', 'feed': 'sip', 'limit': 10000}
+            if tok: prm['page_token'] = tok
+            r = requests.get(DATA + '/stocks/bars', params=prm, headers=H, timeout=60)
+            if r.status_code == 429: sleep(3); continue
+            if r.status_code != 200: break
+            j = r.json()
+            for s_, bs in (j.get('bars') or {}).items(): out.setdefault(s_, []).extend((x['t'][:10], float(x['c']), float(x['v'])) for x in bs)
+            tok = j.get('next_page_token')
+            if not tok: break
+    return out
+def ga_prep(day):
+    """Before the open: the day's list. A share is on it when the practice broker will lend it (shortable and easy to borrow), it is not
+    a fund, its last close was $3 or more, its average money traded was $1.1m to $29m a day over the last 60 trading days (the
+    small-company band, decided from what is known today) and under $2m a day over the last 20. Saved for the open."""
+    import re
+    p = os.path.join(BOTS, f'ga_list_{day}.json')
+    if jload(p, None) is not None: return jload(p, {})
+    sc, rows = api('GET', '/assets', params={'status': 'active', 'asset_class': 'us_equity'})
+    fund = re.compile(r'\b(ETF|ETN|FUND|TRUST|ISHARES|PROSHARES|SPDR|VANGUARD|DIREXION|INVESCO|INDEX|PORTFOLIO|SHARES|ACQUISITION|WARRANT|UNIT|RIGHT|NOTES|PREFERRED|DEPOSITARY SH)', re.I)
+    syms = sorted(r['symbol'] for r in (rows if sc == 200 and isinstance(rows, list) else []) if r.get('tradable') and r.get('shortable') and r.get('easy_to_borrow')
+                  and r.get('exchange') in ('NYSE', 'NASDAQ', 'AMEX', 'ARCA', 'BATS') and re.fullmatch(r'[A-Z]{1,5}', r['symbol']) and not fund.search(r.get('name') or ''))
+    B = ga_bars(syms, day - dt.timedelta(days=100), day - dt.timedelta(days=1)); out = ga_pick(B)
+    if syms and B: jsave(p, out)
+    log(f'GA prep: {len(syms)} shares the practice broker lends, {len(B)} with prices, {len(out)} thinly traded small companies on today\'s list'); return out
+def ga_pick(B):
+    """From {sym: [(date, close, volume)]}: the shares that pass the list test, with their last close and the two money-traded figures."""
+    out = {}; last = max((b[-1][0] for b in B.values() if b), default=None)
+    for s_, b in B.items():
+        if len(b) < 30 or b[-1][0] != last: continue                              # needs 30+ days of history and a price on the last trading day
+        dv = [c * v for _, c, v in b]; dv60 = sum(dv[-60:]) / len(dv[-60:]); dv20 = sum(dv[-20:]) / len(dv[-20:]); pc = b[-1][1]
+        if pc >= 3 and 1.1e6 <= dv60 <= 29e6 and dv20 < 2e6: out[s_] = dict(pc=pc, dv20=round(dv20), dv60=round(dv60))
+    return out
+def ga_entry(st, day, op):
+    """GA, written down in fin/trader/rules.json before it traded. A thinly traded small company on the day's list OPENS more than 5%
+    and up to 10% above yesterday's close -> SELL SHORT at the open, $300 a share, at most 10 a day (biggest gaps first), bought back
+    at the closing auction the same day. No target, no stop. Replay (dead shares included, 0.90% a round trip): +0.40% a trade in the
+    searched years, +0.66% in the held-back year."""
+    L = ga_prep(day)
+    if not L: st['GA'] = dict(note='no list for today: no trade', new=[]); log(f"GA {st['GA']['note']}"); return
+    G = with_timeout(lambda: official_gaps(sorted(L), day), 60, {})
+    if len(G) < 0.3 * len(L): st['GA'] = dict(note=f'official opens for only {len(G)} of {len(L)} names: no trade today', new=[]); log(f"GA {st['GA']['note']}"); return
+    held = {p['sym'] for p in k4_book()['open']} | {p['sym'] for p in k7_book()['open']} | {p['sym'] for p in g5_book()['open']} | {p['sym'] for p in g6_book()['open']}
+    cands = []
+    for s_, (o, _) in G.items():
+        gap = round(o / L[s_]['pc'] - 1, 6)                                                # against the list's own last close (prices as traded)
+        if 0.05 < gap <= 0.10 and s_ not in held: cands.append(dict(sym=s_, px=o, gap=gap))
+    book = ga_book(); new = []
+    for c in sorted(cands, key=lambda c: -c['gap'])[:10]:
+        qty = max(1, int(300.0 // c['px']))
+        sc, res = api('POST', '/orders', json={'symbol': c['sym'], 'qty': str(qty), 'side': 'sell', 'type': 'market', 'time_in_force': 'day', 'client_order_id': f"ga-{day:%Y%m%d}-{c['sym']}"})
+        if sc < 300: book['open'].append(dict(sym=c['sym'], side='sell', date=str(day), qty=qty, ref=c['px'], off_open=c['px'], gap=round(c['gap'], 4), order=res.get('id') if isinstance(res, dict) else None)); new.append(c['sym'])
+    jsave(os.path.join(BOTS, 'ga_book.json'), book); st['GA'] = dict(listed=len(L), opens=len(G), qualify=len(cands), new=new); log(f"GA: list {len(L)}, official opens {len(G)}, {len(cands)} qualify, sold {new}")
+def ga_close(st, day):
+    """Twenty minutes before the close: one buy order per open position for the closing auction (filled at the official close)."""
+    book = ga_book()
+    for p in book['open']:
+        qty = min(p['qty'], abs(position_qty(p['sym'])))
+        if qty > 0:
+            sc, res = api('POST', '/orders', json={'symbol': p['sym'], 'qty': str(int(qty)), 'side': 'buy', 'type': 'market', 'time_in_force': 'cls', 'client_order_id': f"gax-{day:%Y%m%d}-{p['sym']}"})
+            p['exit_order'] = res.get('id') if sc < 300 and isinstance(res, dict) else None; p['exit_how'] = 'closing auction' if p['exit_order'] else 'auction order refused'
+        p['exit_date'] = str(day); book['closed'].append(p); log(f"GA closing-auction order {p['sym']}: {p.get('exit_how', 'nothing held')}")
+    book['open'] = []; jsave(os.path.join(BOTS, 'ga_book.json'), book)
+def ga_fallback(st, day):
+    """Last three minutes: any of today's positions whose auction order was refused or cancelled is bought back at the market instead.
+    An auction order that is still waiting is left alone, so nothing is ever bought twice."""
+    book = ga_book(); ch = False
+    for p in book['closed']:
+        if p.get('exit_date') != str(day) or p.get('pnl_usd') is not None: continue
+        live = False
+        if p.get('exit_order'):
+            sc, o = api('GET', f"/orders/{p['exit_order']}"); live = sc == 200 and o.get('status') not in ('rejected', 'canceled', 'expired')
+        if live: continue
+        qty = min(p['qty'], abs(position_qty(p['sym'])))
+        if qty > 0:
+            sc, res = api('POST', '/orders', json={'symbol': p['sym'], 'qty': str(int(qty)), 'side': 'buy', 'type': 'market', 'time_in_force': 'day', 'client_order_id': f"gaf-{day:%Y%m%d}-{p['sym']}"})
+            p['exit_order'] = res.get('id') if sc < 300 and isinstance(res, dict) else None; p['exit_how'] = 'market order in the last minutes'; ch = True; log(f"GA fallback buy {p['sym']}")
+    if ch: jsave(os.path.join(BOTS, 'ga_book.json'), book)
+
 def price_book(path):
     book = jload(path, {'open': [], 'closed': []}); done = 0
     for p in book['closed']:
@@ -534,6 +621,7 @@ def price_book(path):
         s1, o1 = api('GET', f"/orders/{p['order']}"); s2, o2 = api('GET', f"/orders/{p['exit_order']}")
         if s1 == 200 and s2 == 200 and o1.get('filled_avg_price') and o2.get('filled_avg_price'):
             p['pnl_usd'] = round((float(o2['filled_avg_price']) - float(o1['filled_avg_price'])) * float(o2['filled_qty']) * (-1 if p.get('side') == 'sell' else 1), 2); done += 1
+            if p.get('off_open') is not None: p['entry'] = float(o1['filled_avg_price']); p['exit'] = float(o2['filled_avg_price'])   # 18 Dec: keep the fills where the rule measures its cost against the official open
     jsave(path, book); return done
 
 def settle(st, day, op):
@@ -561,7 +649,7 @@ def settle(st, day, op):
     res['K2'] = pnl(lambda x: x[0] in k2)
     for sd in ('sell', 'buy'):                                             # the two sides of the gap fade judged separately (data map 21 Nov)
         ks = {l['sym'] for l in st.get('K2', {}).get('legs', []) if l.get('side') == sd and l.get('status', 999) < 300}; res[f'K2_{sd}'] = pnl(lambda x, ks=ks: x[0] in ks) + (len(ks),)
-    done = price_book(os.path.join(BOTS, 'k4_book.json')); price_book(os.path.join(BOTS, 'k7_book.json')); price_book(os.path.join(BOTS, 'g5_book.json')); price_book(os.path.join(BOTS, 'g6_book.json')); e1done = price_book(os.path.join(BOTS, 'e1_book.json'))
+    done = price_book(os.path.join(BOTS, 'k4_book.json')); price_book(os.path.join(BOTS, 'k7_book.json')); price_book(os.path.join(BOTS, 'g5_book.json')); price_book(os.path.join(BOTS, 'g6_book.json')); price_book(os.path.join(BOTS, 'ga_book.json')); e1done = price_book(os.path.join(BOTS, 'e1_book.json'))
     st['settle'] = {k: ({'pnl_usd': v[0], 'fills': v[1], 'n': v[2]} if len(v) > 2 else {'pnl_usd': v[0], 'fills': v[1]}) for k, v in res.items()}; st['settle']['K4_closed_priced_today'] = done; st['settle']['E1_closed_priced_today'] = e1done
     log(f"SETTLE {st['settle']}")
 
@@ -582,6 +670,9 @@ def tick():
     run('stray_flat', op + dt.timedelta(seconds=5), op + dt.timedelta(minutes=3), lambda: stray_flat(st), needs_entry=False)
     if C.get('K2') or C.get('G5') or C.get('G6'):  run('K2_prep', op - dt.timedelta(minutes=12), op - dt.timedelta(minutes=1), lambda: log(f"K2 prep: official prior closes for {len(prev_closes(universe()[0], day))} names"), needs_entry=False)
     if C.get('K2'):  run('K2_entry', op + dt.timedelta(minutes=1), op + dt.timedelta(minutes=15), lambda: k2_entry(st, day, op))
+    if C.get('GA') and cl.time() == dt.time(16, 0):
+        run('GA_prep', op - dt.timedelta(minutes=50), op - dt.timedelta(minutes=2), lambda: ga_prep(day), needs_entry=False)
+        run('GA_entry', op + dt.timedelta(minutes=2), op + dt.timedelta(minutes=15), lambda: ga_entry(st, day, op))
     if C.get('G5'):  run('G5_entry', op + dt.timedelta(minutes=1), op + dt.timedelta(minutes=15), lambda: g5_entry(st, day, op))
     if C.get('G6') and cl.time() == dt.time(16, 0):  run('G6_entry', op + dt.timedelta(minutes=1), op + dt.timedelta(minutes=15), lambda: g6_entry(st, day, op))
     for sym, key in (('QQQ', 'ORB'), ('SPY', 'ORB_SPY'), ('IWM', 'ORB_IWM')):
@@ -600,6 +691,9 @@ def tick():
         run('K4_run', cl - dt.timedelta(minutes=10), cl - dt.timedelta(minutes=3), lambda: k4_run(st, day, full and entries_allowed()), needs_entry=False)
     if C.get('K7', True):
         run('K7_run', cl - dt.timedelta(minutes=8), cl - dt.timedelta(minutes=3), lambda: k7_run(st, day, full and not C.get('K7_NO_NEW') and entries_allowed()), needs_entry=False)   # K7_NO_NEW: retired, exits still run until its book is empty
+    if C.get('GA') or ga_book()['open']:
+        run('GA_close', cl - dt.timedelta(minutes=22), cl - dt.timedelta(minutes=11), lambda: ga_close(st, day), needs_entry=False)
+        run('GA_fallback', cl - dt.timedelta(minutes=3), cl, lambda: ga_fallback(st, day), needs_entry=False)
     if C.get('G6') or g6_book()['open']:  run('G6_exit', cl - dt.timedelta(minutes=5), cl, lambda: g6_exit(st, day), needs_entry=False)
     if C.get('G5') or g5_book()['open']:  run('G5_exit', cl - dt.timedelta(minutes=5), cl, lambda: g5_exit(st, day), needs_entry=False)
     if C.get('K2'):  run('K2_flat', cl - dt.timedelta(minutes=5), cl, lambda: flatten_many([l['sym'] for l in st.get('K2', {}).get('legs', []) if l.get('status', 999) < 300]), needs_entry=False)

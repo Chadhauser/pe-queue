@@ -166,6 +166,29 @@
    },
    "history": "16 Dec 2026 search on only the 681 accepted shares, 2021 to Nov 2026, at 0.90% a round trip: 1.80% kept a trade, 2.03% / 1.45% in the two halves, about 14 trades a month on 616 separate days. A shuffled control passed nothing.",
    "gate": "Retired 18 Dec 2026 before its first trade: failed the replay on shares the real account accepts (207 trades in five years, about 4 a month; held-back year 28 trades at -4.30%). It could not reach 30 paper trades in under ten months."
+  },
+  {
+   "id": "GA",
+   "status": "live",
+   "name": "Thin gap-up short: sell at the open, buy back at the close",
+   "book": "ga",
+   "counts_from": "2026-12-21",
+   "judge_at": 30,
+   "trades": "US small companies the practice broker will lend: last close $3 or more, average money traded $1.1m to $29m a day over 60 days and under $2m a day over the last 20; funds excluded",
+   "entry": "Two minutes after the open, sell short any that opened more than 5% and up to 10% above yesterday's close; biggest gaps first",
+   "size": "$300 a share, at most 10 a day",
+   "profit_target": "none",
+   "stop": "none",
+   "time_limit": "bought back at the closing auction the same day; a market order in the last three minutes if the auction order is refused; no entries on half days",
+   "gate": "Clear replay (done 18 Dec 2026, dead shares included) plus 30 paper trades on 10 separate days",
+   "real_account": "NOT the spread bet account: on the shares that firm lends this way loses after its charges. Candidate for a direct share account (taxable), not chosen; this paper run measures the true cost",
+   "real_account_costs": {
+    "extra_round_trip_pct": 0.0,
+    "commission_usd_round_trip": 0.0,
+    "long_financing_pct_a_night": 0.0,
+    "short_borrow_pct_a_night": 0.0
+   },
+   "history": "Replay 18 Dec 2026: searched to 17 Dec 2025 with dead shares, prices as traded, a short able to lose up to 300%; after 0.90% a round trip +0.40% a trade in the searched years (1,838 trades), +0.66% in the held-back year (425 trades, about 36 a month on 16 days). Shuffled control passed nothing."
   }
  ],
  "open_slots": null,
