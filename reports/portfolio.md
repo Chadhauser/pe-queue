@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (never), Baseball (never), Darts (never), Snooker (never), Rugby (union and league) (never), Ice hockey (never), Boxing and MMA (never), Volleyball (never), Esports (never), Smarkets (exchange) (10 d), Cross-exchange (Betfair v Smarkets v Matchbook) (10 d), Matchbook (exchange) (8 d).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Fri 18 Dec 2026 08:51 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Fri 18 Dec 2026 08:55 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Making money at honest fills (paper): no row yet. Trading on paper but not up yet: Football, Horse racing (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
@@ -12,7 +12,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - honest tests, last 7 days: 41
 - plans on paper: 27 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 18 of 30 on 2 days (Staged First Goal)
-- pounds a month at honest fills: -£2,980 (70 bets in 2 d)
+- pounds a month at honest fills: -£2,975 (70 bets in 2 d)
 - days since anyone worked on it: 0 (2026-12-18, session know853)
 - next step: (g) keep it honest daily: live against replay, why any down day; date: not yet on the rota
 
