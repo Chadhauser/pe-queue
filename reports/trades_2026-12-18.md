@@ -1,6 +1,6 @@
 # Paper trades 2026-12-18 (UK)
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-18 01:41 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-18 02:44 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - RAC-IP2: forward 189 of 100 **gate numbers met (honest fills, counted once), needs Peter** (record: 244 of 100); golden 20 of 20; price: raw place ticks (racing stream); 55 bets are the same position as RAC-IP1, counted there, ££405 honest (record +629.30), +17.2 honest (record +21.0) per £100, halves +21.3 / +12.2 honest (record +26.8 / +13.8), 5 full (record 6) days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 - RAC-IP1: forward 126 of 100 **gate numbers met (honest fills, counted once), needs Peter** (record: 126 of 100); golden 20 of 20; price: raw place ticks (racing stream), ££388 honest (record +386.97), +28.9 honest (record +28.9) per £100, halves +33.8 / +24.5 honest (record +33.7 / +24.4), 5 full (record 6) days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
 - M765-FB1: forward 9 of 100 honest (9 of 100 honest bets; not up overall; not up in both halves; golden 4 of 20) (record: 110 of 100); golden 4 of 20; price: one-minute snapshot (book_snap via map765 rec arrays), -££0 honest (record +49.15), -0.0 honest (record +4.5) per £100, halves +12.5 / -11.7 honest (record +12.4 / -3.4), 6 full (record 12) days; unseen evidence 4,875 matches 2024-26, +1.8
@@ -15,11 +15,12 @@ Search book: 4 rules on paper, 0 settled today; 0 promoted to the shortlist so f
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| football | 01:56 | Sporting CR (W) v Alajuelense (W) | Under 1.5 Goals | back | taken | 5.00 | £22.77 | open | - | 67483 | trade | none \| - \| - |
+| football | 01:56 | Sporting CR (W) v Alajuelense (W) | Under 1.5 Goals | back | taken | 5.00 | £22.77 | closed at 2.36, waiting for the result | - | 67483 | trade | none \| - \| - |
+| football | 02:31 | Sporting CR (W) v Alajuelense (W) | Under 2.5 Goals | back | taken | 1.23 | £50.00 | open | - | 924 | bet | none \| - \| - |
 
-Today's total: £0.00 on 0 settled of 1 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: £0.00 on 0 settled of 2 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,550.95, skipped 2,823.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,487.67 on 4,809 settled, £149,127 staked (-7.0 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,487.67 on 4,809 settled, £149,127 staked (-7.0 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): £0.00 on 0 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-18; 223 since it started, 223 settled.

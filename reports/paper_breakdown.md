@@ -1,8 +1,8 @@
-# Paper record: trades against bets - Fri 18 Dec 2026 02:38 UK
+# Paper record: trades against bets - Fri 18 Dec 2026 03:16 UK
 
-**Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,487.67 on 4,809 settled, £149,127 staked (-7.0 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
+**Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,487.67 on 4,809 settled, £149,127 staked (-7.0 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-18 01:41 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-18 02:44 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - RAC-IP2: forward 189 of 100 **gate numbers met (honest fills, counted once), needs Peter** (record: 244 of 100); golden 20 of 20; price: raw place ticks (racing stream); 55 bets are the same position as RAC-IP1, counted there, ££405 honest (record +629.30), +17.2 honest (record +21.0) per £100, halves +21.3 / +12.2 honest (record +26.8 / +13.8), 5 full (record 6) days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 - RAC-IP1: forward 126 of 100 **gate numbers met (honest fills, counted once), needs Peter** (record: 126 of 100); golden 20 of 20; price: raw place ticks (racing stream), ££388 honest (record +386.97), +28.9 honest (record +28.9) per £100, halves +33.8 / +24.5 honest (record +33.7 / +24.4), 5 full (record 6) days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
 - M765-FB1: forward 9 of 100 honest (9 of 100 honest bets; not up overall; not up in both halves; golden 4 of 20) (record: 110 of 100); golden 4 of 20; price: one-minute snapshot (book_snap via map765 rec arrays), -££0 honest (record +49.15), -0.0 honest (record +4.5) per £100, halves +12.5 / -11.7 honest (record +12.4 / -3.4), 6 full (record 12) days; unseen evidence 4,875 matches 2024-26, +1.8
@@ -35,8 +35,8 @@ The record by day (body; order 801: no total is a headline):
 | Tue 15 Dec | 18 bets, £456 staked, -£348, -76.2 per £100 | 13 bets, £650 staked, +£46, +7.1 per £100 | 0 [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 | Wed 16 Dec | 25 bets, £754 staked, +£129, +17.2 per £100 | 20 bets, £841 staked, -£115, -13.6 per £100 | 0 [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 | Thu 17 Dec | 12 bets, £430 staked, -£106, -24.7 per £100 | 9 bets, £259 staked, +£104, +40.2 per £100 | 0 [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
-| Fri 18 Dec | 0 bets, £0 staked, £0, - per £100 | 0 bets, £0 staked, £0, - per £100 | 1 |
-| All | 2,284 bets, £68,497 staked, -£3,486, -5.1 per £100 | 2,525 bets, £80,631 staked, -£7,002, -8.7 per £100 | 1 [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
+| Fri 18 Dec | 0 bets, £0 staked, £0, - per £100 | 0 bets, £0 staked, £0, - per £100 | 2 |
+| All | 2,284 bets, £68,497 staked, -£3,486, -5.1 per £100 | 2,525 bets, £80,631 staked, -£7,002, -8.7 per £100 | 2 [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)] |
 
 | Sport | TRADES | BETS |
 |---|---|---|
@@ -118,6 +118,6 @@ Ten bets that made most:
   - way 71175: On Betfair, in football over or under 1.5 goals markets, lay a selection rated a 80-90% chance 1 hour before and back it again in the last third of play. TRADE; 69 orders, £937 staked, +£243; league test +1.1 per £100.
 
 Of the total -£10,488: BETS -£7,002; outsiders (entry price 5.0 or longer, trades and bets) -£2,000; trades whose exit was missed -£4,833. (These overlap: an outsider can be a bet.)
-TRADES: 54% of 2,277 exits filled (629 only in part); a position was open 52 minutes on average (19 when the exit filled, 91 when it was held to the result).
+TRADES: 54% of 2,278 exits filled (630 only in part); a position was open 52 minutes on average (19 when the exit filled, 91 when it was held to the result).
 
 Bank book (£2,000, TRADES only, limits on), by day placed: Mon 07 -£28.22 (41 taken, 0 open, 161 skipped); Tue 08 -£77.48 (94 taken, 0 open, 2481 skipped); Wed 09 -£114.02 (38 taken, 0 open, 131 skipped); Thu 10 -£124.73 (7 taken, 0 open, 0 skipped); Fri 11 +£86.55 (5 taken, 0 open, 0 skipped); Mon 14 -£167.19 (11 taken, 0 open, 7 skipped); Tue 15 -£54.78 (7 taken, 0 open, 11 skipped); Wed 16 -£26.94 (21 taken, 0 open, 23 skipped); Thu 17 +£57.77 (3 taken, 0 open, 9 skipped); Fri 18 £0.00 (1 taken, 1 open, 0 skipped). Bank now £1,550.95.
