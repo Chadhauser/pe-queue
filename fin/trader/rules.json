@@ -192,7 +192,7 @@
   },
   {
    "id": "GB",
-   "status": "built, not switched on",
+   "status": "retired",
    "name": "Big gap-up short: sell two minutes after the open, buy back at the close",
    "book": "gb",
    "counts_from": "2026-12-21",
@@ -203,7 +203,7 @@
    "profit_target": "none",
    "stop": "none",
    "time_limit": "bought back at the closing auction the same day; a market order in the last three minutes if the auction order is refused; no entries on half days",
-   "gate": "Clear replay + independent audit + 30 paper trades on 10 separate days. Switched on only when the independent audit does not fail it.",
+   "gate": "Never switched on. Second independent audit, 18 Dec 2026: the sums reproduce, but the 09:32 price is the middle of the bid and offer; sold at the actual bid the held-back figure on lendable shares falls from +0.43% to about -0.21% a trade (the bid-offer gap at 09:32 averages 1.13%). One day (23 Nov 2026) gives 58% of the profit, 24 trades in second-day runners give the rest, 10 to 15% gaps lose, and from 2022 on the searched years are flat. Unproven and probably not profitable at real prices.",
    "real_account": "UK spread bet account: treated as betting, so tax free",
    "real_account_costs": {
     "extra_round_trip_pct": 0.3,
@@ -263,5 +263,5 @@
   }
  ],
  "gate_rule": "18 Dec 2026 (Peter): a rule joins only after a clear replay (search to a cut-off, frozen, judged once on the held-back year at real charges, dead shares included); then 30 paper trades on 10 separate days. No cap on how many run at once.",
- "audit_standard": "18 Dec 2026, from the independent audit: (1) a rule may not be filled at the same price that gives its signal; signals at the open are tested with an entry at least a minute later from minute prices, or as an order placed before the open; (2) the broker's history has almost no dead shares after 2022, so 'dead shares included' may only be claimed for 2021-22 until another source is added; (3) every clearing rule is re-run on neighbouring settings, on shares that can be borrowed, and with a liquidity floor, and must hold on each; (4) an independent agent re-derives any rule before it goes on paper."
+ "audit_standard": "18 Dec 2026, from the independent audit: (1) a rule may not be filled at the same price that gives its signal; signals at the open are tested with an entry at least a minute later from minute prices, or as an order placed before the open; (2) the broker's history has almost no dead shares after 2022, so 'dead shares included' may only be claimed for 2021-22 until another source is added; (3) every clearing rule is re-run on neighbouring settings, on shares that can be borrowed, and with a liquidity floor, and must hold on each; (4) an independent agent re-derives any rule before it goes on paper. (5) From the second audit: an entry price taken from a minute bar is the middle of the bid and offer; every rule is costed at the actual bid (for a sale) or offer (for a purchase) from quotes, and no single day may carry more than a fifth of the profit."
 }
