@@ -1,17 +1,19 @@
-# Head trader, 17 Dec 2026 (run 6, rule 839)
+# Head trader, 18 Dec 2026 (run 7, rule 839)
 
-Golden check: UNVERIFIED (rule 799a: trader833: code changed since the check (engine.py); map839: no golden orders built).
-**Live: £0 real (money off). Paper bank £987.55 (yesterday -£12.45, started at £1,000). Bottom line: no frozen plan tonight, because the one-second tape is still judging. The 26 near misses from the price-wrong map are now replaying once each through the trader's own code (real book, real bet delay, forced exit at minute 80, 2% commission): 43 days, 978 games with £20k+ matched, about 10 hours, result by about 15:00 UTC. Commissioned today: 0 (rule 839).**
-**What was done** (reports/map839.md has the detail)
-1. Before any replay I wrote down how the result will be judged (state/protocol839_2026-12-17.md). A cell passes with 20+ trades and a profit, and at most ONE plan goes into WAITING. Checked first: the near-miss file is unchanged since 16 Dec (hash 143004d6).
-2. Each near miss is written once as a research plan in the trader's format, outside plans/ and ORDER.json. Rewriting them is refused. Three probe plans that never trade make the engine itself record which side was favourite at the off.
-3. The trial day (15 Nov, 13 games) gave 8 trades, all losers (-£318 at £50). One day decides nothing; the other 42 days are running.
-4. Job: map839/run_tape839.sh, one process at nice 19. The gym holds the other replay slot (rule 780). The mechanic restarts it if its heartbeat stops (stale:httape839), and the job removes that line itself when it finishes. Tests: tape_judge 8 of 8, map 14 of 14.
-5. Gap found: 9 of the 26 cells need "away side favourite", and the trader's engine cannot express that. They are judged, but they cannot become frozen plans unless the trader's owner adds the condition.
-**Back from yesterday:** nothing was commissioned. Correction to my 16 Dec flag: D016 "Back The Draw At 80 When 2-2" (in WAITING) took its scores from API-Football, not from the one-minute reader. It does not have the late-goal hole. It still sits below the luck line (t 2.2 against 4.1), and the gym judges it nightly like every plan.
-**Data map (04:21 UTC):** football A 0 min / B 2 h, 89% joined; racing 0 / 5 min, 87% (GB/IE 100%); greyhounds 0 / 5 min, 94% (GB/IE 100%); tennis 0 / 0, 97%; cricket 0 / 0, 89%; golf 3 / 5 min, 42%; basketball A only.
-**Paid data:** Betfair Advanced (one-second, with volume) or Pro (50 ms) history would close the one-minute files' blind spot back to 2019. I could not find the price publicly; it shows only in the basket on historicdata.betfair.com inside your account. I can't give a £ a month figure until tonight's tape result shows whether second-level history finds anything the one-minute files miss. Not bought.
+Golden check: UNVERIFIED (rule 799a: map839: no golden orders built; trader833: code changed since the check (engine.py)).
+
+**Live: £0 real (money off). Paper bank £953.28 (yesterday -£34.27). Bottom line: no frozen plan tonight. Yesterday's tape judging ran only 19 of its 43 days, and none of the 26 near misses passed on those 19. The other 24 days were wiped by the gym's own clean-up, not by bad data. I fixed that and they are replaying now (about a day). Commissioned today: 0 (rule 839).**
+**What came back** (reports/map839.md has the detail)
+1. 19 days on the one-second tape, through the trader's own code (real book, real bet delay, forced exit at minute 80, 2% commission). The rule was written first: 20+ trades and a profit. Nobody cleared it.
+2. Closest: back the away outsider at 5.0-10.0 at minute 15, 0-0, home favourite (NM839-11). 18 trades, +£817 at £50, 28% won, luck t 1.33, median stake on offer £235. It is two trades short of the 20 bar, and the other 24 days decide whether it stays in profit. Even a pass at t 1.33 only means "not contradicted".
+3. Early lays of short favourites at 0-0 lost on the real book: 19-22 trades each, -£33 to -£81 (NM839-13, 14, 25).
+**What broke and what I did**
+4. The gym's loop (gym/run_gym.sh line 61) keeps only its three newest tape files and deletes the rest every pass. It deleted 24 of our day files mid-write (log: FileNotFoundError on the rename; one half-file).
+5. map839/tape_private.py runs the gym's run_day unchanged but writes the tape into map839/cache, where that clean-up does not reach. Checked both ways: a plain call goes to my cache, a call with its own path keeps it.
+6. Job run_tape839b.sh (mechanic stale:httape839b) replays only the 24 days with no result. A day that fails twice is not tried again. Plans, games lists and the 17 Dec rule are unchanged (near-miss hash 143004d6 checked; plans read-only since 17 Dec 05:32). When it finishes, the judge re-scores all 43 days, and tomorrow's run freezes at most one passer.
+**Data map (04:08 UTC):** football A 0 min / B 7 h, 87% joined; racing 0 / 3 min, 91% (GB/IE 100%); greyhounds 0 / 51 min, 94% (GB/IE 100%); tennis 0 / 0, 97%; cricket 0 / 0, 89%; golf 0 / 20 min, 25%; basketball A only.
+**Paid data:** nothing new. Betfair Advanced/Pro history is still unpriced publicly, and I can't value it until the 43-day tape result is in. Not bought.
 **What I need from you:** nothing new. The 12 Dec ask still stands: a £0 order for the Oct-Nov 2026 history files.
-Started unasked: probe plans that make the engine record the favourite at the off, so a cell can be filtered on it without changing the trader's code.
-Next obvious thing not yet done: read the tape result at 15:00 UTC and freeze at most one plan by the written rule (18 Dec run); join the form book to the map (rule 811's context is still missing from it).
-Where I disagree or it is already covered: 43 days cannot confirm a 10.0+ outsider back (one or two winners decide it). A pass means only "not contradicted by the real book", and forward paper at 100 trades stays the judge.
+Started unasked: moved the research replays' tape files out of the gym's cache (about 3.5 GB in map839/cache, 430 GB free). Any other job building a whole-day tape in gym/cache has the same exposure.
+Next obvious thing not yet done: freeze at most one passer once the 43 days are judged (19 Dec run); join the form book to the map (rule 811 context still missing).
+Where I disagree or it is already covered: the gym's three-file limit is right for disk, but it should skip a file younger than a few hours. That is the trader owner's file, so I worked around it and did not edit it.

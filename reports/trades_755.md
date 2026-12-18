@@ -1,4 +1,4 @@
-# Trades on the BEATS splits (rule 755, deliverable 3), 17 Dec 2026 04:17 UTC
+# Trades on the BEATS splits (rule 755, deliverable 3), 18 Dec 2026 04:25 UTC
 
 Paper only, historical replay on recorded prices, no order call. Decisions use only the 1-second book at the moment. Results are Betfair's own. 2% commission on winnings. Stake £10 back, or £10 liability on a lay; no lay at 5.0 or longer. TAKEN = the best price on offer, only if the money shown covers the stake. OFFERED = rest our price just inside fair value for 120 s. It fills only if a later recorded trade goes THROUGH our price and the traded money since posting covers the queue ahead plus our stake (bin/fill755.py, 7 hand-worked checks pass). Declared margin M = 0.03 (fair x price at least 1+M to back, at most 1-M to lay). 0.02 and 0.05 are shown beside it, not chosen after the fact.
 
@@ -200,8 +200,8 @@ GV3-OU25-BACK: football in play, 0-2 goals in, back Over 2.5 at the best price o
 
 | method | days | settled orders (of 100) | profit £ | per £100 | first half £ | second half £ |
 |---|---|---|---|---|---|---|
-| offered | 14 | 284 | -362.68 | -12.8 | -198.10 | -164.58 |
-| taken | 14 | 1626 | -1,318.49 | -8.1 | -1,339.88 | +21.39 |
+| offered | 15 | 303 | -416.14 | -13.7 | -198.10 | -218.04 |
+| taken | 15 | 1694 | -1,391.68 | -8.2 | -1,339.88 | -51.80 |
 
 ## GV32-OU25-BACK (new row 15 Dec): GV3's rule with goal signal v3.2
 
@@ -209,7 +209,7 @@ Same rule, price model and stake as GV3; the signal is v3.2 (weights pinned 14 D
 
 | period | method | days | settled orders | profit £ | per £100 | first half £ | second half £ |
 |---|---|---|---|---|---|---|---|
-| forward from 15 Dec | offered | 2 | 20 | +21.51 | +10.8 | -35.82 | +57.33 |
-| forward from 15 Dec | taken | 2 | 142 | +118.97 | +8.4 | -131.93 | +250.90 |
+| forward from 15 Dec | offered | 3 | 36 | -53.02 | -14.7 | -35.82 | -17.20 |
+| forward from 15 Dec | taken | 3 | 199 | +1.40 | +0.1 | -131.93 | +133.33 |
 | replay 9-14 Dec (v3.2 never saw these days) | offered | 6 | 95 | -218.68 | -23.0 | -209.14 | -9.54 |
 | replay 9-14 Dec (v3.2 never saw these days) | taken | 6 | 646 | -106.93 | -1.7 | -278.05 | +171.12 |
