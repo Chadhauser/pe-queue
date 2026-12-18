@@ -53,7 +53,8 @@ FB['gap at the open'] = cut(D.open / pc - 1, [-0.10, -0.05, -0.02, 0.02, 0.05, 0
 hB = [('open to the close, same day', D.close, 0, 1), ("from the open to the next day's close", fut(1), n0(1), 2), ('from the open to the close three days later', fut(3), n0(3), 4)]
 smallB = sh('small', 1).fillna(False).astype(bool)
 tot_frozen = 0; tot_clear = 0; ALL = []
-for ti, (tname, entry, holds, feats, okk) in enumerate([('at the close, act at the next open', o1, hA, F[FE], D.small), ('at the open', D.open, hB, FB, smallB)]):
+RULES_ONLY = bool(P('SMALL_RULES_ONLY', ''))
+for ti, (tname, entry, holds, feats, okk) in enumerate([] if RULES_ONLY else [('at the close, act at the next open', o1, hA, F[FE], D.small), ('at the open', D.open, hB, FB, smallB)]):
     for side in ('long', 'short'):
         X = feats.copy(); X['date'] = D.date; X['sym'] = D.sym; X['time'] = tname; X['cost'] = BASE; keep = okk & entry.notna() & (entry > 0); yc = []
         for i, (nm, px, n, ov) in enumerate(holds):
@@ -75,7 +76,7 @@ def rule(name, mask, rank, asc, y, cost):
     for lab, S in (('searched years', R[R.date < CUT]), ('held-back year', R[R.date >= CUT])):
         if not len(S): print(f'  {name} | {lab}: no trades'); continue
         dm = S.groupby('date').y.mean(); net = dm - cost; t = dm.mean() / (dm.std(ddof=1) / math.sqrt(len(dm))) if len(dm) > 2 else 0
-        print(f'  {name} | {lab}: trades {len(S)} on {len(dm)} days | kept a trade after charges {((S.y - cost).mean() / 100):+.2f}% | per-day average {net.mean() / 100:+.2f}% | wins {(S.y > cost).mean():.0%} | t {t:.2f} | trades a month {len(S) / max(1, S.date.nunique()) * S.date.nunique() / max(1, (S.date.max() - S.date.min()).days) * 30.4:.0f}')
+        print(f'  {name} | {lab}: trades {len(S)} on {len(dm)} days | kept a trade after charges {((S.y - cost).mean() / 100):+.2f}% | per-day average {net.mean() / 100:+.2f}% | wins {(S.y > cost).mean():.0%} | t {t:.2f} | trades a month {len(S) / max(1, (S.date.max() - S.date.min()).days) * 30.4:.0f} | days a month {len(dm) / max(1, (S.date.max() - S.date.min()).days) * 30.4:.0f} | first half {net.iloc[:len(net)//2].mean() / 100:+.2f}% second {net.iloc[len(net)//2:].mean() / 100:+.2f}%')
 print('THE THREE WRITTEN RULES with dead shares included:')
 IGL = json.load(open(P('SMALL_IG', '/root/pe-finq/state/research/ig/ig_us.json'))) if os.path.exists(P('SMALL_IG', '/root/pe-finq/state/research/ig/ig_us.json')) else {}
 acc_s = D.sym.map(lambda s: bool(IGL.get(s, {}).get('short_ok'))); acc_b = D.sym.map(lambda s: bool(IGL.get(s, {}).get('new_ok')))
@@ -93,3 +94,11 @@ for lab, m in (('all', smallB), ('accepted for shorts', smallB & acc_s)):
 rule('Sell at the open after a 5% jump and a very wide day [accepted for shorts]', smallB & acc_s & (gap >= 0.05) & (prng >= 0.12) & (D.ro >= 3), gap, False, capS((D.close / D.open - 1) * 1e4), 90)
 rule('Buy at the open after a 5 to 10% gap down, thinly traded [accepted]', smallB & acc_b & (gap > -0.10) & (gap <= -0.05) & (sh('dv20', 1) < 2e6) & (sh('rc', 1) >= 3), gap, True, capL((D.close / D.open - 1) * 1e4), 90)
 rule('Five-day bounce [accepted]', D.small & acc_b & (r5 <= -0.15) & (D.rc >= 3), r5, True, capL((fut(5) / D.close - 1) * 1e4), 90 + 12)
+print('THE THREE CLEARERS, same-day short at the open, all small companies then only shares the firm lends today:')
+r20 = sh('close', 1) / sh('close', 21) - 1; pdv = sh('dv20', 1); okp = (sh('rc', 1) >= 3)
+for lab, m in (('all', smallB & okp), ('lent by the firm', smallB & okp & acc_s)):
+    yS = capS((D.close / D.open - 1) * 1e4)
+    rule(f'A gap up 5 to 10%, thinly traded [{lab}]', m & (gap > 0.05) & (gap <= 0.10) & (pdv < 2e6), gap, False, yS, 90)
+    rule(f'B gap up 2 to 5%, down 30%+ over 20 days [{lab}]', m & (gap > 0.02) & (gap <= 0.05) & (r20 <= -0.30), gap, False, yS, 90)
+    rule(f'C gap up 5 to 10%, down 10 to 30% over 20 days [{lab}]', m & (gap > 0.05) & (gap <= 0.10) & (r20 > -0.30) & (r20 <= -0.10), gap, False, yS, 90)
+print('shares the firm lends today that are in the small-company band on the last day:', int((D.small & acc_s & (D.date == end)).sum()), '| of those thinly traded (under $2m):', int((D.small & acc_s & (D.date == end) & (D.dv20 < 2e6)).sum()))
