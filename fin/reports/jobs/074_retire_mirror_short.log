@@ -1,0 +1,4 @@
+frozen rules live: ['Five-day bounce', 'Gapped up and much stronger than the market at 12:30, buy overnight', 'Sell at the open: jumped 5% or more after a very wide day', 'Buy at the open: thinly traded share opens 5% to 10% lower']
+league rules the robot will run today: ['Ld4a100']
+positions still open under the retired rule: []
+exit=0 secs=5
