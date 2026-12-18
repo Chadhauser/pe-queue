@@ -726,3 +726,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-18T11:20 BREAK: racing silent 6 hours on stream_ticks;
 
 - 2026-12-18T12:50 fin: Peter order: luck count, then search to 12 months ago, freeze, judge once on the last 12 months at real costs with delisted shares, every clearer on paper, gate of 30 trades on 10 days. Engine now takes a cut-off date and a shuffle switch (unchanged without them). Jobs fin 075-079 queued.
+
+- 2026-12-18T14:20 fin: replay results so far (search to 17 Dec 2025, judged once on the year since): futures 19 frozen 0 clear; currencies and gold 13 frozen 0 clear; commodities 3 frozen 0 clear; big shares (todays 105 names) 253 frozen 0 clear at the spread bet charge. Luck by shuffling: futures 7 of 11, currencies 5 of 8, big shares 16 of 221. All-shares daily pull with dead shares started for the small-company replay. Jobs fin 080-083.
