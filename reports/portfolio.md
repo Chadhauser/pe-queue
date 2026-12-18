@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (never), Baseball (never), Rugby (union and league) (never), Ice hockey (never), Boxing and MMA (never), Volleyball (never), Esports (never), Smarkets (exchange) (10 d), Cross-exchange (Betfair v Smarkets v Matchbook) (10 d), Matchbook (exchange) (8 d).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Fri 18 Dec 2026 10:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Fri 18 Dec 2026 11:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Making money at honest fills (paper): no row yet. Trading on paper but not up yet: Football, Horse racing (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
@@ -11,8 +11,8 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - fair price / signal: calibrated: goal signal beats 53/level 22/worse 1; fair price beats 1/level 58/worse 8
 - honest tests, last 7 days: 41
 - plans on paper: 27 frozen on the trader (1 waiting: engine not built); 17 older paper rules
-- live honest paper bets: 18 of 30 on 2 days (Staged First Goal)
-- pounds a month at honest fills: -£2,887 (70 bets in 2 d)
+- live honest paper bets: 19 of 30 on 3 days (Staged First Goal)
+- pounds a month at honest fills: -£2,486 (76 bets in 2 d)
 - days since anyone worked on it: 0 (2026-12-18, session know853)
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-20
 
@@ -28,7 +28,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-20
 
 **Greyhounds**
-- one-second days: 3 (from 2026-12-15)
+- one-second days: 4 (from 2026-12-15)
 - outside data paired: GB/IE 100%, overseas 88%
 - fair price / signal: calibrated: greyhounds beats 0/level 35/worse 54
 - honest tests, last 7 days: 2
@@ -40,7 +40,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 
 **Tennis**
 - one-second days: 15 (from 2026-12-04)
-- outside data paired: singles 98%, doubles 21%
+- outside data paired: singles 98%, doubles 22%
 - fair price / signal: calibrated: tennis beats 1/level 68/worse 7
 - honest tests, last 7 days: 0
 - plans on paper: 1 frozen on the trader (1 waiting: engine not built)
@@ -105,7 +105,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-19
 
 **Darts**
-- one-second days: 0; fixtures only (300 in 30 d), no prices
+- one-second days: 0; fixtures only (299 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
@@ -171,7 +171,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-18
 
 **Esports**
-- one-second days: 0; fixtures only (135 in 30 d), no prices
+- one-second days: 0; fixtures only (134 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
