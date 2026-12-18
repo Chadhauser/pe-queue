@@ -1,0 +1,119 @@
+assets 33597 cols ['sym', 'name', 'status', 'exchange']
+{'inactive': 19124, 'active': 14473}
+{'OTC': 17436, 'NASDAQ': 6936, 'NYSE': 3688, 'ARCA': 3273, 'BATS': 1848, 'AMEX': 388, 'TXSE': 28}
+ig n 5930 sample ACLLY {'new_ok': True, 'short_ok': False, 'borrow_pct_year': 3.25, 'margin': '25%'}
+ig short_ok 4433 new_ok 3130
+symok 32257 excluded by substring filter 18740 by word filter 18287
+  word ETF hits(sub) 6304;  word ETN hits(sub) 176;  word fund hits(sub) 1362;  word trust hits(sub) 1596;  word iShares hits(sub) 789;  word ProShares hits(sub) 179;  word SPDR hits(sub) 202;  word Vanguard hits(sub) 156;  word Direxion hits(sub) 182;  word Invesco hits(sub) 328;  word index hits(sub) 356;  word portfolio hits(sub) 94;  word shares hits(sub) 9598;  word acquisition hits(sub) 1011;  word warrant hits(sub) 492;  word unit hits(sub) 1697;  word right hits(sub) 261;  word notes hits(sub) 239;  word preferred hits(sub) 405;  word depositary hits(sub) 1274;
+example names killed by substring but not word filter: ['TC BIOPHARM HLDGS PLC WT PUR SPONSORED ADR (United Kingdom) 02/10/2028', 'BRIGHT GREEN CORP Common Stock', 'Unity Biotechnology, Inc. Common Stock', 'Prosperity Bancshares Inc', 'MainStreet Bancshares, Inc. Common Stock', 'FS Credit Opportunities Corp.', 'Southside Bancshares, Inc.', 'Carter Bankshares, Inc. Common Stock', 'Civista Bancshares, Inc. Common Stock', 'Central Plains Bancshares, Inc. Common Stock', 'United Bankshares, Inc. Common Stock', 'United Community Banks, Inc.']
+adj rows 13118490 syms 13650 dates 2021-01-04 2026-12-16 | raw rows 13118490 syms 13650
+dup adj 0 dup raw 0
+rows without raw 0
+syms with date gap>30d 162 | adj jump >400% or <-80% 395 | any nonpositive adj bar 2 ['IP', 'JTAI']
+=== name filter: f_sub
+  A searched: 2452 trades 859 days 922 syms | mean +0.81% median +0.85% wins 56% | t trade 3.83 t day 3.26 | day-equal mean +0.89%
+  A held-back: 1100 trades 213 days 622 syms | mean +0.97% median +1.17% wins 58% | t trade 3.57 t day 3.06 | day-equal mean +1.62%
+  A searched short_ok: 1802 trades 741 days 683 syms | mean +0.69% median +0.79% wins 56% | t trade 3.17 t day 2.51 | day-equal mean +0.71%
+  A held-back short_ok: 716 trades 186 days 434 syms | mean +0.61% median +0.88% wins 56% | t trade 2.06 t day 1.25 | day-equal mean +0.75%
+=== name filter: f_word
+  A searched: 2492 trades 864 days 937 syms | mean +0.80% median +0.84% wins 56% | t trade 3.83 t day 3.24 | day-equal mean +0.88%
+  A held-back: 1116 trades 215 days 629 syms | mean +0.95% median +1.15% wins 58% | t trade 3.52 t day 2.87 | day-equal mean +1.51%
+  A searched short_ok: 1834 trades 744 days 695 syms | mean +0.68% median +0.79% wins 56% | t trade 3.17 t day 2.47 | day-equal mean +0.69%
+  A held-back short_ok: 732 trades 189 days 441 syms | mean +0.58% median +0.83% wins 56% | t trade 1.99 t day 1.08 | day-equal mean +0.64%
+=== name filter: none
+  A searched: 3680 trades 970 days 1238 syms | mean +0.91% median +0.87% wins 56% | t trade 5.02 t day 3.68 | day-equal mean +0.95%
+  A held-back: 2392 trades 239 days 908 syms | mean +0.21% median +0.56% wins 54% | t trade 1.11 t day 1.91 | day-equal mean +0.77%
+  A searched short_ok: 2190 trades 797 days 811 syms | mean +0.67% median +0.79% wins 55% | t trade 3.41 t day 2.99 | day-equal mean +0.79%
+  A held-back short_ok: 887 trades 199 days 509 syms | mean +0.48% median +0.78% wins 56% | t trade 1.93 t day 1.16 | day-equal mean +0.58%
+=== MAIN (substring filter) ===
+B by calendar year
+  B 2021: 455 trades 167 days 278 syms | mean +2.99% median +2.72% wins 66% | t trade 5.41 t day 4.77 | day-equal mean +3.05%
+  B 2022: 368 trades 155 days 256 syms | mean +0.58% median +0.77% wins 55% | t trade 1.23 t day 1.97 | day-equal mean +1.29%
+  B 2023: 314 trades 135 days 228 syms | mean +0.08% median +0.20% wins 51% | t trade 0.18 t day -1.62 | day-equal mean -1.01%
+  B 2024: 551 trades 191 days 350 syms | mean +0.13% median +0.28% wins 52% | t trade 0.26 t day 1.17 | day-equal mean +0.67%
+  B 2025: 775 trades 217 days 473 syms | mean +0.40% median +0.96% wins 55% | t trade 1.14 t day 0.62 | day-equal mean +0.34%
+  B 2026: 1089 trades 207 days 617 syms | mean +0.98% median +1.17% wins 58% | t trade 3.59 t day 3.07 | day-equal mean +1.63%
+  B 2025 searched part only: 764 trades 211 days 467 syms | mean +0.41% median +0.95% wins 55% | t trade 1.14 t day 0.58 | day-equal mean +0.32%
+C neighbours
+  C held 7.5-10: 1004 trades 192 days 565 syms | mean -0.02% median +0.56% wins 55% | t trade -0.10 t day -1.36 | day-equal mean -0.54%
+  C held 10-15: 637 trades 179 days 455 syms | mean +0.74% median +0.94% wins 58% | t trade 2.59 t day 3.10 | day-equal mean +1.44%
+  C held 15+: 463 trades 163 days 337 syms | mean +1.29% median +1.53% wins 59% | t trade 2.51 t day 1.70 | day-equal mean +1.50%
+  C srch 7.5-10: 2046 trades 734 days 947 syms | mean -0.20% median +0.06% wins 51% | t trade -1.18 t day -0.48 | day-equal mean -0.12%
+  C srch 10-15: 1430 trades 665 days 731 syms | mean +0.38% median +0.62% wins 54% | t trade 1.70 t day 1.82 | day-equal mean +0.50%
+  C srch 15+: 1022 trades 581 days 536 syms | mean +1.41% median +1.35% wins 58% | t trade 3.54 t day 2.41 | day-equal mean +1.26%
+E open is day high: held adj 4.5% raw 4.5% | searched adj 4.4% | open is day LOW held 1.4%
+5 splits (official open)
+  held adv 29-100m: 504 trades 182 days 334 syms | mean +1.11% median +0.92% wins 57% | t trade 2.30 t day 1.92 | day-equal mean +1.51%
+  held adv 100-500m: 406 trades 146 days 256 syms | mean +1.06% median +1.48% wins 62% | t trade 2.75 t day 2.84 | day-equal mean +1.57%
+  held adv 500m+: 190 trades 76 days 102 syms | mean +0.43% median +0.87% wins 56% | t trade 1.01 t day -0.63 | day-equal mean -0.40%
+  held px 3-10: 202 trades 108 days 133 syms | mean +2.97% median +2.63% wins 67% | t trade 3.91 t day 2.19 | day-equal mean +2.49%
+  held px 10-50: 419 trades 158 days 272 syms | mean +0.68% median +1.38% wins 58% | t trade 1.39 t day 0.68 | day-equal mean +0.51%
+  held px 50+: 479 trades 145 days 295 syms | mean +0.39% median +0.54% wins 54% | t trade 1.21 t day 1.71 | day-equal mean +0.94%
+  held prev day up10+: 69 trades 48 days 49 syms | mean +5.23% median +4.42% wins 64% | t trade 2.65 t day 2.09 | day-equal mean +5.53%
+  held prev day not: 1031 trades 207 days 611 syms | mean +0.69% median +1.06% wins 58% | t trade 2.68 t day 2.13 | day-equal mean +1.02%
+  searched adv 29-100m: 1258 trades 645 days 651 syms | mean +1.08% median +1.09% wins 56% | t trade 3.32 t day 2.47 | day-equal mean +1.15%
+  searched adv 100-500m: 889 trades 511 days 383 syms | mean +0.57% median +0.65% wins 54% | t trade 1.85 t day 1.78 | day-equal mean +0.68%
+  searched adv 500m+: 305 trades 232 days 128 syms | mean +0.41% median +1.00% wins 59% | t trade 0.75 t day 0.55 | day-equal mean +0.33%
+  searched px 3-10: 465 trades 340 days 199 syms | mean +1.73% median +3.62% wins 60% | t trade 2.72 t day 2.96 | day-equal mean +2.10%
+  searched px 10-50: 1077 trades 577 days 499 syms | mean +1.06% median +1.33% wins 58% | t trade 3.11 t day 3.21 | day-equal mean +1.20%
+  searched px 50+: 910 trades 493 days 441 syms | mean +0.04% median +0.21% wins 51% | t trade 0.16 t day 0.38 | day-equal mean +0.11%
+  searched prev day up10+: 273 trades 211 days 160 syms | mean +5.11% median +6.74% wins 71% | t trade 4.26 t day 4.54 | day-equal mean +5.21%
+  searched prev day not: 2179 trades 809 days 895 syms | mean +0.27% median +0.58% wins 54% | t trade 1.49 t day 0.97 | day-equal mean +0.23%
+  held short_ok adv 29-100m: 309 trades 144 days 215 syms | mean +0.73% median +0.38% wins 53% | t trade 1.37 t day 1.28 | day-equal mean +1.04%
+  held short_ok adv 100-500m: 289 trades 117 days 191 syms | mean +0.59% median +1.17% wins 60% | t trade 1.46 t day 1.15 | day-equal mean +0.64%
+  held short_ok adv 500m+: 118 trades 55 days 76 syms | mean +0.32% median +0.88% wins 53% | t trade 0.60 t day -1.06 | day-equal mean -0.80%
+  held short_ok px 3-10: 98 trades 61 days 72 syms | mean +1.45% median +1.26% wins 62% | t trade 1.78 t day 0.10 | day-equal mean +0.11%
+  held short_ok px 10-50: 266 trades 125 days 179 syms | mean +0.42% median +0.96% wins 57% | t trade 0.73 t day 0.73 | day-equal mean +0.61%
+  held short_ok px 50+: 352 trades 124 days 229 syms | mean +0.51% median +0.34% wins 53% | t trade 1.48 t day 1.85 | day-equal mean +1.11%
+  held short_ok prev day up10+: 24 trades 18 days 19 syms | mean +6.24% median +2.11% wins 62% | t trade 2.33 t day 1.84 | day-equal mean +6.33%
+  held short_ok prev day not: 692 trades 183 days 429 syms | mean +0.41% median +0.75% wins 56% | t trade 1.42 t day 0.61 | day-equal mean +0.34%
+  searched short_ok adv 29-100m: 912 trades 522 days 470 syms | mean +0.94% median +0.93% wins 56% | t trade 2.89 t day 2.93 | day-equal mean +1.15%
+  searched short_ok adv 100-500m: 655 trades 413 days 292 syms | mean +0.54% median +0.57% wins 54% | t trade 1.73 t day 1.49 | day-equal mean +0.56%
+  searched short_ok adv 500m+: 235 trades 181 days 98 syms | mean +0.12% median +0.82% wins 59% | t trade 0.18 t day 0.49 | day-equal mean +0.34%
+  searched short_ok px 3-10: 279 trades 224 days 115 syms | mean +1.09% median +2.34% wins 58% | t trade 1.33 t day 2.13 | day-equal mean +1.83%
+  searched short_ok px 10-50: 787 trades 480 days 365 syms | mean +1.16% median +1.41% wins 58% | t trade 3.43 t day 3.30 | day-equal mean +1.31%
+  searched short_ok px 50+: 736 trades 426 days 354 syms | mean +0.03% median +0.24% wins 52% | t trade 0.14 t day -0.33 | day-equal mean -0.09%
+  searched short_ok prev day up10+: 146 trades 116 days 88 syms | mean +6.24% median +7.50% wins 76% | t trade 4.80 t day 4.56 | day-equal mean +6.20%
+  searched short_ok prev day not: 1656 trades 709 days 668 syms | mean +0.20% median +0.53% wins 54% | t trade 0.98 t day 0.57 | day-equal mean +0.14%
+7 exclusions
+  held clean: 1050 trades 212 days 600 syms | mean +0.88% median +1.08% wins 58% | t trade 3.36 t day 2.73 | day-equal mean +1.38%
+    removed 50: gap-syms 7 jump-syms 44 neg 0
+  held prev bar within 5 days: 1100 trades 213 days 622 syms | mean +0.97% median +1.17% wins 58% | t trade 3.57 t day 3.06 | day-equal mean +1.62%
+  searched clean: 2344 trades 840 days 887 syms | mean +0.78% median +0.79% wins 55% | t trade 4.00 t day 3.25 | day-equal mean +0.85%
+    removed 108: gap-syms 3 jump-syms 106 neg 0
+  searched prev bar within 5 days: 2452 trades 859 days 922 syms | mean +0.81% median +0.85% wins 56% | t trade 3.83 t day 3.26 | day-equal mean +0.89%
+  held short_ok clean: 693 trades 181 days 425 syms | mean +0.52% median +0.71% wins 56% | t trade 1.80 t day 0.99 | day-equal mean +0.60%
+    removed 23: gap-syms 6 jump-syms 17 neg 0
+  held short_ok prev bar within 5 days: 716 trades 186 days 434 syms | mean +0.61% median +0.88% wins 56% | t trade 2.06 t day 1.25 | day-equal mean +0.75%
+  searched short_ok clean: 1736 trades 725 days 669 syms | mean +0.60% median +0.71% wins 55% | t trade 2.87 t day 1.98 | day-equal mean +0.53%
+    removed 66: gap-syms 2 jump-syms 64 neg 0
+  searched short_ok prev bar within 5 days: 1802 trades 741 days 683 syms | mean +0.69% median +0.79% wins 56% | t trade 3.17 t day 2.51 | day-equal mean +0.71%
+9 extras
+ trades where |adj gap - raw gap| > 0.03: 4 of 3552 | held 1
+   those held: 1 trades 1 days 1 syms | mean +12.66% median +12.66% wins 100% | t trade nan t day nan | day-equal mean +12.66%
+   those searched: 3 trades 3 days 3 syms | mean -0.50% median -2.04% wins 33% | t trade -0.14 t day -0.14 | day-equal mean -0.50%
+        sym        date       gap      rgap       ret      rret
+2975   CTVA  2026-10-01  0.239206 -0.814037  0.129617  0.129501
+3203   DFDV  2025-05-21  0.318949 -0.811547 -0.056811 -0.056811
+4685    GGB  2023-03-22  0.203327 -0.057851 -0.017409 -0.017544
+12815   WDC  2025-02-24  0.124168 -0.234262  0.068221  0.068238
+   held: raw gap also >=10 and agree: 1097 trades 213 days 619 syms | mean +0.96% median +1.17% wins 58% | t trade 3.51 t day 3.04 | day-equal mean +1.60%
+ |adj ret - raw ret| > 0.01: 0
+ hits cap: ret<=-3 0 ret>=1 0 | ret < -1: 1 | worst 8: [['DFNS', '2024-12-18', 0.5395622895622896, -1.7769272826681246], ['AMC', '2021-06-02', 0.17101051668952927, -0.6671612651308081], ['SDOT', '2026-07-01', 0.27386719863208886, -0.6107382550335569], ['BNAI', '2026-01-23', 0.21362586605080836, -0.5680304471931494], ['COSM', '2023-01-20', 0.10355987055016191, -0.563049853372434], ['RKT', '2021-03-02', 0.12525879917184257, -0.5216191352345907], ['RBNE', '2025-06-17', 0.2626796465248247, -0.5193690546196688], ['MRNA', '2026-08-19', 0.8427573062261753, -0.5030167212549561]]
+ best 8: [['SDEV', '2026-10-05', 0.2981283422459893, 0.5942327497425335], ['INDO', '2022-03-08', 0.20178861788617874, 0.5805709646867812], ['AGIG', '2022-03-08', 0.40796460176991145, 0.5631678189817724], ['OLOX', '2025-11-20', 0.13014827018121888, 0.4431486880466471], ['SDOT', '2026-07-02', 0.23597222222222225, 0.4319586470389931], ['AMC', '2024-05-14', 1.2890173410404624, 0.42340067340067344], ['BYND', '2025-10-22', 0.7044198895027625, 0.419773095623987], ['PHUN', '2021-10-25', 0.3638443935926774, 0.3993288590604027]]
+ status of held-back traded syms: {'active': 622} | searched: {'active': 892, 'inactive': 30}
+ searched trades by sym status: {'active': 2408, 'inactive': 44} | by year inactive share: {'2021': 0.057, '2022': 0.038, '2023': 0.006, '2024': 0.002, '2025': 0.001}
+ exchange held: {'NASDAQ': 696, 'NYSE': 376, 'AMEX': 27, 'BATS': 1} | short_ok share held 0.651 in_ig 0.785
+ held trades/day: max 181 median 3.0 days>=10 trades 18 | top days {'2026-11-23': 181, '2026-04-08': 40, '2026-07-30': 38, '2026-11-06': 31, '2026-05-07': 19, '2026-08-06': 18}
+ held by month:
+mo    2025-12  2026-01  2026-02  2026-03  2026-04   2026-05  2026-06  2026-07   2026-08  2026-09  2026-10   2026-11  2026-12
+size  11.0000   52.000  91.0000  49.0000  95.0000  130.0000  62.0000  99.0000  121.0000  36.0000  53.0000  279.0000  22.0000
+mean   0.0004   -0.001  -0.0054   0.0282   0.0337   -0.0171   0.0338  -0.0018    0.0089   0.0262   0.0079    0.0185  -0.0277
+ held short_ok by month:
+mo    2025-12  2026-01  2026-02  2026-03  2026-04  2026-05  2026-06  2026-07  2026-08  2026-09  2026-10   2026-11  2026-12
+size   6.0000  32.0000  67.0000  21.0000  63.0000  94.0000  36.0000   76.000  65.0000     17.0  39.0000  187.0000  13.0000
+mean   0.0233   0.0072  -0.0044   0.0114   0.0203  -0.0112   0.0198    0.004   0.0119      0.0  -0.0071    0.0126  -0.0068
+ held top syms by count: {'BATL': 11, 'SKYQ': 9, 'AAOI': 8, 'AEHR': 8, 'AXTI': 8, 'BE': 8, 'FLNC': 8, 'SDOT': 8, 'HUT': 6, 'MOD': 6, 'OUST': 6, 'SITM': 6}
+ gross mean held 1.274 searched 1.109
+ held: gap>=7% candidates all 2464 searched 5205
+exit=0 secs=735
