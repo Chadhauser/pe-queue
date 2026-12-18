@@ -1,0 +1,112 @@
+A0 rows adj 13118490 raw 13118490 syms adj 13650 raw 13650 dates 2021-01-04 2026-12-16 2021-01-04 2026-12-16
+A0 dup (sym,date) adj 0 raw 0
+A1 band from list 1pct/99pct 1064820 28955011
+A2 syms with data 13650 pass 1-5 capitals 13650 and >=60 bars 13183
+A3 name filter substring kept 4495 no name on list 0
+A3 name filter wholeword kept 4611 no name on list 0
+A3 name filter substring_no_shares kept 5216 no name on list 0
+A4 calendar days 1496 2021-01-04 2026-12-16 symbols 13183
+A5 matrices built secs 482 cells with adj bar 13104948 with raw bar 13104948 adj-not-raw 0 raw-not-adj 0
+A6 variant substring shares after filters 4495 dead(cal>10d) 280 dead(trading>10) 280 | ever small 3278 dead among ever-small 200 | avg small per day 1338.8 avg all days 1314.7
+A6 variant wholeword shares after filters 4611 dead(cal>10d) 291 dead(trading>10) 291 | ever small 3362 dead among ever-small 202 | avg small per day 1379.8 avg all days 1354.7
+A6 variant substring_no_shares shares after filters 5216 dead(cal>10d) 319 dead(trading>10) 318 | ever small 3884 dead among ever-small 228 | avg small per day 1466.1 avg all days 1439.5
+A7 using name-filter variant wholeword (closest to the claimed 4,584)
+A8 shares with factor step > 0.1 922 among ever-small 768
+A8 shares with factor step > 0.2 870 among ever-small 732
+A8 shares with factor step > 0.33 840 among ever-small 712
+A8 shares with factor step > 0.45 826 among ever-small 702
+A8b inactive status among kept 353 dead&inactive 288 dead by last-bar year {2021: 138, 2022: 126, 2023: 3, 2024: 2, 2025: 12, 2026: 10}
+A8c kept shares by exchange {'NASDAQ': 2555, 'NYSE': 1793, 'AMEX': 234, 'ARCA': 16, 'OTC': 11, 'BATS': 2}
+A8d first-bar year of kept {2021: 3876, 2022: 131, 2023: 108, 2024: 144, 2025: 196, 2026: 156}
+A9 raw-vs-adj check NVDA 2021-01-05 raw 536.19 adj 13.31 | 2026-12-15 raw 119.22 adj 119.22
+A9 raw-vs-adj check AAPL 2021-01-05 raw 131.01 adj 127.09 | 2026-12-15 raw 327.68 adj 327.68
+A9 raw-vs-adj check GME 2021-01-05 raw 17.37 adj 4.343 | 2026-12-15 raw 20.64 adj 20.64
+A9 raw-vs-adj check TSLA 2021-01-05 raw 735.11 adj 245.04 | 2026-12-15 raw 366.18 adj 366.18
+R1 THIN GAP-UP SHORT (claimed 1838/+0.40, 425/+0.66) | searched n=1841 days=841 mean=+0.385% med=+1.301% win=56.7% | heldback n=423 days=194 mean=+0.597% med=+1.080% win=56.5%
+R1 short_ok only, restrict-then-cap (claimed 1060/-0.30, 200/-0.04) | searched n=1062 days=621 mean=-0.320% med=+0.489% win=52.7% | heldback n=200 days=118 mean=-0.038% med=+0.187% win=52.5%
+R1 short_ok only, cap-then-restrict | searched n=1052 days=621 mean=-0.347% med=+0.425% win=52.5% | heldback n=191 days=118 mean=-0.030% med=+0.252% win=52.4%
+R1 NOT short_ok (the rest) | searched n=789 days=538 mean=+1.361% med=+2.338% win=62.4% | heldback n=232 days=146 mean=+1.113% med=+1.472% win=59.9%
+R1 trades in ig list at all 1869 of 2264
+R1 var: 20d avg needs only 10 bars | searched n=1841 days=841 mean=+0.385% med=+1.301% win=56.7% | heldback n=424 days=194 mean=+0.629% med=+1.090% win=56.6%
+R1 var: gap bounds inclusive both ends | searched n=1848 days=844 mean=+0.398% med=+1.303% win=56.8% | heldback n=423 days=194 mean=+0.597% med=+1.080% win=56.5%
+R1 var: no 10-a-day cap | searched n=1955 days=841 mean=+0.293% med=+1.049% win=55.7% | heldback n=448 days=194 mean=+0.595% med=+0.895% win=56.7%
+R1 var: name filter substring | searched n=1826 days=837 mean=+0.390% med=+1.279% win=56.7% | heldback n=419 days=194 mean=+0.580% med=+1.079% win=56.3%
+R1 var: name filter wholeword | searched n=1841 days=841 mean=+0.385% med=+1.301% win=56.7% | heldback n=423 days=194 mean=+0.597% med=+1.080% win=56.5%
+R1 var: name filter substring_no_shares | searched n=2280 days=946 mean=+0.631% med=+1.533% win=58.2% | heldback n=623 days=215 mean=+0.452% med=+1.125% win=57.0%
+R1 by year {'2021': (348, np.float64(0.51)), '2022': (394, np.float64(0.99)), '2023': (296, np.float64(-0.22)), '2024': (349, np.float64(-0.16)), '2025': (465, np.float64(0.6)), '2026': (412, np.float64(0.56))}
+R1 heldback by quarter {'2025Q4': (11, np.float64(1.81)), '2026Q1': (104, np.float64(-0.39)), '2026Q2': (107, np.float64(0.85)), '2026Q3': (85, np.float64(1.18)), '2026Q4': (116, np.float64(0.7))}
+R2 FIVE-DAY BOUNCE incl. unfinished tail (claimed 11568/-1.86, 2441/-2.36) | searched n=11573 days=1217 mean=-1.860% med=-2.587% win=40.7% | heldback n=2491 days=250 mean=-2.345% med=-3.459% win=38.9%
+R2 FIVE-DAY BOUNCE finished holds only | searched n=11573 days=1217 mean=-1.860% med=-2.587% win=40.7% | heldback n=2441 days=245 mean=-2.355% med=-3.479% win=39.1%
+R2 exits past last bar (closed at last close) 2
+R3 JUMP+WIDE DAY SHORT range/prev close(t-1) (claimed 2708/+0.88, 771/-0.15) | searched n=2707 days=980 mean=+0.859% med=+2.498% win=59.9% | heldback n=770 days=224 mean=-0.162% med=+1.635% win=56.6%
+R3 JUMP+WIDE DAY SHORT range/close before(t-2) (claimed 2708/+0.88, 771/-0.15) | searched n=2683 days=975 mean=+0.830% med=+2.433% win=59.6% | heldback n=764 days=226 mean=-0.022% med=+1.693% win=57.5%
+R4 GAP-DOWN BUY THIN (claimed 1179/+0.20, 327/+0.72) | searched n=1182 days=625 mean=+0.203% med=+0.637% win=54.1% | heldback n=326 days=157 mean=+0.710% med=+0.833% win=54.9%
+R4 var: gap -10% included, -5% excluded | searched n=1182 days=625 mean=+0.203% med=+0.637% win=54.1% | heldback n=326 days=157 mean=+0.710% med=+0.833% win=54.9%
+--- (a) leakage tests on rule 1
+La band fixed $1m-$30m | searched n=1948 days=869 mean=+0.418% med=+1.273% win=56.7% | heldback n=448 days=199 mean=+0.391% med=+1.079% win=56.0%
+La band fixed $0.5m-$30m | searched n=3408 days=1082 mean=+0.703% med=+1.777% win=59.9% | heldback n=831 days=233 mean=+0.898% med=+1.693% win=60.9%
+La no band at all (only $3 and 20d<$2m) | searched n=8835 days=1214 mean=+1.568% med=+2.374% win=65.3% | heldback n=2023 days=250 mean=+1.871% med=+2.490% win=65.5%
+La small test on t-2 | searched n=1802 days=830 mean=+0.460% med=+1.310% win=56.8% | heldback n=414 days=190 mean=+0.492% med=+1.090% win=56.8%
+La small test on t itself (deliberate leak, for scale) | searched n=1905 days=865 mean=-0.526% med=+0.816% win=54.7% | heldback n=431 days=196 mean=-0.063% med=+0.629% win=54.8%
+La $3 test on ADJUSTED close (deliberate leak, for scale) | searched n=1823 days=838 mean=+0.400% med=+1.330% win=56.9% | heldback n=422 days=194 mean=+0.613% med=+1.090% win=56.6%
+La gap from UNADJUSTED prices | searched n=1837 days=842 mean=+0.386% med=+1.283% win=56.7% | heldback n=422 days=194 mean=+0.598% med=+1.090% win=56.4%
+La R1 trades where adj gap differs from raw gap by >0.5pt 4 >2pt 2 | adj open-close differs from raw by >0.1pt 0
+La R1 excluding trades whose gap exists only after adjustment | searched n=1837 days=841 mean=+0.392% med=+1.301% win=56.7% | heldback n=423 days=194 mean=+0.597% med=+1.080% win=56.5%
+La R1 ONLY trades whose adj gap != raw gap | searched n=4 days=4 mean=-2.881% med=-0.894% win=50.0% | heldback n=0
+La R1 same trades, result from UNADJUSTED open/close | searched n=1841 days=841 mean=+0.385% med=+1.301% win=56.8% | heldback n=423 days=194 mean=+0.597% med=+1.080% win=56.5%
+La R1 trade adv60(t-1) quantiles $ {0.0: 1066295.0, 0.05: 1119898.0, 0.25: 1364641.0, 0.5: 1767308.0, 0.75: 2579239.0, 0.95: 7554600.0, 1.0: 27745303.0} | share within 10% of lower band edge 0.092
+La R1 trade adv20(t-1) quantiles $ {0.0: 19163.0, 0.05: 191295.0, 0.25: 767829.0, 0.5: 1232730.0, 0.75: 1621236.0, 0.95: 1916036.0, 1.0: 1999051.0}
+--- (b) outliers rule 1
+Lb searched n 1841 total pts 708.7 best 1% ( 18 ) sum 462.4 worst 1% sum -600.0 mean without best1% 0.135 without both 0.469 winsor30 mean 0.419 median 1.301 min -49.9 max 39.4 sd 8.23 t 2.01
+Lb searched best 5 [['2024-11-04', 'SSP', 0.394, 0.08, 3.8, 2.27], ['2025-03-07', 'CHGA', 0.363, 0.056, 11.51, 7.23], ['2022-06-24', 'GNS', 0.353, 0.073, 10.26, 6.55], ['2025-10-28', 'PUSA', 0.296, 0.056, 8.25, 5.73], ['2025-01-14', 'ATRA', 0.277, 0.064, 17.23, 12.31]]
+Lb searched worst 5 [['2023-04-21', 'EYPT', -0.499, 0.063, 6.04, 9.0], ['2024-12-26', 'SRFM', -0.469, 0.071, 3.76, 5.49], ['2025-07-07', 'PTHS', -0.467, 0.1, 17.8, 25.95], ['2024-11-19', 'XCUR', -0.372, 0.084, 4.27, 5.82], ['2022-03-09', 'CPSH', -0.344, 0.065, 3.21, 4.285]]
+Lb heldback n 423 total pts 252.6 best 1% ( 4 ) sum 96.6 worst 1% sum -117.4 mean without best1% 0.372 without both 0.659 winsor30 mean 0.617 median 1.08 min -39.1 max 30.8 sd 7.85 t 1.56
+Lb heldback best 5 [['2026-08-06', 'OLOX', 0.308, 0.055, 4.95, 3.38], ['2026-12-14', 'DMRC', 0.289, 0.082, 5.3, 3.72], ['2026-06-15', 'CODA', 0.185, 0.06, 11.57, 9.33], ['2026-08-17', 'AIAI', 0.184, 0.056, 6.21, 5.01], ['2026-05-21', 'IPST', 0.176, 0.096, 6.49, 5.29]]
+Lb heldback worst 5 [['2026-08-21', 'AIAI', -0.391, 0.057, 4.79, 6.62], ['2026-05-14', 'FENC', -0.292, 0.064, 7.2, 9.24], ['2026-01-16', 'NEOV', -0.267, 0.064, 3.65, 4.59], ['2026-08-04', 'INFU', -0.224, 0.1, 10.14, 12.32], ['2026-02-06', 'FLXS', -0.195, 0.054, 48.52, 57.55]]
+--- (c) dead / re-used symbols
+Lc kept shares with a date gap >30d 21 with raw close jump >400% bar to bar 669 either 682 either & ever small 636
+Lc R1 trades in such symbols 851 heldback 190 examples [np.str_('IKT'), np.str_('LIQT'), np.str_('CLIR'), np.str_('SYRE'), np.str_('HYPD'), np.str_('HSDT'), np.str_('NRXP'), np.str_('NIKI'), np.str_('AIFU'), np.str_('QCLS'), np.str_('MTVA'), np.str_('ALGS'), np.str_('MTRI'), np.str_('LEXX'), np.str_('GRI'), np.str_('REPX'), np.str_('OPNW'), np.str_('MPU'), np.str_('NVNO'), np.str_('NMAD'), np.str_('OLB'), np.str_('MSGM'), np.str_('EFOI'), np.str_('ACET'), np.str_('VATE')]
+Lc R1 excluding those symbols | searched n=1193 days=660 mean=+0.074% med=+0.497% win=53.3% | heldback n=235 days=137 mean=-0.295% med=+0.187% win=51.9%
+Lc R1 trades in DEAD shares only | searched n=31 days=31 mean=-0.225% med=-1.194% win=45.2% | heldback n=2 days=2 mean=-0.570% med=-0.570% win=50.0%
+Lc R1 trades in LIVING shares only | searched n=1810 days=836 mean=+0.395% med=+1.331% win=56.9% | heldback n=421 days=194 mean=+0.603% med=+1.100% win=56.5%
+--- (d) bad prices
+Ld raw bars kept shares 5824354 open/close outside low-high 0 zero/negative 0 open >300% from prev close 1137
+Ld raw R1 trades on a bad bar 0 or bad previous bar 4
+Ld adj bars kept shares 5824354 open/close outside low-high 2687 zero/negative 2687 open >300% from prev close 85
+Ld adj R1 trades on a bad bar 5 or bad previous bar 6
+Ld R1 excluding bad bars | searched n=1836 days=841 mean=+0.373% med=+1.279% win=56.6% | heldback n=422 days=194 mean=+0.613% med=+1.090% win=56.6%
+Ld R1 trades with zero volume that day 0 with under $50k traded that day 62 flat bar (open=high=low=close) 1
+Ld R1 excluding days with under $50k traded (needs hindsight; scale only) | searched n=1793 days=824 mean=+0.308% med=+1.147% win=56.0% | heldback n=409 days=190 mean=+0.488% med=+0.820% win=55.3%
+Ld R1 trades where previous day had zero volume 0
+--- (f) opening price
+Lf heldback (open-low)/open quantiles % {0.05: 0.0, 0.25: 3.02, 0.5: 5.71, 0.75: 9.14, 0.95: 17.06} mean 6.75
+Lf heldback (high-open)/open quantiles % {0.05: 0.0, 0.25: 0.29, 0.5: 2.99, 0.75: 7.71, 0.95: 17.76} mean 5.33
+Lf heldback share open==high 0.225 open==low 0.059 high-open <1% 0.312
+Lf heldback day-t money traded $ quantiles {0.05: 63670.0, 0.25: 514036.0, 0.5: 1398294.0, 0.75: 3171576.0, 0.95: 12180686.0}
+Lf R1 short entered 0.5% below official open | searched n=1841 days=841 mean=-0.111% med=+0.810% win=53.9% | heldback n=423 days=194 mean=+0.102% med=+0.588% win=53.0%
+Lf R1 short entered 1.0% below official open | searched n=1841 days=841 mean=-0.612% med=+0.313% win=51.3% | heldback n=423 days=194 mean=-0.398% med=+0.090% win=50.4%
+Lf R1 short entered 2.0% below official open | searched n=1841 days=841 mean=-1.630% med=-0.695% win=46.0% | heldback n=423 days=194 mean=-1.413% med=-0.920% win=43.5%
+--- (g) day clustering
+Lg searched days 841 total pts 708.7 best 10 days sum 453.6 worst 10 days sum -492.2 equal-weight-per-day mean 0.66 day t-stat 2.81 days at cap of 10 8 max a day 10 share winning days 0.562
+Lg searched distinct symbols 868 top 5 symbols by count {'KSCP': 10, 'ENGN': 10, 'BTCS': 9, 'XAIR': 9, 'JAKK': 8} profit from top 10 symbols pts 431.4
+Lg heldback days 194 total pts 252.6 best 10 days sum 230.9 worst 10 days sum -332.5 equal-weight-per-day mean 1.341 day t-stat 2.95 days at cap of 10 2 max a day 10 share winning days 0.619
+Lg heldback distinct symbols 262 top 5 symbols by count {'HYPD': 8, 'SPAI': 8, 'BGDE': 7, 'FTH': 7, 'SABS': 5} profit from top 10 symbols pts 304.8
+Lg heldback day-bootstrap mean 95% range % -0.23 1.408 share of resamples <=0 0.0732
+--- (h) other
+Lh R1 heldback by exchange {'AMEX': (44, np.float64(0.03)), 'NASDAQ': (345, np.float64(0.84)), 'NYSE': (34, np.float64(-1.1))}
+Lh R1 all by exchange {'AMEX': (160, np.float64(-0.05)), 'NASDAQ': (1773, np.float64(0.68)), 'NYSE': (329, np.float64(-0.77)), 'OTC': (2, np.float64(9.71))}
+Lh R1 heldback raw price bands {'(0.0, 5.0]': (187, np.float64(0.98)), '(5.0, 10.0]': (124, np.float64(0.44)), '(10.0, 20.0]': (75, np.float64(-0.17)), '(20.0, 50.0]': (35, np.float64(0.84)), '(50.0, 1000000000.0]': (2, np.float64(-1.07))}
+Lh R1 heldback by adv20 band {'(0.0, 250000.0]': (35, np.float64(3.49)), '(250000.0, 500000.0]': (42, np.float64(3.1)), '(500000.0, 1000000.0]': (95, np.float64(0.56)), '(1000000.0, 2000000.0]': (251, np.float64(-0.21))}
+Lh R1 gross (before the 0.90%) searched 1.285 heldback 1.497 | break-even cost heldback % 1.497
+Lh R1 at round-trip cost 0.012 searched 0.085 heldback 0.297
+Lh R1 at round-trip cost 0.015 searched -0.215 heldback -0.003
+Lh R1 at round-trip cost 0.02 searched -0.715 heldback -0.503
+Lh R1 at round-trip cost 0.03 searched -1.715 heldback -1.503
+Lh R1 names sample (check funds slipping through) [('HYPD', 'Hyperion DeFi, Inc. Common Stock'), ('SPAI', 'Safe Pro Group Inc. Common Stock'), ('BGDE', 'Big Digital Energy, Inc. Common Stock'), ('FTH', 'Faeth Therapeutics, Inc. Common Stock'), ('SABS', 'SAB Biotherapeutics, Inc. Common Stock'), ('RYM', 'RYTHM, Inc. Common Stock'), ('BRAI', 'Braiin Limited Common Stock'), ('CNXU', 'Conexeu Sciences Inc. Common Stock'), ('CHNR', 'China Natural Resources, Inc. Common Sto'), ('XTND', 'Xtend AI Robotics, Inc.'), ('BBGI', 'Beasley Broadcast Group, Inc. Class A Co'), ('ISOU', 'IsoEnergy Ltd.')]
+Lh R1 heldback trades with fund-like words in name 10
+Lh ever-small shares 3362 of which dead 202 by last-bar year {2021: 87, 2022: 92, 2023: 3, 2024: 1, 2025: 10, 2026: 9}
+Lh small-company count on first trading day of each year and how many of those are dead by file end {'2021': (1478, 123), '2022': (1394, 36), '2023': (1323, 3), '2024': (1320, 4), '2025': (1259, 4), '2026': (1330, 0)}
+Lh inactive assets on list (1-5 capitals) 18281 of which have any bars 1166 active with bars 12731
+Lh R1 heldback first/last trade date 2025-12-18 2026-12-16 calendar days in heldback 250
+done secs 685
+exit=0 secs=690
