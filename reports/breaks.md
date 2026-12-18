@@ -719,3 +719,4 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-17T03:40 BREAK: shortlist: RAC-IP2 gate numbers met: the auditor has no check of its own for this rule: no email until it has (nightly email, 795)
 2026-12-17T03:40 BREAK: research session over the 3 GB memory line on 2026-12-16 (snapshot-bash-1797394218665-tsgiz2.sh, 3.15 GB): research must work in blocks under 2.5 GB (nightly email, 795)
 2026-12-18T03:40 BREAK: shortlist: RAC-IP1 gate numbers met: the auditor has no check of its own for this rule: no email until it has (nightly email, 795)
+2026-12-18T06:21 BREAK: failed jobs 847_football_led_by_the_signal_not_by_rules;
