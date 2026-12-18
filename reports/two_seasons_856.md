@@ -1,5 +1,3 @@
-MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
-
 Does not apply, and why: the goal signal, fair price, form and match context (the plans are frozen; adding a condition is a new version, which this order forbids, and no live signal exists for past matches); turning losers over (same reason: every turn is a new version); nightly re-testing (a second judging of the same plan on the same days is now refused by the lock, by design); pounds a month uncapped (the files hold no money on offer, so only the £50-a-bet figure exists); nothing new left running (the lock is code loaded by every program, not a process).
 
 # Your two seasons of Betfair files: what they hold, the ten-day lock, and the frozen football plans on them (18 Dec 2026)
@@ -46,7 +44,7 @@ Line 1 (19:47:09 UTC): the market turns in play, bet delay 12 s, and each side's
 What a one-minute file misses, measured on our one-second tape (6 Dec, outside the lock): there were 1,668 in-play match-odds suspensions, median 4 s. A minute print shows about 24% of them, and about 79% of the long ones (20 s or more, mostly goals). The last traded price equalled the best price to back only 28% of the time (2.7 ladder steps away on average). In the files, 62% of in-play state changes sit within 3 s of the minute print.
 
 Can fills be judged, by plan need:
-- Immediate take (best price at that second): PARTLY. The stand-in is the last traded price at the latest minute print, with every take filled in full. Its error: re-pricing 1,307 real tape trades this way moved them from -£2.63 to -£5.82 per £100 (by plan, from -£27 to +£3).
+- Immediate take (best price at that second): PARTLY. The stand-in is the last traded price at the latest minute print, with every take filled in full. Its error, from re-pricing 1,307 real tape trades this way: the stand-in understated them by £3.19 for every £100 staked (it priced them at -£5.82 against -£2.63 real); by plan the error runs from £27 too low to £3 too high.
 - Resting offer (volume through our price, the queue): NO. None of the 27 frozen football plans rests an offer, so none is blocked by this.
 - Exit on suspension (market state): PARTLY. Only suspensions still running at a minute print are seen (24% of all, 79% of long ones).
 - Bet delay: YES. The value is in the files (5 s on most football, 12 s in some leagues), but its effect cannot be seen at one-minute steps.
