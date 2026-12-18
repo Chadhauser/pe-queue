@@ -1,7 +1,7 @@
-# Grid progress - Friday 18 December 2026, 02:07 UTC
+# Grid progress - Friday 18 December 2026, 03:07 UTC
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £644 a month at £50 a bet, £644 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-18 01:41 UTC).
+**Shortlist first, what is live (paper only, real £0): £644 a month at £50 a bet, £644 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-18 02:44 UTC).
 
 - **RAC-IP2**: £363 a month at £50 a bet, £363 uncapped; 189 of 100 forward paper orders, +17.2 honest (record +21.0) per £100; gate numbers met, needs Peter. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **RAC-IP1**: £281 a month at £50 a bet, £281 uncapped; 126 of 100 forward paper orders, +28.9 honest (record +28.9) per £100; gate numbers met, needs Peter. In running, when a horse's win price jumps out 20% in 2 seconds and its place price is still...
