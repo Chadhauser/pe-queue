@@ -1,0 +1,15 @@
+Volleyball: nothing live, £0 a month (no bets yet, so count-once, the nightly re-test and the no-lay-at-5.0 rule have nothing to act on yet); no goal signal used (volleyball has no goals: its live reading will be the point and set score, recorder started today) and no fair price used (none built yet: it comes from the paired set scores and form at step d); the page was wrong that we hold no prices: every volleyball price change has been recorded since 3 Dec (32 matches, 77,314 changes), and today 258 Champions League matches back to Sep 2024 were paired to outside results with set scores, 0 wrong.
+Who is on the other side: in-play bettors pricing point by point; whether they over-react when a favourite drops a set is a question for the data at step (d), not a finding.
+1. Data to the trade? No trade yet; the readings that entries will come from (live score, set scores, form) are what is being built.
+2. Real prices, honest fills? The tape is at that detail (best three back and lay prices with the money waiting, 5-second in-play bet delay, suspensions) from 3 Dec; no test yet, as this step is pairing.
+3. In and out with target and stop? Not reached (that is step e).
+4. Loss tried other ways? No bet, so no loss.
+5. Closer to money tonight? Yes: step (a) found already done, step (b) half done, and a live-score recorder is running for tonight's 16:30 match.
+6. Peter's view v the data: the page said "no prices"; the data says that is wrong (77,314 recorded price changes on 32 matches, 3-17 Dec).
+Step (a) checked: 26 of 28 listed matches 3-16 Dec recorded (the 2 misses were 3 Dec, the stream's first day); the stream is watched by the mechanic. The history files hold 1,793 more matches (Sep 2024 - Sep 2026) but only a one-minute last price with no back/lay or money, so they serve for form, not for fills.
+Step (b) today: Wikipedia's Champions League pages (men and women, 2024-25 to 2026-27, free) give 345 played matches with every set's points; 258 paired to a Betfair market (242 from the history files, 16 from Betfair's fixture list 31 Oct - 8 Dec, SEEN); Betfair's settled winner v Wikipedia's: 258 checked, 0 wrong; 22 pairs checked by hand, 22 right; 87 had no Betfair market (8 checked: qualifiers and quiet games). Table pair.volleyball_match, check row "volleyball CL".
+Live score: recorder started 14:04 beside the slow recorder (Betfair's public score service, as used for darts), mechanic watches it, heartbeat 14:08; 0 rows so far because no volleyball is in play until 16:30 today, so it is NOT yet proven that the service carries volleyball.
+Where the idea was right: Champions League names pair cleanly. Where it was wrong: that competition is only 258 of about 1,900 Betfair volleyball markets; the Korean and Polish leagues (most recorded matches) have no outside source yet. English Wikipedia has no page for them; the Polish Wikipedia league pages are saved but need a different reader.
+Loss: none (no bets).
+STEP (b): Polish and Korean league results paired with wrong pairs counted, and the live score proven on tonight's match, by 19 Dec 2026.
+What I need from you: nothing.
