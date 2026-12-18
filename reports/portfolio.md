@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (never), Baseball (never), Rugby (union and league) (never).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Fri 18 Dec 2026 16:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Fri 18 Dec 2026 17:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Making money at honest fills (paper): no row yet. Trading on paper but not up yet: Football, Horse racing (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
@@ -12,18 +12,18 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - honest tests, last 7 days: 41
 - plans on paper: 27 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 19 of 30 on 3 days (Staged First Goal)
-- pounds a month at honest fills: -£2,253 (76 bets in 2 d)
+- pounds a month at honest fills: -£2,212 (76 bets in 2 d)
 - days since anyone worked on it: 0 (2026-12-18, session know853)
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-20
 
 **Horse racing**
 - one-second days: 15 (from 2026-12-04)
-- outside data paired: GB/IE 100%, overseas 77%
+- outside data paired: GB/IE 100%, overseas 75%
 - fair price / signal: calibrated: horse racing beats 0/level 55/worse 74
 - honest tests, last 7 days: 4
 - plans on paper: 3 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 69 of 30 on 3 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: -£996 (69 bets in 2 d)
+- pounds a month at honest fills: -£977 (69 bets in 2 d)
 - days since anyone worked on it: 0 (2026-12-18, session know853)
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-20
 
@@ -62,7 +62,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 
 **Golf**
 - one-second days: 0; 1 d on 854's recorder
-- outside data paired: 0%
+- outside data paired: 25%
 - fair price / signal: calibrated: golf beats 0/level 10/worse 12
 - honest tests, last 7 days: 0
 - plans on paper: 0 frozen on the trader
@@ -82,16 +82,16 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - days since anyone worked on it: never (no record of any work) **STALE**
 - next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-19
 
-**Basketball**
-- one-second days: 0; only Smarkets/Matchbook snapshots (matchbook, smarkets)
+**Basketball** · desk: Basketball: nothing live, worth £0 a month at honest fills. The goal signal is not used: it is football only. The fair price is not used yet: it needs the one-second tape, which can be searched from 28 Dec. Since 18 Dec 2026 16:22 UTC we record Betfair basketball in play every second (back and lay prices, money waiting, bet delay) plus the live score every 3 seconds. Before that only 60-second snapshots existed. Must-haves 5, 6 and 7 do not apply today because no bet or test was made.
+- one-second days: 0; 1 d on 854's recorder
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: calibrated: basketball beats 0/level 40/worse 0
 - honest tests, last 7 days: 0
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
-- days since anyone worked on it: 2 (2026-12-16, calibration re-dated)
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-18
+- days since anyone worked on it: 0 (2026-12-18, desk report)
+- next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-18
 
 **Baseball**
 - one-second days: 0; nothing recorded
@@ -138,7 +138,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-19
 
 **Ice hockey** · desk: Ice hockey: nothing live, worth £0; prices are already recorded second by second (227 games since 4 Dec) and today every NHL game (111 of 111) was paired to the NHL's own result feed with 0 wrong pairs; no test, no plan yet.
-- one-second days: 0; fixtures only (452 in 30 d), no prices
+- one-second days: 0; fixtures only (444 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
@@ -160,7 +160,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-18
 
 **Volleyball** · desk: Volleyball: nothing live, £0 a month (no bets yet, so count-once, the nightly re-test and the no-lay-at-5.0 rule have nothing to act on yet); no goal signal used (volleyball has no goals: its live reading will be the point and set score, recorder started today) and no fair price used (none built yet: it comes from the paired set scores and form at step d); the page was wrong that we hold no prices: every volleyball price change has been recorded since 3 Dec (32 matches, 77,314 changes), and today 258 Champions League matches back to Sep 2024 were paired to outside results with set scores, 0 wrong.
-- one-second days: 0; fixtures only (63 in 30 d), no prices
+- one-second days: 0; fixtures only (62 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
