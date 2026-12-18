@@ -1,0 +1,7 @@
+shares with a consolidation or split in the period: 867
+shares 4584 | of which stopped trading before the end (dead) 289 | days 1496 2021-01-04 to 2026-12-16 | small-company band $1.1m to $29m a day | small on an average day 1345 | old list 1627
+universe H0l_shuf: ways tested 2574 | passing 0 | small companies including the later delisted, daily prices, 0.90% a round trip + financing
+universe H0s_shuf: ways tested 2574 | passing 0 | small companies including the later delisted, daily prices, 0.90% a round trip + financing
+universe H1l_shuf: ways tested 3498 | passing 0 | small companies including the later delisted, daily prices, 0.90% a round trip + financing
+universe H1s_shuf: ways tested 3498 | passing 0 | small companies including the later delisted, daily prices, 0.90% a round trip + financing
+exit=0 secs=642
