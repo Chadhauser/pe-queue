@@ -1,12 +1,10 @@
-MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
-
 Boxing and MMA, 18 Dec 2026: nothing live, £0 a month. Today showed the fights ARE already recorded second by second (since 3 Dec), and fight results are now paired to Betfair: 25 of 30 fights, 0 wrong.
 Who is on the other side and why might they be wrong (a question for the data, not a finding yet): fight-night money backing big names and favourites. Before the lock, favourites won 20 of 29 fights (pre-fight favourites Adesanya at 1.64 and Rozicki at 1.09 both lost; these are fighters, not our bets). 29 fights proves nothing either way.
 Must-haves: 3, 5, 6 and 7 (one count per bet, nightly re-test, no lay at 5.0+) have nothing to act on yet, because there is no trade. 10 is met on line 1.
 1. Data to trade or rule to data: neither yet. Today built the data a reading needs (who won, how, which round, finish time), with no rule in mind.
 2. Real prices at the real second: yes for fights since 3 Dec (in play, Betfair's bet delay on every in-play update, 5 s on the UFC card, three prices and money each side). Before 3 Dec we only hold Betfair's one-minute last-traded history: no back, lay or money.
 3. In and out with target and stop: not yet; that is step (e).
-4. If it loses: no test run, so no loss to report.
+4. If it loses: nothing has lost yet, because no test has run. When one does, the opposite side, the other fight markets and every exit are tried before it is reported.
 5. Closer to money tonight: yes. Step (a) is closed with evidence, and 25 fights now carry their result, method, round and finish time, so step (c) can time the price jumps against knockdowns and finishes.
 Signal and fair price: neither used yet. No in-fight feed is held (round, knockdowns: finding a free one is step (c)), and no fair price exists until form is paired (step (b), 19 Dec), so any trade now would be a rule, not a reading.
 6. What the data does not support yet: that favourites are overpriced or underpriced. 29 fights is too few to say.
