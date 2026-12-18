@@ -18,6 +18,7 @@ D = D.merge(R.drop_duplicates(['sym', 'date']), on=['sym', 'date'], how='inner')
 D['date'] = pd.to_datetime(D.date); D = D.sort_values(['sym', 'date']).drop_duplicates(['sym', 'date']); n = D.groupby('sym').date.transform('size'); D = D[n >= 60].reset_index(drop=True)
 end = D.date.max(); last = D.groupby('sym').date.transform('max'); D['dead'] = last < end - pd.Timedelta(days=10); D['lastc'] = D.groupby('sym').close.transform('last')
 old = pd.read_csv(P('SMALL_UNI', '/root/pe-data/crumbs/universe_small.csv'), index_col=0); lo, hi = (float(old.adv.quantile(0.01)), float(old.adv.quantile(0.99))) if 'adv' in old.columns else (1e6, 1e8)
+if P('SMALL_LO', ''): lo, hi = float(P('SMALL_LO', '0')), float(P('SMALL_HI', '1e15'))      # 18 Dec: the same replay on another size band (bigger companies, which the spread bet firm does lend)
 g = D.groupby('sym'); sh = lambda c, k: g[c].shift(k); pc = sh('close', 1)
 D['dv'] = D.rc * D.rv; D['dv60'] = g.dv.transform(lambda s: s.rolling(60, min_periods=30).mean()); D['dv20'] = g.dv.transform(lambda s: s.rolling(20, min_periods=10).mean()); D['v20'] = g.volume.transform(lambda s: s.rolling(20, min_periods=10).mean())
 D['adr'] = ((D.high - D.low) / D.close).groupby(D.sym).transform(lambda s: s.rolling(20, min_periods=10).mean())
@@ -42,9 +43,9 @@ F["today's range against normal"] = cut(((D.high - D.low) / D.close) / sh('adr',
 F["where it closed in today's range"] = cut((D.close - D.low) / (D.high - D.low).replace(0, np.nan), [0.2, 0.8], ['near the low', 'in the middle', 'near the high'])
 F['volume against normal'] = cut(D.volume / sh('v20', 1), [0.6, 1.5, 3.0], ['quiet', 'normal', 'busy', 'very busy'])
 F['price'] = cut(D.rc, [5, 15, 40], ['$3 to $5', '$5 to $15', '$15 to $40', 'over $40'])
-F['money traded a day'] = cut(D.dv20, [2e6, 10e6, 50e6], ['under $2m', '$2m to $10m', '$10m to $50m', 'over $50m'])
+F['money traded a day'] = cut(D.dv20, [2e6, 10e6, 50e6, 200e6], ['under $2m', '$2m to $10m', '$10m to $50m', '$50m to $200m', 'over $200m'])
 F['weekday'] = D.date.dt.day_name(); F['always'] = 'any'; FE = list(F.columns)
-o1 = sh('open', -1); BASE = 90.0; LN, SN = 1.7, 0.5
+o1 = sh('open', -1); BASE = float(P('SMALL_COST', '90')); LN, SN = 1.7, 0.5
 nt = lambda k: (sh('date', -k) - sh('date', -1)).dt.days; n0 = lambda k: (sh('date', -k) - D.date).dt.days
 hA = [('next day, open to close', fut(1), 0, 1), ('from the next open to the close two days later', fut(3), nt(3), 3), ('from the next open to the close five trading days on', fut(5), nt(5), 5)]
 FB = F[FE].groupby(D.sym).shift(1); FB['always'] = 'any'; FB['weekday'] = D.date.dt.day_name()
