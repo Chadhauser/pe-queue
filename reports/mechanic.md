@@ -30,3 +30,4 @@
 - 2026-12-18T08:15Z stale: trader833night - nightly.heartbeat was 34 min old (limit 30): stopped [2689304 ], restarted [2753550 ]
 - 2026-12-18T08:50Z stale: trader833night - nightly.heartbeat was 34 min old (limit 30): stopped [2754381 ], restarted [2813705 ]
 - 2026-12-18T08:55Z stale: desks855 - heartbeat was 29959735 min old (limit 150): stopped [none], restarted [2826287 ]
+- 2026-12-18T13:25Z stale: pair814 - heartbeat was 50 min old (limit 45): stopped [3343207 ], restarted [3352832 ]
