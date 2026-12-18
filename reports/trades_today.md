@@ -11,18 +11,19 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 2 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 3 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | football | 01:56 | Sporting CR (W) v Alajuelense (W) | Under 1.5 Goals | back | taken | 5.00 | £22.77 | won | +£68.88 | 67483 | trade | none \| - \| - |
 | football | 02:31 | Sporting CR (W) v Alajuelense (W) | Under 2.5 Goals | back | taken | 1.23 | £50.00 | won | +£11.27 | 924 | bet | none \| - \| - |
-| football | 11:05 | MS Jerusalem v FC Holon Yermiyahu | Under 1.5 Goals | back | taken | 5.50 | £17.01 | open | - | 67483 | trade | none \| - \| - |
-| football | 11:24 | Maccabi Ironi Amishav PT v Ironi Beit Dagan | Under 1.5 Goals | back | taken | 5.70 | £6.85 | open | - | 67483 | trade | not stamped yet |
+| football | 11:05 | MS Jerusalem v FC Holon Yermiyahu | Under 1.5 Goals | back | taken | 5.50 | £17.01 | lost | -£17.01 | 67483 | trade | none \| - \| - |
+| football | 11:24 | Maccabi Ironi Amishav PT v Ironi Beit Dagan | Under 1.5 Goals | back | taken | 5.70 | £6.85 | open | - | 67483 | trade | none \| - \| - |
+| football | 11:51 | SC Dimona v Shimshon Tel Aviv | Under 2.5 Goals | back | taken | 1.16 | £50.00 | open | - | 924 | bet | not stamped yet |
 
-Today's total: +£80.15 on 2 settled of 4 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£68.88, bank now £1,619.83, skipped 2,823.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£80.15 on 2 settled, £73 staked (+110.1 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,407.52 on 4,811 settled, £149,200 staked (-7.0 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: +£63.14 on 3 settled of 5 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£51.87, bank now £1,602.82, skipped 2,823.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£63.14 on 3 settled, £90 staked (+70.3 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£10,424.53 on 4,812 settled, £149,217 staked (-7.0 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£80.15 on 2 settled bets, each bet once.
+Search book day figure (body only, order 801): +£63.14 on 3 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-18; 223 since it started, 223 settled.
