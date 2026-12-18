@@ -724,3 +724,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 - 2026-12-18T08:40 fin: the 09:35 short (Mfe5b4f) retired before its second day. It went live 17 Dec without a history test (my error) and lost on all ten trades; the history test run today loses 0.49 percent a trade after real-account charges in every year. Standing practice from now: no rule joins the frozen list without its own history pass at the real account costs. Slot left empty until the bounce verdict. Jobs fin 072-074.
 2026-12-18T09:58 BREAK: placer (dry) stopped for the UK day 2026-12-18: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
 2026-12-18T11:20 BREAK: racing silent 6 hours on stream_ticks;
+
+- 2026-12-18T12:50 fin: Peter order: luck count, then search to 12 months ago, freeze, judge once on the last 12 months at real costs with delisted shares, every clearer on paper, gate of 30 trades on 10 days. Engine now takes a cut-off date and a shuffle switch (unchanged without them). Jobs fin 075-079 queued.

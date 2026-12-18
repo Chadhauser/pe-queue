@@ -59,6 +59,55 @@ def score(X, ycols, feats, total_days, mid, stake, maxn, days_month, universe, t
                                 usd_month=round(float(net) / 1e4 * stake * float(pdx) * n_ / total_days * days_month), stake=stake,
                                 financing_bps=extra, hold_bps=round(braw, 1), beats_holding=bool(raw_net > max(braw, 0.0)) if braw == braw else False))
     return out, tested
+# ---------------------------------------------------------------- 18 Dec 2026 (Peter): search on history up to a cut-off, freeze the list, judge it ONCE on what came after
+# FIN_CUTOFF=2025-12-18 : ways are found on days before the date only; each passer is then scored on the days from that date on, at
+#   the real account's charges, with no second look. FIN_SHUFFLE=1 : each day's outcomes are dealt to a different day (the facts stay
+#   where they were), so nothing real is left to find; whatever still passes is what luck alone produces under this test.
+CUT = pd.Timestamp(os.environ['FIN_CUTOFF']) if os.environ.get('FIN_CUTOFF') else None; SHUF = os.environ.get('FIN_SHUFFLE')
+def shuffle_days(X, seed=11):
+    ycs = [c for c in X.columns if c.startswith('y') and c not in ('yesterday',) and not c.startswith("yesterday's")]
+    days = np.sort(X.date.unique()); m = dict(zip(days, np.random.default_rng(int(SHUF) if str(SHUF).isdigit() else seed).permutation(days)))
+    src = X[['date', 'sym', 'time'] + ycs].copy(); src['date'] = src.date.map(m)
+    return X.drop(columns=ycs).merge(src, on=['date', 'sym', 'time'], how='left')
+def judge(P, T, ycols, real_extra, tkey='time'):
+    """Score each frozen way once on the held-back days P. Charges = the cost in the data + nightly financing + real_extra (hundredths of a percent)."""
+    ycols = [tuple(y) + (0.0,) * (5 - len(y)) for y in ycols]; H = {}
+    for y in ycols: H.setdefault(y[0], []).append(y)
+    res = []; ndays = P.date.nunique()
+    for r in T.itertuples():
+        f = json.loads(r.facts); cand = H[r.hold]; side = 'long' if r.do == 'BUY' else 'short'
+        y = next((c for c in cand if c[2] == side), None) or next(c for c in cand if c[2] == 'both'); col, mode, ov, extra = y[1], y[2], y[3], y[4]
+        sgn = (1.0 if r.do == 'BUY' else -1.0) if mode == 'both' else 1.0
+        A = P[P[tkey] == r.at]; S = A
+        for k, v in f.items(): S = S[S[k] == v]
+        yv = S[col].where(S[col].abs() < 5000); ok = yv.notna(); S = S[ok]; yv = yv[ok] * sgn
+        if not len(S): res.append(dict(post_trades=0, post_days=0)); continue
+        g = pd.DataFrame({'d': S.date.values, 'y': yv.values, 'c': S.cost.values}).groupby('d'); dm = g.y.mean(); net = dm - g.c.mean() - extra - real_extra; nd = len(dm)
+        B = A
+        for k in ('which', 'kind'):
+            if k in f: B = B[B[k] == f[k]]
+        base = B[col].where(B[col].abs() < 5000).groupby(B.date).mean().mean() * (1.0 if mode != 'short' else -1.0)
+        t = float(dm.mean() / (dm.std(ddof=1) / math.sqrt(nd)) / math.sqrt(ov)) if nd > 2 and dm.std(ddof=1) > 0 else 0.0; h = nd // 2
+        res.append(dict(post_trades=int(len(S)), post_days=nd, post_net_bps=round(float(net.mean()), 1), post_h1=round(float(net.iloc[:h].mean()), 1) if h else None, post_h2=round(float(net.iloc[h:].mean()), 1), post_t=round(t, 2),
+                        post_hold_bps=round(float(base), 1), post_trades_month=round(len(S) / ndays * 21, 1), post_days_month=round(nd / ndays * 21, 1),
+                        clears=bool(net.mean() > 0 and t >= 2.0 and len(S) >= 30 and nd >= 10 and float(dm.mean() - g.c.mean().mean() - extra - real_extra) > max(float(base), 0.0))))
+    return pd.concat([T.reset_index(drop=True), pd.DataFrame(res)], axis=1)
+def split_run(name, X, ycols, feats, stake, maxn, days_month, universe, outdir, real_extra, note):
+    """The league run for one universe, honouring FIN_CUTOFF and FIN_SHUFFLE. With neither set it is the ordinary run."""
+    if SHUF: X = shuffle_days(X); name += '_shuf'
+    pre = X[X.date < CUT] if CUT is not None else X; days = np.sort(pre.date.unique()); mid = days[len(days) // 2]
+    out, tested = score(pre, ycols, feats, len(days), mid, stake, maxn, days_month, universe)
+    if CUT is None: return finish(name, out, tested, outdir, note)
+    T = pd.DataFrame(out); post = X[X.date >= CUT]; name += '_pre'
+    if len(T): T = judge(post, T, ycols, real_extra)
+    os.makedirs(outdir, exist_ok=True); T.to_csv(f'{outdir}/league_{name}.csv', index=False); pdays = np.sort(post.date.unique())
+    nclear = int(T.clears.fillna(False).sum()) if len(T) else 0
+    json.dump(dict(tested=tested, frozen=len(T), clears=nclear, cutoff=str(CUT)[:10], real_extra=real_extra, held_back_days=len(pdays), note=note), open(f'{outdir}/league_{name}.json', 'w'))
+    print(f'universe {name}: searched {str(days[0])[:10]} to {str(days[-1])[:10]} ({len(days)} days) | ways tested {tested} | frozen list {len(T)} | judged once on {str(pdays[0])[:10]} to {str(pdays[-1])[:10]} ({len(pdays)} days) at +{real_extra} real charge | CLEAR {nclear} | by luck about {len(T) * 0.023:.1f}')
+    if len(T):
+        pd.set_option('display.width', 330); pd.set_option('display.max_colwidth', 95); pd.set_option('display.max_rows', 80)
+        print('  frozen list, held-back year: positive after charges', int((T.post_net_bps > 0).sum()), '| negative', int((T.post_net_bps <= 0).sum()), '| median kept', round(float(T.post_net_bps.median()), 1))
+        print(T[T.clears.fillna(False)].sort_values('post_net_bps', ascending=False)[['at', 'facts', 'do', 'hold', 'net_bps', 't', 'post_trades', 'post_days', 'post_net_bps', 'post_h1', 'post_h2', 'post_t', 'post_trades_month', 'post_days_month']].head(40).to_string(index=False))
 def finish(name, out, tested, outdir, extra=''):
     os.makedirs(outdir, exist_ok=True); T = pd.DataFrame(out)
     T.to_csv(f'{outdir}/league_{name}.csv', index=False); json.dump(dict(tested=tested, passing=len(T), note=extra), open(f'{outdir}/league_{name}.json', 'w'))
@@ -133,11 +182,9 @@ def run_A(outdir, fut=False):
         ycols += [('to the close, stop at a quarter of a normal day\'s range', f'y{tag}_stop', mode, 1), ('to the close, stop at a quarter and bank at half a normal day\'s range', f'y{tag}_st', mode, 1), ('to the close, bank at half a normal day\'s range', f'y{tag}_tgt', mode, 1)]
     if fut:
         feats = [f for f in feats if f != 'kind'] + ['which']; ycols = [y for y in ycols if y[1] not in ('yon', 'ync')]
-        out, tested = score(X, ycols, feats, len(days), mid, 100000.0, 3, 21, 'futures day trades')
-        return finish('F', out, tested, outdir, f'{X.sym.nunique()} futures markets (tested on their fund twins), {len(days)} days, same-day only, entry 2 minutes after the signal, futures costs')
-    X[X.date == days[-1]][['date', 'sym', 'time'] + [f for f in feats if f not in ('always',)]].to_csv(os.path.join(outdir, 'parity_A.csv'), index=False)   # for the live-executor parity check
-    out, tested = score(X, ycols, feats, len(days), mid, 10000.0, 10, 21, 'shares and funds')
-    finish('A', out, tested, outdir, f'{X.sym.nunique()} shares and funds, {len(days)} days, entry 2 minutes after the signal, cost 3 (funds) / 6 (shares) hundredths of a percent a round trip')
+        return split_run('F', X, ycols, feats, 100000.0, 3, 21, 'futures day trades', outdir, 0.0, f'{X.sym.nunique()} futures markets (tested on their fund twins), {len(days)} days, same-day only, entry 2 minutes after the signal, futures costs')
+    if CUT is None and not SHUF: X[X.date == days[-1]][['date', 'sym', 'time'] + [f for f in feats if f not in ('always',)]].to_csv(os.path.join(outdir, 'parity_A.csv'), index=False)   # for the live-executor parity check
+    split_run('A', X, ycols, feats, 10000.0, 10, 21, 'shares and funds', outdir, 20.0, f'{X.sym.nunique()} shares and funds, {len(days)} days, entry 2 minutes after the signal, cost 3 (funds) / 6 (shares) hundredths of a percent a round trip')
 # ---------------------------------------------------------------- C and D: round-the-clock markets, hourly decisions
 def run_24(outdir, name):
     if name == 'C': from alpaca_load import load; syms = ['BTCUSD', 'ETHUSD', 'SOLUSD']; stake, dm, uni = 5000.0, 30, 'crypto'
@@ -171,8 +218,7 @@ def run_24(outdir, name):
     feats += ['last 3 days', 'last 7 days']
     if name == 'M': ycols = ycols[:3]                                  # commodities: in and out within 12 hours only; the broker's nightly charge kills anything held longer
     else: ycols += [('2 days', 'y48', 'both', 3, fn * 2), ('3 days', 'y72', 'both', 4, fn * 3), ('7 days', 'y168', 'both', 8, fn * 7)]
-    out, tested = score(X, ycols, feats, len(days), mid, stake, 3 if name == 'C' else 6, dm, uni)
-    finish(name, out, tested, outdir, f'{len(syms)} instruments, {len(days)} days, hourly decisions, entry 2 minutes after the hour, average cost {X.cost.mean():.1f} hundredths of a percent a round trip')
+    split_run(name, X, ycols, feats, stake, 3 if name == 'C' else 6, dm, uni, outdir, 0.0, f'{len(syms)} instruments, {len(days)} days, hourly decisions, entry 2 minutes after the hour, average cost {X.cost.mean():.1f} hundredths of a percent a round trip')
 if __name__ == '__main__':
     m = sys.argv[1]; od = sys.argv[2] if len(sys.argv) > 2 else '/root/pe-finq/state/league'
     run_A(od) if m == 'A' else run_A(od, fut=True) if m == 'F' else run_24(od, m)
