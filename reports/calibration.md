@@ -1,4 +1,4 @@
-# Calibration table (rule 755, deliverable 2), 18 Dec 2026 05:51 UTC
+# Calibration table (rule 755, deliverable 2), 18 Dec 2026 07:41 UTC
 
 Golden check: UNVERIFIED (rule 799a: this compares a fair price or signal with the market price and the result; it places no orders, so there are no orders to check against the tape).
 
@@ -19,19 +19,19 @@ Paper only; no order call. Each row: our fair price (or signal) against the mark
 
 | sport | split | value | events | runners | our log loss | market log loss | difference (95% range) | our Brier | market Brier | verdict |
 |---|---|---|---|---|---|---|---|---|---|---|
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | baseline: fitted before 2026-12-04, judged 2026-12-04 on | 1,557 | 98,522 | 0.5378 | 0.5445 | -0.0067 (-0.0087 to -0.0048) | 0.1780 | 0.1801 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | shuffled outcomes (one of 20; mean diff of the 20 = +0.0175, best +0.0161) | 1,557 | 98,522 | 0.5717 | 0.5543 | +0.0174 (+0.0161 to +0.0188) | 0.1886 | 0.1838 | **WORSE** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | live calls only (186,648 of 198,518) | 1,557 | 98,522 | 0.5378 | 0.5445 | -0.0067 (-0.0086 to -0.0048) | 0.1780 | 0.1801 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 16 Nov (price model fitted on the other weeks) | 433 | 27,107 | 0.5411 | 0.5414 | -0.0003 (-0.0041 to +0.0037) | 0.1787 | 0.1784 | **LEVEL** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 23 Nov (price model fitted on the other weeks) | 790 | 50,516 | 0.5497 | 0.5554 | -0.0057 (-0.0081 to -0.0032) | 0.1830 | 0.1848 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 30 Nov (price model fitted on the other weeks) | 899 | 58,590 | 0.5343 | 0.5410 | -0.0066 (-0.0089 to -0.0041) | 0.1764 | 0.1785 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 07 Dec (price model fitted on the other weeks) | 805 | 49,832 | 0.5447 | 0.5505 | -0.0058 (-0.0082 to -0.0033) | 0.1809 | 0.1828 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 14 Dec (price model fitted on the other weeks) | 189 | 12,473 | 0.5377 | 0.5462 | -0.0085 (-0.0131 to -0.0037) | 0.1786 | 0.1812 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | best five matches removed | 1,552 | 98,290 | 0.5375 | 0.5438 | -0.0063 (-0.0081 to -0.0043) | 0.1779 | 0.1798 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | baseline: fitted before 2026-12-04, judged 2026-12-04 on | 1,609 | 101,898 | 0.5366 | 0.5432 | -0.0067 (-0.0085 to -0.0048) | 0.1775 | 0.1795 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | shuffled outcomes (one of 20; mean diff of the 20 = +0.0175, best +0.0164) | 1,609 | 101,898 | 0.5709 | 0.5522 | +0.0187 (+0.0173 to +0.0202) | 0.1879 | 0.1829 | **WORSE** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | live calls only (190,024 of 201,894) | 1,609 | 101,898 | 0.5366 | 0.5432 | -0.0066 (-0.0084 to -0.0048) | 0.1775 | 0.1795 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 16 Nov (price model fitted on the other weeks) | 433 | 27,107 | 0.5411 | 0.5414 | -0.0003 (-0.0040 to +0.0038) | 0.1787 | 0.1784 | **LEVEL** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 23 Nov (price model fitted on the other weeks) | 790 | 50,516 | 0.5497 | 0.5554 | -0.0057 (-0.0082 to -0.0033) | 0.1830 | 0.1848 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 30 Nov (price model fitted on the other weeks) | 899 | 58,590 | 0.5343 | 0.5409 | -0.0066 (-0.0089 to -0.0040) | 0.1764 | 0.1785 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 07 Dec (price model fitted on the other weeks) | 805 | 49,832 | 0.5447 | 0.5505 | -0.0058 (-0.0083 to -0.0033) | 0.1809 | 0.1828 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | only week of Mon 14 Dec (price model fitted on the other weeks) | 241 | 15,849 | 0.5296 | 0.5374 | -0.0078 (-0.0119 to -0.0033) | 0.1748 | 0.1771 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | best five matches removed | 1,604 | 101,666 | 0.5362 | 0.5425 | -0.0063 (-0.0081 to -0.0045) | 0.1773 | 0.1792 | **BEATS** |
 | football goal signal v3 v calibrated 1-s price | BREAK TEST | other half: price model fitted 2026-12-04 on, judged before 2026-12-04 | 1,558 | 99,996 | 0.5461 | 0.5513 | -0.0052 (-0.0072 to -0.0033) | 0.1812 | 0.1829 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 30 s AFTER the call | 1,557 | 96,275 | 0.5349 | 0.5391 | -0.0042 (-0.0065 to -0.0020) | 0.1768 | 0.1778 | **BEATS** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 60 s AFTER the call | 1,557 | 94,996 | 0.5323 | 0.5322 | +0.0002 (-0.0020 to +0.0024) | 0.1757 | 0.1749 | **LEVEL** |
-| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 30 s BEFORE the call | 1,557 | 96,532 | 0.5385 | 0.5451 | -0.0066 (-0.0089 to -0.0042) | 0.1783 | 0.1803 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 30 s AFTER the call | 1,609 | 99,573 | 0.5335 | 0.9011 | -0.3676 (-0.3902 to -0.3457) | 0.1761 | 0.3234 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 60 s AFTER the call | 1,609 | 98,251 | 0.5312 | 0.8967 | -0.3655 (-0.3893 to -0.3426) | 0.1751 | 0.3223 | **BEATS** |
+| football goal signal v3 v calibrated 1-s price | BREAK TEST | market price read 30 s BEFORE the call | 1,609 | 99,827 | 0.5372 | 0.9258 | -0.3886 (-0.4124 to -0.3649) | 0.1777 | 0.3287 | **BEATS** |
 
 
 ## Every row
