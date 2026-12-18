@@ -1,15 +1,13 @@
 # Morning list: financial trader (paper only)
 
-updated 2026-12-18 16:59 UTC
+updated 2026-12-18 18:16 UTC
 
-Frozen rules live: 3 of at most 5. Real money: OFF. Profit is after each rule's real-account costs.
+Frozen rules live: 1 of at most 99. Real money: OFF. Profit is after each rule's real-account costs.
 
-## Trades closed on 2026-12-17: 12, total +941.87
+## Trades closed on 2026-12-17: 10, total +1073.27
 
 | what | rule | in | out | held | profit after costs |
 |---|---|---|---|---|---|
-| sell short 154 BRUN | Sell at the open: jumped 5% or more after a very wide day | 3.24 | 3.83 | same day, to its time limit | -91.94 |
-| sell short 146 CCOI | Sell at the open: jumped 5% or more after a very wide day | 3.42 | 3.68 | same day, to its time limit | -39.46 |
 | buy 103 ALMU | Five-day bounce | 4.85 | 5.14 | 7 nights | +27.78 |
 | buy 64 BDSX | Five-day bounce | 7.70 | 9.44 | 7 nights | +109.30 |
 | buy 104 DMRC | Five-day bounce | 4.79 | 4.08 | 7 nights | -75.93 |
@@ -27,7 +25,5 @@ Frozen rules live: 3 of at most 5. Real money: OFF. Profit is after each rule's 
 |---|---|---|---|---|---|---|---|
 | Five-day bounce | 144 of 200 | +16.19 | 49% | -450.68 | +2330.90 | -132.93 | +2980.65 / -649.75 |
 | Five-day bounce, only shares the spread bet firm accepts | 40 of 200 | +2.44 | 42% | -123.04 | +97.52 | -485.88 | +382.71 / -285.19 |
-| Sell at the open: jumped 5% or more after a very wide day | 4 of 100 | -40.81 | 25% | -91.94 | -163.23 | +0.00 | -31.83 / -131.40 |
-| Buy at the open: thinly traded share opens 5% to 10% lower | 0 of 100 | | | | | | |
 
 Safety: at most $60,000 in positions at once; no new trades after a $1,500 loss in a day; every short held overnight is charged borrow in the figures above.
