@@ -1,0 +1,5 @@
+D rows 201257 days 1794 2020-01-13 to 2026-12-17 average cost 2.2
+universe D_shuf: ways tested 283906 | passing 6 | 6 instruments, 1794 days, hourly decisions, entry 2 minutes after the hour, average cost 2.2 hundredths of a percent a round trip
+do          hold   
+currencies shuffled: passing 6 | beat holding 5 | real league: 10 passing, 8 beat holding
+exit=0 secs=73
