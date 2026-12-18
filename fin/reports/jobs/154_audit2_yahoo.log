@@ -1,0 +1,19 @@
+busiest day 2026-11-23 | asked 180 got 180 failed 0
+rand: n 150 | gap: ours mean 16.59% yahoo 16.59% median abs diff 0.000pt, >1pt: 0, yahoo gap <10%: 1, <9%: 0
+   open-to-close short return: ours mean +1.678% yahoo +1.678% median abs diff 0.000pt, >0.5pt: 0, >2pt: 0 | open==high ours 6.7% yahoo 6.7%
+   open diff >0.5%: 6 close diff >0.5%: 6 prev close diff >0.5%: 7
+bigday: n 30 | gap: ours mean 15.47% yahoo 15.47% median abs diff 0.000pt, >1pt: 0, yahoo gap <10%: 0, <9%: 0
+   open-to-close short return: ours mean +2.639% yahoo +2.638% median abs diff 0.000pt, >0.5pt: 0, >2pt: 0 | open==high ours 10.0% yahoo 10.0%
+   open diff >0.5%: 0 close diff >0.5%: 0 prev close diff >0.5%: 0
+      sym        date     grp     gap    ygap     ret    yret    ropen   yopen  rclose  yclose
+54   LEVI  2026-04-08    rand  0.1497  0.1492  0.0374  0.0371   22.650   22.65   21.81   21.81
+150   MWH  2026-11-23  bigday  0.1049  0.1049  0.0061  0.0059   27.280   27.28   27.12   27.12
+3    WERN  2026-04-29    rand  0.1180  0.1180  0.0537  0.0538   38.460   38.46   36.39   36.39
+106  PRGO  2026-08-05    rand  0.1698  0.1707 -0.0514 -0.0515   12.620   12.62   13.27   13.27
+7    CTVA  2026-10-01    rand  0.2392  0.2394  0.1296  0.1295   14.440   14.44   12.57   12.57
+121   ZWS  2026-07-29    rand  0.1040  0.1040  0.0530  0.0531   54.435   54.44   51.55   51.55
+145   YOU  2026-02-25    rand  0.1968  0.1969 -0.1609 -0.1610   40.060   40.06   46.51   46.51
+170  INTC  2026-11-23  bigday  0.1518  0.1519 -0.0101 -0.0100   59.065   59.07   59.66   59.66
+67    SBS  2026-10-05    rand  0.1582  0.1580 -0.0047 -0.0048    6.230    6.23    6.26    6.26
+144   ALV  2026-04-17    rand  0.1241  0.1241  0.0497  0.0498  125.150  125.15  118.92  118.92
+exit=0 secs=75
