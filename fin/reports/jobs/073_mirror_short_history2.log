@@ -1,0 +1,19 @@
+trades 6444 | separate days 1344 | 2020-08-11 to 2026-11-13 | shares and funds 105 | target reached on 60% of trades
+               way                     charges  kept_pct_a_trade  first_half  second_half     t days_won  worst_day_pct  passes
+short_bank_quarter            practice account            -0.286      -0.397       -0.175 -3.94      54%         -43.94   False
+short_bank_quarter spread bet account (+0.20%)            -0.486      -0.597       -0.375 -3.94      45%         -44.14   False
+    short_to_close            practice account            -0.238      -0.332       -0.143 -2.64      44%         -43.94   False
+    short_to_close spread bet account (+0.20%)            -0.438      -0.532       -0.343 -2.64      38%         -44.14   False
+  buy_stop_quarter            practice account             0.176       0.285        0.068  3.94      42%          -5.08    True
+  buy_stop_quarter spread bet account (+0.20%)            -0.024       0.085       -0.132  3.94      35%          -5.28   False
+by year, the rule as written, after spread bet charges (percent a trade):
+      trades   kept
+yr                 
+2020   363.0 -0.429
+2021   882.0 -0.612
+2022  1057.0 -0.309
+2023   972.0 -0.472
+2024   969.0 -0.330
+2025  1060.0 -0.265
+2026  1141.0 -0.308
+exit=0 secs=490
