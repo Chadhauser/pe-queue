@@ -1,47 +1,47 @@
-# The judgement, live on paper (rule 832), 18 Dec 2026 09:32 UTC
+# The judgement, live on paper (rule 832), 18 Dec 2026 10:02 UTC
 ## The split (job 838, rule 801): what won and lost, not the total
 
-1306 settled bets over 6 day(s), £10 paper each (lays £10 stake). Per £100 = £ per £100 at risk (lay = liability). Won = share of bets that made money on the live exit. £/month at £50 = the same bets at Peter's £50 cap (back: up to the money shown). Opposite side = the other runner backed (goals) or the other side of the draw, at the same second, held to the result.
+1307 settled bets over 6 day(s), £10 paper each (lays £10 stake). Per £100 = £ per £100 at risk (lay = liability). Won = share of bets that made money on the live exit. £/month at £50 = the same bets at Peter's £50 cap (back: up to the money shown). Opposite side = the other runner backed (goals) or the other side of the draw, at the same second, held to the result.
 
 | Cut | Bets | £ settled | Per £100 | Won | £/month at £50 | Opposite side, same second (n) |
 |---|---|---|---|---|---|---|
 | **Entry type (which readings agreed)** | | | | | | |
 | JUDGE-3 | 18 | £-11.11 | -6.7 | 78% | £-138 | £-35.98 (16) |
-| JUDGE-2 gap+signal | 351 | £-15.11 | -0.5 | 66% | £+35 | £-74.33 (333) |
+| JUDGE-2 gap+signal | 352 | £-14.29 | -0.4 | 66% | £+39 | £-72.86 (334) |
 | JUDGE-2 gap+form | 653 | £-187.82 | -3.2 | 24% | £-3,016 | £-1,054.08 (631) |
 | JUDGE-2 signal+form | 284 | £-80.43 | -2.0 | 18% | £-1,415 | £-199.52 (275) |
 | **Side and market** | | | | | | |
 | back Over | 113 | £-8.18 | -0.8 | 12% | £-344 | £-355.13 (108) |
-| back Under | 864 | £-260.54 | -3.3 | 36% | £-4,040 | £-660.79 (842) |
+| back Under | 865 | £-259.72 | -3.3 | 36% | £-4,035 | £-659.32 (843) |
 | back draw | 255 | £-7.02 | -0.3 | 49% | £+324 | £-604.80 (235) |
 | lay draw | 74 | £-18.73 | -0.9 | 7% | £-474 | £+256.81 (70) |
 | **Minute of entry** | | | | | | |
 | 5-15 | 88 | £-37.71 | -3.7 | 5% | £-803 | £-237.46 (87) |
 | 15-30 | 148 | £-44.64 | -2.0 | 8% | £-772 | £-160.83 (144) |
-| 30-45 | 339 | £-115.52 | -3.5 | 49% | £-2,101 | £-229.14 (331) |
+| 30-45 | 340 | £-114.70 | -3.4 | 49% | £-2,097 | £-227.67 (332) |
 | 45-60 | 287 | £-127.58 | -4.7 | 25% | £-2,058 | £-95.24 (278) |
 | 60-75 | 277 | £-5.43 | -0.2 | 42% | £+588 | £-402.89 (264) |
 | 75-85 | 167 | £+36.41 | +2.5 | 50% | £+612 | £-238.35 (151) |
 | **Money on offer at entry (terciles)** | | | | | | |
 | busy (> £102) | 435 | £-37.50 | -0.7 | 29% | £-950 | £-787.90 (410) |
 | middle (£24-102) | 435 | £-164.14 | -3.4 | 39% | £-2,954 | £+129.38 (427) |
-| quiet (<= £24 on offer) | 436 | £-92.83 | -2.7 | 36% | £-630 | £-705.39 (418) |
+| quiet (<= £24 on offer) | 437 | £-92.01 | -2.7 | 36% | £-626 | £-703.92 (419) |
 | **Goal-signal band at entry** | | | | | | |
 | HIGH | 204 | £-27.42 | -0.8 | 11% | £-839 | £-186.80 (193) |
 | NORMAL | 632 | £-188.39 | -3.3 | 23% | £-3,022 | £-980.60 (612) |
-| LOW | 470 | £-78.66 | -1.8 | 60% | £-674 | £-196.51 (450) |
+| LOW | 471 | £-77.84 | -1.8 | 60% | £-670 | £-195.04 (451) |
 | **Fair-price gap at entry** | | | | | | |
-| for us | 1022 | £-214.04 | -2.3 | 39% | £-3,119 | £-1,164.39 (980) |
+| for us | 1023 | £-213.22 | -2.3 | 39% | £-3,115 | £-1,162.92 (981) |
 | level | 223 | £-63.67 | -1.9 | 12% | £-1,359 | £-8.19 (217) |
 | none | 61 | £-16.76 | -2.8 | 38% | £-57 | £-191.33 (58) |
 | **Signal at entry (exit "signal flipped" fires on any value against us)** | | | | | | |
 | signal already against us | 592 | £-171.54 | -3.3 | 19% | £-2,852 | £-982.08 (573) |
-| signal with us or zero | 714 | £-122.93 | -1.5 | 47% | £-1,682 | £-381.83 (682) |
+| signal with us or zero | 715 | £-122.11 | -1.5 | 47% | £-1,678 | £-380.36 (683) |
 | **Entry type x side** | | | | | | |
 | JUDGE-2 gap+form, back Under | 542 | £-168.87 | -3.5 | 21% | £-2,693 | £-526.58 (526) |
 | JUDGE-2 gap+form, back draw | 111 | £-18.95 | -2.0 | 37% | £-323 | £-527.50 (105) |
 | JUDGE-2 gap+signal, back Over | 27 | £+5.40 | +2.2 | 26% | £-52 | £+49.61 (23) |
-| JUDGE-2 gap+signal, back Under | 226 | £-50.89 | -2.5 | 71% | £-830 | £-56.17 (223) |
+| JUDGE-2 gap+signal, back Under | 227 | £-50.07 | -2.4 | 71% | £-826 | £-54.70 (224) |
 | JUDGE-2 gap+signal, back draw | 92 | £+30.69 | +3.6 | 68% | £+925 | £-75.40 (83) |
 | JUDGE-2 gap+signal, lay draw | 6 | £-0.31 | -0.3 | 33% | £-8 | £+7.63 (4) |
 | JUDGE-2 signal+form, back Over | 86 | £-13.58 | -1.6 | 7% | £-292 | £-404.74 (85) |
@@ -51,58 +51,58 @@
 | JUDGE-3, back Under | 12 | £-13.44 | -11.2 | 75% | £-169 | £-15.78 (11) |
 | JUDGE-3, back draw | 6 | £+2.33 | +5.0 | 83% | £+31 | £-20.20 (5) |
 | **Exit type (same bets, each exit alone)** | | | | | | |
-| live OUT (first of four) | 1306 | £-294.47 | -2.2 | 35% | £-4,534 | £-1,363.91 (1255) |
-| gap closed | 1306 | £+1,260.51 | +9.5 | 40% | £+24,343 | as above |
-| signal flipped | 1306 | £-100.72 | -0.8 | 42% | £+32 | as above |
-| state arrived/failed | 1306 | £+364.46 | +2.7 | 62% | £+2,624 | as above |
-| minute 85 | 1306 | £+1,117.18 | +8.4 | 48% | £-2,612 | as above |
-| hold to the end | 1306 | £+1,611.28 | +12.1 | 43% | £+27,336 | as above |
+| live OUT (first of four) | 1307 | £-293.65 | -2.2 | 35% | £-4,530 | £-1,362.44 (1256) |
+| gap closed | 1307 | £+1,261.33 | +9.5 | 40% | £+24,347 | as above |
+| signal flipped | 1307 | £-99.90 | -0.8 | 43% | £+36 | as above |
+| state arrived/failed | 1307 | £+359.41 | +2.7 | 62% | £+2,599 | as above |
+| minute 85 | 1307 | £+1,112.13 | +8.4 | 48% | £-2,638 | as above |
+| hold to the end | 1307 | £+1,606.23 | +12.1 | 43% | £+27,311 | as above |
 | **First bet per match per market only (repeats are not independent)** | | | | | | |
-| first bets, live OUT (first of four) | 374 | £-157.73 | -4.4 | 52% | £-2,600 | £-128.56 (355) |
-| first bets, gap closed | 374 | £+120.71 | +3.4 | 39% | £+2,594 | as above |
-| first bets, signal flipped | 374 | £-231.87 | -6.5 | 53% | £-4,029 | as above |
-| first bets, state arrived/failed | 374 | £-126.48 | -3.5 | 56% | £-2,554 | as above |
-| first bets, minute 85 | 374 | £+201.82 | +5.6 | 37% | £+1,739 | as above |
-| first bets, hold to the end | 374 | £+84.41 | +2.4 | 31% | £+2,097 | as above |
+| first bets, live OUT (first of four) | 375 | £-156.91 | -4.4 | 52% | £-2,596 | £-127.09 (356) |
+| first bets, gap closed | 375 | £+121.53 | +3.4 | 39% | £+2,598 | as above |
+| first bets, signal flipped | 375 | £-231.05 | -6.4 | 53% | £-4,025 | as above |
+| first bets, state arrived/failed | 375 | £-131.53 | -3.7 | 56% | £-2,580 | as above |
+| first bets, minute 85 | 375 | £+196.77 | +5.5 | 37% | £+1,713 | as above |
+| first bets, hold to the end | 375 | £+79.36 | +2.2 | 31% | £+2,071 | as above |
 
 **What lost, why, what it says (plain English):**
-1. Most of the loss is churn, not wrong calls: 592 of 1306 bets went in with the live signal already leaning against them (91% of gap+form entries, where the signal was silent), so the exit 'signal flipped' fired at once (held 0.8 min on average): spread paid both ways, then the same match entered again. Those bets: £-171.54.
-2. Repeats: 374 match-markets carried 1306 bets (one carried 95). From 14 Dec ~08:30 to 15 Dec 07:41 UTC up to five copies of the loop ran at once (the asker's restart did not stop the old one), so entries and exits were judged up to five times a minute. Fixed 15 Dec: one copy only (lock). Rules unchanged.
-3. One bet per match per market (the first, 374 bets): live £-157.73; every exit alone: gap closed £+120.71, signal flipped £-231.87, state arrived/failed £-126.48, minute 85 £+201.82, hold to the end £+84.41; opposite side £-128.56. The all-bets exit table below counts one match's result up to 95 times: read it with this line.
+1. Most of the loss is churn, not wrong calls: 592 of 1307 bets went in with the live signal already leaning against them (91% of gap+form entries, where the signal was silent), so the exit 'signal flipped' fired at once (held 0.8 min on average): spread paid both ways, then the same match entered again. Those bets: £-171.54.
+2. Repeats: 375 match-markets carried 1307 bets (one carried 95). From 14 Dec ~08:30 to 15 Dec 07:41 UTC up to five copies of the loop ran at once (the asker's restart did not stop the old one), so entries and exits were judged up to five times a minute. Fixed 15 Dec: one copy only (lock). Rules unchanged.
+3. One bet per match per market (the first, 375 bets): live £-156.91; every exit alone: gap closed £+121.53, signal flipped £-231.05, state arrived/failed £-131.53, minute 85 £+196.77, hold to the end £+79.36; opposite side £-127.09. The all-bets exit table below counts one match's result up to 95 times: read it with this line.
 4. Where it held up: JUDGE-2 gap+signal, back Over £+5.40 on 27; JUDGE-2 gap+signal, back draw £+30.69 on 92; JUDGE-3, back draw £+2.33 on 6. All small; nothing proven.
 
-**Losers turned over (rule 790):** JUDGE-2 gap+form, back Under: live £-168.87 on 542 bets; opposite side £-526.58; best other exit minute 85 £+1458.33 (first bets only: live £-37.34, opposite £+4.60, minute 85 £-69.23) | JUDGE-2 gap+form, back draw: live £-18.95 on 111 bets; opposite side £-527.50; best other exit hold to the end £+454.12 (first bets only: live £-15.81, opposite £+4.20, hold to the end £+27.47) | JUDGE-2 gap+signal, back Under: live £-50.89 on 226 bets; opposite side £-56.17; best other exit minute 85 £+185.10 (first bets only: live £-65.18, opposite £-72.25, minute 85 £+142.35) | JUDGE-2 gap+signal, lay draw: live £-0.31 on 6 bets; opposite side £+7.63; best other exit signal flipped £+10.02 (first bets only: live £-2.11, opposite £+3.13, signal flipped £+9.01) | JUDGE-2 signal+form, back Over: live £-13.58 on 86 bets; opposite side £-404.74; best other exit state arrived/failed £+46.61 (first bets only: live £-2.31, opposite £-73.53, state arrived/failed £-3.90) | JUDGE-2 signal+form, back Under: live £-27.34 on 84 bets; opposite side £-62.26; best other exit hold to the end £+488.09 (first bets only: live £-26.30, opposite £-12.67, hold to the end £+79.42) | JUDGE-2 signal+form, back draw: live £-21.09 on 46 bets; opposite side £+18.30; best other exit gap closed £+12.26 (first bets only: live £+1.68, opposite £-12.00, gap closed £+28.26) | JUDGE-2 signal+form, lay draw: live £-18.42 on 68 bets; opposite side £+249.18; best other exit signal flipped £+160.07 (first bets only: live £+0.27, opposite £+20.96, signal flipped £+8.35) | JUDGE-3, back Under: live £-13.44 on 12 bets; opposite side £-15.78; best other exit state arrived/failed £+1.73 (first bets only: live £-8.73, opposite £-7.35, state arrived/failed £-24.97)
+**Losers turned over (rule 790):** JUDGE-2 gap+form, back Under: live £-168.87 on 542 bets; opposite side £-526.58; best other exit minute 85 £+1458.33 (first bets only: live £-37.34, opposite £+4.60, minute 85 £-69.23) | JUDGE-2 gap+form, back draw: live £-18.95 on 111 bets; opposite side £-527.50; best other exit hold to the end £+454.12 (first bets only: live £-15.81, opposite £+4.20, hold to the end £+27.47) | JUDGE-2 gap+signal, back Under: live £-50.07 on 227 bets; opposite side £-54.70; best other exit minute 85 £+180.05 (first bets only: live £-64.36, opposite £-70.78, minute 85 £+137.30) | JUDGE-2 gap+signal, lay draw: live £-0.31 on 6 bets; opposite side £+7.63; best other exit signal flipped £+10.02 (first bets only: live £-2.11, opposite £+3.13, signal flipped £+9.01) | JUDGE-2 signal+form, back Over: live £-13.58 on 86 bets; opposite side £-404.74; best other exit state arrived/failed £+46.61 (first bets only: live £-2.31, opposite £-73.53, state arrived/failed £-3.90) | JUDGE-2 signal+form, back Under: live £-27.34 on 84 bets; opposite side £-62.26; best other exit hold to the end £+488.09 (first bets only: live £-26.30, opposite £-12.67, hold to the end £+79.42) | JUDGE-2 signal+form, back draw: live £-21.09 on 46 bets; opposite side £+18.30; best other exit gap closed £+12.26 (first bets only: live £+1.68, opposite £-12.00, gap closed £+28.26) | JUDGE-2 signal+form, lay draw: live £-18.42 on 68 bets; opposite side £+249.18; best other exit signal flipped £+160.07 (first bets only: live £+0.27, opposite £+20.96, signal flipped £+8.35) | JUDGE-3, back Under: live £-13.44 on 12 bets; opposite side £-15.78; best other exit state arrived/failed £+1.73 (first bets only: live £-8.73, opposite £-7.35, state arrived/failed £-24.97)
 
-£ a month if every day ran like these 6: £-4,534 at the £50 cap, £-50,128 uncapped (live exit, all bets).
-**Luck line:** 49 cuts of this book looked at (every row above) on 1306 bets that are not independent; with that many cuts a row at ±10 per £100 on under 50 bets is noise. Two new rules were written from the split before any test of them (RULES_838.md).
+£ a month if every day ran like these 6: £-4,530 at the £50 cap, £-50,124 uncapped (live exit, all bets).
+**Luck line:** 49 cuts of this book looked at (every row above) on 1307 bets that are not independent; with that many cuts a row at ±10 per £100 on under 50 bets is noise. Two new rules were written from the split before any test of them (RULES_838.md).
 
 | New book beside v1 (frozen 15 Dec 07:40 UTC, RULES_838.md) | Bets | Settled | Settled £ | Since |
 |---|---|---|---|---|
-| JUDGE-838A: exit only on a reason it entered for; one entry per match per market | 253 | 246 | £-29.72 | 15 Dec 08:45 |
-| JUDGE-838B: no entry against the live signal | 476 | 469 | £-73.23 | 15 Dec 08:45 |
+| JUDGE-838A: exit only on a reason it entered for; one entry per match per market | 253 | 247 | £-28.90 | 15 Dec 08:45 |
+| JUDGE-838B: no entry against the live signal | 476 | 470 | £-72.41 | 15 Dec 08:45 |
 
 ---
 
 Must-haves: all apply except 2 and 5 in part (this is a forward book from tonight: it uses no history and has no chooser/judge split; the readings were fixed from 827's years) and 6 (the back-test is 827's, rerunning on v7).
-**Bottom line: 6 ENTER, 20 HOLD and 1 OUT verdicts today on 7 live matches (333 match-minutes read, 226 with a clean gap reading); 1313 paper bets, 1306 settled, £-294.47 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
-£ a month if every day ran like the 6 day(s) so far: £-4,534.46 at the £50 cap, £-50,127.87 uncapped (stake = all the money shown). One evening is not a month.
+**Bottom line: 6 ENTER, 20 HOLD and 6 OUT verdicts today on 8 live matches (518 match-minutes read, 302 with a clean gap reading); 1313 paper bets, 1307 settled, £-293.65 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
+£ a month if every day ran like the 6 day(s) so far: £-4,530.30 at the £50 cap, £-50,123.72 uncapped (stake = all the money shown). One evening is not a month.
 
 | Entry | Bets | Settled £ | Per £100 | Opposite side, same second |
 |---|---|---|---|---|
 | JUDGE-2 draw back | 249 | £-9.35 | -0.4 | £-584.60 |
 | JUDGE-2 draw lay | 74 | £-18.73 | -0.9 | £+256.81 |
-| JUDGE-2 goals back | 965 | £-255.28 | -2.9 | £-1,000.14 |
+| JUDGE-2 goals back | 966 | £-254.46 | -2.9 | £-998.67 |
 | JUDGE-3 draw back | 6 | £+2.33 | +5.0 | £-20.20 |
 | JUDGE-3 goals back | 12 | £-13.44 | -11.2 | £-15.78 |
 
 | Exit (same bets) | JUDGE-3 £ | JUDGE-2 £ | All per £100 |
 |---|---|---|---|
-| live OUT (first of four) | £-11.11 | £-283.36 | -2.2 |
-| gap closed | £+12.87 | £+1,247.64 | +9.5 |
-| signal flipped | £+7.43 | £-108.15 | -0.8 |
-| state arrived/failed | £+9.31 | £+355.15 | +2.7 |
-| minute 85 | £-26.91 | £+1,144.09 | +8.4 |
-| hold to the end | £+2.08 | £+1,609.20 | +12.1 |
+| live OUT (first of four) | £-11.11 | £-282.54 | -2.2 |
+| gap closed | £+12.87 | £+1,248.46 | +9.5 |
+| signal flipped | £+7.43 | £-107.33 | -0.8 |
+| state arrived/failed | £+9.31 | £+350.10 | +2.7 |
+| minute 85 | £-26.91 | £+1,139.04 | +8.4 |
+| hold to the end | £+2.08 | £+1,604.15 | +12.1 |
 Lost: 738 bets, £-930.82; turned over: the opposite side on them made £-388.57, best other exit £+487.94. What changed: nothing yet (rules fixed for v1).
 Golden orders (first 24): 22 of 22 settled bets agree with the tape, the live score and Betfair's result; 0 entries checked, awaiting result; 2 cannot be score-checked (no API-Football link).
 Who pays: the in-play crowd that prices the next goal off the clock and score alone; when our fair price, the live shots/attacks signal and the sides' form all say the line is wrong, they are on the other side. Test v forward: daily against 827's v7 test once it lands.
