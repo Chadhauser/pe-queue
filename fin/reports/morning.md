@@ -1,8 +1,8 @@
 # Morning list: financial trader (paper only)
 
-updated 2026-12-18 18:16 UTC
+updated 2026-12-18 18:30 UTC
 
-Frozen rules live: 1 of at most 99. Real money: OFF. Profit is after each rule's real-account costs.
+Frozen rules live: 2 of at most 99. Real money: OFF. Profit is after each rule's real-account costs.
 
 ## Trades closed on 2026-12-17: 10, total +1073.27
 
@@ -25,5 +25,6 @@ Frozen rules live: 1 of at most 99. Real money: OFF. Profit is after each rule's
 |---|---|---|---|---|---|---|---|
 | Five-day bounce | 144 of 200 | +16.19 | 49% | -450.68 | +2330.90 | -132.93 | +2980.65 / -649.75 |
 | Five-day bounce, only shares the spread bet firm accepts | 40 of 200 | +2.44 | 42% | -123.04 | +97.52 | -485.88 | +382.71 / -285.19 |
+| Thin gap-up short: sell at the open, buy back at the close | 0 of 30 | | | | | | |
 
 Safety: at most $60,000 in positions at once; no new trades after a $1,500 loss in a day; every short held overnight is charged borrow in the figures above.
