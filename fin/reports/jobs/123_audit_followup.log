@@ -1,0 +1,45 @@
+F0 all symbols with bars 13650 ended >10d before file end 930 by last-bar year {2021: 505, 2022: 338, 2023: 15, 2024: 13, 2025: 26, 2026: 33}
+F0 inactive-status symbols with bars: last-bar year {2021: 505, 2022: 338, 2023: 15, 2024: 13, 2025: 25, 2026: 261}
+F1 built 1496 4611 secs 174
+F2 R1 base (must equal job 121: 1841/+0.385, 423/+0.597) | searched n=1841 mean=+0.385% med=+1.301% | heldback n=423 mean=+0.597% med=+1.080%
+F3 shares with date gap >30d 21 examples (sym, last bar before gap, first after, raw close before, after) [(np.str_('AENT'), np.str_('2023-02-10'), np.str_('2023-06-30'), 8.15, 2.55), (np.str_('AIB'), np.str_('2024-05-08'), np.str_('2026-03-17'), 11.73, 2.9), (np.str_('AKTS'), np.str_('2024-12-17'), np.str_('2026-01-09'), 0.04, 22.4), (np.str_('APXT'), np.str_('2021-07-01'), np.str_('2025-11-17'), 12.11, 9.92), (np.str_('ATTO'), np.str_('2023-07-21'), np.str_('2026-08-05'), 0.47, 21.9), (np.str_('CAI'), np.str_('2021-11-22'), np.str_('2025-06-18'), 56.0, 28.0), (np.str_('FLY'), np.str_('2021-08-02'), np.str_('2025-08-07'), 17.03, 60.35), (np.str_('GIX'), np.str_('2021-06-09'), np.str_('2026-03-19'), 9.38, 9.81), (np.str_('JAN'), np.str_('2024-07-12'), np.str_('2026-03-20'), 2.23, 23.6), (np.str_('LEGO'), np.str_('2021-10-19'), np.str_('2026-03-16'), 11.25, 9.95), (np.str_('LIFE'), np.str
+F3 shares with ADJUSTED close moving >400% up or >80% down bar to bar (not explained by a split) 160 either 173
+F3 R1 trades in those 168 heldback 22
+F3 R1 excluding genuinely discontinuous symbols | searched n=1700 mean=+0.295% med=+1.226% | heldback n=401 mean=+0.451% med=+0.865%
+F3 R1 excluding date-gap symbols only | searched n=1839 mean=+0.378% med=+1.283% | heldback n=419 mean=+0.593% med=+1.080%
+F4 R1 trades in shares with split/consolidation BEFORE the trade | searched n=392 mean=-0.285% med=+1.864% | heldback n=197 mean=+1.596% med=+1.924%
+F4 R1 trades in shares with only AFTER the trade | searched n=308 mean=+1.982% med=+2.213% | heldback n=6 mean=-1.198% med=-1.400%
+F4 R1 trades in shares with never | searched n=1141 mean=+0.184% med=+0.590% | heldback n=220 mean=-0.248% med=+0.347%
+F5 R1 trades where the open was the high of the day | searched n=450 mean=+6.340% med=+5.476% | heldback n=95 mean=+6.812% med=+5.859%
+F5 R1 all other trades | searched n=1391 mean=-1.542% med=-0.900% | heldback n=328 mean=-1.203% med=-0.900%
+F5 R1 trades where the open was the low of the day | searched n=80 mean=-10.347% med=-8.583% | heldback n=25 mean=-11.568% med=-11.159%
+F5 heldback total pts 252.6 from open==high trades 647.2 n 95 | everything else -394.6 n 328
+F6 R1 with 20d money traded $0.00m-$0.50m | searched n=299 mean=+1.700% med=+2.635% | heldback n=77 mean=+3.274% med=+3.825%
+F6 R1 with 20d money traded $0.50m-$1.00m | searched n=408 mean=+0.905% med=+1.482% | heldback n=99 mean=+0.673% med=+1.283%
+F6 R1 with 20d money traded $1.00m-$2.00m | searched n=1172 mean=-0.171% med=+0.534% | heldback n=257 mean=-0.234% med=+0.184%
+F6 R1 with 20d money traded $0.50m-$2.00m | searched n=1548 mean=+0.129% med=+0.884% | heldback n=347 mean=+0.026% med=+0.252%
+F7 neighbour: gap 0.030-0.050 | searched n=3611 mean=+0.177% med=+0.524% | heldback n=857 mean=+0.234% med=+0.551%
+F7 neighbour: gap 0.040-0.080 | searched n=2697 mean=+0.465% med=+1.158% | heldback n=588 mean=+0.424% med=+0.919%
+F7 neighbour: gap 0.050-0.075 | searched n=1320 mean=+0.458% med=+1.273% | heldback n=300 mean=+0.233% med=+0.814%
+F7 neighbour: gap 0.075-0.100 | searched n=547 mean=+0.143% med=+1.057% | heldback n=133 mean=+1.297% med=+1.290%
+F7 neighbour: gap 0.100-0.150 | searched n=333 mean=-0.570% med=+1.146% | heldback n=56 mean=-0.087% med=+0.073%
+F7 neighbour: gap 0.100-0.200 | searched n=420 mean=-0.579% med=+1.078% | heldback n=96 mean=+1.388% med=+1.035%
+F7 neighbour: gap 0.200-9.000 | searched n=190 mean=-2.103% med=+1.198% | heldback n=50 mean=+5.814% med=+7.281%
+F7 neighbour: 20d money traded under $1.0m | searched n=706 mean=+1.256% med=+2.098% | heldback n=176 mean=+1.811% med=+2.296%
+F7 neighbour: 20d money traded under $1.5m | searched n=1251 mean=+0.754% med=+1.675% | heldback n=316 mean=+0.983% med=+1.433%
+F7 neighbour: 20d money traded under $3.0m | searched n=2731 mean=-0.070% med=+0.853% | heldback n=624 mean=+0.235% med=+0.844%
+F7 neighbour: 20d money traded under $5.0m | searched n=3904 mean=-0.149% med=+0.595% | heldback n=943 mean=+0.280% med=+0.961%
+F7 neighbour: 20d money traded under $1000000.0m | searched n=7299 mean=-0.332% med=+0.243% | heldback n=1796 mean=-0.186% med=+0.410%
+F7 neighbour: price floor $2 | searched n=1841 mean=+0.385% med=+1.301% | heldback n=423 mean=+0.597% med=+1.080%
+F7 neighbour: price floor $5 | searched n=1206 mean=+0.175% med=+1.265% | heldback n=249 mean=+0.361% med=+0.629%
+F7 neighbour: price floor $10 | searched n=612 mean=+0.101% med=+0.809% | heldback n=118 mean=+0.088% med=+0.135%
+F8 R1 heldback trades: short_ok 191 listed but not short_ok 128 not on the list at all 104 median borrow %/yr on listed 1.6
+F9 adjusted bars with zero/negative price 2687 symbols 2 by year {2021: 316, 2022: 502, 2023: 500, 2024: 504, 2025: 500, 2026: 365} examples [(np.str_('IP'), np.str_('2021-01-04'), np.float64(-49.71), np.float64(-48.2), np.float64(-48.56), np.float64(48.49)), (np.str_('IP'), np.str_('2021-01-05'), np.float64(-48.82), np.float64(-48.82), np.float64(-49.81), np.float64(49.74)), (np.str_('IP'), np.str_('2021-01-06'), np.float64(-50.97), np.float64(-50.57), np.float64(-52.91), np.float64(52.84)), (np.str_('IP'), np.str_('2021-01-07'), np.float64(-52.99), np.float64(-52.09), np.float64(-52.14), np.float64(52.07)), (np.str_('IP'), np.str_('2021-01-08'), np.float64(-52.32), np.float64(-50.71), np.float64(-51.55), np.float64(51.48)), (np.str_('IP'), np.str_('2021-01-11'), np.float64(-50.97), np.float64(-50.89), np.float64(-52.17), np.float64(52.1))]
+F9 R1 trades in symbols that have any such bar 5 heldback 1
+F10 small companies on 2021-04-01 1478 with no bars a year later 80 = 5.4% a year
+F10 small companies on 2022-04-01 1394 with no bars a year later 27 = 1.9% a year
+F10 small companies on 2023-04-03 1323 with no bars a year later 2 = 0.2% a year
+F10 small companies on 2024-04-01 1320 with no bars a year later 1 = 0.1% a year
+F10 small companies on 2025-04-01 1259 with no bars a year later 2 = 0.2% a year
+done secs 209
+exit=0 secs=211
