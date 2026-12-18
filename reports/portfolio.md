@@ -1,7 +1,7 @@
-**No work in 3+ days: American football (never), Baseball (never), Rugby (union and league) (never), Smarkets (exchange) (10 d), Cross-exchange (Betfair v Smarkets v Matchbook) (10 d), Matchbook (exchange) (8 d).**
+**No work in 3+ days: American football (never), Baseball (never), Rugby (union and league) (never), Cross-exchange (Betfair v Smarkets v Matchbook) (10 d), Matchbook (exchange) (8 d).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Fri 18 Dec 2026 14:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Fri 18 Dec 2026 15:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Making money at honest fills (paper): no row yet. Trading on paper but not up yet: Football, Horse racing (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
@@ -12,7 +12,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - honest tests, last 7 days: 41
 - plans on paper: 27 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 19 of 30 on 3 days (Staged First Goal)
-- pounds a month at honest fills: -£2,341 (76 bets in 2 d)
+- pounds a month at honest fills: -£2,296 (76 bets in 2 d)
 - days since anyone worked on it: 0 (2026-12-18, session know853)
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-20
 
@@ -22,8 +22,8 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - fair price / signal: calibrated: horse racing beats 0/level 55/worse 74
 - honest tests, last 7 days: 4
 - plans on paper: 3 frozen on the trader (2 waiting: engine not built); 4 older paper rules
-- live honest paper bets: 59 of 30 on 3 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: -£1,262 (59 bets in 2 d)
+- live honest paper bets: 64 of 30 on 3 days (Racing In-Running Place Lag)
+- pounds a month at honest fills: -£1,132 (64 bets in 2 d)
 - days since anyone worked on it: 0 (2026-12-18, session know853)
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-20
 
@@ -116,7 +116,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-20
 
 **Snooker**
-- one-second days: 0; fixtures only (317 in 30 d), no prices
+- one-second days: 0; fixtures only (309 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
@@ -148,7 +148,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - days since anyone worked on it: 0 (2026-12-18, desk report)
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-18
 
-**Boxing and MMA**
+**Boxing and MMA** · desk: Boxing and MMA, 18 Dec 2026: nothing live, £0 a month. Today showed the fights ARE already recorded second by second (since 3 Dec), and fight results are now paired to Betfair: 25 of 30 fights, 0 wrong.
 - one-second days: 0; fixtures only (41 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
@@ -156,8 +156,8 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
-- days since anyone worked on it: 0 (2026-12-18, session desk_boxing)
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-18
+- days since anyone worked on it: 0 (2026-12-18, desk report)
+- next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-18
 
 **Volleyball** · desk: Volleyball: nothing live, £0 a month (no bets yet, so count-once, the nightly re-test and the no-lay-at-5.0 rule have nothing to act on yet); no goal signal used (volleyball has no goals: its live reading will be the point and set score, recorder started today) and no fair price used (none built yet: it comes from the paired set scores and form at step d); the page was wrong that we hold no prices: every volleyball price change has been recorded since 3 Dec (32 matches, 77,314 changes), and today 258 Champions League matches back to Sep 2024 were paired to outside results with set scores, 0 wrong.
 - one-second days: 0; fixtures only (63 in 30 d), no prices
@@ -181,7 +181,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - days since anyone worked on it: 0 (2026-12-18, desk report)
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-18
 
-**Smarkets (exchange)**
+**Smarkets (exchange)** · desk: Smarkets desk, 18 Dec 2026: nothing live and £0 a month. Since 14:35 UTC today Smarkets in-play prices (best two prices and the money waiting on each side) are recorded every 4-6 seconds instead of every 15-60. That is the fastest Smarkets' public limits allow; true one-second is not possible on them.
 - one-second days: 0; snapshots every 15-60 s, not one-second
 - outside data paired: n/a: exchange row (facts sit on the sport rows)
 - fair price / signal: no
@@ -189,8 +189,8 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
-- days since anyone worked on it: 10 (2026-12-08, session chaser_asset_xx_smarkets) **STALE**
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-18
+- days since anyone worked on it: 0 (2026-12-18, desk report)
+- next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-18
 
 **Matchbook (exchange)**
 - one-second days: 0; snapshots every 15-60 s, not one-second
