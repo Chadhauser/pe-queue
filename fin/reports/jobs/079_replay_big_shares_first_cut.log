@@ -1,0 +1,7 @@
+A rows 1134804 symbols 105 days 1561 2020-08-10 to 2026-11-13
+universe A_pre: searched 2020-08-10 to 2025-12-17 (1334 days) | ways tested 217530 | frozen list 253 | judged once on 2025-12-18 to 2026-11-13 (227 days) at +20.0 real charge | CLEAR 0 | by luck about 5.8
+  frozen list, held-back year: positive after charges 3 | negative 250 | median kept -23.1
+Empty DataFrame
+Columns: [at, facts, do, hold, net_bps, t, post_trades, post_days, post_net_bps, post_h1, post_h2, post_t, post_trades_month, post_days_month]
+Index: []
+exit=0 secs=513
