@@ -1,9 +1,9 @@
 **Every row has had work in the last 3 days.** Idea cards past their date: none.
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Sat 19 Dec 2026 17:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Sat 19 Dec 2026 18:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
-Making money at honest fills (paper): Horse racing +£720 a month (99 bets in 3 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
+Making money at honest fills (paper): Horse racing +£739 a month (100 bets in 3 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
 **Football** · desk: Football, 19 Dec 2026: nothing live for money; paper is -£1,833 a month at honest fills (113 bets in 3 days, portfolio row), and today I found that the ten-day lock has frozen the goal check every "score level" plan needs, so Second-Half Goal At 60 (and the other plans that need every goal) cannot start counting until that is fixed. Must-have 7 does not apply (no new bet priced); must-have 6: last night's back-test ran but only to 17 Dec, because the lock blocked the 18 Dec build.
 - one-second days: 16 (from 2026-12-04)
@@ -11,8 +11,8 @@ Making money at honest fills (paper): Horse racing +£720 a month (99 bets in 3 
 - fair price / signal: calibrated: goal signal beats 53/level 22/worse 1; fair price beats 1/level 58/worse 8
 - honest tests, last 7 days: 41
 - plans on paper: 28 frozen on the trader (1 waiting: engine not built); 17 older paper rules
-- live honest paper bets: 41 of 30 on 4 days (Back Over 2.5 Early Trade First Goal)
-- pounds a month at honest fills: -£3,346 (202 bets in 3 d)
+- live honest paper bets: 42 of 30 on 4 days (Back Over 2.5 Early Trade First Goal)
+- pounds a month at honest fills: -£3,384 (206 bets in 3 d)
 - days since anyone worked on it: 0 (2026-12-19, desk report)
 - ideas open: 50 (ideas/football.md)
 - next attempt due: 2026-12-19 (FB-30)
@@ -23,9 +23,9 @@ Making money at honest fills (paper): Horse racing +£720 a month (99 bets in 3 
 - outside data paired: GB/IE 100%, overseas 84%
 - fair price / signal: calibrated: horse racing beats 0/level 55/worse 74
 - honest tests, last 7 days: 4
-- plans on paper: 3 frozen on the trader (2 waiting: engine not built); 4 older paper rules
-- live honest paper bets: 99 of 30 on 4 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: +£720 (99 bets in 3 d)
+- plans on paper: 4 frozen on the trader (2 waiting: engine not built); 4 older paper rules
+- live honest paper bets: 100 of 30 on 4 days (Racing In-Running Place Lag)
+- pounds a month at honest fills: +£739 (100 bets in 3 d)
 - days since anyone worked on it: 0 (2026-12-19, desk report)
 - ideas open: 15 (ideas/racing.md)
 - next attempt due: 2026-12-21 (RC-01)
@@ -46,7 +46,7 @@ Making money at honest fills (paper): Horse racing +£720 a month (99 bets in 3 
 
 **Tennis**
 - one-second days: 16 (from 2026-12-04)
-- outside data paired: singles 98%, doubles 26%
+- outside data paired: singles 98%, doubles 25%
 - fair price / signal: calibrated: tennis beats 1/level 68/worse 7
 - honest tests, last 7 days: 0
 - plans on paper: 1 frozen on the trader (1 waiting: engine not built)
@@ -162,7 +162,7 @@ Making money at honest fills (paper): Horse racing +£720 a month (99 bets in 3 
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-19
 
 **Ice hockey** · desk: Ice hockey: nothing live, worth £0; prices are already recorded second by second (227 games since 4 Dec) and today every NHL game (111 of 111) was paired to the NHL's own result feed with 0 wrong pairs; no test, no plan yet.
-- one-second days: 0; fixtures only (430 in 30 d), no prices
+- one-second days: 0; fixtures only (423 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
