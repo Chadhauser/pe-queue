@@ -79,3 +79,9 @@ Game replay, learn by back-testing games. Opened 19 Dec. Check passed 19 Dec. Le
 
 ## What I need from you
 One yes/no: may I void the 52 judging tickets for 16–17 Dec (26 plans × 2 days) and judge those two days once more on every game? Only the check games were read. Your lock says no re-judging, so it's your call.
+
+## WHAT LANDED OVERNIGHT (written by the program, Sat 19 Dec 20:41 UTC; it rewrites this section every 30 minutes until all is in)
+
+**Learning set:** still running (first days not finished).
+
+Existing plans' judging on locked days: still running.
