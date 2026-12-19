@@ -1,5 +1,3 @@
-MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
-
 Greyhounds, 19 Dec 2026: nothing live, £0 a month; the dogs' win-leads-place pair was tested on the honest fills and loses at the money really there (about £7 a bet), so the next try is resting our own place offer by 24 Dec.
 Must-haves: "out of the traps / in play" readings do not apply at the dogs: Betfair never turns British and Irish greyhound markets in play (0 in-play rows on 1,497 races, 3-9 Dec). Everything here is before the off.
 1. Data to trade: the entry comes from the win price moving at that second (20-25% in 2 s), and the place price is read against it at the same second; not a fixed rule.
