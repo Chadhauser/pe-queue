@@ -1,0 +1,31 @@
+gauntlet tests: 8/8 PASS
+trades: searched years 1868, held-back year 568 | on shares the firm lends: 997 and 214 | distinct shares held-back 156
+by year, all shares, at official prices, after 0.40%: {2021: (544, 0.37), 2022: (249, -0.06), 2023: (134, 0.09), 2024: (294, 0.61), 2025: (665, 0.86), 2026: (550, 0.82)}
+by year, shares the firm lends: {2021: (355, 0.57), 2022: (155, -0.33), 2023: (66, -0.54), 2024: (158, 1.27), 2025: (270, 0.18), 2026: (207, 0.35)}
+GAUNTLET: at the official open and close, 0.40% allowance: FAILED
+  PASS  1 searched years, shares the account accepts, after charges: 997 trades, +0.38% a trade
+  PASS  2 held-back year, shares the account accepts, after charges: 214 trades, +0.28% a trade
+  PASS  3 searched years from 2022 on (the first year flatters: dead shares are only in the early data): 642 trades, +0.27% a trade
+  FAIL  4 no single day gives more than a fifth of the held-back profit: best day +47.2 of +59.8 points (79%)
+  FAIL  5 held-back year without its best 1% of trades: -0.01% a trade without the best 3
+  FAIL  6 held-back year without its best 10 days: -0.93% a trade on the other 92 days
+  FAIL  7 reshuffling the held-back days: fewer than 5% of reshuffles lose: 31% lose; range -0.86% to +1.51%
+  PASS  8 trades often enough for the paper gate (30 trades on 10 days a quarter): quietest full quarter: 37 trades on 20 days
+  FAIL  9 neighbour: fell 10 to 15% in five days (not 15%+): 372 trades, -0.47% a trade (held-back, accepted shares)
+  FAIL  9 neighbour: up 10 to 20% over twenty days (not 20%+): 165 trades, -0.99% a trade (held-back, accepted shares)
+  PASS  9 neighbour: fell 20% or more in five days: 103 trades, +0.21% a trade (held-back, accepted shares)
+  PASS  9 neighbour: up 30% or more over twenty days: 143 trades, +0.64% a trade (held-back, accepted shares)
+quotes found for 1093 of 1114 trades (fetched 1114) | minutes 14.4
+held-back: gap between bid and offer half a minute after the open: average 1.40%, typical 0.94% | before the close: average 0.26%, typical 0.11%
+held-back, same trades: at official open and close +0.64% before charges | sold at the bid 09:30:30, bought at the offer 15:59:20: -0.48% | the bid at 09:30:30 against the official open: -0.00 (see next line)
+searched sample, same trades: official +0.79% | at real quotes +0.21%
+GAUNTLET: at the real bid and offer, 0.20% spread bet charge (searched years = a sample of 900): FAILED
+  PASS  1 searched years, shares the account accepts, after charges: 882 trades, +0.01% a trade
+  FAIL  2 held-back year, shares the account accepts, after charges: 211 trades, -0.68% a trade
+  FAIL  3 searched years from 2022 on (the first year flatters: dead shares are only in the early data): 561 trades, -0.07% a trade
+  FAIL  4 no single day gives more than a fifth of the held-back profit: best day +43.8 of -143.1 points (nan%)
+  FAIL  5 held-back year without its best 1% of trades: -0.98% a trade without the best 3
+  FAIL  6 held-back year without its best 10 days: -1.88% a trade on the other 90 days
+  FAIL  7 reshuffling the held-back days: fewer than 5% of reshuffles lose: 87% lose; range -1.77% to +0.50%
+  PASS  8 trades often enough for the paper gate (30 trades on 10 days a quarter): quietest full quarter: 37 trades on 20 days
+exit=0 secs=869
