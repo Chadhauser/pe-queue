@@ -3,185 +3,189 @@ PAPER ONLY: nothing here places a bet. Betfair event 36432659; Betfair lists LA 
 How our expected goals is built (first version): every minute the goal signal gives the chance of a goal in the next 10 minutes and which side is likelier to score it; we turn that into goals per minute and add it up per team since kick-off. The market's figure is the same sum from the next goal line's price, spread over the minutes by the usual timing of goals. Not yet scored against real goals.
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 
-**Bottom line (21:42 UK):** LA ST Pierre De Milizac 0 Paris St-G 2 (+2 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.09-0.79, the market's 0.89-3.90. The live trader: 1 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (a goal's side has been unknown for 5206 seconds).
+**Bottom line (21:43 UK):** LA ST Pierre De Milizac 0 Paris St-G 4 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.09-0.79, the market's 0.91-3.97. The live trader: 1 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-2 (+2 side unknown), it is 0-4; SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void.
 
-### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: a goal's side has been unknown for 5206 seconds (21:42 UK, minute 87)
-**Score:** LA ST Pierre De Milizac 0 Paris St-G 2 (+2 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (a goal's side has been unknown for 5206 seconds).
-**Goal signal:** no fresh reading for this game (newest 57 seconds old); the price says 44% for the next 10 minutes.
-**Fair price v market:** LA ST Pierre De Milizac 0% v 0%, draw 0% v 0%, Paris St-G 100% v 99%; over 4.5 goals 0% v 44%
+### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: LA ST Pierre De Milizac 0-4 Paris St-G (we showed 0-2 (+2 side unknown)); SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void (21:43 UK, minute 88)
+**Score:** LA ST Pierre De Milizac 0 Paris St-G 4 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 63 seconds old); the price says 40% for the next 10 minutes.
+**Fair price v market:** LA ST Pierre De Milizac 0% v 0%, draw 0% v 0%, Paris St-G 100% v 99%; over 4.5 goals 16% v 40%
 **Form:** the form book has no row for this game
-**Our expected goals:** LA ST Pierre De Milizac 0.09, Paris St-G 0.79 (score 0-2; the market's prices summed to 0.89 and 3.90 over the same minutes)
+**Our expected goals:** LA ST Pierre De Milizac 0.09, Paris St-G 0.79 (score 0-4; the market's prices summed to 0.91 and 3.97 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** OPEN: Late Goal 78 on Over 3.5 Goals, in at 1.54; now no price if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 3.5 Goals at 1.54 (Late Goal 78, card: watch, paper only); the instruction is 377 seconds old.**
+**If you were trading this by hand, this is the moment and the price: BACK Over 3.5 Goals at 1.54 (Late Goal 78, card: watch, paper only); the instruction is 444 seconds old.**
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 86' ? v 47% (0-2)
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 24 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 87' ? v 44% (0-2) goal pending; 87' ? v 42% goal pending
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 22 open, 2 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: a goal's side has been unknown for 5206 seconds (21:42 UK, minute 87)
+**Score:** LA ST Pierre De Milizac 0 Paris St-G 2 (+2 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (a goal's side has been unknown for 5206 seconds).
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: GOAL 4: LA ST Pierre De Milizac 0-2 Paris St-G (21:40 UK, minute 85)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 2 (+2 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 13 seconds old); the price says 45% for the next 10 minutes.
-**Fair price v market:** LA ST Pierre De Milizac 0% v 0%, draw 0% v 0%, Paris St-G 100% v 99%; over 4.5 goals 0% v 45%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: clock page, minute 85 (21:40 UK, minute 85)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 2 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 5 seconds old); the price says 51% for the next 10 minutes.
-**Fair price v market:** LA ST Pierre De Milizac 0% v 0%, draw 0% v 0%, Paris St-G 100% v 99%; over 3.5 goals 3% v 51%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: Late Goal 78 IN: BACK Over 3.5 Goals at 1.54 (watching only) (21:35 UK, minute 81)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 2 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 32 seconds old); the price says 49% for the next 10 minutes.
-**Fair price v market:** LA ST Pierre De Milizac 0% v 0%, draw 0% v 0%, Paris St-G 100% v 99%; over 3.5 goals 6% v 62%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: clock page, minute 80 (21:35 UK, minute 80)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 2 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 62 seconds old); the price says 53% for the next 10 minutes.
-**Fair price v market:** LA ST Pierre De Milizac 0% v 0%, draw 0% v 0%, Paris St-G 100% v 99%; over 3.5 goals 6% v 66%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: clock page, minute 75 (21:30 UK, minute 75)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 2 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 62 seconds old); the price says 52% for the next 10 minutes.
-**Fair price v market:** LA ST Pierre De Milizac 0% v 0%, draw 0% v 0%, Paris St-G 100% v 99%; over 3.5 goals 11% v 75%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: clock page, minute 70 (21:25 UK, minute 70)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 2 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 4 seconds old); the price says 44% for the next 10 minutes.
-**Fair price v market:** LA ST Pierre De Milizac 0% v 0%, draw 1% v 0%, Paris St-G 99% v 99%; over 3.5 goals 16% v 74%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: clock page, minute 65 (21:20 UK, minute 65)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 2 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 65 seconds old); the price says 52% for the next 10 minutes.
-**Fair price v market:** LA ST Pierre De Milizac 0% v 0%, draw 1% v 0%, Paris St-G 99% v 99%; over 3.5 goals 22% v 87%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: clock page, minute 60 (21:15 UK, minute 60)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 2 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 65 seconds old); the price says 50% for the next 10 minutes.
-**Fair price v market:** LA ST Pierre De Milizac 0% v 0%, draw 1% v 0%, Paris St-G 99% v 99%; over 3.5 goals 28% v 90%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: clock page, minute 55; BOTH WAYS no trade: the price is fair -> no reading (21:14 UK, minute 59)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 2 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 11 seconds old); the price says 52% for the next 10 minutes.
-**Fair price v market:** LA ST Pierre De Milizac 0% v 0%, draw 1% v 0%, Paris St-G 99% v 99%; over 3.5 goals 29% v 91%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: GOAL 3 to Paris St-G: LA ST Pierre De Milizac 0-2 Paris St-G (21:11 UK, minute 53)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 2 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total normal 31% (the price says 48%); LA ST Pierre De Milizac quiet 3% (price 10%); Paris St-G quiet 28% (price 37%). Reading 42 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 0% v 0%, draw 1% v 0%, Paris St-G 99% v 99%; over 3.5 goals 36% v 92%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (21:11 UK, minute 53)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total normal 31% (the price says 54%); LA ST Pierre De Milizac quiet 3% (price 10%); Paris St-G quiet 28% (price 43%). Reading 12 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 7% v 0%, Paris St-G 91% v 99%; over 2.5 goals 54% v 95%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: clock page, minute 50; BOTH WAYS no trade: the price is fair -> no-goal side on (21:09 UK, minute 51)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total normal 30% (the price says 50%); LA ST Pierre De Milizac quiet 3% (price 10%); Paris St-G quiet 27% (price 40%). Reading 8 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 7% v 0%, Paris St-G 91% v 99%; over 2.5 goals 57% v 93%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (21:04 UK, minute 46)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total normal 27% (the price says 47%); LA ST Pierre De Milizac quiet 2% (price 9%); Paris St-G quiet 25% (price 38%). Reading 13 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 7% v 0%, Paris St-G 92% v 99%; over 2.5 goals 63% v 95%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (21:03 UK, minute 45)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 5% (the price says 43%); LA ST Pierre De Milizac quiet 0% (price 7%); Paris St-G quiet 4% (price 36%). Reading 12 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 6% v 0%, Paris St-G 93% v 99%; over 2.5 goals 62% v 94%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:58 UK, minute 45)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 5% (the price says 44%); LA ST Pierre De Milizac quiet 1% (price 7%); Paris St-G quiet 5% (price 37%). Reading 11 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 6% v 0%, Paris St-G 93% v 99%; over 2.5 goals 62% v 94%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:53 UK, minute 45)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 5% (the price says 44%); LA ST Pierre De Milizac quiet 0% (price 7%); Paris St-G quiet 5% (price 37%). Reading 9 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 6% v 0%, Paris St-G 93% v 99%; over 2.5 goals 62% v 94%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: HALF-TIME LA ST Pierre De Milizac 0-1 Paris St-G (20:48 UK, minute 45)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 5% (the price says 44%); LA ST Pierre De Milizac quiet 0% (price 7%); Paris St-G quiet 4% (price 37%). Reading 8 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 6% v 1%, Paris St-G 93% v 99%; over 2.5 goals 62% v 94%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: clock page, minute 45 (20:46 UK, minute 45)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 4% (the price says 44%); LA ST Pierre De Milizac quiet 0% (price 7%); Paris St-G quiet 4% (price 37%). Reading 15 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 6% v 1%, Paris St-G 93% v 99%; over 2.5 goals 62% v 94%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:46 UK, minute 43)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 8% (the price says 52%); LA ST Pierre De Milizac quiet 1% (price 9%); Paris St-G quiet 7% (price 43%). Reading 67 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 5% v 1%, Paris St-G 94% v 99%; over 2.5 goals 69% v 94%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: clock page, minute 40 (20:41 UK, minute 41)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 14% (the price says 53%); LA ST Pierre De Milizac quiet 1% (price 9%); Paris St-G quiet 13% (price 44%). Reading 6 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 5% v 1%, Paris St-G 94% v 99%; over 2.5 goals 70% v 96%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (20:39 UK, minute 39)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 16% (the price says 54%); LA ST Pierre De Milizac quiet 2% (price 9%); Paris St-G quiet 15% (price 45%). Reading 8 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 5% v 1%, Paris St-G 94% v 99%; over 2.5 goals 72% v 97%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: clock page, minute 35 (20:37 UK, minute 37)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 19% (the price says 49%); LA ST Pierre De Milizac quiet 2% (price 8%); Paris St-G quiet 17% (price 41%). Reading 9 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 5% v 1%, Paris St-G 94% v 99%; over 2.5 goals 74% v 95%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: GOAL 2 to Paris St-G: LA ST Pierre De Milizac 0-1 Paris St-G (20:36 UK, minute 34)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 22% (the price says 35%); LA ST Pierre De Milizac quiet 2% (price 6%); Paris St-G quiet 20% (price 29%). Reading 45 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 5% v 1%, Paris St-G 94% v 99%; over 2.5 goals 76% v 94%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 24% crossed above the no-goal side's break-even (9%) (20:35 UK, minute 34)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 0 (+1 goal, side not yet known) — GOAL PENDING (markets suspended or the score feed is ahead of Betfair's settlement)
 **Goal signal, next 10 minutes:** total quiet 24% (the price says 43%); LA ST Pierre De Milizac quiet 2% (price 6%); Paris St-G quiet 22% (price 37%). Reading 38 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 5% v 0%, draw 14% v 1%, Paris St-G 81% v 99%; over 1.5 goals 76% v 98%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back Under 4.25 (Goal Lines) (20:34 UK, minute 32)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 0 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 26% (the price says 42%); LA ST Pierre De Milizac quiet 3% (price 6%); Paris St-G quiet 23% (price 36%). Reading 37 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 5% v 0%, draw 13% v 1%, Paris St-G 82% v 99%; over 1.5 goals 78% v 98%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: clock page, minute 30; BOTH WAYS no trade: the price is fair -> no-goal side on (20:31 UK, minute 30)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 0 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 26% (the price says 41%); LA ST Pierre De Milizac quiet 3% (price 6%); Paris St-G quiet 23% (price 35%). Reading 18 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 5% v 0%, draw 13% v 1%, Paris St-G 82% v 99%; over 1.5 goals 79% v 98%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: lay Over 3 (Goal Lines) (20:29 UK, minute 28)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 0 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 24% (the price says 40%); LA ST Pierre De Milizac quiet 2% (price 6%); Paris St-G quiet 21% (price 34%). Reading 46 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 5% v 1%, draw 12% v 1%, Paris St-G 83% v 99%; over 1.5 goals 80% v 98%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: clock page, minute 25; BOTH WAYS no-goal side on -> no trade: the price is fair (20:26 UK, minute 26)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 0 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 27% (the price says 43%); LA ST Pierre De Milizac quiet 3% (price 6%); Paris St-G quiet 24% (price 37%). Reading 18 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 4% v 1%, draw 12% v 1%, Paris St-G 84% v 99%; over 1.5 goals 82% v 99%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back 0 - 1 (Half Time Score) (20:25 UK, minute 23)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 0 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 28% (the price says 42%); LA ST Pierre De Milizac quiet 4% (price 6%); Paris St-G quiet 24% (price 36%). Reading 55 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 4% v 1%, draw 11% v 1%, Paris St-G 84% v 99%; over 1.5 goals 83% v 99%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: clock page, minute 20; BOTH WAYS no reading -> no-goal side on (20:22 UK, minute 21)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 0 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 27% (the price says 41%); LA ST Pierre De Milizac quiet 3% (price 6%); Paris St-G quiet 24% (price 35%). Reading 24 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 4% v 1%, draw 11% v 1%, Paris St-G 85% v 99%; over 1.5 goals 84% v 99%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:20 UK, minute 19)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 0 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 22% (the price says 40%); LA ST Pierre De Milizac quiet 2% (price 6%); Paris St-G quiet 20% (price 34%). Reading 74 seconds old.
-**Fair price v market:** LA ST Pierre De Milizac 4% v 1%, draw 10% v 1%, Paris St-G 86% v 99%; over 1.5 goals 85% v 99%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 88 are void** (we showed 0-2 (+2 side unknown); Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: GOAL 1: LA ST Pierre De Milizac 0-0 Paris St-G (20:15 UK, minute 15)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 0 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 71 seconds old); the price says 31% for the next 10 minutes.
-**Fair price v market:** LA ST Pierre De Milizac 4% v 1%, draw 10% v 2%, Paris St-G 86% v 99%; over 1.5 goals 87% v 96%
 
 ### WHAT CHANGED: clock page, minute 15 (20:15 UK, minute 15)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 0 (confirmed by Betfair's goal-line markets)
