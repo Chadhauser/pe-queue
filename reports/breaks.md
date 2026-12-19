@@ -740,3 +740,4 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 - 2026-12-18T19:55 fin: bigger-company gap-up short (GB) re-priced at 09:32 from minute bars: lendable shares after 0.30 percent keep +0.36 searched / +0.43 held-back a trade; built with tests, NOT switched on; second independent audit running (jobs 150-179). Job fin 097-098.
 
 - 2026-12-18T21:00 fin: SECOND INDEPENDENT AUDIT (jobs 150-158) of the bigger-company gap-up short: sums reproduce, Yahoo agrees 180 of 180, but sold at the real bid at 09:32 the lendable held-back figure is about -0.21 percent a trade; one day carries 58 percent of the profit. GB never switched on. Audit standard extended (cost at bid/offer from quotes; no day over a fifth of profit). Only the bounce remains on paper, to 200 on Peter order.
+2026-12-19T02:20 BREAK: racing silent 6 hours on stream_ticks;
