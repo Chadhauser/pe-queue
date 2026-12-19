@@ -3,25 +3,30 @@ PAPER ONLY: nothing here places a bet. Betfair event 36432659; Betfair lists LA 
 How our expected goals is built (first version): every minute the goal signal gives the chance of a goal in the next 10 minutes and which side is likelier to score it; we turn that into goals per minute and add it up per team since kick-off. The market's figure is the same sum from the next goal line's price, spread over the minutes by the usual timing of goals. Not yet scored against real goals.
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 
-**Bottom line (20:36 UK):** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets). Our expected goals 0.05-0.40, the market's 0.25-1.41. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (20:37 UK):** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets). Our expected goals 0.06-0.46, the market's 0.27-1.53. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: clock page, minute 35 (20:37 UK, minute 37)
+**Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 19% (the price says 49%); LA ST Pierre De Milizac quiet 2% (price 8%); Paris St-G quiet 17% (price 41%). Reading 9 seconds old.
+**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 5% v 1%, Paris St-G 94% v 99%; over 2.5 goals 74% v 95%
+**Form:** the form book has no row for this game
+**Our expected goals:** LA ST Pierre De Milizac 0.06, Paris St-G 0.46 (score 0-1; the market's prices summed to 0.27 and 1.53 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 2.5 goals at 34.00, £50.00; pulled the offer on under 2.5 goals at 34.00 (reading changed), nothing matched; rested an offer to back under 2.5 goals at 34.00, £50.00. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid -£7.06 a minute over the last 5 (-32 ticks, 10.00 to 34.00); a goal would have cost -£50.00. The goal side made £0.73 a minute in drift; a goal would have paid +£7.35. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- under 3.5 / over 3.5 goals: no goal paid -£7.94 a minute over the last 5 (-64 ticks, 3.50 to 17.00); a goal would have cost -£44.85. The goal side lost £0.40 a minute in drift; a goal would have paid +£16.49. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 20 in 100.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 49%; we say 19%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 29 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: GOAL 2 to Paris St-G: LA ST Pierre De Milizac 0-1 Paris St-G (20:36 UK, minute 34)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 22% (the price says 35%); LA ST Pierre De Milizac quiet 2% (price 6%); Paris St-G quiet 20% (price 29%). Reading 45 seconds old.
 **Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 5% v 1%, Paris St-G 94% v 99%; over 2.5 goals 76% v 94%
-**Form:** the form book has no row for this game
-**Our expected goals:** LA ST Pierre De Milizac 0.05, Paris St-G 0.40 (score 0-1; the market's prices summed to 0.25 and 1.41 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** pulled the offer on under 1.5 goals at 40.00 (markets suspended), nothing matched. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£0.49 a minute over the last 5 (1 ticks, 42.00 to 40.00); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£1.47. Break-even: the no-goal side if a goal comes less than 9 in 100 in 10 minutes, the goal side if more than always.
-- under 2.5 / over 2.5 goals: no goal paid +£1.89 a minute over the last 5 (7 ticks, 10.50 to 8.80); a goal would have cost -£36.88. The goal side lost £0.17 a minute in drift; a goal would have paid +£4.76. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 9 times in 100; the market says 43%; we say 24%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 28 open, 1 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 24% crossed above the no-goal side's break-even (9%) (20:35 UK, minute 34)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 0 (+1 goal, side not yet known) — GOAL PENDING (markets suspended or the score feed is ahead of Betfair's settlement)
