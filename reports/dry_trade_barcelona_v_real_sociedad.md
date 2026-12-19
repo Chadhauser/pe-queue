@@ -3,43 +3,48 @@ PAPER ONLY: nothing here places a bet. Betfair event 36409841; Betfair lists Bar
 How our expected goals is built (first version): every minute the goal signal gives the chance of a goal in the next 10 minutes and which side is likelier to score it; we turn that into goals per minute and add it up per team since kick-off. The market's figure is the same sum from the next goal line's price, spread over the minutes by the usual timing of goals. Not yet scored against real goals.
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 
-**Bottom line (20:46 UK):** Barcelona 1 Real Sociedad 0 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets). Our expected goals 0.92-0.28, the market's 1.41-0.41. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.72. Both ways now: no-goal side on.
+**Bottom line (20:47 UK):** Barcelona 1 Real Sociedad 0 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets). Our expected goals 0.93-0.28, the market's 1.44-0.42. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.72. Both ways now: no-goal side on.
+
+### WHAT CHANGED: less obvious market newly marked: back 3 - 1 (Correct Score) (20:47 UK, minute 43)
+**Score:** Barcelona 1 Real Sociedad 0 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 6% (the price says 45%); Barcelona quiet 4% (price 35%); Real Sociedad quiet 2% (price 10%). Reading 33 seconds old.
+**Fair price v market:** Barcelona 90% v 88%, draw 8% v 9%, Real Sociedad 2% v 3%; over 2.5 goals 69% v 91%
+**Form:** the form book has no row for this game
+**Our expected goals:** Barcelona 0.93, Real Sociedad 0.28 (score 1-0; the market's prices summed to 1.44 and 0.42 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry; open now +£4.26 at the real price. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now +£4.26 at the real price. Game total -£0.72.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£12.47 a minute over the last 5 (23 ticks, 25.00 to 11.00); a goal would have cost -£50.00. The goal side lost £0.45 a minute in drift; a goal would have paid +£2.94. Break-even: the no-goal side if a goal comes less than 71 in 100 in 10 minutes, the goal side if more than 61 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£6.69 a minute over the last 5 (30 ticks, 5.30 to 3.15); a goal would have cost -£25.91. The goal side lost £0.61 a minute in drift; a goal would have paid +£12.36. Break-even: the no-goal side if a goal comes less than 72 in 100 in 10 minutes, the goal side if more than 33 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 71 times in 100; the market says 45%; we say 6%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 43' 6% v 45% (1-0)
+  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 36 open, 16 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 2 - 0 (current score): back/lay 10.50/11.50 now, 6.80/250.00 5 minutes ago; one quiet minute +£203.24 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £2 at our resting price, £150 to take; should be 10.99 from the busy markets (behind by 0 steps).
+  - Correct score 3 - 0 (Barcelona scores next): back/lay 7.20/8.60 now, 1.04/1000.00 5 minutes ago; one quiet minute +£1,129.73 per £50 backed; a goal now -£23.68; gap 7 steps; money waiting £4 at our resting price, £16 to take; should be 8.31 from the busy markets (behind by 2 steps).
+  - Correct score 2 - 1 (Real Sociedad scores next): back/lay 9.40/10.00 now, 1.04/980.00 5 minutes ago; one quiet minute +£950.60 per £50 backed; a goal now -£35.10; gap 3 steps; money waiting £1 at our resting price, £1 to take; should be 10.22 from the busy markets (behind by 2 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 7 s. Offers rested at the true price inside the gap: 1 placed, 0 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Goal Lines: back Over 6.5 at 12.00: +£6.23 on £50 (+12.5p per £1), quiet minute -, gap 4 steps, money £80, implied 10.48**
+    - **First Half Goals 2.5: lay Under 2.5 Goals at 1.25: +£2.95 on £50 (+5.9p per £1), quiet minute -£1.29, gap 1 steps, money £156, implied 1.34**
+    - **First Half Goals 3.5: back Over 3.5 Goals at 38.00: +£1.81 on £6 (+29.0p per £1), quiet minute -, gap - steps, money £6, implied 28.89**
+    - **Correct Score: back Any Other Home Win at 2.90: +£1.45 on £20 (+7.3p per £1), quiet minute -£2.46, gap 6 steps, money £20, implied 2.67**
+    - **Over/Under 7.5 Goals: back Over 7.5 Goals at 40.00: +£0.87 on £2 (+39.1p per £1), quiet minute -£6.02, gap 2 steps, money £2, implied 28.19**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 11.50: +£0.81 on £10 (+7.8p per £1), quiet minute +£77.31, gap 4 steps, money £10, implied 10.48**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 5.10: +£0.21 on £2 (+10.7p per £1), quiet minute +£11.98, gap 3 steps, money £2, implied 4.53**
+    - **Half Time Score: lay 2 - 0 at 1.27: +£0.18 on £4 (+4.4p per £1), quiet minute -£2.10, gap 3 steps, money £4, implied 1.34**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 2.38: +£0.02 on £2 (+1.0p per £1), quiet minute +£0.46, gap 8 steps, money £2, implied 2.33**
+    - Over/Under 3.5 Goals: back Over 3.5 Goals at 1.45: -£0.01 on £2 (-0.4p per £1), quiet minute +£2.20, gap 2 steps, money £2, implied 1.45
+    - Asian Handicap: lay Real Sociedad +2.25 at 1.98: -£0.03 on £2 (-1.7p per £1), quiet minute -, gap 27 steps, money £2, implied 1.96
+    - Match Odds: back Real Sociedad at 29.00: -£0.07 on £9 (-0.7p per £1), quiet minute +£26.95, gap 2 steps, money £9, implied 28.65
+  - Break-even, back 3 - 1 (Correct Score): pays if a goal comes less than 100 in 100; the market says 37 in 100; we say 6 in 100.
+  - Break-even, back 3 - 0 (Correct Score): pays if a goal comes less than 100 in 100; the market says 37 in 100; we say 6 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back 3 - 1 (Correct Score) at 8.0 for £5, £15 queued ahead, £0 matched; last trade: back 3 - 0 (Correct Score) 9.4 out 1000.0 -£8.51 (the side flipped). Running total -£9.35 on 6 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Draw (Real Sociedad +2) (20:46 UK, minute 42)
 **Score:** Barcelona 1 Real Sociedad 0 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 7% (the price says 44%); Barcelona quiet 5% (price 34%); Real Sociedad quiet 2% (price 10%). Reading 26 seconds old.
 **Fair price v market:** Barcelona 90% v 88%, draw 8% v 9%, Real Sociedad 2% v 3%; over 2.5 goals 69% v 90%
-**Form:** the form book has no row for this game
-**Our expected goals:** Barcelona 0.92, Real Sociedad 0.28 (score 1-0; the market's prices summed to 1.41 and 0.41 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry; open now +£4.26 at the real price. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now +£4.26 at the real price. Game total -£0.72.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£6.66 a minute over the last 5 (16 ticks, 21.00 to 12.50); a goal would have cost -£50.00. The goal side lost £0.36 a minute in drift; a goal would have paid +£2.94. Break-even: the no-goal side if a goal comes less than 57 in 100 in 10 minutes, the goal side if more than 55 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£4.61 a minute over the last 5 (22 ticks, 5.00 to 3.40); a goal would have cost -£30.00. The goal side lost £1.25 a minute in drift; a goal would have paid +£7.13. Break-even: the no-goal side if a goal comes less than 61 in 100 in 10 minutes, the goal side if more than 64 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 57 times in 100; the market says 45%; we say 7%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 40' 14% v 45% (1-0); 41' 10% v 46%; 42' 7% v 45%
-  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 36 open, 16 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 2 - 0 (current score): back/lay 11.50/12.00 now, 20.00/22.00 5 minutes ago; one quiet minute +£8.17 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £740 at our resting price, £3 to take; should be 11.20 from the busy markets (behind by 1 steps).
-  - Correct score 3 - 0 (Barcelona scores next): back/lay 7.80/8.20 now, 8.20/9.20 5 minutes ago; one quiet minute +£1.20 per £50 backed; a goal now -£25.35; gap 2 steps; money waiting £63 at our resting price, £31 to take; should be 8.39 from the busy markets (behind by 2 steps).
-  - Correct score 2 - 1 (Real Sociedad scores next): back/lay 9.60/10.50 now, 1.04/28.00 5 minutes ago; one quiet minute +£16.33 per £50 backed; a goal now -£34.70; gap 3 steps; money waiting £1,036 at our resting price, £18 to take; should be 10.37 from the busy markets (behind by 1 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 7 s. Offers rested at the true price inside the gap: 1 placed, 0 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 2.5: back Over 2.5 Goals at 4.40: +£9.42 on £44 (+21.4p per £1), quiet minute -£3.33, gap 1 steps, money £44, implied 3.57**
-    - **Real Sociedad Over/Under 2.5 Goals: back Over 2.5 Goals at 12.00: +£6.38 on £50 (+12.8p per £1), quiet minute -, gap - steps, money £91, implied 10.45**
-    - **Goal Lines: back Over 5.5 at 5.10: +£6.37 on £50 (+12.7p per £1), quiet minute -, gap - steps, money £158, implied 4.45**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 5.10: +£3.97 on £31 (+12.7p per £1), quiet minute -£3.75, gap 1 steps, money £31, implied 4.45**
-    - **First Half Goals 3.5: back Over 3.5 Goals at 34.00: +£3.20 on £7 (+45.1p per £1), quiet minute -, gap - steps, money £7, implied 22.97**
-    - **Half Time Score: lay 2 - 0 at 1.30: +£2.93 on £50 (+5.9p per £1), quiet minute -£1.72, gap 2 steps, money £295, implied 1.39**
-    - **Over/Under 7.5 Goals: back Over 7.5 Goals at 38.00: +£2.85 on £8 (+36.6p per £1), quiet minute -£5.83, gap 2 steps, money £8, implied 27.28**
-    - **Correct Score: back Any Other Home Win at 2.94: +£2.64 on £26 (+10.1p per £1), quiet minute -£4.67, gap 3 steps, money £26, implied 2.64**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 2.42: +£1.96 on £50 (+3.9p per £1), quiet minute -£2.56, gap 2 steps, money £55, implied 2.30**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 12.00: +£1.90 on £12 (+15.3p per £1), quiet minute -£4.72, gap 1 steps, money £12, implied 10.21**
-    - **Match Odds: back Real Sociedad at 32.00: +£0.47 on £5 (+9.9p per £1), quiet minute +£44.96, gap 1 steps, money £5, implied 28.56**
-    - **Over/Under 8.5 Goals: back Over 8.5 Goals at 90.00: +£0.23 on £4 (+5.8p per £1), quiet minute -£8.19, gap 13 steps, money £4, implied 83.42**
-  - Break-even, back Draw (Real Sociedad +2): pays if a goal comes less than 100 in 100; the market says 37 in 100; we say 7 in 100.
-  - Break-even, back 3 - 1 (Correct Score): pays if a goal comes less than 85 in 100; the market says 37 in 100; we say 7 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Draw (Real Sociedad +2) at 3.8 for £7, £1000 queued ahead, £0 matched; last trade: back 3 - 0 (Correct Score) 9.4 out 1000.0 -£8.51 (the side flipped). Running total -£9.35 on 6 trades.
 
 ### WHAT CHANGED: clock page, minute 40 (20:44 UK, minute 40)
 **Score:** Barcelona 1 Real Sociedad 0 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
