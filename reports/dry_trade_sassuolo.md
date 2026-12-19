@@ -3,7 +3,35 @@ PAPER ONLY: nothing here places a bet. Betfair event 36409438; Betfair lists Sas
 How our expected goals is built (first version): every minute the goal signal gives the chance of a goal in the next 10 minutes and which side is likelier to score it; we turn that into goals per minute and add it up per team since kick-off. The market's figure is the same sum from the next goal line's price, spread over the minutes by the usual timing of goals. Not yet scored against real goals.
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 
-**Bottom line (14:42 UK):** Sassuolo 0 Parma 1 (confirmed by Betfair's goal-line markets). Our expected goals 0.42-0.23, the market's 0.45-0.28. The live trader: 5 positions on this game (4 counted, the rest watching only), -£44.73 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.92. Both ways now: no trade: the price is fair.
+**Bottom line (14:48 UK):** Sassuolo 0 Parma 1 (confirmed by Betfair's goal-line markets). Our expected goals 0.45-0.24, the market's 0.62-0.38. The live trader: 5 positions on this game (4 counted, the rest watching only), -£61.52 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.92. Both ways now: no trade: the price is fair.
+
+### 14:48 UK, minute 45 (half-time)
+**Score:** Sassuolo 0 Parma 1 (confirmed by Betfair's goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 5% (the price says 30%); Sassuolo quiet 4% (price 19%); Parma quiet 2% (price 11%). Reading 51 seconds old.
+**Fair price v market:** Sassuolo 14% v 25%, draw 27% v 32%, Parma 58% v 43%; over 1.5 goals 72% v 83%
+**Form:** Sassuolo 4 points from last 6, scoring 0.7 and conceding 1.8 a game; Parma 6 points, 1.0 and 1.8. Rating gap +62 to Sassuolo. Rest 7 v 6 days.
+**Our expected goals:** Sassuolo 0.45, Parma 0.24 (score 0-1; the market's prices summed to 0.62 and 0.38 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** pulled the offer on under 1.5 goals at 6.80 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 6.60, £50.00; pulled the offer on under 1.5 goals at 6.60 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 5.90, £50.00. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.92.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- no live line
+- The less obvious markets feed is late (205 s old): not shown, do nothing on it.
+  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 31 open, 14 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+
+### 14:46 UK, minute 45 (minute 45)
+**Score:** Sassuolo 0 Parma 1 (confirmed by Betfair's goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 6% (the price says 32%); Sassuolo quiet 4% (price 20%); Parma quiet 2% (price 11%). Reading 27 seconds old.
+**Fair price v market:** Sassuolo 14% v 26%, draw 27% v 31%, Parma 58% v 43%; over 1.5 goals 72% v 85%
+**Form:** Sassuolo 4 points from last 6, scoring 0.7 and conceding 1.8 a game; Parma 6 points, 1.0 and 1.8. Rating gap +62 to Sassuolo. Rest 7 v 6 days.
+**Our expected goals:** Sassuolo 0.45, Parma 0.24 (score 0-1; the market's prices summed to 0.62 and 0.38 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** pulled the offer on under 1.5 goals at 7.20 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 7.20, £50.00; pulled the offer on under 1.5 goals at 7.20 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 6.80, £50.00; pulled the offer on under 1.5 goals at 6.80 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 6.60, £50.00. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.92.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- no live line
+- The less obvious markets feed is late (63 s old): not shown, do nothing on it.
+  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 31 open, 14 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
 
 ### 14:41 UK, minute 40 (goal 1)
 **Score:** Sassuolo 0 Parma 1 (confirmed by Betfair's goal-line markets)
