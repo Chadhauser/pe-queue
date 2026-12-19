@@ -2,7 +2,44 @@
 Italian Serie A, kick-off Sat 19 Dec 2026 14:00 UK, Betfair match odds market 1.266571648. Venue: not given on Betfair's listing (Sassuolo listed first, so at home). PAPER ONLY: nothing here places a bet.
 *Our own expected goals, first version: each minute the goal signal gives the chance of a goal in the next 10 minutes; we turn that into a one-minute chance, split it between the sides by the signal's own next-goal split, and add it up from kick-off. The market's figure is the same sum from the nearest goal line's price (split by the match odds). Not yet scored over many games.*
 
-**Bottom line, 14:29:43 UK (in play):** Sassuolo 0-0 Parma. Our expected goals 0.77 v the market's 0.68. The live trader has 5 plan(s) in this game, settled so far +£0.00 on paper. Shadows (not counted): readings alone +£0.00, both ways -£1.34. Paper only: no real money.
+**Bottom line, 14:40:43 UK (in play):** Sassuolo 0-1 Parma (goal pending: the score feed shows it, Betfair has not settled the Over 0.5 line yet). Our expected goals 1.08 v the market's 1.03. The live trader has 5 plan(s) in this game, settled so far +£0.00 on paper. Shadows (not counted): readings alone +£0.00, both ways -£1.34. Paper only: no real money.
+
+### 14:40:43 UK, GOAL (Sassuolo 0-1 Parma): pending, minute 40
+**Score:** Sassuolo 0-1 Parma (goal pending: the score feed shows it, Betfair has not settled the Over 0.5 line yet)
+**Our expected goals** (sum of the goal signal's minute-by-minute goal chance since kick-off): Sassuolo 0.69, Parma 0.38 (total 1.08) against the score 0-1; the market's prices summed over the same minutes: Sassuolo 0.67, Parma 0.35 (total 1.03; 34 signal minutes, 34 with a market reading).
+**The readings:**
+- **Goal signal, next 10 minutes:** high at 20% in total (Sassuolo 13%, Parma 7%); the price implies 34% (Sassuolo 14%, Parma 20%). Reading 69 seconds old.
+- **Fair price against the market, match odds:** Sassuolo fair 5.74 v market 4.10; draw fair 3.64 v 3.30; Parma fair 1.81 v 2.26; disagrees: Sassuolo over-priced by 7 points, Parma under-priced by 11 points (fair price starts from the form book pre-match Betfair prices; those were recorded hours before the off, so treat this gap with care)
+- **Nearest goal line (over 1.5):** market 1.20; fair price not available this minute (match odds disagree with score)
+- **Form:** Sassuolo 4 points from the last 6 (scoring 0.7, conceding 1.8 a game), Parma 6 (1.0, 1.8); rest 7 v 6 days. Now: form expects 11% fewer goals than the price.
+**What we did (the live trader's frozen plans on this game, paper):**
+- 14:30:39 **Back Over 2.5 Early Trade First Goal**: EXIT, over 2.5 goals, LAY, asked 2.74, got 2.74, stake £22.00 (the market would have taken £22), target none written, stop minute 30: close for the same result either way, then on any goal: close for the same result either way; why: stop price hit: loss capped
+- 14:30:44 **Back Over 2.5 Early Trade First Goal**: EXIT, over 2.5 goals, LAY, asked 2.74, got 2.74, stake £13.04 (the market would have taken £21), target none written, stop minute 30: close for the same result either way, then on any goal: close for the same result either way; why: stop price hit: loss capped
+- 14:35:39 **Staged First Goal**: ENTRY, over 1.5 goals, BACK, took the best price shown: got 1.63, stake £16.67 (the market would have taken £2316), target none written, stop none written, then on any goal: close for the same result either way; why: While it is 0-0, put
+- 14:40:09 **Staged First Goal**: EXIT, over 1.5 goals, LAY, asked 1.75, got 1.22, stake £62.57 (the market would have taken £91), target none written, stop none written, then on any goal: close for the same result either way; why: goal suspected: out for safety
+- 14:40:09 **Lay The Draw Out On Favourite Goal**: EXIT, match odds: the draw, BACK, asked 3.15, got 3.30, stake £35.14 (the market would have taken £35), target none written, stop minute 70: close for the same result either way, then on any goal: close for the same result either way; why: goal suspected: out for safety
+- 14:40:11 **Back Favourite Out At 60**: EXIT, match odds: Sassuolo, LAY, asked 2.06, got 4.10, stake £1.00 (the market would have taken £1), target none written, stop minute 60: close for the same result either way unless Sassuolo leads, then on a goal by Sassuolo: close for the same result either way; why: goal suspected: out for safety (plan only watching: not counted)
+- 14:40:11 **Back Favourite Trade First Goal**: EXIT, match odds: Sassuolo, LAY, asked 2.06, got 4.10, stake £1.00 (the market would have taken £1), target none written, stop none written, then on any goal: close for the same result either way; why: goal suspected: out for safety
+- 14:40:15 **Lay The Draw Out On Favourite Goal**: EXIT, match odds: the draw, BACK, asked 3.15, got 3.30, stake £24.71 (the market would have taken £33), target none written, stop minute 70: close for the same result either way, then on any goal: close for the same result either way; why: goal suspected: out for safety
+- 14:40:16 **Back Favourite Out At 60**: EXIT, match odds: Sassuolo, LAY, asked 2.06, got 4.00, stake £21.07 (the market would have taken £33), target none written, stop minute 60: close for the same result either way unless Sassuolo leads, then on a goal by Sassuolo: close for the same result either way; why: goal suspected: out for safety (plan only watching: not counted)
+- 14:40:16 **Back Favourite Trade First Goal**: EXIT, match odds: Sassuolo, LAY, asked 2.06, got 4.00, stake £21.07 (the market would have taken £33), target none written, stop none written, then on any goal: close for the same result either way; why: goal suspected: out for safety
+- 14:40:22 **Back Favourite Out At 60**: EXIT, match odds: Sassuolo, LAY, asked 2.06, got 4.00, stake £0.53 (the market would have taken £12), target none written, stop minute 60: close for the same result either way unless Sassuolo leads, then on a goal by Sassuolo: close for the same result either way; why: goal suspected: out for safety (plan only watching: not counted)
+- 14:40:22 **Back Favourite Trade First Goal**: EXIT, match odds: Sassuolo, LAY, asked 2.06, got 4.00, stake £0.53 (the market would have taken £12), target none written, stop none written, then on any goal: close for the same result either way; why: goal suspected: out for safety
+- no open position
+> **If you were trading this by hand, this is the moment and the price:** Staged First Goal: GET OUT NOW, LAY over 1.5 goals at 1.22 or better; reason: goal suspected: out for safety. Instruction 34 seconds old.
+> **If you were trading this by hand, this is the moment and the price:** Back Favourite Out At 60: GET OUT NOW, LAY match odds: Sassuolo at 4.10 or better; reason: goal suspected: out for safety. Instruction 21 seconds old.
+> **If you were trading this by hand, this is the moment and the price:** Lay The Draw Out On Favourite Goal: GET OUT NOW, BACK match odds: the draw at 3.30 or better; reason: goal suspected: out for safety. Instruction 28 seconds old.
+> **If you were trading this by hand, this is the moment and the price:** Back Favourite Trade First Goal: GET OUT NOW, LAY match odds: Sassuolo at 4.10 or better; reason: goal suspected: out for safety. Instruction 21 seconds old.
+**WHAT THE READINGS ALONE WOULD DO** (shadow, not counted; honest fills: our place in the queue, dead on suspension, exits taken after the 5-second delay at the next real price, 2% commission). Game so far: +£0.00
+- nothing yet: no offer rested
+**BOTH WAYS** (Peter 13:50): needs 5 minutes of prices at this score first
+**BOTH WAYS shadow trader** (shadow, not counted; honest fills: our place in the queue, dead on suspension, exits taken after the 5-second delay at the next real price, 2% commission). Game so far: -£1.34
+- 14:35:03 offer never matched, pulled: Over 0.5 BACK at 1.15, £50 (goal side on); the break-even flipped: offer pulled
+- 14:35:23 offer never matched, pulled: Under 0.5 BACK at 8.00, £50 (no-goal side on); the break-even flipped: offer pulled
+- 14:35:43 offer never matched, pulled: Over 0.5 BACK at 1.15, £50 (goal side on); the break-even flipped: offer pulled
+- 14:36:43 offer never matched, pulled: Under 0.5 BACK at 7.80, £50 (no-goal side on); the break-even flipped: offer pulled
+- 14:37:03 IN: Over 0.5 BACK at 1.16, £50 (goal side on), matched 14:38:43 (price moved through our offer); -£2.07 now at the real exit price; exit due: the break-even flipped: out
+- 14:39:43 offer never matched, pulled: Under 0.5 BACK at 7.00, £50 (no-goal side on); market suspended: unmatched offer dies
 
 ### 14:29:43 UK, 30 minutes, minute 30
 **Score:** Sassuolo 0-0 Parma
@@ -66,4 +103,4 @@ Italian Serie A, kick-off Sat 19 Dec 2026 14:00 UK, Betfair match odds market 1.
 **BOTH WAYS shadow trader** (shadow, not counted; honest fills: our place in the queue, dead on suspension, exits taken after the 5-second delay at the next real price, 2% commission). Game so far: +£0.00
 - nothing yet: no offer rested
 
-*Written by /root/pe-desks/diary/diary_a.py at 14:29:43 UK. Page per game: run `diary <team>`.*
+*Written by /root/pe-desks/diary/diary_a.py at 14:40:43 UK. Page per game: run `diary <team>`.*
