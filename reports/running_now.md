@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-19 19:25 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-19 20:34 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **RAC-IP1**: £275 a month at £50 a bet, £275 uncapped; 156 of 100 forward paper orders, +24.7 honest (record +24.6) per £100; gate numbers met, needs Peter. In running, when a horse's win price jumps out 20% in 2 seconds and its place price is still...
@@ -151,3 +151,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 878 done: dry trading Barcelona v Real Sociedad (Spanish La Liga), kick-off 20:00 UK, page reports/dry_trade_barcelona_v_real_sociedad.md, started at minute 0 (19:58 UK, pre-match); second game LA ST Pierre De Milizac v Paris St-G (French Cup), kick-off 20:00 UK, page reports/dry_trade_st_pierre_milizac_v_psg.md, started at minute 0
 879 20:05 UTC 19 Dec: Barcelona page is up
 880 20:20 UTC 19 Dec: two cards from the Barcelona game on the football desk (re-base after a goal, due 22 Dec; form-book gap, due 20 Dec) | cards in file: 55
+881 20:50 UTC 19 Dec: red-card blind spot card FB-BARCA-3 on the football desk, due 22 Dec | cards in file: 57
