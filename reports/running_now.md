@@ -144,3 +144,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 872 19:50 UTC 19 Dec: dry trade every busy game on Sunday 20 Dec, one summary page; session alive: 1 | load: 9.63 12.21 12.71
 873 19:54 UTC 19 Dec: whole-game replay (the diary over every recorded game) and the lessons file; session alive: 1 | builder sessions now: 4 | load: 12.81 13.38 13.08
 874 19:54 UTC 19 Dec: nightly learning loop and Peter's what-to-look-for page (rule 37); queued behind tonight's sessions, waiting or alive: 1 | builder sessions now: 5 | load: 8.98 12.35 12.75
+875 19:55 UTC 19 Dec: building the screen Peter trades from (FB-36), queued behind tonight's sessions, waiting or alive: 1 | builder sessions now: 6
