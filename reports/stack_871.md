@@ -2,7 +2,9 @@
 
 Must-haves that don't apply, and why: 6 (back-test every night). The Stack's replay can be judged only once on the same days (rule 35). Its forward record does update every 10 minutes in the morning list. Must-have 8: nothing new was left running; the new lines live inside programs that already restart themselves.
 
-**Bottom line: NO, not as it stands. Stacking every plan lost: -£11.21 a game over 107 games (-£1,199.84). Your fixed-moment set, now frozen as "The Stack", is about flat. On the trader's own record it made +£0.90 a game over 75 games (+£288 a month at the £50 cap). On replayed past days it made -£0.07 a game over 100 games (-£6 a month). Its counted trades alone made +£3.77 a game, but that is inside luck (±£4.00). Liverpool's five plans were really two bets.** Liverpool's diary also printed the wrong total (+£33.80). The real counted figure is +£15.78. Page and program are now fixed.
+**Bottom line: not yet the way. Your fixed-moment set is now frozen as "The Stack" with its own record from 20 Dec. On the trader's own record it made +£0.90 a game over 75 games (+£288 a month at the £50 cap). Its counted trades made +£3.77 a game, inside luck (±£4.00). On replayed past days it came out level over 100 games. Liverpool's five plans were two bets. Stacking every plan is the part the data says NO to (section 1).** Liverpool's diary printed the wrong total (+£33.80). The real counted figure is +£15.78. Page and program are now fixed.
+
+Fair price: used through our expected goals (the goal signal's) against the market's at kick-off and half-time, to pick games (section 2). The trade records for replayed days don't carry the fair-price gap at entry. So "enter only when our price disagrees with the market" was not tested per trade; it's FB-41 attempt 2.
 
 ## The main function
 1. **Live reading or fixed rule?** Fixed rule. Every leg fires at a set minute and score. The live reading was tested only as a way of picking games (point 2 below).
