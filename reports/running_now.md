@@ -138,3 +138,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 867 18:06 UTC 19 Dec: diary feed fix and lock rulings (goal check, tape build, diary.ticks) | session alive: 1 | load: 7.11 10.13 11.98
 868 18:08 UTC 19 Dec: racing place lag at real speed without a new connection; why the 100 check said failed; trading screen check | session alive: 1 | load: 6.58 8.82 11.26
 869 18:57 UTC 19 Dec: diary page to every 5 minutes, session alive: 1
+870 18:59 UTC 19 Dec: diary page on change not on a clock, session alive: 1
