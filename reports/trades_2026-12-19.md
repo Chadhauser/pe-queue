@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 55 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 61 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -43,44 +43,49 @@ Search book: 4 rules on paper, 55 settled today; 0 promoted to the shortlist so 
 | football | 15:02 | ASD Alcione v Juventus B | Under 2.5 Goals | back | taken | 1.22 | £50.00 | won | +£10.78 | 924 | bet | none \| - \| - |
 | football | 15:25 | Augsburg v Paderborn | Under 1.5 Goals | back | taken | 7.60 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
 | football | 15:27 | St Pryve St Hilaire v Orleans | Under 1.5 Goals | back | taken | 5.00 | £50.00 | lost | -£37.47 | 67483 | trade | LOW 3% (158s) \| - \| - |
-| football | 15:33 | Amarante v Chaves | Under 2.5 Goals | back | taken | 1.24 | £50.00 | won | +£11.76 | 924 | bet | not stamped yet |
-| football | 15:54 | Merthyr Town v Spennymoor Town | Under 1.5 Goals | back | taken | 8.00 | £25.41 | lost | -£25.41 | 67483 | trade | not stamped yet |
-| football | 15:55 | Torquay v Tonbridge Angels | Under 1.5 Goals | back | taken | 5.30 | £44.78 | lost | -£44.78 | 67483 | trade | not stamped yet |
-| football | 15:55 | Grimsby v Barnet | Under 1.5 Goals | back | taken | 5.60 | £47.99 | lost | -£47.99 | 67483 | trade | not stamped yet |
-| football | 15:55 | Bournemouth v Coventry | Under 1.5 Goals | back | taken | 5.40 | £13.00 | won | +£19.41 | 67483 | trade | not stamped yet |
-| football | 15:55 | Marine FC v Hereford FC | Under 1.5 Goals | back | taken | 5.40 | £6.15 | lost | -£6.15 | 67483 | trade | not stamped yet |
-| football | 15:55 | Waasland-Beveren v Yellow-Red Mechelen | Under 1.5 Goals | back | taken | 5.50 | £50.00 | lost | -£50.00 | 67483 | trade | not stamped yet |
-| football | 15:55 | Maidstone Utd v Walton & Hersham | Under 1.5 Goals | back | taken | 5.90 | £14.49 | lost | -£14.49 | 67483 | trade | not stamped yet |
-| football | 15:56 | Radcliffe Borough v Macclesfield | Under 1.5 Goals | back | taken | 5.90 | £34.34 | lost | -£34.34 | 67483 | trade | not stamped yet |
-| football | 15:56 | Slough Town v Dover | Under 1.5 Goals | back | taken | 7.20 | £30.89 | lost | -£30.89 | 67483 | trade | not stamped yet |
-| football | 15:56 | Kelty Hearts v Clyde | Under 1.5 Goals | back | taken | 5.70 | £5.00 | lost | -£5.00 | 67483 | trade | not stamped yet |
-| football | 15:56 | Man City v Hull | Under 1.5 Goals | back | taken | 7.40 | £50.00 | lost | -£26.19 | 67483 | trade | not stamped yet |
-| football | 15:58 | Salisbury City v Horsham FC | Under 1.5 Goals | back | taken | 5.00 | £50.00 | lost | -£50.00 | 67483 | trade | not stamped yet |
-| football | 16:25 | Al-Wakra v Al Khor | Under 1.5 Goals | back | taken | 6.40 | £48.35 | open | - | 67483 | trade | not stamped yet |
-| football | 16:27 | VVV Venlo v Jong FC Utrecht | Under 1.5 Goals | back | taken | 7.20 | £7.39 | lost | -£7.39 | 67483 | trade | not stamped yet |
-| football | 16:30 | Middlesbrough v Portsmouth | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 924 | bet | not stamped yet |
-| football | 16:30 | Derby v Lincoln | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | not stamped yet |
-| football | 16:30 | Bournemouth v Coventry | Under 2.5 Goals | back | taken | 1.20 | £10.87 | won | +£2.13 | 924 | bet | not stamped yet |
-| football | 16:30 | Wigan v Peterborough | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | not stamped yet |
-| football | 16:30 | Bromley v Bradford | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | not stamped yet |
-| football | 16:30 | Hampton and Richmond v Weston-super-Mare | Under 2.5 Goals | back | taken | 1.17 | £50.00 | won | +£8.33 | 924 | bet | not stamped yet |
-| football | 16:30 | Morton v Arbroath | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | not stamped yet |
-| football | 16:30 | Leyton Orient v Notts Co | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | not stamped yet |
-| football | 16:30 | AFC Wimbledon v Oxford Utd | Under 2.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 924 | bet | not stamped yet |
-| football | 16:30 | Swindon v Tranmere | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 924 | bet | not stamped yet |
-| football | 16:30 | Al-Shabbab (BRN) v Al Hala | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 924 | bet | not stamped yet |
-| football | 16:32 | Edinburgh City v Stranraer | Under 2.5 Goals | back | taken | 1.14 | £50.00 | lost | -£50.00 | 924 | bet | not stamped yet |
-| football | 16:33 | Airdrieonians v Ross Co | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | not stamped yet |
+| football | 15:33 | Amarante v Chaves | Under 2.5 Goals | back | taken | 1.24 | £50.00 | won | +£11.76 | 924 | bet | NORMAL 22% (109s) \| +3.4 \| - |
+| football | 15:54 | Merthyr Town v Spennymoor Town | Under 1.5 Goals | back | taken | 8.00 | £25.41 | lost | -£25.41 | 67483 | trade | none \| - \| - |
+| football | 15:55 | Torquay v Tonbridge Angels | Under 1.5 Goals | back | taken | 5.30 | £44.78 | lost | -£44.78 | 67483 | trade | none \| - \| - |
+| football | 15:55 | Grimsby v Barnet | Under 1.5 Goals | back | taken | 5.60 | £47.99 | lost | -£47.99 | 67483 | trade | none \| - \| - |
+| football | 15:55 | Bournemouth v Coventry | Under 1.5 Goals | back | taken | 5.40 | £13.00 | won | +£19.41 | 67483 | trade | none \| - \| - |
+| football | 15:55 | Marine FC v Hereford FC | Under 1.5 Goals | back | taken | 5.40 | £6.15 | lost | -£6.15 | 67483 | trade | none \| - \| - |
+| football | 15:55 | Waasland-Beveren v Yellow-Red Mechelen | Under 1.5 Goals | back | taken | 5.50 | £50.00 | lost | -£50.00 | 67483 | trade | LOW 3% (7s) \| -1.9 \| - |
+| football | 15:55 | Maidstone Utd v Walton & Hersham | Under 1.5 Goals | back | taken | 5.90 | £14.49 | lost | -£14.49 | 67483 | trade | none \| - \| - |
+| football | 15:56 | Radcliffe Borough v Macclesfield | Under 1.5 Goals | back | taken | 5.90 | £34.34 | lost | -£34.34 | 67483 | trade | none \| - \| - |
+| football | 15:56 | Slough Town v Dover | Under 1.5 Goals | back | taken | 7.20 | £30.89 | lost | -£30.89 | 67483 | trade | none \| - \| - |
+| football | 15:56 | Kelty Hearts v Clyde | Under 1.5 Goals | back | taken | 5.70 | £5.00 | lost | -£5.00 | 67483 | trade | none \| - \| - |
+| football | 15:56 | Man City v Hull | Under 1.5 Goals | back | taken | 7.40 | £50.00 | lost | -£26.19 | 67483 | trade | none \| - \| - |
+| football | 15:58 | Salisbury City v Horsham FC | Under 1.5 Goals | back | taken | 5.00 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
+| football | 16:25 | Al-Wakra v Al Khor | Under 1.5 Goals | back | taken | 6.40 | £48.35 | lost | -£19.61 | 67483 | trade | none \| - \| - |
+| football | 16:27 | VVV Venlo v Jong FC Utrecht | Under 1.5 Goals | back | taken | 7.20 | £7.39 | lost | -£7.39 | 67483 | trade | none \| - \| - |
+| football | 16:30 | Middlesbrough v Portsmouth | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 924 | bet | NORMAL 25% (55s) \| -3.4 \| - |
+| football | 16:30 | Derby v Lincoln | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 23% (57s) \| -0.7 \| - |
+| football | 16:30 | Bournemouth v Coventry | Under 2.5 Goals | back | taken | 1.20 | £10.87 | won | +£2.13 | 924 | bet | NORMAL 27% (59s) \| -5.0 \| - |
+| football | 16:30 | Wigan v Peterborough | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | NORMAL 25% (59s) \| -3.0 \| - |
+| football | 16:30 | Bromley v Bradford | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | NORMAL 25% (1s) \| +1.0 \| - |
+| football | 16:30 | Hampton and Richmond v Weston-super-Mare | Under 2.5 Goals | back | taken | 1.17 | £50.00 | won | +£8.33 | 924 | bet | NORMAL 17% (20s) \| -2.1 \| - |
+| football | 16:30 | Morton v Arbroath | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | NORMAL 24% (21s) \| - \| - |
+| football | 16:30 | Leyton Orient v Notts Co | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | NORMAL 24% (24s) \| -2.6 \| - |
+| football | 16:30 | AFC Wimbledon v Oxford Utd | Under 2.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 924 | bet | NORMAL 26% (29s) \| +0.2 \| - |
+| football | 16:30 | Swindon v Tranmere | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 924 | bet | NORMAL 27% (37s) \| -1.2 \| - |
+| football | 16:30 | Al-Shabbab (BRN) v Al Hala | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 924 | bet | NORMAL 15% (50s) \| -3.5 \| - |
+| football | 16:32 | Edinburgh City v Stranraer | Under 2.5 Goals | back | taken | 1.14 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 25% (58s) \| - \| - |
+| football | 16:33 | Airdrieonians v Ross Co | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | none \| - \| - |
+| football | 16:55 | Ironi Tiberias v Hapoel Kiryat Shmona | Under 1.5 Goals | back | taken | 5.30 | £50.00 | lost | -£50.00 | 67483 | trade | not stamped yet |
+| football | 16:55 | Galatasaray v Alanyaspor | Under 1.5 Goals | back | taken | 7.20 | £50.00 | lost | -£17.53 | 67483 | trade | not stamped yet |
+| football | 16:56 | Al Hussein v Al Buqaa | Under 1.5 Goals | back | taken | 6.40 | £36.81 | lost | -£36.81 | 67483 | trade | not stamped yet |
+| football | 17:30 | Primeiro De Agosto v ASKO Kara | Under 2.5 Goals | back | taken | 1.16 | £5.00 | won | +£0.78 | 924 | bet | not stamped yet |
+| football | 17:31 | IRT Tanger v Union de Touarga | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | not stamped yet |
 
-Today's total: -£310.63 on 55 settled of 56 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£53.05, bank now £1,526.50, skipped 2,848.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£310.63 on 55 settled, £2,240 staked (-13.9 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,209.77 on 4,893 settled, £152,424 staked (-7.4 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£427.43 on 61 settled of 61 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£53.05, bank now £1,526.50, skipped 2,851.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£427.43 on 61 settled, £2,480 staked (-17.2 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,326.57 on 4,899 settled, £152,664 staked (-7.4 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£310.63 on 55 settled bets, each bet once.
+Search book day figure (body only, order 801): -£427.43 on 61 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
 | What lost | Bets | Per £100 | Why (from the stamps at the second of each order) | What has been changed |
 |---|---|---|---|---|
-| goals lay, in play | 19 | -25.6 | signal NORMAL: 7 bets, -0.6; signal none: 11 bets, -36.5 | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
+| goals lay, in play | 46 | -25.6 | signal NORMAL: 20 bets, +5.0; signal none: 24 bets, -51.7; fair price said value on 40% of priced bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-19; 223 since it started, 223 settled.
