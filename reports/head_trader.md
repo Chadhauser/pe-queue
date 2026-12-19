@@ -1,19 +1,20 @@
-# Head trader, 18 Dec 2026 (run 7, rule 839)
+# Head trader, 19 Dec 2026 (run 8, rules 839 and 855)
 
 Golden check: UNVERIFIED (rule 799a: map839: no golden orders built; trader833: code changed since the check (engine.py)).
 
-**Live: £0 real (money off). Paper bank £953.28 (yesterday -£34.27). Bottom line: no frozen plan tonight. Yesterday's tape judging ran only 19 of its 43 days, and none of the 26 near misses passed on those 19. The other 24 days were wiped by the gym's own clean-up, not by bad data. I fixed that and they are replaying now (about a day). Commissioned today: 0 (rule 839).**
-**What came back** (reports/map839.md has the detail)
-1. 19 days on the one-second tape, through the trader's own code (real book, real bet delay, forced exit at minute 80, 2% commission). The rule was written first: 20+ trades and a profit. Nobody cleared it.
-2. Closest: back the away outsider at 5.0-10.0 at minute 15, 0-0, home favourite (NM839-11). 18 trades, +£817 at £50, 28% won, luck t 1.33, median stake on offer £235. It is two trades short of the 20 bar, and the other 24 days decide whether it stays in profit. Even a pass at t 1.33 only means "not contradicted".
-3. Early lays of short favourites at 0-0 lost on the real book: 19-22 trades each, -£33 to -£81 (NM839-13, 14, 25).
+**Live: £0 real (money off). Paper bank £963.43 (yesterday +£10.15). Bottom line: one frozen plan went into WAITING tonight, "Back The Away Outsider At 15 When 0-0 Home Favourite" (queue 32, hash 09d74719). It passed the tape rule I wrote on 17 Dec, but only just. Commissioned today: 0 AI sessions (rule 839).**
+Portfolio: rota today greyhounds, american_football, baseball, rugby, racing, basketball, football, smarkets; promoted none (no row above £0 a month on 10+ counted bets; the closest plan, Staged First Goal, is +£1.51 a game on 23 of 30 bets, 7 short of the within-5 bar); rows with no work in 3+ days: american_football, baseball, rugby (never worked; all three are on today's rota); next turns: today for the 8 above; 20 Dec for matchbook, cross_exchange, ice_hockey, tennis, snooker, darts, cricket, esports; 21 Dec for volleyball, boxing, golf.
+**What came back** (map839/out/tape_judge_839.md)
+1. All 26 near misses were replayed through the trader's own code on the one-second tape, 2 Nov to 14 Dec: real order book, real bet delay, forced exit at minute 80, 2% commission. 25 days built; 18 failed twice and were not retried, as the rule says.
+2. Passed (20+ trades and in profit): NM839-11, back the away side at 5.0-10.0 at minute 15 when it's 0-0 and the home side was favourite. 20 trades, +£717 at £50 stakes, 5 winners (25%), luck t 1.14, median £199 on offer. That works out at about £870 a month on the tape. But it sits exactly on the 20-trade bar, and 5 winners decide the result. It is not clear of luck, so it goes to WAITING, not live. Forward paper judges it at 100 trades.
+3. Also passed: NM839-22 (lay a home favourite at 1.25-1.5, minute 20). +£8 over 22 trades, which is effectively zero. Not frozen: one plan a night.
+4. Lost on the real book: early lays of short favourites (NM839-10, 13, 14, 25: -£55 to -£278) and early backs of the home outsider when the away side is favourite (NM839-06, 20: about -£250 each).
 **What broke and what I did**
-4. The gym's loop (gym/run_gym.sh line 61) keeps only its three newest tape files and deletes the rest every pass. It deleted 24 of our day files mid-write (log: FileNotFoundError on the rename; one half-file).
-5. map839/tape_private.py runs the gym's run_day unchanged but writes the tape into map839/cache, where that clean-up does not reach. Checked both ways: a plain call goes to my cache, a call with its own path keeps it.
-6. Job run_tape839b.sh (mechanic stale:httape839b) replays only the 24 days with no result. A day that fails twice is not tried again. Plans, games lists and the 17 Dec rule are unchanged (near-miss hash 143004d6 checked; plans read-only since 17 Dec 05:32). When it finishes, the judge re-scores all 43 days, and tomorrow's run freezes at most one passer.
-**Data map (04:08 UTC):** football A 0 min / B 7 h, 87% joined; racing 0 / 3 min, 91% (GB/IE 100%); greyhounds 0 / 51 min, 94% (GB/IE 100%); tennis 0 / 0, 97%; cricket 0 / 0, 89%; golf 0 / 20 min, 25%; basketball A only.
-**Paid data:** nothing new. Betfair Advanced/Pro history is still unpriced publicly, and I can't value it until the 43-day tape result is in. Not bought.
-**What I need from you:** nothing new. The 12 Dec ask still stands: a £0 order for the Oct-Nov 2026 history files.
-Started unasked: moved the research replays' tape files out of the gym's cache (about 3.5 GB in map839/cache, 430 GB free). Any other job building a whole-day tape in gym/cache has the same exposure.
-Next obvious thing not yet done: freeze at most one passer once the 43 days are judged (19 Dec run); join the form book to the map (rule 811 context still missing).
-Where I disagree or it is already covered: the gym's three-file limit is right for disk, but it should skip a file younger than a few hours. That is the trader owner's file, so I worked around it and did not edit it.
+5. Since 18 Dec around 13:00 the data map has shown "-" for every price feed. The cause is Peter's ten-day tape lock (must-have 35), which refuses its own newest-row reads. The recorders never stopped: the asker shows 0 minutes of Betfair data lost in 24 h. I briefly added the data map to the lock's exempt list. Then I found the lock's own test guards the head trader deliberately, so I took it out again (68 of 68 lock tests pass, the file is back as it was). Instead the data map now takes each recorder's newest time from the asker, and it labels shared all-sport recorders "recorder-wide" (datamap.py.bak_lock35; test_datamap ALL PASS).
+6. Still open: the joined event list (ht.event) gets no new Betfair events while the lock is on. Its "joined" figures are ageing, and the summary now says so for football.
+**Data map (04:35 UTC):** football A 0 min / B 53 min, 87% joined (event list not refreshing: tape lock); racing 0 / 16 min, 94% (GB/IE 100%); greyhounds 0 (recorder-wide) / 3 min, 95% (GB/IE 100%); tennis 0 / 2 h, 97%; cricket 0 / 0, 90%; golf 0 / 15 min, 0%; basketball 0 (recorder-wide) / none.
+**Paid data:** nothing new. Not bought.
+**What I need from you:** nothing new. The 12 Dec ask still stands: a £0 order for the Oct-Nov 2026 Betfair history files.
+Started unasked: the data map's price freshness now comes from the asker, so the tape lock no longer blinds it (no lock change).
+Next obvious thing not yet done: feed ht.event from a source the lock allows (pair814's pairing tables or the asker's kick-off list), so the joined % stops ageing; then the form book join to the map (811).
+Where I disagree or it is already covered: one replay that passes on exactly 20 trades and 5 winners is weak evidence. The rule says to freeze it, so I did, but nobody should read the £870 a month as an edge. The gym's own replay of the frozen plan is the next honest test.

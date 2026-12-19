@@ -741,3 +741,6 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 
 - 2026-12-18T21:00 fin: SECOND INDEPENDENT AUDIT (jobs 150-158) of the bigger-company gap-up short: sums reproduce, Yahoo agrees 180 of 180, but sold at the real bid at 09:32 the lendable held-back figure is about -0.21 percent a trade; one day carries 58 percent of the profit. GB never switched on. Audit standard extended (cost at bid/offer from quotes; no day over a fifth of profit). Only the bounce remains on paper, to 200 on Peter order.
 2026-12-19T02:20 BREAK: racing silent 6 hours on stream_ticks;
+2026-12-19T03:40 BREAK: memory: research loop over 3 GB on 2026-12-18: run_all.sh 3.2 GB at 09:49Z (faster.py) (order 741 nightly check)
+2026-12-19T03:40 BREAK: shortlist: RAC-IP1 gate numbers met: the auditor has no check of its own for this rule: no email until it has (nightly email, 795)
+2026-12-19T03:43 BREAK: run_all.sh over the 3 GB memory line on 2026-12-18 (3.23 GB): needs running in blocks (nightly email, 795)
