@@ -47,3 +47,4 @@
 2026-12-19 22:10 UTC | diary-psg | KeyError 'MO' at 21:53: after full time the game dropped out of Betfair's listing, so a restart found no Match Odds market. Already fixed by Builder job 882 (rebuilds the event from recorded markets, diary.py edited 21:58 UTC); the program then ran, wrote the full-time review at 22:01 UK and exited cleanly 22:02 UTC | nothing changed (no edit, no restart: the game is over, the review is on the page, and watch_878 correctly does not restart a finished diary) | running now: no, finished normally
 - 2026-12-19T23:10Z stale: replay873hist - hist_heartbeat was 24 min old (limit 20): stopped [none], restarted [FAILED]
 - 2026-12-19T23:20Z stale: papertrader - trades_today.md was 91 min old (limit 90): stopped [1147698 ], restarted [3160969 ]
+- 2026-12-19T23:20Z stale: replay873led - heartbeat_led was 62 min old (limit 60): stopped [none], restarted [FAILED]
