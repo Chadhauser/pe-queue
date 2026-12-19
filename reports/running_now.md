@@ -149,3 +149,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 877 19:57 UTC 19 Dec: which signals tell what is happening (signal taken apart, each scored against the price); waiting or alive: 1 | builder sessions now: 8 | load: 5.39 10.04 11.86
 878 19:58 UTC 19 Dec: dry trade the 20:00 UK game now, session alive: 1
 878 done: dry trading Barcelona v Real Sociedad (Spanish La Liga), kick-off 20:00 UK, page reports/dry_trade_barcelona_v_real_sociedad.md, started at minute 0 (19:58 UK, pre-match); second game LA ST Pierre De Milizac v Paris St-G (French Cup), kick-off 20:00 UK, page reports/dry_trade_st_pierre_milizac_v_psg.md, started at minute 0
+879 20:05 UTC 19 Dec: Barcelona page is up
