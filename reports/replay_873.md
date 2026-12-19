@@ -80,8 +80,12 @@ Game replay, learn by back-testing games. Opened 19 Dec. Check passed 19 Dec. Le
 ## What I need from you
 One yes/no: may I void the 52 judging tickets for 16–17 Dec (26 plans × 2 days) and judge those two days once more on every game? Only the check games were read. Your lock says no re-judging, so it's your call.
 
-## WHAT LANDED OVERNIGHT (written by the program, Sat 19 Dec 20:41 UTC; it rewrites this section every 30 minutes until all is in)
+## WHAT LANDED OVERNIGHT (written by the program, Sat 19 Dec 21:11 UTC; it rewrites this section every 30 minutes until all is in)
 
-**Learning set:** still running (first days not finished).
+**Learning set (unlocked days 2026-12-09 to 2026-12-09, 1 days, 1 games so far):** all frozen plans +£13.62 (+£13.62 a game, +£409.00 a month at the £50 cap, luck line ±£0.00, 100% of games up, worst game +£13.62).
+
+Fixed-moment goal plans +£33.81 (+£33.81 a game, 1 games); back-a-side plans -£20.19 (-£20.19 a game, 1 games); readings alone +£0.00; both ways +£0.00. Halves: older  +£0.00, newer 2026-12-09..2026-12-09 +£13.62.
+
+Per game lines: /root/pe-desks/replay873/out/learning_games.md; per plan, by reading at entry and by minute/score: out/learning.json; lessons: /root/pe-desks/lessons/football.md.
 
 Existing plans' judging on locked days: still running.
