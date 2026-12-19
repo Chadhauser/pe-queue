@@ -134,3 +134,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 863 08:42 UTC 19 Dec: no purchase recorded on the plan; racing desk card 'prove the place lag without buying history' due 22 Dec | load: 4.06 3.72 4.06
 864 13:53 UTC 19 Dec: dry-trade diary session alive: 1 | trader service: 1 | load: 25.96 27.27 25.13
 865 13:57 UTC 19 Dec: diary brief gained the BOTH WAYS section; diary session restarted, alive: 1 | load: 22.40 24.98 24.68
+866 14:03 UTC 19 Dec: diary brief gained THE LESS OBVIOUS MARKETS (correct score decay and lag, every market on the game); diary session restarted, alive: 1 | load: 26.08 25.21 24.89
