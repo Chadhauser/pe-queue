@@ -1,7 +1,7 @@
 **Every row has had work in the last 3 days.** Idea cards past their date: none.
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Sat 19 Dec 2026 10:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Sat 19 Dec 2026 11:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Making money at honest fills (paper): no row yet. Trading on paper but not up yet: Football, Horse racing (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
@@ -12,7 +12,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - honest tests, last 7 days: 41
 - plans on paper: 28 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 24 of 30 on 4 days (Back Over 2.5 Early Trade First Goal)
-- pounds a month at honest fills: -£1,699 (114 bets in 3 d)
+- pounds a month at honest fills: -£1,675 (114 bets in 3 d)
 - days since anyone worked on it: 0 (2026-12-19, desk report)
 - ideas open: 47 (ideas/football.md)
 - next attempt due: 2026-12-19 (FB-30)
@@ -25,14 +25,14 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - honest tests, last 7 days: 4
 - plans on paper: 3 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 72 of 30 on 3 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: -£507 (72 bets in 3 d)
+- pounds a month at honest fills: -£500 (72 bets in 3 d)
 - days since anyone worked on it: 0 (2026-12-19, desk report)
 - ideas open: 15 (ideas/racing.md)
 - next attempt due: 2026-12-21 (RC-01)
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-19
 
 **Greyhounds** · desk: Greyhounds, 19 Dec 2026: nothing live, £0 a month; the dogs' win-leads-place pair was tried on the honest fills on both sides and with both exits, and it is down at the money really there (about £7 a bet), so the next try is resting our own place offer by 24 Dec.
-- one-second days: 4 (from 2026-12-15)
+- one-second days: 5 (from 2026-12-15)
 - outside data paired: GB/IE 100%, overseas 91%
 - fair price / signal: calibrated: greyhounds beats 0/level 35/worse 54
 - honest tests, last 7 days: 2
@@ -201,7 +201,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-21
 
 **Esports** · desk: Esports: nothing live, £0 a month (no trades yet); no goal signal used (esports has no goals; its live reading will be the map and round score, not yet held live) and no fair price used (none built yet; Valve's free team standings are the planned source at step (d)); the out-of-season gap is not wasted: 24 one-second matches from the CS2 Major (4-13 Dec) are now paired to who played, every map score and the result (97 of 98 checked agree, the 1 is Betfair's own settlement), so the price-shape study starts tomorrow on that history (no bets yet, so count-once, nightly re-test and the no-lay-at-5.0 rule have nothing to act on).
-- one-second days: 0; fixtures only (131 in 30 d), no prices
+- one-second days: 0; fixtures only (130 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
