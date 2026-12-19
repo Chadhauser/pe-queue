@@ -146,3 +146,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 874 19:54 UTC 19 Dec: nightly learning loop and Peter's what-to-look-for page (rule 37); queued behind tonight's sessions, waiting or alive: 1 | builder sessions now: 5 | load: 8.98 12.35 12.75
 875 19:55 UTC 19 Dec: building the screen Peter trades from (FB-36), queued behind tonight's sessions, waiting or alive: 1 | builder sessions now: 6
 876 19:56 UTC 19 Dec: the map of every match on record by league, team and game state, shrunk and checked unseen; waiting or alive: 1 | builder sessions now: 7 | load: 6.83 10.85 12.18
+877 19:57 UTC 19 Dec: which signals tell what is happening (signal taken apart, each scored against the price); waiting or alive: 1 | builder sessions now: 8 | load: 5.39 10.04 11.86
