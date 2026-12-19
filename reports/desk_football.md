@@ -1,0 +1,15 @@
+Football, 19 Dec 2026: nothing live for money; paper is -£1,833 a month at honest fills (113 bets in 3 days, portfolio row), and today I found that the ten-day lock has frozen the goal check every "score level" plan needs, so Second-Half Goal At 60 (and the other plans that need every goal) cannot start counting until that is fixed. Must-have 7 does not apply (no new bet priced); must-have 6: last night's back-test ran but only to 17 Dec, because the lock blocked the 18 Dec build.
+1. Data to the trade? No. Second-Half Goal At 60 is a fixed minute-60 rule, frozen 13 Dec. I measured it and did not build on it; the next route reads the goal signal at entry.
+2. Real prices, real second, history we own, today? Yes. Trader replay on 3-9 Dec (before the lock): 21 trades, -£65.28. The nightly record to 17 Dec (SEEN): 44 trades, -£0.06 a trade.
+3. In and out with a target and stop? No. As frozen it has no target, stop or time limit, and 16 of the 21 trades were held to the result. Any new version must have all three.
+4. Loss tried other ways first? Partly. The fair-price split was not run (the replay files hold no fair price for that line at minute 60). It is the next attempt, due 22 Dec.
+5. Closer to real money tonight? Yes, by one cause: we now know why this plan has 0 counted trades.
+6. Where the data disagrees with the idea: the trainer's +£2.95 a trade on 102 is not repeated on the trader's own engine before the lock (-£3.11 a trade on 21). It is held to the result, not traded.
+Done today: the trader's own check (gate841) puts this plan in WATCHING because the every-goal-with-side check agrees 96.2%, but only on 53 of the 100 games it needs. That count stopped on 18 Dec: the 18 Dec tape build refused to run under the ten-day lock (pe-plans nightly log, TapeLocked; no 18 Dec timeline file; goal_share.json last day 17 Dec). The same lock is stopping the football event list refreshing (data_map line 4).
+Also seen: last night's golden orders were 12 of 25 against the tape (18 are needed). The failures are all exits ("filled 0.0s after order, delay 5"), so no forward record counts toward the gate until that is fixed. That belongs to the trader, not this desk.
+Where the idea was right / wrong: right that it wins often (12 of 21); wrong on price, because the losses at the full £50 stake outweigh the small greens.
+Line 3 (the quiet reading): no new run today, which is a gap. It is next: the pocket written down on 18 Dec gets judged once on 18-22 Dec, due 23 Dec.
+Cards due today and not worked: Outsider overshoot and The form book. Both go first on 20 Dec, and the chaser will mark them late.
+STEP (g): keep it honest daily, live against the replay; blocked until the 18 Dec tape is built. By 2026-12-20.
+CARDS: FB-21 worked (cause found; fair-price split next) -> next due 2026-12-20 (FB-04, FB-09, FB-17, FB-27, plus the late FB-30 and FB-33).
+What I need from you: one yes or no. Can the goal check (it counts goals against Betfair's results and searches nothing) read the newest 10 days like the live trader does? Without it, no "score level" plan can count a trade while the lock is on.
