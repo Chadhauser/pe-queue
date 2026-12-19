@@ -1,21 +1,21 @@
 **Every row has had work in the last 3 days.** Idea cards past their date: none.
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Sat 19 Dec 2026 08:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Sat 19 Dec 2026 09:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Making money at honest fills (paper): no row yet. Trading on paper but not up yet: Football, Horse racing (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
-**Football**
+**Football** · desk: Football, 19 Dec 2026: nothing live for money; paper is -£1,833 a month at honest fills (113 bets in 3 days, portfolio row), and today I found that the ten-day lock has frozen the goal check every "score level" plan needs, so Second-Half Goal At 60 (and the other plans that need every goal) cannot start counting until that is fixed. Must-have 7 does not apply (no new bet priced); must-have 6: last night's back-test ran but only to 17 Dec, because the lock blocked the 18 Dec build.
 - one-second days: 16 (from 2026-12-04)
 - outside data paired: 88%
 - fair price / signal: calibrated: goal signal beats 53/level 22/worse 1; fair price beats 1/level 58/worse 8
 - honest tests, last 7 days: 41
 - plans on paper: 28 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 24 of 30 on 4 days (Back Over 2.5 Early Trade First Goal)
-- pounds a month at honest fills: -£1,833 (113 bets in 3 d)
-- days since anyone worked on it: 1 (2026-12-18, session know853)
+- pounds a month at honest fills: -£1,723 (114 bets in 3 d)
+- days since anyone worked on it: 0 (2026-12-19, desk report)
 - ideas open: 47 (ideas/football.md)
-- next attempt due: 2026-12-19 (FB-21)
+- next attempt due: 2026-12-19 (FB-30)
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-19
 
 **Horse racing** · desk: MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down)
@@ -25,7 +25,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - honest tests, last 7 days: 4
 - plans on paper: 3 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 72 of 30 on 3 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: -£523 (72 bets in 3 d)
+- pounds a month at honest fills: -£515 (72 bets in 3 d)
 - days since anyone worked on it: 0 (2026-12-19, desk report)
 - ideas open: 15 (ideas/racing.md)
 - next attempt due: 2026-12-21 (RC-01)
@@ -213,7 +213,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - next attempt due: 2026-12-25 (RD-ESPORTS)
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-20
 
-**Smarkets (exchange)** · desk: Smarkets desk, 18 Dec 2026: nothing live and £0 a month. Since 14:35 UTC today Smarkets in-play prices (best two prices and the money waiting on each side) are recorded every 4-6 seconds instead of every 15-60. That is the fastest Smarkets' public limits allow; true one-second is not possible on them.
+**Smarkets (exchange)** · desk: Smarkets desk, 19 Dec 2026: nothing live, £0 a month; on 265 in-play football games (5-9 Dec) Betfair moved first after 98% of goals and Smarkets pulled its prices rather than leave them stale, so the Smarkets-v-Betfair lag is worth about £60 a month (about £850 only if every brief cross filled) and taking it is against Smarkets' terms; it is not going on the trader.
 - one-second days: 0; snapshots every 15-60 s, not one-second
 - outside data paired: n/a: exchange row (facts sit on the sport rows)
 - fair price / signal: no
@@ -221,8 +221,8 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
-- days since anyone worked on it: 1 (2026-12-18, desk report)
-- ideas open: 1 (ideas/smarkets.md)
+- days since anyone worked on it: 0 (2026-12-19, desk report)
+- ideas open: 2 (ideas/smarkets.md)
 - next attempt due: 2026-12-23 (RD-SMARKETS)
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-19
 
