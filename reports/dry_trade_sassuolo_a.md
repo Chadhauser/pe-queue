@@ -2,7 +2,42 @@
 Italian Serie A, kick-off Sat 19 Dec 2026 14:00 UK, Betfair match odds market 1.266571648. Venue: not given on Betfair's listing (Sassuolo listed first, so at home). PAPER ONLY: nothing here places a bet.
 *Our own expected goals, first version: each minute the goal signal gives the chance of a goal in the next 10 minutes; we turn that into a one-minute chance, split it between the sides by the signal's own next-goal split, and add it up from kick-off. The market's figure is the same sum from the nearest goal line's price (split by the match odds). Not yet scored over many games.*
 
-**Bottom line, 14:15:05 UK (in play):** Sassuolo 0-0 Parma. Our expected goals 0.33 v the market's 0.25. The live trader has 4 plan(s) in this game, settled so far +£0.00 on paper. Shadows (not counted): readings alone +£0.00, both ways +£0.00. Paper only: no real money.
+**Bottom line, 14:29:43 UK (in play):** Sassuolo 0-0 Parma. Our expected goals 0.77 v the market's 0.68. The live trader has 5 plan(s) in this game, settled so far +£0.00 on paper. Shadows (not counted): readings alone +£0.00, both ways -£1.34. Paper only: no real money.
+
+### 14:29:43 UK, 30 minutes, minute 30
+**Score:** Sassuolo 0-0 Parma
+**Our expected goals** (sum of the goal signal's minute-by-minute goal chance since kick-off): Sassuolo 0.49, Parma 0.27 (total 0.77) against the score 0-0; the market's prices summed over the same minutes: Sassuolo 0.45, Parma 0.23 (total 0.68; 23 signal minutes, 23 with a market reading).
+**The readings:**
+- **Goal signal, next 10 minutes:** high at 27% in total (Sassuolo 17%, Parma 9%); the price implies 27% (Sassuolo 17%, Parma 10%). Reading 69 seconds old.
+- **Fair price against the market, match odds:** Sassuolo fair 2.28 v market 2.04; draw fair 3.00 v 3.42; Parma fair 4.36 v 4.65; disagrees: Sassuolo over-priced by 5 points, draw under-priced by 4 points (fair price starts from the form book pre-match Betfair prices; those were recorded hours before the off, so treat this gap with care)
+- **Fair price against the market, nearest goal line (over 0.5):** fair 1.21 v market 1.12 (fair says fewer goals)
+- **Form:** Sassuolo 4 points from the last 6 (scoring 0.7, conceding 1.8 a game), Parma 6 (1.0, 1.8); rest 7 v 6 days. Now: form expects 11% fewer goals than the price.
+**What we did (the live trader's frozen plans on this game, paper):**
+- 14:20:39 **Staged First Goal**: ENTRY, over 1.5 goals, BACK, took the best price shown: got 1.44, stake £16.67 (the market would have taken £1644), target none written, stop none written, then on any goal: close for the same result either way; why: While it is 0-0, put
+- 14:27:39 **Staged First Goal**: ENTRY, over 1.5 goals, BACK, took the best price shown: got 1.51, stake £16.67 (the market would have taken £386), target none written, stop none written, then on any goal: close for the same result either way; why: While it is 0-0, put
+- OPEN **Staged First Goal** (over 1.5 goals back 1.44, over 1.5 goals back 1.51): -£1.82 now if closed at the real price (lay at 1.56)
+- OPEN **Back Favourite Out At 60** (match odds: Sassuolo back 1.81): -£6.07 now if closed at the real price (lay at 2.06)
+- OPEN **Lay The Draw Out On Favourite Goal** (match odds: the draw lay 3.95): -£8.09 now if closed at the real price (back at 3.40)
+- OPEN **Back Favourite Trade First Goal** (match odds: Sassuolo back 1.81): -£6.07 now if closed at the real price (lay at 2.06)
+- OPEN **Back Over 2.5 Early Trade First Goal** (over 2.5 goals back 1.92): -£13.91 now if closed at the real price (lay at 2.66)
+> **If you were trading this by hand, this is the moment and the price:** Staged First Goal: BACK over 1.5 goals at 1.51 or better (worst 1.49), stake £17, target none written, stop none written. Instruction 124 seconds old. (Card due 23 Dec. This plan's paper record: 42 settled, +£75.76: up, a card candidate.)
+> **If you were trading this by hand, this is the moment and the price:** Back Favourite Out At 60: BACK match odds: Sassuolo at 1.81 or better (worst 1.79), stake £50, target none written, stop minute 60: close for the same result either way unless Sassuolo leads. Instruction 1903 seconds old. (Card due 23 Dec. This plan's paper record: 6 settled, +£34.74: watch, paper only.)
+> **If you were trading this by hand, this is the moment and the price:** Lay The Draw Out On Favourite Goal: LAY match odds: the draw at 3.95 or better (worst 4.10), stake £50, target none written, stop minute 70: close for the same result either way. Instruction 1903 seconds old. (Card due 23 Dec. This plan's paper record: 16 settled, -£125.08: watch, paper only.)
+> **If you were trading this by hand, this is the moment and the price:** Back Favourite Trade First Goal: BACK match odds: Sassuolo at 1.81 or better (worst 1.79), stake £50, target none written, stop none written. Instruction 1903 seconds old. (Card due 23 Dec. This plan's paper record: 30 settled, -£202.73: watch, paper only.)
+> **If you were trading this by hand, this is the moment and the price:** Back Over 2.5 Early Trade First Goal: BACK over 2.5 goals at 1.92 or better (worst 1.90), stake £50, target none written, stop minute 30: close for the same result either way. Instruction 1903 seconds old. (Card due 23 Dec. This plan's paper record: 36 settled, -£27.86: watch, paper only.)
+**WHAT THE READINGS ALONE WOULD DO** (shadow, not counted; honest fills: our place in the queue, dead on suspension, exits taken after the 5-second delay at the next real price, 2% commission). Game so far: +£0.00
+- nothing yet: no offer rested
+**BOTH WAYS** (Peter 13:50, measured at real prices over the last 5 minutes, line 0.5 goals, gap between back and lay 3.0 steps):
+- No goal pays: one quiet minute was worth +£1.24 per £50 backed on Under (rested, closed at the real price, after commission); a goal costs -£50.00.
+- A goal pays: backing Over cost -£0.18 a quiet minute in drift; a goal pays +£6.12.
+- The no-goal side pays if a goal comes less than 22 times in 100 in the next 10 minutes; the goal side pays above 25; the market says 27%; we say 27%. **no trade: the price is fair**.
+**BOTH WAYS shadow trader** (shadow, not counted; honest fills: our place in the queue, dead on suspension, exits taken after the 5-second delay at the next real price, 2% commission). Game so far: -£1.34
+- 14:26:23 offer never matched, pulled: Over 0.5 BACK at 1.12, £50 (goal side on); the break-even flipped: offer pulled
+- 14:27:23 offer never matched, pulled: Under 0.5 BACK at 9.60, £50 (no-goal side on); the break-even flipped: offer pulled
+- 14:27:43 offer never matched, pulled: Over 0.5 BACK at 1.12, £50 (goal side on); the break-even flipped: offer pulled
+- 14:28:03 offer never matched, pulled: Under 0.5 BACK at 9.80, £50 (no-goal side on); the break-even flipped: offer pulled
+- 14:28:43 offer never matched, pulled: Over 0.5 BACK at 1.13, £50 (goal side on); the break-even flipped: offer pulled
+- 14:29:23 offer never matched, pulled: Under 0.5 BACK at 9.60, £50 (no-goal side on); the break-even flipped: offer pulled
 
 ### 14:15:05 UK, 15 minutes, minute 15
 **Score:** Sassuolo 0-0 Parma
@@ -31,4 +66,4 @@ Italian Serie A, kick-off Sat 19 Dec 2026 14:00 UK, Betfair match odds market 1.
 **BOTH WAYS shadow trader** (shadow, not counted; honest fills: our place in the queue, dead on suspension, exits taken after the 5-second delay at the next real price, 2% commission). Game so far: +£0.00
 - nothing yet: no offer rested
 
-*Written by /root/pe-desks/diary/diary_a.py at 14:15:05 UK. Page per game: run `diary <team>`.*
+*Written by /root/pe-desks/diary/diary_a.py at 14:29:43 UK. Page per game: run `diary <team>`.*
