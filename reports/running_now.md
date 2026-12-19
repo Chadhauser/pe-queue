@@ -155,3 +155,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 882 21:36 UTC 19 Dec: the diary lost the score on Barcelona (sides of goals); fix and guard, session alive: 1
 883 21:38 UTC 19 Dec: rule 38 written (data only, never an assumption; missing fact = no trade), on the trader's order and tonight's briefs | rules in MUST_HAVES: 44
 884 21:40 UTC 19 Dec: post-mortem of the Barcelona game (what we would do better; faults fixed apart from ideas to test), starts after full time; waiting: 1
+882 done: 22:14 UTC 19 Dec: score now from Betfair's Correct Score (side was one goal late from the match odds move); Barcelona 3-0 (wrong min 2-74) and PSG 0-5 (wrong 15-98) corrected, wrong stretches void and struck; lost-state guard in diary/872/lo engine (FB-36 told); replay Barcelona 1-0/2-0/3-0 and Liverpool 1-0/1-1/2-1 PASS; trader's own score was right; reports/score_882.md
