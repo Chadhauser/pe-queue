@@ -42,3 +42,4 @@
 - 2026-12-19T17:20Z stale: trader833 - heartbeat was 8 min old (limit 2): stopped [2466368 ], restarted [FAILED]
 - 2026-12-19T17:25Z stale: trader833 - heartbeat was 13 min old (limit 2): stopped [2478533 ], restarted [FAILED]
 - 2026-12-19T17:30Z stale: trader833 - heartbeat was 18 min old (limit 2): stopped [2482634 ], restarted [FAILED]
+- 2026-12-19T17:35Z | trader833 | startup backfill query on stream_ticks ran past the 60s DB statement timeout (busy Saturday), so every restart crashed; DB up, disk 59% | trader.py backfill(): timeout raised to 300s for that one query, then reset to 60s (backup trader.py.bak_mechanic) | running now: yes (heartbeat 17:35Z; the current PID started before the edit, so the new code loads on next restart)
