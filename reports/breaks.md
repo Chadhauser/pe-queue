@@ -752,3 +752,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-19T09:58 BREAK: placer (dry) stopped for the UK day 2026-12-19: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
 >>>>>>> Stashed changes
 2026-12-19T10:20 BREAK: queue cannot pull (fatal: Exiting because of an unresolved conflict.);
+
+- 2026-12-19T10:50 fin standing search: the fallen-runner short FAILED the gauntlet (one day 79 percent of held-back profit; at the real bid and offer -0.68 percent a trade on lendable shares; 87 percent of day reshuffles lose). Nothing reported to Peter. Next ground queued: UK FTSE 350 shares, daily, evening-before rules. Jobs fin 103-105.
