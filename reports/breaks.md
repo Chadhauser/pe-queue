@@ -744,5 +744,11 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-19T03:40 BREAK: memory: research loop over 3 GB on 2026-12-18: run_all.sh 3.2 GB at 09:49Z (faster.py) (order 741 nightly check)
 2026-12-19T03:40 BREAK: shortlist: RAC-IP1 gate numbers met: the auditor has no check of its own for this rule: no email until it has (nightly email, 795)
 2026-12-19T03:43 BREAK: run_all.sh over the 3 GB memory line on 2026-12-18 (3.23 GB): needs running in blocks (nightly email, 795)
+<<<<<<< Updated upstream
 
 - 2026-12-19T10:20 fin standing search: evening-before rules on companies over $29m a day: 23,730 ways, frozen 4 (all short), cleared 2 (one idea: up 20 percent over twenty days but down 15 percent in five, short next open to close; +0.68 searched, +1.40 held-back per-day average after 0.40). Buying side: nothing passed the search. Gauntlet built (fin/league/gauntlet.py, 8 offline tests) and the idea queued through it at official prices and at real quotes. Jobs fin 100-102.
+=======
+2026-12-19T08:51 BREAK: memory: evening.py (pid 1451995) holds 5.1 GB, over the 5 GB line (order 741 memory guard)
+2026-12-19T09:58 BREAK: placer (dry) stopped for the UK day 2026-12-19: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+>>>>>>> Stashed changes
+2026-12-19T10:20 BREAK: queue cannot pull (fatal: Exiting because of an unresolved conflict.);

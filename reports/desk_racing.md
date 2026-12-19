@@ -1,3 +1,5 @@
+MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down)
+
 Horse racing, 19 Dec 2026: £0 real; the place lag is live on paper at -£47.51 on 72 bets (16-18 Dec), and all of that loss is 5 bets that only happened when our racing recorder re-subscribed to Betfair, so the other 67 bets are about level (+£0.42); the case for Peter waits for 5 live days (20 Dec at the earliest) and, because the replay has not cleared the luck line, 100 live bets (72 now). Not applicable today: form (must-have 3) and nightly re-test (6), because this was a check of the live feed, not a new trade; goal signal not used (football only; racing's in-running reading is the win price jump); fair price used (the plan's fair place price from the win prices, unchanged).
 1. Data to the trade? Yes: the frozen plan bets on the win price jump at that second; today checked whether the live machine sees the same second the replay sees.
 2. Real prices, honest fills, owned history? Yes: the trader's own fills; the engine re-run on 9 Dec (unlocked, already seen); locked days not read for research.

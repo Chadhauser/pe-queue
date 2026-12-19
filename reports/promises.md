@@ -1,6 +1,6 @@
 # Promises in the reports (19 Dec 2026, written by /root/pe-builder/promises/promise_tracker.py every 30 minutes)
 
-**62 overdue, 120 still in date, 0 moved with a reason, 54 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
+**62 overdue, 150 still in date, 0 moved with a reason, 54 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
 
 | Status | File | Promised | Due | Evidence or reason | ID |
 |---|---|---|---|---|---|
@@ -91,7 +91,10 @@
 | open | trades_2026-12-14.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 0 days left | 65ea73642a |
 | open | trades_2026-12-15.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 0 days left | d29fc657af |
 | open | trades_today.md | rule: 138 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-19 | 0 days left | 37b64db9e9 |
+| open | desk_football.md | aily, live against the replay; blocked until the 18 Dec tape is built. | 2026-12-20 | 1 days left | e2e5d2589b |
+| open | desk_football.md | CARDS: FB-21 worked (cause found; fair-price split next) -> next | 2026-12-20 | 1 days left | fda0d1cd30 |
 | open | desk_ice_hockey.md | rs counted, by: 2026-12-19. Then step (c), the price shape around goals | 2026-12-20 | 1 days left | 1e8ab53161 |
+| open | desk_racing.md | STEP (g): live against replay daily, resubscribe bets counted apart | 2026-12-20 | 1 days left | 60774b4771 |
 | open | gate_844.md | pe means no measured games, so the count stayed at 0 and the "expected | 2026-12-20 | 1 days left | 4bdb2d971f |
 | open | goals_836.md | s: 0 of 100 (recording started 08:01 UTC today; about 17 a day, so 100 | 2026-12-20 | 1 days left | a2a0e14ec9 |
 | open | overdue_837.md | oon kick-offs. Expected date above 95%: none yet; 100 qualifying games | 2026-12-20 | 1 days left | 815bfda180 |
@@ -138,6 +141,8 @@
 | open | trades_today.md | rule: 140 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-20 | 1 days left | 08353eebc7 |
 | open | trades_today.md | rule: 141 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-20 | 1 days left | 7f9e496c64 |
 | open | desk_boxing.md | ounted, by: 19 Dec 2026; then step (c), the price shape around finishes | 2026-12-21 | 2 days left | 317ab34082 |
+| open | desk_racing.md | t each decision, then hold its clock to the older table) is card RC-09 | 2026-12-21 | 2 days left | 26ca688916 |
+| open | desk_racing.md | CARDS: RC-01, RC-07, RC-09 (new) -> next | 2026-12-21 | 2 days left | 60f3925e55 |
 | open | paper_breakdown.md | rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-21 | 2 days left | 731ffc72f1 |
 | open | plan_858.md | ts own format (your 26 Dec trading card, and the screen you trade from | 2026-12-21 | 2 days left | 032fc44408 |
 | open | trades_2026-12-07.md | rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-21 | 2 days left | dafb98c389 |
@@ -154,8 +159,14 @@
 | open | trades_2026-12-18.md | rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-21 | 2 days left | a1eb81f5c2 |
 | open | trades_2026-12-19.md | rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-21 | 2 days left | b127a76600 |
 | open | trades_today.md | rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending | 2026-12-21 | 2 days left | 2e72322384 |
+| open | desk_american_football.md | e data (NFL and college schedules, scores, injuries from free sources) | 2026-12-22 | 3 days left | 4e94a38695 |
+| open | desk_football.md | hold no fair price for that line at minute 60). It is the next attempt | 2026-12-22 | 3 days left | af56d5f65e |
+| open | desk_greyhounds.md | checking first, since British and Irish dog markets never go in play) | 2026-12-22 | 3 days left | 78141a0bc6 |
+| open | desk_greyhounds.md | since British and Irish dog markets never go in play) due: 22 Dec; next | 2026-12-22 | 3 days left | 95da0b0e81 |
+| open | desk_rugby.md | (b): pair free public rugby scores to the prices, wrong pairs counted | 2026-12-22 | 3 days left | 9df7a4c5fc |
 | open | paper_breakdown.md | rule: 141 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-22 | 3 days left | 84e4bf7f54 |
 | open | paper_breakdown.md | rule: 141 have a clinic row (reports/clinic_779.md), 15 clinic pending | 2026-12-22 | 3 days left | c747532f13 |
+| open | running_now.md | he plan; racing desk card 'prove the place lag without buying history' | 2026-12-22 | 3 days left | 6a28ef1c35 |
 | open | trades_2026-12-07.md | rule: 141 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-22 | 3 days left | f0e52de202 |
 | open | trades_2026-12-07.md | rule: 141 have a clinic row (reports/clinic_779.md), 15 clinic pending | 2026-12-22 | 3 days left | 3ef0fb0663 |
 | open | trades_2026-12-08.md | rule: 141 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-22 | 3 days left | 666e98c32f |
@@ -181,8 +192,27 @@
 | open | trades_2026-12-18.md | rule: 141 have a clinic row (reports/clinic_779.md), 15 clinic pending | 2026-12-22 | 3 days left | 8ec2cf2acf |
 | open | trades_today.md | rule: 141 have a clinic row (reports/clinic_779.md), 14 clinic pending | 2026-12-22 | 3 days left | 9fb326393d |
 | open | trades_today.md | rule: 141 have a clinic row (reports/clinic_779.md), 15 clinic pending | 2026-12-22 | 3 days left | d8cad520bc |
+| open | desk.md | same days, so the gym found roughly one in ten. Card OPEN. Next route | 2026-12-23 | 4 days left | 782ce4c39d |
+| open | desk_football.md | next: the pocket written down on 18 Dec gets judged once on 18-22 Dec | 2026-12-23 | 4 days left | 6a815de20e |
+| open | desk_greyhounds.md | rice shape (round trips, jumps, who is faster) on days before the lock | 2026-12-23 | 4 days left | cb1f1459e6 |
+| open | desk_smarkets.md | pend on a break of serve), and at 5-second Smarkets detail from 28 Dec | 2026-12-23 | 4 days left | 71ada27b16 |
+| open | desk_smarkets.md | air when Smarkets moves first, through the honest fill engine) -> next | 2026-12-23 | 4 days left | 99173cac40 |
 | open | breaks.md | y rules (buy and sell) did not run at all on a half day, so a position | 2026-12-24 | 5 days left | ce2f704ed8 |
+| open | desk_basketball.md | counted (ESPN's free public play-by-play to the 5-9 Dec college games) | 2026-12-24 | 5 days left | 3a82e10ab0 |
+| open | desk_basketball.md | CARDS: RD-BASKETBALL, BB-02 (new: market lag) -> next | 2026-12-24 | 5 days left | 912385de72 |
+| open | desk_greyhounds.md | there (about £7 a bet), so the next try is resting our own place offer | 2026-12-24 | 5 days left | f9658473a7 |
+| open | desk_greyhounds.md | CARDS: GR-04 (new, two routes today) -> resting place offer | 2026-12-24 | 5 days left | 592f7179b9 |
+| open | portfolio.md | there (about £7 a bet), so the next try is resting our own place offer | 2026-12-24 | 5 days left | 2df9ae27f9 |
+| open | desk_american_football.md | en and frozen first, judged once on the locked 19-24 Dec games -> next | 2026-12-25 | 6 days left | e7f6878839 |
+| open | desk_rugby.md | ens next" card got its first attempt; the next try uses outside scores | 2026-12-25 | 6 days left | 6e79a53e31 |
 | open | backtest_ledger.md | ck history as a signal: ticks before 26 Nov were not kept; enough days | 2026-12-26 | 7 days left | 5659605d3f |
+| open | desk.md | 8, backed back at 4.14). The money behind them is informed. Next route | 2026-12-26 | 7 days left | 270491e38d |
+| open | desk_american_football.md | the page could see. Now it has a running recorder and two cards, both | 2026-12-26 | 7 days left | ddb347e1d2 |
+| open | desk_baseball.md | reading is now being built from free MLB play-by-play history instead | 2026-12-26 | 7 days left | d26ce1efda |
+| open | desk_baseball.md | 26 MLB play-by-play, fitted on 2024-25 and scored once on 2026 -> next | 2026-12-26 | 7 days left | 81239df589 |
+| open | desk_rugby.md | -12-25. New cards: one market lagging another (judge once on 19-24 Dec | 2026-12-26 | 7 days left | b62f31f725 |
+| open | desk_rugby.md | ig score (freeze, then judge once on 19-24 Dec through the fill engine | 2026-12-26 | 7 days left | fd7e138846 |
+| open | portfolio.md | reading is now being built from free MLB play-by-play history instead | 2026-12-26 | 7 days left | 582e2727e8 |
 | open | desk_cross_exchange.md | history before the lock, by: 19 Dec 2026; redone on the fine recording | 2026-12-29 | 10 days left | 606940f47b |
 | open | desk_matchbook.md | book against Betfair's 1 s stream after goals, using the 2 s recording | 2026-12-29 | 10 days left | 46b299a030 |
 | open | desk_esports.md | 24 recorded matches by: 19 Dec 2026; pairing for the next event's pages | 2027-01-14 | 26 days left | a82420d2f1 |
