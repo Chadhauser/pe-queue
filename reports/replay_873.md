@@ -80,11 +80,15 @@ Game replay, learn by back-testing games. Opened 19 Dec. Check passed 19 Dec. Le
 ## What I need from you
 One yes/no: may I void the 52 judging tickets for 16–17 Dec (26 plans × 2 days) and judge those two days once more on every game? Only the check games were read. Your lock says no re-judging, so it's your call.
 
-## WHAT LANDED OVERNIGHT (written by the program, Sat 19 Dec 21:11 UTC; it rewrites this section every 30 minutes until all is in)
+## WHAT LANDED OVERNIGHT (written by the program, Sat 19 Dec 21:16 UTC; it rewrites this section every 30 minutes until all is in)
 
-**Learning set (unlocked days 2026-12-09 to 2026-12-09, 1 days, 1 games so far):** all frozen plans +£13.62 (+£13.62 a game, +£409.00 a month at the £50 cap, luck line ±£0.00, 100% of games up, worst game +£13.62).
+**Learning set (unlocked days 2026-12-09 to 2026-12-09, 1 days, 20 games so far):** all frozen plans -£629.99 (-£37.06 a game, -£18,901.00 a month at the £50 cap, luck line ±£57.49, 35% of games up, worst game -£259.20).
 
-Fixed-moment goal plans +£33.81 (+£33.81 a game, 1 games); back-a-side plans -£20.19 (-£20.19 a game, 1 games); readings alone +£0.00; both ways +£0.00. Halves: older  +£0.00, newer 2026-12-09..2026-12-09 +£13.62.
+Fixed-moment goal plans -£524.97 (-£30.88 a game, 17 games); back-a-side plans -£105.02 (-£6.18 a game, 17 games); readings alone +£10.51; both ways -£98.55. Halves: older  +£0.00, newer 2026-12-09..2026-12-09 -£629.99.
+
+Expected goals (full-detail days, 18 games): miss a game ours 0.94 v market 1.36; ours closer in 13, market in 5; real 2.61 a game, ours 2.63, market 3.02.
+
+Quiet minutes: goal within 10 min 23% v price 28% (ours 15%), 147 minutes. High minutes: 25% v price 28%, 703 minutes.
 
 Per game lines: /root/pe-desks/replay873/out/learning_games.md; per plan, by reading at entry and by minute/score: out/learning.json; lessons: /root/pe-desks/lessons/football.md.
 
