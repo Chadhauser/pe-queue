@@ -755,3 +755,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 
 - 2026-12-19T10:50 fin standing search: the fallen-runner short FAILED the gauntlet (one day 79 percent of held-back profit; at the real bid and offer -0.68 percent a trade on lendable shares; 87 percent of day reshuffles lose). Nothing reported to Peter. Next ground queued: UK FTSE 350 shares, daily, evening-before rules. Jobs fin 103-105.
 2026-12-19T11:20 BREAK: racing silent 6 hours on stream_ticks;
+
+- 2026-12-19T11:50 fin standing search: UK FTSE 350 evening-before rules: 22,430 ways, nothing passed the search on either side. Weekly line written to fin/reports/search_log.md. No candidates. No further follow-ups today.

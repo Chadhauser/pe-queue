@@ -11,3 +11,10 @@ Standard from 18 Dec 2026: search to 17 Dec 2025, freeze, judge once on the year
 | 18 Dec | US small companies, daily, dead shares to 2022 | 12,144 | 11 | 3 (gap-up shorts at the open) | 0 (audit 1: fills at the signal price, unborrowable, thinnest shares only) |
 | 18 Dec | US companies over $29m a day, daily, at-the-open and next-open rules | 12,666 | 14 | 6 (gap-up shorts at the open) | 0 (audit 2: negative at the real bid; one day 58% of profit) |
 | 19 Dec | US companies over $29m a day, evening-before rules (17 facts in pairs, holds 1 to 20 days), 0.40% | 23,730 | 4 | 2, one idea (fallen runner short, next day open to close) | 0. Gauntlet 19 Dec: one day gives 79% of the held-back profit; sold at the real bid and bought at the real offer it loses 0.68% a trade on lendable shares (bid-offer gap at the open averages 1.40%) |
+| 19 Dec | UK FTSE 350 shares trading £2m+ a day (today's 345 members, so survivors only), evening-before rules, daily from 2016, 0.50% | 22,430 | 0 | 0 | 0 |
+
+## Weekly line: week of 14 December 2026
+
+Tested under the honest standard this week: futures day trades, currencies and gold, commodities, big US shares by the minute, US small companies, US companies over $29m a day (at the open, and evening-before), and UK FTSE 350 shares. About 890,000 ways in all. Three ideas cleared the unseen year (gap-up shorts in small companies, gap-up shorts in bigger companies, the fallen-runner short). None survived real buying and selling prices and the concentration checks: 0 candidates. On paper: only the five-day bounce, which failed the replay and runs to 200 on Peter's order. Real money: off, no date.
+
+Next ground (chosen in Monday's update): results-announcement drift with a free earnings calendar; index and sector funds held for weeks; European large companies evening-before.
