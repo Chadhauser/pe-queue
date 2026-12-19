@@ -1,7 +1,7 @@
-**No work in 3+ days: American football (never), Baseball (never), Rugby (union and league) (never).** Idea cards past their date: none.
+**No work in 3+ days: Baseball (never), Rugby (union and league) (never).** Idea cards past their date: none.
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Sat 19 Dec 2026 05:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Sat 19 Dec 2026 06:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Making money at honest fills (paper): no row yet. Trading on paper but not up yet: Football, Horse racing (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
@@ -11,8 +11,8 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - fair price / signal: calibrated: goal signal beats 53/level 22/worse 1; fair price beats 1/level 58/worse 8
 - honest tests, last 7 days: 41
 - plans on paper: 28 frozen on the trader (1 waiting: engine not built); 17 older paper rules
-- live honest paper bets: 23 of 30 on 3 days (Staged First Goal)
-- pounds a month at honest fills: -£1,887 (105 bets in 3 d)
+- live honest paper bets: 24 of 30 on 4 days (Back Over 2.5 Early Trade First Goal)
+- pounds a month at honest fills: -£2,082 (108 bets in 3 d)
 - days since anyone worked on it: 1 (2026-12-18, session know853)
 - ideas open: 47 (ideas/football.md)
 - next attempt due: 2026-12-19 (FB-21)
@@ -25,13 +25,13 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - honest tests, last 7 days: 4
 - plans on paper: 3 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 72 of 30 on 3 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: -£547 (72 bets in 3 d)
+- pounds a month at honest fills: -£539 (72 bets in 3 d)
 - days since anyone worked on it: 1 (2026-12-18, session know853)
 - ideas open: 14 (ideas/racing.md)
 - next attempt due: 2026-12-20 (RC-07)
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-19
 
-**Greyhounds**
+**Greyhounds** · desk: Greyhounds, 19 Dec 2026: nothing live, £0 a month; the dogs' win-leads-place pair was tried on the honest fills on both sides and with both exits, and it is down at the money really there (about £7 a bet), so the next try is resting our own place offer by 24 Dec.
 - one-second days: 4 (from 2026-12-15)
 - outside data paired: GB/IE 100%, overseas 91%
 - fair price / signal: calibrated: greyhounds beats 0/level 35/worse 54
@@ -39,14 +39,14 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - plans on paper: 0 frozen on the trader; 2 older paper rules
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
-- days since anyone worked on it: 2 (2026-12-17, improver tried it)
-- ideas open: 4 (ideas/greyhounds.md)
+- days since anyone worked on it: 0 (2026-12-19, desk report)
+- ideas open: 5 (ideas/greyhounds.md)
 - next attempt due: 2026-12-22 (GR-02)
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-19
 
 **Tennis**
 - one-second days: 16 (from 2026-12-04)
-- outside data paired: singles 98%, doubles 26%
+- outside data paired: singles 98%, doubles 25%
 - fair price / signal: calibrated: tennis beats 1/level 68/worse 7
 - honest tests, last 7 days: 0
 - plans on paper: 1 frozen on the trader (1 waiting: engine not built)
@@ -83,7 +83,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - next attempt due: 2026-12-21 (GF-01)
 - next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-21
 
-**American football**
+**American football** · desk: American football: nothing live, worth £0 a month; from 19 Dec 2026 05:24 UTC we record every Betfair NFL and college game in play each second (moneyline, handicap, total points, with the money waiting), and the first market-lag test on old minute data could not see a lag either way. Goal signal not used: it is football only and this sport has no next-score reading yet (card RD-AMERICANFO builds one). Fair price not used: none exists for this sport yet. Must-haves 6 and 7 do not apply today: no bet or plan exists to re-test or price.
 - one-second days: 0; nothing recorded
 - outside data paired: 0%: no outside source held
 - fair price / signal: no
@@ -91,10 +91,10 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
-- days since anyone worked on it: never (no record of any work) **STALE**
-- ideas open: 0
-- next attempt due: no open card
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-19
+- days since anyone worked on it: 0 (2026-12-19, desk report)
+- ideas open: 2 (ideas/american_football.md)
+- next attempt due: 2026-12-25 (RD-AMERICANFO)
+- next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-19
 
 **Basketball** · desk: Basketball: nothing live, worth £0 a month at honest fills. The goal signal is not used: it is football only. The fair price is not used yet: it needs the one-second tape, which can be searched from 28 Dec. Since 18 Dec 2026 16:22 UTC we record Betfair basketball in play every second (back and lay prices, money waiting, bet delay) plus the live score every 3 seconds. Before that only 60-second snapshots existed. Must-haves 5, 6 and 7 do not apply today because no bet or test was made.
 - one-second days: 0; 2 d on 854's recorder
