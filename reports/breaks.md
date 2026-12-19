@@ -757,3 +757,6 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-19T11:20 BREAK: racing silent 6 hours on stream_ticks;
 
 - 2026-12-19T11:50 fin standing search: UK FTSE 350 evening-before rules: 22,430 ways, nothing passed the search on either side. Weekly line written to fin/reports/search_log.md. No candidates. No further follow-ups today.
+2026-12-19T13:21 HEALED:  committed stray edits and pulled;
+2026-12-19T17:27 BREAK: memory: trader.py (pid 2482634) holds 5.2 GB, over the 5 GB line (order 741 memory guard)
+2026-12-19T21:22 BREAK: failed jobs 880_cards_from_the_barcelona_game;
