@@ -1,0 +1,29 @@
+#!/bin/bash
+# 872 (Sat 19 Dec 19:50 UTC): Peter, 19:44: "you read the game correctly and made the right choices ... you acted like a human.
+# Can you run that on multiple matches tomorrow?" Yes: the diary on every busy game on Sunday 20 Dec, one summary page.
+B=/root/pe-builder
+cat > $B/BRIEF_multi872.md <<'EOF'
+You are a Builder on Peter Edwards' trading server, Sat 19 Dec 2026 evening. Read /root/pe-builder/MUST_HAVES.md (THE MAIN FUNCTION; 31-36), /root/pe-builder/PLAN.md, reports/diary_864.md, reports/diary_864_lo.md, reports/dry_trade_liverpool.md, and BRIEF_change870.md and BRIEF_stack871.md in /root/pe-builder (two sessions are at work on the diary tonight: page-on-change, and the per-game stack line; build on their work, do not overwrite their files, and if their change is not finished use what is there). PAPER ONLY: no order call, nothing in /root/pe-real, never the real-money switch; credentials only through creds.py; public repo; ten-day lock holds for every search (the diary reads only the live game, as tonight; diary.ticks is being added to the lock list). ONE session only. Do not end while waiting on a background watch: plain programs and timers do the watching; write reports/multi_872.md tonight before you stop.
+PETER, 19:44, after tonight's Liverpool v Tottenham dry trade (+£52.04 on paper over five plans; our expected goals 2.97 v the market's 3.78, real 3): "The most important part is you read the game correctly and made the right choices regardless of what strategies you used you acted like a human. Can you run that on multiple matches tomorrow?"
+DO, TO RUN BY ITSELF ALL OF SUNDAY 20 DEC:
+1. THE GAMES: from Betfair's own listing, every football game on Sunday 20 Dec (UK day) with a busy match odds market (rank by money matched; take every game likely to pass £50,000 matched by kick-off, most of all the televised English, Spanish, Italian, German and French games), as many as the box carries with the recorders and the trader untouched: measure tonight's cost per game (the diary and the every-market reader) and set the number from that, at least 8 if they exist, low priority, memory capped; if games overlap beyond the cap, keep the busiest. List them with kick-off times in the report.
+2. ONE DIARY PER GAME, same content as tonight (score from Betfair's own evidence; goal signal v price for each side; fair price; form; our expected goals v the market's; what the frozen plans did; readings-alone shadow; BOTH WAYS; less obvious markets with correct score; the by-hand moment line; the stack line; full-time review), pages when something changes (the 870 triggers; if not ready, every 5 minutes), each to reports/dry_trade_<home>_v_<away>.md.
+3. ONE SUMMARY PAGE reports/dry_trades_today.md, phone length, rebuilt on every change: top line the day's paper total (counted and watching apart, each trade once); then one line per game: score, minute, our expected goals v the market's v the goals, what is open now, the game's total, and the newest by-hand moment if under 60 seconds old; finished games below. At the end of the day a DAY REVIEW: games; total; per game average, share of games up, worst game; our expected goals against real goals against the market's over all the games (whose was closer, how often); quiet reading right x of y, high reading followed by a goal x of y against the price; both ways: money both ways, one way or neither, over the day; less obvious markets: live shadow total and whether correct score ran behind; what lost, why, and the next different attempt. Say plainly it is one day.
+4. HONEST LABELS: tonight the paper money came from the frozen plans acting at fixed moments, and the minute-by-minute reading mostly stood aside (+£0.19). Keep the two apart on every page so the day shows which of them is doing the reading of the game: "plans" and "readings alone". If the readings-alone shadow is to act more like a trader, it may tonight be given ONE frozen written rule set before the first game (in on a reading clear of the break-even by a stated margin with the fair price agreeing; out on target, on the reading turning, or on a goal; resting offers; no lay at 5.0 or longer), written down in the report before kick-off and not changed during the day.
+5. TEST tonight on any game still in play (or replay tonight's own Liverpool log through the multi-game runner), tests with known answers, and prove the recorders lost no ticks.
+REPORT tonight: the games and times, the cap and why, the timers set, the frozen readings-alone rule, test results. Football desk idea card "dry trade every busy game, daily" with dates; if Sunday runs clean, it runs every day by itself.
+EOF
+cat > $B/run_multi872.sh <<'RS'
+#!/bin/bash
+CL=$(cat /root/pe-watchman/claude_path); ts=$(date -u +%F_%H%M); cd /root/pe-desks/diary
+timeout -k 60 10800 "$CL" -p "$(cat /root/pe-builder/BRIEF_multi872.md)" --allowedTools "Bash,Read,Write,Edit,Glob,Grep" --max-turns 450 --output-format text > /root/pe-builder/runs/${ts}_multi872.log 2>&1
+echo "multi872 session ended $(date -u '+%F %H:%M') exit $?" >> /root/pe-builder/sessions.log
+RS
+chmod +x $B/run_multi872.sh
+grep -n -i "covers" $B/MUST_HAVES.md | head -1 | grep -q . && sed -i '0,/[Cc][Oo][Vv][Ee][Rr][Ss]/{/[Cc][Oo][Vv][Ee][Rr][Ss]/ s/$/, 872/}' $B/MUST_HAVES.md
+nohup setsid $B/run_multi872.sh >/dev/null 2>&1 </dev/null &
+sleep 100
+[ "$(pgrep -fc 'run_multi872.sh')" = 0 ] && { nohup setsid $B/run_multi872.sh >/dev/null 2>&1 </dev/null & }
+sleep 20
+echo "872 $(date -u '+%H:%M UTC %d %b'): dry trade every busy game on Sunday 20 Dec, one summary page; session alive: $(pgrep -fc 'run_multi872.sh') | load: $(cut -d' ' -f1-3 /proc/loadavg)" >> /root/pe-queue/reports/running_now.md
+cd /root/pe-queue && git add reports/running_now.md && git commit -q -m "872 sent" && git pull -q --no-rebase --no-edit; git push -q
