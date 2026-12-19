@@ -40,3 +40,4 @@
 - 2026-12-19T14:30Z stale: t1live - t1_live.heartbeat was 3 min old (limit 2): stopped [3236648 ], restarted [2108503 ]
 - 2026-12-19T17:15Z stale: trader833 - heartbeat was 3 min old (limit 2): stopped [2457780 ], restarted [FAILED]
 - 2026-12-19T17:20Z stale: trader833 - heartbeat was 8 min old (limit 2): stopped [2466368 ], restarted [FAILED]
+- 2026-12-19T17:25Z stale: trader833 - heartbeat was 13 min old (limit 2): stopped [2478533 ], restarted [FAILED]
