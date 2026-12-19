@@ -154,3 +154,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 881 20:50 UTC 19 Dec: red-card blind spot card FB-BARCA-3 on the football desk, due 22 Dec | cards in file: 57
 882 21:36 UTC 19 Dec: the diary lost the score on Barcelona (sides of goals); fix and guard, session alive: 1
 883 21:38 UTC 19 Dec: rule 38 written (data only, never an assumption; missing fact = no trade), on the trader's order and tonight's briefs | rules in MUST_HAVES: 44
+884 21:40 UTC 19 Dec: post-mortem of the Barcelona game (what we would do better; faults fixed apart from ideas to test), starts after full time; waiting: 1
