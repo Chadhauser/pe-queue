@@ -3,11 +3,11 @@ PAPER ONLY: nothing here places a bet. Betfair event 36432659; Betfair lists LA 
 How our expected goals is built (first version): every minute the goal signal gives the chance of a goal in the next 10 minutes and which side is likelier to score it; we turn that into goals per minute and add it up per team since kick-off. The market's figure is the same sum from the next goal line's price, spread over the minutes by the usual timing of goals. Not yet scored against real goals.
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 
-**Bottom line (20:53 UK):** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets). Our expected goals 0.06-0.54, the market's 0.33-1.85. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no-goal side on.
+**Bottom line (20:58 UK):** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets). Our expected goals 0.06-0.54, the market's 0.33-1.85. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no-goal side on.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:53 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:58 UK, minute 45)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
-**Goal signal, next 10 minutes:** total quiet 5% (the price says 44%); LA ST Pierre De Milizac quiet 0% (price 7%); Paris St-G quiet 5% (price 37%). Reading 9 seconds old.
+**Goal signal, next 10 minutes:** total quiet 5% (the price says 44%); LA ST Pierre De Milizac quiet 1% (price 7%); Paris St-G quiet 5% (price 37%). Reading 11 seconds old.
 **Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 6% v 0%, Paris St-G 93% v 99%; over 2.5 goals 62% v 94%
 **Form:** the form book has no row for this game
 **Our expected goals:** LA ST Pierre De Milizac 0.06, Paris St-G 0.54 (score 0-1; the market's prices summed to 0.33 and 1.85 over the same minutes)
@@ -22,6 +22,11 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
   - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:53 UK, minute 45)
+**Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 5% (the price says 44%); LA ST Pierre De Milizac quiet 0% (price 7%); Paris St-G quiet 5% (price 37%). Reading 9 seconds old.
+**Fair price v market:** LA ST Pierre De Milizac 1% v 0%, draw 6% v 0%, Paris St-G 93% v 99%; over 2.5 goals 62% v 94%
 
 ### WHAT CHANGED: HALF-TIME LA ST Pierre De Milizac 0-1 Paris St-G (20:48 UK, minute 45)
 **Score:** LA ST Pierre De Milizac 0 Paris St-G 1 (+1 goal, side not yet known) (confirmed by Betfair's goal-line markets)
