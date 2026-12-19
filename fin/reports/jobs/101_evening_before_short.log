@@ -1,0 +1,11 @@
+companies 5141 (dropped 32 re-used symbols) | dead 176 | days 1496 2021-01-04 to 2026-12-16 | big on an average day 1359
+universe Vs_pre: searched 2021-02-16 to 2025-12-17 (1217 days) | ways tested 11865 | frozen list 4 | judged once on 2025-12-18 to 2026-12-15 (249 days) at +0.0 real charge | CLEAR 2 | by luck about 0.1
+  frozen list, held-back year: positive after charges 2 | negative 2 | median kept 62.2
+                                   at                                                                                            facts         do                        hold  net_bps    t  post_trades  post_days  post_net_bps  post_h1  post_h2  post_t  post_trades_month  post_days_month
+at the close, order for the next open                     {"last five days": "down 15% or more", "last twenty days": "up 20% or more"} SELL SHORT the next day, open to close     67.7 3.65          568        178         139.7     88.8    190.7    2.74               47.9             15.0
+at the close, order for the next open {"last five days": "down 15% or more", "twenty days against the market": "15% or more stronger"} SELL SHORT the next day, open to close     61.4 3.62          670        187         127.7     94.5    160.5    2.85               56.5             15.8
+EVENING-BEFORE, BOTH SIDES: frozen list 4 by side {'SELL SHORT': 4} | cleared the held-back year 2 by side {'SELL SHORT': 2} | by luck about 0.1
+                                                                                           facts         do                        hold  net_bps    t  post_trades  post_days  post_net_bps  post_h1  post_h2  post_t  post_hold_bps  post_trades_month
+{"last five days": "down 15% or more", "twenty days against the market": "15% or more stronger"} SELL SHORT the next day, open to close     61.4 3.62          670        187         127.7     94.5    160.5    2.85           -3.9               56.5
+                    {"last five days": "down 15% or more", "last twenty days": "up 20% or more"} SELL SHORT the next day, open to close     67.7 3.65          568        178         139.7     88.8    190.7    2.74           -3.9               47.9
+exit=0 secs=370
