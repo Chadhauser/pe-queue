@@ -1,5 +1,3 @@
-MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
-
 # Live: £0 real money and nothing new on paper; worth: three faults that cost £25.13 on paper tonight are fixed before Sunday's every-game dry trade (job 884, Sat 19 Dec 2026, 23:35 UK, Barcelona v Real Sociedad post-mortem)
 
 Must-haves that don't apply here, and why:
