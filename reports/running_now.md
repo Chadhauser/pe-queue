@@ -142,3 +142,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 869 done: page every 5 minutes, next entry at 19:07 UK
 871 19:46 UTC 19 Dec: the stack per game (all plans on one game, fixed-moment goal plans apart), session alive: 1 | load: 15.82 15.13 13.54
 872 19:50 UTC 19 Dec: dry trade every busy game on Sunday 20 Dec, one summary page; session alive: 1 | load: 9.63 12.21 12.71
+873 19:54 UTC 19 Dec: whole-game replay (the diary over every recorded game) and the lessons file; session alive: 1 | builder sessions now: 4 | load: 12.81 13.38 13.08
