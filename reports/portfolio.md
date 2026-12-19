@@ -1,7 +1,7 @@
-**No work in 3+ days: Baseball (never), Rugby (union and league) (never).** Idea cards past their date: none.
+**Every row has had work in the last 3 days.** Idea cards past their date: none.
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Sat 19 Dec 2026 06:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Sat 19 Dec 2026 07:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Making money at honest fills (paper): no row yet. Trading on paper but not up yet: Football, Horse racing (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
@@ -12,7 +12,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - honest tests, last 7 days: 41
 - plans on paper: 28 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 24 of 30 on 4 days (Back Over 2.5 Early Trade First Goal)
-- pounds a month at honest fills: -£2,082 (108 bets in 3 d)
+- pounds a month at honest fills: -£2,082 (110 bets in 3 d)
 - days since anyone worked on it: 1 (2026-12-18, session know853)
 - ideas open: 47 (ideas/football.md)
 - next attempt due: 2026-12-19 (FB-21)
@@ -20,12 +20,12 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 
 **Horse racing**
 - one-second days: 15 (from 2026-12-04)
-- outside data paired: GB/IE 100%, overseas 83%
+- outside data paired: GB/IE 100%, overseas 84%
 - fair price / signal: calibrated: horse racing beats 0/level 55/worse 74
 - honest tests, last 7 days: 4
 - plans on paper: 3 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 72 of 30 on 3 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: -£539 (72 bets in 3 d)
+- pounds a month at honest fills: -£531 (72 bets in 3 d)
 - days since anyone worked on it: 1 (2026-12-18, session know853)
 - ideas open: 14 (ideas/racing.md)
 - next attempt due: 2026-12-20 (RC-07)
@@ -59,7 +59,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 
 **Cricket**
 - one-second days: 0; 23 d at 2-3 s in play
-- outside data paired: 94%
+- outside data paired: 92%
 - fair price / signal: calibrated: cricket beats 1/level 21/worse 19
 - honest tests, last 7 days: 0
 - plans on paper: 0 frozen on the trader
@@ -109,7 +109,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - next attempt due: 2026-12-25 (RD-BASKETBALL)
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-19
 
-**Baseball**
+**Baseball** · desk: Baseball, 19 Dec 2026: nothing live, £0 a month. Betfair lists no baseball at all today (MLB off-season), so no recording can start until spring training on 19 Feb 2027; the "what happens next" reading is now being built from free MLB play-by-play history instead (due 26 Dec). Fair price not used: none exists for baseball and there are no prices to build one against; goal signal not used: it is football only. Must-haves 6 and 7 do not apply today: no bet or plan exists to re-test or price.
 - one-second days: 0; nothing recorded
 - outside data paired: 0%: no outside source held
 - fair price / signal: no
@@ -117,9 +117,9 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
-- days since anyone worked on it: never (no record of any work) **STALE**
+- days since anyone worked on it: 0 (2026-12-19, desk report)
 - ideas open: 1 (ideas/baseball.md)
-- next attempt due: 2026-12-25 (RD-BASEBALL)
+- next attempt due: 2026-12-26 (RD-BASEBALL)
 - next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-19
 
 **Darts**
@@ -148,7 +148,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - next attempt due: 2026-12-22 (SN-01)
 - next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-20
 
-**Rugby (union and league)**
+**Rugby (union and league)** · desk: Rugby: nothing live, worth £0. From today (19 Dec 2026) every rugby match is recorded second by second for the first time (match odds, handicap, total points), and two years of history show the match price gives back about 4 points of chance in the 10 minutes after a big score.
 - one-second days: 0; nothing recorded
 - outside data paired: 0%: no outside source held
 - fair price / signal: no
@@ -156,10 +156,10 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
-- days since anyone worked on it: never (no record of any work) **STALE**
-- ideas open: 1 (ideas/rugby.md)
+- days since anyone worked on it: 0 (2026-12-19, desk report)
+- ideas open: 3 (ideas/rugby.md)
 - next attempt due: 2026-12-25 (RD-RUGBY)
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-19
+- next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-19
 
 **Ice hockey** · desk: Ice hockey: nothing live, worth £0; prices are already recorded second by second (227 games since 4 Dec) and today every NHL game (111 of 111) was paired to the NHL's own result feed with 0 wrong pairs; no test, no plan yet.
 - one-second days: 0; fixtures only (432 in 30 d), no prices
