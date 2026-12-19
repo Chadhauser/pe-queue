@@ -152,3 +152,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 879 20:05 UTC 19 Dec: Barcelona page is up
 880 20:20 UTC 19 Dec: two cards from the Barcelona game on the football desk (re-base after a goal, due 22 Dec; form-book gap, due 20 Dec) | cards in file: 55
 881 20:50 UTC 19 Dec: red-card blind spot card FB-BARCA-3 on the football desk, due 22 Dec | cards in file: 57
+882 21:36 UTC 19 Dec: the diary lost the score on Barcelona (sides of goals); fix and guard, session alive: 1
