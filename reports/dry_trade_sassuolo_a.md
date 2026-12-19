@@ -2,7 +2,33 @@
 Italian Serie A, kick-off Sat 19 Dec 2026 14:00 UK, Betfair match odds market 1.266571648. Venue: not given on Betfair's listing (Sassuolo listed first, so at home). PAPER ONLY: nothing here places a bet.
 *Our own expected goals, first version: each minute the goal signal gives the chance of a goal in the next 10 minutes; we turn that into a one-minute chance, split it between the sides by the signal's own next-goal split, and add it up from kick-off. The market's figure is the same sum from the nearest goal line's price (split by the match odds). Not yet scored over many games.*
 
-**Bottom line, 15:55:44 UK (in play):** Sassuolo 4-1 Parma (every goal confirmed by Betfair: Over 4.5 settled) (Betfair has suspended the match: something is happening, possibly a goal: pending). Our expected goals 2.36 v the market's 2.67. The live trader has 8 plan(s) in this game, settled so far +£17.71 on paper. Shadows (not counted): readings alone -£39.18, both ways +£5.63. Paper only: no real money.
+**Bottom line, 15:57:24 UK (in play):** Sassuolo 4-1 Parma (every goal confirmed by Betfair: Over 4.5 settled). Our expected goals 2.36 v the market's 2.67. The live trader has 8 plan(s) in this game, settled so far +£90.46 on paper. Shadows (not counted): readings alone -£39.18, both ways +£5.63. Paper only: no real money.
+
+### 15:57:24 UK, FULL TIME, minute 90
+**Score:** Sassuolo 4-1 Parma (every goal confirmed by Betfair: Over 4.5 settled)
+**Our expected goals** (sum of the goal signal's minute-by-minute goal chance since kick-off): Sassuolo 1.63, Parma 0.73 (total 2.36) against the score 4-1; the market's prices summed over the same minutes: Sassuolo 1.92, Parma 0.75 (total 2.67; 77 signal minutes, 70 with a market reading).
+**The readings:**
+- **Goal signal:** none right now (no row from the goal signal in the last 4 minutes (half-time, before the off, or the score feed is late)); the price implies - for the next 10 minutes.
+- **Nearest goal line (over 5.5):** market -; fair price not available this minute (no fresh match odds)
+- **Form:** Sassuolo 4 points from the last 6 (scoring 0.7, conceding 1.8 a game), Parma 6 (1.0, 1.8); rest 7 v 6 days. Now: form expects 26% fewer goals than the price.
+**What we did (the live trader's frozen plans on this game, paper):**
+- no new entry or exit since the last entry
+- no open position
+**WHAT THE READINGS ALONE WOULD DO** (shadow, not counted; honest fills: our place in the queue, dead on suspension, exits taken after the 5-second delay at the next real price, 2% commission). Game so far: -£39.18
+- 15:28:04 offer never matched, pulled: Under 2.5 BACK at 2.54, £50 (signal 20% against the price 33%, edge 19 points after commission); price moved: offer moved
+- 15:29:04 offer never matched, pulled: Under 2.5 BACK at 2.38, £50 (signal 30% against the price 32%, edge 3 points after commission); price moved: offer moved
+- 15:31:44 offer never matched, pulled: Under 2.5 BACK at 2.18, £50 (signal 30% against the price 33%, edge 4 points after commission); price moved: offer moved
+- 15:32:44 CLOSED: Under 2.5 BACK at 2.10, £50 (signal 26% against the price 33%, edge 9 points after commission); out at settled lost (goal: the line has moved): -£50.00 after commission
+- 15:49:04 offer never matched, pulled: Under 4.5 BACK at 1.19, £50 (signal 14% against the price 15%, edge 2 points after commission); market suspended: unmatched offer dies
+- 15:50:44 CLOSED: Under 4.5 BACK at 1.15, £50 (signal 5% against the price 14%, edge 9 points after commission); out at 1.05 (the reading turned: out): +£4.65 after commission
+**BOTH WAYS** (Peter 13:50): no open goal line right now
+**BOTH WAYS shadow trader** (shadow, not counted; honest fills: our place in the queue, dead on suspension, exits taken after the 5-second delay at the next real price, 2% commission). Game so far: +£5.63
+- 15:32:44 IN: Under 2.5 BACK at 2.10, £50 (no-goal side on), matched 15:33:04 (price traded through the queue); - now at the real exit price; exit due: the break-even flipped: out
+- 15:36:04 IN: Over 2.5 BACK at 2.12, £50 (goal side on), matched 15:36:24 (price moved through our offer); - now at the real exit price; exit due: the break-even flipped: out
+- 15:37:04 offer never matched, pulled: Under 2.5 BACK at 1.86, £50 (no-goal side on); the break-even flipped: offer pulled
+- 15:38:04 IN: Over 2.5 BACK at 2.26, £50 (goal side on), matched 15:38:24 (price moved through our offer); - now at the real exit price; exit due: the break-even flipped: out
+- 15:38:24 offer never matched, pulled: Under 2.5 BACK at 1.76, £50 (no-goal side on); market suspended: unmatched offer dies
+- 15:53:44 offer never matched, pulled: Under 4.5 BACK at 1.05, £50 (no-goal side on); market suspended: unmatched offer dies
 
 ### 15:55:44 UK, goal confirmed by Betfair (Over 4.5 settled), minute 90
 **Score:** Sassuolo 4-1 Parma (every goal confirmed by Betfair: Over 4.5 settled) (Betfair has suspended the match: something is happening, possibly a goal: pending)
@@ -443,4 +469,4 @@ Italian Serie A, kick-off Sat 19 Dec 2026 14:00 UK, Betfair match odds market 1.
 **BOTH WAYS shadow trader** (shadow, not counted; honest fills: our place in the queue, dead on suspension, exits taken after the 5-second delay at the next real price, 2% commission). Game so far: +£0.00
 - nothing yet: no offer rested
 
-*Written by /root/pe-desks/diary/diary_a.py at 15:55:44 UK. Page per game: run `diary <team>`.*
+*Written by /root/pe-desks/diary/diary_a.py at 15:57:24 UK. Page per game: run `diary <team>`.*
