@@ -1,7 +1,7 @@
 **Every row has had work in the last 3 days.** Idea cards past their date: none.
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Sat 19 Dec 2026 09:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Sat 19 Dec 2026 10:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Making money at honest fills (paper): no row yet. Trading on paper but not up yet: Football, Horse racing (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
@@ -12,7 +12,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - honest tests, last 7 days: 41
 - plans on paper: 28 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 24 of 30 on 4 days (Back Over 2.5 Early Trade First Goal)
-- pounds a month at honest fills: -£1,723 (114 bets in 3 d)
+- pounds a month at honest fills: -£1,699 (114 bets in 3 d)
 - days since anyone worked on it: 0 (2026-12-19, desk report)
 - ideas open: 47 (ideas/football.md)
 - next attempt due: 2026-12-19 (FB-30)
@@ -25,7 +25,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - honest tests, last 7 days: 4
 - plans on paper: 3 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 72 of 30 on 3 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: -£515 (72 bets in 3 d)
+- pounds a month at honest fills: -£507 (72 bets in 3 d)
 - days since anyone worked on it: 0 (2026-12-19, desk report)
 - ideas open: 15 (ideas/racing.md)
 - next attempt due: 2026-12-21 (RC-01)
@@ -136,7 +136,7 @@ Making money at honest fills (paper): no row yet. Trading on paper but not up ye
 - next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-20
 
 **Snooker**
-- one-second days: 0; fixtures only (302 in 30 d), no prices
+- one-second days: 0; fixtures only (298 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
