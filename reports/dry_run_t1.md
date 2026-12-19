@@ -1,5 +1,5 @@
 T1 DRY RUN, no real money (£0 real; the switch is off, nothing can be sent). If the dry orders had been real £2 bets: -£53.14 on 230 settled (2% commission; the paper trial's own £ is in trial_today.md).
-Started 30 Nov 13:40 UK, running 464.5 h of 48 h - 2 DAYS DONE. Compared up to 21:51 UK (the trial writes its orders up to 10 minutes late).
+Started 30 Nov 13:40 UK, running 465.6 h of 48 h - 2 DAYS DONE. Compared up to 22:58 UK (the trial writes its orders up to 10 minutes late).
 
 **Matched 0 of 2068** (same market, same team, back, price within one tick, same moment). Trial order with no dry order: 0. Dry order with no trial order: 2068. Both, but different: 0.
 
@@ -9,15 +9,15 @@ Why the others differ (count, cause):
 
 | Decision (UK) | Market | Trial picked | Dry runner picked | Cause |
 |---|---|---|---|---|
-| 19 Dec 17:28 | 1.266744617 | - | Worthing 1.39 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 19 Dec 17:28 | 1.266903043 | - | Ferencvaros 1.63 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 19 Dec 17:28 | 1.267061932 | - | KS Teuta Durres 2.24 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 19 Dec 17:43 | 1.267057440 | - | Cacereno 2.22 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 19 Dec 17:28 | 1.266903043 | - | Ferencvaros 1.63 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 19 Dec 17:28 | 1.266744727 | - | Boreham Wood 1.62 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 19 Dec 17:43 | 1.267057330 | - | Real Aviles 3.85 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 19 Dec 17:43 | 1.267057550 | - | Juventud Torremolinos 4.10 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 19 Dec 18:58 | 1.266816700 | - | Almere City 1.61 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 19 Dec 17:43 | 1.267057440 | - | Cacereno 2.22 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 19 Dec 18:58 | 1.267061822 | - | FAR Rabat 1.37 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 19 Dec 18:58 | 1.266956297 | - | Francs Borains 2.60 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 19 Dec 18:58 | 1.266816700 | - | Almere City 1.61 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 19 Dec 19:43 | 1.266744947 | - | Hartlepool 2.40 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 19 Dec 19:58 | 1.267062141 | - | Lugo 1.75 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 19 Dec 20:28 | 1.267045243 | - | Deportivo Madryn 3.10 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
@@ -25,4 +25,4 @@ Why the others differ (count, cause):
 The placer's own limits (with the switch imagined on): 230 of 2068 dry orders passed every limit; 1838 were stopped by a limit: 1688 x stopped for #: daily loss limit # reached at row #; 131 x checked # s from the decision moment; 19 x settled loss # # open orders # # this # = # (limit #).
 Would send with the switch as it is: 0 (it must be 0: REAL_MONEY_OFF is present, there is no ON file, the gate is empty, the control row is off).
 
-Written 19 Dec 22:11 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
+Written 19 Dec 23:18 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
