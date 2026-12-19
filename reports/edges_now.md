@@ -1,7 +1,7 @@
-# What is still alive (18 Dec 2026 09:45 UTC)
+# What is still alive (19 Dec 2026 04:29 UTC)
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-18 09:16 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-19 04:12 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **RAC-IP1**: £275 a month at £50 a bet, £275 uncapped; 156 of 100 forward paper orders, +24.7 honest (record +24.6) per £100; gate numbers met, needs Peter. In running, when a horse's win price jumps out 20% in 2 seconds and its place price is still...
@@ -20,21 +20,21 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 | Both teams to score: lay the side rated 40-50% ten minutes before, back it again mid-match (forward replay) | 275 | 3 | +3.8 | +2.3 / +6.2 | £118 | 7 | forward |
 | Correct score: SR4, then at 70 min lay the covered scores under 5.0 when goal signal v3 says HIGH (trade out; forward replay) | 2,055 | 16 | +1.4 | +2.2 / +0.5 | £113 | 0 | as measured: recorded in-play books 17 Nov-2 Dec, score_range.md; +£319 over holding on the same matches |
 | Correct score: back the 4 commonest scorelines as a dutch 5-15 min before, hold (Peter's range; forward replay) | 2,055 | 16 | +1.1 | +2.1 / +0.1 | £93 | 0 | as measured: recorded books 17 Nov-2 Dec, score_range.md; 8 years of history -1.7 per £100 on 50,342 |
+| Line-up news: when either team's usual scorer is not starting, back under 3.5 goals when the line-up reaches us, hold (three doors, forward replay; unproven) | 206 | 8 | +6.7 | +8.2 / +5.9 | £69 | 4 | as measured: 24 Nov-1 Dec, door1a.md (t about 0.7) |
 | Starting-price lead: racing, back a non-favourite under 5.0 when backers' waiting money is 4x the layers', out at the starting price (speed replay) | 67 | 2 | +7.8 | -2.5 / +15.7 | £55 | 8 | forward |
 | Exchange crosses: Smarkets racing stale against Betfair, take both sides when they cross after commission (DRY: no account; Smarkets' API terms ban latency arbitrage; on the Pro tier it would be paid about a quarter of this) | 888 | 3 | +1.7 | +1.7 / +1.6 | £49 | 7 | forward |
 | Fair price (frozen paper since 17 Nov): thin football markets priced from match odds and over/under 2.5, bet 2-5 min before on the real book, £2; per £100 at risk (a lay risks its liability) | 814 | 16 | +0.5 | +0.7 / +0.3 | £31 | 0 | forward |
+| Quoting everywhere: offer to lay at fair price minus 10 ticks (under 5.0, £5) in every football, racing and tennis market, 10 to 1 min before the off (three doors, forward replay; lead) | 289 | 9 | +14.0 | +16.2 / +10.3 | £25 | 1 | as measured: 20-30 Nov less 27/28, door3.md; worth only +1.6 against fair 1 min later |
 | Late under C: back the under, minutes 65-90, line two goals away, rated 80-97% (trial) | 1,359 | 10 | +0.4 | +2.7 / -1.7 | £25 | 0 | forward |
-| Quoting everywhere: offer to lay at fair price minus 10 ticks (under 5.0, £5) in every football, racing and tennis market, 10 to 1 min before the off (three doors, forward replay; lead) | 46 | 1 | +10.5 | +10.5 / - | £22 | 9 | forward |
-| Fair price, Peter's rule (no lay at 5.0 or longer): the same paper without its long-priced lays (436 of 1,000 outsider backs; at 0 a day the gate is about 28 May) | 532 | 16 | +31.3 | +52.8 / +14.3 | £21 | 0 | forward |
+| Fair price, Peter's rule (no lay at 5.0 or longer): the same paper without its long-priced lays (436 of 1,000 outsider backs; at 0 a day the gate is about 29 May) | 532 | 16 | +31.3 | +52.8 / +14.3 | £21 | 0 | forward |
 | Over/under 2.5 at 80 min, back what is rated 80-85% (trial) | 61 | 11 | +4.9 | +5.8 / +3.6 | £11 | 44 | forward |
 | Thin both-teams-to-score: lay Yes two minutes before, £1-5k matched (forward replay) | 51 | 3 | +0.3 | -4.5 / +9.5 | £2 | 15 | forward |
 | Golf overnight leader: back the leader before rounds 3 and 4, hold (golf paper trial) **(too few to judge: under 30 orders)** | 3 | 2 | +149.6 | +245.0 / +101.9 | £90 | 198 | forward |
 | Over/under 2.5 at 90 min after the start, back what is rated 65-70% after a 7-20% drift (trial) **(too few to judge: under 30 orders)** | 21 | 8 | +21.8 | +45.6 / +13.9 | £19 | 107 | forward |
-| Line-up news: when either team's usual scorer is not starting, back under 3.5 goals when the line-up reaches us, hold (three doors, forward replay; unproven) **(too few to judge: under 30 orders)** | 27 | 1 | +1.4 | +1.4 / - | £15 | 11 | forward |
 
-- **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 27 scored days, after a LOW call goals came 7.5 points less often than normal (53,699 calls), after a HIGH +4.9 points (107,854), after a HIGH from minute 75 +12.3 points (14,366). A scorecard, not money: it earns only through the rules that read it.
+- **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 27 scored days, after a LOW call goals came 7.5 points less often than normal (53,699 calls), after a HIGH +4.9 points (107,854), after a HIGH from minute 75 +12.4 points (14,366). A scorecard, not money: it earns only through the rules that read it.
 
-- **Improver, 18 Dec (rule 755, day 16). 0 of 7 new tries kept (176 since 2 Dec); a labelling bug in yesterday's tennis tries found and fixed.** Tennis set betting from our own set history (one carry-over number fitted on 206 recorded matches, no set-betting price) is level with the market on 176 unseen matches (+0.0005, range -0.0036 to +0.0046). Racing v2 in play is level (+0.0050). Refine: a finer fill cell for prices of 10 and over makes fill counts 16.5% more accurate there (past the range) but pounds not yet past it: re-judged tomorrow. Goal signal v3.2 still BEATS on unseen days (-0.0084, 875 matches). FP-A3 now BEATS our stamp at minutes 60-75 (-12.6, 312 matches).
+- **Improver, 19 Dec (rule 755, day 17; first day under the ten-day lock, must-have 35). 0 of 3 new tries kept (179 since 2 Dec).** Research now reads only days up to 9 Dec; newer days are read once per frozen rule with a logged ticket. First clean day (18 Dec): goal signal v3.2 beats v3 on all calls (-3.9 thousandths, range -7.7 to -0.1, 73 matches); in the back-test's target bucket (NORMAL, 0-30 min, level) v3 said 19.0%, v3.2 22.0%, 27.7% came. Finer long-price fill bands: better but inside the range on 18 Dec (fills -0.26%, pounds -0.64%), not kept. Tennis set betting T4-T6 (carry-over + straight-sets factor, frozen 19 Dec): 4 matches judged, too few. Fixed: the nightly refine and the goal signal's day files (both refused by the lock).
 - **Goal signal v3.1 forward from 2 Dec (16 days, 161,695 calls; points against v3's fixed normal):** v3.1 LOW +14.5 (34,169), HIGH +9.6 (69,290), late HIGH +11.3 (8,137); v3 on the same calls LOW +15.0 (33,688), HIGH +9.5 (60,051), late HIGH +10.7 (7,312).
 - **Fair price, off-stream watch (FP-OFF; STOPPED by rule 755 on 3 Dec 19:47, no BEATS split, takes no new paper orders; record kept):** 0 bets on 0 days, no settled day yet; measured 17 Nov-2 Dec +63.1 per £100 on 561 (range crosses zero; mostly backs at 10-100).
 
@@ -43,17 +43,17 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 - 1920: pre-match backers of the popular side who do not re-price after a quiet first half.
 - SRT: late goal-chasers; the goal signal picks the minutes to get out.
 - SR4: nobody yet: 8 years of history price these exactly right; the recorded +1.1 is within luck.
+- D1A: pre-match over backers who do not re-price a missing scorer; weak: about what chance gives across ~90 combinations.
 - SPLEAD: late layers on the exchange who are wrong about the market's own money; weak: 1 cell of 785.
 - XX: Smarkets layers and backers whose offers are left behind when Betfair moves (median 2 s stale).
 - FP: FP: thin correct-score backers and layers; audit 1 Dec: the profit is mostly a few long-priced winners (fair_price_goal.md).
-- C: late goal-chasers backing overs; 8 years of history price these unders at 82% and they came in 85.6%.
 - D3L: backers who take a price below fair in thin side markets just before the off; mostly luck of results so far.
+- C: late goal-chasers backing overs; 8 years of history price these unders at 82% and they came in 85.6%.
 - FPP: FPP: as FP; its winners came in as often as the market itself expected (20 v 20.4), so the profit is luck until 1,000 outsider backs.
 - M7: late in-play over backers.
 - BTTS1: accumulator backers of the popular Yes in thin markets that nobody corrects.
 - G2: outright layers who price the leader's 36- or 54-hole lead too short.
 - M5: late in-play over backers.
-- D1A: pre-match over backers who do not re-price a missing scorer; weak: about what chance gives across ~90 combinations.
 
 **Dropped today (negative on its record), and the next door (rule 745):**
 - Tennis TEN1: back the starting favourite who won set one, when the set end is known (forward from 30 Nov, nightly): 63 orders on 3 days, -2.1 per £100. Next door: TEN1 at set 2 and on Smarkets/Matchbook match winner.

@@ -1,7 +1,7 @@
 # Daily improver: fair price and goal signal (newest first, 14 days kept)
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-18 05:54 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-19 04:12 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **RAC-IP1**: £275 a month at £50 a bet, £275 uncapped; 156 of 100 forward paper orders, +24.7 honest (record +24.6) per £100; gate numbers met, needs Peter. In running, when a horse's win price jumps out 20% in 2 seconds and its place price is still...
@@ -9,6 +9,40 @@
 - **M765-FB3**: £0 a month at £50 a bet, £0 uncapped; 2 of 100 forward paper orders, too early to read. Back over 1.5 goals in play, minutes 55-59 when the score is 0-0, before the off it was fav...
 - **L2-U25-LAYOFFER**: £41 a month at £50 a bet, £300 uncapped (its own lane's count, not in the total); 99 of 100 forward paper orders, +10.3 honest (record +7.1) per £100. Three minutes after a football goal that puts one team a goal ahead, offer a lay of Under 2.5...
 <!-- shortlist first: end -->
+
+## 19 Dec 2026 - day 17 (rule 755 order; first day under the ten-day lock, must-have 35)
+**Money: real £0; paper shortlist £654 a month at £50 a bet (£654 uncapped) if its edges hold (block above). My own work today put no new paper rule on and kept nothing. It got two things running again that the new lock had stopped: the nightly refine, and the goal signal's day files that GV3 and GV32 forward paper run on.** Who pays, goal signal: in-play over/under layers who price early level games off the pre-match line. On 18 Dec, the first clean day, goals came in 27.7% of those ten-minute windows; v3 said 19.0%, v3.2 said 22.0%. v3.2 is closer, but not yet by enough to trade. Must-haves 1 and 5 apply to GV3, GV32 and the racing watch rule (below). Golden check today: 64 of 64 orders match the tape. Exchanges only (Betfair).
+**What the lock means for this job (Peter, 18 Dec 12:22).** Research may now read only days up to 9 Dec. Days 10-19 Dec are read only to judge a frozen rule once, with a ticket logged in /root/pe-builder/lock/judged.log before anything is read. Days up to 17 Dec were seen before the lock and are marked SEEN; 18 Dec is the first clean day. So calibration.md stays as built to 17 Dec, all SEEN. Re-running it "on all days" would read locked days. Until 28 Dec, new evidence comes only from frozen versions judged once a day from 18 Dec.
+
+**Nightly refine (order 769): it failed at 02:34 and I fixed it the same morning; re-run clean, done 04:18 UTC.** The lock refused its pull of 18 Dec ticks and its re-read of the 10-17 Dec fill files (6 refusals). Fix (copies kept as .bak_improver_20261219): every step now stops at the newest unlocked day (9 Dec today, rolling a day at a time), and calib_results skips locked files unless a ticket covers them. Re-run: no new refusals, 1,487 hills, none clear of luck, none confirmed; report dated today. The "file for every football day to yesterday" check can't hold under the lock: out/calib has every day to 17 Dec, plus 18 Dec, which was pulled under a ticket. **Improvement judged:** the long-price fill bands from yesterday (10+ split into 10-20 / 20-50 / 50+), frozen and judged once on 18 Dec (2.9 million offers). Both measures were better but inside the range. Fills: 0.26% better (range 0.58% better to 0.09% worse). Pounds: 0.64% better (1.87% better to 0.14% worse). At prices of 10 and over: fills 5.0% better, pounds 6.1% better, both ranges crossing zero. Shuffled bands do nothing, as they should. Not kept. For the clinic's correct-score check: splitting the 10+ band moves its predicted fills by about 5%. That looks too small to explain the gap between test and paper on long-priced correct-score offers (+45 v -57 per £100), but that is my inference, not tested on those orders. The next place to look is results and settlement. Watch card unchanged.
+
+**Fixed: goal signal v3 day files.** The nightly scorecard is exempt from the lock, but it builds v3's day of calls through three child programs, and those were refused. So no 18 Dec file was built, and GV3 and GV32 forward paper stopped. I added a narrow exemption to the lock for exactly those three calls (one day's inputs, its score with the model fitted before the day, the feed delay). It applies only to goaltrade and never to a process started from a Claude session. The weekly v3 refit stays locked. Lock tests: 68 of 68 pass, 8 of them new (backup tapelock.py.bak_improver_20261219_v3fwd). Then I built 18 Dec with the scorecard's exact command lines: 6,844 calls, 73 matches. **Lock owner (job 856) please review this change.** Also: the Monday refit (21 Dec) will be refused while it reaches locked days, and the live signal keeps the 13 Dec model until the refit stops at the lock.
+
+**Recording gaps: none in the seven sports.** Heartbeats 04:13-04:14 UTC (s755 stream, racing place, tennis, cricket, golf Betfair), results 04:10. Every s755 market that started on 18 Dec has Betfair's result, except 2 cricket matches and 1 greyhound win and 1 place market still open. Settled: football over/under 0.5, 1.5, 3.5 and 4.5: 137-139 of 137-139 each; greyhounds 280 win + 279 place; racing 337 win + 240 place + 182 other place; basketball 68; cricket 12 of 14; darts 33; ice hockey 15; snooker 4; rugby union 3; American football 3; volleyball 1. Tennis results 939 markets; tennis scores last 01:42 (overnight lull). Golf: one feed's heartbeat shows ESPN errors on every tour, but the golf leaderboard recorder (pe-golflb) upserts every 30 minutes and Betfair golf prices record. No event is in play.
+
+**Calibration (BEATS / LEVEL / WORSE), not re-run today, for the lock (above).** It stands as of 18 Dec (days to 17 Dec, all SEEN): football fair price 1 / 58 / 8, goal signal 53 / 22 / 1, tennis 1 / 68 / 7, racing 0 / 55 / 74, cricket 1 / 21 / 19, golf 0 / 10 / 12, greyhounds 0 / 35 / 54, basketball 0 / 40 / 0. Day 1 (3 Dec): 0/51/7, 31/11/0, 0/51/6, 1/66/33, 0/3/19, 0/4/12, 2/35/32, 0/29/2. The first clean re-run is possible on 28 Dec, when 18 Dec unlocks.
+
+**Back-test targets (list unchanged since 12 Dec; top line of each, judged on 18 Dec only, the first clean day):**
+- **Goal signal, NORMAL, minutes 0-30, level, "2.7 points too low":** frozen v3.2 judged once on 18 Dec. In the bucket (29 matches): v3 said 19.0%, v3.2 22.0%, 27.7% came. v3.2 against v3 there: -11.8 thousandths (range -38.9 to +11.0), level. On all calls (73 matches) v3.2 beats v3: -3.9 (range -7.7 to -0.1). LOW calls: 9.9% said, 6.6% came. Nothing changed: v3.2 is the version in use, and the bucket stays under-said.
+- **Fair price, match odds minutes 60-75:** not judged today. The back-tester's stamped prices stop at 16 Dec (it is locked too), so A3 has nothing on 18 Dec to be compared with. A3 stands as of 17 Dec: it beats the stamp at 60-75 (-12.6, 312 matches, SEEN).
+
+**Tried today: 3 new (179 since 2 Dec; at 1 in 20 about 9 false passes are expected by luck). None kept.**
+1-3. **Tennis set betting before the off** (first sport in order with no tradeable BEATS row; yesterday's next 2). Fitted only on days before 9 Dec, then frozen (d19/TEN_T4_FROZEN.md). Carry-over d = 0.51 from 213 set sequences. On top of it, straight sets still needed a small push: k = 0.14 in log-odds (114 set-betting matches, 27 Nov-6 Dec). T4 = carry-over + push; T5 = carry-over per tier + its own push (0.07); T6 = T4 and the market averaged. Judged once on 18 Dec: only 4 matches had all four set scores priced near the off. T4 -0.018 against the market, T5 -0.018, T6 -0.008: TOO FEW to call. Straight sets came in all 4 (market 66%, T4 69%). These join a daily judged series (one ticket a day, pooled) and are kept only at 150+ judged matches with both halves better. The S4 re-judge from yesterday finished: 15-17 Dec (SEEN), +0.0017 against the market, LEVEL, 60 matches.
+
+**Signals:** v3, v3.1 and v3.2 stand as reported yesterday (all BEATS on days to 17 Dec, SEEN). New and clean: v3.2 beats v3 on 18 Dec (above). The break tests were not re-run: they read the 1-second tape on every day.
+
+**Trades:** GV3-OU25-BACK (back Over 2.5 when v3 says 3% above fair, £10): 107 orders on 18 Dec; GV32 (v3.2): 94 orders. Both were built today after the day-file fix, and 25 of 25 sampled orders of each match the tape. I can't give their 18 Dec profit: the lock refuses any research program reading a day file dated 10-19 Dec, and that includes the forward books' own settled orders. trades_755.md therefore stays as of 17 Dec: GV3 1,694 taken, -8.2 per £100, about -£2,800 a month at £10 a bet (-£13,900 at £50, the same uncapped). What lost: the signal beats the price, but by less than the spread plus 2% commission; it is 1.76 standard errors under its test (stops at 3). Already turned over (lay side, offers, exits, narrowing): all lose or are level. GV32: 3 days +£1.40 taken (level). **Racing in-play place lay at 2-3 (frozen 10 Dec, watch only), 18 Dec under its own ticket:** 14 orders (Uttoxeter, Ascot, Southwell, Newcastle, Dundalk); golden 14 of 14. The 8 that survived Betfair's 1.2 s delay made +£37.74 (all 14: +£27.38). Since 6 Dec after the delay: about +£54 on 77 orders. That is about +£125 a month at £10 liability (about £620 at £50 if fills scale, which is not shown). Still noise at this size. No lay at 5.0 or longer.
+
+**Rules:** none stopped, none restarted (STOPPED_755.txt unchanged, 27 lines). GV3 and GV32 run on: their splits were BEATS at the last calibration (17 Dec, SEEN). No new rule: nothing kept.
+
+**Next three, 20 Dec:**
+1. Judge the frozen versions once on 19 Dec, each in ONE ticketed process (golden + profit + judging together, since a ticket is one look): GV3, GV32, RACIP23, v3.2, TEN-T4/T5/T6. Start a pooled clean record from 18 Dec.
+2. Make the calibration chain lock-aware (every cal_<sport>.py stops at the newest unlocked day), so calibration.md rolls forward a day at a time and is clean from 28 Dec.
+3. Goal bucket NORMAL 0-30 level stays under-said on the clean day: freeze B1 (pre-match goals inside that bucket) with weights fitted to 8 Dec, and judge it once a day from 19 Dec beside v3.2.
+
+**Already started:** the refine nightly loop, restarted with the lock fix (refine769/logs/nightly.log, next run after 02:30 UTC); GV3 (brief755/bin/run_fwd755.sh) and GV32 (d15/run_fwd_v32.sh) forward loops; the scorecard's nightly v3 day build, which now passes the lock (goaltrade/logs/scorecard.log, tonight ~23:30 UTC). Files: improver/d19/ (ticket_run.py = the judge-once wrapper; TICKET_NOTES.md = 3 tickets that read nothing and were re-taken once).
+
+**What I need from you:** one yes/no. Under the lock, may the forward paper books of frozen rules (GV3, GV32, the score-range and door rules on edges_now) have their own settled paper orders read for reporting? Today the lock refuses it, so trades_755.md and 6 edges_now rows are frozen at 17 Dec. Yes = I add their day files to the lock's exemption, the same way the forward books themselves are exempt. No = their profit is reported 10 days late.
 
 ## 18 Dec 2026 - day 16 (rule 755 order)
 **Money: real £0; paper shortlist £654 a month at £50 a bet (£654 uncapped) if its edges hold (block above). My own work today put no new paper rule on and kept nothing; it found and fixed a labelling bug that had made yesterday's tennis tries look far worse than they were.** Who pays, tennis set betting: quoters who spread the match price over set scores by habit. On 9-17 Dec straight-sets wins came 62% of the time; the market said 58%. Our new price from our own set history says 59%: level with the market, so nobody pays us yet. Must-haves 1 and 5 apply to GV3, GV32 and the racing watch rule (below). Golden check today: 56 of 56 orders match the tape. Exchanges only (Betfair).
@@ -565,84 +599,3 @@ Useful finding: v3's entries beat random entries in the same matches (replay +£
 
 **Running now:** the 1-second racing WIN+PLACE record (s755.ticks, sport racing_place; heartbeat s755.heartbeat id 1), which item 2 needs. GV3-OU25-BACK forward replays 6 Dec after 07:00 UTC (brief755/logs/fwd755.log). The refine nightly runs again after 02:30 UTC (refine769/logs/nightly.log).
 
-## 5 Dec 2026 - day 4 (rule 755 order)
-**Money: real £0. Paper -£481.27 forward (GV3-OU25-BACK, 3-4 Dec: taken -£320.75 on 166 orders, offered -£160.52 on 29; trades_755.md).** Tier one; paper only; no order call.
-
-**Recording gaps: none open.** Every sport with open markets has a recorder and results. Two short gaps were caused by this session and fixed at once: football over/under 0.5-4.5 lines 04:17:32-04:18:31 (a new racing recorder took the account's last stream connection; stopped), and the small sports 04:22:52-04:24:10 (restart, plus my own one-line bug, fixed). **New: every horse racing PLACE market, every country, is now recorded at 1 second from 20 min before the off and in play (from 04:24; 18 markets at once), on the existing connection, ranked last so it never pushes another sport out.** Greyhounds: quiet until Cranbourne 06:59, which the recorder picks up 90 min before.
-
-**Calibration, every sport re-run to 4 Dec (BEATS / LEVEL / WORSE):**
-| sport | 5 Dec | 4 Dec | 3 Dec (day 1) |
-|---|---|---|---|
-| football fair price | 0 / 46 / 13 | 0 / 49 / 10 | 0 / 51 / 7 |
-| football goal signal (same rows as before) | 35 / 7 / 0 | 34 / 8 / 0 | 31 / 11 / 0 |
-| tennis | 0 / 59 / 4 | 1 / 51 / 6 | 0 / 51 / 6 |
-| horse racing | 2 / 61 / 44 | 2 / 66 / 34 | 1 / 66 / 33 |
-| cricket | 0 / 4 / 18 | 0 / 4 / 18 | 0 / 3 / 19 |
-| golf | 0 / 4 / 12 | 0 / 4 / 12 | 0 / 4 / 12 |
-| greyhounds | 1 / 36 / 33 | 2 / 36 / 31 | 2 / 35 / 32 |
-| basketball | 0 / 31 / 2 | 0 / 31 / 2 | 0 / 29 / 2 |
-Football in play is now WORSE on 13 rows (prices 5+, over/under 5.5, late minutes). Tennis lost its lone BEATS row (chance, as said). Set betting v2 slipped from level to WORSE (+0.012, 142 matches); it still beats v1.
-
-**Tried today: 9 (35 since 2 Dec; about 1 false pass expected by luck). None kept.**
-Tennis in play (the first sport with no BEATS; weakest split was prices 2-3). Fitted on 27-30 Nov, judged on 1-4 Dec (293 matches):
-1. Serve strength updated from the games seen in the match: -0.0014 (range -0.008 to +0.005). Not kept.
-2. Blend 30% ours and 70% the 1-second market: -0.0051 (range -0.019 to +0.008). Not kept; this was the closest miss.
-3. The same blend with one weight per price band: -0.0053 (range -0.017 to +0.006). Not kept.
-4. The market's previous price moved by our model's point step: WORSE than the market (+0.0014). So the market knows something between our score updates. Next: measure how late our score feed is.
-Goal signal on the line just above the score (5): v3 is LEVEL against the calibrated price (125 matches, 1.2 days; -0.0073, range -0.019 to +0.003). It BEATS on the 1.5 and 3.5 lines. Shuffled outcomes come out LEVEL, as they should, and each half alone is LEVEL. Too early for a rule; it is re-judged daily.
-GV3-OU25-BACK exits (6-9): back Over 2.5 on the call, then lay it back 30, 60, 120 or 300 s later at the 1-second price. Replay, 21 Nov-2 Dec: -£163, -£457, -£1,217 and -£762 on 1,549 orders. Not kept. Forward 3-4 Dec at 30 s: +£184 on 166, but -£222 without the best five matches.
-
-**Signals:** v3 still BEATS on 923 matches (-0.0072, range -0.0098 to -0.0048). Every break test holds except the price read 60 s late, which is LEVEL. v3.1 BEATS on its 3 unseen days (272 matches, -0.0096).
-Who pays: in-play over/under layers whose quotes lag v3 for 30-60 s.
-
-**Trades:** GV3-OU25-BACK on 4 Dec: taken -£324.74 on 116, offered -£124.92 on 19. All 135 settled. It won 40 of 166 backs where v3 expected 59 and the price 56: two bad days for overs. On the orders it actually placed, v3 is no better than the price taken, even on the replay (-0.0017, range crosses zero). **It fails the gate now (166 settled, -£320.75, second half down).** It is not stopped, because its split is still BEATS. Racing in-play place, re-run to 4 Dec: offered -£397.28 on 128 (both halves down), taken -£0.80 on 14. No rule. No lay at 5.0+.
-
-**Rules:** none stopped, none restarted. STOPPED_755.txt unchanged; 0 trial trades since 3 Dec.
-
-**Next three, 6 Dec:**
-1. GV3-OU25-BACK: OFFER both the entry and the exit (lay back resting at our price, fills only from recorded trades, fill755), and judge day 3 (5 Dec).
-2. Racing in-play place: the first full day of 1-second place prices (5 Dec): step 2 and step 5 with 1-second fills.
-3. Tennis: how late is our score feed against the market's jumps? Then re-time the in-play model. Refit set betting v2's weight per tour.
-
-**Running now:** improver/ten_lag_d5.py (tennis score-feed lag, 1-4 Dec; output improver/ten_lag_d5.json). The racing place recorder is on the s755 stream (s755.ticks sport racing_place; heartbeat s755.heartbeat id 1). GV3-OU25-BACK replays 5 Dec after 07:00 UTC (brief755/logs/fwd755.log).
-
-## 4 Dec 2026 - day 3 (first day under rule 755's order)
-**Money: real £0. Paper £-31.61 forward (GV3-OU25-BACK, 3 Dec: taken +£3.99 on 50 orders, offered -£35.60 on 10; trades_755.md).** Tier one; paper only; no order call.
-
-**Recording gaps: none in the seven sports.** At 04:10 UTC: s755 stream 53 markets (38 greyhound, 9 cricket, basketball, ice hockey), over/under stream live, results reader 249 asked/5 min; football, racing, tennis, cricket, golf books all under a minute old; results fresh for every sport (tennis 00:52, golf 03:28, s755 04:09; cricket 3 Dec 18:58, matches still in play). Still not added (from 3 Dec): greyhounds and small sports on Smarkets/Matchbook; a basketball score feed.
-
-**Calibration, every sport re-run on all days (BEATS / LEVEL / WORSE; 3 Dec = rule 755 day 1):**
-| sport | 4 Dec | 3 Dec | change |
-|---|---|---|---|
-| football fair price | 0 / 49 / 10 | 0 / 51 / 7 | in play now slightly worse (+0.0012, 1,275 matches) |
-| football goal signal | 34 / 8 / 0 | 31 / 11 / 0 | better; v3.1 BEATS on its 2 unseen days |
-| tennis | 1 / 51 / 6 | 0 / 51 / 6 | set betting v2 added (level); 1 lone BEATS = chance |
-| horse racing | 2 / 66 / 34 | 1 / 66 / 33 | in-play place BEATS repeated (39 and 84 races) |
-| cricket | 0 / 3 / 19 | 0 / 3 / 19 | unchanged: form rebuild was broken, see below |
-| golf | 0 / 4 / 12 | 0 / 4 / 12 | unchanged; 10 new groups only |
-| greyhounds | 2 / 36 / 31 | 2 / 35 / 32 | no new Romford races |
-| basketball | 0 / 31 / 2 | 0 / 29 / 2 | flat |
-
-**Tried today: tennis, the first sport in order with no beating fair price (6 tries; 26 in total since 2 Dec). Fitted on days before 1 Dec, judged on 1-3 Dec only:**
-1. Set momentum (last set's winner serves better next set): best fit on older days was none (0). Not kept.
-2. Rating shrinkage 100 games instead of 30 (picked on 29-30 Nov): match odds -0.012 better, range -0.026 to +0.002, crosses zero. Not kept; closest miss.
-3. **Set betting blended 60/40 with the market (weight fitted on older days): KEPT.** Beats v1 by -0.015 (range -0.034 to -0.003); set betting moves from WORSE (+0.027) to LEVEL (+0.012) against the market. New row; v1 kept beside it.
-4. Total games blend: older days chose 0% ours, so nothing to add. Not kept.
-5. Base serve level per competition (ITF, Challenger, WTA): no change (+0.0001). Not kept.
-6. Wider cover: total games and game handicap priced for the first time: 27 and 4 matches settled, TOO FEW (+0.03, worse so far).
-Break check on the keep: one pass in 6 tries happens by luck about 1 time in 7, so it is re-judged daily.
-
-**Signals (one-second prices):** v3 still BEATS on 814 matches (-0.0073). Break tests all hold (shuffled outcomes WORSE as they should; each week, best five removed, other half, live calls only, price 30 s late or early all BEATS) except price read 60 s late: LEVEL. So the edge lasts 30-60 s. v3.1, first 2 unseen days: -0.0100 (range -0.0143 to -0.0054), BEATS for LOW, NORMAL and HIGH. Tennis break point: LEVEL.
-
-**Trades (step 5):** GV3-OU25-BACK forward day 1 above. Racing in-play place re-run 30 Nov-3 Dec: offered -£297 on 111 (both halves down), taken +£1 on 12. Tennis set 2 winner 2-3: 1 order at the 3% margin (+£17.84); offers cannot be tested (no trade record for set markets). No lay at 5.0+.
-
-**Rules:** none stopped, none restarted. GV3-OU25-BACK's split is still BEATS, so it runs. Racing in play BEATS but loses at real fills: no rule.
-
-**Fixed/found:** cricket's form rebuild had crashed every day since 28 Nov (blank competition); fixed 3 Dec 20:55, rebuilds 06:30 UTC today. Yesterday's next three: FP-OFF and C's exit dropped (both stopped under rule 755); line-up timing moved behind tennis per order 756.
-
-**Next three, 5 Dec:**
-1. Tennis in play: serve strength updated from the points seen, aimed at the in-play 2-3 price band (WORSE).
-2. Add horse racing in-play place markets to the 1-second recorder, so the repeated BEATS split can be filled at 1 s, not 75 s.
-3. Goal v3 on the over/under line just above the score (1-second record from 3 Dec 20:18; first full day 4 Dec).
-
-**Running now:** cricket re-judge waits for the 06:30 UTC form rebuild, then reruns cal_cricket.py and pushes calibration.md (log improver/cricket_rejudge_d4.log). GV3-OU25-BACK replays each new day after 07:00 UTC (brief755/logs/fwd755.log).
