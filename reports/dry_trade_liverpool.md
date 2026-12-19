@@ -3,12 +3,12 @@ PAPER ONLY: nothing here places a bet. Betfair event 36409557; Betfair lists Liv
 How our expected goals is built (first version): every minute the goal signal gives the chance of a goal in the next 10 minutes and which side is likelier to score it; we turn that into goals per minute and add it up per team since kick-off. The market's figure is the same sum from the next goal line's price, spread over the minutes by the usual timing of goals. Not yet scored against real goals.
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 
-**Bottom line (19:17 UK):** Liverpool 2 Tottenham 1 (confirmed by Betfair's goal-line markets). Our expected goals 1.80-1.18, the market's 2.21-1.57. The live trader: 5 positions on this game (3 counted, the rest watching only), +£8.02 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.19, both ways -£70.75. Both ways now: no-goal side on.
+**Bottom line (19:25 UK):** Liverpool 2 Tottenham 1 (confirmed by Betfair's goal-line markets). Our expected goals 1.80-1.18, the market's 2.21-1.57. The live trader: 5 positions on this game (3 counted, the rest watching only), +£8.02 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.19, both ways -£70.75. Both ways now: no-goal side on.
 
-### 19:17 UK, minute 90 (minute 90)
+### 19:25 UK, minute 90 (full-time)
 **Score:** Liverpool 2 Tottenham 1 (confirmed by Betfair's goal-line markets)
-**Goal signal, next 10 minutes:** total quiet 20% (the price says 22%); Liverpool normal 11% (price 12%); Tottenham normal 9% (price 10%). Reading 10 seconds old.
-**Fair price v market:** Liverpool 94% v 88%, draw 6% v 11%, Tottenham 0% v 1%; over 3.5 goals 13% v 22%
+**Goal signal, next 10 minutes:** total quiet 2% (the price says ?); Liverpool no reading 2% (price ?); Tottenham no reading 1% (price ?). Reading 95 seconds old.
+**Fair price v market:** Liverpool 94% v ?, draw 6% v ?, Tottenham 0% v ?; over 3.5 goals 13% v ?
 **Form:** Liverpool 11 points from last 6, scoring 1.7 and conceding 1.0 a game; Tottenham 8 points, 1.0 and 0.8. Rating gap +202 to Liverpool. Rest 7 v 5 days.
 **Our expected goals:** Liverpool 1.80, Tottenham 1.18 (score 2-1; the market's prices summed to 2.21 and 1.57 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** OPEN: Second-Half Goal Over 0.5 At 60 on Over 2.5 Goals, in at 1.32; now no price if closed at the real price; OPEN: Back Over 2.5 At 65 When 1-1 on Over 2.5 Goals, in at 1.42; now no price if closed at the real price
@@ -18,29 +18,16 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 - under 3.5 / over 3.5 goals: no goal paid +£1.58 a minute over the last 5 (21 ticks, 1.51 to 1.30); a goal would have cost -£50.00. The goal side lost £3.75 a minute in drift; a goal would have paid +£98.00. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 28 in 100.
 - under 4.5 / over 4.5 goals: no goal paid +£0.38 a minute over the last 5 (4 ticks, 1.06 to 1.02); a goal would have cost -£9.23. The goal side lost £8.08 a minute in drift; a goal would have paid +£185.79. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 30 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 24 times in 100; the market says 22%; we say 20%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 85' 25% v 33% (2-1); 86' 25% v 33%; 87' 19% v 27%; 88' 21% v 25%; 89' 21% v 24%
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 90' 20% v 22% (2-1)
 - Less obvious markets, live from 18:05 UK on 19 Dec (minute 35). The engine was down from kick-off to then (a pricing bug, fixed); minutes 0 to 35 are rebuilt from the tape AFTER THE FACT in the full-time review.
-  - Recording: all 51 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 28 open, 17 suspended now). Not recordable in play (17, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Match Specials, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 2 - 1 (current score): back/lay 1.26/1.27 now, 1.51/1.52 5 minutes ago; one quiet minute +£1.93 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £4 at our resting price, £7 to take; should be 1.30 from the busy markets (behind by 3 steps).
-  - Correct score 3 - 1 (Liverpool scores next): back/lay 9.20/15.00 now, 6.40/6.80 5 minutes ago; one quiet minute -£5.47 per £50 backed; a goal now +£245.45; gap 14 steps; money waiting £2 at our resting price, £2 to take; should be 10.94 from the busy markets (behind by 2 steps).
-  - Correct score 2 - 2 (Tottenham scores next): back/lay 8.60/13.00 now, 7.00/7.40 5 minutes ago; one quiet minute -£4.31 per £50 backed; a goal now +£186.68; gap 13 steps; money waiting £40 at our resting price, £2 to take; should be 9.14 from the busy markets (behind by 6 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s, 0 s. Offers rested at the true price inside the gap: 29 placed, 21 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Match Odds: back Tottenham at 180.00: +£2.98 on £7 (+44.4p per £1), quiet minute -£5.00, gap 2 steps, money £7, implied 122.16**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 55.00: +£1.08 on £2 (+54.2p per £1), quiet minute -£8.25, gap 11 steps, money £2, implied 34.98**
-    - **Correct Score: back 3 - 2 at 95.00: +£0.89 on £4 (+20.8p per £1), quiet minute -£9.09, gap 44 steps, money £4, implied 77.06**
-    - Liverpool +2: lay Liverpool +2 at 1.01: -£0.03 on £3 (-1.0p per £1), quiet minute -, gap - steps, money £3, implied 1.00
-    - Draw no Bet: lay Liverpool at 1.01: -£0.04 on £50 (-0.1p per £1), quiet minute -, gap - steps, money £293, implied 1.01
-    - Over/Under 3.5 Goals: lay Over 3.5 Goals at 4.40: -£0.04 on £2 (-2.5p per £1), quiet minute +£3.10, gap 1 steps, money £2, implied 4.36
-    - Double Chance: lay Home or Draw at 1.01: -£0.08 on £41 (-0.2p per £1), quiet minute -, gap - steps, money £41, implied 1.01
-    - Goal Lines: lay Over 3 at 1.01: -£0.11 on £50 (-0.2p per £1), quiet minute -, gap - steps, money £91, implied 1.00
-    - Liverpool +3: lay Liverpool +3 at 1.14: -£0.14 on £1 (-14.0p per £1), quiet minute -, gap - steps, money £1, implied 1.00
-    - Half Time/Full Time: back Liverpool/Draw at 8.80: -£0.19 on £4 (-4.7p per £1), quiet minute -, gap - steps, money £4, implied 9.07
-    - Asian Handicap: back Liverpool -1 at 2.00: -£0.26 on £11 (-2.3p per £1), quiet minute -£4.51, gap 60 steps, money £11, implied 2.21
-    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.38 on £50 (-0.8p per £1), quiet minute -, gap - steps, money £21,068, implied 1.00
-  - Break-even, back Over 3.5 (Goal Lines): pays if a goal comes more than 14 in 100; the market says 23 in 100; we say 21 in 100.
-  - Break-even, back 2 - 1 (Correct Score): pays if a goal comes less than 28 in 100; the market says 23 in 100; we say 21 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. in: back 2 - 1 (Correct Score) at 1.26 £18, now -£0.14; getting out: the side flipped; last trade: back 2 - 1 (Correct Score) 1.3 out 1.27 +£0.46 (the side flipped). Running total -£9.71 on 6 trades.
+  - Recording: all 51 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 25 suspended now). Not recordable in play (17, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Match Specials, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back 2 - 1 (Correct Score) 1.26 out 1.26 +£0.00 (the side flipped). Running total -£9.71 on 7 trades.
+
+### 19:17 UK, minute 90 (minute 90)
+**Score:** Liverpool 2 Tottenham 1 (confirmed by Betfair's goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 20% (the price says 22%); Liverpool normal 11% (price 12%); Tottenham normal 9% (price 10%). Reading 10 seconds old.
+**Fair price v market:** Liverpool 94% v 88%, draw 6% v 11%, Tottenham 0% v 1%; over 3.5 goals 13% v 22%
 
 ### 19:12 UK, minute 85 (minute 85)
 **Score:** Liverpool 2 Tottenham 1 (confirmed by Betfair's goal-line markets)
