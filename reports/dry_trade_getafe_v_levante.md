@@ -4,12 +4,12 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:28 UK):** Getafe 1 Levante 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.84-0.58, the market's 1.18-1.06. The live trader: 5 positions on this game (4 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£3.35, both ways -£12.44. Both ways now: no trade: the price is fair.
+**Bottom line (19:31 UK):** Getafe 1 Levante 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.84-0.58, the market's 1.18-1.06. The live trader: 5 positions on this game (4 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£3.35, both ways -£12.44. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:28 UK, minute 90)
+### WHAT CHANGED: FULL-TIME Getafe 1-0 Levante (19:31 UK, minute 90)
 **Score:** Getafe 1 Levante 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total quiet 3% (the price says 5%); Getafe quiet 0% (price 2%); Levante normal 3% (price 2%). Reading 51 seconds old.
-**Fair price v market:** Getafe 95% v 99%, draw 5% v 1%, Levante 0% v 0%; over 1.5 goals 9% v 5%
+**Goal signal, next 10 minutes:** total quiet 4% (the price says ?); Getafe no reading 2% (price ?); Levante no reading 2% (price ?). Reading 70 seconds old.
+**Fair price v market:** Getafe 95% v ?, draw 5% v ?, Levante 0% v ?; over 1.5 goals 9% v ?
 **Form:** the form book has no row for this game
 **Our expected goals:** Getafe 0.84, Levante 0.58 (score 1-0; the market's prices summed to 1.18 and 1.06 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.44; now no price if closed at the real price; OPEN: Late Goal 78 on Over 0.5 Goals, in at 3.05; now no price if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.44; now no price if closed at the real price
@@ -18,10 +18,15 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - no live line
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 51 s old).
-  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 34 open, 10 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 70 s old).
+  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 30 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:28 UK, minute 90)
+**Score:** Getafe 1 Levante 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 3% (the price says 5%); Getafe quiet 0% (price 2%); Levante normal 3% (price 2%). Reading 51 seconds old.
+**Fair price v market:** Getafe 95% v 99%, draw 5% v 1%, Levante 0% v 0%; over 1.5 goals 9% v 5%
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; BOTH WAYS no reading -> no trade: the price is fair (19:23 UK, minute 90)
 **Score:** Getafe 1 Levante 0 (confirmed by Betfair's Correct Score and its goal-line markets)
