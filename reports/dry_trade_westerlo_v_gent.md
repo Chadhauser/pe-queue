@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:07 UK):** Westerlo 4 Gent 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.13-1.54, the market's 1.43-2.04. The live trader: 2 positions on this game (1 counted, the rest watching only), +£7.63 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£21.83. Both ways now: no trade: the price is fair. Score corrected from Betfair's Correct Score: we showed 3-1, it is 4-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 87 to 90 are void.
+**Bottom line (20:07 UK):** Westerlo 3 Gent 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.13-1.54, the market's 1.43-2.04. The live trader: 2 positions on this game (1 counted, the rest watching only), +£7.63 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£21.83. Both ways now: no trade: the price is fair. Score corrected from Betfair's Correct Score: we showed 4-0 (+1 side unknown), it is 3-2; SCORE WAS WRONG HERE: readings and shadow trades from minute 87 to 90 are void.
 
-### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Westerlo 4-0 Gent (we showed 3-1); SCORE WAS WRONG HERE: readings and shadow trades from minute 87 to 90 are void (20:07 UK, minute 90)
-**Score:** Westerlo 4 Gent 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total quiet 10% (the price says 11%); Westerlo high 6% (price 4%); Gent quiet 4% (price 7%). Reading 40 seconds old.
-**Fair price v market:** Westerlo 100% v 98%, draw 0% v 1%, Gent 0% v 0%; over 4.5 goals 9% v 11%
+### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Westerlo 3-2 Gent (we showed 4-0 (+1 side unknown)); SCORE WAS WRONG HERE: readings and shadow trades from minute 87 to 90 are void; GOAL 5 to Gent: Westerlo 3-2 Gent (20:07 UK, minute 90)
+**Score:** Westerlo 3 Gent 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 4% (the price says ?); Westerlo no reading 2% (price ?); Gent no reading 2% (price ?). Reading 10 seconds old.
+**Fair price v market:** Westerlo 93% v 96%, draw 6% v 3%, Gent 0% v 0%
 **Form:** the form book has no row for this game
-**Our expected goals:** Westerlo 1.13, Gent 1.54 (score 4-0; the market's prices summed to 1.43 and 2.04 over the same minutes)
+**Our expected goals:** Westerlo 1.13, Gent 1.54 (score 3-2; the market's prices summed to 1.43 and 2.04 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** OPEN: Late Goal 78 on Over 3.5 Goals, in at 2.14; now no price if closed at the real price
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£21.83.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - under 4.5 / over 4.5 goals: no goal paid -£1.25 a minute over the last 5 (-15 ticks, 1.05 to 1.20); a goal would have cost -£50.00. The goal side made £21.78 a minute in drift; a goal would have paid +£1372.00. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
 - In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 15%; we say 11%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 88' 21% v 19% (3-1); 90' 11% v 15%
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 4-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 40 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 3-2 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 10 s old).
 - **WHY (Back Over 2.5 Early Trade First Goal, +£7.63):** this plan trades its own frozen rule just before kick-off; no lesson rests on it yet.
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 19 open, 2 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 19 open, 1 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 3 (Goal Lines) 1.7 out 1.8 -£0.46 (the side flipped). Running total -£0.46 on 1 trades.
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 87 to 90 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
+### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Westerlo 4-0 Gent (we showed 3-1); SCORE WAS WRONG HERE: readings and shadow trades from minute 87 to 90 are void (20:07 UK, minute 90)
+**Score:** Westerlo 4 Gent 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 10% (the price says 11%); Westerlo high 6% (price 4%); Gent quiet 4% (price 7%). Reading 40 seconds old.
 
 **SCORE WAS WRONG HERE: readings and shadow trades from minute 87 to 90 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 4 to Gent: Westerlo 3-1 Gent (20:03 UK, minute 87)
