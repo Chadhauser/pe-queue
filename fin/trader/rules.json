@@ -81,9 +81,32 @@
    },
    "gate": "Retired 18 Dec 2026 at 17 trades (-39 after costs): its whole market failed the replay. Big shares searched to 17 Dec 2025 gave a frozen list of 253; none cleared the year since at the spread bet charge, and at practice-account charges only 7 did against about 6 expected by luck.",
    "audit": {
-    "status": "with the auditor",
+    "status": "audited",
+    "by": "independent agent, own code",
     "date": "2026-12-20",
-    "survives": false
+    "survives": false,
+    "name_plain": "Gap up and much stronger than the market at 12:30, held overnight",
+    "rows": [
+     [
+      "whole history, a day",
+      "+0.20%",
+      "+0.25%",
+      "MATCH"
+     ],
+     [
+      "halves",
+      "+0.28% / +0.13%",
+      "+0.33% / +0.17%",
+      "MATCH"
+     ],
+     [
+      "year since 18 Dec 2025, spread bet charge",
+      "none clear",
+      "-0.36%",
+      "MATCH"
+     ]
+    ],
+    "verdict": "Sums match. 10% of exits were not the next session; sold at the real next open it is +0.10%. Lost in the last year and at the spread bet charge."
    }
   },
   {
@@ -107,9 +130,38 @@
    },
    "gate": "Retired 16 Dec 2026 at 64 trades: stopped out on 84% of them, -1,040 after costs; it could not reach profit by 100. Its mirror runs from 17 Dec as a new rule with its own record.",
    "audit": {
-    "status": "with the auditor",
+    "status": "audited",
+    "by": "independent agent, own code",
     "date": "2026-12-20",
-    "survives": false
+    "survives": false,
+    "name_plain": "Big gap up and flat, buy at 09:35 with a quarter stop",
+    "rows": [
+     [
+      "whole history, a day",
+      "+0.11%",
+      "+0.18%",
+      "MATCH"
+     ],
+     [
+      "first half",
+      "+0.18%",
+      "+0.29%",
+      "MISMATCH by 0.10"
+     ],
+     [
+      "second half",
+      "+0.05%",
+      "+0.07%",
+      "MATCH"
+     ],
+     [
+      "year since 18 Dec 2025, spread bet charge",
+      "none clear",
+      "-0.21%",
+      "MATCH"
+     ]
+    ],
+    "verdict": "One mismatch. In 28% of trades the gap is measured against a close several sessions old, and those carry all the profit: with a true yesterday it earns nil."
    }
   },
   {
@@ -133,9 +185,32 @@
    },
    "gate": "Retired 16 Dec 2026 at 46 trades: -262 after costs, -693 without its five best, second half -303. Its slot went to the gap-down buy found on the shares the real account accepts.",
    "audit": {
-    "status": "with the auditor",
+    "status": "audited",
+    "by": "independent agent, own code",
     "date": "2026-12-20",
-    "survives": false
+    "survives": false,
+    "name_plain": "Down yesterday, stronger than the market at 11:00, buy to the close",
+    "rows": [
+     [
+      "whole history, a day",
+      "+0.06%",
+      "+0.09%",
+      "MATCH"
+     ],
+     [
+      "halves",
+      "+0.06% / +0.07%",
+      "+0.11% / +0.08%",
+      "MATCH"
+     ],
+     [
+      "year since 18 Dec 2025, spread bet charge",
+      "none clear",
+      "-0.20%",
+      "MATCH"
+     ]
+    ],
+    "verdict": "Sums match; the headline was the figure against the market, not the plain result. Without the best 1% of trades it is +0.01%. Nil at real bid and offer."
    }
   },
   {
@@ -204,9 +279,32 @@
    "history": "No history pass of its own. It is the exact other side of the retired buy rule, which lost on 54 of 64 forward trades; judged on its own forward trades only.",
    "gate": "Retired 18 Dec 2026 after one day (10 trades, all lost, -678). It had gone live without a history test; the test run on 18 Dec (6,444 trades, 1,344 days, 2020 to 2026) loses 0.49% a trade after the real account's charges, in both halves and in every year. Neither side of this signal survives the real account's costs: the buy keeps 0.18% on the practice account and -0.02% after the spread bet charge.",
    "audit": {
-    "status": "with the auditor",
+    "status": "audited",
+    "by": "independent agent, own code",
     "date": "2026-12-20",
-    "survives": false
+    "survives": false,
+    "name_plain": "Big gap up and flat, sell short at 09:35",
+    "rows": [
+     [
+      "trades / days",
+      "6,444 / 1,344",
+      "6,444 / 1,344",
+      "MATCH"
+     ],
+     [
+      "practice charges",
+      "-0.29%",
+      "-0.29%",
+      "MATCH"
+     ],
+     [
+      "spread bet charge",
+      "-0.49%",
+      "-0.49%",
+      "MATCH"
+     ]
+    ],
+    "verdict": "No fault found. It loses in every year."
    }
   },
   {
@@ -428,9 +526,37 @@
   {
    "id": "FR",
    "name_plain": "Fallen-runner short (never on paper)",
-   "status": "with the auditor",
+   "status": "audited",
+   "by": "independent agent, own code",
    "date": "2026-12-20",
-   "survives": false
+   "survives": false,
+   "rows": [
+    [
+     "lent shares, searched years",
+     "+0.38% (997)",
+     "+0.38% (997)",
+     "MATCH"
+    ],
+    [
+     "lent shares, held-back year",
+     "+0.28% (214)",
+     "+0.28% (214)",
+     "MATCH"
+    ],
+    [
+     "held-back year at real quotes",
+     "-0.68% (211)",
+     "-0.69% (214)",
+     "MATCH"
+    ],
+    [
+     "best single day share of profit",
+     "79%",
+     "79%",
+     "MATCH"
+    ]
+   ],
+   "verdict": "Sums match to the trade. The official open cannot be had: the bid 30 seconds later is 1.0% lower."
   }
  ]
 }
