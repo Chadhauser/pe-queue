@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 10 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 14 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -25,14 +25,19 @@ Search book: 4 rules on paper, 10 settled today; 0 promoted to the shortlist so 
 | football | 10:15 | Kuching FA v Selangor FA | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | NORMAL 27% (56s) \| -5.2 \| - |
 | football | 11:26 | Real Kashmir FC v Rajasthan United | Under 1.5 Goals | back | taken | 4.70 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
 | football | 11:55 | Chonburi v Ayutthaya United | Under 1.5 Goals | back | taken | 5.30 | £15.58 | lost | -£15.58 | 67483 | trade | LOW 6% (158s) \| -2.7 \| - |
-| football | 12:25 | Sporting Club Delhi v Churchill Brothers | Under 1.5 Goals | back | taken | 5.10 | £50.00 | open | - | 67483 | trade | none \| - \| - |
-| football | 12:32 | Racing de Ferrol v Zamora | Under 2.5 Goals | back | taken | 1.16 | £50.00 | open | - | 924 | bet | NORMAL 22% (56s) \| -2.5 \| - |
+| football | 12:25 | Sporting Club Delhi v Churchill Brothers | Under 1.5 Goals | back | taken | 5.10 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
+| football | 12:32 | Racing de Ferrol v Zamora | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 22% (56s) \| -2.5 \| - |
+| football | 12:55 | Uttaradit FC v DP Kanchanaburi | Under 1.5 Goals | back | taken | 5.70 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
+| football | 12:55 | Ratchaburi v Pattani FC | Under 1.5 Goals | back | taken | 7.20 | £50.00 | open | - | 67483 | trade | none \| - \| - |
+| football | 12:55 | Honved v Gyori | Under 1.5 Goals | back | taken | 5.30 | £7.50 | open | - | 67483 | trade | LOW 3% (13s) \| -2.7 \| - |
+| football | 13:00 | Sporting Club Delhi v Churchill Brothers | Under 2.5 Goals | back | taken | 1.23 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 26% (16s) \| -2.7 \| - |
+| football | 13:01 | Desenzano Calvina v Cittadella | Under 2.5 Goals | back | taken | 1.20 | £24.96 | open | - | 924 | bet | NORMAL 25% (55s) \| - \| - |
 
-Today's total: -£31.01 on 10 settled of 12 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£15.26, bank now £1,511.25, skipped 2,855.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£31.01 on 10 settled, £364 staked (-8.5 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,402.02 on 4,925 settled, £153,629 staked (-7.4 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£173.17 on 14 settled of 17 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£76.02, bank now £1,450.49, skipped 2,855.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£173.17 on 14 settled, £564 staked (-30.7 per £100), 3 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,544.18 on 4,929 settled, £153,829 staked (-7.5 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£31.01 on 10 settled bets, each bet once.
+Search book day figure (body only, order 801): -£173.17 on 14 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
