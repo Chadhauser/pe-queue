@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-20 04:23 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-20 08:39 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **RAC-IP1**: £275 a month at £50 a bet, £275 uncapped; 156 of 100 forward paper orders, +24.7 honest (record +24.6) per £100; gate numbers met, needs Peter. In running, when a horse's win price jumps out 20% in 2 seconds and its place price is still...
@@ -156,3 +156,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 883 21:38 UTC 19 Dec: rule 38 written (data only, never an assumption; missing fact = no trade), on the trader's order and tonight's briefs | rules in MUST_HAVES: 44
 884 21:40 UTC 19 Dec: post-mortem of the Barcelona game (what we would do better; faults fixed apart from ideas to test), starts after full time; waiting: 1
 882 done: 22:14 UTC 19 Dec: score now from Betfair's Correct Score (side was one goal late from the match odds move); Barcelona 3-0 (wrong min 2-74) and PSG 0-5 (wrong 15-98) corrected, wrong stretches void and struck; lost-state guard in diary/872/lo engine (FB-36 told); replay Barcelona 1-0/2-0/3-0 and Liverpool 1-0/1-1/2-1 PASS; trader's own score was right; reports/score_882.md
+885 09:00 UTC 20 Dec: plans sorted into before-the-game / waits-for-the-game / readings-alone, each with its record and luck line; session alive: 1 | load: 9.90 8.76 8.27
