@@ -1,0 +1,4 @@
+tests: finish 8/8 PASS | trader 34/34 PASS
+{"met": false, "evidence": "Proof gate not met: 5 back-tested rules independently audited, 5 more with the auditor; 0 survive the audit; on paper: five-day bounce with 154 of 200 settled on 17 days, total $2,469.35 after costs (failed its replay; kept on paper by order); real money 0, off.", "date": "2026-12-20"}
+PUSH OK: written and read back identical from origin
+exit=0 secs=12
