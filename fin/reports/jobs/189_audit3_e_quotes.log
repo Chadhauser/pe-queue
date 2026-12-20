@@ -1,0 +1,16 @@
+lent trades 1211 held-back 214
+secs 971 reqs 2422
+HELD-BACK: trades 214 priced 214 | official open/close after 0.40%: +0.279% | bid 09:30:30 -> offer 15:59:20 after 0.20%: -0.689% (median -0.452, win 0.453, t -1.53) | mid-to-mid no charge +0.391% | official gross +0.679%
+   bid-offer gap at 09:30:30 mean 1.44% median 0.96% ; before close mean 0.30% median 0.11% ; secs to first quote open 2.1 close 0.3
+   open slippage: bid vs official open -1.016% ; close: offer vs official close +0.151%
+   by year {'2025': {'size': 8, '<lambda_0>': -4.55}, '2026': {'size': 206, '<lambda_0>': -0.54}}
+SEARCHED: trades 997 priced 988 | official open/close after 0.40%: +0.415% | bid 09:30:30 -> offer 15:59:20 after 0.20%: +0.055% (median +0.411, win 0.524, t 0.21) | mid-to-mid no charge +0.893% | official gross +0.815%
+   bid-offer gap at 09:30:30 mean 0.98% median 0.64% ; before close mean 0.30% median 0.15% ; secs to first quote open 1.0 close 0.5
+   open slippage: bid vs official open -0.436% ; close: offer vs official close +0.128%
+   by year {'2021': {'size': 351, '<lambda_0>': 0.22}, '2022': {'size': 156, '<lambda_0>': -0.46}, '2023': {'size': 65, '<lambda_0>': -1.28}, '2024': {'size': 157, '<lambda_0>': 1.1}, '2025': {'size': 259, '<lambda_0>': -0.16}}
+SEARCHED from 2022: trades 642 priced 637 | official open/close after 0.40%: +0.309% | bid 09:30:30 -> offer 15:59:20 after 0.20%: -0.035% (median +0.346, win 0.523, t -0.11) | mid-to-mid no charge +0.815% | official gross +0.709%
+   bid-offer gap at 09:30:30 mean 1.00% median 0.60% ; before close mean 0.31% median 0.14% ; secs to first quote open 1.0 close 0.4
+   open slippage: bid vs official open -0.415% ; close: offer vs official close +0.127%
+   by year {'2022': {'size': 156, '<lambda_0>': -0.46}, '2023': {'size': 65, '<lambda_0>': -1.28}, '2024': {'size': 157, '<lambda_0>': 1.1}, '2025': {'size': 259, '<lambda_0>': -0.16}}
+done secs 971
+exit=0 secs=973
