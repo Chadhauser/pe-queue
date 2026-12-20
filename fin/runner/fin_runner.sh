@@ -25,8 +25,15 @@ publish(){
   [ -f $S/trader/morning.md ] && { grep -v '^updated ' $S/trader/morning.md > $S/morning.new
     cmp -s $S/morning.new $S/morning.last || { cp $S/trader/morning.md fin/reports/morning.md; cp $S/morning.new $S/morning.last; timeout 60 python3 fin/trader/morning.py $S --mirror >>$S/morning.err 2>&1; }; }
   git add fin/reports >/dev/null 2>&1
-  git diff --cached --quiet && return 0
-  git commit -qm "fin reports $(date -u +%FT%H:%M)" && { git pull -q --rebase origin main 2>>$S/git.err; git push -q origin HEAD:main 2>>$S/git.err; }
+  git diff --cached --quiet || git commit -qm "fin reports $(date -u +%FT%H:%M)"
+  # 20 Dec: push whenever this clone is ahead, not only when something new was committed. The shared repo now takes a push from the
+  # sports side every minute, so a push can lose the race; before this fix a lost push left the job's log stranded here until the next change.
+  for try in 1 2 3 4; do
+    [ -z "$(git log origin/main..HEAD --oneline 2>/dev/null | head -1)" ] && return 0
+    git pull -q --rebase origin main 2>>$S/git.err || { git rebase --abort 2>/dev/null; }
+    git push -q origin HEAD:main 2>>$S/git.err && return 0
+    sleep 3
+  done
 }
 disk_ok || { publish; exit 0; }
 for job in $(ls fin/jobs/*.sh 2>/dev/null | sort); do
