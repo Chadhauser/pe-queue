@@ -4,44 +4,54 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:29 UK):** Westerlo 2 Gent 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.70-0.91, the market's 0.91-1.12. The live trader: 1 positions on this game (1 counted, the rest watching only), +£19.22 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.05. Both ways now: goal side on.
+**Bottom line (19:31 UK):** Westerlo 2 Gent 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.70-0.91, the market's 0.91-1.12. The live trader: 1 positions on this game (1 counted, the rest watching only), +£18.70 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.05. Both ways now: goal side on.
+
+### WHAT CHANGED: less obvious market newly marked: lay Under 4.25 (Goal Lines) (19:31 UK, minute 55)
+**Score:** Westerlo 2 Gent 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 31% (the price says 33%); Westerlo normal 12% (price 12%); Gent normal 18% (price 21%). Reading 39 seconds old.
+**Fair price v market:** Westerlo 91% v 84%, draw 7% v 12%, Gent 2% v 4%; over 2.5 goals 59% v 77%
+**Form:** the form book has no row for this game
+**Our expected goals:** Westerlo 0.70, Gent 0.91 (score 2-0; the market's prices summed to 0.91 and 1.12 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now -£0.26 at the real price. Game total -£1.05.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£1.52 a minute over the last 5 (7 ticks, 5.20 to 4.50); a goal would have cost -£50.00. The goal side lost £0.46 a minute in drift; a goal would have paid +£11.76. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 28 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£0.90 a minute over the last 5 (16 ticks, 1.91 to 1.75); a goal would have cost -£28.78. The goal side lost £1.02 a minute in drift; a goal would have paid +£30.91. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 25 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 33%; we say 32%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 55 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 39 s old).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 25 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 2 - 0 (current score): back/lay 4.20/4.40 now, 5.00/5.20 5 minutes ago; one quiet minute +£1.78 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £1,255 at our resting price, £14 to take; should be 4.29 from the busy markets (behind by 0 steps).
+  - Correct score 3 - 0 (Westerlo scores next): back/lay 7.00/7.20 now, 7.00/7.40 5 minutes ago; one quiet minute +£0.27 per £50 backed; a goal now -£16.50; gap 1 steps; money waiting £8 at our resting price, £141 to take; should be 8.29 from the busy markets (behind by 6 steps).
+  - Correct score 2 - 1 (Gent scores next): back/lay 4.70/4.80 now, 5.10/5.30 5 minutes ago; one quiet minute +£1.02 per £50 backed; a goal now -£16.44; gap 1 steps; money waiting £216 at our resting price, £2 to take; should be 4.57 from the busy markets (behind by 2 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s. Offers rested at the true price inside the gap: 4 placed, 2 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Match Odds and Over/Under 2.5 Goals: back Gent/Over 2.5 Goals at 27.00: +£8.79 on £38 (+22.9p per £1), quiet minute -£1.00, gap 3 steps, money £38, implied 21.55**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 20.00: +£6.89 on £37 (+18.5p per £1), quiet minute -£3.26, gap 3 steps, money £37, implied 16.56**
+    - **Goal Lines: back Over 5.5 at 20.00: +£5.69 on £31 (+18.5p per £1), quiet minute -£3.48, gap 3 steps, money £31, implied 16.56**
+    - **Correct Score: back Any Other Away Win at 120.00: +£5.67 on £8 (+67.5p per £1), quiet minute -£2.86, gap 2 steps, money £8, implied 70.24**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 6.20: +£5.02 on £50 (+10.0p per £1), quiet minute -£2.03, gap 1 steps, money £256, implied 5.54**
+    - **Asian Handicap: back Gent -0.5 at 24.00: +£4.61 on £50 (+9.2p per £1), quiet minute -, gap - steps, money £51, implied 21.55**
+    - **Match Odds: back Gent at 23.00: +£1.85 on £40 (+4.7p per £1), quiet minute +£0.00, gap 2 steps, money £40, implied 21.55**
+    - **Both teams to Score?: lay No at 2.44: +£1.70 on £50 (+3.4p per £1), quiet minute -£0.51, gap 4 steps, money £1,000, implied 2.56**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 2.40: +£0.74 on £50 (+1.5p per £1), quiet minute -£1.31, gap 2 steps, money £164, implied 2.34**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 80.00: +£0.61 on £2 (+30.5p per £1), quiet minute -, gap - steps, money £2, implied 60.10**
+    - **Match Odds and Both teams to Score: back Westerlo/Yes at 2.30: +£0.29 on £50 (+0.6p per £1), quiet minute -£0.49, gap 7 steps, money £357, implied 2.26**
+    - **Half Time/Full Time: lay Westerlo/Westerlo at 1.19: +£0.26 on £50 (+0.5p per £1), quiet minute +£0.00, gap 4 steps, money £500, implied 1.20**
+  - Break-even, back Under 3 (Goal Lines): pays if a goal comes less than 52 in 100; the market says 31 in 100; we say 31 in 100.
+  - Break-even, back Under 3.25 (Goal Lines): pays if a goal comes less than 50 in 100; the market says 31 in 100; we say 31 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 3 (Goal Lines) at 3.21 for £50, £250 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: less obvious market newly marked: lay Under 3.25 (Goal Lines) (19:30 UK, minute 55)
+**Score:** Westerlo 2 Gent 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 33%); Westerlo normal 13% (price 12%); Gent normal 19% (price 21%). Reading 41 seconds old.
+**Fair price v market:** Westerlo 91% v 84%, draw 7% v 11%, Gent 2% v 4%; over 2.5 goals 59% v 77%
 
 ### WHAT CHANGED: less obvious market newly marked: lay Even (Total Goals Odd/Even); less obvious market newly marked: lay Under 5.5 (Goal Lines); less obvious market newly marked: lay Under 3.75 (Goal Lines); less obvious market newly marked: lay Under 5 (Goal Lines) (19:29 UK, minute 54)
 **Score:** Westerlo 2 Gent 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 31% (the price says 34%); Westerlo normal 13% (price 12%); Gent normal 19% (price 22%). Reading 36 seconds old.
 **Fair price v market:** Westerlo 91% v 84%, draw 7% v 12%, Gent 2% v 4%; over 2.5 goals 60% v 78%
-**Form:** the form book has no row for this game
-**Our expected goals:** Westerlo 0.68, Gent 0.89 (score 2-0; the market's prices summed to 0.89 and 1.09 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now -£0.18 at the real price. Game total -£1.05.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£1.46 a minute over the last 5 (7 ticks, 5.40 to 4.70); a goal would have cost -£50.00. The goal side lost £0.39 a minute in drift; a goal would have paid +£11.76. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£0.82 a minute over the last 5 (15 ticks, 1.94 to 1.79); a goal would have cost -£29.36. The goal side lost £0.96 a minute in drift; a goal would have paid +£30.01. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 33%; we say 31%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 54' 31% v 33% (2-0)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 54 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 36 s old).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 25 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 2 - 0 (current score): back/lay 4.60/4.70 now, 5.20/5.40 5 minutes ago; one quiet minute +£1.46 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £70 at our resting price, £13 to take; should be 4.57 from the busy markets (behind by 1 steps).
-  - Correct score 3 - 0 (Westerlo scores next): back/lay 7.00/7.40 now, 7.00/7.40 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£17.47; gap 2 steps; money waiting £18 at our resting price, £157 to take; should be 7.87 from the busy markets (behind by 3 steps).
-  - Correct score 2 - 1 (Gent scores next): back/lay 4.70/4.80 now, 5.20/5.30 5 minutes ago; one quiet minute +£1.02 per £50 backed; a goal now -£18.55; gap 1 steps; money waiting £12 at our resting price, £54 to take; should be 4.86 from the busy markets (behind by 1 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s. Offers rested at the true price inside the gap: 4 placed, 2 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Goal Lines: back Over 5.5 at 17.00: +£4.85 on £36 (+13.5p per £1), quiet minute -£2.11, gap 4 steps, money £36, implied 14.70**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 18.00: +£2.15 on £11 (+20.2p per £1), quiet minute -£2.56, gap 3 steps, money £11, implied 14.70**
-    - **Correct Score: back Any Other Away Win at 80.00: +£1.39 on £15 (+9.4p per £1), quiet minute -£3.46, gap 7 steps, money £15, implied 71.67**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 65.00: +£1.21 on £5 (+24.1p per £1), quiet minute -, gap - steps, money £5, implied 51.34**
-    - **Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.22: +£0.75 on £50 (+1.5p per £1), quiet minute -£0.42, gap 2 steps, money £206, implied 1.24**
-    - **Match Odds: back Gent at 24.00: +£0.31 on £8 (+3.9p per £1), quiet minute -£0.38, gap 2 steps, money £8, implied 22.65**
-    - **Over/Under 3.5 Goals: lay Under 3.5 Goals at 1.78: +£0.11 on £12 (+0.9p per £1), quiet minute -£0.73, gap 1 steps, money £12, implied 1.81**
-    - **Draw no Bet: back Gent at 21.00: +£0.05 on £2 (+2.5p per £1), quiet minute -£1.15, gap 5 steps, money £2, implied 20.04**
-    - Both teams to Score?: back Yes at 1.64: -£0.01 on £1 (-0.9p per £1), quiet minute -£0.47, gap 8 steps, money £1, implied 1.64
-    - Asian Handicap: back Gent +1.75 at 1.93: -£0.02 on £2 (-0.8p per £1), quiet minute -£0.05, gap 10 steps, money £2, implied 1.93
-    - Over/Under 2.5 Goals: lay Over 2.5 Goals at 1.28: -£0.04 on £10 (-0.4p per £1), quiet minute +£0.31, gap 1 steps, money £10, implied 1.28
-    - Match Odds and Both teams to Score: back Westerlo/Yes at 2.24: -£0.21 on £50 (-0.4p per £1), quiet minute -£0.50, gap 8 steps, money £364, implied 2.22
-  - Break-even, lay Under 5 (Goal Lines): pays if a goal comes more than 12 in 100; the market says 31 in 100; we say 31 in 100.
-  - Break-even, lay Under 5.25 (Goal Lines): pays if a goal comes more than 15 in 100; the market says 31 in 100; we say 31 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: lay Under 5 (Goal Lines) at 1.05 for £50, £5000 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Over 4.25 (Goal Lines) (19:28 UK, minute 52)
 **Score:** Westerlo 2 Gent 0 (confirmed by Betfair's Correct Score and its goal-line markets)

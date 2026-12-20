@@ -1,24 +1,28 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 19:29 UK: PLANS +£193.37 counted, +£406.67 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£48.21.** At the £50 cap, a month of days like this so far: plans counted +£5,801.10, readings alone -£1,446.30 (one day: not a monthly rate). Games: 5 live, 0 about to start, 25 finished, 2 still to come.
+**Day's paper total, 19:31 UK: PLANS +£189.92 counted, +£404.18 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£48.21.** At the £50 cap, a month of days like this so far: plans counted +£5,697.60, readings alone -£1,446.30 (one day: not a monthly rate). Games: 5 live, 1 about to start, 25 finished, 1 still to come.
 
-**Before the game shows anything: -£101.29 (28 trades, 17 games) | Waits for what the game does: +£525.11 (51 trades, 23 games) | Readings alone: -£48.21 (15 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: -£101.29 (28 trades, 17 games) | Waits for what the game does: +£523.75 (51 trades, 23 games) | Readings alone: -£48.21 (15 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
 - **Getafe 1-0 Levante**, 90'. Expected goals ours 1.41 v market 2.24 v goals 1. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 0.5 Goals, +£0.00); Late Goal 78 (Over 0.5 Goals, +£0.00, watching); readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone -£3.35. [page](dry_trade_getafe_v_levante.md)
 
-- **Club Football Estrela 1-1 Maritimo**, 66'. Expected goals ours 1.53 v market 2.01 v goals 2. Open: Second-Half Goal Over 0.5 At 60 (Over 2.5 Goals, -£5.87, watching); Back Over 2.5 At 65 When 1-1 (Over 2.5 Goals, -£2.51, watching); readings alone flat. Game: plans +£23.58 counted, -£8.38 watching; readings alone +£0.04. [page](dry_trade_club_football_estrela_v_maritimo.md)
+- **Club Football Estrela 1-1 Maritimo**, 67'. Expected goals ours 1.56 v market 2.05 v goals 2. Open: Second-Half Goal Over 0.5 At 60 (Over 2.5 Goals, -£7.07, watching); Back Over 2.5 At 65 When 1-1 (Over 2.5 Goals, -£3.80, watching); readings alone flat. Game: plans +£22.01 counted, -£10.87 watching; readings alone +£0.04. [page](dry_trade_club_football_estrela_v_maritimo.md)
 
-- **Westerlo 2-0 Gent**, 55'. Expected goals ours 1.61 v market 2.02 v goals 2. Open: no plan open; readings alone flat. Game: plans +£19.22 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_westerlo_v_gent.md)
+- **Westerlo 2-0 Gent**, 55'. Expected goals ours 1.61 v market 2.02 v goals 2. Open: no plan open; readings alone flat. Game: plans +£18.70 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_westerlo_v_gent.md)
 
 - **Schalke 04 1-0 Mgladbach**, 45'. Expected goals ours 1.32 v market 1.61 v goals 1. Open: no plan open; readings alone flat. Game: plans -£4.45 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_schalke_04_v_mgladbach.md)
 
-- **PSV 0-0 PEC Zwolle**, 27'. Expected goals ours 1.23 v market 1.12 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£1.10); readings alone flat. Game: plans -£1.10 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_psv_v_pec_zwolle.md)
+- **PSV 0-0 PEC Zwolle**, 27'. Expected goals ours 1.23 v market 1.12 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£2.46); readings alone flat. Game: plans -£2.46 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_psv_v_pec_zwolle.md)
+
+## Starting
+
+- Atalanta v Napoli, kick-off 19:45, match odds £304,869 matched. [page](dry_trade_atalanta_v_napoli.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
-19:45 Atalanta v Napoli; 20:00 Deportivo v Real Madrid
+20:00 Deportivo v Real Madrid
 
 ## Finished
 
@@ -74,4 +78,4 @@
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 19:29:58 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 19:31:07 UK on a change in any game. Plans and readings alone are kept apart and never added._
