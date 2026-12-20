@@ -778,3 +778,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-20T09:20 BREAK: failed jobs 885_before_kickoff_v_what_the_game_did, 886_judge_rac_ip1_once_and_fix_the_two_emails;
 
 - 2026-12-20T09:30 fin: runner fix: a job log could be stranded on the server when its push lost the race with the sports side (now pushing every minute); the runner now pushes whenever it is ahead, with retries. Found because job fin 106 ran but its log never arrived.
+
+- 2026-12-20T10:10 fin: Peter order: finish the independent audit (one table per rule), bounce stays on paper to 200, write data/finish/financial-trading.json, no real money. Audit tables for the five audited rules recorded in fin/trader/rules.json; third independent agent auditing the remaining five (three retired big-share rules, the 09:35 short, the fallen-runner short; jobs 180-199). Finish line built in (fin/trader/finish_line.py, 8 offline tests; the runner rewrites and pushes it daily). Job fin 107.

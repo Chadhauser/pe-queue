@@ -24,6 +24,8 @@ publish(){
   timeout 60 python3 fin/trader/morning.py $S >/dev/null 2>>$S/morning.err
   [ -f $S/trader/morning.md ] && { grep -v '^updated ' $S/trader/morning.md > $S/morning.new
     cmp -s $S/morning.new $S/morning.last || { cp $S/trader/morning.md fin/reports/morning.md; cp $S/morning.new $S/morning.last; timeout 60 python3 fin/trader/morning.py $S --mirror >>$S/morning.err 2>&1; }; }
+  # the weekly finish line (Peter, 6 Dec): rebuilt and pushed to the operators repo once a day, so it is never more than a day old
+  [ "$(cat $S/finish.day 2>/dev/null)" = "$(date -u +%F)" ] || { timeout 300 python3 fin/trader/finish_line.py $S --push > $S/finish.last 2>&1 && date -u +%F > $S/finish.day; cp $S/finish.last fin/reports/finish_line.txt 2>/dev/null; }
   git add fin/reports >/dev/null 2>&1
   git diff --cached --quiet || git commit -qm "fin reports $(date -u +%FT%H:%M)"
   # 20 Dec: push whenever this clone is ahead, not only when something new was committed. The shared repo now takes a push from the

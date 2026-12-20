@@ -36,6 +36,28 @@
     "flags": [
      "new_ok"
     ]
+   },
+   "audit": {
+    "status": "audited",
+    "by": "independent agent, own code",
+    "date": "2026-12-18",
+    "survives": false,
+    "name_plain": "Five-day bounce",
+    "rows": [
+     [
+      "searched years, kept a trade",
+      "-1.86% (11,568 trades)",
+      "-1.86% (11,573)",
+      "MATCH"
+     ],
+     [
+      "held-back year, kept a trade",
+      "-2.36% (2,441)",
+      "-2.36% (2,441)",
+      "MATCH"
+     ]
+    ],
+    "verdict": "The back test is right and the rule loses. On paper to 200 on Peter's order only."
    }
   },
   {
@@ -57,7 +79,12 @@
     "long_financing_pct_a_night": 0.017,
     "short_borrow_pct_a_night": 0.005
    },
-   "gate": "Retired 18 Dec 2026 at 17 trades (-39 after costs): its whole market failed the replay. Big shares searched to 17 Dec 2025 gave a frozen list of 253; none cleared the year since at the spread bet charge, and at practice-account charges only 7 did against about 6 expected by luck."
+   "gate": "Retired 18 Dec 2026 at 17 trades (-39 after costs): its whole market failed the replay. Big shares searched to 17 Dec 2025 gave a frozen list of 253; none cleared the year since at the spread bet charge, and at practice-account charges only 7 did against about 6 expected by luck.",
+   "audit": {
+    "status": "with the auditor",
+    "date": "2026-12-20",
+    "survives": false
+   }
   },
   {
    "id": "Lfe5b4f",
@@ -78,7 +105,12 @@
     "long_financing_pct_a_night": 0.017,
     "short_borrow_pct_a_night": 0.005
    },
-   "gate": "Retired 16 Dec 2026 at 64 trades: stopped out on 84% of them, -1,040 after costs; it could not reach profit by 100. Its mirror runs from 17 Dec as a new rule with its own record."
+   "gate": "Retired 16 Dec 2026 at 64 trades: stopped out on 84% of them, -1,040 after costs; it could not reach profit by 100. Its mirror runs from 17 Dec as a new rule with its own record.",
+   "audit": {
+    "status": "with the auditor",
+    "date": "2026-12-20",
+    "survives": false
+   }
   },
   {
    "id": "L23a968",
@@ -99,7 +131,12 @@
     "long_financing_pct_a_night": 0.017,
     "short_borrow_pct_a_night": 0.005
    },
-   "gate": "Retired 16 Dec 2026 at 46 trades: -262 after costs, -693 without its five best, second half -303. Its slot went to the gap-down buy found on the shares the real account accepts."
+   "gate": "Retired 16 Dec 2026 at 46 trades: -262 after costs, -693 without its five best, second half -303. Its slot went to the gap-down buy found on the shares the real account accepts.",
+   "audit": {
+    "status": "with the auditor",
+    "date": "2026-12-20",
+    "survives": false
+   }
   },
   {
    "id": "G5",
@@ -121,7 +158,29 @@
     "short_borrow_pct_a_night": 0.005
    },
    "history": "League search: 1.60% kept a trade after 0.60% cost, 1.30% / 1.83% in the two halves, about 44 trades a month",
-   "gate": "Retired 18 Dec 2026 at 4 trades (-163): failed the replay with dead shares and honest limits on losses. Searched years +0.88% a trade, held-back year -0.15%; on shares the spread bet firm lends, +0.37% then -0.77%."
+   "gate": "Retired 18 Dec 2026 at 4 trades (-163): failed the replay with dead shares and honest limits on losses. Searched years +0.88% a trade, held-back year -0.15%; on shares the spread bet firm lends, +0.37% then -0.77%.",
+   "audit": {
+    "status": "audited",
+    "by": "independent agent, own code",
+    "date": "2026-12-18",
+    "survives": false,
+    "name_plain": "Sell at the open after a 5% jump and a very wide day",
+    "rows": [
+     [
+      "searched years, kept a trade",
+      "+0.88% (2,708)",
+      "+0.86% (2,707)",
+      "MATCH"
+     ],
+     [
+      "held-back year, kept a trade",
+      "-0.15% (771)",
+      "-0.16% (770)",
+      "MATCH"
+     ]
+    ],
+    "verdict": "The back test is right; the rule lost in the held-back year. It also fills at the opening price that gives the signal (not costed by the auditor for this rule)."
+   }
   },
   {
    "id": "Mfe5b4f",
@@ -143,7 +202,12 @@
     "short_borrow_pct_a_night": 0.005
    },
    "history": "No history pass of its own. It is the exact other side of the retired buy rule, which lost on 54 of 64 forward trades; judged on its own forward trades only.",
-   "gate": "Retired 18 Dec 2026 after one day (10 trades, all lost, -678). It had gone live without a history test; the test run on 18 Dec (6,444 trades, 1,344 days, 2020 to 2026) loses 0.49% a trade after the real account's charges, in both halves and in every year. Neither side of this signal survives the real account's costs: the buy keeps 0.18% on the practice account and -0.02% after the spread bet charge."
+   "gate": "Retired 18 Dec 2026 after one day (10 trades, all lost, -678). It had gone live without a history test; the test run on 18 Dec (6,444 trades, 1,344 days, 2020 to 2026) loses 0.49% a trade after the real account's charges, in both halves and in every year. Neither side of this signal survives the real account's costs: the buy keeps 0.18% on the practice account and -0.02% after the spread bet charge.",
+   "audit": {
+    "status": "with the auditor",
+    "date": "2026-12-20",
+    "survives": false
+   }
   },
   {
    "id": "G6",
@@ -165,7 +229,29 @@
     "short_borrow_pct_a_night": 0.005
    },
    "history": "16 Dec 2026 search on only the 681 accepted shares, 2021 to Nov 2026, at 0.90% a round trip: 1.80% kept a trade, 2.03% / 1.45% in the two halves, about 14 trades a month on 616 separate days. A shuffled control passed nothing.",
-   "gate": "Retired 18 Dec 2026 before its first trade: failed the replay on shares the real account accepts (207 trades in five years, about 4 a month; held-back year 28 trades at -4.30%). It could not reach 30 paper trades in under ten months."
+   "gate": "Retired 18 Dec 2026 before its first trade: failed the replay on shares the real account accepts (207 trades in five years, about 4 a month; held-back year 28 trades at -4.30%). It could not reach 30 paper trades in under ten months.",
+   "audit": {
+    "status": "audited",
+    "by": "independent agent, own code",
+    "date": "2026-12-18",
+    "survives": false,
+    "name_plain": "Gap-down buy, thinly traded",
+    "rows": [
+     [
+      "searched years, kept a trade",
+      "+0.20% (1,179)",
+      "+0.20% (1,182)",
+      "MATCH"
+     ],
+     [
+      "held-back year, kept a trade",
+      "+0.72% (327)",
+      "+0.71% (326)",
+      "MATCH"
+     ]
+    ],
+    "verdict": "The sums match, but it fills at the opening price that gives the signal, and on shares the real account accepts it trades about 4 times a month and lost 4.30% a trade in the held-back year."
+   }
   },
   {
    "id": "GA",
@@ -188,7 +274,41 @@
     "long_financing_pct_a_night": 0.0,
     "short_borrow_pct_a_night": 0.0
    },
-   "history": "Replay 18 Dec 2026: searched to 17 Dec 2025 with dead shares, prices as traded, a short able to lose up to 300%; after 0.90% a round trip +0.40% a trade in the searched years (1,838 trades), +0.66% in the held-back year (425 trades, about 36 a month on 16 days). Shuffled control passed nothing."
+   "history": "Replay 18 Dec 2026: searched to 17 Dec 2025 with dead shares, prices as traded, a short able to lose up to 300%; after 0.90% a round trip +0.40% a trade in the searched years (1,838 trades), +0.66% in the held-back year (425 trades, about 36 a month on 16 days). Shuffled control passed nothing.",
+   "audit": {
+    "status": "audited",
+    "by": "independent agent, own code",
+    "date": "2026-12-18",
+    "survives": false,
+    "name_plain": "Thin gap-up short",
+    "rows": [
+     [
+      "searched years, kept a trade",
+      "+0.40% (1,838)",
+      "+0.39% (1,841)",
+      "MATCH"
+     ],
+     [
+      "held-back year, kept a trade",
+      "+0.66% (425)",
+      "+0.60% (423)",
+      "MATCH"
+     ],
+     [
+      "searched years, shares the firm lends",
+      "-0.30% (1,060)",
+      "-0.32% (1,062)",
+      "MATCH"
+     ],
+     [
+      "held-back year, shares the firm lends",
+      "-0.04% (200)",
+      "-0.04% (200)",
+      "MATCH"
+     ]
+    ],
+    "verdict": "The sums match but the profit cannot be had: it sells at the opening price that gives the signal (0.5% worse entry leaves +0.10%, 1% worse -0.40%), and it sits in shares that cannot be borrowed and trade under $0.5m a day."
+   }
   },
   {
    "id": "GB",
@@ -211,7 +331,47 @@
     "long_financing_pct_a_night": 0.017,
     "short_borrow_pct_a_night": 0.005
    },
-   "history": "18 Dec 2026, entered at 09:32 from minute prices, shares the firm lends only, after 0.30%: +0.36% a trade in the searched years (sample of 1,184), +0.43% in the held-back year (717 trades, about 60 a month on 16 days). At the official open: +0.68% and +0.58%. Positive every year since 2021 but only just in 2023 and 2024. Bigger gaps pay more. Not yet statistically firm on lendable shares."
+   "history": "18 Dec 2026, entered at 09:32 from minute prices, shares the firm lends only, after 0.30%: +0.36% a trade in the searched years (sample of 1,184), +0.43% in the held-back year (717 trades, about 60 a month on 16 days). At the official open: +0.68% and +0.58%. Positive every year since 2021 but only just in 2023 and 2024. Bigger gaps pay more. Not yet statistically firm on lendable shares.",
+   "audit": {
+    "status": "audited",
+    "by": "independent agent, own code",
+    "date": "2026-12-18",
+    "survives": false,
+    "name_plain": "Big gap-up short",
+    "rows": [
+     [
+      "searched years at the official open",
+      "+0.80% (2,470)",
+      "+0.81% (2,452)",
+      "MATCH"
+     ],
+     [
+      "held-back year at the official open",
+      "+0.95% (1,104)",
+      "+0.97% (1,100)",
+      "MATCH"
+     ],
+     [
+      "held-back year, entered at 09:32",
+      "+0.68% (1,101)",
+      "+0.69% (1,097)",
+      "MATCH"
+     ],
+     [
+      "held-back year, 09:32, shares the firm lends",
+      "+0.43% (717)",
+      "+0.46% (713)",
+      "MATCH"
+     ],
+     [
+      "searched years, 09:32, shares the firm lends",
+      "+0.36% (sample)",
+      "+0.44% (sample), +0.46% (all 1,796)",
+      "MATCH"
+     ]
+    ],
+    "verdict": "The sums match, but the 09:32 price is the middle of the bid and offer: sold at the real bid it is about -0.21% a trade, and one day gives 58% of the profit."
+   }
   }
  ],
  "open_slots": null,
@@ -263,5 +423,14 @@
   }
  ],
  "gate_rule": "18 Dec 2026 (Peter): a rule joins only after a clear replay (search to a cut-off, frozen, judged once on the held-back year at real charges, dead shares included); then 30 paper trades on 10 separate days. No cap on how many run at once.",
- "audit_standard": "18 Dec 2026, from the independent audit: (1) a rule may not be filled at the same price that gives its signal; signals at the open are tested with an entry at least a minute later from minute prices, or as an order placed before the open; (2) the broker's history has almost no dead shares after 2022, so 'dead shares included' may only be claimed for 2021-22 until another source is added; (3) every clearing rule is re-run on neighbouring settings, on shares that can be borrowed, and with a liquidity floor, and must hold on each; (4) an independent agent re-derives any rule before it goes on paper. (5) From the second audit: an entry price taken from a minute bar is the middle of the bid and offer; every rule is costed at the actual bid (for a sale) or offer (for a purchase) from quotes, and no single day may carry more than a fifth of the profit."
+ "audit_standard": "18 Dec 2026, from the independent audit: (1) a rule may not be filled at the same price that gives its signal; signals at the open are tested with an entry at least a minute later from minute prices, or as an order placed before the open; (2) the broker's history has almost no dead shares after 2022, so 'dead shares included' may only be claimed for 2021-22 until another source is added; (3) every clearing rule is re-run on neighbouring settings, on shares that can be borrowed, and with a liquidity floor, and must hold on each; (4) an independent agent re-derives any rule before it goes on paper. (5) From the second audit: an entry price taken from a minute bar is the middle of the bid and offer; every rule is costed at the actual bid (for a sale) or offer (for a purchase) from quotes, and no single day may carry more than a fifth of the profit.",
+ "unlisted_audits": [
+  {
+   "id": "FR",
+   "name_plain": "Fallen-runner short (never on paper)",
+   "status": "with the auditor",
+   "date": "2026-12-20",
+   "survives": false
+  }
+ ]
 }
