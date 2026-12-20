@@ -4,26 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:40 UK):** Go Ahead Eagles 0 Ajax 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.10-1.62, the market's 1.21-2.23. The live trader: 5 positions on this game (4 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.45, both ways -£5.63. Both ways now: no-goal side on.
+**Bottom line (17:42 UK):** Go Ahead Eagles 0 Ajax 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.10-1.62, the market's 1.21-2.23. The live trader: 5 positions on this game (4 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.45, both ways -£5.63. Both ways now: no reading.
 
-### WHAT CHANGED: FULL-TIME Go Ahead Eagles 0-0 Ajax (17:40 UK, minute 90)
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (17:42 UK, minute 98)
 **Score:** Go Ahead Eagles 0 Ajax 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total quiet 2% (the price says ?); Go Ahead Eagles no reading 2% (price ?); Ajax no reading 1% (price ?). Reading 93 seconds old.
-**Fair price v market:** Go Ahead Eagles 5% v ?, draw 87% v ?, Ajax 9% v ?; over 0.5 goals 14% v ?
+**Goal signal:** no fresh reading for this game (newest 185 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Go Ahead Eagles 0% v ?, draw 100% v ?, Ajax 0% v ?; over 0.5 goals 0% v ?
 **Form:** the form book has no row for this game
 **Our expected goals:** Go Ahead Eagles 1.10, Ajax 1.62 (score 0-0; the market's prices summed to 1.21 and 2.23 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.12; now no price if closed at the real price; OPEN: Late Goal 78 on Over 0.5 Goals, in at 2.12; now no price if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.12; now no price if closed at the real price
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£0.45.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£5.63.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£2.34 a minute over the last 5 (26 ticks, 1.35 to 1.09); a goal would have cost -£50.00. The goal side lost £8.38 a minute in drift; a goal would have paid +£142.10. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 37 in 100.
-- the draw (back it / lay it): no goal paid +£2.36 a minute over the last 5 (26 ticks, 1.34 to 1.08); a goal would have cost -£43.63 (reopened price from our fair price). The goal side lost £2.43 a minute in drift; a goal would have paid +£42.80. Break-even: the no-goal side if a goal comes less than 35 in 100 in 10 minutes, the goal side if more than 36 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 32 times in 100; the market says 10%; we say 12%. **NO-GOAL SIDE ON**
+- no live line
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 93 s old).
-  - Recording: all 28 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 7 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 136 of 162 games agreed, strong). Facts: minute 98 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 185 s old). NO TRADE: missing the goal reading (185 s old, must be under 180 s).
+  - Recording: all 28 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay Under 1.5 Goals (First Half Goals 1.5) 1.22 out 1.17 -£2.14 (the side flipped). Running total -£2.33 on 7 trades.
+
+### WHAT CHANGED: FULL-TIME Go Ahead Eagles 0-0 Ajax (17:40 UK, minute 90)
+**Score:** Go Ahead Eagles 0 Ajax 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 2% (the price says ?); Go Ahead Eagles no reading 2% (price ?); Ajax no reading 1% (price ?). Reading 93 seconds old.
+**Fair price v market:** Go Ahead Eagles 5% v ?, draw 87% v ?, Ajax 9% v ?; over 0.5 goals 14% v ?
 
 ### WHAT CHANGED: BOTH WAYS no reading -> no-goal side on (17:37 UK, minute 90)
 **Score:** Go Ahead Eagles 0 Ajax 0 (confirmed by Betfair's Correct Score and its goal-line markets)

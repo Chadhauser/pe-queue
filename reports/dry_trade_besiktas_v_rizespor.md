@@ -4,27 +4,37 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:40 UK):** Besiktas 3 Rizespor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.82-0.63, the market's 2.32-0.99. The live trader: 3 positions on this game (3 counted, the rest watching only), +£6.34 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.80, both ways +£0.05. Both ways now: no-goal side on.
+**Bottom line (17:42 UK):** Besiktas 3 Rizespor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.82-0.63, the market's 2.32-0.99. The live trader: 3 positions on this game (3 counted, the rest watching only), +£6.34 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.80, both ways +£2.65. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of under 3.5 goals: in 1.66, out 1.53, +£2.60 (reading turned); BOTH WAYS no reading -> no-goal side on (17:42 UK, minute 83)
+**Score:** Besiktas 3 Rizespor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 29%); Besiktas high 24% (price 18%); Rizespor quiet 8% (price 10%). Reading 107 seconds old.
+**Fair price v market:** Besiktas 100% v 99%, draw 0% v 0%, Rizespor 0% v 0%; over 3.5 goals 23% v 34%
+**Form:** the form book has no row for this game
+**Our expected goals:** Besiktas 1.82, Rizespor 0.63 (score 3-0; the market's prices summed to 2.32 and 0.99 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£2.80.
+**BOTH WAYS shadow trader (not counted):** matched £31.29 backing under 3.5 goals at 1.66 (resting offer); out of under 3.5 goals: in 1.66, out 1.53, +£2.60 (reading turned); rested an offer to back under 3.5 goals at 1.52, £50.00. Game total +£2.65.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid +£2.71 a minute over the last 5 (42 ticks, 1.94 to 1.52); a goal would have cost -£50.00. The goal side lost £3.07 a minute in drift; a goal would have paid +£52.92. Break-even: the no-goal side if a goal comes less than 35 in 100 in 10 minutes, the goal side if more than 37 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£0.83 a minute over the last 5 (9 ticks, 1.15 to 1.06); a goal would have cost -£12.17. The goal side lost £6.43 a minute in drift; a goal would have paid +£84.93. Break-even: the no-goal side if a goal comes less than 41 in 100 in 10 minutes, the goal side if more than 43 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 35 times in 100; the market says 29%; we say 32%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 87' ? v 34% (3-0)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 83 (Betfair clock, now); score 3-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 107 s old).
+- **WHY (Staged First Goal, +£6.34):** 0-0 early: back the first goal in three slices, out when it comes (40 of 75 games agreed, holding). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 24 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed under 3.5 goals at 1.66; BOTH WAYS no-goal side on -> no reading (17:42 UK, minute 87)
+**Score:** Besiktas 3 Rizespor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 187 seconds old); the price says 34% for the next 10 minutes.
+**Fair price v market:** Besiktas 100% v 99%, draw 0% v 0%, Rizespor 0% v 0%; over 3.5 goals 18% v 34%
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 32% crossed below the goal side's break-even (36%) (17:40 UK, minute 81)
 **Score:** Besiktas 3 Rizespor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 31%); Besiktas normal 24% (price 20%); Rizespor quiet 8% (price 11%). Reading 88 seconds old.
 **Fair price v market:** Besiktas 100% v 99%, draw 0% v 0%, Rizespor 0% v 0%; over 3.5 goals 27% v 40%
-**Form:** the form book has no row for this game
-**Our expected goals:** Besiktas 1.82, Rizespor 0.63 (score 3-0; the market's prices summed to 2.32 and 0.99 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£2.80.
-**BOTH WAYS shadow trader (not counted):** out of over 3.5 goals: in 2.18, out 2.30, -£2.23 (reading turned); rested an offer to back under 3.5 goals at 1.66, £50.00. Game total +£0.05.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid +£2.72 a minute over the last 5 (40 ticks, 2.12 to 1.66); a goal would have cost -£50.00. The goal side lost £2.48 a minute in drift; a goal would have paid +£44.59. Break-even: the no-goal side if a goal comes less than 35 in 100 in 10 minutes, the goal side if more than 36 in 100.
-- under 4.5 / over 4.5 goals: no goal paid +£0.90 a minute over the last 5 (10 ticks, 1.19 to 1.09); a goal would have cost -£14.16. The goal side lost £5.45 a minute in drift; a goal would have paid +£78.32. Break-even: the no-goal side if a goal comes less than 39 in 100 in 10 minutes, the goal side if more than 41 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 35 times in 100; the market says 31%; we say 32%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 81 (Betfair clock, now); score 3-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 89 s old).
-- **WHY (Staged First Goal, +£6.34):** 0-0 early: back the first goal in three slices, out when it comes (40 of 75 games agreed, holding). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 24 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 3.5 goals: in 2.18, out 2.30, -£2.23 (reading turned) (17:39 UK, minute 80)
 **Score:** Besiktas 3 Rizespor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
