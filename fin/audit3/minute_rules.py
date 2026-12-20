@@ -5,33 +5,38 @@ R=os.environ.get('A3_R','/root/pe-data/alpaca'); OUT=os.environ.get('A3_OUT','/r
 FUNDS={'SPY','QQQ','IWM','DIA','TQQQ','SQQQ','ARKK','GLD','TLT','USO'}
 syms=sorted(d for d in os.listdir(R) if os.path.isdir(os.path.join(R,d)) and 'USD' not in d and glob.glob(f'{R}/{d}/1m_*.parquet'))
 t0=time.time()
-def load(sym):
+def feats(sym):
+    import pyarrow.parquet as pq, pyarrow as pa
     fs=sorted(glob.glob(f'{R}/{sym}/1m_*.parquet'))
-    df=pd.concat([pd.read_parquet(f) for f in fs])
+    df=pd.concat([pq.read_table(f).to_pandas() for f in fs])
     if df.index.name!='ts' and 'ts' in df.columns: df=df.set_index('ts')
     ix=pd.DatetimeIndex(df.index)
     if ix.tz is None: ix=ix.tz_localize('UTC')
-    df.index=ix; df=df[~df.index.duplicated(keep='last')].sort_index()
-    ny=df.index.tz_convert('America/New_York')
-    hm=ny.hour*60+ny.minute
-    k=(hm>=570)&(hm<960)
-    df=df[k]; ny=ny[k]
-    df=df.assign(m=(hm[k]-570), day=ny.strftime('%Y-%m-%d'))
-    df=df[(df.close>0)&(df.open>0)]
-    return df
-def feats(sym):
-    df=load(sym)
-    g=df.groupby('day')
-    n=g.size(); O=g.open.first(); Hh=g.high.max(); Ll=g.low.min(); vol=g.volume.sum(); tk=g.ticks.sum() if 'ticks' in df else n*0
-    firstm=g.m.first()
-    P=df.pivot(index='day',columns='m',values='close').reindex(columns=range(390))
-    has=P.notna()
-    P=P.ffill(axis=1).bfill(axis=1)
+    loc=ix.tz_convert('America/New_York').tz_localize(None).values.astype('datetime64[m]')
+    dayv=loc.astype('datetime64[D]'); mod=(loc-dayv).astype(np.int64)
+    k=(mod>=570)&(mod<960)&(df.close.values>0)&(df.open.values>0)
+    dayv=dayv[k]; m=mod[k]-570
+    o=df.open.values[k]; h=df.high.values[k]; l=df.low.values[k]; c=df.close.values[k]; v=df.volume.values[k]
+    tk=df.ticks.values[k] if 'ticks' in df else np.ones(len(c))
+    order=np.lexsort((m,dayv)); dayv=dayv[order]; m=m[order]; o=o[order]; h=h[order]; l=l[order]; c=c[order]; v=v[order]; tk=tk[order]
+    keep=np.ones(len(m),bool); keep[1:]=(dayv[1:]!=dayv[:-1])|(m[1:]!=m[:-1])
+    dayv=dayv[keep]; m=m[keep]; o=o[keep]; h=h[keep]; l=l[keep]; c=c[keep]; v=v[keep]; tk=tk[keep]
+    ud,first,code=np.unique(dayv,return_index=True,return_inverse=True)
+    nd=len(ud); n=np.bincount(code,minlength=nd)
+    P=np.full((nd,390),np.nan); P[code,m]=c
+    has=~np.isnan(P)
+    idx=np.where(has,np.arange(390)[None,:],0); np.maximum.accumulate(idx,axis=1,out=idx)
+    Pf=P[np.arange(nd)[:,None],idx]
+    fm=m[first]
+    # backward fill the leading gap with the first price of the day
+    lead=np.arange(390)[None,:]<fm[:,None]
+    Pf=np.where(lead,c[first][:,None],Pf)
+    O=o[first]; Hh=np.maximum.reduceat(h,first); Ll=np.minimum.reduceat(l,first); vol=np.add.reduceat(v,first); tks=np.add.reduceat(tk,first)
+    alldays=pd.Index(ud.astype('datetime64[D]').astype(str))
     ok=n>=300
-    days=n.index[ok.values]
-    P=P.loc[days]; has=has.loc[days]
-    f=pd.DataFrame({'O':O[days],'H':Hh[days],'L':Ll[days],'nb':n[days],'vol':vol[days],'tk':tk[days],'firstm':firstm[days]})
-    f['C']=P[389].values
+    f=pd.DataFrame({'O':O[ok],'H':Hh[ok],'L':Ll[ok],'nb':n[ok],'vol':vol[ok],'tk':tks[ok],'firstm':fm[ok]},index=alldays[ok]); f.index.name='day'
+    P=Pf[ok]; has=has[ok]
+    f['C']=P[:,389]
     f['pc']=f.C.shift(1); f['ppc']=f.C.shift(2)
     rng=(f.H-f.L)/f.O
     f['adr']=rng.shift(1).rolling(20,min_periods=10).mean()
@@ -39,9 +44,8 @@ def feats(sym):
     f['prevn']=(f.pc/f.ppc-1)/f.adr.shift(1)
     f['nextO']=f.O.shift(-1); f['nextday']=pd.Series(f.index,index=f.index).shift(-1)
     f['prevday']=pd.Series(f.index,index=f.index).shift(1)
-    # any-bar next day open
-    alld=pd.Series(O.values,index=O.index); nx=alld.shift(-1); f['nextO_any']=nx[days].values
-    return f,P.values,has.values,int(len(n)),int((~ok).sum())
+    alld=pd.Series(O,index=alldays); nx=alld.shift(-1); f['nextO_any']=nx[f.index].values
+    return f,P,has,int(nd),int((~ok).sum())
 def stop_exit(P,e,thr,T):
     seg=P[:,T+2:388]; hit=seg<=thr[:,None]
     anyh=hit.any(axis=1); first=hit.argmax(axis=1)
@@ -51,10 +55,15 @@ def stop_exit(P,e,thr,T):
 spy,Pspy,_,_,_=feats('SPY')
 spy_m={T:pd.Series(Pspy[:,T-1]/spy.O.values-1,index=spy.index) for T in (5,90,180)}
 rows=[]; cov=[]
+CACHE=f'{OUT}/cache'; os.makedirs(CACHE,exist_ok=True); DEAD=t0+1380; left=0
 for s in syms:
+    cf=f'{CACHE}/{s}.parquet'
+    if os.path.exists(cf):
+        f=pd.read_parquet(cf); rows.append(f); cov.append((s,len(f),int(f.alldays.iloc[0]),int(f.lt300.iloc[0]),f.date.min(),f.date.max(),float(f.nb.mean()),float(f.vol.median()),float(f.tk.sum()/max(f.nb.sum(),1)),float((f.firstm>0).mean()))); continue
+    if time.time()>DEAD: left+=1; continue
     try: f,P,has,nall,nbad=feats(s)
     except Exception as ex:
-        print('FAIL',s,repr(ex)[:200]); continue
+        print('FAIL',s,repr(ex)[:200],flush=True); continue
     f['sym']=s; f['fund']=s in FUNDS
     for T in (5,90,180):
         pT=P[:,T-1]; e=P[:,T+1]
@@ -73,7 +82,11 @@ for s in syms:
     f['rB']=x/f.e5-1; f['rD']=(f.e5-x)/f.e5
     f['x387']=P[:,387]
     cov.append((s,len(f),nall,nbad,f.index.min(),f.index.max(),float(f.nb.mean()),float(f.vol.median()),float(f.tk.sum()/max(f.nb.sum(),1)),float((f.firstm>0).mean())))
-    rows.append(f.reset_index().rename(columns={'day':'date','index':'date'}))
+    f=f.reset_index().rename(columns={'day':'date','index':'date'}); f['alldays']=nall; f['lt300']=nbad
+    f.to_parquet(cf+'.tmp'); os.replace(cf+'.tmp',cf); rows.append(f)
+    print('feat',s,len(f),int(time.time()-t0),flush=True)
+if left:
+    print('NOT FINISHED: symbols left',left,'- rerun to resume'); sys.exit(0)
 A=pd.concat(rows,ignore_index=True)
 A.to_parquet(f'{OUT}/min_feat.parquet')
 c=pd.DataFrame(cov,columns=['sym','okdays','alldays','lt300','first','last','bars_day','medvol','ticks_bar','late_first'])
