@@ -53,3 +53,5 @@
 - 2026-12-20T02:00Z stale: goalcard - goal_signal_scorecard.md was 1561 min old (limit 1560): stopped [393394 ], restarted [3463461 ]
 - 2026-12-20T02:05Z stale: papertrader - trades_today.md was 91 min old (limit 90): stopped [3260610 ], restarted [3473761 ]
 - 2026-12-20T02:25Z stale: replay873led - heartbeat_led was 247 min old (limit 60): stopped [none], restarted [FAILED]
+- 2026-12-20T03:25Z stale: replay873led - heartbeat_led was 307 min old (limit 60): stopped [none], restarted [FAILED]
+- 2026-12-20T03:40Z stale: papertrader - trades_today.md was 92 min old (limit 90): stopped [3474158 ], restarted [3648835 ]
