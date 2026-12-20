@@ -1,12 +1,10 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 19:58 UK: PLANS +£70.03 counted, +£372.26 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£48.21.** At the £50 cap, a month of days like this so far: plans counted +£2,100.90, readings alone -£1,446.30 (one day: not a monthly rate). Games: 5 live, 1 about to start, 26 finished, 0 still to come.
+**Day's paper total, 19:59 UK: PLANS +£105.44 counted, +£450.10 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£48.21.** At the £50 cap, a month of days like this so far: plans counted +£3,163.20, readings alone -£1,446.30 (one day: not a monthly rate). Games: 4 live, 1 about to start, 27 finished, 0 still to come.
 
-**Before the game shows anything: -£81.98 (35 trades, 20 games) | Waits for what the game does: +£489.22 (56 trades, 25 games) | Readings alone: -£48.21 (15 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: -£81.98 (35 trades, 20 games) | Waits for what the game does: +£489.91 (55 trades, 24 games) | Readings alone: -£48.21 (15 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
-
-- **Club Football Estrela 1-1 Maritimo**, 90'. Expected goals ours 2.11 v market 2.79 v goals 2. Open: Back Over 2.5 At 65 When 1-1 (Over 2.5 Goals, -£38.51, watching); readings alone flat. Game: plans -£21.13 counted, -£77.84 watching; readings alone +£0.04. [page](dry_trade_club_football_estrela_v_maritimo.md)
 
 - **Westerlo 3-0 Gent**, 83'. Expected goals ours 2.52 v market 3.21 v goals 3. Open: Late Goal 78 (Over 3.5 Goals, -£6.03, watching); readings alone flat. Game: plans +£0.00 counted, -£6.03 watching; readings alone +£0.00. [page](dry_trade_westerlo_v_gent.md)
 
@@ -14,7 +12,8 @@
 
 - **PSV 0-0 PEC Zwolle**, 45'. Expected goals ours 1.80 v market 2.31 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£12.83); Half-Time 0-0 Over 0.5 and 1.5 (Over 0.5 Goals, -£0.45); Staged Over 2.5 At 10-20-30 (Over 2.5 Goals, -£5.53); readings alone flat. Game: plans -£18.82 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_psv_v_pec_zwolle.md)
 
-- **Atalanta 0-0 Napoli**, 13'. Expected goals ours 0.45 v market 0.37 v goals 0. Open: Staged Over 2.5 At 10-20-30 (Over 2.5 Goals, -£0.69); readings alone flat. Game: plans -£0.69 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_atalanta_v_napoli.md)
+- **Atalanta 0-0 Napoli (goal pending)**, 13'. Expected goals ours 0.45 v market 0.37 v goals 0. Open: no plan open; readings alone flat. Game: plans -£0.96 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_atalanta_v_napoli.md)
+  **BY HAND NOW (10 s old): GET OUT: LAY Over 2.5 Goals at 1.29 (Staged Over 2.5 At 10-20-30)**
 
 ## Starting
 
@@ -74,6 +73,8 @@
 
 - **Alaves 2-0 Elche**, FT. Expected goals ours 1.96 v market 2.98 v goals 2. Open: no plan open; readings alone flat. Game: plans +£41.27 counted, +£0.00 watching; readings alone +£0.51. [page](dry_trade_alaves_v_elche.md)
 
+- **Club Football Estrela 1-1 Maritimo**, FT. Expected goals ours 2.11 v market 2.79 v goals 2. Open: no plan open; readings alone flat. Game: plans +£14.55 counted, +£0.00 watching; readings alone +£0.04. [page](dry_trade_club_football_estrela_v_maritimo.md)
+
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 19:58:14 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 19:59:28 UK on a change in any game. Plans and readings alone are kept apart and never added._
