@@ -1,22 +1,22 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 18:52 UK: PLANS +£27.03 counted, +£450.81 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£48.21.** At the £50 cap, a month of days like this so far: plans counted +£810.90, readings alone -£1,446.30 (one day: not a monthly rate). Games: 6 live, 1 about to start, 23 finished, 2 still to come.
+**Day's paper total, 18:53 UK: PLANS +£20.04 counted, +£489.95 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£48.21.** At the £50 cap, a month of days like this so far: plans counted +£601.20, readings alone -£1,446.30 (one day: not a monthly rate). Games: 6 live, 1 about to start, 23 finished, 2 still to come.
 
-**Before the game shows anything: -£64.87 (28 trades, 17 games) | Waits for what the game does: +£459.14 (48 trades, 22 games) | Readings alone: -£48.21 (15 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: -£64.87 (28 trades, 17 games) | Waits for what the game does: +£457.58 (48 trades, 22 games) | Readings alone: -£48.21 (15 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **Genoa 0-2 Udinese**, 90'. Expected goals ours 1.47 v market 2.25 v goals 2. Open: Late Goal 78 (Over 2.5 Goals, -£39.75, watching); readings alone flat. Game: plans +£43.43 counted, -£39.75 watching; readings alone +£0.00. [page](dry_trade_genoa_v_udinese.md)
+- **Genoa 0-2 Udinese (goal pending)**, 90'. Expected goals ours 1.47 v market 2.25 v goals 2. Open: Late Goal 78 (Over 2.5 Goals, +£0.00, watching); readings alone flat. Game: plans +£43.43 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_genoa_v_udinese.md)
 
-- **Getafe 0-0 Levante**, 61'. Expected goals ours 0.84 v market 1.37 v goals 0. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 0.5 Goals, -£10.66); readings alone flat. Game: plans -£77.30 counted, +£0.00 watching; readings alone -£3.35. [page](dry_trade_getafe_v_levante.md)
+- **Getafe 0-0 Levante**, 61'. Expected goals ours 0.84 v market 1.37 v goals 0. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 0.5 Goals, -£12.11); readings alone flat. Game: plans -£80.88 counted, +£0.00 watching; readings alone -£3.35. [page](dry_trade_getafe_v_levante.md)
 
-- **Alaves 1-0 Elche**, 63'. Expected goals ours 1.23 v market 2.08 v goals 1. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 0.5 Goals, +£0.00); readings alone flat. Game: plans -£5.22 counted, +£25.51 watching; readings alone +£0.51. [page](dry_trade_alaves_v_elche.md)
+- **Alaves 1-0 Elche**, 64'. Expected goals ours 1.26 v market 2.12 v goals 1. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 0.5 Goals, +£0.00); readings alone flat. Game: plans -£7.82 counted, +£24.90 watching; readings alone +£0.51. [page](dry_trade_alaves_v_elche.md)
 
-- **Club Football Estrela 0-1 Maritimo**, 45'. Expected goals ours 0.95 v market 1.20 v goals 1. Open: no plan open; readings alone in under 1.5 goals (+£0.04). Game: plans -£20.63 counted, +£0.00 watching; readings alone +£0.04. [page](dry_trade_club_football_estrela_v_maritimo.md)
+- **Club Football Estrela 0-1 Maritimo**, 45'. Expected goals ours 0.95 v market 1.20 v goals 1. Open: no plan open; readings alone flat. Game: plans -£20.63 counted, +£0.00 watching; readings alone +£0.04. [page](dry_trade_club_football_estrela_v_maritimo.md)
 
-- **Westerlo 2-0 Gent**, 35'. Expected goals ours 1.08 v market 1.03 v goals 2. Open: no plan open; readings alone flat. Game: plans +£29.49 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_westerlo_v_gent.md)
+- **Westerlo 2-0 Gent**, 36'. Expected goals ours 1.12 v market 1.06 v goals 2. Open: no plan open; readings alone flat. Game: plans +£28.80 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_westerlo_v_gent.md)
 
-- **Schalke 04 0-0 Mgladbach**, 22'. Expected goals ours 0.73 v market 0.60 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£0.59); Back Over 2.5 Early Trade First Goal (Over 2.5 Goals, -£13.58); readings alone flat. Game: plans -£14.16 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_schalke_04_v_mgladbach.md)
+- **Schalke 04 0-0 Mgladbach**, 22'. Expected goals ours 0.73 v market 0.60 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£0.70); Back Over 2.5 Early Trade First Goal (Over 2.5 Goals, -£13.58); readings alone flat. Game: plans -£14.28 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_schalke_04_v_mgladbach.md)
 
 ## Starting
 
@@ -76,4 +76,4 @@
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 18:52:11 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 18:53:33 UK on a change in any game. Plans and readings alone are kept apart and never added._
