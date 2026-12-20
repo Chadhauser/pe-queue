@@ -18,7 +18,7 @@ Search book: 4 rules on paper, 4 settled today; 0 promoted to the shortlist so f
 | football | 00:30 | Once Caldas v America de Cali S.A | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | NORMAL 22% (38s) \| -2.9 \| - |
 | football | 03:01 | Wellington Phoenix (W) v Brisbane Roar FC (W) | Under 1.5 Goals | back | taken | 6.00 | £37.54 | lost | -£37.54 | 67483 | trade | none \| - \| - |
 | football | 04:55 | FC Tiamo Hirakata v ReinMeer Aomori | Under 1.5 Goals | back | taken | 5.30 | £12.54 | lost | -£9.17 | 67483 | trade | none \| - \| - |
-| football | 05:30 | FC Tiamo Hirakata v ReinMeer Aomori | Under 2.5 Goals | back | taken | 1.18 | £14.25 | lost | -£14.25 | 924 | bet | not stamped yet |
+| football | 05:30 | FC Tiamo Hirakata v ReinMeer Aomori | Under 2.5 Goals | back | taken | 1.18 | £14.25 | lost | -£14.25 | 924 | bet | none \| - \| - |
 
 Today's total: -£54.10 on 4 settled of 4 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£39.70, bank now £1,486.80, skipped 2,855.
@@ -30,4 +30,5 @@ Search book day figure (body only, order 801): -£54.10 on 4 settled bets, each 
 
 | What lost | Bets | Per £100 | Why (from the stamps at the second of each order) | What has been changed |
 |---|---|---|---|---|
+| goals lay, in play | 2 | -11.5 | not enough stamped bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-20; 223 since it started, 223 settled.
