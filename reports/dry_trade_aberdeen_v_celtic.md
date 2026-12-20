@@ -4,45 +4,55 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:09 UK):** Aberdeen 0 Celtic 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.50-1.18, the market's 0.61-1.39. The live trader: 2 positions on this game (2 counted, the rest watching only), +£11.32 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.46. Both ways now: goal side on.
+**Bottom line (13:10 UK):** Aberdeen 0 Celtic 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.51-1.21, the market's 0.63-1.41. The live trader: 2 positions on this game (2 counted, the rest watching only), +£10.97 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.27. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 2.5 goals: in 1.22, out 1.24, -£0.81 (side flipped); less obvious market newly marked: lay Under 3.75 (Goal Lines); less obvious market newly marked: back Under 3 (Goal Lines); BOTH WAYS goal side on -> no-goal side on; goal signal 33% crossed below the no… (13:10 UK, minute 52)
+**Score:** Aberdeen 0 Celtic 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 33% (the price says 35%); Aberdeen quiet 9% (price 14%); Celtic normal 24% (price 21%). Reading 107 seconds old.
+**Fair price v market:** Aberdeen 0% v 1%, draw 3% v 3%, Celtic 96% v 97%; over 2.5 goals 64% v 81%
+**Form:** the form book has no row for this game
+**Our expected goals:** Aberdeen 0.51, Celtic 1.21 (score 0-2; the market's prices summed to 0.63 and 1.41 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** matched £50.00 backing over 2.5 goals at 1.22 (resting offer); out of over 2.5 goals: in 1.22, out 1.24, -£0.81 (side flipped); rested an offer to back under 2.5 goals at 5.30, £50.00. Game total -£1.27.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£2.77 a minute over the last 5 (11 ticks, 6.80 to 5.30); a goal would have cost -£50.00. The goal side lost £0.48 a minute in drift; a goal would have paid +£8.82. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£1.36 a minute over the last 5 (16 ticks, 2.22 to 1.95); a goal would have cost -£29.06. The goal side lost £1.20 a minute in drift; a goal would have paid +£23.31. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 34 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 36 times in 100; the market says 35%; we say 33%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 52' 33% v 35% (0-2)
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 52 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 107 s old).
+- **WHY (Staged First Goal, +£5.83):** 0-0 early: back the first goal in three slices, out when it comes (40 of 75 games agreed, holding). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
+  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 25 open, 12 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 2 (current score): back/lay 5.30/5.40 now, 6.60/6.80 5 minutes ago; one quiet minute +£2.54 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £31 at our resting price, £9 to take; should be 5.25 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 2 (Aberdeen scores next): back/lay 9.80/10.00 now, 11.00/11.50 5 minutes ago; one quiet minute +£1.47 per £50 backed; a goal now -£24.42; gap 1 steps; money waiting £89 at our resting price, £6 to take; should be 10.08 from the busy markets (behind by 1 steps).
+  - Correct score 0 - 3 (Celtic scores next): back/lay 4.40/4.60 now, 4.60/4.80 5 minutes ago; one quiet minute +£0.43 per £50 backed; a goal now -£17.97; gap 2 steps; money waiting £61 at our resting price, £205 to take; should be 4.62 from the busy markets (behind by 1 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 60 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 8 s. Offers rested at the true price inside the gap: 31 placed, 23 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 13.50: +£4.41 on £29 (+15.4p per £1), quiet minute -£3.10, gap 2 steps, money £29, implied 11.48**
+    - **Goal Lines: back Over 5.5 at 12.50: +£2.85 on £42 (+6.8p per £1), quiet minute -£2.86, gap 3 steps, money £42, implied 11.48**
+    - Over/Under 6.5 Goals: back Over 6.5 Goals at 44.00: +£0.30 on £2 (+16.7p per £1), quiet minute -£3.82, gap 4 steps, money £2, implied 36.97
+    - **Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.29: +£0.22 on £50 (+0.4p per £1), quiet minute -£0.71, gap 2 steps, money £148, implied 1.30**
+    - Both teams to Score?: lay No at 1.67: -£0.00 on £2 (-0.0p per £1), quiet minute -£0.61, gap 4 steps, money £2, implied 1.68
+    - Correct Score: back 3 - 3 at 200.00: -£0.00 on £1 (-0.0p per £1), quiet minute -£2.08, gap 4 steps, money £1, implied 196.09
+    - Asian Handicap: lay Aberdeen +3.5 at 1.31: -£0.02 on £1 (-2.3p per £1), quiet minute -£0.73, gap 8 steps, money £1, implied 1.29
+    - Match Odds: back Aberdeen at 170.00: -£0.04 on £3 (-1.4p per £1), quiet minute -£1.67, gap 7 steps, money £3, implied 169.02
+    - Over/Under 3.5 Goals: lay Under 3.5 Goals at 1.96: -£0.09 on £41 (-0.2p per £1), quiet minute -£1.34, gap 2 steps, money £41, implied 1.98
+    - Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.01: -£0.15 on £50 (-0.3p per £1), quiet minute -, gap - steps, money £1,855, implied 1.01
+    - Celtic Win to Nil: lay Yes at 1.80: -£0.16 on £2 (-7.7p per £1), quiet minute -£5.74, gap 79 steps, money £2, implied 1.68
+    - Double Chance: lay Draw or Away at 1.01: -£0.21 on £50 (-0.4p per £1), quiet minute -, gap - steps, money £518, implied 1.01
+  - Break-even, back Under 3 (Goal Lines): pays if a goal comes less than 63 in 100; the market says 32 in 100; we say 33 in 100.
+  - Break-even, lay Under 3.75 (Goal Lines): pays if a goal comes more than 15 in 100; the market says 32 in 100; we say 33 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 3 (Goal Lines) at 4.0 for £9, £3 queued ahead, £0 matched; last trade: back Yes (Both teams to Score?) 2.2 out 2.24 -£0.08 (the side flipped). Running total -£1.33 on 5 trades.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 2.5 goals at 1.22; less obvious market newly marked: back Celtic/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals); less obvious market newly marked: back Under 3 (Goal Lines) (13:09 UK, minute 51)
+**Score:** Aberdeen 0 Celtic 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 33% (the price says 35%); Aberdeen quiet 10% (price 14%); Celtic normal 23% (price 21%). Reading 135 seconds old.
+**Fair price v market:** Aberdeen 1% v 1%, draw 3% v 3%, Celtic 96% v 96%; over 2.5 goals 65% v 82%
 
 ### WHAT CHANGED: less obvious market newly marked: lay Under 4 (Goal Lines); less obvious market newly marked: back Over 2.75 (Goal Lines); BOTH WAYS no-goal side on -> goal side on; goal signal 33% crossed above the no-goal side's break-even (29%) (13:09 UK, minute 51)
 **Score:** Aberdeen 0 Celtic 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 33% (the price says 35%); Aberdeen quiet 10% (price 14%); Celtic normal 23% (price 21%). Reading 90 seconds old.
 **Fair price v market:** Aberdeen 1% v 1%, draw 3% v 3%, Celtic 96% v 97%; over 2.5 goals 65% v 82%
-**Form:** the form book has no row for this game
-**Our expected goals:** Aberdeen 0.50, Celtic 1.18 (score 0-2; the market's prices summed to 0.61 and 1.39 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 2.5 goals at 6.20 (reading changed), nothing matched; rested an offer to back over 2.5 goals at 1.22, £50.00. Game total -£0.46.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£2.03 a minute over the last 5 (7 ticks, 7.00 to 5.80); a goal would have cost -£50.00. The goal side lost £0.33 a minute in drift; a goal would have paid +£8.82. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£1.36 a minute over the last 5 (14 ticks, 2.30 to 2.02); a goal would have cost -£30.17. The goal side lost £1.06 a minute in drift; a goal would have paid +£22.49. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 32 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 29 times in 100; the market says 35%; we say 33%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 51' 33% v 35% (0-2)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 51 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 90 s old).
-- **WHY (Staged First Goal, +£5.83):** 0-0 early: back the first goal in three slices, out when it comes (40 of 75 games agreed, holding). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
-  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 25 open, 12 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 2 (current score): back/lay 5.60/5.80 now, 6.80/7.00 5 minutes ago; one quiet minute +£2.03 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £71 at our resting price, £11 to take; should be 5.65 from the busy markets (behind by 0 steps).
-  - Correct score 1 - 2 (Aberdeen scores next): back/lay 10.00/11.00 now, 11.50/12.00 5 minutes ago; one quiet minute +£0.89 per £50 backed; a goal now -£21.43; gap 2 steps; money waiting £173 at our resting price, £48 to take; should be 10.66 from the busy markets (behind by 0 steps).
-  - Correct score 0 - 3 (Celtic scores next): back/lay 4.40/4.50 now, 4.70/4.90 5 minutes ago; one quiet minute +£0.87 per £50 backed; a goal now -£21.86; gap 1 steps; money waiting £13 at our resting price, £11 to take; should be 4.70 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 85 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 8 s. Offers rested at the true price inside the gap: 30 placed, 21 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 12.00: +£7.71 on £50 (+15.4p per £1), quiet minute -£3.08, gap 2 steps, money £68, implied 10.21**
-    - **Goal Lines: back Over 5.5 at 11.50: +£4.38 on £41 (+10.6p per £1), quiet minute -£2.92, gap 3 steps, money £41, implied 10.21**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 4.30: +£3.17 on £50 (+6.3p per £1), quiet minute -£1.93, gap 1 steps, money £91, implied 3.98**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 40.00: +£1.17 on £5 (+24.2p per £1), quiet minute -£4.00, gap 5 steps, money £5, implied 31.58**
-    - **Correct Score: lay 0 - 3 at 4.50: +£0.36 on £13 (+2.7p per £1), quiet minute -£0.68, gap 1 steps, money £13, implied 4.70**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 1.98: +£0.23 on £18 (+1.3p per £1), quiet minute -£1.01, gap 1 steps, money £18, implied 1.94**
-    - **Over/Under 7.5 Goals: back Over 7.5 Goals at 120.00: +£0.21 on £9 (+2.4p per £1), quiet minute +£0.00, gap 69 steps, money £9, implied 114.89**
-    - Asian Handicap: lay Aberdeen +3 at 1.53: -£0.02 on £1 (-1.6p per £1), quiet minute -£0.48, gap 6 steps, money £1, implied 1.51
-    - Both teams to Score?: back No at 1.65: -£0.05 on £2 (-3.7p per £1), quiet minute +£0.58, gap 4 steps, money £2, implied 1.70
-    - Match Odds: back Aberdeen at 170.00: -£0.06 on £3 (-2.1p per £1), quiet minute +£0.00, gap 3 steps, money £3, implied 170.16
-    - Over/Under 2.5 Goals: back Under 2.5 Goals at 5.60: -£0.10 on £4 (-2.5p per £1), quiet minute +£2.24, gap 1 steps, money £4, implied 5.65
-    - Match Odds and Over/Under 2.5 Goals: back Aberdeen/Over 2.5 Goals at 170.00: -£0.10 on £5 (-2.1p per £1), quiet minute +£0.47, gap 4 steps, money £5, implied 170.16
-  - Break-even, back Celtic/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals): pays if a goal comes less than 55 in 100; the market says 33 in 100; we say 33 in 100.
-  - Break-even, back Under 3 (Goal Lines): pays if a goal comes less than 50 in 100; the market says 33 in 100; we say 33 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Yes (Both teams to Score?) 2.2 out 2.24 -£0.08 (the side flipped). Running total -£1.33 on 5 trades.
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on; goal signal 33% crossed below the no-goal side's break-even (92%) (13:08 UK, minute 49)
 **Score:** Aberdeen 0 Celtic 2 (confirmed by Betfair's Correct Score and its goal-line markets)
