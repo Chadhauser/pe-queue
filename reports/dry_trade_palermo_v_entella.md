@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:03 UK):** Palermo 5 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by the goal signal's score feed (events collector); Correct Score fits [(4, 1), (5, 0)]). Our expected goals 1.48-0.63, the market's 1.70-0.72. The live trader: 2 positions on this game (2 counted, the rest watching only), +£11.54 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.85. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 4-0 (+1 side unknown), it is 5-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 75 to 76 are void.
+**Bottom line (18:05 UK):** Palermo 5 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by the goal signal's score feed (events collector); Correct Score fits [(4, 1), (5, 0)]). Our expected goals 1.48-0.63, the market's 1.70-0.72. The live trader: 2 positions on this game (2 counted, the rest watching only), +£11.54 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.85. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 4-0 (+1 side unknown), it is 5-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 75 to 76 are void.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (17:59 UK, minute 82)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:04 UK, minute 86)
 **Score:** Palermo 5 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by the goal signal's score feed (events collector); Correct Score fits [(4, 1), (5, 0)])
-**Goal signal, next 10 minutes:** total high 26% (the price says ?); Palermo no reading 17% (price ?); Entella no reading 9% (price ?). Reading 73 seconds old.
+**Goal signal, next 10 minutes:** total normal 19% (the price says ?); Palermo no reading 11% (price ?); Entella no reading 8% (price ?). Reading 148 seconds old.
 **Fair price v market:** Palermo 100% v 99%, draw 0% v 0%, Entella 0% v 0%
 **Form:** the form book has no row for this game
-**Our expected goals:** Palermo 1.42, Entella 0.59 (score 5-0; the market's prices summed to 1.70 and 0.72 over the same minutes)
+**Our expected goals:** Palermo 1.48, Entella 0.63 (score 5-0; the market's prices summed to 1.70 and 0.72 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£1.85.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 83' ? v ? (5-0); 78' 29% v ?; 80' 28% v ?; 81' 30% v ?; 82' 26% v ?
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 82 (Betfair clock, now); score 5-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 73 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 83' 26% v ? (5-0); 85' 22% v ?; 86' 19% v ?
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 86 (Betfair clock, now); score 5-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 148 s old).
 - **WHY (Back Over 2.5 Early Trade First Goal, +£7.68):** this plan trades its own frozen rule just before kick-off; no lesson rests on it yet.
 - **WHY (Staged Over 2.5 At 10-20-30, +£3.86):** this plan trades its own frozen rule at minutes 10, 20, 30; no lesson rests on it yet.
   - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 22 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (17:59 UK, minute 82)
+**Score:** Palermo 5 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by the goal signal's score feed (events collector); Correct Score fits [(4, 1), (5, 0)])
+**Goal signal, next 10 minutes:** total high 26% (the price says ?); Palermo no reading 17% (price ?); Entella no reading 9% (price ?). Reading 73 seconds old.
+**Fair price v market:** Palermo 100% v 99%, draw 0% v 0%, Entella 0% v 0%
 
 ### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Palermo 5-0 Entella (we showed 4-0 (+1 side unknown)); SCORE WAS WRONG HERE: readings and shadow trades from minute 75 to 76 are void; BOTH WAYS no trade: the price is fair -> no reading (17:54 UK, minute 76)
 **Score:** Palermo 5 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by the goal signal's score feed (events collector); Correct Score fits [(4, 1), (5, 0)])
