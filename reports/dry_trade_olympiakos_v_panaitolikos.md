@@ -4,25 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:25 UK):** Olympiakos 3 Panaitolikos 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 2.63-0.39. The live trader: 2 positions on this game (2 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (16:26 UK):** Olympiakos 3 Panaitolikos 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 2.67-0.40. The live trader: 2 positions on this game (2 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:25 UK, minute 70)
+**Score:** Olympiakos 3 Panaitolikos 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 101 seconds old); the price says 39% for the next 10 minutes.
+**Fair price v market:** Olympiakos 100% v 99%, draw 0% v 0%, Panaitolikos 0% v 0%; over 3.5 goals 43% v 68%
+**Form:** the form book has no row for this game
+**Our expected goals:** Olympiakos 0.00, Panaitolikos 0.00 (score 3-0; the market's prices summed to 2.63 and 0.39 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid +£1.32 a minute over the last 5 (9 ticks, 3.80 to 3.35); a goal would have cost -£50.00. The goal side made £0.14 a minute in drift; a goal would have paid +£22.54. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than always.
+- under 4.5 / over 4.5 goals: no goal paid +£1.46 a minute over the last 5 (22 ticks, 1.70 to 1.48); a goal would have cost -£24.63. The goal side lost £0.46 a minute in drift; a goal would have paid +£56.49. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 8 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 21 times in 100; the market says 40%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 66' ? v 39% (3-0); 67' ? v 41%; 68' ? v 39%; 69' ? v 40%; 70' ? v 40%
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (101 s old, must be under 180 s) (rule 38).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 24 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: GOAL 3 to Olympiakos: Olympiakos 3-0 Panaitolikos (16:20 UK, minute 65)
 **Score:** Olympiakos 3 Panaitolikos 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 105 seconds old); the price says 38% for the next 10 minutes.
 **Fair price v market:** Olympiakos 100% v 99%, draw 0% v 2%, Panaitolikos 0% v 0%; over 3.5 goals 49% v 74%
-**Form:** the form book has no row for this game
-**Our expected goals:** Olympiakos 0.00, Panaitolikos 0.00 (score 3-0; the market's prices summed to 2.42 and 0.35 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid -£6.75 a minute over the last 5 (-143 ticks, 1.22 to 3.75); a goal would have cost -£35.81. The goal side made £31.09 a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 39%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 63' ? v 37% (2-0); 64' ? v 38% goal pending; 65' ? v 39% goal pending
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (105 s old, must be under 180 s) (rule 38).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 23 open, 1 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: GOAL 2 to Olympiakos: Olympiakos 2-0 Panaitolikos (16:18 UK, minute 63)
 **Score:** Olympiakos 2 Panaitolikos 0 (confirmed by Betfair's Correct Score and its goal-line markets)
