@@ -4,12 +4,12 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (12:19 UK):** Fiorentina 1 Bologna 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.72-0.53, the market's 0.70-0.54. The live trader: 3 positions on this game (1 counted, the rest watching only), +£0.03 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.45. Both ways now: no-goal side on.
+**Bottom line (12:24 UK):** Fiorentina 1 Bologna 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.72-0.53, the market's 0.70-0.54. The live trader: 3 positions on this game (1 counted, the rest watching only), -£0.47 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.45. Both ways now: no-goal side on.
 
-### WHAT CHANGED: less obvious market newly marked: lay Fiorentina/Yes (Match Odds and Both teams to Score); less obvious market newly marked: back Under 4.5 (Goal Lines); less obvious market newly marked: back Under 3 (Goal Lines); less obvious market newly marked: back Under 2 (Goal Lines) (12:19 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (12:24 UK, minute 45)
 **Score:** Fiorentina 1 Bologna 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 22 seconds old); the price says 27% for the next 10 minutes.
-**Fair price v market:** Fiorentina 75% v 70%, draw 19% v 22%, Bologna 6% v 8%; over 1.5 goals 73% v 78%
+**Goal signal:** no fresh reading for this game (newest 23 seconds old); the price says 27% for the next 10 minutes.
+**Fair price v market:** Fiorentina 75% v 70%, draw 19% v 22%, Bologna 6% v 8%; over 1.5 goals 73% v 79%
 **Form:** the form book has no row for this game
 **Our expected goals:** Fiorentina 0.72, Bologna 0.53 (score 1-0; the market's prices summed to 0.70 and 0.54 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** OPEN: Back The Away Outsider At 15 When 0-0 Home Favourite on Bologna, in at 9.00; now -£14.00 if closed at the real price
@@ -22,26 +22,31 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
 - **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (23 s old, must be under 180 s) (rule 38).
   - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 12 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 4.60/4.80 now, 5.30/5.50 5 minutes ago; one quiet minute +£1.43 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £24 at our resting price, £26 to take; should be 4.71 from the busy markets (behind by 0 steps).
-  - Correct score 2 - 0 (Fiorentina scores next): back/lay 5.60/5.80 now, 6.00/6.40 5 minutes ago; one quiet minute +£1.01 per £50 backed; a goal now -£19.21; gap 2 steps; money waiting £9 at our resting price, £37 to take; should be 5.78 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 1 (Bologna scores next): back/lay 5.90/6.20 now, 6.20/6.40 5 minutes ago; one quiet minute +£0.32 per £50 backed; a goal now -£17.09; gap 2 steps; money waiting £463 at our resting price, £500 to take; should be 6.41 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 17 placed, 7 would have been taken.
+  - Correct score 1 - 0 (current score): back/lay 4.70/4.90 now, 4.60/4.80 5 minutes ago; one quiet minute -£0.20 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £637 at our resting price, £2 to take; should be 4.74 from the busy markets (behind by 1 steps).
+  - Correct score 2 - 0 (Fiorentina scores next): back/lay 5.60/5.80 now, 5.60/5.80 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£19.41; gap 2 steps; money waiting £21 at our resting price, £10 to take; should be 5.79 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 1 (Bologna scores next): back/lay 5.90/6.20 now, 5.90/6.20 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£17.30; gap 2 steps; money waiting £458 at our resting price, £500 to take; should be 6.43 from the busy markets (behind by 2 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 21 placed, 11 would have been taken.
   - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 16.00: +£5.70 on £44 (+13.1p per £1), quiet minute -£2.12, gap 1 steps, money £44, implied 13.88**
-    - **Goal Lines: back Over 4.5 at 15.50: +£4.78 on £50 (+9.6p per £1), quiet minute -£2.57, gap 4 steps, money £111, implied 13.88**
-    - **Asian Handicap: back Bologna -0.75 at 19.37: +£3.43 on £50 (+6.9p per £1), quiet minute -£0.39, gap 3 steps, money £59, implied 17.74**
-    - **Correct Score: back Any Other Home Win at 22.00: +£3.26 on £50 (+6.5p per £1), quiet minute -£1.67, gap 2 steps, money £187, implied 20.26**
-    - **Match Odds: back Bologna at 12.00: +£2.53 on £50 (+5.1p per £1), quiet minute -£1.20, gap 1 steps, money £67, implied 11.21**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 5.30: +£1.79 on £29 (+6.2p per £1), quiet minute -£1.85, gap 1 steps, money £29, implied 4.91**
-    - **Fiorentina +1: back Bologna -1 at 55.00: +£1.07 on £19 (+5.8p per £1), quiet minute -£1.50, gap 9 steps, money £19, implied 50.98**
-    - **Draw no Bet: back Bologna at 9.20: +£0.67 on £50 (+1.3p per £1), quiet minute -£0.67, gap 5 steps, money £62, implied 8.89**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 55.00: +£0.36 on £3 (+13.3p per £1), quiet minute -£3.71, gap 3 steps, money £3, implied 47.59**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.22: +£0.35 on £50 (+0.7p per £1), quiet minute -£0.98, gap 1 steps, money £104, implied 2.18**
-    - **Match Odds and Both teams to Score: back Bologna/Yes at 11.50: +£0.35 on £50 (+0.7p per £1), quiet minute -£0.74, gap 4 steps, money £291, implied 11.21**
-    - **Match Odds and Over/Under 2.5 Goals: back Bologna/Over 2.5 Goals at 11.50: +£0.35 on £50 (+0.7p per £1), quiet minute -£0.74, gap 4 steps, money £290, implied 11.21**
-  - Break-even, back Fiorentina/Yes (Match Odds and Both teams to Score): pays if a goal comes more than 17 in 100; the market says 27 in 100; we say -.
-  - Break-even, lay Fiorentina/Yes (Match Odds and Both teams to Score): pays if a goal comes less than 23 in 100; the market says 27 in 100; we say -.
+    - **Goal Lines: back Over 5.5 at 60.00: +£9.58 on £38 (+25.5p per £1), quiet minute +£0.00, gap 3 steps, money £38, implied 46.88**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 70.00: +£6.03 on £13 (+46.4p per £1), quiet minute -£0.67, gap 1 steps, money £13, implied 46.88**
+    - **Correct Score: back Any Other Home Win at 22.00: +£3.74 on £50 (+7.5p per £1), quiet minute +£0.00, gap 2 steps, money £192, implied 20.08**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 5.30: +£3.53 on £50 (+7.1p per £1), quiet minute +£0.00, gap 1 steps, money £133, implied 4.87**
+    - **Asian Handicap: back Bologna -0.75 at 19.28: +£3.49 on £50 (+7.0p per £1), quiet minute +£0.00, gap 3 steps, money £58, implied 17.64**
+    - **Match Odds: back Bologna at 12.00: +£2.71 on £48 (+5.6p per £1), quiet minute +£0.00, gap 1 steps, money £48, implied 11.16**
+    - **Fiorentina +1: back Bologna -1 at 55.00: +£1.24 on £19 (+6.7p per £1), quiet minute +£0.00, gap 9 steps, money £19, implied 50.54**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 16.50: +£0.99 on £6 (+18.0p per £1), quiet minute -£0.29, gap 1 steps, money £6, implied 13.73**
+    - **Draw no Bet: back Bologna at 9.20: +£0.88 on £50 (+1.8p per £1), quiet minute +£0.00, gap 5 steps, money £61, implied 8.84**
+    - **Match Odds and Both teams to Score: back Bologna/Yes at 11.50: +£0.60 on £50 (+1.2p per £1), quiet minute +£0.00, gap 4 steps, money £291, implied 11.16**
+    - **Match Odds and Over/Under 2.5 Goals: back Bologna/Over 2.5 Goals at 11.50: +£0.60 on £50 (+1.2p per £1), quiet minute +£0.00, gap 4 steps, money £290, implied 11.16**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.22: +£0.58 on £50 (+1.2p per £1), quiet minute +£0.00, gap 1 steps, money £68, implied 2.17**
+  - Break-even, back Fiorentina/Yes (Match Odds and Both teams to Score): pays if a goal comes more than -; the market says 27 in 100; we say -.
+  - Break-even, lay Odd (Total Goals Odd/Even): pays if a goal comes more than -; the market says 27 in 100; we say -.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay No (Both teams to Score?) 2.32 out 2.28 -£0.88 (the side flipped). Running total -£3.14 on 2 trades.
+
+### WHAT CHANGED: less obvious market newly marked: lay Fiorentina/Yes (Match Odds and Both teams to Score); less obvious market newly marked: back Under 4.5 (Goal Lines); less obvious market newly marked: back Under 3 (Goal Lines); less obvious market newly marked: back Under 2 (Goal Lines) (12:19 UK, minute 45)
+**Score:** Fiorentina 1 Bologna 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 22 seconds old); the price says 27% for the next 10 minutes.
+**Fair price v market:** Fiorentina 75% v 70%, draw 19% v 22%, Bologna 6% v 8%; over 1.5 goals 73% v 78%
 
 ### WHAT CHANGED: HALF-TIME Fiorentina 1-0 Bologna (12:18 UK, minute 45)
 **Score:** Fiorentina 1 Bologna 0 (confirmed by Betfair's Correct Score and its goal-line markets)
