@@ -776,3 +776,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-20T08:28 BREAK: placer (dry) stopped for the UK day 2026-12-20: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
 2026-12-20T09:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
 2026-12-20T09:20 BREAK: failed jobs 885_before_kickoff_v_what_the_game_did, 886_judge_rac_ip1_once_and_fix_the_two_emails;
+
+- 2026-12-20T09:30 fin: runner fix: a job log could be stranded on the server when its push lost the race with the sports side (now pushing every minute); the runner now pushes whenever it is ahead, with retries. Found because job fin 106 ran but its log never arrived.
