@@ -780,5 +780,12 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 - 2026-12-20T09:30 fin: runner fix: a job log could be stranded on the server when its push lost the race with the sports side (now pushing every minute); the runner now pushes whenever it is ahead, with retries. Found because job fin 106 ran but its log never arrived.
 
 - 2026-12-20T10:10 fin: Peter order: finish the independent audit (one table per rule), bounce stays on paper to 200, write data/finish/financial-trading.json, no real money. Audit tables for the five audited rules recorded in fin/trader/rules.json; third independent agent auditing the remaining five (three retired big-share rules, the 09:35 short, the fallen-runner short; jobs 180-199). Finish line built in (fin/trader/finish_line.py, 8 offline tests; the runner rewrites and pushes it daily). Job fin 107.
+<<<<<<< Updated upstream
 
 - 2026-12-20T11:40 fin: third independent audit back: all ten back tests now audited (nine match to tolerance, one first-half mismatch of 0.10 on the 09:35 buy); none survives. New fault to carry into the search: the minute files are one small exchange only and 36% of share-days are dropped, so "yesterday" and "next day" can be stale. Recorded in fin/trader/rules.json; finish file refreshed (job fin 108).
+=======
+2026-12-20T10:03 BREAK: memory: daily_e.py (pid 251207) holds 5.0 GB, over the 5 GB line (order 741 memory guard)
+2026-12-20T10:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+>>>>>>> Stashed changes
+2026-12-20T11:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-20T11:20 BREAK: queue cannot pull (fatal: Exiting because of an unresolved conflict.);

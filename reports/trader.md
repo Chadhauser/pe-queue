@@ -1,4 +1,4 @@
-# The trader (paper) - Sun 20 Dec 2026 09:36 UTC
+# The trader (paper) - Sun 20 Dec 2026 10:47 UTC
 
 Before the game shows anything: -£8.46 a game over 61 games (luck ±£6.76), 34% up, down and clear of luck | Waits for what the game does: +£1.64 a game over 127 games (luck ±£3.06), 68% up, up inside luck | Readings alone: no trades yet (judge rule never released; the 872 shadow on the dry-trade page) (counted trades since 13 Dec, each once; job 885)
 
@@ -235,7 +235,7 @@ Trades a week, date to 30 (new gate) and date to 100 (forward once a plan has 7 
 |---|---|---|---|---|---|---|
 | Back Over 2.5 Early Trade First Goal | TRADING (50 counted) | 4.7 | tape replay 26 in 39 days | not clear | 21 Dec 2026 (counts only once a replay clears) | 05 Mar 2027 |
 | Half-Time 0-0 Over 0.5 and 1.5 | TRADING (10 counted) | 1.8 | tape replay 11 in 43 days | not clear | 08 Mar 2027 (counts only once a replay clears) | 07 Dec 2027 |
-| Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | TRADING (24 counted) | 2.9 | tape replay 18 in 43 days | not clear | 03 Jan 2027 (counts only once a replay clears) | 19 Jun 2027 |
+| Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | TRADING (24 counted) | 2.9 | tape replay 18 in 43 days | not clear | 03 Jan 2027 (counts only once a replay clears) | 20 Jun 2027 |
 | Half-Time 0-2 Home Favourite Over 3.5 | TRADING (1 counted) | 0.0 | tape replay 0 in 43 days | none | no rate yet (counts only once a replay clears) | no rate yet |
 | Half-Time 0-2 Home Favourite Over 3.5 (10k floor) | TRADING (1 counted) | 0.0 | tape replay 0 in 43 days | none | no rate yet (counts only once a replay clears) | no rate yet |
 | Half-Time 1-1 Home Favourite Over 2.5 | TRADING (4 counted) | 1.6 | tape replay 10 in 43 days | not clear | 11 Apr 2027 (counts only once a replay clears) | 05 Feb 2028 |
