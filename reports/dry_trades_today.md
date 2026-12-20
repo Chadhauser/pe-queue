@@ -1,8 +1,8 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 22:30 UK: PLANS +£139.44 counted, +£457.88 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£35.81.** At the £50 cap, a month of days like this so far: plans counted +£4,183.20, readings alone -£1,074.30 (one day: not a monthly rate). Games: 0 live, 0 about to start, 32 finished, 0 still to come.
+**Day's paper total, 23:30 UK: PLANS +£139.44 counted, +£457.88 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£35.81.** At the £50 cap, a month of days like this so far: plans counted +£4,183.20, readings alone -£1,074.30 (one day: not a monthly rate). Games: 0 live, 0 about to start, 32 finished, 0 still to come.
 
-Trader's own record today (football, settled, each trade once, 45 games; this is the record that counts, the totals above are this page's games only): counted +£11.48, watching +£330.62. Rule 39 money view (each back's worst case 1% of the £1,040 bank = £10.40, about 0.21 x the £50 figures): counted about +£2.39, readings alone about -£7.45.
+Trader's own record today (football, settled, each trade once, 46 games; this is the record that counts, the totals above are this page's games only): counted +£51.59, watching +£323.88. Rule 39 money view (each back's worst case 1% of the £1,063 bank = £10.63, about 0.21 x the £50 figures): counted about +£10.97, readings alone about -£7.62.
 
 **Before the game shows anything: -£161.76 (40 trades, 24 games) | Waits for what the game does: +£403.96 (62 trades, 25 games) | Readings alone: -£35.81 (19 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
@@ -74,4 +74,22 @@ Trader's own record today (football, settled, each trade once, 45 games; this is
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 22:30:59 UK on a change in any game. Plans and readings alone are kept apart and never added._
+## DAY REVIEW (ONE DAY: not a result, not a monthly rate)
+
+**Games:** 32 finished of 37 scheduled. **Plans (counted + watching):** +£242.20, +£7.57 a game, up in 15 of 32, worst PSV v PEC Zwolle -£137.26. Counted only +£39.72. **Readings alone (rule 872):** -£35.81. At the £50 cap, 30 such days: plans counted +£1,191.60 a month, readings alone -£1,074.30; uncapped the same unless the money on offer was under £50.
+
+**Expected goals:** over 32 games ours was closer to the real goals in 15, the market's in 16, level 1; average miss ours 1.41 goals, the market's 1.33.
+
+**The readings:** quiet reading right (no goal in the next 10 minutes) in 183 of 212 quiet minutes (86%; the price expected 72% quiet in those minutes); high reading followed by a goal in 377 of 1155 (33%; the price gave 32%).
+
+**Both ways:** money both ways in 5 games, one way in 15, neither in 12.
+
+**Less obvious markets:** live shadow -£33.46 in 57 trades; correct score ran behind the busy markets by 0 s, 0 s, 0 s, 0 s, 0 s, 90 s, 0 s, 0 s, 0 s, 0 s, 0 s, 0 s, 0 s, 60 s, 0 s, 0 s, 0 s, 0 s, 0 s, 0 s, 0 s, 5 s, 0 s, 0 s, 0 s, 0 s, 0 s, 0 s, 0 s, 0 s, 0 s, 0 s (per game, quiet play).
+
+**What lost, why:** plan Staged First Goal, Getafe v Levante: -£11.16 (goal pending (state unknown): goal exit for safety); plan Half-Time 0-0 Over 0.5 and 1.5, Getafe v Levante: -£14.22 (match state unknown (goal pending)); plan Back Over 2.5 Early Trade First Goal, Getafe v Levante: -£26.25 (stop at minute 30); readings alone, Getafe v Levante: over 0.5 goals -£0.67 (reading turned); readings alone, Getafe v Levante: over 0.5 goals -£2.68 (reading turned); plan Staged First Goal, Genoa v Udinese: -£11.65 (goal pending (state unknown): goal exit for safety); plan Late Goal 78, Genoa v Udinese: -£50.00 (match state unknown (goal pending)), watching; readings alone, Arsenal v Man Utd: over 2.5 goals -£0.45 (reading turned); readings alone, Arsenal v Man Utd: over 2.5 goals -£0.66 (reading turned); plan Second-Half Goals After 55, Torino v Cagliari: -£25.00 (only £77 on offer), watching; plan Late Goal 78, Torino v Cagliari: -£25.00 (only £1 on offer), watching; plan Staged First Goal, PSV v PEC Zwolle: -£9.28 (goal pending (state unknown): goal exit for safety)
+
+**Next different attempt:** readings alone lost mostly to goals: tomorrow's question for the data (not a change to rule 872, which stays frozen) is whether waiting for the QUIET band as well as the 4-point margin would have avoided them; judged once on these logs after the lock
+
+**Betfair reads that failed (every-market readers, all games):** 0. **Recorders and trader while the diaries ran (1854 samples, 30 s apart):** stream delay median 8 ms, worst 17 ms; samples with a stream connection down 42; stream stalls restarted today 0; trader heartbeat worst 615 s old.
+
+_Rebuilt 23:30:06 UK on a change in any game. Plans and readings alone are kept apart and never added._
