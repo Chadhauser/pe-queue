@@ -1,8 +1,8 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 18:16 UK: PLANS +£6.51 counted, +£459.71 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£45.41.** At the £50 cap, a month of days like this so far: plans counted +£195.30, readings alone -£1,362.30 (one day: not a monthly rate). Games: 7 live, 1 about to start, 21 finished, 3 still to come.
+**Day's paper total, 18:18 UK: PLANS +£3.11 counted, +£459.71 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£44.89.** At the £50 cap, a month of days like this so far: plans counted +£93.30, readings alone -£1,346.70 (one day: not a monthly rate). Games: 7 live, 1 about to start, 21 finished, 3 still to come.
 
-**Before the game shows anything: -£66.00 (27 trades, 16 games) | Waits for what the game does: +£403.86 (44 trades, 20 games) | Readings alone: -£45.41 (12 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: -£64.48 (27 trades, 16 games) | Waits for what the game does: +£403.30 (44 trades, 20 games) | Readings alone: -£44.89 (13 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
@@ -12,13 +12,13 @@
 
 - **Genoa 0-0 Udinese**, 58'. Expected goals ours 0.74 v market 1.37 v goals 0. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 1.5 Goals, -£10.80); readings alone flat. Game: plans +£10.98 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_genoa_v_udinese.md)
 
-- **Getafe 0-0 Levante**, 43'. Expected goals ours 0.47 v market 0.86 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£12.30); readings alone flat. Game: plans -£48.40 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_getafe_v_levante.md)
+- **Getafe 0-0 Levante**, 46'. Expected goals ours 0.47 v market 0.86 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£12.86); readings alone flat. Game: plans -£49.61 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_getafe_v_levante.md)
 
-- **Alaves 0-0 Elche**, 44'. Expected goals ours 0.71 v market 1.38 v goals 0. Open: no plan open; readings alone flat. Game: plans -£49.32 counted, -£5.34 watching; readings alone +£0.00. [page](dry_trade_alaves_v_elche.md)
+- **Alaves 0-0 Elche**, 46'. Expected goals ours 0.71 v market 1.46 v goals 0. Open: no plan open; readings alone in under 0.5 goals (+£0.52). Game: plans -£53.03 counted, -£5.34 watching; readings alone +£0.52. [page](dry_trade_alaves_v_elche.md)
 
 - **Club Football Estrela 0-0 Maritimo**, 12'. Expected goals ours 0.25 v market 0.22 v goals 0. Open: no plan open; readings alone flat. Game: plans -£8.27 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_club_football_estrela_v_maritimo.md)
 
-- **Westerlo 0-0 Gent**, 0'. Expected goals ours 0.00 v market 0.00 v goals 0. Open: Back Over 2.5 Early Trade First Goal (Over 2.5 Goals, -£2.86); readings alone flat. Game: plans -£2.86 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_westerlo_v_gent.md)
+- **Westerlo 0-0 Gent**, 1'. Expected goals ours 0.00 v market 0.00 v goals 0. Open: Back Over 2.5 Early Trade First Goal (Over 2.5 Goals, -£1.34); readings alone flat. Game: plans -£1.34 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_westerlo_v_gent.md)
 
 ## Starting
 
@@ -74,4 +74,4 @@
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 18:16:47 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 18:18:15 UK on a change in any game. Plans and readings alone are kept apart and never added._
