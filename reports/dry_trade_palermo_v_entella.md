@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:34 UK):** Palermo 1 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.37-0.13, the market's 0.33-0.12. The live trader: 2 positions on this game (2 counted, the rest watching only), +£15.86 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (16:36 UK):** Palermo 1 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.42-0.14, the market's 0.37-0.13. The live trader: 2 positions on this game (2 counted, the rest watching only), +£15.86 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Palermo: Palermo 1-0 Entella (16:34 UK, minute 16)
 **Score:** Palermo 1 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets)
