@@ -4,16 +4,16 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:29 UK):** Palermo 0 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.25-0.09, the market's 0.21-0.07. The live trader: 2 positions on this game (2 counted, the rest watching only), -£7.24 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (16:30 UK):** Palermo 0 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.31-0.10, the market's 0.26-0.09. The live trader: 2 positions on this game (2 counted, the rest watching only), -£7.86 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on.
 
-### WHAT CHANGED: goal signal 29% crossed above the no-goal side's break-even (9%); less obvious market newly marked: back Over 3 (Goal Lines) (16:29 UK, minute 11)
+### WHAT CHANGED: less obvious market newly marked: lay Under 4.5 (Goal Lines); less obvious market newly marked: back Over 2.5 (Goal Lines) (16:30 UK, minute 11)
 **Score:** Palermo 0 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 30% (the price says 28%); Palermo normal 22% (price 21%); Entella normal 8% (price 7%). Reading 48 seconds old.
-**Fair price v market:** Palermo 66% v 71%, draw 22% v 19%, Entella 12% v 10%; over 0.5 goals 91% v 95%
+**Goal signal, next 10 minutes:** total high 30% (the price says 27%); Palermo normal 22% (price 20%); Entella normal 8% (price 7%). Reading 119 seconds old.
+**Fair price v market:** Palermo 66% v 71%, draw 22% v 19%, Entella 12% v 10%; over 0.5 goals 91% v 94%
 **Form:** the form book has no row for this game
 **Our expected goals:** Palermo 0.25, Entella 0.09 (score 0-0; the market's prices summed to 0.21 and 0.07 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** OPEN: Back Over 2.5 Early Trade First Goal on Over 2.5 Goals, in at 1.66; now -£6.54 if closed at the real price; OPEN: Staged Over 2.5 At 10-20-30 on Over 2.5 Goals, in at 1.83; now -£0.70 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 2.5 Goals at 1.83 (Staged Over 2.5 At 10-20-30, card: watch, paper only); the instruction is 121 seconds old.**
+**What we did (the live trader's frozen plans, paper):** OPEN: Back Over 2.5 Early Trade First Goal on Over 2.5 Goals, in at 1.66; now -£6.08 if closed at the real price; OPEN: Staged Over 2.5 At 10-20-30 on Over 2.5 Goals, in at 1.83; now -£0.53 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Over 2.5 Goals at 1.83 (Staged Over 2.5 At 10-20-30, card: watch, paper only); the instruction is 190 seconds old.**
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
@@ -21,30 +21,35 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 1.5 / over 1.5 goals: no goal paid +£1.07 a minute over the last 5 (5 ticks, 5.10 to 4.60); a goal would have cost -£36.58. The goal side lost £0.31 a minute in drift; a goal would have paid +£8.78. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 26 in 100.
 - the draw (back it / lay it): no goal paid -£0.19 a minute over the last 5 (-1 ticks, 5.30 to 5.40); a goal would have cost -£22.42 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than never.
 - In plain words: the no-goal side pays if a goal comes less than 9 times in 100; the market says 28%; we say 29%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 11' 29% v 28% (0-0)
-- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 40 of 75 games agreed, holding). Facts: minute 11 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 48 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 40 of 75 games agreed, holding). Facts: minute 11 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 119 s old).
   - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 33 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 0 (current score): back/lay 16.50/18.50 now, 19.00/21.00 5 minutes ago; one quiet minute +£1.32 per £50 backed; a goal now -£50.00; gap 4 steps; money waiting £166 at our resting price, £5 to take; should be 17.36 from the busy markets (behind by 0 steps).
-  - Correct score 1 - 0 (Palermo scores next): back/lay 7.20/7.60 now, 8.00/8.60 5 minutes ago; one quiet minute +£1.29 per £50 backed; a goal now -£33.57; gap 2 steps; money waiting £7 at our resting price, £166 to take; should be 7.99 from the busy markets (behind by 3 steps).
-  - Correct score 0 - 1 (Entella scores next): back/lay 28.00/30.00 now, 29.00/34.00 5 minutes ago; one quiet minute +£1.31 per £50 backed; a goal now -£28.43; gap 2 steps; money waiting £29 at our resting price, £5 to take; should be 25.43 from the busy markets (behind by 4 steps).
+  - Correct score 0 - 0 (current score): back/lay 17.00/18.50 now, 18.50/20.00 5 minutes ago; one quiet minute +£0.79 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £6 at our resting price, £42 to take; should be 17.38 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 0 (Palermo scores next): back/lay 7.00/7.60 now, 8.00/8.60 5 minutes ago; one quiet minute +£1.29 per £50 backed; a goal now -£33.75; gap 3 steps; money waiting £101 at our resting price, £167 to take; should be 7.99 from the busy markets (behind by 3 steps).
+  - Correct score 0 - 1 (Entella scores next): back/lay 28.00/32.00 now, 29.00/32.00 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£26.34; gap 3 steps; money waiting £12 at our resting price, £12 to take; should be 25.56 from the busy markets (behind by 4 steps).
   - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 5 placed, 1 would have been taken.
   - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Half Time Score: back Any Unquoted  at 21.00: +£17.03 on £33 (+52.0p per £1), quiet minute -£2.50, gap 1 steps, money £33, implied 13.56**
-    - **First Half Goals 2.5: back Over 2.5 Goals at 10.50: +£12.18 on £36 (+33.8p per £1), quiet minute -£2.70, gap 2 steps, money £36, implied 7.70**
-    - **First Half Goals 1.5: back Over 1.5 Goals at 3.35: +£8.23 on £50 (+16.5p per £1), quiet minute -£1.72, gap 4 steps, money £266, implied 2.84**
-    - **First Half Goals 0.5: lay Under 0.5 Goals at 3.10: +£4.54 on £50 (+9.1p per £1), quiet minute -£1.67, gap 2 steps, money £171, implied 3.46**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 6.80: +£3.53 on £47 (+7.5p per £1), quiet minute -£1.62, gap 3 steps, money £47, implied 6.22**
-    - **Goal Lines: back Over 5.5 at 16.50: +£3.41 on £26 (+13.2p per £1), quiet minute -£1.94, gap 4 steps, money £26, implied 14.30**
-    - **Asian Handicap: back Palermo -2.25 at 3.73: +£2.46 on £50 (+4.9p per £1), quiet minute -£1.59, gap 12 steps, money £76, implied 3.48**
-    - **Half Time: lay The Draw at 2.50: +£2.33 on £48 (+4.8p per £1), quiet minute -£0.99, gap 4 steps, money £48, implied 2.66**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 3.30: +£2.08 on £50 (+4.2p per £1), quiet minute -£1.18, gap 2 steps, money £124, implied 3.12**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 16.50: +£1.71 on £13 (+13.2p per £1), quiet minute -£2.16, gap 4 steps, money £13, implied 14.30**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 1.90: +£1.13 on £50 (+2.3p per £1), quiet minute -£0.83, gap 2 steps, money £136, implied 1.84**
-    - **Entella +2: lay Entella +2 at 1.85: +£0.75 on £50 (+1.5p per £1), quiet minute +£0.18, gap 19 steps, money £986, implied 1.90**
-  - Caution: 4 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  - Break-even, back Over 3 (Goal Lines): pays if a goal comes more than 9 in 100; the market says 29 in 100; we say 29 in 100.
-  - Break-even, back Under 2.25 (Goal Lines): pays if a goal comes less than 47 in 100; the market says 29 in 100; we say 29 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Over 3 (Goal Lines) at 2.63 for £50, £246 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
+    - **Half Time Score: back Any Unquoted  at 22.00: +£19.12 on £32 (+59.7p per £1), quiet minute +£326.20, gap 6 steps, money £32, implied 13.51**
+    - **First Half Goals 1.5: lay Under 1.5 Goals at 1.43: +£3.37 on £50 (+6.7p per £1), quiet minute -£0.71, gap 3 steps, money £98, implied 1.55**
+    - **Goal Lines: back Over 5.5 at 16.00: +£2.76 on £28 (+9.9p per £1), quiet minute -£2.18, gap 7 steps, money £28, implied 14.28**
+    - **First Half Goals 2.5: lay Under 2.5 Goals at 1.11: +£1.58 on £50 (+3.2p per £1), quiet minute -£0.37, gap 3 steps, money £195, implied 1.15**
+    - **Asian Handicap: back Palermo -2.75 at 5.22: +£1.46 on £50 (+2.9p per £1), quiet minute -£0.97, gap 9 steps, money £54, implied 4.98**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 6.80: +£1.15 on £15 (+7.6p per £1), quiet minute -£1.35, gap 3 steps, money £15, implied 6.21**
+    - **Half Time: back Palermo at 2.02: +£1.14 on £50 (+2.3p per £1), quiet minute -£0.19, gap 3 steps, money £90, implied 1.96**
+    - **First Half Goals 0.5: back Over 0.5 Goals at 1.48: +£1.05 on £23 (+4.6p per £1), quiet minute -£0.60, gap 1 steps, money £23, implied 1.41**
+    - **Correct Score: back 0 - 1 at 28.00: +£0.86 on £12 (+7.4p per £1), quiet minute +£0.00, gap 3 steps, money £12, implied 25.56**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 3.30: +£0.59 on £14 (+4.2p per £1), quiet minute -£1.14, gap 4 steps, money £14, implied 3.12**
+    - Over/Under 5.5 Goals: back Over 5.5 Goals at 17.00: +£0.30 on £2 (+16.8p per £1), quiet minute -£2.25, gap 6 steps, money £2, implied 14.28
+    - **Match Odds: back Entella at 10.00: +£0.28 on £50 (+0.6p per £1), quiet minute -£0.45, gap 2 steps, money £78, implied 9.76**
+  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
+  - Break-even, lay Under 4.5 (Goal Lines): pays if a goal comes more than 14 in 100; the market says 29 in 100; we say 30 in 100.
+  - Break-even, back Over 2.5 (Goal Lines): pays if a goal comes more than 15 in 100; the market says 29 in 100; we say 30 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: goal signal 29% crossed above the no-goal side's break-even (9%); less obvious market newly marked: back Over 3 (Goal Lines) (16:29 UK, minute 11)
+**Score:** Palermo 0 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 30% (the price says 28%); Palermo normal 22% (price 21%); Entella normal 8% (price 7%). Reading 48 seconds old.
+**Fair price v market:** Palermo 66% v 71%, draw 22% v 19%, Entella 12% v 10%; over 0.5 goals 91% v 95%
 
 ### WHAT CHANGED: less obvious market newly marked: back Over 3.75 (Goal Lines); less obvious market newly marked: lay Under 4.25 (Goal Lines) (16:28 UK, minute 9)
 **Score:** Palermo 0 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets)
