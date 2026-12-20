@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 5 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 6 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -20,13 +20,15 @@ Search book: 4 rules on paper, 5 settled today; 0 promoted to the shortlist so f
 | football | 04:55 | FC Tiamo Hirakata v ReinMeer Aomori | Under 1.5 Goals | back | taken | 5.30 | £12.54 | lost | -£9.17 | 67483 | trade | none \| - \| - |
 | football | 05:30 | FC Tiamo Hirakata v ReinMeer Aomori | Under 2.5 Goals | back | taken | 1.18 | £14.25 | lost | -£14.25 | 924 | bet | none \| - \| - |
 | football | 07:55 | Hong Kong Rangers FC v Wofoo Tai Po | Under 1.5 Goals | back | taken | 6.00 | £34.10 | won | +£118.09 | 67483 | trade | none \| - \| - |
-| football | 09:25 | Hong Kong FC v Kitchee SC | Under 1.5 Goals | back | taken | 7.80 | £50.00 | open | - | 67483 | trade | none \| - \| - |
+| football | 09:25 | Hong Kong FC v Kitchee SC | Under 1.5 Goals | back | taken | 7.80 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
+| football | 10:00 | Bhayangkara FC v Pusamania Borneo FC | Under 2.5 Goals | back | taken | 1.22 | £50.00 | open | - | 924 | bet | NORMAL 25% (28s) \| -3.0 \| - |
+| football | 10:15 | Kuching FA v Selangor FA | Under 2.5 Goals | back | taken | 1.20 | £50.00 | open | - | 924 | bet | not stamped yet |
 
-Today's total: +£63.99 on 5 settled of 6 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£63.28, bank now £1,589.78, skipped 2,855.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£63.99 on 5 settled, £148 staked (+43.1 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,307.02 on 4,920 settled, £153,413 staked (-7.4 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: +£13.99 on 6 settled of 8 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£31.48, bank now £1,557.99, skipped 2,855.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£13.99 on 6 settled, £198 staked (+7.1 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,357.02 on 4,921 settled, £153,463 staked (-7.4 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£63.99 on 5 settled bets, each bet once.
+Search book day figure (body only, order 801): +£13.99 on 6 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
