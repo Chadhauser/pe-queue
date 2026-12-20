@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 57 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 60 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -71,17 +71,20 @@ Search book: 4 rules on paper, 57 settled today; 0 promoted to the shortlist so 
 | football | 18:47 | Merida AD v Extremadura UD | Under 2.5 Goals | back | taken | 1.19 | £4.20 | lost | -£4.20 | 924 | bet | NORMAL 26% (22s) \| +1.4 \| - |
 | football | 19:01 | Egnatia Rrogozhine v Dinamo Tirana | Under 2.5 Goals | back | taken | 1.12 | £50.00 | won | +£5.88 | 924 | bet | NORMAL 26% (46s) \| - \| - |
 | football | 19:01 | FC Andorra v Cadiz | Under 2.5 Goals | back | taken | 1.17 | £50.00 | won | +£8.33 | 924 | bet | NORMAL 24% (29s) \| -3.1 \| - |
-| football | 20:55 | Deportivo v Real Madrid | Under 1.5 Goals | back | taken | 9.20 | £50.00 | lost | -£50.00 | 67483 | trade | not stamped yet |
+| football | 20:55 | Deportivo v Real Madrid | Under 1.5 Goals | back | taken | 9.20 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
+| football | 21:31 | CD Castellon v Granada | Under 2.5 Goals | back | taken | 1.17 | £50.00 | won | +£8.33 | 924 | bet | not stamped yet |
+| football | 21:33 | Mount Pleasant FC v Tru-Juice FC | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | not stamped yet |
+| football | 22:00 | Santa Clara v Guimaraes | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | not stamped yet |
 
-Today's total: -£566.33 on 57 settled of 57 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£540.85 on 60 settled of 60 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£76.94, bank now £1,449.57, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£566.33 on 57 settled, £2,340 staked (-24.2 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,937.34 on 4,972 settled, £155,604 staked (-7.7 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£540.85 on 60 settled, £2,490 staked (-21.7 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,911.86 on 4,975 settled, £155,754 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£566.33 on 57 settled bets, each bet once.
+Search book day figure (body only, order 801): -£540.85 on 60 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
 | What lost | Bets | Per £100 | Why (from the stamps at the second of each order) | What has been changed |
 |---|---|---|---|---|
-| goals lay, in play | 32 | -37.3 | signal NORMAL: 16 bets, -2.5; signal none: 16 bets, -77.5; fair price said value on 27% of priced bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
+| goals lay, in play | 33 | -39.6 | signal NORMAL: 16 bets, -2.5; signal none: 17 bets, -79.2; fair price said value on 27% of priced bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-20; 223 since it started, 223 settled.
