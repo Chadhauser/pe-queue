@@ -4,45 +4,49 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:15 UK):** Rangers 2 Hearts 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.87-0.51, the market's 0.90-0.41. The live trader: 1 positions on this game (0 counted, the rest watching only), +£22.69 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£1.26, both ways -£1.26. Both ways now: no-goal side on.
+**Bottom line (15:16 UK):** Rangers 2 Hearts 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.88-0.51, the market's 0.92-0.42. The live trader: 1 positions on this game (0 counted, the rest watching only), +£22.69 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£1.26, both ways -£1.26. Both ways now: goal side on.
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> goal side on; goal signal 16% crossed above the goal side's break-even (11%) (15:16 UK, minute 42)
+**Score:** Rangers 2 Hearts 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 16% (the price says 40%); Rangers quiet 10% (price 28%); Hearts quiet 6% (price 12%). Reading 81 seconds old.
+**Fair price v market:** Rangers 95% v 93%, draw 4% v 5%, Hearts 1% v 1%; over 2.5 goals 94% v 87%
+**Form:** the form book has no row for this game
+**Our expected goals:** Rangers 0.88, Hearts 0.51 (score 2-0; the market's prices summed to 0.92 and 0.42 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back over 2.5 goals at 1.15, £50.00. Game total -£1.26.
+**BOTH WAYS shadow trader (not counted):** pulled the offer on under 2.5 goals at 8.20 (reading changed), nothing matched; rested an offer to back over 2.5 goals at 1.15, £50.00. Game total -£1.26.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£1.23 a minute over the last 5 (5 ticks, 9.00 to 8.00); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£6.86. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 11 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£0.70 a minute over the last 5 (9 ticks, 2.70 to 2.52); a goal would have cost -£33.12. The goal side lost £0.48 a minute in drift; a goal would have paid +£19.17. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 20 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 20 times in 100; the market says 40%; we say 16%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 42 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 82 s old).
+  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 29 open, 11 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 2 - 0 (current score): back/lay 7.80/8.00 now, 9.00/9.20 5 minutes ago; one quiet minute +£1.47 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £7 at our resting price, £8 to take; should be 7.89 from the busy markets (behind by 0 steps).
+  - Correct score 3 - 0 (Rangers scores next): back/lay 5.80/6.00 now, 6.00/6.40 5 minutes ago; one quiet minute +£0.65 per £50 backed; a goal now -£26.12; gap 2 steps; money waiting £47 at our resting price, £10 to take; should be 6.05 from the busy markets (behind by 1 steps).
+  - Correct score 2 - 1 (Hearts scores next): back/lay 9.80/10.00 now, 10.00/10.50 5 minutes ago; one quiet minute +£0.49 per £50 backed; a goal now -£26.45; gap 1 steps; money waiting £2 at our resting price, £1 to take; should be 10.37 from the busy markets (behind by 1 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s. Offers rested at the true price inside the gap: 5 placed, 2 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **First Half Goals 3.5: back Over 3.5 Goals at 65.00: +£23.03 on £15 (+150.6p per £1), quiet minute -, gap - steps, money £15, implied 25.42**
+    - **First Half Goals 2.5: back Over 2.5 Goals at 9.00: +£9.06 on £7 (+136.1p per £1), quiet minute -£5.92, gap 4 steps, money £7, implied 3.74**
+    - **Goal Lines: back Over 6.5 at 20.00: +£3.71 on £24 (+15.4p per £1), quiet minute -£1.74, gap 3 steps, money £24, implied 17.01**
+    - **Match Odds and Both teams to Score: back Hearts/Yes at 80.00: +£2.10 on £16 (+12.9p per £1), quiet minute -, gap - steps, money £16, implied 69.49**
+    - **Match Odds and Over/Under 2.5 Goals: back Hearts/Over 2.5 Goals at 80.00: +£2.06 on £16 (+12.9p per £1), quiet minute -, gap - steps, money £16, implied 69.49**
+    - **Asian Handicap: back Hearts -0.5 at 80.00: +£1.55 on £12 (+12.9p per £1), quiet minute -£8.83, gap 75 steps, money £12, implied 69.49**
+    - **Match Odds: back Hearts at 80.00: +£0.94 on £7 (+12.9p per £1), quiet minute +£0.52, gap 3 steps, money £7, implied 69.49**
+    - **Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.48: +£0.91 on £50 (+1.8p per £1), quiet minute -£0.41, gap 2 steps, money £63, implied 1.52**
+    - **Both teams to Score?: back Yes at 1.93: +£0.75 on £40 (+1.9p per £1), quiet minute -£0.71, gap 3 steps, money £40, implied 1.88**
+    - **Half Time Score: lay 2 - 0 at 1.14: +£0.57 on £4 (+15.9p per £1), quiet minute -£1.80, gap 3 steps, money £4, implied 1.36**
+    - **Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.05: +£0.53 on £50 (+1.1p per £1), quiet minute -£0.19, gap 1 steps, money £290, implied 1.06**
+    - Over/Under 7.5 Goals: back Over 7.5 Goals at 70.00: +£0.48 on £2 (+30.8p per £1), quiet minute -£0.91, gap 7 steps, money £2, implied 52.45
+  - Break-even, lay Rangers/Yes (Match Odds and Both teams to Score): pays if a goal comes less than 45 in 100; the market says 32 in 100; we say 19 in 100.
+  - Break-even, back Under 3.75 (Goal Lines): pays if a goal comes less than 30 in 100; the market says 32 in 100; we say 19 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 0.5 Goals (First Half Goals 0.5) 1.29 out 1.3 -£0.38 (the side flipped). Running total -£0.38 on 1 trades.
 
 ### WHAT CHANGED: goal signal 19% crossed below the goal side's break-even (31%) (15:15 UK, minute 41)
 **Score:** Rangers 2 Hearts 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 19% (the price says 39%); Rangers quiet 12% (price 27%); Hearts quiet 7% (price 12%). Reading 104 seconds old.
 **Fair price v market:** Rangers 95% v 93%, draw 4% v 6%, Hearts 1% v 1%; over 2.5 goals 95% v 87%
-**Form:** the form book has no row for this game
-**Our expected goals:** Rangers 0.87, Hearts 0.51 (score 2-0; the market's prices summed to 0.90 and 0.41 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£1.26.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 2.5 goals at 8.80 (reading changed), nothing matched; rested an offer to back under 2.5 goals at 8.20, £50.00. Game total -£1.26.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£1.67 a minute over the last 5 (7 ticks, 9.60 to 8.20); a goal would have cost -£50.00. The goal side lost £0.26 a minute in drift; a goal would have paid +£5.88. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£1.15 a minute over the last 5 (15 ticks, 2.86 to 2.56); a goal would have cost -£32.56. The goal side lost £0.60 a minute in drift; a goal would have paid +£17.90. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 39%; we say 19%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 41' 19% v 39% (2-0)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 41 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 104 s old).
-  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 29 open, 11 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 2 - 0 (current score): back/lay 7.80/8.20 now, 9.20/9.60 5 minutes ago; one quiet minute +£1.67 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £112 at our resting price, £19 to take; should be 7.98 from the busy markets (behind by 0 steps).
-  - Correct score 3 - 0 (Rangers scores next): back/lay 5.90/6.20 now, 6.40/6.80 5 minutes ago; one quiet minute +£0.95 per £50 backed; a goal now -£25.08; gap 2 steps; money waiting £155 at our resting price, £40 to take; should be 6.20 from the busy markets (behind by 1 steps).
-  - Correct score 2 - 1 (Hearts scores next): back/lay 9.60/10.50 now, 10.00/11.00 5 minutes ago; one quiet minute +£0.47 per £50 backed; a goal now -£26.44; gap 3 steps; money waiting £109 at our resting price, £14 to take; should be 10.10 from the busy markets (behind by 0 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s. Offers rested at the true price inside the gap: 5 placed, 2 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Half Time Score: lay 2 - 0 at 1.17: +£9.32 on £50 (+18.6p per £1), quiet minute -£2.09, gap 2 steps, money £110, implied 1.45**
-    - **First Half Goals 2.5: back Over 2.5 Goals at 7.20: +£5.53 on £5 (+119.2p per £1), quiet minute -£5.34, gap 1 steps, money £5, implied 3.23**
-    - **First Half Goals 3.5: back Over 3.5 Goals at 55.00: +£4.48 on £2 (+190.7p per £1), quiet minute -, gap - steps, money £2, implied 18.55**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 7.00: +£4.04 on £50 (+8.1p per £1), quiet minute -£1.62, gap 2 steps, money £76, implied 6.37**
-    - **Goal Lines: back Over 6.5 at 19.50: +£3.67 on £25 (+14.6p per £1), quiet minute -£2.50, gap 3 steps, money £25, implied 16.70**
-    - **Match Odds: back Hearts at 80.00: +£3.22 on £12 (+26.5p per £1), quiet minute +£1.15, gap 1 steps, money £12, implied 61.97**
-    - **Match Odds and Both teams to Score: back Hearts/Yes at 70.00: +£2.31 on £22 (+10.7p per £1), quiet minute -, gap - steps, money £22, implied 61.97**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 3.05: +£1.79 on £50 (+3.6p per £1), quiet minute -£1.03, gap 1 steps, money £61, implied 2.91**
-    - **Correct Score: back 2 - 3 at 110.00: +£0.99 on £9 (+11.2p per £1), quiet minute +£0.00, gap 3 steps, money £9, implied 97.00**
-    - **Both teams to Score?: lay No at 2.14: +£0.91 on £50 (+1.8p per £1), quiet minute -£0.75, gap 1 steps, money £303, implied 2.20**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 19.00: +£0.71 on £6 (+11.6p per £1), quiet minute -£2.27, gap 4 steps, money £6, implied 16.70**
-    - **Asian Handicap: back Hearts -0.5 at 65.00: +£0.43 on £15 (+2.8p per £1), quiet minute +£0.00, gap 6 steps, money £15, implied 61.97**
-  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  - Break-even, back Rangers/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals): pays if a goal comes less than 66 in 100; the market says 31 in 100; we say 23 in 100.
-  - Break-even, back Under 3.75 (Goal Lines): pays if a goal comes less than 47 in 100; the market says 31 in 100; we say 23 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Rangers/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals) at 8.6 for £50, £77 queued ahead, £0 matched; last trade: back Over 0.5 Goals (First Half Goals 0.5) 1.29 out 1.3 -£0.38 (the side flipped). Running total -£0.38 on 1 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Rangers/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals) (15:14 UK, minute 39)
 **Score:** Rangers 2 Hearts 0 (confirmed by Betfair's Correct Score and its goal-line markets)
