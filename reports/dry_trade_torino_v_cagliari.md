@@ -4,21 +4,21 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:31 UK):** Torino 0 Cagliari 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.25-0.18, the market's 0.33-0.22. The live trader: 2 positions on this game (2 counted, the rest watching only), -£0.61 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.82. Both ways now: no reading.
+**Bottom line (14:32 UK):** Torino 0 Cagliari 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.25-0.18, the market's 0.37-0.25. The live trader: 2 positions on this game (2 counted, the rest watching only), +£5.97 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.82. Both ways now: no reading.
 
-### WHAT CHANGED: BOTH WAYS goal side on -> no reading (14:31 UK, minute 30)
+### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair; BOTH WAYS no trade: the price is fair -> no reading (14:32 UK, minute 31)
 **Score:** Torino 0 Cagliari 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**Goal signal:** no fresh reading for this game (newest 187 seconds old); the price says 22% for the next 10 minutes.
-**Fair price v market:** Torino 41% v 41%, draw 35% v 35%, Cagliari 24% v 24%; over 0.5 goals 79% v 82%
+**Goal signal:** no fresh reading for this game (newest 183 seconds old); the price says 22% for the next 10 minutes.
+**Fair price v market:** Torino 40% v 41%, draw 36% v 35%, Cagliari 24% v 24%; over 0.5 goals 78% v 82%
 **Form:** the form book has no row for this game
-**Our expected goals:** Torino 0.25, Cagliari 0.18 (score 0-0; the market's prices summed to 0.33 and 0.22 over the same minutes)
+**Our expected goals:** Torino 0.25, Cagliari 0.18 (score 0-0; the market's prices summed to 0.37 and 0.25 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** OPEN: Staged First Goal on Over 1.5 Goals, in at 1.83; now -£0.61 if closed at the real price; OPEN: Back Over 2.5 Early Trade First Goal on Over 2.5 Goals, in at 2.26; now no price if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 1.5 Goals at 1.83 (Staged First Goal, on the card as trade); the instruction is 161 seconds old.**
+**If you were trading this by hand, this is the moment and the price: BACK Over 1.5 Goals at 1.83 (Staged First Goal, on the card as trade); the instruction is 230 seconds old.**
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** matched £20.51 backing over 0.5 goals at 1.21 (resting offer); open now -£0.17 at the real price. Game total +£0.82.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now -£0.17 at the real price. Game total +£0.82.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 27' 21% v 22% (0-0)
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 30' ? v 22% (0-0) goal pending; 28' 22% v 21% goal pending
 - **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
   - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 48 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - Correct score 0 - 0 (current score): no live price.
@@ -27,6 +27,11 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
   - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 3 placed, 2 would have been taken.
   - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: BOTH WAYS goal side on -> no reading (14:31 UK, minute 30)
+**Score:** Torino 0 Cagliari 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal:** no fresh reading for this game (newest 187 seconds old); the price says 22% for the next 10 minutes.
+**Fair price v market:** Torino 41% v 41%, draw 35% v 35%, Cagliari 24% v 24%; over 0.5 goals 79% v 82%
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 0.5 goals at 1.21; goal signal 21% crossed above the no-goal side's break-even (19%) (14:29 UK, minute 27)
 **Score:** Torino 0 Cagliari 0 (confirmed by Betfair's Correct Score and its goal-line markets)
