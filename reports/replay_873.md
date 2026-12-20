@@ -80,15 +80,15 @@ Game replay, learn by back-testing games. Opened 19 Dec. Check passed 19 Dec. Le
 ## What I need from you
 One yes/no: may I void the 52 judging tickets for 16–17 Dec (26 plans × 2 days) and judge those two days once more on every game? Only the check games were read. Your lock says no re-judging, so it's your call.
 
-## WHAT LANDED OVERNIGHT (written by the program, Sun 20 Dec 02:09 UTC; it rewrites this section every 30 minutes until all is in)
+## WHAT LANDED OVERNIGHT (written by the program, Sun 20 Dec 02:24 UTC; it rewrites this section every 30 minutes until all is in)
 
-**Learning set (unlocked days 2026-11-25 to 2026-12-09, 9 days, 247 games so far):** all frozen plans -£1,223.90 (-£6.00 a game, -£4,080.00 a month at the £50 cap, luck line ±£13.07, 43% of games up, worst game -£300.00).
+**Learning set (unlocked days 2026-11-24 to 2026-12-09, 10 days, 275 games so far):** all frozen plans -£929.30 (-£4.09 a game, -£2,785.00 a month at the £50 cap, luck line ±£13.15, 43% of games up, worst game -£300.00).
 
-Fixed-moment goal plans -£1,168.38 (-£5.73 a game, 204 games); back-a-side plans -£55.52 (-£0.27 a game, 204 games); readings alone +£32.04; both ways -£444.74. Halves: older 2026-11-25..2026-11-28 +£179.29, newer 2026-12-05..2026-12-09 -£1,403.19.
+Fixed-moment goal plans -£1,404.84 (-£6.19 a game, 227 games); back-a-side plans +£475.54 (+£2.09 a game, 227 games); readings alone +£32.40; both ways -£436.61. Halves: older 2026-11-24..2026-11-28 +£473.89, newer 2026-12-05..2026-12-09 -£1,403.19.
 
 Expected goals (full-detail days, 121 games): miss a game ours 1.22 v market 1.67; ours closer in 89, market in 32; real 2.88 a game, ours 2.67, market 3.05.
 
-Quiet minutes: goal within 10 min 12% v price 27% (ours 14%), 1006 minutes. High minutes: 21% v price 26%, 6363 minutes.
+Quiet minutes: goal within 10 min 12% v price 26% (ours 14%), 1069 minutes. High minutes: 20% v price 25%, 6706 minutes.
 
 Per game lines: /root/pe-desks/replay873/out/learning_games.md; per plan, by reading at entry and by minute/score: out/learning.json; lessons: /root/pe-desks/lessons/football.md.
 
