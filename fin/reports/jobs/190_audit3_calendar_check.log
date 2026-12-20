@@ -1,0 +1,49 @@
+sessions in calendar 1571 2020-07-27 2026-11-13 | share-days kept 104214 | share of share-days dropped for <300 bars: 0.363
+SPY valid days 1571 of calendar 1571
+
+== RULE A: trades 3876 | "yesterday" is the real previous session in 0.909 of trades (median lag 1, mean 1.2, max 43 sessions) | exit day is the real next session in 0.904 (mean lag 1.4, max 68)
+ as built (all): trades 3876 days 1194 | PER-DAY-AVG +0.247% (h1 +0.328 h2 +0.166) t 3.16 | PER-TRADE +0.188% t 4.04
+ real yesterday only: trades 3523 days 1130 | PER-DAY-AVG +0.148% (h1 +0.120 h2 +0.176) t 2.31 | PER-TRADE +0.173% t 3.90
+ stale yesterday only: trades 353 days 291 | PER-DAY-AVG +0.411% (h1 +0.772 h2 +0.051) t 1.38 | PER-TRADE +0.337% t 1.32
+ real yesterday only, spread bet charge: trades 3523 days 1130 | PER-DAY-AVG -0.052% (h1 -0.080 h2 -0.024) t -0.82 | PER-TRADE -0.027% t -0.61
+ all, sold at first bar of next day with any bars: trades 3876 days 1194 | PER-DAY-AVG +0.098% (h1 +0.137 h2 +0.060) t 1.66 | PER-TRADE +0.113% t 2.87
+ real yesterday, sold at first bar of next day with any bars: trades 3523 days 1130 | PER-DAY-AVG +0.080% (h1 +0.091 h2 +0.069) t 1.33 | PER-TRADE +0.113% t 2.78
+ real yesterday AND real next day: trades 3271 days 1098 | PER-DAY-AVG +0.094% (h1 +0.100 h2 +0.087) t 1.52 | PER-TRADE +0.143% t 3.32
+ exit day NOT the next session (multi-day hold): trades 374 days 301 | PER-DAY-AVG +0.586% (h1 +0.663 h2 +0.510) t 1.89 | PER-TRADE +0.486% t 1.77
+ real yesterday, next any-bar open, spread bet charge: trades 3523 days 1130 | PER-DAY-AVG -0.120% (h1 -0.109 h2 -0.131) t -2.01 | PER-TRADE -0.087% t -2.12
+  ..before 18 Dec 2025: trades 2796 days 945 | PER-DAY-AVG +0.123% (h1 +0.055 h2 +0.191) t 1.83 | PER-TRADE +0.159% t 3.45
+  ..since 18 Dec 2025: trades 727 days 185 | PER-DAY-AVG -0.144% (h1 -0.073 h2 -0.213) t -1.22 | PER-TRADE -0.062% t -0.71
+ from 2021 (all): trades 3664 days 1125 | PER-DAY-AVG +0.184% (h1 +0.205 h2 +0.164) t 2.60 | PER-TRADE +0.114% t 2.51
+ per-trade without best 1% of trades (38): +0.032% ; without worst 1%: +0.294%
+
+== RULE B: trades 6444 | "yesterday" is the real previous session in 0.722 of trades (median lag 1, mean 2.8, max 603 sessions)
+ as built (all): trades 6444 days 1344 | PER-DAY-AVG +0.176% (h1 +0.285 h2 +0.068) t 3.01 | PER-TRADE +0.068% t 2.43
+ real yesterday only: trades 4652 days 1095 | PER-DAY-AVG +0.119% (h1 +0.213 h2 +0.026) t 1.40 | PER-TRADE -0.001% t -0.03
+ stale yesterday only: trades 1792 days 929 | PER-DAY-AVG +0.275% (h1 +0.375 h2 +0.176) t 3.75 | PER-TRADE +0.246% t 4.19
+ real yesterday only, spread bet charge: trades 4652 days 1095 | PER-DAY-AVG -0.081% (h1 +0.013 h2 -0.174) t -0.95 | PER-TRADE -0.201% t -6.43
+  ..before 18 Dec 2025: trades 3671 days 900 | PER-DAY-AVG +0.146% (h1 +0.252 h2 +0.041) t 1.44 | PER-TRADE +0.000% t 0.01
+  ..since 18 Dec 2025: trades 981 days 195 | PER-DAY-AVG -0.004% (h1 +0.069 h2 -0.077) t -0.04 | PER-TRADE -0.006% t -0.11
+ from 2021 (all): trades 6081 days 1270 | PER-DAY-AVG +0.186% (h1 +0.306 h2 +0.066) t 3.02 | PER-TRADE +0.065% t 2.22
+ per-trade without best 1% of trades (64): -0.064% ; without worst 1%: +0.111%
+
+== RULE C: trades 4827 | "yesterday" is the real previous session in 0.899 of trades (median lag 1, mean 1.4, max 63 sessions)
+ as built (all): trades 4827 days 1380 | PER-DAY-AVG +0.092% (h1 +0.105 h2 +0.079) t 2.36 | PER-TRADE +0.115% t 4.32
+ real yesterday only: trades 4338 days 1306 | PER-DAY-AVG +0.062% (h1 +0.054 h2 +0.069) t 1.76 | PER-TRADE +0.089% t 3.37
+ stale yesterday only: trades 489 days 409 | PER-DAY-AVG +0.370% (h1 +0.661 h2 +0.080) t 2.84 | PER-TRADE +0.346% t 2.91
+ real yesterday only, spread bet charge: trades 4338 days 1306 | PER-DAY-AVG -0.138% (h1 -0.146 h2 -0.131) t -3.94 | PER-TRADE -0.111% t -4.22
+  ..before 18 Dec 2025: trades 3572 days 1099 | PER-DAY-AVG +0.077% (h1 +0.009 h2 +0.145) t 1.93 | PER-TRADE +0.108% t 3.61
+  ..since 18 Dec 2025: trades 766 days 207 | PER-DAY-AVG -0.021% (h1 +0.032 h2 -0.073) t -0.33 | PER-TRADE -0.003% t -0.06
+ from 2021 (all): trades 4554 days 1297 | PER-DAY-AVG +0.105% (h1 +0.130 h2 +0.080) t 2.59 | PER-TRADE +0.126% t 4.54
+ per-trade without best 1% of trades (48): +0.012% ; without worst 1%: +0.173%
+
+== RULE D: trades 6444 | "yesterday" is the real previous session in 0.722 of trades (median lag 1, mean 2.8, max 603 sessions)
+ as built (all): trades 6444 days 1344 | PER-DAY-AVG -0.286% (h1 -0.397 h2 -0.175) t -4.87 | PER-TRADE -0.178% t -6.37
+ real yesterday only: trades 4652 days 1095 | PER-DAY-AVG -0.226% (h1 -0.322 h2 -0.131) t -2.66 | PER-TRADE -0.107% t -3.44
+ stale yesterday only: trades 1792 days 929 | PER-DAY-AVG -0.389% (h1 -0.489 h2 -0.289) t -5.30 | PER-TRADE -0.360% t -6.12
+ real yesterday only, spread bet charge: trades 4652 days 1095 | PER-DAY-AVG -0.426% (h1 -0.522 h2 -0.331) t -5.01 | PER-TRADE -0.307% t -9.84
+  ..before 18 Dec 2025: trades 3671 days 900 | PER-DAY-AVG -0.254% (h1 -0.361 h2 -0.146) t -2.50 | PER-TRADE -0.109% t -2.97
+  ..since 18 Dec 2025: trades 981 days 195 | PER-DAY-AVG -0.101% (h1 -0.172 h2 -0.031) t -1.03 | PER-TRADE -0.100% t -1.82
+ from 2021 (all): trades 6081 days 1270 | PER-DAY-AVG -0.295% (h1 -0.417 h2 -0.173) t -4.78 | PER-TRADE -0.174% t -5.98
+ per-trade without best 1% of trades (64): -0.221% ; without worst 1%: -0.046%
+done
+exit=0 secs=2
