@@ -4,46 +4,51 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (11:53 UK):** Fiorentina 1 Bologna 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.40-0.29, the market's 0.34-0.25. The live trader: 3 positions on this game (1 counted, the rest watching only), +£30.44 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.45. Both ways now: no trade: the price is fair.
+**Bottom line (11:54 UK):** Fiorentina 1 Bologna 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.42-0.30, the market's 0.35-0.26. The live trader: 3 positions on this game (1 counted, the rest watching only), +£27.03 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.45. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: goal signal 29% crossed above the goal side's break-even (27%) (11:54 UK, minute 23)
+**Score:** Fiorentina 1 Bologna 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 29% (the price says 25%); Fiorentina normal 17% (price 14%); Bologna normal 12% (price 11%). Reading 19 seconds old.
+**Fair price v market:** Fiorentina 71% v 71%, draw 19% v 20%, Bologna 10% v 10%; over 1.5 goals 86% v 90%
+**Form:** the form book has no row for this game
+**Our expected goals:** Fiorentina 0.42, Bologna 0.30 (score 1-0; the market's prices summed to 0.35 and 0.26 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** OPEN: Back The Away Outsider At 15 When 0-0 Home Favourite on Bologna, in at 9.00; now -£7.14 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Bologna at 9.00 (Back The Away Outsider At 15 When 0-0 Home Favourite, card: watch, paper only); the instruction is 482 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.45.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.96 a minute over the last 5 (4 ticks, 12.00 to 10.00); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£4.90. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.96 a minute over the last 5 (7 ticks, 3.25 to 2.96); a goal would have cost -£33.75. The goal side lost £0.46 a minute in drift; a goal would have paid +£14.44. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 24 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 28 times in 100; the market says 25%; we say 29%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 23' 29% v 25% (1-0)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 23 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 19 s old).
+  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 31 open, 12 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 0 (current score): back/lay 9.80/10.50 now, 11.00/11.50 5 minutes ago; one quiet minute +£0.93 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £294 at our resting price, £3 to take; should be 9.79 from the busy markets (behind by 1 steps).
+  - Correct score 2 - 0 (Fiorentina scores next): back/lay 7.60/8.00 now, 8.20/8.40 5 minutes ago; one quiet minute +£0.49 per £50 backed; a goal now -£26.38; gap 2 steps; money waiting £47 at our resting price, £93 to take; should be 7.63 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 1 (Bologna scores next): back/lay 9.20/9.60 now, 10.00/10.50 5 minutes ago; one quiet minute +£0.92 per £50 backed; a goal now -£29.31; gap 2 steps; money waiting £44 at our resting price, £330 to take; should be 9.81 from the busy markets (behind by 2 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 5 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 5 placed, 3 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Half Time Score: back 1 - 2 at 44.00: +£8.34 on £47 (+17.9p per £1), quiet minute -£2.00, gap 3 steps, money £47, implied 36.60**
+    - **First Half Goals 3.5: back Over 3.5 Goals at 28.00: +£4.92 on £17 (+28.5p per £1), quiet minute -£3.24, gap 4 steps, money £17, implied 21.38**
+    - **First Half Goals 2.5: back Over 2.5 Goals at 6.40: +£4.26 on £22 (+19.3p per £1), quiet minute -£2.27, gap 1 steps, money £22, implied 5.27**
+    - **Half Time: back Bologna at 38.00: +£4.25 on £21 (+20.6p per £1), quiet minute -£1.90, gap 2 steps, money £21, implied 30.90**
+    - **Correct Score: back Any Other Away Win at 75.00: +£2.98 on £14 (+22.1p per £1), quiet minute -£1.67, gap 3 steps, money £14, implied 60.22**
+    - **Asian Handicap: back Bologna -0.5 at 10.00: +£2.08 on £50 (+4.2p per £1), quiet minute -£0.45, gap 2 steps, money £343, implied 9.43**
+    - **Goal Lines: back Over 5.5 at 13.00: +£2.06 on £50 (+4.1p per £1), quiet minute -£1.72, gap 3 steps, money £128, implied 12.26**
+    - **First Half Goals 1.5: lay Under 1.5 Goals at 2.08: +£2.01 on £40 (+5.0p per £1), quiet minute -£1.36, gap 1 steps, money £40, implied 2.22**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 13.00: +£1.74 on £42 (+4.1p per £1), quiet minute -£1.43, gap 2 steps, money £42, implied 12.26**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 5.30: +£1.33 on £50 (+2.7p per £1), quiet minute -£1.27, gap 2 steps, money £81, implied 5.08**
+    - **Match Odds: back Bologna at 9.80: +£1.04 on £50 (+2.1p per £1), quiet minute -£0.67, gap 2 steps, money £82, implied 9.43**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 2.56: +£0.45 on £50 (+0.9p per £1), quiet minute -£0.77, gap 2 steps, money £89, implied 2.51**
+  - Caution: 4 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
+  - Break-even, lay Under 3.5 Goals (First Half Goals 3.5): pays if a goal comes more than 11 in 100; the market says 27 in 100; we say 29 in 100.
+  - Break-even, back Over 4.75 (Goal Lines): pays if a goal comes more than 12 in 100; the market says 27 in 100; we say 29 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay No (Both teams to Score?) 2.32 out 2.28 -£0.88 (the side flipped). Running total -£3.14 on 2 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Under 3 (Goal Lines) (11:53 UK, minute 22)
 **Score:** Fiorentina 1 Bologna 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 26% (the price says 26%); Fiorentina normal 15% (price 14%); Bologna normal 11% (price 11%). Reading 19 seconds old.
 **Fair price v market:** Fiorentina 71% v 70%, draw 19% v 20%, Bologna 10% v 11%; over 1.5 goals 87% v 90%
-**Form:** the form book has no row for this game
-**Our expected goals:** Fiorentina 0.40, Bologna 0.29 (score 1-0; the market's prices summed to 0.34 and 0.25 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** OPEN: Back The Away Outsider At 15 When 0-0 Home Favourite on Bologna, in at 9.00; now -£3.12 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Bologna at 9.00 (Back The Away Outsider At 15 When 0-0 Home Favourite, card: watch, paper only); the instruction is 422 seconds old.**
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 1.5 goals: in 1.10, out 1.11, -£0.45 (reading turned). Game total -£0.45.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.34 a minute over the last 5 (3 ticks, 12.50 to 11.00); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£4.41. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.93 a minute over the last 5 (6 ticks, 3.45 to 3.15); a goal would have cost -£34.32. The goal side lost £0.41 a minute in drift; a goal would have paid +£13.68. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 23 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 21 times in 100; the market says 26%; we say 26%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 22' 26% v 26% (1-0)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 22 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 19 s old).
-  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 31 open, 12 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 10.00/10.50 now, 11.50/12.00 5 minutes ago; one quiet minute +£1.40 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £299 at our resting price, £34 to take; should be 10.18 from the busy markets (behind by 0 steps).
-  - Correct score 2 - 0 (Fiorentina scores next): back/lay 7.80/8.20 now, 8.40/8.80 5 minutes ago; one quiet minute +£0.72 per £50 backed; a goal now -£27.04; gap 2 steps; money waiting £371 at our resting price, £190 to take; should be 7.92 from the busy markets (behind by 0 steps).
-  - Correct score 1 - 1 (Bologna scores next): back/lay 9.00/9.40 now, 10.50/11.00 5 minutes ago; one quiet minute +£1.67 per £50 backed; a goal now -£30.14; gap 2 steps; money waiting £12 at our resting price, £319 to take; should be 9.83 from the busy markets (behind by 3 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 5 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 5 placed, 2 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Correct Score: back Any Other Away Win at 65.00: +£9.58 on £50 (+19.2p per £1), quiet minute -£1.76, gap 4 steps, money £57, implied 53.48**
-    - **First Half Goals 2.5: back Over 2.5 Goals at 6.00: +£9.39 on £50 (+18.8p per £1), quiet minute -£2.26, gap 1 steps, money £151, implied 4.97**
-    - **Goal Lines: back Over 5.5 at 13.00: +£4.94 on £50 (+9.9p per £1), quiet minute -£1.79, gap 2 steps, money £128, implied 11.61**
-    - **First Half Goals 3.5: back Over 3.5 Goals at 30.00: +£4.45 on £9 (+51.6p per £1), quiet minute -£3.75, gap 1 steps, money £9, implied 19.40**
-    - **First Half Goals 1.5: lay Under 1.5 Goals at 2.12: +£3.13 on £50 (+6.3p per £1), quiet minute -£1.62, gap 1 steps, money £78, implied 2.29**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 12.50: +£2.83 on £50 (+5.7p per £1), quiet minute -£2.14, gap 3 steps, money £85, implied 11.61**
-    - **Half Time: back Bologna at 36.00: +£2.74 on £10 (+26.2p per £1), quiet minute -£2.50, gap 2 steps, money £10, implied 27.97**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 34.00: +£1.47 on £41 (+3.6p per £1), quiet minute -£2.73, gap 5 steps, money £41, implied 32.19**
-    - **Half Time Score: back 2 - 1 at 15.50: +£1.32 on £11 (+12.6p per £1), quiet minute -£2.42, gap 2 steps, money £11, implied 13.51**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 5.20: +£1.27 on £27 (+4.8p per £1), quiet minute -£1.67, gap 2 steps, money £27, implied 4.88**
-    - **Asian Handicap: back Bologna -0.5 at 9.20: +£0.99 on £50 (+2.0p per £1), quiet minute -£0.48, gap 5 steps, money £361, implied 8.86**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 2.52: +£0.95 on £50 (+1.9p per £1), quiet minute -£1.01, gap 3 steps, money £661, implied 2.44**
-  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  - Break-even, back Under 3 (Goal Lines): pays if a goal comes less than 55 in 100; the market says 27 in 100; we say 26 in 100.
-  - Break-even, back Over 3.75 (Goal Lines): pays if a goal comes more than 2 in 100; the market says 27 in 100; we say 26 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 3 (Goal Lines) at 2.32 for £50, £250 queued ahead, £0 matched; last trade: lay No (Both teams to Score?) 2.32 out 2.28 -£0.88 (the side flipped). Running total -£3.14 on 2 trades.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.10, out 1.11, -£0.45 (reading turned) (11:52 UK, minute 21)
 **Score:** Fiorentina 1 Bologna 0 (confirmed by Betfair's Correct Score and its goal-line markets)
