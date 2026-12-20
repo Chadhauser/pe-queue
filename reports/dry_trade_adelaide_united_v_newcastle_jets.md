@@ -4,11 +4,11 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (08:20 UK):** Adelaide United 0 Newcastle Jets 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.44-0.39, the market's 0.35-0.35. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (08:21 UK):** Adelaide United 0 Newcastle Jets 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.46-0.41, the market's 0.37-0.37. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on.
 
-### WHAT CHANGED: less obvious market newly marked: back Over 2.75 (Goal Lines); less obvious market newly marked: lay Under 2.5 Goals (First Half Goals 2.5) (08:20 UK, minute 21)
+### WHAT CHANGED: less obvious markets shadow trade closed: lay Under 2.5 Goals (First Half Goals 2.5) 1.08 out 1.07 -£0.04 (the side flipped) (08:21 UK, minute 21)
 **Score:** Adelaide United 0 Newcastle Jets 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 34% (the price says 33%); Adelaide United normal 18% (price 16%); Newcastle Jets normal 16% (price 16%). Reading 7 seconds old.
+**Goal signal, next 10 minutes:** total high 34% (the price says 31%); Adelaide United normal 18% (price 15%); Newcastle Jets normal 16% (price 15%). Reading 39 seconds old.
 **Form:** the form book has no row for this game
 **Our expected goals:** Adelaide United 0.44, Newcastle Jets 0.39 (score 0-0; the market's prices summed to 0.35 and 0.35 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
@@ -18,30 +18,35 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 0.5 / over 0.5 goals: no goal paid +£1.78 a minute over the last 5 (4 ticks, 26.00 to 22.00); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£2.45. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than always.
 - under 1.5 / over 1.5 goals: no goal paid +£1.20 a minute over the last 5 (5 ticks, 6.40 to 5.70); a goal would have cost -£35.45. The goal side lost £0.16 a minute in drift; a goal would have paid +£7.00. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 19 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 33%; we say 34%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 19' 32% v 32% (0-0)
-- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 40 of 75 games agreed, holding). Facts: minute 21 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 7 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 21' 34% v 33% (0-0)
+- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 40 of 75 games agreed, holding). Facts: minute 21 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 39 s old).
   - Recording: all 32 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 32 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 0 (current score): back/lay 21.00/22.00 now, 24.00/25.00 5 minutes ago; one quiet minute +£1.34 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £3 at our resting price, £7 to take; should be 20.66 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 0 (Adelaide United scores next): back/lay 14.00/14.50 now, 16.00/17.00 5 minutes ago; one quiet minute +£1.69 per £50 backed; a goal now -£31.59; gap 1 steps; money waiting £6 at our resting price, £13 to take; should be 12.70 from the busy markets (behind by 3 steps).
-  - Correct score 0 - 1 (Newcastle Jets scores next): back/lay 16.00/16.50 now, 17.50/18.50 5 minutes ago; one quiet minute +£1.19 per £50 backed; a goal now -£31.02; gap 1 steps; money waiting £4 at our resting price, £13 to take; should be 14.74 from the busy markets (behind by 3 steps).
+  - Correct score 0 - 0 (current score): back/lay 21.00/22.00 now, 24.00/26.00 5 minutes ago; one quiet minute +£1.78 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £21 at our resting price, £3 to take; should be 19.71 from the busy markets (behind by 2 steps).
+  - Correct score 1 - 0 (Adelaide United scores next): back/lay 14.00/15.00 now, 15.00/16.00 5 minutes ago; one quiet minute +£0.65 per £50 backed; a goal now -£30.03; gap 2 steps; money waiting £85 at our resting price, £13 to take; should be 12.50 from the busy markets (behind by 4 steps).
+  - Correct score 0 - 1 (Newcastle Jets scores next): back/lay 16.00/17.00 now, 17.00/18.50 5 minutes ago; one quiet minute +£0.86 per £50 backed; a goal now -£29.50; gap 2 steps; money waiting £12 at our resting price, £12 to take; should be 14.04 from the busy markets (behind by 5 steps).
   - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 0 placed, 0 would have been taken.
   - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 2.5: back Over 2.5 Goals at 13.00: +£14.12 on £50 (+28.2p per £1), quiet minute -£3.00, gap 2 steps, money £52, implied 9.95**
-    - **First Half Goals 1.5: back Over 1.5 Goals at 3.80: +£6.65 on £50 (+13.3p per £1), quiet minute -£2.13, gap 4 steps, money £237, implied 3.30**
-    - **First Half Goals 0.5: lay Under 0.5 Goals at 2.80: +£2.94 on £50 (+5.9p per £1), quiet minute -£2.04, gap 3 steps, money £94, implied 3.02**
-    - **Goal Lines: back Under 1.5 at 5.50: +£2.74 on £50 (+5.5p per £1), quiet minute +£1.49, gap 4 steps, money £124, implied 5.13**
-    - **Over/Under 2.5 Goals: back Under 2.5 Goals at 2.50: +£1.49 on £50 (+3.0p per £1), quiet minute +£0.86, gap 1 steps, money £77, implied 2.40**
-    - **Half Time Score: back 2 - 1 at 40.00: +£1.09 on £6 (+17.0p per £1), quiet minute -£2.61, gap 3 steps, money £6, implied 33.53**
-    - **Correct Score: back 1 - 0 at 14.00: +£1.06 on £13 (+8.2p per £1), quiet minute +£1.69, gap 1 steps, money £13, implied 12.70**
-    - **Over/Under 1.5 Goals: back Under 1.5 Goals at 5.60: +£1.03 on £14 (+7.4p per £1), quiet minute +£1.55, gap 1 steps, money £14, implied 5.13**
-    - **Both teams to Score?: back No at 2.62: +£1.03 on £50 (+2.1p per £1), quiet minute +£0.79, gap 5 steps, money £314, implied 2.54**
-    - **Over/Under 3.5 Goals: back Under 3.5 Goals at 1.60: +£0.89 on £50 (+1.8p per £1), quiet minute +£0.61, gap 1 steps, money £89, implied 1.56**
-    - **Half Time: back Adelaide United at 3.40: +£0.45 on £16 (+2.9p per £1), quiet minute -£0.29, gap 1 steps, money £16, implied 3.26**
-    - **Over/Under 4.5 Goals: back Under 4.5 Goals at 1.24: +£0.06 on £50 (+0.1p per £1), quiet minute +£0.31, gap 2 steps, money £1,298, implied 1.23**
+    - **First Half Goals 1.5: back Over 1.5 Goals at 3.85: +£6.19 on £50 (+12.4p per £1), quiet minute -£2.00, gap 3 steps, money £65, implied 3.37**
+    - **First Half Goals 2.5: back Over 2.5 Goals at 13.50: +£4.74 on £17 (+28.6p per £1), quiet minute -£3.10, gap 2 steps, money £17, implied 10.31**
+    - **Goal Lines: back Under 1.5 at 5.40: +£3.66 on £50 (+7.3p per £1), quiet minute +£1.01, gap 4 steps, money £126, implied 4.95**
+    - **Over/Under 3.5 Goals: lay Over 3.5 Goals at 2.68: +£2.65 on £50 (+5.3p per £1), quiet minute +£0.81, gap 1 steps, money £80, implied 2.87**
+    - **First Half Goals 0.5: lay Under 0.5 Goals at 2.78: +£2.48 on £50 (+5.0p per £1), quiet minute -£2.13, gap 5 steps, money £99, implied 2.97**
+    - **Half Time Score: lay 0 - 0 at 2.78: +£2.48 on £50 (+5.0p per £1), quiet minute -£2.03, gap 6 steps, money £68, implied 2.97**
+    - **Over/Under 2.5 Goals: back Under 2.5 Goals at 2.48: +£2.38 on £50 (+4.8p per £1), quiet minute +£0.78, gap 2 steps, money £108, implied 2.34**
+    - **Both teams to Score?: back No at 2.62: +£1.94 on £50 (+3.9p per £1), quiet minute +£0.72, gap 5 steps, money £312, implied 2.49**
+    - **Correct Score: back 0 - 1 at 16.00: +£1.44 on £12 (+11.9p per £1), quiet minute +£0.86, gap 2 steps, money £12, implied 14.04**
+    - **Over/Under 1.5 Goals: back Under 1.5 Goals at 5.50: +£1.28 on £14 (+9.3p per £1), quiet minute +£1.01, gap 3 steps, money £14, implied 4.95**
+    - **Half Time: back Adelaide United at 3.45: +£0.80 on £50 (+1.6p per £1), quiet minute -£0.70, gap 2 steps, money £96, implied 3.35**
+    - **Over/Under 4.5 Goals: back Under 4.5 Goals at 1.24: +£0.55 on £50 (+1.1p per £1), quiet minute +£0.39, gap 1 steps, money £198, implied 1.22**
   - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  - Break-even, back Under 3 (Goal Lines): pays if a goal comes less than 54 in 100; the market says 34 in 100; we say 34 in 100.
-  - Break-even, lay Under 2.5 Goals (First Half Goals 2.5): pays if a goal comes more than 19 in 100; the market says 34 in 100; we say 34 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: lay Under 2.5 Goals (First Half Goals 2.5) at 1.08 for £50, £4 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
+  - Break-even, lay Under 5.75 (Goal Lines): pays if a goal comes more than 14 in 100; the market says 33 in 100; we say 34 in 100.
+  - Break-even, back Over 4.75 (Goal Lines): pays if a goal comes more than 14 in 100; the market says 33 in 100; we say 34 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay Under 2.5 Goals (First Half Goals 2.5) 1.08 out 1.07 -£0.04 (the side flipped). Running total -£0.04 on 1 trades.
+
+### WHAT CHANGED: less obvious market newly marked: back Over 2.75 (Goal Lines); less obvious market newly marked: lay Under 2.5 Goals (First Half Goals 2.5) (08:20 UK, minute 21)
+**Score:** Adelaide United 0 Newcastle Jets 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 34% (the price says 33%); Adelaide United normal 18% (price 16%); Newcastle Jets normal 16% (price 16%). Reading 7 seconds old.
+**Form:** the form book has no row for this game
 
 ### WHAT CHANGED: less obvious market newly marked: back Over 2.25 (Goal Lines) (08:19 UK, minute 19)
 **Score:** Adelaide United 0 Newcastle Jets 0 (confirmed by Betfair's Correct Score and its goal-line markets)
