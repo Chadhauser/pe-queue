@@ -1,0 +1,16 @@
+RULE {"id": "Lfe5b4f", "stake": 2500.0, "maxn": 10, "test": {"net_bps": 11.2, "half1": 18.4, "half2": 4.5, "t": 3.57, "trades_month": 86.7, "usd_month": 243}, "at": "09:35", "facts": {"move so far today": "flat", "overnight gap": "big gap up"}, "do": "BUY", "hold": "to the close, stop at a quarter of a normal day's range"}
+    At 09:35 New York time, buy any of the 105 big shares and funds where move so far today is "flat" and overnight gap is "big gap up"; hold to the close, stop at a quarter of a normal day's range.
+RULE {"id": "L23a968", "stake": 2500.0, "maxn": 10, "test": {"net_bps": 6.2, "half1": 5.9, "half2": 6.6, "t": 3.98, "trades_month": 64.9, "usd_month": 102}, "at": "11:00", "facts": {"yesterday": "down day", "against the market": "stronger"}, "do": "BUY", "hold": "to the close"}
+    At 11:00 New York time, buy any of the 105 big shares and funds where yesterday is "down day" and against the market is "stronger"; hold to the close.
+RULE {"id": "Ld4a100", "stake": 2500.0, "maxn": 10, "test": {"net_bps": 20.1, "half1": 27.5, "half2": 13.4, "t": 3.58, "trades_month": 52.1, "usd_month": 262}, "at": "12:30", "facts": {"overnight gap": "gap up", "against the market": "much stronger than the market"}, "do": "BUY", "hold": "overnight to the next open"}
+    At 12:30 New York time, buy any of the 105 big shares and funds where overnight gap is "gap up" and against the market is "much stronger than the market"; hold overnight to the next open.
+RULE {"id": "Mfe5b4f", "stake": 2500.0, "maxn": 10, "test": {"net_bps": 11.2, "half1": 18.4, "half2": 4.5, "t": 3.57, "trades_month": 86.7, "usd_month": 243}, "at": "09:35", "facts": {"move so far today": "flat", "overnight gap": "big gap up"}, "do": "SELL", "hold": "to the close, bank at a quarter of a normal day's range", "added": "2026-12-16"}
+    At 09:35 New York time, sell short any of the 105 big shares and funds where move so far today is "flat" and overnight gap is "big gap up"; hold to the close, bank at a quarter of a normal day's range.
+minute files for SPY: 131 ['1m_2016-01.parquet', '1m_2016-02.parquet'] ['1m_2026-10.parquet', '1m_2026-11.parquet']
+columns ['open', 'high', 'low', 'close', 'volume', 'ticks'] | index ts | rows 4042
+                             open    high     low   close  volume  ticks
+ts                                                                      
+2026-11-02 13:17:00+00:00  758.73  758.73  758.73  758.73     100      1
+2026-11-02 13:33:00+00:00  758.55  758.55  758.55  758.55      80      1
+symbols with minute data: 108
+exit=0 secs=3
