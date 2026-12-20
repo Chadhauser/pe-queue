@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:33 UK):** Getafe 0 Levante 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.27-0.20, the market's 0.51-0.39. The live trader: 4 positions on this game (4 counted, the rest watching only), -£52.36 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.69. Both ways now: no reading.
+**Bottom line (18:35 UK):** Getafe 0 Levante 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.27-0.20, the market's 0.52-0.41. The live trader: 4 positions on this game (4 counted, the rest watching only), -£53.15 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.69. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (18:33 UK, minute 47)
 **Score:** Getafe 0 Levante 0 (confirmed by Betfair's Correct Score and its goal-line markets)
