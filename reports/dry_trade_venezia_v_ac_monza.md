@@ -4,29 +4,39 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:45 UK):** Venezia 1 AC Monza 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.89-0.80, the market's 1.35-1.15. The live trader: 7 positions on this game (3 counted, the rest watching only), -£24.14 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£3.34, both ways -£23.84. Both ways now: no-goal side on.
+**Bottom line (15:46 UK):** Venezia 1 AC Monza 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.90-0.81, the market's 1.37-1.17. The live trader: 7 positions on this game (3 counted, the rest watching only), -£29.77 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£3.34, both ways -£13.74. Both ways now: no-goal side on.
 
-### WHAT CHANGED: less obvious market newly marked: back Draw (Venezia +1) (15:45 UK, minute 84)
+### WHAT CHANGED: shadow BOTH WAYS OUT of under 3.5 goals: in 1.58, out 1.31, +£10.10 (reading turned) (15:46 UK, minute 87)
 **Score:** Venezia 1 AC Monza 2 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total normal 22% (the price says 23%); Venezia normal 13% (price 14%); AC Monza normal 9% (price 9%). Reading 130 seconds old.
-**Fair price v market:** Venezia 1% v 1%, draw 12% v 15%, AC Monza 87% v 84%; over 3.5 goals 23% v 26%
+**Goal signal, next 10 minutes:** total normal 21% (the price says 22%); Venezia normal 13% (price 13%); AC Monza normal 8% (price 9%). Reading 81 seconds old.
+**Fair price v market:** Venezia 1% v 0%, draw 9% v 13%, AC Monza 90% v 87%; over 3.5 goals 17% v 22%
 **Form:** the form book has no row for this game
-**Our expected goals:** Venezia 0.86, AC Monza 0.78 (score 1-2; the market's prices summed to 1.30 and 1.12 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** OPEN: Second-Half Goals After 55 on Over 3.5 Goals, in at 3.05; now -£5.19 if closed at the real price; OPEN: Second-Half Goal Over 0.5 At 60 on Over 2.5 Goals, in at 1.60; now no price if closed at the real price; OPEN: Late Goal 80 Next Line on Over 3.5 Goals, in at 2.42; now -£18.57 if closed at the real price; OPEN: Lay Over 3.5 At 65 When Away Leads 2-1 on Over 3.5 Goals, in at 1.67; now +£27.18 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 3.5 Goals at 2.42 (Late Goal 80 Next Line, card: watch, paper only); the instruction is 380 seconds old.**
+**Our expected goals:** Venezia 0.90, AC Monza 0.81 (score 1-2; the market's prices summed to 1.37 and 1.17 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** OPEN: Second-Half Goals After 55 on Over 3.5 Goals, in at 3.05; now -£8.78 if closed at the real price; OPEN: Second-Half Goal Over 0.5 At 60 on Over 2.5 Goals, in at 1.60; now no price if closed at the real price; OPEN: Late Goal 80 Next Line on Over 3.5 Goals, in at 2.42; now -£24.26 if closed at the real price; OPEN: Lay Over 3.5 At 65 When Away Leads 2-1 on Over 3.5 Goals, in at 1.67; now +£30.82 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Over 3.5 Goals at 2.42 (Late Goal 80 Next Line, card: watch, paper only); the instruction is 468 seconds old.**
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£3.34.
-**BOTH WAYS shadow trader (not counted):** matched £50.00 backing under 3.5 goals at 1.58 (resting offer); open now +£7.10 at the real price. Game total -£23.84.
+**BOTH WAYS shadow trader (not counted):** out of under 3.5 goals: in 1.58, out 1.31, +£10.10 (reading turned). Game total -£13.74.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid +£1.79 a minute over the last 5 (26 ticks, 1.68 to 1.42); a goal would have cost -£50.00. The goal side lost £3.01 a minute in drift; a goal would have paid +£72.52. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- under 4.5 / over 4.5 goals: no goal paid +£0.37 a minute over the last 5 (4 ticks, 1.09 to 1.05); a goal would have cost -£11.62. The goal side lost £5.94 a minute in drift; a goal would have paid +£130.44. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 26%; we say 22%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 82' 24% v 28% (1-2); 83' 24% v 27%; 84' 22% v 26%
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 84 (Betfair clock, now); score 1-2 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 130 s old).
+- under 3.5 / over 3.5 goals: no goal paid +£1.80 a minute over the last 5 (24 ticks, 1.55 to 1.31); a goal would have cost -£50.00. The goal side lost £3.38 a minute in drift; a goal would have paid +£97.02. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£0.29 a minute over the last 5 (3 ticks, 1.06 to 1.03); a goal would have cost -£9.54. The goal side lost £7.33 a minute in drift; a goal would have paid +£168.78. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 23%; we say 21%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 87' 21% v 23% (1-2)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 87 (Betfair clock, now); score 1-2 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 81 s old).
 - **WHY (Staged First Goal, +£6.40):** 0-0 early: back the first goal in three slices, out when it comes (40 of 75 games agreed, holding). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
 - **WHY (Under 1.5 Time Decay Scalp, -£33.95):** this plan trades its own frozen rule at minute 15; no lesson rests on it yet.
   - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 22 open, 6 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 3.75 (Goal Lines) 2.35 out 2.57 -£3.59 (the side flipped). Running total -£3.59 on 1 trades.
+
+### WHAT CHANGED: less obvious market newly marked: back Under 3.75 (Goal Lines) (15:46 UK, minute 86)
+**Score:** Venezia 1 AC Monza 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 23% (the price says 24%); Venezia normal 14% (price 14%); AC Monza normal 9% (price 10%). Reading 128 seconds old.
+**Fair price v market:** Venezia 1% v 0%, draw 10% v 14%, AC Monza 89% v 85%; over 3.5 goals 19% v 24%
+
+### WHAT CHANGED: less obvious market newly marked: back Draw (Venezia +1) (15:45 UK, minute 84)
+**Score:** Venezia 1 AC Monza 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 22% (the price says 23%); Venezia normal 13% (price 14%); AC Monza normal 9% (price 9%). Reading 130 seconds old.
+**Fair price v market:** Venezia 1% v 1%, draw 12% v 15%, AC Monza 87% v 84%; over 3.5 goals 23% v 26%
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed under 3.5 goals at 1.58 (15:41 UK, minute 81)
 **Score:** Venezia 1 AC Monza 2 (confirmed by Betfair's Correct Score and its goal-line markets)
