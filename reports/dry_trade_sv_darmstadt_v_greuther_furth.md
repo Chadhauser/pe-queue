@@ -4,25 +4,35 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:04 UK):** SV Darmstadt 2 Greuther Furth 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.63-0.52, the market's 1.17-1.17. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.09. Both ways now: no-goal side on.
+**Bottom line (14:06 UK):** SV Darmstadt 2 Greuther Furth 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.65-0.54, the market's 1.21-1.21. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£4.25. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of under 2.5 goals: in 2.66, out 1.98, +£4.16 (reading turned) (14:06 UK, minute 76)
+**Score:** SV Darmstadt 2 Greuther Furth 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 21% (the price says 32%); SV Darmstadt quiet 11% (price 16%); Greuther Furth quiet 10% (price 16%). Reading 41 seconds old.
+**Form:** the form book has no row for this game
+**Our expected goals:** SV Darmstadt 0.65, Greuther Furth 0.54 (score 2-0; the market's prices summed to 1.21 and 1.21 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of under 2.5 goals: in 2.66, out 1.98, +£4.16 (reading turned). Game total +£4.25.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£1.48 a minute over the last 5 (16 ticks, 2.28 to 1.98); a goal would have cost -£50.00. The goal side lost £1.18 a minute in drift; a goal would have paid +£39.20. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£0.59 a minute over the last 5 (7 ticks, 1.23 to 1.16); a goal would have cost -£18.94. The goal side lost £2.69 a minute in drift; a goal would have paid +£87.91. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 32%; we say 21%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 76' 21% v 32% (2-0)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 76 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 41 s old).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 25 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (14:06 UK, minute 76)
+**Score:** SV Darmstadt 2 Greuther Furth 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 21% (the price says 32%); SV Darmstadt quiet 11% (price 16%); Greuther Furth quiet 10% (price 16%). Reading 30 seconds old.
+**Form:** the form book has no row for this game
 
 ### WHAT CHANGED: less obvious market newly marked: lay Over 3.25 (Goal Lines) (14:03 UK, minute 72)
 **Score:** SV Darmstadt 2 Greuther Furth 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 19% (the price says 29%); SV Darmstadt quiet 10% (price 15%); Greuther Furth quiet 9% (price 15%). Reading 78 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** SV Darmstadt 0.60, Greuther Furth 0.50 (score 2-0; the market's prices summed to 1.13 and 1.13 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now +£3.08 at the real price. Game total +£0.09.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£1.45 a minute over the last 5 (16 ticks, 2.48 to 2.16); a goal would have cost -£50.00. The goal side lost £1.02 a minute in drift; a goal would have paid +£33.32. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 23 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£0.65 a minute over the last 5 (8 ticks, 1.28 to 1.20); a goal would have cost -£20.37. The goal side lost £2.66 a minute in drift; a goal would have paid +£74.16. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 26 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 30%; we say 19%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 72' 19% v 30% (2-0)
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 136 of 162 games agreed, strong). Facts: minute 72 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 78 s old).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 25 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: lay SV Darmstadt/Over 2.5 Goals (Match Odds and Over/Under 2.5 Goals) (14:02 UK, minute 70)
 **Score:** SV Darmstadt 2 Greuther Furth 0 (confirmed by Betfair's Correct Score and its goal-line markets)
