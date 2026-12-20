@@ -1,9 +1,9 @@
 **Every row has had work in the last 3 days.** Idea cards past their date: none.
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Sun 20 Dec 2026 10:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Sun 20 Dec 2026 11:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
-Making money at honest fills (paper): Horse racing +£626 a month (101 bets in 4 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
+Making money at honest fills (paper): Horse racing +£620 a month (101 bets in 4 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
 **Football** · desk: Football, 20 Dec 2026: nothing live for money; the outsider over-shoot is now proved real on 3,426 in-play rushes (2 Nov-9 Dec), and the way to trade it is to rest offers, not take prices, due 24 Dec. Goal signal and fair price not used in this test: the card asked for the price shape alone first; the next version adds both (fair price must back the favourite and draw, no entry when the goal signal is HIGH). Must-have 7 applied (no lay at 5.0+: those legs were held, not laid); must-have 6: nightly back-test unchanged, see the trader's report.
 - one-second days: 17 (from 2026-12-04)
@@ -12,7 +12,7 @@ Making money at honest fills (paper): Horse racing +£626 a month (101 bets in 4
 - honest tests, last 7 days: 41
 - plans on paper: 28 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 50 of 30 on 4 days (Back Over 2.5 Early Trade First Goal)
-- pounds a month at honest fills: -£3,942 (227 bets in 4 d)
+- pounds a month at honest fills: -£3,901 (227 bets in 4 d)
 - days since anyone worked on it: 0 (2026-12-20, desk report)
 - ideas open: 70 (ideas/football.md)
 - next attempt due: 2026-12-20 (FB-04)
@@ -25,7 +25,7 @@ Making money at honest fills (paper): Horse racing +£626 a month (101 bets in 4
 - honest tests, last 7 days: 4
 - plans on paper: 4 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 101 of 30 on 4 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: +£626 (101 bets in 4 d)
+- pounds a month at honest fills: +£620 (101 bets in 4 d)
 - days since anyone worked on it: 0 (2026-12-20, desk report)
 - ideas open: 19 (ideas/racing.md)
 - next attempt due: 2026-12-21 (RC-01)
@@ -162,7 +162,7 @@ Making money at honest fills (paper): Horse racing +£626 a month (101 bets in 4
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-22
 
 **Ice hockey** · desk: Ice hockey: nothing live, worth £0; the other three hockey markets (puck line, total goals, 60-minute) are now recorded beside the money line, and NHL goals move the money line by a median 11 points inside a spread wide enough to rest our own offers in, which is the next test (due 24 Dec).
-- one-second days: 0; fixtures only (410 in 30 d), no prices
+- one-second days: 0; fixtures only (409 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
@@ -201,7 +201,7 @@ Making money at honest fills (paper): Horse racing +£626 a month (101 bets in 4
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-20
 
 **Esports** · desk: Esports: nothing live, £0 a month (no trades yet); no goal signal used (esports has no goals; its live reading will be the map and round score, not yet held live) and no fair price used (none built yet; Valve's free team standings are the planned source at step (d)); the out-of-season gap is not wasted: 24 one-second matches from the CS2 Major (4-13 Dec) are now paired to who played, every map score and the result (97 of 98 checked agree, the 1 is Betfair's own settlement), so the price-shape study starts tomorrow on that history (no bets yet, so count-once, nightly re-test and the no-lay-at-5.0 rule have nothing to act on).
-- one-second days: 0; fixtures only (128 in 30 d), no prices
+- one-second days: 0; fixtures only (126 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
