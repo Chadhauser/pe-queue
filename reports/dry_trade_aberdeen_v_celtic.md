@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:35 UK):** Aberdeen 0 Celtic 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.78-1.78, the market's 1.02-2.00. The live trader: 3 positions on this game (2 counted, the rest watching only), +£1.16 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£9.10. Both ways now: no-goal side on.
+**Bottom line (13:37 UK):** Aberdeen 0 Celtic 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.80-1.83, the market's 1.05-2.05. The live trader: 3 positions on this game (2 counted, the rest watching only), -£1.71 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£9.10. Both ways now: no-goal side on.
 
 ### WHAT CHANGED: Late Goal 78 IN: BACK Over 2.5 Goals at 2.08 (watching only) (13:35 UK, minute 77)
 **Score:** Aberdeen 0 Celtic 2 (confirmed by Betfair's Correct Score and its goal-line markets)
