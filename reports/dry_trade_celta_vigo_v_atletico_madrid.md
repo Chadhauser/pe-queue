@@ -4,28 +4,33 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:04 UK):** Celta Vigo 0 Atletico Madrid 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.85-1.20, the market's 1.12-1.57. The live trader: 9 positions on this game (6 counted, the rest watching only), +£117.33 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£6.89, both ways -£42.41. Both ways now: no-goal side on.
+**Bottom line (17:08 UK):** Celta Vigo 0 Atletico Madrid 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.85-1.20, the market's 1.12-1.57. The live trader: 9 positions on this game (6 counted, the rest watching only), +£127.54 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£6.89, both ways -£42.41. Both ways now: no-goal side on.
 
-### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (17:04 UK, minute 90)
+### WHAT CHANGED: FULL-TIME Celta Vigo 0-2 Atletico Madrid (17:08 UK, minute 90)
 **Score:** Celta Vigo 0 Atletico Madrid 2 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total quiet 8% (the price says 7%); Celta Vigo normal 4% (price 4%); Atletico Madrid normal 4% (price 4%). Reading 82 seconds old.
-**Fair price v market:** Celta Vigo 0% v 0%, draw 0% v 0%, Atletico Madrid 100% v 99%; over 2.5 goals 7% v 7%
+**Goal signal, next 10 minutes:** total quiet 3% (the price says ?); Celta Vigo no reading 2% (price ?); Atletico Madrid no reading 2% (price ?). Reading 89 seconds old.
+**Fair price v market:** Celta Vigo 0% v ?, draw 0% v ?, Atletico Madrid 100% v ?; over 2.5 goals 7% v ?
 **Form:** the form book has no row for this game
 **Our expected goals:** Celta Vigo 0.85, Atletico Madrid 1.20 (score 0-2; the market's prices summed to 1.12 and 1.57 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** OPEN: Second-Half Goals After 55 on Over 1.5 Goals, in at 1.48; now no price if closed at the real price; OPEN: Late Goal 78 on Over 2.5 Goals, in at 12.00; now -£13.46 if closed at the real price
+**What we did (the live trader's frozen plans, paper):** OPEN: Second-Half Goals After 55 on Over 1.5 Goals, in at 1.48; now no price if closed at the real price; OPEN: Late Goal 78 on Over 2.5 Goals, in at 12.00; now no price if closed at the real price
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£6.89.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£42.41.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - under 2.5 / over 2.5 goals: no goal paid +£1.80 a minute over the last 5 (20 ticks, 1.29 to 1.09); a goal would have cost -£50.00. The goal side lost £7.65 a minute in drift; a goal would have paid +£181.30. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 30 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 9%; we say 8%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 90' 8% v 9% (0-2)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 82 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 90 s old).
 - **WHY (Under 1.5 Time Decay Scalp, +£10.97):** this plan trades its own frozen rule at minute 15; no lesson rests on it yet.
 - **WHY (Late Goal 80 Next Line, +£88.20):** do not chase a late goal (105 of 172 games agreed, holding). Stay out. Backing a goal this late loses on most games: the price you see is gone by the time the bet delay ends, and a goalless last ten minutes takes the whole stake.
 - **WHY (Half-Time 0-0 Over 0.5 and 1.5 (10k floor), +£8.09):** half-time 0-0 in a busy game: a second-half goal is under-priced (21 of 33 games agreed, unclear). At the break, back Over 0.5 goals (half the stake) and Over 1.5 goals (the other half). The frozen plan holds to the end; by hand you can come out of Over 0.5 when the first goal goes in.
-  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 32 open, 14 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 39 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay Over 1 (Goal Lines) 1.49 out 1.48 -£0.34 (the side flipped). Running total -£5.66 on 3 trades.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (17:04 UK, minute 90)
+**Score:** Celta Vigo 0 Atletico Madrid 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 8% (the price says 7%); Celta Vigo normal 4% (price 4%); Atletico Madrid normal 4% (price 4%). Reading 82 seconds old.
+**Fair price v market:** Celta Vigo 0% v 0%, draw 0% v 0%, Atletico Madrid 100% v 99%; over 2.5 goals 7% v 7%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (17:03 UK, minute 88)
 **Score:** Celta Vigo 0 Atletico Madrid 2 (confirmed by Betfair's Correct Score and its goal-line markets)
