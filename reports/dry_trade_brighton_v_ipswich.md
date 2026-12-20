@@ -4,7 +4,84 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:57 UK):** Brighton 4 Ipswich 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.76-0.52, the market's 2.83-0.98. The live trader: 3 positions on this game (3 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£13.93. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 16:05 UK)
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 4 times; the shadows stood aside each time.
+**Final:** Brighton 4 Ipswich 0 (Betfair's Correct Score at the last look: 4-0). Goals at minutes: 35 Brighton, 58 Brighton, 67 Brighton, 81 Brighton.
+**Our expected goals v the score v the market:** ours 1.76-0.52 (total 2.28), the market's 2.83-0.98 (total 3.81), real goals 4-0 (4). The market was nearer the real total in this one game.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Brighton v Ipswich, Staged First Goal, in 1.28, out 1.12, 16.4 min, +£9.91, market would take £334
+- Brighton v Ipswich, Staged Over 2.5 At 10-20-30, in 1.88, out 1.53, 16.4 min, +£3.71, market would take £117
+- Brighton v Ipswich, Lay Under 2.5 Out At 60, in 2.14, out 2.78, 16.6 min, +£11.26, market would take £971
+- Brighton v Ipswich, both ways, shadow: over 0.5 goals, in 1.07, out 1.08, 6.3 min, -£0.46 (not counted)
+- Brighton v Ipswich, both ways, shadow: over 0.5 goals, in 1.08, out 1.08, 1.2 min, +£-0.00 (not counted)
+- Brighton v Ipswich, both ways, shadow: over 0.5 goals, in 1.09, out won, 3.3 min, +£4.41 (not counted)
+- Brighton v Ipswich, both ways, shadow: over 1.5 goals, in 1.22, out 1.25, 3.6 min, -£1.20 (not counted)
+- Brighton v Ipswich, both ways, shadow: over 1.5 goals, in 1.31, out won, 4.5 min, +£15.19 (not counted)
+- Brighton v Ipswich, both ways, shadow: over 2.5 goals, in 1.5, out 1.55, 1.7 min, -£1.61 (not counted)
+- Brighton v Ipswich, both ways, shadow: over 3.5 goals, in 1.79, out 1.88, 1.6 min, -£2.40 (not counted)
+**THE STACK, this game:** all plans +£24.88 on paper (3 positions): counted +£24.88 (3), watching +£0.00 (0, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£24.88; +£9.93 at the paper bank's 1% of £979 per trade's worst case. One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 49 minutes, a goal followed within 10 minutes in 25; quiet in 3 minutes, it stayed quiet for the next 10 in 3. Average 10-minute chance: ours 28%, the price's 31%.
+**Both ways:** minutes with the no-goal side on 13, the goal side on 15, the price fair 25, no reading 19. Shadow profit: no-goal side +£0.00, goal side +£13.93.
+**Peter's question, this game:** money one way (the goal side): the no-goal side +£0.00 in 13 minutes on, the goal side +£13.93 in 15 minutes on. What stood in the way: our reading was not below the no-goal break-even, so it was no better than the price; the gap between back and lay plus commission put the no-goal break-even under the market's own chance.
+**What lost, why, and what would have changed it:**
+- both ways, shadow over 0.5 goals: -£0.46; why: reading turned. The other side would have made about +£0.46 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 1.5 goals: -£1.20; why: reading turned. The other side would have made about +£1.20 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 2.5 goals: -£1.61; why: reading turned. The other side would have made about +£1.61 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 3.5 goals: -£2.40; why: reading turned. The other side would have made about +£2.40 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT WATCH: the lost-state guard fired 4 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 2 shadow trade(s) were in and out inside 3 minutes and lost -£4.01: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 2.28, the market 3.81, the game had 4: the market was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 3 of 3 quiet minutes and the high reading was followed by a goal in 25 of 49; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 35% of the minutes; the shadows made +£0.00 (readings alone) and +£13.93 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 35': GOAL, Brighton. Just before it: reading HIGH, goal in 10 minutes ours 30% v the price 32%.
+- 58': GOAL, Brighton. Just before it: reading HIGH, goal in 10 minutes ours 30% v the price 32%.
+- 67': GOAL, Brighton. Just before it: reading HIGH, goal in 10 minutes ours 29% v the price 32%.
+- 81': GOAL, Brighton. Just before it: reading HIGH, goal in 10 minutes ours 26% v the price 32%.
+- 78': minute 78 (3-0). reading HIGH, goal in 10 minutes ours 26% v the price 32%. Then: a goal came at 81' (Brighton). (lesson FB-L03: 105 of 172 games agreed, holding)
+- 43'-43': the longest quiet spell (1 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 136 of 162 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS, full-time table** (quiet-minute pay per £50 | a goal | distance from the busy markets in steps | gap in steps | money waiting | shadow profit):
+- Over/Under 4.5 Goals: back Over 4.5 Goals at 13.00 | quiet minute -£3.57 | a goal +£145.94 | -4.9 steps from the busy markets | gap 2 | money £55 | shadow +£0.00
+- Goal Lines: back Over 5.5 at 55.00 | quiet minute -£4.86 | a goal +£261.55 | -5.3 steps from the busy markets | gap 3 | money £28 | shadow -£0.12
+- Both teams to Score?: back Yes at 4.60 | quiet minute -£1.04 | a goal +£46.20 | -3.5 steps from the busy markets | gap 2 | money £455 | shadow +£0.00
+- Correct Score: back 3 - 2 at 120.00 | quiet minute -£2.14 | a goal +£126.47 | -2.4 steps from the busy markets | gap 2 | money £17 | shadow +£0.00
+- Over/Under 3.5 Goals: back Over 3.5 Goals at 3.70 | quiet minute -£2.32 | a goal +£70.72 | -4.1 steps from the busy markets | gap 1 | money £140 | shadow +£0.00
+- Match Odds and Both teams to Score: back Brighton/Yes at 4.80 | quiet minute -£1.13 | a goal +£49.12 | -4.2 steps from the busy markets | gap 5 | money £409 | shadow +£0.00
+- Over/Under 5.5 Goals: back Over 5.5 Goals at 60.00 | quiet minute -£5.14 | a goal +£261.55 | -5.8 steps from the busy markets | gap 2 | money £2 | shadow +£0.00
+- Asian Handicap: back Brighton -1.5 at 1.12 | quiet minute -£0.17 | a goal +£0.70 | -1.5 steps from the busy markets | gap 5 | money £1 | shadow +£0.00
+- Double Chance: back Draw or Away at 65.00 | quiet minute - | a goal +£63.21 | -0.6 steps from the busy markets | gap 4 | money £2 | shadow +£0.00
+- Match Odds: back Brighton at 1.01 | quiet minute +£0.00 | a goal -£0.37 | -0.1 steps from the busy markets | gap 1 | money £8,033 | shadow +£0.00
+- Over/Under 2.5 Goals: back Under 2.5 Goals at 2.86 | quiet minute +£2.28 | a goal -£50.00 | -0.0 steps from the busy markets | gap 1 | money £15 | shadow +£0.00
+- Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £9,399 | shadow +£0.00
+- Shadow BOTH WAYS in the less obvious markets (not counted): 1 trades, -£0.12: back Over 2.25 (Goal Lines) 2.06->2.34 £1 -£0.12 (the side flipped)
+- Correct score: trailed the busy markets by about 0 s in quiet play; re-formed after goals in 0 s, 70 s; resting offers at the true price inside the gap: 23 placed, 17 would have been taken.
+- Peter's question (13:56), this game: the money was in neither (the less obvious markets lost on paper); the biggest stake the best one really took was £1. One game: not a result.
+
+**THE LESS OBVIOUS MARKETS, whole game rebuilt from the tape** (kick-off 14:00 to 16:05 UTC; 65 of 126 minutes priced; 53,528 rows from the diary's own feed, 230,374 from the main one-second stream). AFTER THE FACT: every minute before 14:00 UTC (the live section was down until then; see the note below). Per market, its best side each minute, averaged over the minutes it was open: value per £50 at the money really there | quiet-minute pay per £50 | a goal | distance from the busy markets in steps | gap in steps | money waiting (median) | live shadow profit:
+- Goal Lines: mostly back Over 5.5 | +£7.26 | -£2.08 | -£3.95 | 6.4 | 4.0 | £76 | -£0.12 | marked in 44 of 65 minutes
+- First Half Goals 2.5: mostly back Over 2.5 Goals | +£5.04 | -£2.50 | no goal while open | 6.5 | 2.5 | £46 | none | marked in 31 of 41 minutes
+- Over/Under 4.5 Goals: mostly back Over 4.5 Goals | +£4.77 | -£1.61 | -£6.93 | 5.8 | 1.7 | £86 | none | marked in 64 of 65 minutes
+- Over/Under 6.5 Goals: mostly back Over 6.5 Goals | +£3.53 | -£1.57 | no goal while open | 7.7 | 10.8 | £81 | none | marked in 12 of 53 minutes
+- Over/Under 5.5 Goals: mostly back Over 5.5 Goals | +£3.52 | -£1.62 | +£10.76 | 5.8 | 2.3 | £19 | none | marked in 52 of 64 minutes
+- First Half Goals 3.5: mostly back Over 3.5 Goals | +£3.43 | -£2.55 | no goal while open | 9.5 | 6.2 | £7 | none | marked in 19 of 28 minutes
+- Correct Score: mostly back Any Other Home Win | +£3.36 | -£1.05 | +£6.38 | 6.0 | 3.3 | £94 | none | marked in 47 of 65 minutes
+- Asian Handicap: mostly back Ipswich -0.5 | +£2.99 | -£0.90 | no goal while open | 5.6 | 6.2 | £74 | none | marked in 21 of 65 minutes
+- Half Time Score: mostly lay 1 - 0 | +£2.78 | -£0.98 | no goal while open | 6.2 | 4.7 | £37 | none | marked in 33 of 45 minutes
+- First Half Goals 1.5: mostly back Over 1.5 Goals | +£2.65 | -£0.98 | -£5.15 | 7.8 | 1.6 | £103 | none | marked in 35 of 45 minutes
+- Over/Under 3.5 Goals: mostly back Over 3.5 Goals | +£2.38 | -£0.97 | -£1.63 | 5.9 | 1.4 | £119 | none | marked in 62 of 65 minutes
+- Match Odds (busy market): mostly back Ipswich | +£1.65 | -£0.19 | no goal while open | 2.1 | 1.3 | £44 | none | marked in 30 of 65 minutes
+- Half Time: mostly back Ipswich | +£1.10 | -£0.59 | no goal while open | 4.5 | 3.9 | £51 | none | marked in 26 of 44 minutes
+- First Half Goals 0.5: mostly lay Under 0.5 Goals | +£1.08 | +£0.55 | no goal while open | 3.7 | 1.3 | £103 | none | marked in 23 of 34 minutes
+- Over/Under 2.5 Goals (busy market): mostly back Over 2.5 Goals | +£0.97 | -£0.10 | -£0.94 | 4.9 | 1.3 | £114 | none | marked in 57 of 65 minutes
+- Both teams to Score?: mostly back No | +£0.21 | -£0.04 | +£1.88 | 2.0 | 2.0 | £5 | none | marked in 14 of 65 minutes
+- Plain answer, this game, on real prices: the money was in the less obvious markets. Best less obvious market: Ipswich +1 (lay Draw), +£1.25 a minute on £50 after its goal costs; best busy market: Over/Under 0.5 Goals, +£0.40 a minute. The stake the best less obvious one would really have taken: £23 (the median money waiting at its price, capped at Peter's £50). Shadow trades, not counted: busy markets 7 trades +£13.93; less obvious 1 trades -£0.12 (live only from 14:00 UTC). The value column is our model's reading of the busy markets, not a fill; first-half markets lean on our first-half goal timing. One game is a question for the data, not a result (card FB-39).
+- Goals seen on the tape: 37.0' Brighton (1-0); None' Ipswich (0-0); 46.0' Brighton (1-0); 60.0' Brighton (2-0); 67.0' Brighton (3-0); 83.0' Brighton (4-0).
+
+**Bottom line (16:06 UK):** Brighton 4 Ipswich 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.76-0.52, the market's 2.83-0.98. The live trader: 3 positions on this game (3 counted, the rest watching only), +£24.88 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£13.93. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (15:57 UK, minute 98)
 **Score:** Brighton 4 Ipswich 0 (confirmed by Betfair's Correct Score and its goal-line markets)
