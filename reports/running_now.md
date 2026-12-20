@@ -160,3 +160,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 886 09:04 UTC 20 Dec: RAC-IP1 judged once for the 18 Dec gate (trader's fill engine, 20 golden, versions counted), data/finish/sports-trading.json, Friday email (way 3511) and nightly Trading email (17, 19 Dec) fixes; session alive: 1 | load: 9.06 8.80 8.41
 887 18:02 UTC 20 Dec: one-page case for racing place lag (gate re-checked from files after today's racing settles; page only, nothing turned on); waiting: 1
 888 19:38 UTC 20 Dec: refine football toward what pays (losers off counted by their own records, paying states weighted, quiet-skip test, new frozen plans), starts after the last game settles; waiting: 1
+889 19:38 UTC 20 Dec: wins-and-losses review added to tonight's refine job (win rate v the rate each plan needs, average win v loss, what wins had that losses did not, ten worst losses, daily line) | 888 waiting: 1
