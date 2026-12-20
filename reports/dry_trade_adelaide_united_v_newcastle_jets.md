@@ -4,23 +4,34 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (09:11 UK):** Adelaide United 0 Newcastle Jets 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.04-0.92, the market's 1.04-1.04. The live trader: 1 positions on this game (1 counted, the rest watching only), -£2.03 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.58. Both ways now: no trade: the price is fair.
+**Bottom line (09:12 UK):** Adelaide United 0 Newcastle Jets 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.05-0.94, the market's 1.07-1.07. The live trader: 1 positions on this game (1 counted, the rest watching only), -£1.84 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.58. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed under 0.5 goals at 5.60 (09:12 UK, minute 55)
+**Score:** Adelaide United 0 Newcastle Jets 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 28% (the price says 38%); Adelaide United quiet 7% (price 19%); Newcastle Jets normal 22% (price 19%). Reading 16 seconds old.
+**Form:** the form book has no row for this game
+**Our expected goals:** Adelaide United 1.05, Newcastle Jets 0.94 (score 0-0; the market's prices summed to 1.07 and 1.07 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.13; now -£1.84 if closed at the real price
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 5.60, £50.00; matched £50.00 backing under 0.5 goals at 5.60 (resting offer); open now +£0.00 at the real price. Game total -£0.58.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£2.80 a minute over the last 5 (10 ticks, 7.20 to 5.60); a goal would have cost -£50.00. The goal side lost £0.41 a minute in drift; a goal would have paid +£8.33. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 33 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£1.52 a minute over the last 5 (16 ticks, 2.38 to 2.06); a goal would have cost -£28.75. The goal side lost £1.26 a minute in drift; a goal would have paid +£20.89. Break-even: the no-goal side if a goal comes less than 35 in 100 in 10 minutes, the goal side if more than 38 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 36 times in 100; the market says 38%; we say 28%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 55' 28% v 38% (0-0)
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 55 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 16 s old).
+- The less obvious markets feed is late (47 s old): not shown, do nothing on it.
+  - Recording: all 25 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 25 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (09:12 UK, minute 55)
+**Score:** Adelaide United 0 Newcastle Jets 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 28% (the price says 38%); Adelaide United quiet 7% (price 19%); Newcastle Jets normal 22% (price 19%). Reading 10 seconds old.
+**Form:** the form book has no row for this game
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (09:11 UK, minute 54)
 **Score:** Adelaide United 0 Newcastle Jets 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 44%); Adelaide United normal 18% (price 22%); Newcastle Jets quiet 15% (price 22%). Reading 9 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Adelaide United 1.04, Newcastle Jets 0.92 (score 0-0; the market's prices summed to 1.04 and 1.04 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.13; now -£2.03 if closed at the real price
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 0.5 goals: in 1.16, out 1.21, -£0.06 (side flipped); rested an offer to back under 0.5 goals at 6.00, £50.00; pulled the offer on under 0.5 goals at 6.00 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 5.80, £50.00; pulled the offer on under 0.5 goals at 5.80 (markets suspended), nothing matched. Game total -£0.58.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£2.76 a minute over the last 5 (-35 ticks, 2.46 to 3.40); a goal would have cost ?. The goal side lost £1.50 a minute in drift; a goal would have paid +£18.72. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 44 in 100.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 44%; we say 34%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 53' 34% v 37% (0-0)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 54 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 9 s old).
-- The less obvious markets feed is late (488 s old): not shown, do nothing on it.
-  - Recording: all 32 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 25 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 0.5 goals: in 1.16, out 1.21, -£0.06 (side flipped) (09:09 UK, minute 52)
 **Score:** Adelaide United 0 Newcastle Jets 0 (confirmed by Betfair's Correct Score and its goal-line markets)
