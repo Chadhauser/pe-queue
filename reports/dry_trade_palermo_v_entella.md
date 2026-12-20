@@ -4,24 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:56 UK):** Palermo 2 Entella 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.87-0.32, the market's 0.85-0.30. The live trader: 2 positions on this game (2 counted, the rest watching only), -£9.92 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (16:57 UK):** Palermo 3 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.87-0.32, the market's 0.85-0.30. The live trader: 2 positions on this game (2 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: GOAL 3 to Palermo: Palermo 3-0 Entella (16:57 UK, minute 37)
+**Score:** Palermo 3 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 24% (the price says 41%); Palermo quiet 13% (price 32%); Entella normal 12% (price 9%). Reading 156 seconds old.
+**Fair price v market:** Palermo 100% v 99%, draw 0% v 1%, Entella 0% v 0%; over 3.5 goals 94% v 91%
+**Form:** the form book has no row for this game
+**Our expected goals:** Palermo 0.87, Entella 0.32 (score 3-0; the market's prices summed to 0.85 and 0.30 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 36' 29% v 42% (2-0) goal pending; 37' 24% v 39% goal pending
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 37 (Betfair clock, now); score 3-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 156 s old).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 24 open, 1 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (16:54 UK, minute 36)
 **Score:** Palermo 2 Entella 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **Goal signal, next 10 minutes:** total high 29% (the price says 42%); Palermo quiet 21% (price 33%); Entella normal 8% (price 10%). Reading 84 seconds old.
 **Fair price v market:** Palermo 98% v 96%, draw 2% v 4%, Entella 0% v 0%; over 2.5 goals 94% v 92%
-**Form:** the form book has no row for this game
-**Our expected goals:** Palermo 0.85, Entella 0.31 (score 2-0; the market's prices summed to 0.82 and 0.29 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back over 2.5 goals at 1.12, £50.00; pulled the offer on over 2.5 goals: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles). Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back over 2.5 goals at 1.12, £50.00; pulled the offer on over 2.5 goals: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles). Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 35' 30% v 43% (2-0)
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 28 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (16:53 UK, minute 35)
 **Score:** Palermo 2 Entella 0 (confirmed by Betfair's Correct Score and its goal-line markets)
