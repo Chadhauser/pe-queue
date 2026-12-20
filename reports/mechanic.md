@@ -55,3 +55,4 @@
 - 2026-12-20T02:25Z stale: replay873led - heartbeat_led was 247 min old (limit 60): stopped [none], restarted [FAILED]
 - 2026-12-20T03:25Z stale: replay873led - heartbeat_led was 307 min old (limit 60): stopped [none], restarted [FAILED]
 - 2026-12-20T03:40Z stale: papertrader - trades_today.md was 92 min old (limit 90): stopped [3474158 ], restarted [3648835 ]
+- 2026-12-20T04:25Z stale: replay873led - heartbeat_led was 367 min old (limit 60): stopped [none], restarted [FAILED]
