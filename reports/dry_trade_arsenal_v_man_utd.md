@@ -4,42 +4,47 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:49 UK):** Arsenal 3 Man Utd 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.12-0.51, the market's 1.29-0.57. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£1.11, both ways -£19.51. Both ways now: no reading.
+**Bottom line (17:51 UK):** Arsenal 3 Man Utd 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.12-0.51, the market's 1.29-0.57. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£1.11, both ways -£19.51. Both ways now: no reading.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (17:49 UK, minute 57)
+### WHAT CHANGED: less obvious market newly marked: back Over 7.5 (Goal Lines) (17:50 UK, minute 59)
 **Score:** Arsenal 3 Man Utd 2 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 43% (the price says ?); Arsenal no reading 30% (price ?); Man Utd no reading 12% (price ?). Reading 145 seconds old.
-**Fair price v market:** Arsenal 82% v 80%, draw 15% v 15%, Man Utd 4% v 4%
+**Goal signal, next 10 minutes:** total high 42% (the price says ?); Arsenal no reading 29% (price ?); Man Utd no reading 14% (price ?). Reading 144 seconds old.
+**Fair price v market:** Arsenal 82% v 82%, draw 15% v 15%, Man Utd 3% v 4%
 **Form:** the form book has no row for this game
-**Our expected goals:** Arsenal 1.05, Man Utd 0.47 (score 3-2; the market's prices summed to 1.29 and 0.57 over the same minutes)
+**Our expected goals:** Arsenal 1.12, Man Utd 0.51 (score 3-2; the market's prices summed to 1.29 and 0.57 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£1.11.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£19.51.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 59' ? v ? (3-2); 53' 33% v ?; 60' ? v ?; 61' ? v ?; 55' 43% v ?; 63' ? v ?; 57' 43% v ?
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 57 (Betfair clock, now); score 3-2 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 146 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 59' 42% v ? (3-2)
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 59 (Betfair clock, now); score 3-2 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 144 s old).
   - Recording: all 61 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 23 open, 15 suspended now). Not recordable in play (17, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Match Specials, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 3 - 2 (current score): back/lay 4.10/4.20 now, 5.10/5.20 5 minutes ago; one quiet minute +£2.33 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £1 at our resting price, £207 to take; should be 4.16 from the busy markets (behind by 0 steps).
+  - Correct score 3 - 2 (current score): back/lay 4.10/4.30 now, 4.80/4.90 5 minutes ago; one quiet minute +£1.37 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £785 at our resting price, £131 to take; should be 4.23 from the busy markets (behind by 0 steps).
   - Correct score 4 - 2 (Arsenal scores next): no live price.
-  - Correct score 3 - 3 (Man Utd scores next): back/lay 7.80/8.20 now, 9.80/10.00 5 minutes ago; one quiet minute +£2.15 per £50 backed; a goal now -£21.40; gap 2 steps; money waiting £393 at our resting price, £76 to take; should be 8.22 from the busy markets (behind by 1 steps).
+  - Correct score 3 - 3 (Man Utd scores next): back/lay 8.00/8.20 now, 9.20/9.40 5 minutes ago; one quiet minute +£1.43 per £50 backed; a goal now -£18.51; gap 1 steps; money waiting £3 at our resting price, £443 to take; should be 8.67 from the busy markets (behind by 3 steps).
   - Is correct score behind? In quiet play it trails the busy markets by about 20 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s, 0 s, 0 s, 0 s. Offers rested at the true price inside the gap: 6 placed, 5 would have been taken.
   - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 7.5 Goals: back Over 7.5 Goals at 6.40: +£4.26 on £50 (+8.5p per £1), quiet minute -£2.42, gap 1 steps, money £114, implied 5.80**
-    - **Over/Under 8.5 Goals: back Over 8.5 Goals at 22.00: +£1.10 on £5 (+22.0p per £1), quiet minute -£3.48, gap 1 steps, money £5, implied 17.69**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 2.48: +£1.04 on £50 (+2.1p per £1), quiet minute -£1.51, gap 2 steps, money £53, implied 2.40**
-    - **Correct Score: back Any Other Draw at 34.00: +£0.89 on £50 (+1.8p per £1), quiet minute +£0.00, gap 1 steps, money £113, implied 32.76**
-    - **Goal Lines: back Over 6.5 at 2.46: +£0.64 on £50 (+1.3p per £1), quiet minute -£1.43, gap 3 steps, money £171, implied 2.40**
-    - **Man Utd Over/Under 2.5 Goals: back Over 2.5 Goals at 2.56: +£0.17 on £50 (+0.3p per £1), quiet minute +£2.36, gap 7 steps, money £641, implied 2.52**
-    - Double Chance: back Home or Draw at 1.04: -£0.01 on £3 (-0.5p per £1), quiet minute -£0.10, gap 1 steps, money £3, implied 1.04
-    - Arsenal +2: lay Arsenal +2 at 1.01: -£0.02 on £5 (-0.3p per £1), quiet minute -, gap - steps, money £5, implied 1.01
-    - Match Odds: back Man Utd at 24.00: -£0.05 on £25 (-0.2p per £1), quiet minute +£1.96, gap 1 steps, money £25, implied 23.59
-    - Asian Handicap: back Man Utd -0.5 at 24.00: -£0.11 on £50 (-0.2p per £1), quiet minute -, gap - steps, money £137, implied 23.59
-    - Man Utd +1: lay Arsenal -1 at 2.28: -£0.12 on £10 (-1.3p per £1), quiet minute +£1.47, gap 4 steps, money £10, implied 2.28
-    - Half Time/Full Time: back Arsenal/Man Utd at 21.00: -£0.25 on £2 (-12.7p per £1), quiet minute +£25.48, gap 4 steps, money £2, implied 23.59
-  - Break-even, lay Odd (Total Goals Odd/Even): pays if a goal comes more than 8 in 100; the market says 31 in 100; we say 43 in 100.
-  - Break-even, back Even (Total Goals Odd/Even): pays if a goal comes more than 12 in 100; the market says 31 in 100; we say 43 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: lay Odd (Total Goals Odd/Even) at 1.86 for £50, £979 queued ahead, £0 matched; last trade: back Under 3.25 (Goal Lines) 2.01 out 2.1 -£0.25 (the side flipped). Running total -£0.25 on 1 trades.
+    - **Over/Under 8.5 Goals: back Over 8.5 Goals at 24.00: +£5.72 on £15 (+38.0p per £1), quiet minute -£3.85, gap 2 steps, money £15, implied 17.06**
+    - **Over/Under 7.5 Goals: back Over 7.5 Goals at 6.80: +£4.92 on £27 (+18.2p per £1), quiet minute -£2.43, gap 1 steps, money £27, implied 5.65**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 2.52: +£2.62 on £50 (+5.2p per £1), quiet minute -£1.40, gap 3 steps, money £55, implied 2.37**
+    - **Goal Lines: back Over 6.5 at 2.48: +£1.79 on £50 (+3.6p per £1), quiet minute -£1.24, gap 5 steps, money £770, implied 2.37**
+    - **Correct Score: back Any Other Draw at 36.00: +£1.22 on £50 (+2.4p per £1), quiet minute -£0.53, gap 1 steps, money £98, implied 34.46**
+    - **Match Odds: back Man Utd at 28.00: +£0.58 on £10 (+5.9p per £1), quiet minute +£0.00, gap 1 steps, money £10, implied 25.93**
+    - Arsenal +2: lay Arsenal +2 at 1.01: -£0.02 on £5 (-0.4p per £1), quiet minute -, gap - steps, money £5, implied 1.01
+    - Man Utd Over/Under 2.5 Goals: back Over 2.5 Goals at 2.58: -£0.20 on £13 (-1.6p per £1), quiet minute +£0.98, gap 21 steps, money £13, implied 2.59
+    - Over/Under 5.5 Goals: back Over 5.5 Goals at 1.31: -£0.22 on £50 (-0.4p per £1), quiet minute -£0.45, gap 1 steps, money £246, implied 1.31
+    - Half Time/Full Time: back Arsenal/Man Utd at 22.00: -£0.34 on £2 (-16.8p per £1), quiet minute +£11.76, gap 3 steps, money £2, implied 25.93
+    - Asian Handicap: lay Arsenal -1.5 at 2.20: -£0.38 on £23 (-1.7p per £1), quiet minute +£0.80, gap 6 steps, money £23, implied 2.19
+    - Man Utd +1: lay Arsenal -1 at 2.28: -£0.51 on £10 (-5.3p per £1), quiet minute +£0.25, gap 17 steps, money £10, implied 2.19
+  - Break-even, back Over 7.5 (Goal Lines): pays if a goal comes more than 13 in 100; the market says 33 in 100; we say 42 in 100.
+  - Break-even, lay Under 6.75 (Goal Lines): pays if a goal comes more than 16 in 100; the market says 33 in 100; we say 42 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Over 7.5 (Goal Lines) at 8.23 for £50, £250 queued ahead, £0 matched; last trade: back Under 3.25 (Goal Lines) 2.01 out 2.1 -£0.25 (the side flipped). Running total -£0.25 on 1 trades.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (17:49 UK, minute 57)
+**Score:** Arsenal 3 Man Utd 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 43% (the price says ?); Arsenal no reading 30% (price ?); Man Utd no reading 12% (price ?). Reading 145 seconds old.
+**Fair price v market:** Arsenal 82% v 80%, draw 15% v 15%, Man Utd 4% v 4%
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (17:44 UK, minute 59)
 **Score:** Arsenal 3 Man Utd 2 (confirmed by Betfair's Correct Score and its goal-line markets)
