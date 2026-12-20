@@ -1,5 +1,5 @@
-T1 DRY RUN, no real money (£0 real; the switch is off, nothing can be sent). If the dry orders had been real £2 bets: -£63.78 on 239 settled (2% commission; the paper trial's own £ is in trial_today.md).
-Started 30 Nov 13:40 UK, running 475.5 h of 48 h - 2 DAYS DONE. Compared up to 08:51 UK (the trial writes its orders up to 10 minutes late).
+T1 DRY RUN, no real money (£0 real; the switch is off, nothing can be sent). If the dry orders had been real £2 bets: -£65.78 on 240 settled (2% commission; the paper trial's own £ is in trial_today.md).
+Started 30 Nov 13:40 UK, running 476.5 h of 48 h - 2 DAYS DONE. Compared up to 09:51 UK (the trial writes its orders up to 10 minutes late).
 
 **Matched 0 of 2084** (same market, same team, back, price within one tick, same moment). Trial order with no dry order: 0. Dry order with no trial order: 2084. Both, but different: 0.
 
@@ -16,13 +16,13 @@ Why the others differ (count, cause):
 | 20 Dec 05:58 | 1.267079383 | - | Central Coast Mariners (W) 2.34 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 20 Dec 06:58 | 1.267079166 | - | Wofoo Tai Po 1.92 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 20 Dec 07:28 | 1.267095194 | - | South China 2.12 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 20 Dec 08:28 | 1.267085425 | - | PSPS Pekanbaru 1.49 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 20 Dec 08:28 | 1.267080501 | - | Persib Bandung 1.72 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 20 Dec 08:28 | 1.267080391 | - | Bhayangkara FC 2.22 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 20 Dec 08:28 | 1.267079771 | - | Kitchee SC 1.20 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 20 Dec 08:28 | 1.267080391 | - | Bhayangkara FC 2.22 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 20 Dec 08:28 | 1.267085425 | - | PSPS Pekanbaru 1.49 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 20 Dec 08:43 | 1.267079918 | - | Kuching FA 2.64 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 
 The placer's own limits (with the switch imagined on): 243 of 2084 dry orders passed every limit; 1841 were stopped by a limit: 1690 x stopped for #: daily loss limit # reached at row #; 131 x checked # s from the decision moment; 20 x settled loss # # open orders # # this # = # (limit #).
 Would send with the switch as it is: 0 (it must be 0: REAL_MONEY_OFF is present, there is no ON file, the gate is empty, the control row is off).
 
-Written 20 Dec 09:11 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
+Written 20 Dec 10:11 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
