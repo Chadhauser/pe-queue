@@ -4,27 +4,40 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:58 UK):** Alaves 1 Elche 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.97-0.46, the market's 1.45-0.87. The live trader: 6 positions on this game (5 counted, the rest watching only), +£78.08 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.51, both ways -£4.33. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 82% against the market's 99%).
+**Bottom line (18:59 UK):** Alaves 2 Elche 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.97-0.48, the market's 1.47-0.89. The live trader: 6 positions on this game (5 counted, the rest watching only), +£79.84 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.51, both ways -£4.33. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.65, out won, +£0.00 (settled by Betfair); GOAL 2 to Alaves: Alaves 2-0 Elche (18:59 UK, minute 71)
+**Score:** Alaves 2 Elche 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 20% (the price says 26%); Alaves quiet 3% (price 14%); Elche high 17% (price 13%). Reading 32 seconds old.
+**Fair price v market:** Alaves 98% v 98%, draw 1% v 2%, Elche 0% v 0%; over 2.5 goals 36% v 49%
+**Form:** the form book has no row for this game
+**Our expected goals:** Alaves 0.97, Elche 0.48 (score 2-0; the market's prices summed to 1.47 and 0.89 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.27; now no price if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.27; now no price if closed at the real price
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.51.
+**BOTH WAYS shadow trader (not counted):** out of over 1.5 goals: in 1.65, out won, +£0.00 (settled by Betfair). Game total -£4.33.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid -£3.42 a minute over the last 5 (-67 ticks, 1.29 to 1.96); a goal would have cost ?. The goal side made £11.46 a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than never.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 30%; we say 20%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 71 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 32 s old).
+  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 31 open, 17 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume (18:59 UK, minute 71)
+**Score:** Alaves 1 Elche 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total normal 20% (the price says 30%); Alaves quiet 3% (price 17%); Elche high 17% (price 13%). Reading 24 seconds old.
+**Fair price v market:** Alaves 83% v 98%, draw 15% v 2%, Elche 2% v 0%; over 1.5 goals 46% v 55%
+
+### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (18:59 UK, minute 70)
+**Score:** Alaves 1 Elche 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 82% against the market's 99%).
+**Goal signal, next 10 minutes:** total normal 25% (the price says 29%); Alaves normal 17% (price 16%); Elche quiet 8% (price 13%). Reading 69 seconds old.
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 82% against the market's 97% (18:58 UK, minute 69)
 **Score:** Alaves 1 Elche 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 82% against the market's 97%).
 **Goal signal, next 10 minutes:** total normal 24% (the price says 28%); Alaves normal 17% (price 16%); Elche quiet 7% (price 12%). Reading 64 seconds old.
-**Fair price v market:** Alaves 82% v 97%, draw 16% v 14%, Elche 3% v 1%; over 1.5 goals 49% v 55%
-**Form:** the form book has no row for this game
-**Our expected goals:** Alaves 0.95, Elche 0.45 (score 1-0; the market's prices summed to 1.43 and 0.86 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.27; now no price if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.27; now no price if closed at the real price
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.51.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£4.33.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.18 a minute over the last 5 (14 ticks, 2.60 to 2.32); a goal would have cost -£50.00. The goal side lost £0.68 a minute in drift; a goal would have paid +£31.36. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 18 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.63 a minute over the last 5 (8 ticks, 1.32 to 1.24); a goal would have cost -£21.55. The goal side lost £2.18 a minute in drift; a goal would have paid +£70.72. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 19 times in 100; the market says 30%; we say 24%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed) (rule 38).
-  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 31 open, 18 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Even (Total Goals Odd/Even); less obvious market newly marked: lay Odd (Total Goals Odd/Even) (18:58 UK, minute 69)
 **Score:** Alaves 1 Elche 0 (confirmed by Betfair's Correct Score and its goal-line markets)
