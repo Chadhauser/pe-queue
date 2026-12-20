@@ -4,45 +4,50 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:23 UK):** FC Vaduz 1 Lugano 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.47-1.35, the market's 1.12-1.81. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 56% against the market's 28%; our fair price for the away is 16% against the market's 41%).
+**Bottom line (14:24 UK):** FC Vaduz 1 Lugano 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.47-1.39, the market's 1.14-1.85. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 56% against the market's 27%; our fair price for the away is 16% against the market's 42%).
+
+### WHAT CHANGED: less obvious market newly marked: lay Under 5.5 (Goal Lines) (14:24 UK, minute 61)
+**Score:** FC Vaduz 1 Lugano 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 56% against the market's 27%; our fair price for the away is 16% against the market's 42%).
+**Goal signal, next 10 minutes:** total high 35% (the price says 46%); FC Vaduz quiet 4% (price 16%); Lugano normal 30% (price 30%). Reading 98 seconds old.
+**Fair price v market:** FC Vaduz 56% v 27%, draw 28% v 31%, Lugano 16% v 42%; over 1.5 goals 74% v 86%
+**Form:** the form book has no row for this game
+**Our expected goals:** FC Vaduz 0.47, Lugano 1.39 (score 1-0; the market's prices summed to 1.14 and 1.85 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.96 a minute over the last 5 (7 ticks, 8.40 to 7.00); a goal would have cost -£50.00. The goal side lost £0.25 a minute in drift; a goal would have paid +£7.35. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.29 a minute over the last 5 (15 ticks, 2.58 to 2.28); a goal would have cost -£31.57. The goal side lost £0.78 a minute in drift; a goal would have paid +£19.52. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 29 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 28 times in 100; the market says 45%; we say 35%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 61' 35% v 45% (1-0)
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 61 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 98 s old).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 0 (current score): back/lay 7.00/7.20 now, 8.40/8.60 5 minutes ago; one quiet minute +£1.91 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £33 at our resting price, £10 to take; should be 6.89 from the busy markets (behind by 1 steps).
+  - Correct score 2 - 0 (FC Vaduz scores next): back/lay 22.00/24.00 now, 24.00/25.00 5 minutes ago; one quiet minute +£0.41 per £50 backed; a goal now -£28.49; gap 2 steps; money waiting £5 at our resting price, £36 to take; should be 25.17 from the busy markets (behind by 2 steps).
+  - Correct score 1 - 1 (Lugano scores next): back/lay 4.00/4.10 now, 4.40/4.60 5 minutes ago; one quiet minute +£1.20 per £50 backed; a goal now -£23.93; gap 1 steps; money waiting £148 at our resting price, £11 to take; should be 4.16 from the busy markets (behind by 1 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 110 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 27 s. Offers rested at the true price inside the gap: 11 placed, 5 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Goal Lines: back Over 4.5 at 8.80: +£5.56 on £43 (+12.9p per £1), quiet minute -£2.50, gap 4 steps, money £43, implied 7.66**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 9.00: +£4.50 on £29 (+15.4p per £1), quiet minute -£2.34, gap 2 steps, money £29, implied 7.66**
+    - **Correct Score: back Any Other Away Win at 14.00: +£2.75 on £14 (+19.1p per £1), quiet minute -£2.33, gap 2 steps, money £14, implied 11.54**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 90.00: +£2.60 on £10 (+25.1p per £1), quiet minute -, gap - steps, money £10, implied 70.50**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 3.55: +£2.49 on £38 (+6.6p per £1), quiet minute -£1.25, gap 1 steps, money £38, implied 3.28**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 30.00: +£0.74 on £2 (+37.1p per £1), quiet minute -£2.94, gap 2 steps, money £2, implied 21.46**
+    - **Asian Handicap: lay FC Vaduz +1.75 at 1.15: +£0.49 on £50 (+1.0p per £1), quiet minute -£0.27, gap 3 steps, money £219, implied 1.17**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 1.76: +£0.15 on £50 (+0.3p per £1), quiet minute -£0.79, gap 2 steps, money £83, implied 1.74**
+    - Match Odds: lay The Draw at 3.30: -£0.06 on £50 (-0.1p per £1), quiet minute -£0.62, gap 1 steps, money £99, implied 3.34
+    - Over/Under 1.5 Goals: lay Over 1.5 Goals at 1.17: -£0.16 on £50 (-0.3p per £1), quiet minute +£0.25, gap 1 steps, money £119, implied 1.17
+    - Draw no Bet: back Lugano at 1.64: -£0.18 on £22 (-0.8p per £1), quiet minute -£1.03, gap 11 steps, money £22, implied 1.65
+    - Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.01: -£0.31 on £50 (-0.6p per £1), quiet minute -, gap - steps, money £1,411, implied 1.00
+  - Break-even, back Draw/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals): pays if a goal comes less than 58 in 100; the market says 43 in 100; we say 35 in 100.
+  - Break-even, back Odd (Total Goals Odd/Even): pays if a goal comes less than 56 in 100; the market says 43 in 100; we say 35 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Draw/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals) at 4.2 for £50, £112 queued ahead, £0 matched; last trade: back Under 1.5 Goals (First Half Goals 1.5) 1.2 out 1.35 -£0.38 (the side flipped). Running total -£0.39 on 2 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: lay Odd (Total Goals Odd/Even); goal signal 41% crossed above the no-goal side's break-even (28%) (14:22 UK, minute 60)
 **Score:** FC Vaduz 1 Lugano 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 56% against the market's 28%; our fair price for the away is 16% against the market's 41%).
 **Goal signal, next 10 minutes:** total high 41% (the price says 44%); FC Vaduz quiet 4% (price 15%); Lugano high 37% (price 29%). Reading 126 seconds old.
-**Fair price v market:** FC Vaduz 56% v 28%, draw 28% v 31%, Lugano 16% v 41%; over 1.5 goals 75% v 85%
-**Form:** the form book has no row for this game
-**Our expected goals:** FC Vaduz 0.47, Lugano 1.35 (score 1-0; the market's prices summed to 1.12 and 1.81 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.91 a minute over the last 5 (7 ticks, 8.60 to 7.20); a goal would have cost -£50.00. The goal side lost £0.26 a minute in drift; a goal would have paid +£6.86. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.25 a minute over the last 5 (15 ticks, 2.66 to 2.36); a goal would have cost -£31.53. The goal side lost £0.74 a minute in drift; a goal would have paid +£18.85. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 28 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 28 times in 100; the market says 45%; we say 41%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 60' 41% v 45% (1-0)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 60 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 127 s old).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 6.80/7.20 now, 8.00/8.40 5 minutes ago; one quiet minute +£1.63 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £94 at our resting price, £9 to take; should be 6.96 from the busy markets (behind by 0 steps).
-  - Correct score 2 - 0 (FC Vaduz scores next): back/lay 23.00/24.00 now, 25.00/26.00 5 minutes ago; one quiet minute +£0.82 per £50 backed; a goal now -£31.83; gap 1 steps; money waiting £31 at our resting price, £7 to take; should be 23.49 from the busy markets (behind by 0 steps).
-  - Correct score 1 - 1 (Lugano scores next): back/lay 3.95/4.10 now, 4.50/4.70 5 minutes ago; one quiet minute +£1.43 per £50 backed; a goal now -£23.65; gap 2 steps; money waiting £164 at our resting price, £26 to take; should be 4.23 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 70 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 27 s. Offers rested at the true price inside the gap: 11 placed, 5 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Goal Lines: back Over 4.5 at 9.00: +£7.19 on £43 (+16.9p per £1), quiet minute -£2.29, gap 3 steps, money £43, implied 7.56**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 27.00: +£5.41 on £21 (+25.5p per £1), quiet minute -£3.12, gap 4 steps, money £21, implied 21.09**
-    - **Correct Score: back 2 - 3 at 34.00: +£2.14 on £42 (+5.1p per £1), quiet minute -, gap 3 steps, money £42, implied 31.73**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 80.00: +£1.59 on £12 (+13.7p per £1), quiet minute -, gap - steps, money £12, implied 68.98**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 3.55: +£1.30 on £17 (+7.5p per £1), quiet minute -£1.53, gap 1 steps, money £17, implied 3.26**
-    - **Over/Under 2.5 Goals: lay Under 2.5 Goals at 2.30: +£0.84 on £50 (+1.7p per £1), quiet minute -£1.49, gap 1 steps, money £60, implied 2.37**
-    - **Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.13: +£0.84 on £50 (+1.7p per £1), quiet minute -£0.36, gap 1 steps, money £305, implied 1.15**
-    - **Match Odds and Over/Under 2.5 Goals: back Draw/Over 2.5 Goals at 16.50: +£0.31 on £31 (+1.0p per £1), quiet minute -£8.59, gap 38 steps, money £31, implied 16.03**
-    - **Match Odds: lay The Draw at 3.30: +£0.03 on £50 (+0.1p per £1), quiet minute -£0.62, gap 1 steps, money £155, implied 3.35**
-    - Both teams to Score?: back Yes at 1.24: -£0.09 on £27 (-0.3p per £1), quiet minute -£0.40, gap 2 steps, money £27, implied 1.24
-    - Asian Handicap: lay FC Vaduz +2.25 at 1.08: -£0.09 on £50 (-0.2p per £1), quiet minute +£0.09, gap 2 steps, money £221, implied 1.08
-    - Draw no Bet: back FC Vaduz at 2.42: -£0.21 on £10 (-2.1p per £1), quiet minute +£0.20, gap 23 steps, money £10, implied 2.46
-  - Break-even, lay Odd (Total Goals Odd/Even): pays if a goal comes more than 13 in 100; the market says 43 in 100; we say 41 in 100.
-  - Break-even, lay Under 5.5 (Goal Lines): pays if a goal comes more than 16 in 100; the market says 43 in 100; we say 41 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: lay Odd (Total Goals Odd/Even) at 1.9 for £50, £181 queued ahead, £0 matched; last trade: back Under 1.5 Goals (First Half Goals 1.5) 1.2 out 1.35 -£0.38 (the side flipped). Running total -£0.39 on 2 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Over 3.75 (Goal Lines); less obvious market newly marked: back Odd (Total Goals Odd/Even) (14:21 UK, minute 58)
 **Score:** FC Vaduz 1 Lugano 0 (confirmed by Betfair's Correct Score and its goal-line markets)
