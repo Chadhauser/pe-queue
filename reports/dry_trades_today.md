@@ -6,7 +6,7 @@
 
 ## Live
 
-- **Adelaide United 0-0 Newcastle Jets**, 45'. Expected goals ours 1.57 v market 1.67 v goals 0. Open: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) (Over 0.5 Goals, -£0.43); readings alone flat. Game: plans -£0.43 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_adelaide_united_v_newcastle_jets.md)
+- **Adelaide United 0-0 Newcastle Jets**, 46'. Expected goals ours 1.62 v market 1.71 v goals 0. Open: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) (Over 0.5 Goals, -£0.43); readings alone flat. Game: plans -£0.43 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_adelaide_united_v_newcastle_jets.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -14,4 +14,4 @@
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off)
 
-_Rebuilt 09:03:04 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 09:03:46 UK on a change in any game. Plans and readings alone are kept apart and never added._
