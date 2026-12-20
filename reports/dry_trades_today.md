@@ -1,14 +1,15 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 21:24 UK: PLANS +£139.44 counted, +£557.88 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£37.62.** At the £50 cap, a month of days like this so far: plans counted +£4,183.20, readings alone -£1,128.60 (one day: not a monthly rate). Games: 2 live, 0 about to start, 30 finished, 0 still to come.
+**Day's paper total, 21:25 UK: PLANS +£139.44 counted, +£555.27 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£37.62.** At the £50 cap, a month of days like this so far: plans counted +£4,183.20, readings alone -£1,128.60 (one day: not a monthly rate). Games: 2 live, 0 about to start, 30 finished, 0 still to come.
 
 **Before the game shows anything: -£111.76 (39 trades, 23 games) | Waits for what the game does: +£453.96 (61 trades, 25 games) | Readings alone: -£37.62 (19 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **Atalanta 2-2 Napoli**, 79'. Expected goals ours 2.81 v market 3.51 v goals 4. Open: no plan open; readings alone flat. Game: plans +£4.30 counted, +£0.00 watching; readings alone +£2.58. [page](dry_trade_atalanta_v_napoli.md)
+- **Atalanta 2-2 Napoli**, 80'. Expected goals ours 2.84 v market 3.55 v goals 4. Open: Late Goal 80 Next Line (Over 4.5 Goals, -£2.61, watching); readings alone flat. Game: plans +£4.30 counted, -£2.61 watching; readings alone +£2.58. [page](dry_trade_atalanta_v_napoli.md)
+  **BY HAND NOW (2 s old): GET IN: BACK Over 4.5 Goals at 2.18 (Late Goal 80 Next Line)**
 
-- **Deportivo 0-1 Real Madrid (goal pending)**, 66'. Expected goals ours 2.35 v market 3.10 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone -£1.00. [page](dry_trade_deportivo_v_real_madrid.md)
+- **Deportivo 0-2 Real Madrid**, 67'. Expected goals ours 2.39 v market 3.14 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone -£1.00. [page](dry_trade_deportivo_v_real_madrid.md)
 
 ## Finished
 
@@ -74,4 +75,4 @@
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 21:24:40 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 21:25:37 UK on a change in any game. Plans and readings alone are kept apart and never added._
