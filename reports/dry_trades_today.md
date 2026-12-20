@@ -1,28 +1,28 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 15:02 UK: PLANS +£112.12 counted, +£423.26 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£1.31.** At the £50 cap, a month of days like this so far: plans counted +£3,363.60, readings alone +£39.30 (one day: not a monthly rate). Games: 9 live, 1 about to start, 7 finished, 15 still to come.
+**Day's paper total, 15:03 UK: PLANS +£112.90 counted, +£423.20 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£1.31.** At the £50 cap, a month of days like this so far: plans counted +£3,387.00, readings alone +£39.30 (one day: not a monthly rate). Games: 9 live, 1 about to start, 7 finished, 15 still to come.
 
 **Before the game shows anything: +£70.92 (7 trades, 5 games) | Waits for what the game does: +£350.61 (10 trades, 7 games) | Readings alone: +£1.31 (3 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **Feyenoord 1-3 FC Twente**, 71'. Expected goals ours 2.11 v market 2.36 v goals 4. Open: no plan open; readings alone flat. Game: plans +£43.28 counted, -£49.76 watching; readings alone +£0.00. [page](dry_trade_feyenoord_v_fc_twente.md)
+- **Feyenoord 1-3 FC Twente**, 72'. Expected goals ours 2.14 v market 2.41 v goals 4. Open: no plan open; readings alone flat. Game: plans +£43.28 counted, -£49.82 watching; readings alone +£0.00. [page](dry_trade_feyenoord_v_fc_twente.md)
 
-- **Torino 1-0 Cagliari**, 45'. Expected goals ours 0.65 v market 0.97 v goals 1. Open: no plan open; readings alone flat. Game: plans +£5.54 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_torino_v_cagliari.md)
+- **Torino 1-0 Cagliari**, 47'. Expected goals ours 0.65 v market 1.03 v goals 1. Open: no plan open; readings alone flat. Game: plans +£5.97 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_torino_v_cagliari.md)
 
-- **Brighton 1-0 Ipswich**, 45'. Expected goals ours 0.87 v market 1.95 v goals 1. Open: no plan open; readings alone flat. Game: plans +£3.35 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_brighton_v_ipswich.md)
+- **Brighton 1-0 Ipswich**, 48'. Expected goals ours 0.87 v market 2.07 v goals 1. Open: no plan open; readings alone flat. Game: plans +£4.34 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_brighton_v_ipswich.md)
 
-- **Venezia 1-1 AC Monza**, 45'. Expected goals ours 0.70 v market 1.25 v goals 2. Open: no plan open; readings alone flat. Game: plans -£5.54 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_venezia_v_ac_monza.md)
+- **Venezia 1-1 AC Monza**, 47'. Expected goals ours 0.70 v market 1.30 v goals 2. Open: no plan open; readings alone flat. Game: plans -£5.02 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_venezia_v_ac_monza.md)
 
-- **Nottm Forest 1-0 Everton**, 47'. Expected goals ours 0.63 v market 1.69 v goals 1. Open: no plan open; readings alone flat. Game: plans +£3.02 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_nottm_forest_v_everton.md)
+- **Nottm Forest 1-0 Everton**, 48'. Expected goals ours 0.63 v market 1.73 v goals 1. Open: no plan open; readings alone flat. Game: plans +£3.02 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_nottm_forest_v_everton.md)
 
-- **Sunderland 0-2 Crystal Palace**, 47'. Expected goals ours 0.50 v market 1.37 v goals 2. Open: no plan open; readings alone flat. Game: plans +£4.64 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_sunderland_v_crystal_palace.md)
+- **Sunderland 0-2 Crystal Palace**, 48'. Expected goals ours 0.50 v market 1.40 v goals 2. Open: no plan open; readings alone flat. Game: plans +£3.98 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_sunderland_v_crystal_palace.md)
 
-- **Rangers 2-0 Hearts**, 29'. Expected goals ours 0.99 v market 0.89 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£21.38 watching; readings alone -£0.46. [page](dry_trade_rangers_v_hearts.md)
+- **Rangers 2-0 Hearts**, 30'. Expected goals ours 1.03 v market 0.93 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£21.38 watching; readings alone -£0.46. [page](dry_trade_rangers_v_hearts.md)
 
-- **Freiburg 1-0 Stuttgart**, 32'. Expected goals ours 0.94 v market 0.95 v goals 1. Open: no plan open; readings alone flat. Game: plans +£9.60 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_freiburg_v_stuttgart.md)
+- **Freiburg 1-0 Stuttgart**, 33'. Expected goals ours 0.97 v market 0.98 v goals 1. Open: no plan open; readings alone flat. Game: plans +£9.10 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_freiburg_v_stuttgart.md)
 
-- **Olympiakos 0-0 Panaitolikos**, 2'. Expected goals ours 0.00 v market 0.03 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_olympiakos_v_panaitolikos.md)
+- **Olympiakos 0-0 Panaitolikos (goal pending)**, 3'. Expected goals ours 0.00 v market 0.06 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_olympiakos_v_panaitolikos.md)
 
 ## Starting
 
@@ -50,4 +50,4 @@
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 15:02:37 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 15:03:51 UK on a change in any game. Plans and readings alone are kept apart and never added._
