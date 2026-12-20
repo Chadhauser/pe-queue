@@ -1,0 +1,59 @@
+adj rows 13118490 syms 13650 2021-01-04 2026-12-16 | raw rows 13118490 syms 13650 2021-01-04 2026-12-16
+merged 13118490 syms 13650 adj-only rows 0 raw-only rows 0
+symbols by YEAR OF LAST BAR {'2021': 505, '2022': 338, '2023': 15, '2024': 13, '2025': 26, '2026': 12753}
+symbols whose last bar is before 2026-12-01: 929 of 13650 | asset status {'inactive': 19100, 'active': 14232}
+filter: all 13650 sym-form 13650 >=260 bars 10991 no gap>30d 13488 positive 13648 name ok 5744 KEEP 5141 | no name on file 0
+E candidates 2441 dropped raw open gap>50% 5 (adjusted-basis gap>50%: 5 )
+signal dates 2021-02-16 2026-12-15
+ALL shares searched: n 1868 mean +0.480% median +1.069% win 0.555 t 2.27 gross +0.880%
+ALL shares held-back: n 568 mean +0.881% median +0.567% win 0.544 t 2.26 gross +1.281%
+LENT searched: n 997 mean +0.378% median +0.676% win 0.539 t 1.44 gross +0.778%
+LENT held-back: n 214 mean +0.279% median +0.385% win 0.533 t 0.61 gross +0.679%
+LENT searched from 2022: n 642 mean +0.273% median +0.644% win 0.539 t 0.88 gross +0.673%
+LENT searched, trade date from 2022: n 642 mean +0.273% median +0.644% win 0.539 t 0.88 gross +0.673%
+NOT-lent held-back: n 354 mean +1.245% median +1.180% win 0.551 t 2.23 gross +1.645%
+NOT-lent searched: n 871 mean +0.597% median +1.385% win 0.573 t 1.76 gross +0.997%
+LENT by year of signal:
+      size  <lambda_0>  <lambda_1>
+yr                                
+2021   355        0.57        1.10
+2022   156       -0.35        0.21
+2023    65       -0.48        1.17
+2024   158        1.27        0.92
+2025   271        0.13        0.14
+2026   206        0.41        0.52
+ALL by year of signal:
+      size  <lambda_0>
+yr                    
+2021   545        0.37
+2022   249       -0.10
+2023   133        0.13
+2024   294        0.61
+2025   666        0.84
+2026   549        0.84
+held-back lent: total 0.5979, days 102, best day 2026-06-05 sum 0.4720 = 79% of profit; top3 days 191%
+best day trades [{'sym': 'ASTS', 'net': 0.09}, {'sym': 'MNTS', 'net': 0.114}, {'sym': 'RDW', 'net': 0.109}, {'sym': 'RKLB', 'net': 0.033}, {'sym': 'VELO', 'net': 0.127}]
+held-back lent without best 3 trades: -0.010% ; without best 1: +0.174% ; without best day: +0.060%
+best 5 trades [{'sym': 'VEEE', 'd1': '2026-07-22', 'net': 0.227}, {'sym': 'WVE', 'd1': '2026-01-06', 'net': 0.201}, {'sym': 'SLS', 'd1': '2026-12-15', 'net': 0.19}, {'sym': 'MNTS', 'd1': '2026-06-15', 'net': 0.159}, {'sym': 'AIIO', 'd1': '2026-05-22', 'net': 0.145}]
+worst 5 trades [{'sym': 'VEEE', 'd1': '2026-08-10', 'net': -0.219}, {'sym': 'RXT', 'd1': '2026-05-26', 'net': -0.202}, {'sym': 'MNTS', 'd1': '2026-06-04', 'net': -0.181}, {'sym': 'XNDU', 'd1': '2026-05-07', 'net': -0.173}, {'sym': 'CAR', 'd1': '2026-04-29', 'net': -0.157}]
+day-reshuffles that lose: held-back lent 0.317 ; searched lent 0.136 ; searched lent from 2022 0.239
+distinct symbols held-back lent 76 top {'VEEE': 14, 'VELO': 8, 'MNTS': 7, 'RDW': 7, 'FCEL': 6, 'RXT': 6}
+NEIGHBOUR held-back lent fell 10-15% & up>=20%: n 372 mean -0.474% median -0.377% win 0.478 t -1.73 gross -0.074%
+   same, searched lent: n 972 mean -0.294% median -0.218% win 0.485 t -1.52 gross +0.106%
+NEIGHBOUR held-back lent fell>=15% & up 10-20%: n 165 mean -0.990% median -0.400% win 0.436 t -2.66 gross -0.590%
+   same, searched lent: n 456 mean -0.356% median -0.006% win 0.500 t -1.31 gross +0.044%
+NEIGHBOUR held-back lent fell>=20% & up>=20%: n 103 mean +0.206% median +0.547% win 0.563 t 0.27 gross +0.606%
+   same, searched lent: n 528 mean +0.597% median +1.381% win 0.564 t 1.48 gross +0.997%
+NEIGHBOUR held-back lent fell>=15% & up>=30%: n 143 mean +0.645% median +0.824% win 0.566 t 1.03 gross +1.045%
+   same, searched lent: n 750 mean +0.440% median +0.781% win 0.544 t 1.37 gross +0.840%
+NEIGHBOUR held-back lent fell 15-20% & up>=20%: n 111 mean +0.347% median +0.005% win 0.505 t 0.63 gross +0.747%
+   same, searched lent: n 469 mean +0.131% median +0.142% win 0.510 t 0.41 gross +0.531%
+NEIGHBOUR held-back lent fell>=15% & up 20-30%: n 71 mean -0.456% median -0.400% win 0.465 t -0.78 gross -0.056%
+   same, searched lent: n 247 mean +0.190% median +0.257% win 0.522 t 0.47 gross +0.590%
+lent trades with |gross|>50%: 1  clipped: 0
+adj vs raw intraday ratio mismatch (>0.5%) in trades: 0
+symbols in trades with asset status != active: 55 of 2436 | held-back 24
+share of ALL trades that are lent: searched 0.534 held-back 0.377
+days to next bar >4 calendar days: 0
+done secs 106
+exit=0 secs=108
