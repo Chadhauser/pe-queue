@@ -4,7 +4,65 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:14 UK):** Tenerife 0 Oviedo 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.08-0.86, the market's 1.39-1.11. The live trader: 5 positions on this game (3 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£17.46. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 17:22 UK)
+**Final:** Tenerife 0 Oviedo 0 (Betfair's Correct Score at the last look: 0-0). Goals at minutes: none.
+**Our expected goals v the score v the market:** ours 1.08-0.86 (total 1.94), the market's 1.39-1.11 (total 2.51), real goals 0-0 (0). Ours was nearer the real total in this one game.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Tenerife v Oviedo, Staged First Goal, in 1.8, out 2.9, 41.2 min, +£0.00, market would take £563
+- Tenerife v Oviedo, Half-Time 0-0 Over 0.5 and 1.5, in 1.42, out open, None min, +£0.00, market would take £351
+- Tenerife v Oviedo, Second-Half Goal Over 0.5 At 60, in 1.68, out 2.8, 20.6 min, +£0.00, market would take £411 (watching only, not counted)
+- Tenerife v Oviedo, Late Goal 80 Next Line, in 2.72, out 2.8, 0.6 min, +£0.00, market would take £1,050 (watching only, not counted)
+- Tenerife v Oviedo, Half-Time 0-0 Over 0.5 and 1.5 (10k floor), in 1.42, out open, None min, +£0.00, market would take £351
+- Tenerife v Oviedo, both ways, shadow: over 0.5 goals, in 1.17, out 1.19, 2.3 min, -£0.03 (not counted)
+- Tenerife v Oviedo, both ways, shadow: over 0.5 goals, in 1.22, out 1.29, 9.3 min, -£3.06 (not counted)
+- Tenerife v Oviedo, both ways, shadow: over 0.5 goals, in 1.47, out 1.6, 4.1 min, -£0.59 (not counted)
+- Tenerife v Oviedo, both ways, shadow: over 0.5 goals, in 1.69, out 1.73, 2.4 min, -£0.29 (not counted)
+- Tenerife v Oviedo, both ways, shadow: over 0.5 goals, in 1.76, out 2.04, 9.0 min, -£7.86 (not counted)
+- Tenerife v Oviedo, both ways, shadow: over 0.5 goals, in 2.44, out 2.94, 3.4 min, -£5.82 (not counted)
+- Tenerife v Oviedo, both ways, shadow: under 0.5 goals, in 1.39, out 1.34, 1.8 min, +£0.19 (not counted)
+**THE STACK, this game:** all plans +£0.00 on paper (5 positions): counted +£0.00 (3), watching +£0.00 (2, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; +£0.00 at the paper bank's 1% of £979 per trade's worst case. One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 4 minutes, a goal followed within 10 minutes in 0; quiet in 32 minutes, it stayed quiet for the next 10 in 32. Average 10-minute chance: ours 20%, the price's 22%.
+**Both ways:** minutes with the no-goal side on 20, the goal side on 31, the price fair 21, no reading 13. Shadow profit: no-goal side +£0.19, goal side -£17.65.
+**Peter's question, this game:** money one way (the no-goal side): the no-goal side +£0.19 in 20 minutes on, the goal side -£17.65 in 31 minutes on. What stood in the way: our reading was not below the no-goal break-even, so it was no better than the price; the gap between back and lay plus commission put the no-goal break-even under the market's own chance.
+**What lost, why, and what would have changed it:**
+- both ways, shadow over 0.5 goals: -£0.03; why: reading turned. The other side would have made about +£0.03 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£3.06; why: reading turned. The other side would have made about +£3.06 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.59; why: reading turned. The other side would have made about +£0.59 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.29; why: reading turned. The other side would have made about +£0.29 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£7.86; why: reading turned. The other side would have made about +£7.86 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£5.82; why: reading turned. The other side would have made about +£5.82 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- IDEA TO TEST (873, by 22 Dec 2026): 2 shadow trade(s) were in and out inside 3 minutes and lost -£0.32: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 1.94, the market 2.51, the game had 0: ours was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 32 of 32 quiet minutes and the high reading was followed by a goal in 0 of 4; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 25% of the minutes; the shadows made +£0.00 (readings alone) and -£17.46 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 45': half-time at 0-0 (0-0). reading no band. Then: no goal in the next 45 minutes. (lesson FB-L01: 21 of 33 games agreed, unclear)
+- 60': minute 60, level (0-0). reading NORMAL, goal in 10 minutes ours 20% v the price 23%. Then: no goal in the next 10 minutes.
+- 78': minute 78 (0-0). reading QUIET, goal in 10 minutes ours 21% v the price 27%. Then: no goal in the next 10 minutes. (lesson FB-L03: 105 of 172 games agreed, holding)
+- 74'-82': the longest quiet spell (9 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 136 of 162 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS, full-time table** (quiet-minute pay per £50 | a goal | distance from the busy markets in steps | gap in steps | money waiting | shadow profit):
+- Match Odds: back The Draw at 1.05 | quiet minute +£1.20 | a goal -£48.97 | -1.0 steps from the busy markets | gap 1 | money £10 | shadow +£0.00
+- Draw no Bet: back Oviedo at 2.76 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £2 | shadow +£0.00
+- Half Time/Full Time: back Draw/Draw at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £4 | shadow +£0.00
+- Match Odds and Over/Under 2.5 Goals: back Draw/Under 2.5 Goals at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £4 | shadow +£0.00
+- Match Odds and Both teams to Score: back Draw/No at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £4 | shadow +£0.00
+- Correct Score: lay 0 - 0 at 1.09 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £4 | shadow +£0.02
+- Over/Under 0.5 Goals: lay Under 0.5 Goals at 1.05 | quiet minute -£1.25 | a goal +£49.00 | 0.1 steps from the busy markets | gap 1 | money £200 | shadow +£0.00
+- Both teams to Score?: lay No at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £46 | shadow +£0.00
+- Over/Under 1.5 Goals: lay Under 1.5 Goals at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £1,403 | shadow +£0.00
+- Over/Under 2.5 Goals: lay Under 2.5 Goals at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £612 | shadow +£0.00
+- Over/Under 3.5 Goals: lay Under 3.5 Goals at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £646 | shadow +£0.00
+- Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £822 | shadow +£0.00
+- Shadow BOTH WAYS in the less obvious markets (not counted): 1 trades, +£0.02: back 0 - 0 (Correct Score) 1.21->1.2 £3 +£0.02 (the side flipped)
+- Correct score: trailed the busy markets by about 0 s in quiet play; re-formed after goals in no goals; resting offers at the true price inside the gap: 42 placed, 26 would have been taken.
+- Peter's question (13:56), this game: the money was in the less obvious markets; the biggest stake the best one really took was £3. One game: not a result.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (17:25 UK):** Tenerife 0 Oviedo 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.08-0.86, the market's 1.39-1.11. The live trader: 5 positions on this game (3 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£17.46. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (17:14 UK, minute 98)
 **Score:** Tenerife 0 Oviedo 0 (confirmed by Betfair's Correct Score and its goal-line markets)
