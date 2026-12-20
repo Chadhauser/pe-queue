@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 8 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 9 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -23,13 +23,14 @@ Search book: 4 rules on paper, 8 settled today; 0 promoted to the shortlist so f
 | football | 09:25 | Hong Kong FC v Kitchee SC | Under 1.5 Goals | back | taken | 7.80 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
 | football | 10:00 | Bhayangkara FC v Pusamania Borneo FC | Under 2.5 Goals | back | taken | 1.22 | £50.00 | won | +£10.78 | 924 | bet | NORMAL 25% (28s) \| -3.0 \| - |
 | football | 10:15 | Kuching FA v Selangor FA | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | NORMAL 27% (56s) \| -5.2 \| - |
-| football | 11:26 | Real Kashmir FC v Rajasthan United | Under 1.5 Goals | back | taken | 4.70 | £50.00 | open | - | 67483 | trade | none \| - \| - |
+| football | 11:26 | Real Kashmir FC v Rajasthan United | Under 1.5 Goals | back | taken | 4.70 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
+| football | 11:55 | Chonburi v Ayutthaya United | Under 1.5 Goals | back | taken | 5.30 | £15.58 | open | - | 67483 | trade | LOW 6% (158s) \| -2.7 \| - |
 
-Today's total: +£34.57 on 8 settled of 9 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£31.48, bank now £1,557.99, skipped 2,855.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£34.57 on 8 settled, £298 staked (+11.6 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,336.44 on 4,923 settled, £153,563 staked (-7.4 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£15.43 on 9 settled of 10 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£0.32, bank now £1,526.83, skipped 2,855.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£15.43 on 9 settled, £348 staked (-4.4 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,386.44 on 4,924 settled, £153,613 staked (-7.4 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£34.57 on 8 settled bets, each bet once.
+Search book day figure (body only, order 801): -£15.43 on 9 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
