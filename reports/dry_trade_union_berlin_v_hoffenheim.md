@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:24 UK):** Union Berlin 1 Hoffenheim 4 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.00-1.42, the market's 1.16-1.62. The live trader: 1 positions on this game (1 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.92, both ways -£8.89. Both ways now: no reading.
+**Bottom line (18:25 UK):** Union Berlin 1 Hoffenheim 4 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.00-1.42, the market's 1.16-1.62. The live trader: 1 positions on this game (1 counted, the rest watching only), +£11.85 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.92, both ways -£8.89. Both ways now: no reading.
 
 ### WHAT CHANGED: FULL-TIME Union Berlin 1-4 Hoffenheim (18:23 UK, minute 90)
 **Score:** Union Berlin 1 Hoffenheim 4 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
