@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-20 17:22 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-20 18:31 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **RAC-IP1**: £275 a month at £50 a bet, £275 uncapped; 156 of 100 forward paper orders, +24.7 honest (record +24.6) per £100; gate numbers met, needs Peter. In running, when a horse's win price jumps out 20% in 2 seconds and its place price is still...
@@ -159,3 +159,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 885 09:00 UTC 20 Dec: plans sorted into before-the-game / waits-for-the-game / readings-alone, each with its record and luck line; session alive: 1 | load: 9.90 8.76 8.27
 886 09:04 UTC 20 Dec: RAC-IP1 judged once for the 18 Dec gate (trader's fill engine, 20 golden, versions counted), data/finish/sports-trading.json, Friday email (way 3511) and nightly Trading email (17, 19 Dec) fixes; session alive: 1 | load: 9.06 8.80 8.41
 887 18:02 UTC 20 Dec: one-page case for racing place lag (gate re-checked from files after today's racing settles; page only, nothing turned on); waiting: 1
+888 19:38 UTC 20 Dec: refine football toward what pays (losers off counted by their own records, paying states weighted, quiet-skip test, new frozen plans), starts after the last game settles; waiting: 1
