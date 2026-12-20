@@ -4,24 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:19 UK):** SV Darmstadt 2 Greuther Furth 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.73-0.59, the market's 1.33-1.33. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£4.25. Both ways now: no-goal side on.
+**Bottom line (14:20 UK):** SV Darmstadt 2 Greuther Furth 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.73-0.59, the market's 1.33-1.33. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£4.25. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (14:20 UK, minute 93)
+**Score:** SV Darmstadt 2 Greuther Furth 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 182 seconds old); the price says 6% for the next 10 minutes.
+**Form:** the form book has no row for this game
+**Our expected goals:** SV Darmstadt 0.73, Greuther Furth 0.59 (score 2-0; the market's prices summed to 1.33 and 1.33 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£4.25.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£2.59 a minute over the last 5 (28 ticks, 1.34 to 1.06); a goal would have cost -£50.00. The goal side lost £9.49 a minute in drift; a goal would have paid +£161.70. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 37 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 6%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 87' 11% v 13% (2-0)
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 136 of 162 games agreed, strong). Facts: minute 93 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 182 s old). NO TRADE: missing the goal reading (182 s old, must be under 180 s).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 25 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading; BOTH WAYS no reading -> no-goal side on (14:19 UK, minute 87)
 **Score:** SV Darmstadt 2 Greuther Furth 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 11% (the price says 13%); SV Darmstadt normal 6% (price 7%); Greuther Furth quiet 4% (price 7%). Reading 107 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** SV Darmstadt 0.73, Greuther Furth 0.59 (score 2-0; the market's prices summed to 1.33 and 1.33 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 2.5 goals at 1.22 (reading changed), nothing matched. Game total +£4.25.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£2.39 a minute over the last 5 (28 ticks, 1.43 to 1.15); a goal would have cost -£50.00. The goal side lost £7.37 a minute in drift; a goal would have paid +£144.55. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 34 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 32 times in 100; the market says 13%; we say 11%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 92' ? v 16% (2-0)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 87 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 107 s old).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 25 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: BOTH WAYS no reading -> no-goal side on (14:18 UK, minute 85)
 **Score:** SV Darmstadt 2 Greuther Furth 0 (confirmed by Betfair's Correct Score and its goal-line markets)
