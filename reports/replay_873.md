@@ -80,15 +80,15 @@ Game replay, learn by back-testing games. Opened 19 Dec. Check passed 19 Dec. Le
 ## What I need from you
 One yes/no: may I void the 52 judging tickets for 16–17 Dec (26 plans × 2 days) and judge those two days once more on every game? Only the check games were read. Your lock says no re-judging, so it's your call.
 
-## WHAT LANDED OVERNIGHT (written by the program, Sun 20 Dec 00:07 UTC; it rewrites this section every 30 minutes until all is in)
+## WHAT LANDED OVERNIGHT (written by the program, Sun 20 Dec 00:12 UTC; it rewrites this section every 30 minutes until all is in)
 
-**Learning set (unlocked days 2026-12-05 to 2026-12-09, 5 days, 60 games so far):** all frozen plans -£1,122.11 (-£20.40 a game, -£6,732.00 a month at the £50 cap, luck line ±£29.04, 38% of games up, worst game -£259.20).
+**Learning set (unlocked days 2026-12-05 to 2026-12-09, 5 days, 120 games so far):** all frozen plans -£1,120.67 (-£11.21 a game, -£6,726.00 a month at the £50 cap, luck line ±£20.22, 43% of games up, worst game -£259.20).
 
-Fixed-moment goal plans -£1,105.43 (-£20.10 a game, 55 games); back-a-side plans -£16.68 (-£0.30 a game, 55 games); readings alone +£15.01; both ways -£230.83. Halves: older 2026-12-05..2026-12-06 -£179.17, newer 2026-12-07..2026-12-09 -£942.94.
+Fixed-moment goal plans -£1,229.96 (-£12.30 a game, 100 games); back-a-side plans +£109.29 (+£1.09 a game, 100 games); readings alone -£10.87; both ways -£497.15. Halves: older 2026-12-05..2026-12-06 -£177.73, newer 2026-12-07..2026-12-09 -£942.94.
 
-Expected goals (full-detail days, 56 games): miss a game ours 1.13 v market 1.71; ours closer in 44, market in 12; real 2.98 a game, ours 2.67, market 3.02.
+Expected goals (full-detail days, 109 games): miss a game ours 1.16 v market 1.66; ours closer in 80, market in 29; real 2.94 a game, ours 2.62, market 3.02.
 
-Quiet minutes: goal within 10 min 16% v price 29% (ours 13%), 345 minutes. High minutes: 30% v price 29%, 2222 minutes.
+Quiet minutes: goal within 10 min 14% v price 28% (ours 13%), 698 minutes. High minutes: 28% v price 28%, 4251 minutes.
 
 Per game lines: /root/pe-desks/replay873/out/learning_games.md; per plan, by reading at entry and by minute/score: out/learning.json; lessons: /root/pe-desks/lessons/football.md.
 
