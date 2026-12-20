@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 30 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 33 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -38,24 +38,28 @@ Search book: 4 rules on paper, 30 settled today; 0 promoted to the shortlist so 
 | football | 13:55 | Samsunspor v Gaziantep FK | Under 1.5 Goals | back | taken | 5.40 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
 | football | 14:31 | 76 Igdir Belediyespor v Van Buyuksehir Belediyesp | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | none \| - \| - |
 | football | 14:31 | Albacete v Mallorca | Under 2.5 Goals | back | taken | 1.20 | £36.49 | won | +£7.15 | 924 | bet | NORMAL 24% (20s) \| +3.1 \| - |
-| football | 14:40 | Paris FC v Sochaux | Under 1.5 Goals | back | taken | 5.40 | £5.55 | lost | -£5.55 | 67483 | trade | not stamped yet |
-| football | 14:43 | Valenciennes v Lille | Under 1.5 Goals | back | taken | 5.20 | £50.00 | lost | -£50.00 | 67483 | trade | not stamped yet |
-| football | 14:55 | Liverpool (W) v Crystal Palace (W) | Under 1.5 Goals | back | taken | 6.60 | £50.00 | lost | -£50.00 | 67483 | trade | not stamped yet |
-| football | 14:55 | Brighton v Ipswich | Under 1.5 Goals | back | taken | 6.20 | £50.00 | lost | -£50.00 | 67483 | trade | not stamped yet |
-| football | 14:56 | Catanzaro v Arezzo | Under 1.5 Goals | back | taken | 5.80 | £50.00 | lost | -£50.00 | 67483 | trade | not stamped yet |
-| football | 14:56 | Wealdstone v Barrow | Under 1.5 Goals | back | taken | 5.30 | £5.29 | open | - | 67483 | trade | not stamped yet |
-| football | 15:00 | Perugia v Atalanta U23 | Under 2.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 924 | bet | not stamped yet |
-| football | 15:01 | Pro Vercelli v Albinoleffe | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | not stamped yet |
+| football | 14:40 | Paris FC v Sochaux | Under 1.5 Goals | back | taken | 5.40 | £5.55 | lost | -£5.55 | 67483 | trade | none \| - \| - |
+| football | 14:43 | Valenciennes v Lille | Under 1.5 Goals | back | taken | 5.20 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
+| football | 14:55 | Liverpool (W) v Crystal Palace (W) | Under 1.5 Goals | back | taken | 6.60 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
+| football | 14:55 | Brighton v Ipswich | Under 1.5 Goals | back | taken | 6.20 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
+| football | 14:56 | Catanzaro v Arezzo | Under 1.5 Goals | back | taken | 5.80 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
+| football | 14:56 | Wealdstone v Barrow | Under 1.5 Goals | back | taken | 5.30 | £5.29 | lost | -£5.29 | 67483 | trade | none \| - \| - |
+| football | 15:00 | Perugia v Atalanta U23 | Under 2.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 924 | bet | none \| - \| - |
+| football | 15:01 | Pro Vercelli v Albinoleffe | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | NORMAL 24% (14s) \| -2.2 \| - |
+| football | 15:25 | Freiburg v Stuttgart | Under 1.5 Goals | back | taken | 6.20 | £50.00 | lost | -£50.00 | 67483 | trade | not stamped yet |
+| football | 15:25 | Man Utd (W) v Tottenham (W) | Under 1.5 Goals | back | taken | 5.30 | £50.00 | open | - | 67483 | trade | not stamped yet |
+| football | 15:30 | West Ham United (W) v Birmingham (W) | Under 2.5 Goals | back | taken | 1.20 | £50.00 | lost | -£50.00 | 924 | bet | not stamped yet |
+| football | 15:31 | Torino v Cagliari | Under 2.5 Goals | back | taken | 1.22 | £50.00 | open | - | 924 | bet | not stamped yet |
 
-Today's total: -£428.13 on 30 settled of 31 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£76.94, bank now £1,449.57, skipped 2,863.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£428.13 on 30 settled, £1,239 staked (-34.6 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,799.13 on 4,945 settled, £154,503 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£533.42 on 33 settled of 35 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£76.94, bank now £1,449.57, skipped 2,865.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£533.42 on 33 settled, £1,344 staked (-39.7 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,904.42 on 4,948 settled, £154,609 staked (-7.7 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£428.13 on 30 settled bets, each bet once.
+Search book day figure (body only, order 801): -£533.42 on 33 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
 | What lost | Bets | Per £100 | Why (from the stamps at the second of each order) | What has been changed |
 |---|---|---|---|---|
-| goals lay, in play | 2 | -11.5 | not enough stamped bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
+| goals lay, in play | 9 | -53.1 | signal none: 7 bets, -77.7 | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-20; 223 since it started, 223 settled.
