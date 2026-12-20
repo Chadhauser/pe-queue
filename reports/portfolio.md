@@ -1,21 +1,21 @@
-**Every row has had work in the last 3 days.** **Idea cards past their date: FB-30 (Football), FB-33 (Football).**
+**Every row has had work in the last 3 days.** Idea cards past their date: none.
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Sun 20 Dec 2026 05:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Sun 20 Dec 2026 06:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
-Making money at honest fills (paper): Horse racing +£662 a month (101 bets in 4 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
+Making money at honest fills (paper): Horse racing +£655 a month (101 bets in 4 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
-**Football** · desk: Football, 19 Dec 2026: nothing live for money; paper is -£1,833 a month at honest fills (113 bets in 3 days, portfolio row), and today I found that the ten-day lock has frozen the goal check every "score level" plan needs, so Second-Half Goal At 60 (and the other plans that need every goal) cannot start counting until that is fixed. Must-have 7 does not apply (no new bet priced); must-have 6: last night's back-test ran but only to 17 Dec, because the lock blocked the 18 Dec build.
+**Football** · desk: Football, 20 Dec 2026: nothing live for money; the outsider over-shoot is now proved real on 3,426 in-play rushes (2 Nov-9 Dec), and the way to trade it is to rest offers, not take prices, due 24 Dec. Goal signal and fair price not used in this test: the card asked for the price shape alone first; the next version adds both (fair price must back the favourite and draw, no entry when the goal signal is HIGH). Must-have 7 applied (no lay at 5.0+: those legs were held, not laid); must-have 6: nightly back-test unchanged, see the trader's report.
 - one-second days: 17 (from 2026-12-04)
 - outside data paired: 89%
 - fair price / signal: calibrated: goal signal beats 53/level 22/worse 1; fair price beats 1/level 58/worse 8
 - honest tests, last 7 days: 41
 - plans on paper: 28 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 50 of 30 on 4 days (Back Over 2.5 Early Trade First Goal)
-- pounds a month at honest fills: -£4,186 (226 bets in 4 d)
-- days since anyone worked on it: 1 (2026-12-19, desk report)
+- pounds a month at honest fills: -£4,140 (226 bets in 4 d)
+- days since anyone worked on it: 0 (2026-12-20, desk report)
 - ideas open: 69 (ideas/football.md)
-- next attempt due: 2026-12-19 (FB-30) **PAST ITS DATE: FB-30, FB-33**
+- next attempt due: 2026-12-20 (FB-04)
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-20
 
 **Horse racing** · desk: MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down)
@@ -25,7 +25,7 @@ Making money at honest fills (paper): Horse racing +£662 a month (101 bets in 4
 - honest tests, last 7 days: 4
 - plans on paper: 4 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 101 of 30 on 4 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: +£662 (101 bets in 4 d)
+- pounds a month at honest fills: +£655 (101 bets in 4 d)
 - days since anyone worked on it: 0 (2026-12-20, improver tried it)
 - ideas open: 19 (ideas/racing.md)
 - next attempt due: 2026-12-21 (RC-01)
@@ -44,7 +44,7 @@ Making money at honest fills (paper): Horse racing +£662 a month (101 bets in 4
 - next attempt due: 2026-12-22 (GR-02)
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-21
 
-**Tennis** · desk: Tennis, 20 Dec 2026: nothing live, worth £0 (1 frozen plan waiting, 0 of 30 live paper bets); today's test of the fair price lost 5-6 per £100 when we rested the back instead of taking it, so the next try rests only at the change of ends, when nobody can see a point first.
+**Tennis** · desk: Tennis, 20 Dec 2026: nothing live, worth £0 (1 frozen plan waiting, 0 of 30 live paper bets); resting the back instead of taking it on our fair price signal tried 12 ways and lost 5-6 per £100 both ways round, so the next try rests only at the change of ends, when nobody can see a point first.
 - one-second days: 17 (from 2026-12-04)
 - outside data paired: singles 98%, doubles 25%
 - fair price / signal: calibrated: tennis beats 1/level 68/worse 7
