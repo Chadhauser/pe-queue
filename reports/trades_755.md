@@ -213,3 +213,15 @@ Same rule, price model and stake as GV3; the signal is v3.2 (weights pinned 14 D
 | forward from 15 Dec | taken | 3 | 199 | +1.40 | +0.1 | -131.93 | +133.33 |
 | replay 9-14 Dec (v3.2 never saw these days) | offered | 6 | 95 | -218.68 | -23.0 | -209.14 | -9.54 |
 | replay 9-14 Dec (v3.2 never saw these days) | taken | 6 | 646 | -106.93 | -1.7 | -278.05 | +171.12 |
+
+## Under the ten-day lock: days judged once by ticket (added 20 Dec 2026 by the improver)
+
+The tables above stop at 17 Dec: the lock (must-have 35) refuses reading the forward books' day files from 10 Dec on except once per frozen rule per day, under a ticket logged in /root/pe-builder/lock/judged.log. Each line is that one look (golden check of 25 orders + the day's totals, in one process). 18 Dec was judged golden-only (no totals read), so it stays unreported until 28 Dec.
+
+| rule | day | method | orders | profit £ | per £100 | golden |
+|---|---|---|---|---|---|---|
+| GV3-OU25-BACK | 19 Dec | taken | 233 | -511.93 | -22.0 | 25 of 25 |
+| GV3-OU25-BACK | 19 Dec | offered | 37 | -59.19 | -16.0 | |
+| GV32-OU25-BACK | 19 Dec | taken | 224 | -148.33 | -6.6 | 25 of 25 |
+| GV32-OU25-BACK | 19 Dec | offered | 32 | -26.25 | -8.2 | |
+| RACIP23 (watch, racing in-play place lay 2-3, £10 liability) | 19 Dec | taken, survived the 1.2 s delay | 3 | -12.10 | | 7 of 7 |
