@@ -4,46 +4,55 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:13 UK):** Go Ahead Eagles 0 Ajax 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.34-0.61, the market's 0.31-0.57. The live trader: 1 positions on this game (1 counted, the rest watching only), -£8.75 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.29. Both ways now: goal side on.
+**Bottom line (16:15 UK):** Go Ahead Eagles 0 Ajax 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.36-0.64, the market's 0.32-0.60. The live trader: 1 positions on this game (1 counted, the rest watching only), -£8.75 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.29. Both ways now: goal side on.
 
-### WHAT CHANGED: less obvious markets shadow trade closed: lay No (Both teams to Score?) 2.28 out 2.24 -£0.02 (the side flipped); goal signal 33% crossed below the no-goal side's break-even (34%); less obvious market newly marked: back Over 1.5 Goals (First Half Goals 1.5) (16:13 UK, minute 25)
+### WHAT CHANGED: less obvious market newly marked: back Under 2.25 (Goal Lines); less obvious market newly marked: back Draw (Go Ahead Eagles +1) (16:15 UK, minute 26)
 **Score:** Go Ahead Eagles 0 Ajax 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 33% (the price says 32%); Go Ahead Eagles normal 12% (price 11%); Ajax normal 21% (price 21%). Reading 92 seconds old.
-**Fair price v market:** Go Ahead Eagles 20% v 24%, draw 26% v 25%, Ajax 54% v 52%; over 0.5 goals 91% v 95%
+**Goal signal, next 10 minutes:** total high 32% (the price says 33%); Go Ahead Eagles normal 12% (price 12%); Ajax normal 21% (price 21%). Reading 129 seconds old.
+**Fair price v market:** Go Ahead Eagles 20% v 22%, draw 26% v 25%, Ajax 54% v 54%; over 0.5 goals 90% v 95%
 **Form:** the form book has no row for this game
-**Our expected goals:** Go Ahead Eagles 0.34, Ajax 0.61 (score 0-0; the market's prices summed to 0.31 and 0.57 over the same minutes)
+**Our expected goals:** Go Ahead Eagles 0.36, Ajax 0.64 (score 0-0; the market's prices summed to 0.32 and 0.60 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** OPEN: Lay The Draw Out On Favourite Goal on the draw, in at 4.70; now -£8.75 if closed at the real price
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** pulled the offer on over 0.5 goals at 1.06 (reading changed), nothing matched; rested an offer to back over 0.5 goals at 1.06, £50.00. Game total +£0.29.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - under 0.5 / over 0.5 goals: no goal paid +£2.58 a minute over the last 5 (6 ticks, 24.00 to 19.00); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£2.45. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 28 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.52 a minute over the last 5 (7 ticks, 5.20 to 4.50); a goal would have cost -£36.32. The goal side lost £0.31 a minute in drift; a goal would have paid +£8.78. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 26 in 100.
-- the draw (back it / lay it): no goal paid +£0.24 a minute over the last 5 (1 ticks, 4.20 to 4.10); a goal would have cost -£17.76 (reopened price from our fair price). The goal side lost £0.25 a minute in drift; a goal would have paid +£18.16. Break-even: the no-goal side if a goal comes less than 12 in 100 in 10 minutes, the goal side if more than 12 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 32%; we say 33%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 40 of 75 games agreed, holding). Facts: minute 25 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 92 s old).
+- under 1.5 / over 1.5 goals: no goal paid +£1.28 a minute over the last 5 (6 ticks, 5.20 to 4.60); a goal would have cost -£36.32. The goal side lost £0.39 a minute in drift; a goal would have paid +£8.32. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 32 in 100.
+- the draw (back it / lay it): no goal paid +£0.00 a minute over the last 5 (0 ticks, 4.10 to 4.10); a goal would have cost -£18.41 (reopened price from our fair price). The goal side made £0.00 a minute in drift; a goal would have paid +£18.80. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 33%; we say 32%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 26' 32% v 33% (0-0)
+- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 40 of 75 games agreed, holding). Facts: minute 26 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 129 s old).
   - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 33 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 0 (current score): back/lay 17.50/20.00 now, 22.00/23.00 5 minutes ago; one quiet minute +£1.47 per £50 backed; a goal now -£50.00; gap 5 steps; money waiting £12 at our resting price, £43 to take; should be 18.24 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 0 (Go Ahead Eagles scores next): back/lay 15.00/16.50 now, 18.00/18.50 5 minutes ago; one quiet minute +£1.19 per £50 backed; a goal now -£33.45; gap 3 steps; money waiting £192 at our resting price, £60 to take; should be 16.10 from the busy markets (behind by 1 steps).
-  - Correct score 0 - 1 (Ajax scores next): back/lay 9.40/9.80 now, 10.50/11.00 5 minutes ago; one quiet minute +£1.20 per £50 backed; a goal now -£32.96; gap 2 steps; money waiting £245 at our resting price, £6 to take; should be 10.30 from the busy markets (behind by 3 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 25 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 6 placed, 3 would have been taken.
+  - Correct score 0 - 0 (current score): back/lay 18.50/19.00 now, 21.00/22.00 5 minutes ago; one quiet minute +£1.55 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £16 at our resting price, £3 to take; should be 18.04 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 0 (Go Ahead Eagles scores next): back/lay 16.50/18.00 now, 16.00/17.00 5 minutes ago; one quiet minute -£0.56 per £50 backed; a goal now -£31.67; gap 3 steps; money waiting £11 at our resting price, £58 to take; should be 16.73 from the busy markets (behind by 1 steps).
+  - Correct score 0 - 1 (Ajax scores next): back/lay 9.40/10.50 now, 10.00/10.50 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£31.60; gap 4 steps; money waiting £16 at our resting price, £41 to take; should be 9.95 from the busy markets (behind by 0 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 25 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 6 placed, 4 would have been taken.
   - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 1.5: back Over 1.5 Goals at 5.40: +£21.40 on £50 (+42.8p per £1), quiet minute -£2.55, gap 1 steps, money £139, implied 3.72**
-    - **First Half Goals 2.5: back Over 2.5 Goals at 24.00: +£17.85 on £19 (+94.5p per £1), quiet minute -£4.07, gap 3 steps, money £19, implied 12.11**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 17.00: +£12.14 on £50 (+24.3p per £1), quiet minute -£1.71, gap 1 steps, money £67, implied 13.42**
-    - **Half Time Score: back 1 - 1 at 14.00: +£8.40 on £39 (+21.8p per £1), quiet minute -£2.58, gap 3 steps, money £39, implied 11.28**
-    - **First Half Goals 0.5: lay Under 0.5 Goals at 2.26: +£8.31 on £50 (+16.6p per £1), quiet minute -£1.89, gap 2 steps, money £247, implied 2.75**
-    - **Goal Lines: back Over 5.5 at 17.00: +£6.76 on £28 (+24.3p per £1), quiet minute -£2.11, gap 4 steps, money £28, implied 13.42**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 6.80: +£6.42 on £50 (+12.8p per £1), quiet minute -£1.39, gap 2 steps, money £194, implied 5.92**
-    - **Half Time: back Ajax at 3.25: +£5.38 on £50 (+10.8p per £1), quiet minute -£1.03, gap 3 steps, money £214, implied 2.89**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 40.00: +£4.92 on £37 (+13.3p per £1), quiet minute -£2.36, gap 6 steps, money £37, implied 34.63**
-    - **Correct Score: back Any Other Home Win at 44.00: +£4.54 on £40 (+11.2p per £1), quiet minute -, gap - steps, money £40, implied 38.78**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 3.30: +£3.88 on £50 (+7.8p per £1), quiet minute -£1.16, gap 1 steps, money £57, implied 3.02**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 1.89: +£1.90 on £49 (+3.9p per £1), quiet minute -£0.79, gap 1 steps, money £49, implied 1.80**
-  - Caution: 4 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  - Break-even, back Under 2 (Goal Lines): pays if a goal comes less than 63 in 100; the market says 33 in 100; we say 35 in 100.
-  - Break-even, back Over 1.5 Goals (First Half Goals 1.5): pays if a goal comes more than 17 in 100; the market says 33 in 100; we say 35 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Over 1.5 Goals (First Half Goals 1.5) at 5.5 for £50, £1 queued ahead, £0 matched; last trade: lay No (Both teams to Score?) 2.28 out 2.24 -£0.02 (the side flipped). Running total -£0.19 on 6 trades.
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 17.00: +£6.85 on £30 (+22.6p per £1), quiet minute -£1.62, gap 3 steps, money £30, implied 13.61**
+    - **Goal Lines: back Over 5.5 at 17.00: +£6.23 on £28 (+22.6p per £1), quiet minute -£1.32, gap 4 steps, money £28, implied 13.61**
+    - **First Half Goals 1.5: back Over 1.5 Goals at 5.50: +£3.77 on £13 (+29.4p per £1), quiet minute -£1.43, gap 1 steps, money £13, implied 4.18**
+    - **First Half Goals 0.5: lay Under 0.5 Goals at 2.26: +£2.59 on £26 (+9.8p per £1), quiet minute -£0.81, gap 2 steps, money £26, implied 2.54**
+    - **Match Odds: lay The Draw at 4.10: +£2.08 on £50 (+4.2p per £1), quiet minute +£0.00, gap 1 steps, money £343, implied 4.35**
+    - **Half Time Score: back 2 - 1 at 100.00: +£1.60 on £4 (+36.2p per £1), quiet minute +£0.00, gap 80 steps, money £4, implied 71.97**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 46.00: +£1.40 on £5 (+28.0p per £1), quiet minute -£2.33, gap 4 steps, money £5, implied 35.22**
+    - **Half Time: back Go Ahead Eagles at 6.60: +£1.39 on £8 (+16.7p per £1), quiet minute -£2.14, gap 2 steps, money £8, implied 5.56**
+    - **Correct Score: back Any Other Away Win at 10.00: +£1.27 on £18 (+7.1p per £1), quiet minute +£0.45, gap 2 steps, money £18, implied 9.17**
+    - **First Half Goals 2.5: lay Under 2.5 Goals at 1.05: +£1.01 on £50 (+2.0p per £1), quiet minute -£0.19, gap 2 steps, money £296, implied 1.07**
+    - **Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.18: +£0.69 on £50 (+1.4p per £1), quiet minute -£0.26, gap 3 steps, money £105, implied 1.20**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 1.85: +£0.63 on £50 (+1.3p per £1), quiet minute -£0.22, gap 1 steps, money £72, implied 1.81**
+  - Break-even, back Over 3.5 (Goal Lines): pays if a goal comes more than 9 in 100; the market says 34 in 100; we say 32 in 100.
+  - Break-even, lay Under 1.5 (Goal Lines): pays if a goal comes more than 11 in 100; the market says 34 in 100; we say 32 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay No (Both teams to Score?) 2.28 out 2.24 -£0.02 (the side flipped). Running total -£0.19 on 6 trades.
+
+### WHAT CHANGED: less obvious market newly marked: back Under 3.75 (Goal Lines) (16:14 UK, minute 25)
+**Score:** Go Ahead Eagles 0 Ajax 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 33% (the price says 32%); Go Ahead Eagles normal 12% (price 11%); Ajax normal 21% (price 21%). Reading 159 seconds old.
+**Fair price v market:** Go Ahead Eagles 20% v 23%, draw 26% v 25%, Ajax 54% v 52%; over 0.5 goals 91% v 95%
+
+### WHAT CHANGED: less obvious markets shadow trade closed: lay No (Both teams to Score?) 2.28 out 2.24 -£0.02 (the side flipped); goal signal 33% crossed below the no-goal side's break-even (34%); less obvious market newly marked: back Over 1.5 Goals (First Half Goals 1.5) (16:13 UK, minute 25)
+**Score:** Go Ahead Eagles 0 Ajax 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 33% (the price says 32%); Go Ahead Eagles normal 12% (price 11%); Ajax normal 21% (price 21%). Reading 92 seconds old.
+**Fair price v market:** Go Ahead Eagles 20% v 24%, draw 26% v 25%, Ajax 54% v 52%; over 0.5 goals 91% v 95%
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; less obvious market newly marked: lay Under 5.5 (Goal Lines); less obvious market newly marked: lay No (Both teams to Score?) (16:12 UK, minute 23)
 **Score:** Go Ahead Eagles 0 Ajax 0 (confirmed by Betfair's Correct Score and its goal-line markets)
