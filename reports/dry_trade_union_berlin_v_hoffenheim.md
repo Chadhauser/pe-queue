@@ -4,24 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:13 UK):** Union Berlin 1 Hoffenheim 4 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes)). Our expected goals 0.96-1.38, the market's 1.16-1.62. The live trader: 1 positions on this game (1 counted, the rest watching only), +£44.81 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.92, both ways -£8.89. Both ways now: no reading.
+**Bottom line (18:15 UK):** Union Berlin 1 Hoffenheim 4 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes)). Our expected goals 0.97-1.39, the market's 1.16-1.62. The live trader: 1 positions on this game (1 counted, the rest watching only), +£44.81 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.92, both ways -£8.89. Both ways now: no reading.
 
-### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (18:09 UK, minute 78)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:14 UK, minute 83)
 **Score:** Union Berlin 1 Hoffenheim 4 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
-**Goal signal, next 10 minutes:** total high 28% (the price says ?); Union Berlin no reading 12% (price ?); Hoffenheim no reading 16% (price ?). Reading 106 seconds old.
+**Goal signal, next 10 minutes:** total high 26% (the price says ?); Union Berlin no reading 13% (price ?); Hoffenheim no reading 13% (price ?). Reading 131 seconds old.
 **Fair price v market:** Union Berlin 0% v 0%, draw 0% v 0%, Hoffenheim 100% v 99%
 **Form:** the form book has no row for this game
-**Our expected goals:** Union Berlin 0.91, Hoffenheim 1.32 (score 1-4; the market's prices summed to 1.16 and 1.62 over the same minutes)
+**Our expected goals:** Union Berlin 0.96, Hoffenheim 1.38 (score 1-4; the market's prices summed to 1.16 and 1.62 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£0.92.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£8.89.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 78' 28% v ? (1-4)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 78 (Betfair clock, now); score 1-4 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 106 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 80' 32% v ? (1-4); 87' ? v ?; 82' 27% v ?; 83' 26% v ?
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 83 (Betfair clock, now); score 1-4 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 131 s old).
   - Recording: all 47 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 20 open, 13 suspended now). Not recordable in play (12, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 4.25 (Goal Lines) 1.75 out 1.97 +£-0.00 (the side flipped). Running total +£0.00 on 1 trades.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (18:09 UK, minute 78)
+**Score:** Union Berlin 1 Hoffenheim 4 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
+**Goal signal, next 10 minutes:** total high 28% (the price says ?); Union Berlin no reading 12% (price ?); Hoffenheim no reading 16% (price ?). Reading 106 seconds old.
+**Fair price v market:** Union Berlin 0% v 0%, draw 0% v 0%, Hoffenheim 100% v 99%
 
 ### WHAT CHANGED: GOAL 5: Union Berlin 0-4 Hoffenheim (pending Betfair settlement) (18:08 UK, minute 77)
 **Score:** Union Berlin 0 Hoffenheim 4 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
