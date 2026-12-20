@@ -1,8 +1,8 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 13:31 UK: PLANS +£37.95 counted, -£2.15 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£1,138.50, readings alone +£0.00 (one day: not a monthly rate). Games: 4 live, 1 about to start, 3 finished, 24 still to come.
+**Day's paper total, 13:32 UK: PLANS +£35.45 counted, -£3.61 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£1,063.50, readings alone +£0.00 (one day: not a monthly rate). Games: 5 live, 0 about to start, 3 finished, 24 still to come.
 
-**Before the game shows anything: -£1.42 (3 trades, 2 games) | Waits for what the game does: +£11.75 (3 trades, 3 games) | Readings alone: +£0.00 (0 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: -£3.92 (4 trades, 3 games) | Waits for what the game does: +£11.75 (3 trades, 3 games) | Readings alone: +£0.00 (0 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
@@ -14,9 +14,7 @@
 
 - **FC Vaduz 1-0 Lugano**, 30'. Expected goals ours 1.17 v market 1.17 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_fc_vaduz_v_lugano.md)
 
-## Starting
-
-- Feyenoord v FC Twente, kick-off 13:30, match odds £26,282 matched. [page](dry_trade_feyenoord_v_fc_twente.md)
+- **Feyenoord 0-0 FC Twente**, 0'. Expected goals ours 0.00 v market 0.00 v goals 0. Open: Lay The Draw Out On Favourite Goal (the draw, -£2.50); Home Gains (Feyenoord, -£1.46, watching); readings alone flat. Game: plans -£2.50 counted, -£1.46 watching; readings alone +£0.00. [page](dry_trade_feyenoord_v_fc_twente.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -32,4 +30,4 @@
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 13:31:18 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 13:32:34 UK on a change in any game. Plans and readings alone are kept apart and never added._
