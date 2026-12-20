@@ -4,47 +4,52 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:35 UK):** Genoa 0 Udinese 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.29-0.21, the market's 0.34-0.24. The live trader: 2 positions on this game (2 counted, the rest watching only), +£9.08 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£2.12. Both ways now: no-goal side on.
+**Bottom line (17:36 UK):** Genoa 0 Udinese 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.29-0.21, the market's 0.38-0.27. The live trader: 2 positions on this game (2 counted, the rest watching only), +£9.35 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£2.12. Both ways now: no reading.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 19% crossed below the no-goal side's break-even (21%); less obvious market newly marked: lay Over 1 (Goal Lines) (17:36 UK, minute 33)
+**Score:** Genoa 0 Udinese 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 19% (the price says 19%); Genoa normal 11% (price 11%); Udinese normal 8% (price 8%). Reading 176 seconds old.
+**Fair price v market:** Genoa 36% v 38%, draw 40% v 40%, Udinese 24% v 22%; over 0.5 goals 72% v 76%
+**Form:** the form book has no row for this game
+**Our expected goals:** Genoa 0.29, Udinese 0.21 (score 0-0; the market's prices summed to 0.34 and 0.24 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** OPEN: Staged First Goal on Over 1.5 Goals, in at 1.85; now -£6.98 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Over 1.5 Goals at 2.00 (Staged First Goal, on the card as trade); the instruction is 520 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 4.30, £50.00. Game total -£2.12.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.37 a minute over the last 5 (6 ticks, 4.90 to 4.30); a goal would have cost -£50.00. The goal side lost £0.31 a minute in drift; a goal would have paid +£13.23. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 19 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.88 a minute over the last 5 (16 ticks, 1.95 to 1.79); a goal would have cost -£27.33. The goal side lost £0.96 a minute in drift; a goal would have paid +£28.80. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 25 in 100.
+- the draw (back it / lay it): no goal paid +£0.39 a minute over the last 5 (5 ticks, 2.64 to 2.54); a goal would have cost -£24.20 (reopened price from our fair price). The goal side lost £0.32 a minute in drift; a goal would have paid +£24.09. Break-even: the no-goal side if a goal comes less than 14 in 100 in 10 minutes, the goal side if more than 12 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 21 times in 100; the market says 19%; we say 19%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 33' 19% v 19% (0-0)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 33 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 176 s old).
+  - Recording: all 47 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 35 open, 12 suspended now). Not recordable in play (12, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 0 (current score): back/lay 4.20/4.40 now, 4.70/4.90 5 minutes ago; one quiet minute +£1.11 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £747 at our resting price, £25 to take; should be 4.15 from the busy markets (behind by 2 steps).
+  - Correct score 1 - 0 (Genoa scores next): back/lay 4.90/5.10 now, 5.30/5.50 5 minutes ago; one quiet minute +£0.77 per £50 backed; a goal now -£14.38; gap 2 steps; money waiting £31 at our resting price, £713 to take; should be 4.90 from the busy markets (behind by 1 steps).
+  - Correct score 0 - 1 (Udinese scores next): back/lay 7.60/8.00 now, 7.60/8.00 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£9.44; gap 2 steps; money waiting £399 at our resting price, £44 to take; should be 7.20 from the busy markets (behind by 3 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 0 placed, 0 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **First Half Goals 1.5: back Over 1.5 Goals at 32.00: +£10.70 on £18 (+59.1p per £1), quiet minute -£5.39, gap 3 steps, money £18, implied 19.72**
+    - **Half Time: back Genoa at 7.60: +£6.81 on £26 (+25.9p per £1), quiet minute -£2.25, gap 2 steps, money £26, implied 5.93**
+    - **Half Time Score: back 0 - 1 at 11.00: +£4.73 on £50 (+9.5p per £1), quiet minute -£3.12, gap 3 steps, money £58, implied 9.87**
+    - **First Half Goals 0.5: lay Under 0.5 Goals at 1.31: +£3.92 on £50 (+7.8p per £1), quiet minute -£1.47, gap 2 steps, money £1,525, implied 1.43**
+    - **Both teams to Score?: lay Yes at 3.65: +£3.62 on £50 (+7.2p per £1), quiet minute +£1.12, gap 3 steps, money £602, implied 4.00**
+    - **Match Odds: lay The Draw at 2.52: +£2.28 on £50 (+4.6p per £1), quiet minute -£0.40, gap 1 steps, money £299, implied 2.68**
+    - **Correct Score: back 0 - 1 at 7.60: +£1.64 on £44 (+3.7p per £1), quiet minute +£0.00, gap 2 steps, money £44, implied 7.20**
+    - **Match Odds and Over/Under 2.5 Goals: back Udinese/Under 2.5 Goals at 5.80: +£1.00 on £50 (+2.0p per £1), quiet minute -£0.83, gap 8 steps, money £628, implied 5.59**
+    - **Over/Under 1.5 Goals: back Under 1.5 Goals at 1.76: +£0.66 on £34 (+1.9p per £1), quiet minute +£0.94, gap 1 steps, money £34, implied 1.71**
+    - **Goal Lines: back Under 1.5 at 1.74: +£0.38 on £50 (+0.8p per £1), quiet minute +£1.00, gap 3 steps, money £1,051, implied 1.71**
+    - **Asian Handicap: back Udinese -0.5 at 4.40: +£0.35 on £50 (+0.7p per £1), quiet minute -£0.85, gap 3 steps, money £831, implied 4.30**
+    - **Over/Under 0.5 Goals: lay Over 0.5 Goals at 1.31: +£0.01 on £9 (+0.1p per £1), quiet minute +£0.30, gap 1 steps, money £9, implied 1.32**
+  - Caution: 4 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
+  - Break-even, back Under 0.75 (Goal Lines): pays if a goal comes less than 48 in 100; the market says 21 in 100; we say 19 in 100.
+  - Break-even, back Under 2.75 (Goal Lines): pays if a goal comes less than 47 in 100; the market says 21 in 100; we say 19 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 0.75 (Goal Lines) at 3.78 for £50, £250 queued ahead, £0 matched; last trade: lay Over 1.25 (Goal Lines) 1.59 out 1.57 -£0.64 (the side flipped). Running total -£0.88 on 2 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Under 2 (Goal Lines); less obvious market newly marked: back Under 1.25 (Goal Lines) (17:35 UK, minute 32)
 **Score:** Genoa 0 Udinese 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 19% (the price says 19%); Genoa normal 11% (price 11%); Udinese normal 8% (price 8%). Reading 177 seconds old.
 **Fair price v market:** Genoa 37% v 39%, draw 40% v 40%, Udinese 24% v 22%; over 0.5 goals 73% v 77%
-**Form:** the form book has no row for this game
-**Our expected goals:** Genoa 0.28, Udinese 0.20 (score 0-0; the market's prices summed to 0.33 and 0.24 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** OPEN: Staged First Goal on Over 1.5 Goals, in at 1.85; now -£6.52 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 1.5 Goals at 2.00 (Staged First Goal, on the card as trade); the instruction is 458 seconds old.**
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£2.12.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.07 a minute over the last 5 (5 ticks, 5.10 to 4.60); a goal would have cost -£50.00. The goal side lost £0.31 a minute in drift; a goal would have paid +£12.25. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 20 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.79 a minute over the last 5 (15 ticks, 2.00 to 1.85); a goal would have cost -£28.26. The goal side lost £0.82 a minute in drift; a goal would have paid +£27.73. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 23 in 100.
-- the draw (back it / lay it): no goal paid +£0.38 a minute over the last 5 (5 ticks, 2.68 to 2.58); a goal would have cost -£23.77 (reopened price from our fair price). The goal side lost £0.39 a minute in drift; a goal would have paid +£23.49. Break-even: the no-goal side if a goal comes less than 14 in 100 in 10 minutes, the goal side if more than 14 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 18 times in 100; the market says 20%; we say 19%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 40 of 75 games agreed, holding). Facts: minute 32 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 178 s old).
-  - Recording: all 47 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 35 open, 12 suspended now). Not recordable in play (12, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 0 (current score): back/lay 4.20/4.40 now, 4.80/4.90 5 minutes ago; one quiet minute +£1.11 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £105 at our resting price, £702 to take; should be 4.20 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 0 (Genoa scores next): back/lay 5.00/5.20 now, 5.50/5.60 5 minutes ago; one quiet minute +£0.75 per £50 backed; a goal now -£14.33; gap 2 steps; money waiting £598 at our resting price, £303 to take; should be 4.86 from the busy markets (behind by 2 steps).
-  - Correct score 0 - 1 (Udinese scores next): back/lay 7.60/8.00 now, 7.60/8.00 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£9.54; gap 2 steps; money waiting £42 at our resting price, £432 to take; should be 7.34 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 0 placed, 0 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 1.5: back Over 1.5 Goals at 28.00: +£19.19 on £37 (+52.1p per £1), quiet minute -£4.50, gap 2 steps, money £37, implied 18.05**
-    - **Half Time: back Udinese at 10.50: +£8.21 on £50 (+16.4p per £1), quiet minute -£2.87, gap 2 steps, money £205, implied 8.86**
-    - **Half Time Score: back 0 - 1 at 11.00: +£5.59 on £50 (+11.2p per £1), quiet minute -£2.83, gap 2 steps, money £59, implied 9.71**
-    - **Both teams to Score?: lay Yes at 3.55: +£3.11 on £34 (+9.2p per £1), quiet minute +£1.14, gap 2 steps, money £34, implied 3.98**
-    - **First Half Goals 2.5: back Over 2.5 Goals at 200.00: +£1.66 on £5 (+32.0p per £1), quiet minute -, gap - steps, money £5, implied 148.53**
-    - **Over/Under 1.5 Goals: lay Over 1.5 Goals at 2.28: +£1.56 on £50 (+3.1p per £1), quiet minute +£0.87, gap 1 steps, money £62, implied 2.38**
-    - **Goal Lines: lay Over 1.5 at 2.28: +£1.56 on £50 (+3.1p per £1), quiet minute +£0.79, gap 3 steps, money £806, implied 2.38**
-    - **Match Odds and Both teams to Score: back Udinese/No at 5.70: +£1.47 on £50 (+2.9p per £1), quiet minute +£0.63, gap 4 steps, money £430, implied 5.45**
-    - **First Half Goals 0.5: lay Under 0.5 Goals at 1.35: +£1.32 on £20 (+6.7p per £1), quiet minute -£1.19, gap 1 steps, money £20, implied 1.46**
-    - **Match Odds: lay The Draw at 2.56: +£0.85 on £23 (+3.7p per £1), quiet minute -£0.31, gap 1 steps, money £23, implied 2.69**
-    - **Correct Score: back 0 - 1 at 7.60: +£0.84 on £50 (+1.7p per £1), quiet minute +£0.00, gap 2 steps, money £432, implied 7.34**
-    - **Match Odds and Over/Under 2.5 Goals: back Udinese/Under 2.5 Goals at 5.90: +£0.78 on £50 (+1.6p per £1), quiet minute -£0.83, gap 7 steps, money £416, implied 5.71**
-  - Caution: 4 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  - Break-even, back Under 2.75 (Goal Lines): pays if a goal comes less than 47 in 100; the market says 20 in 100; we say 19 in 100.
-  - Break-even, back Under 2.25 (Goal Lines): pays if a goal comes less than 41 in 100; the market says 20 in 100; we say 19 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay Over 1.25 (Goal Lines) 1.59 out 1.57 -£0.64 (the side flipped). Running total -£0.88 on 2 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: lay Over 2.25 (Goal Lines); less obvious market newly marked: back Under 1.75 (Goal Lines) (17:34 UK, minute 32)
 **Score:** Genoa 0 Udinese 0 (confirmed by Betfair's Correct Score and its goal-line markets)
