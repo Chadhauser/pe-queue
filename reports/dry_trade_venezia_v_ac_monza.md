@@ -4,47 +4,57 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:27 UK):** Venezia 1 AC Monza 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.63-0.61, the market's 1.01-0.92. The live trader: 6 positions on this game (3 counted, the rest watching only), -£7.23 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£3.34, both ways -£9.86. Both ways now: no trade: the price is fair.
+**Bottom line (15:29 UK):** Venezia 1 AC Monza 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.67-0.64, the market's 1.05-0.95. The live trader: 6 positions on this game (3 counted, the rest watching only), -£7.30 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£3.34, both ways -£9.86. Both ways now: goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 3.5 goals at 1.85; less obvious market newly marked: back Over 3.75 (Goal Lines) (15:29 UK, minute 70)
+**Score:** Venezia 1 AC Monza 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 26% (the price says 28%); Venezia normal 14% (price 17%); AC Monza normal 11% (price 11%). Reading 58 seconds old.
+**Fair price v market:** Venezia 5% v 4%, draw 21% v 23%, AC Monza 74% v 73%; over 3.5 goals 48% v 53%
+**Form:** the form book has no row for this game
+**Our expected goals:** Venezia 0.67, AC Monza 0.64 (score 1-2; the market's prices summed to 1.05 and 0.95 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** OPEN: Second-Half Goals After 55 on Over 3.5 Goals, in at 3.05; now +£15.25 if closed at the real price; OPEN: Second-Half Goal Over 0.5 At 60 on Over 2.5 Goals, in at 1.60; now no price if closed at the real price; OPEN: Lay Over 3.5 At 65 When Away Leads 2-1 on Over 3.5 Goals, in at 1.67; now +£5.01 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: LAY Over 3.5 Goals at 1.67 (Lay Over 3.5 At 65 When Away Leads 2-1, card: watch, paper only); the instruction is 344 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£3.34.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back over 3.5 goals at 1.85, £50.00; matched £50.00 backing over 3.5 goals at 1.85 (resting offer); open now -£0.80 at the real price. Game total -£9.86.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid +£1.45 a minute over the last 5 (16 ticks, 2.48 to 2.16); a goal would have cost -£50.00. The goal side lost £0.96 a minute in drift; a goal would have paid +£34.30. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 22 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£0.65 a minute over the last 5 (8 ticks, 1.28 to 1.20); a goal would have cost -£20.37. The goal side lost £2.66 a minute in drift; a goal would have paid +£73.50. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 28%; we say 26%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 69' 30% v 28% (1-2)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 70 (Betfair clock, now); score 1-2 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 58 s old).
+- **WHY (Staged First Goal, +£6.40):** 0-0 early: back the first goal in three slices, out when it comes (40 of 75 games agreed, holding). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
+- **WHY (Under 1.5 Time Decay Scalp, -£33.95):** this plan trades its own frozen rule at minute 15; no lesson rests on it yet.
+  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 22 open, 14 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 2 (current score): back/lay 2.12/2.18 now, 2.50/2.52 5 minutes ago; one quiet minute +£1.53 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £76 at our resting price, £1,506 to take; should be 2.14 from the busy markets (behind by 0 steps).
+  - Correct score 2 - 2 (Venezia scores next): back/lay 4.60/4.70 now, 4.90/5.00 5 minutes ago; one quiet minute +£0.63 per £50 backed; a goal now +£14.44; gap 1 steps; money waiting £1 at our resting price, £57 to take; should be 4.92 from the busy markets (behind by 3 steps).
+  - Correct score 1 - 3 (AC Monza scores next): back/lay 6.20/6.40 now, 5.80/5.90 5 minutes ago; one quiet minute -£0.78 per £50 backed; a goal now +£11.16; gap 1 steps; money waiting £14 at our resting price, £512 to take; should be 6.57 from the busy markets (behind by 1 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s, 0 s. Offers rested at the true price inside the gap: 1 placed, 0 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 29.00: +£8.10 on £42 (+19.3p per £1), quiet minute -£4.06, gap 2 steps, money £42, implied 23.84**
+    - **Goal Lines: back Over 5.5 at 28.00: +£7.59 on £50 (+15.2p per £1), quiet minute -£4.12, gap 4 steps, money £70, implied 23.84**
+    - **Asian Handicap: back Venezia -0.5 at 20.00: +£2.72 on £50 (+5.4p per £1), quiet minute -£1.74, gap 3 steps, money £196, implied 18.61**
+    - **Match Odds: back Venezia at 21.00: +£2.54 on £24 (+10.7p per £1), quiet minute -£1.96, gap 2 steps, money £24, implied 18.61**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 6.00: +£2.26 on £50 (+4.5p per £1), quiet minute -£2.58, gap 1 steps, money £126, implied 5.64**
+    - **Draw no Bet: back Venezia at 15.50: +£1.74 on £49 (+3.5p per £1), quiet minute +£7.15, gap 6 steps, money £49, implied 14.55**
+    - **Correct Score: back Any Other Away Win at 25.00: +£0.45 on £11 (+4.1p per £1), quiet minute -£3.89, gap 2 steps, money £11, implied 23.55**
+    - **Half Time/Full Time: back Draw/Venezia at 20.00: +£0.11 on £2 (+5.4p per £1), quiet minute -, gap - steps, money £2, implied 18.61**
+    - Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.01: -£0.12 on £50 (-0.2p per £1), quiet minute -, gap - steps, money £3,780, implied 1.01
+    - Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.01: -£0.44 on £50 (-0.9p per £1), quiet minute -, gap - steps, money £3,412, implied 1.00
+    - Over/Under 8.5 Goals: lay Under 8.5 Goals at 1.01: -£0.49 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £3,535, implied 1.00
+    - Venezia +3: back Venezia +3 at 1.02: -£0.50 on £50 (-1.0p per £1), quiet minute +£0.00, gap 6 steps, money £50,000, implied 1.03
+  - Break-even, back Over 3.75 (Goal Lines): pays if a goal comes more than 9 in 100; the market says 25 in 100; we say 30 in 100.
+  - Break-even, back Over 4.25 (Goal Lines): pays if a goal comes more than 17 in 100; the market says 25 in 100; we say 30 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Over 3.75 (Goal Lines) at 2.35 for £50, £42 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (15:28 UK, minute 69)
+**Score:** Venezia 1 AC Monza 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 30% (the price says 28%); Venezia normal 18% (price 16%); AC Monza normal 12% (price 11%). Reading 67 seconds old.
+**Fair price v market:** Venezia 5% v 5%, draw 22% v 23%, AC Monza 73% v 73%; over 3.5 goals 50% v 54%
 
 ### WHAT CHANGED: Lay Over 3.5 At 65 When Away Leads 2-1 IN: LAY Over 3.5 Goals at 1.67 (watching only) (15:24 UK, minute 64)
 **Score:** Venezia 1 AC Monza 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 19% (the price says 27%); Venezia quiet 10% (price 16%); AC Monza normal 10% (price 11%). Reading 84 seconds old.
 **Fair price v market:** Venezia 7% v 5%, draw 23% v 23%, AC Monza 70% v 71%; over 3.5 goals 57% v 60%
-**Form:** the form book has no row for this game
-**Our expected goals:** Venezia 0.57, AC Monza 0.56 (score 1-2; the market's prices summed to 0.93 and 0.87 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** OPEN: Second-Half Goals After 55 on Over 3.5 Goals, in at 3.05; now +£19.98 if closed at the real price; OPEN: Second-Half Goal Over 0.5 At 60 on Over 2.5 Goals, in at 1.60; now no price if closed at the real price; 15:24 Lay Over 3.5 At 65 When Away Leads 2-1: entry, Over 3.5 Goals, LAY, asked the best price on offer, got 1.67, stake £50.00, target none, stop none; why: filled 50.00 at 1.67 (watching only: not counted); OPEN: Lay Over 3.5 At 65 When Away Leads 2-1 on Over 3.5 Goals, in at 1.67; now +£0.00 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 3.5 Goals at 3.05 (Second-Half Goals After 55, card: watch, paper only); the instruction is 545 seconds old.**
-**If you were trading this by hand, this is the moment and the price: BACK Over 2.5 Goals at 1.60 (Second-Half Goal Over 0.5 At 60, card: watch, paper only); the instruction is 290 seconds old.**
-**If you were trading this by hand, this is the moment and the price: LAY Over 3.5 Goals at 1.67 (Lay Over 3.5 At 65 When Away Leads 2-1, card: watch, paper only); the instruction is 28 seconds old.**
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£3.34.
-**BOTH WAYS shadow trader (not counted):** out of under 2.5 goals: in 2.68, out lost, -£3.20 (settled by Betfair). Game total -£9.86.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid -£4.64 a minute over the last 5 (-91 ticks, 1.34 to 2.50); a goal would have cost -£50.00. The goal side made £13.53 a minute in drift; a goal would have paid +£147.00. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 4.5 / over 4.5 goals: no goal paid -£1.63 a minute over the last 5 (-21 ticks, 1.08 to 1.29); a goal would have cost -£28.40. The goal side made £20.03 a minute in drift; a goal would have paid +£359.33. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 27%; we say 19%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 64' 19% v 27% (1-2)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 64 (Betfair clock, now); score 1-2 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 85 s old).
-- **WHY (Staged First Goal, +£6.40):** 0-0 early: back the first goal in three slices, out when it comes (40 of 75 games agreed, holding). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
-- **WHY (Under 1.5 Time Decay Scalp, -£33.95):** this plan trades its own frozen rule at minute 15; no lesson rests on it yet.
-  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 22 open, 14 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 2 (current score): back/lay 2.46/2.48 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £19 at our resting price, £49 to take; should be 2.45 from the busy markets (behind by 1 steps).
-  - Correct score 2 - 2 (Venezia scores next): back/lay 4.70/4.90 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now +£0.46; gap 2 steps; money waiting £1,050 at our resting price, £568 to take; should be 5.01 from the busy markets (behind by 2 steps).
-  - Correct score 1 - 3 (AC Monza scores next): back/lay 5.80/6.00 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now +£10.49; gap 2 steps; money waiting £7 at our resting price, £32 to take; should be 6.02 from the busy markets (behind by 1 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s, 0 s. Offers rested at the true price inside the gap: 1 placed, 0 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Correct Score: back Any Other Home Win at 95.00: +£2.38 on £13 (+18.9p per £1), quiet minute -, gap 3 steps, money £13, implied 78.29**
-    - **Goal Lines: back Over 5.5 at 17.00: +£1.83 on £50 (+3.7p per £1), quiet minute -, gap 4 steps, money £98, implied 16.09**
-    - **Asian Handicap: back Venezia -0.5 at 17.00: +£1.31 on £50 (+2.6p per £1), quiet minute -, gap 4 steps, money £199, implied 16.25**
-    - **AC Monza +1: back Venezia -1 at 120.00: +£0.95 on £8 (+11.3p per £1), quiet minute -, gap - steps, money £8, implied 105.71**
-    - **Match Odds: lay The Draw at 4.40: +£0.81 on £50 (+1.6p per £1), quiet minute -, gap 1 steps, money £346, implied 4.54**
-    - **AC Monza +2: back Draw at 130.00: +£0.49 on £8 (+6.3p per £1), quiet minute -, gap 8 steps, money £8, implied 119.85**
-    - **Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.28: +£0.23 on £50 (+0.5p per £1), quiet minute -, gap 1 steps, money £112, implied 1.29**
-    - **Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.06: +£0.23 on £50 (+0.5p per £1), quiet minute -, gap 1 steps, money £1,394, implied 1.07**
-    - **Half Time/Full Time: back Draw/Venezia at 17.00: +£0.05 on £2 (+2.6p per £1), quiet minute -, gap - steps, money £2, implied 16.25**
-    - **Draw no Bet: back Venezia at 13.00: +£0.01 on £2 (+0.5p per £1), quiet minute -, gap 25 steps, money £2, implied 12.68**
-    - **Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.01: +£0.01 on £2 (+0.3p per £1), quiet minute -, gap - steps, money £2, implied 1.01**
-    - Over/Under 3.5 Goals: back Over 3.5 Goals at 1.69: -£0.15 on £18 (-0.8p per £1), quiet minute -, gap 1 steps, money £18, implied 1.69
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; shadow BOTH WAYS OUT of under 2.5 goals: in 2.68, out lost, -£3.20 (settled by Betfair); GOAL 3 to AC Monza: Venezia 1-2 AC Monza (15:23 UK, minute 63)
 **Score:** Venezia 1 AC Monza 2 (confirmed by Betfair's Correct Score and its goal-line markets)

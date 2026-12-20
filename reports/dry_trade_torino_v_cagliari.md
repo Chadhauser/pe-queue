@@ -4,44 +4,54 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:28 UK):** Torino 1 Cagliari 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.71-0.57, the market's 1.03-0.84. The live trader: 3 positions on this game (2 counted, the rest watching only), -£29.93 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.04. Both ways now: no-goal side on.
+**Bottom line (15:29 UK):** Torino 1 Cagliari 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.73-0.58, the market's 1.05-0.86. The live trader: 3 positions on this game (2 counted, the rest watching only), -£32.43 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.04. Both ways now: no-goal side on.
+
+### WHAT CHANGED: less obvious market newly marked: back Under 1.25 (Goal Lines) (15:29 UK, minute 68)
+**Score:** Torino 1 Cagliari 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 25% (the price says 29%); Torino normal 14% (price 15%); Cagliari quiet 11% (price 14%). Reading 69 seconds old.
+**Fair price v market:** Torino 80% v 76%, draw 17% v 20%, Cagliari 3% v 4%; over 1.5 goals 47% v 57%
+**Form:** the form book has no row for this game
+**Our expected goals:** Torino 0.73, Cagliari 0.58 (score 1-0; the market's prices summed to 1.05 and 0.86 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** OPEN: Second-Half Goals After 55 on Over 1.5 Goals, in at 1.36; now -£5.68 if closed at the real price
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 1.5 goals at 2.34, £50.00. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** pulled the offer on under 1.5 goals at 2.44 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 2.34, £50.00. Game total -£1.04.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.26 a minute over the last 5 (27 ticks, 2.88 to 2.34); a goal would have cost -£50.00. The goal side lost £1.20 a minute in drift; a goal would have paid +£26.46. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.01 a minute over the last 5 (13 ticks, 1.39 to 1.26); a goal would have cost -£20.30. The goal side lost £2.70 a minute in drift; a goal would have paid +£53.20. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 34 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 29%; we say 25%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 68' 25% v 29% (1-0)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 68 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 69 s old).
+  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 7 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 0 (current score): back/lay 2.32/2.36 now, 2.82/2.88 5 minutes ago; one quiet minute +£2.16 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £85 at our resting price, £1,324 to take; should be 2.33 from the busy markets (behind by 0 steps).
+  - Correct score 2 - 0 (Torino scores next): back/lay 5.30/5.50 now, 4.90/5.10 5 minutes ago; one quiet minute -£0.73 per £50 backed; a goal now +£15.66; gap 2 steps; money waiting £673 at our resting price, £7 to take; should be 5.38 from the busy markets (behind by 0 steps).
+  - Correct score 1 - 1 (Cagliari scores next): back/lay 5.20/5.40 now, 5.40/5.60 5 minutes ago; one quiet minute +£0.36 per £50 backed; a goal now +£0.88; gap 2 steps; money waiting £649 at our resting price, £694 to take; should be 5.65 from the busy markets (behind by 4 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 17 placed, 8 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Asian Handicap: back Cagliari -0.5 at 24.00: +£2.65 on £50 (+5.3p per £1), quiet minute -£2.41, gap 5 steps, money £186, implied 22.36**
+    - **Match Odds: back Cagliari at 25.00: +£1.83 on £19 (+9.7p per £1), quiet minute -£1.48, gap 2 steps, money £19, implied 22.36**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 21.00: +£1.06 on £9 (+12.3p per £1), quiet minute -£4.32, gap 1 steps, money £9, implied 18.34**
+    - **Goal Lines: back Over 3.5 at 19.00: +£0.81 on £50 (+1.6p per £1), quiet minute -£4.09, gap 4 steps, money £118, implied 18.34**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 100.00: +£0.49 on £6 (+8.1p per £1), quiet minute -, gap - steps, money £6, implied 90.66**
+    - **Correct Score: back 1 - 2 at 30.00: +£0.30 on £4 (+7.7p per £1), quiet minute -£0.94, gap 1 steps, money £4, implied 27.31**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 4.90: +£0.15 on £29 (+0.5p per £1), quiet minute -£2.70, gap 1 steps, money £29, implied 4.80**
+    - **Draw no Bet: back Cagliari at 20.00: +£0.14 on £2 (+7.1p per £1), quiet minute -£1.74, gap 3 steps, money £2, implied 18.03**
+    - Both teams to Score?: lay Yes at 2.98: -£0.02 on £1 (-2.2p per £1), quiet minute +£1.21, gap 3 steps, money £1, implied 2.95
+    - Over/Under 1.5 Goals: lay Over 1.5 Goals at 1.75: -£0.16 on £18 (-0.9p per £1), quiet minute +£1.18, gap 1 steps, money £18, implied 1.75
+    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.41 on £50 (-0.8p per £1), quiet minute -, gap - steps, money £3,273, implied 1.00
+    - Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.01: -£0.49 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £3,438, implied 1.00
+  - Break-even, back Under 2 (Goal Lines): pays if a goal comes less than 40 in 100; the market says 27 in 100; we say 25 in 100.
+  - Break-even, back Under 1.75 (Goal Lines): pays if a goal comes less than 39 in 100; the market says 27 in 100; we say 25 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 2 (Goal Lines) at 1.49 for £10, £250 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: less obvious market newly marked: back Under 1.75 (Goal Lines); BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 25% crossed below the no-goal side's break-even (29%) (15:28 UK, minute 67)
+**Score:** Torino 1 Cagliari 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 25% (the price says 29%); Torino normal 15% (price 15%); Cagliari quiet 11% (price 14%). Reading 73 seconds old.
+**Fair price v market:** Torino 80% v 75%, draw 17% v 21%, Cagliari 3% v 4%; over 1.5 goals 48% v 58%
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.60, out 1.67, -£2.10 (reading turned); BOTH WAYS goal side on -> no trade: the price is fair; goal signal 26% crossed below the goal side's break-even (26%) (15:27 UK, minute 66)
 **Score:** Torino 1 Cagliari 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 26% (the price says 29%); Torino normal 14% (price 15%); Cagliari normal 11% (price 14%). Reading 82 seconds old.
 **Fair price v market:** Torino 79% v 75%, draw 18% v 20%, Cagliari 3% v 4%; over 1.5 goals 49% v 60%
-**Form:** the form book has no row for this game
-**Our expected goals:** Torino 0.69, Cagliari 0.56 (score 1-0; the market's prices summed to 1.01 and 0.83 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** OPEN: Second-Half Goals After 55 on Over 1.5 Goals, in at 1.36; now -£4.52 if closed at the real price
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** matched £50.00 backing over 1.5 goals at 1.60 (resting offer); out of over 1.5 goals: in 1.60, out 1.67, -£2.10 (reading turned). Game total -£1.04.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.71 a minute over the last 5 (22 ticks, 2.96 to 2.52); a goal would have cost -£50.00. The goal side lost £0.90 a minute in drift; a goal would have paid +£25.48. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 26 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.84 a minute over the last 5 (11 ticks, 1.40 to 1.29); a goal would have cost -£22.22. The goal side lost £2.00 a minute in drift; a goal would have paid +£56.63. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 26 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 29%; we say 26%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 66' 26% v 29% (1-0)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 66 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 83 s old).
-  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 7 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 2.48/2.52 now, 2.90/2.96 5 minutes ago; one quiet minute +£1.71 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £48 at our resting price, £64 to take; should be 2.51 from the busy markets (behind by 0 steps).
-  - Correct score 2 - 0 (Torino scores next): back/lay 5.20/5.50 now, 4.80/5.00 5 minutes ago; one quiet minute -£0.91 per £50 backed; a goal now +£10.36; gap 3 steps; money waiting £1,000 at our resting price, £638 to take; should be 5.38 from the busy markets (behind by 0 steps).
-  - Correct score 1 - 1 (Cagliari scores next): back/lay 5.20/5.40 now, 5.60/5.80 5 minutes ago; one quiet minute +£0.73 per £50 backed; a goal now -£1.71; gap 2 steps; money waiting £16 at our resting price, £594 to take; should be 5.54 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 16 placed, 8 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Asian Handicap: back Cagliari -0.5 at 22.00: +£5.13 on £50 (+10.3p per £1), quiet minute +£0.00, gap 3 steps, money £175, implied 19.57**
-    - **Match Odds: back Cagliari at 22.00: +£3.56 on £35 (+10.3p per £1), quiet minute +£0.00, gap 1 steps, money £35, implied 19.57**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 16.50: +£3.38 on £50 (+6.8p per £1), quiet minute -£2.86, gap 2 steps, money £57, implied 15.16**
-    - **Draw no Bet: back Cagliari at 17.00: +£2.04 on £39 (+5.3p per £1), quiet minute +£15.33, gap 5 steps, money £39, implied 15.65**
-    - **Goal Lines: back Over 3.5 at 16.00: +£1.77 on £50 (+3.5p per £1), quiet minute -£2.78, gap 4 steps, money £124, implied 15.16**
-    - **Correct Score: back 1 - 3 at 200.00: +£1.05 on £5 (+20.8p per £1), quiet minute +£0.00, gap 8 steps, money £5, implied 162.27**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 4.40: +£0.75 on £50 (+1.5p per £1), quiet minute -£2.00, gap 1 steps, money £131, implied 4.27**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 80.00: +£0.64 on £5 (+12.9p per £1), quiet minute -, gap - steps, money £5, implied 69.47**
-    - Total Goals Odd/Even: back Odd at 1.74: -£0.00 on £50 (-0.0p per £1), quiet minute +£0.10, gap 15 steps, money £1,351, implied 1.73
-    - Both teams to Score?: back No at 1.56: -£0.01 on £1 (-1.5p per £1), quiet minute +£0.37, gap 1 steps, money £1, implied 1.57
-    - Over/Under 1.5 Goals: back Under 1.5 Goals at 2.50: -£0.26 on £18 (-1.4p per £1), quiet minute +£1.71, gap 1 steps, money £18, implied 2.51
-    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.37 on £50 (-0.7p per £1), quiet minute -, gap - steps, money £3,273, implied 1.00
-  - Break-even, back Under 1.75 (Goal Lines): pays if a goal comes less than 45 in 100; the market says 27 in 100; we say 26 in 100.
-  - Break-even, lay Under 1.75 (Goal Lines): pays if a goal comes more than 7 in 100; the market says 27 in 100; we say 26 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.60; less obvious market newly marked: back Under 2 (Goal Lines) (15:26 UK, minute 65)
 **Score:** Torino 1 Cagliari 0 (confirmed by Betfair's Correct Score and its goal-line markets)
