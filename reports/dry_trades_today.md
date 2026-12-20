@@ -1,23 +1,22 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 18:09 UK: PLANS +£66.77 counted, +£465.86 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£45.41.** At the £50 cap, a month of days like this so far: plans counted +£2,003.10, readings alone -£1,362.30 (one day: not a monthly rate). Games: 6 live, 1 about to start, 21 finished, 4 still to come.
+**Day's paper total, 18:11 UK: PLANS +£32.98 counted, +£463.22 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£45.41.** At the £50 cap, a month of days like this so far: plans counted +£989.40, readings alone -£1,362.30 (one day: not a monthly rate). Games: 6 live, 1 about to start, 21 finished, 4 still to come.
 
-**Before the game shows anything: -£68.22 (27 trades, 16 games) | Waits for what the game does: +£412.41 (45 trades, 21 games) | Readings alone: -£45.41 (12 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: -£69.70 (27 trades, 16 games) | Waits for what the game does: +£412.07 (44 trades, 20 games) | Readings alone: -£45.41 (12 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **Arsenal 3-2 Man Utd**, 78'. Expected goals ours 2.25 v market 1.86 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone -£1.11. [page](dry_trade_arsenal_v_man_utd.md)
+- **Arsenal 3-2 Man Utd**, 79'. Expected goals ours 2.29 v market 1.86 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone -£1.11. [page](dry_trade_arsenal_v_man_utd.md)
 
-- **Union Berlin 1-4 Hoffenheim**, 78'. Expected goals ours 2.23 v market 2.77 v goals 5. Open: no plan open; readings alone flat. Game: plans +£48.64 counted, +£0.00 watching; readings alone -£0.92. [page](dry_trade_union_berlin_v_hoffenheim.md)
+- **Union Berlin 1-4 Hoffenheim**, 80'. Expected goals ours 2.31 v market 2.77 v goals 5. Open: no plan open; readings alone flat. Game: plans +£45.71 counted, +£0.00 watching; readings alone -£0.92. [page](dry_trade_union_berlin_v_hoffenheim.md)
 
-- **Genoa 0-0 Udinese**, 50'. Expected goals ours 0.61 v market 1.22 v goals 0. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 1.5 Goals, -£5.55); readings alone flat. Game: plans +£12.21 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_genoa_v_udinese.md)
+- **Genoa 0-0 Udinese**, 52'. Expected goals ours 0.66 v market 1.27 v goals 0. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 1.5 Goals, -£6.56); readings alone flat. Game: plans +£12.15 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_genoa_v_udinese.md)
 
-- **Getafe 0-0 Levante**, 36'. Expected goals ours 0.41 v market 0.75 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£7.92); readings alone flat. Game: plans -£38.26 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_getafe_v_levante.md)
+- **Getafe 0-0 Levante**, 37'. Expected goals ours 0.43 v market 0.77 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£8.33); readings alone flat. Game: plans -£39.95 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_getafe_v_levante.md)
 
-- **Alaves 0-0 Elche**, 36'. Expected goals ours 0.63 v market 0.90 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£1.08); readings alone flat. Game: plans -£10.31 counted, +£0.81 watching; readings alone +£0.00. [page](dry_trade_alaves_v_elche.md)
-  **BY HAND NOW (59 s old): GET OUT: LAY Over 1.5 Goals at 1.23 (Staged First Goal)**
+- **Alaves 0-0 Elche**, 38'. Expected goals ours 0.67 v market 0.95 v goals 0. Open: no plan open; readings alone flat. Game: plans -£37.94 counted, -£1.83 watching; readings alone +£0.00. [page](dry_trade_alaves_v_elche.md)
 
-- **Club Football Estrela 0-0 Maritimo**, 4'. Expected goals ours 0.09 v market 0.08 v goals 0. Open: Back Over 2.5 Early Trade First Goal (Over 2.5 Goals, -£5.08); readings alone flat. Game: plans -£5.08 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_club_football_estrela_v_maritimo.md)
+- **Club Football Estrela 0-0 Maritimo**, 6'. Expected goals ours 0.14 v market 0.12 v goals 0. Open: Back Over 2.5 Early Trade First Goal (Over 2.5 Goals, -£6.56); readings alone flat. Game: plans -£6.56 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_club_football_estrela_v_maritimo.md)
 
 ## Starting
 
@@ -73,4 +72,4 @@
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 18:09:46 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 18:11:20 UK on a change in any game. Plans and readings alone are kept apart and never added._
