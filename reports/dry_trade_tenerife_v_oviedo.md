@@ -4,45 +4,50 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:28 UK):** Tenerife 0 Oviedo 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.63-0.51, the market's 0.82-0.66. The live trader: 3 positions on this game (3 counted, the rest watching only), -£16.04 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.68. Both ways now: no trade: the price is fair.
+**Bottom line (16:30 UK):** Tenerife 0 Oviedo 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.63-0.51, the market's 0.82-0.66. The live trader: 3 positions on this game (3 counted, the rest watching only), -£17.01 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.68. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 21% crossed above the goal side's break-even (20%); less obvious market newly marked: back Draw/Draw (Half Time/Full Time) (16:28 UK, minute 56)
+### WHAT CHANGED: less obvious market newly marked: back Under 1.75 (Goal Lines); less obvious market newly marked: back Under 0.75 (Goal Lines) (16:29 UK, minute 56)
 **Score:** Tenerife 0 Oviedo 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total normal 21% (the price says 23%); Tenerife normal 11% (price 13%); Oviedo normal 9% (price 10%). Reading 70 seconds old.
-**Fair price v market:** Tenerife 29% v 27%, draw 49% v 49%, Oviedo 22% v 24%; over 0.5 goals 59% v 62%
+**Goal signal, next 10 minutes:** total normal 21% (the price says 23%); Tenerife normal 12% (price 13%); Oviedo normal 9% (price 10%). Reading 71 seconds old.
+**Fair price v market:** Tenerife 29% v 28%, draw 49% v 50%, Oviedo 22% v 22%; over 0.5 goals 59% v 60%
 **Form:** the form book has no row for this game
 **Our expected goals:** Tenerife 0.63, Oviedo 0.51 (score 0-0; the market's prices summed to 0.82 and 0.66 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.42; now -£3.48 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.42; now -£3.48 if closed at the real price
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.42; now -£3.74 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.42; now -£3.74 if closed at the real price
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 0.5 goals at 2.74 (reading changed), nothing matched. Game total -£3.68.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£3.68.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - under 0.5 / over 0.5 goals: no goal paid +£1.35 a minute over the last 5 (17 ticks, 3.05 to 2.68); a goal would have cost -£50.00. The goal side lost £0.62 a minute in drift; a goal would have paid +£24.50. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 20 in 100.
 - under 1.5 / over 1.5 goals: no goal paid +£0.65 a minute over the last 5 (9 ticks, 1.44 to 1.35); a goal would have cost -£23.13. The goal side lost £1.65 a minute in drift; a goal would have paid +£52.06. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 24 in 100.
 - the draw (back it / lay it): no goal paid +£0.57 a minute over the last 5 (6 ticks, 2.20 to 2.08); a goal would have cost -£27.00 (reopened price from our fair price). The goal side lost £0.58 a minute in drift; a goal would have paid +£26.67. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 18 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 21 times in 100; the market says 24%; we say 21%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 56' 21% v 24% (0-0)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 56 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 70 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 56 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 71 s old).
   - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 28 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 0 (current score): back/lay 2.60/2.68 now, 2.90/3.00 5 minutes ago; one quiet minute +£1.17 per £50 backed; a goal now -£50.00; gap 4 steps; money waiting £403 at our resting price, £432 to take; should be 2.62 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 0 (Tenerife scores next): back/lay 5.10/5.40 now, 5.10/5.30 5 minutes ago; one quiet minute -£0.19 per £50 backed; a goal now +£6.03; gap 3 steps; money waiting £7 at our resting price, £226 to take; should be 5.23 from the busy markets (behind by 0 steps).
-  - Correct score 0 - 1 (Oviedo scores next): back/lay 5.80/6.20 now, 5.90/6.40 5 minutes ago; one quiet minute +£0.32 per £50 backed; a goal now +£3.58; gap 3 steps; money waiting £184 at our resting price, £2 to take; should be 5.66 from the busy markets (behind by 3 steps).
+  - Correct score 0 - 0 (current score): back/lay 2.48/2.54 now, 2.84/2.90 5 minutes ago; one quiet minute +£1.39 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £14 at our resting price, £443 to take; should be 2.50 from the busy markets (behind by 0 steps).
+  - Correct score 1 - 0 (Tenerife scores next): back/lay 4.90/5.20 now, 5.10/5.30 5 minutes ago; one quiet minute +£0.19 per £50 backed; a goal now +£7.32; gap 3 steps; money waiting £218 at our resting price, £233 to take; should be 5.00 from the busy markets (behind by 0 steps).
+  - Correct score 0 - 1 (Oviedo scores next): back/lay 6.00/6.40 now, 5.90/6.20 5 minutes ago; one quiet minute -£0.31 per £50 backed; a goal now +£7.12; gap 2 steps; money waiting £528 at our resting price, £11 to take; should be 6.00 from the busy markets (behind by 1 steps).
   - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 15 placed, 7 would have been taken.
   - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Match Odds: lay The Draw at 2.06: +£0.56 on £50 (+1.1p per £1), quiet minute -£0.69, gap 2 steps, money £716, implied 2.11**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 14.00: +£0.39 on £24 (+1.6p per £1), quiet minute -£2.41, gap 1 steps, money £24, implied 13.52**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 65.00: +£0.31 on £4 (+7.7p per £1), quiet minute -£5.29, gap 4 steps, money £4, implied 59.14**
-    - **Correct Score: back 0 - 3 at 170.00: +£0.29 on £5 (+5.4p per £1), quiet minute -£3.94, gap 16 steps, money £5, implied 158.15**
-    - **Asian Handicap: back Tenerife -0.5 at 3.70: +£0.22 on £50 (+0.4p per £1), quiet minute -£1.28, gap 4 steps, money £365, implied 3.63**
-    - Over/Under 1.5 Goals: back Under 1.5 Goals at 1.34: -£0.02 on £10 (-0.2p per £1), quiet minute +£0.65, gap 1 steps, money £10, implied 1.34
-    - Goal Lines: back Over 0.75 at 1.83: -£0.05 on £2 (-2.7p per £1), quiet minute -£1.80, gap 26 steps, money £2, implied 1.88
-    - Over/Under 0.5 Goals: back Over 0.5 Goals at 1.60: -£0.07 on £4 (-1.7p per £1), quiet minute -£0.50, gap 1 steps, money £4, implied 1.62
-    - Both teams to Score?: back No at 1.17: -£0.20 on £50 (-0.4p per £1), quiet minute +£0.32, gap 4 steps, money £691, implied 1.17
-    - Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.01: -£0.34 on £50 (-0.7p per £1), quiet minute -, gap - steps, money £1,553, implied 1.00
+    - **Correct Score: back 2 - 0 at 21.00: +£1.42 on £50 (+2.8p per £1), quiet minute -£1.30, gap 2 steps, money £58, implied 20.03**
+    - **Match Odds: lay The Draw at 2.02: +£0.23 on £50 (+0.5p per £1), quiet minute -£0.70, gap 1 steps, money £205, implied 2.05**
+    - **Over/Under 1.5 Goals: lay Over 1.5 Goals at 4.20: +£0.17 on £42 (+0.4p per £1), quiet minute +£1.55, gap 1 steps, money £42, implied 4.28**
+    - **Both teams to Score?: back No at 1.16: +£0.09 on £50 (+0.2p per £1), quiet minute +£0.33, gap 4 steps, money £700, implied 1.15**
+    - Asian Handicap: lay Tenerife +1.5 at 1.06: -£0.02 on £1 (-1.5p per £1), quiet minute -£0.10, gap 3 steps, money £1, implied 1.04
+    - Goal Lines: back Under 1.5 at 1.31: -£0.03 on £50 (-0.1p per £1), quiet minute +£0.66, gap 2 steps, money £519, implied 1.30
+    - Over/Under 2.5 Goals: back Over 2.5 Goals at 15.50: -£0.03 on £14 (-0.3p per £1), quiet minute -£2.50, gap 1 steps, money £14, implied 15.25
+    - Over/Under 3.5 Goals: back Over 3.5 Goals at 70.00: -£0.08 on £4 (-2.0p per £1), quiet minute -£4.44, gap 4 steps, money £4, implied 70.01
+    - Over/Under 0.5 Goals: lay Over 0.5 Goals at 1.67: -£0.14 on £14 (-1.0p per £1), quiet minute +£0.71, gap 2 steps, money £14, implied 1.67
+    - Oviedo +2: back Oviedo +2 at 1.05: -£0.29 on £16 (-1.8p per £1), quiet minute +£0.27, gap 5 steps, money £16, implied 1.07
+    - Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.01: -£0.37 on £50 (-0.7p per £1), quiet minute -, gap - steps, money £2,055, implied 1.00
     - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.48 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £1,413, implied 1.00
-    - Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.01: -£0.50 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £1,409, implied 1.00
-  - Break-even, back Under 1.75 (Goal Lines): pays if a goal comes less than 41 in 100; the market says 22 in 100; we say 21 in 100.
-  - Break-even, back Under 0.75 (Goal Lines): pays if a goal comes less than 40 in 100; the market says 22 in 100; we say 21 in 100.
+  - Break-even, back Under 1.75 (Goal Lines): pays if a goal comes less than 43 in 100; the market says 21 in 100; we say 21 in 100.
+  - Break-even, back Under 0.75 (Goal Lines): pays if a goal comes less than 42 in 100; the market says 21 in 100; we say 21 in 100.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 21% crossed above the goal side's break-even (20%); less obvious market newly marked: back Draw/Draw (Half Time/Full Time) (16:28 UK, minute 56)
+**Score:** Tenerife 0 Oviedo 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 21% (the price says 23%); Tenerife normal 11% (price 13%); Oviedo normal 9% (price 10%). Reading 70 seconds old.
+**Fair price v market:** Tenerife 29% v 27%, draw 49% v 49%, Oviedo 22% v 24%; over 0.5 goals 59% v 62%
 
 ### WHAT CHANGED: less obvious market newly marked: back Under 0.75 (Goal Lines) (16:27 UK, minute 54)
 **Score:** Tenerife 0 Oviedo 0 (confirmed by Betfair's Correct Score and its goal-line markets)
