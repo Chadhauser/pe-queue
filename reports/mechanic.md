@@ -69,3 +69,4 @@
 - 2026-12-20T15:30Z stale: replay873led - heartbeat_led was 1032 min old (limit 60): stopped [none], restarted [FAILED]
 2026-12-20 15:58 UTC | trader833 | no Python error: trader and wrapper disappeared after its last heartbeat at 15:53 UTC with no traceback and no out-of-memory kill logged, so cause unknown (looks like an outside kill); my restart from the Mechanic session landed in the capped research-ai.scope (6 GB) and the kernel killed it twice during the ~5.3 GB startup backfill (15:57, 15:58) | script not changed, no backup made; restarted once, then stopped my restart to end the kill loop; Peter needs to restart it from a normal shell (outside research.slice) | running now: no
 - 2026-12-20T16:00Z stale: trader833 - heartbeat was 6 min old (limit 2): stopped [none], restarted [1033634 ]
+- 2026-12-20T16:35Z stale: replay873led - heartbeat_led was 1097 min old (limit 60): stopped [none], restarted [FAILED]
