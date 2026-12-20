@@ -1,0 +1,227 @@
+feat AAL 1452 2
+feat AAPL 1569 3
+feat ABBV 786 5
+feat ADBE 490 6
+feat AFRM 768 7
+feat AMC 610 8
+feat AMD 1565 9
+feat AMGN 251 10
+feat AMZN 1158 11
+feat ARKK 683 12
+feat ARM 277 12
+feat AVGO 622 13
+feat AXP 405 13
+feat BA 868 14
+feat BABA 1367 15
+feat BAC 1564 16
+feat C 1500 17
+feat CAT 270 18
+feat CCL 1536 19
+feat COIN 713 20
+feat COP 1142 21
+feat COST 105 21
+feat CRM 1122 22
+feat CSCO 1565 23
+feat CVNA 560 23
+feat CVX 1181 24
+feat DAL 1244 25
+feat DE 92 26
+feat DIS 1364 27
+feat DKNG 1290 28
+feat F 1474 29
+feat GE 1026 29
+feat GILD 967 31
+feat GLD 341 32
+feat GM 1480 32
+feat GME 392 33
+feat GOOGL 1082 34
+feat GS 167 35
+feat HD 537 35
+feat HOOD 895 36
+feat INTC 1570 37
+feat IWM 1423 38
+feat JD 1213 39
+feat JNJ 1036 40
+feat JPM 1169 40
+feat KO 1501 41
+feat LCID 762 42
+feat LLY 373 42
+feat LOW 410 43
+feat LUV 1059 44
+feat MA 544 44
+feat MARA 1056 45
+feat MCD 386 46
+feat META 1446 46
+feat MGM 805 47
+feat MRK 1313 48
+feat MRNA 885 49
+feat MS 1145 50
+feat MSFT 1541 51
+feat MSTR 442 52
+feat MU 1538 52
+feat NFLX 691 53
+feat NIO 1069 54
+feat NKE 1286 55
+feat NVDA 1472 56
+feat ORCL 1324 57
+feat OXY 1332 57
+feat PDD 1108 58
+feat PEP 694 59
+feat PFE 1556 61
+feat PG 1046 61
+feat PLTR 1452 62
+feat PYPL 1433 63
+feat QCOM 1222 64
+feat QQQ 1457 65
+feat RCL 433 66
+feat RIOT 950 66
+feat RIVN 1150 67
+feat ROKU 361 68
+feat SBUX 1134 68
+feat SHOP 919 69
+feat SLB 1466 69
+feat SMCI 545 70
+feat SNOW 694 71
+feat SOFI 1032 71
+feat SPY 1571 72
+feat SQ 854 72
+feat SQQQ 943 73
+feat T 1538 74
+feat TGT 596 74
+feat TLT 1057 75
+feat TMUS 706 75
+feat TQQQ 988 76
+feat TSLA 1538 77
+feat UAL 911 78
+feat UBER 1559 78
+feat UNH 605 79
+feat UPST 262 80
+feat USO 47 80
+feat V 1112 81
+feat VZ 1539 82
+feat WFC 1553 83
+feat WMT 1255 83
+feat WYNN 139 84
+feat XOM 1518 85
+symbols 105 secs 85
+first-date distribution {'2020-07': 65, '2020-08': 16, '2020-09': 5, '2020-10': 1, '2020-11': 4, '2020-12': 1, '2021-01': 3, '2021-02': 2, '2021-04': 1, '2021-07': 1, '2021-11': 1, '2022-01': 1, '2022-12': 1, '2023-09': 1, '2024-08': 1, '2024-12': 1}
+last-date distribution {'2025-01': 1, '2026-04': 1, '2026-08': 1, '2026-10': 2, '2026-11': 100}
+avg bars/day mean 352.4 min 322.2 | ticks per bar mean 17.4 | share of days first bar after 09:30: 0.047 | days<300 bars share 0.363
+      sym  okdays  alldays  lt300       first        last    bars_day    medvol  ticks_bar  late_first
+21   COST     105     1584   1479  2020-08-03  2026-11-13  322.247619  126895.0  12.843096    0.019048
+37     GS     167     1581   1414  2020-09-08  2026-11-05  322.820359  163802.0  12.252082    0.017964
+103  WYNN     139     1584   1445  2020-08-05  2026-11-06  325.287770  213098.0   9.456021    0.064748
+27     DE      92     1581   1489  2020-08-21  2026-10-01  325.869565  165573.0  12.069380    0.086957
+17    CAT     270     1581   1311  2020-07-31  2026-11-12  328.874074  189281.0  13.333743    0.044444
+7    AMGN     251     1584   1333  2020-07-29  2026-11-05  329.171315  154178.0  10.440379    0.043825
+12    AXP     405     1581   1176  2020-07-27  2026-11-12  331.740741  174745.0  11.600060    0.256790
+48    LOW     410     1581   1171  2020-08-05  2026-10-22  331.831707  204633.0  11.067798    0.195122
+
+===== RULE A =====  first 2020-08-10 last 2026-11-09  stale entry price share 0.098 stale decision price 0.093 funds share 0.044
+ALL practice: trades 3876 days 1194 per-month 51.7 | PER-DAY-AVG +0.247% (h1 +0.328 h2 +0.166) t 3.16 | PER-TRADE +0.188% t 4.04 median +0.005 win 0.502
+to 2026-11-15 practice: trades 3876 days 1194 per-month 51.7 | PER-DAY-AVG +0.247% (h1 +0.328 h2 +0.166) t 3.16 | PER-TRADE +0.188% t 4.04 median +0.005 win 0.502
+to 2026-11-15 EXCESS practice: trades 3876 days 1194 per-month 51.7 | PER-DAY-AVG +0.169% (h1 +0.256 h2 +0.082) t 2.33 | PER-TRADE +0.093% t 2.12 median -0.084 win 0.477
+to 2026-11-15 spreadbet: trades 3876 days 1194 per-month 51.7 | PER-DAY-AVG +0.047% (h1 +0.128 h2 -0.034) t 0.60 | PER-TRADE -0.012% t -0.26 median -0.195 win 0.433
+to 2026-11-15 GROSS: trades 3876 days 1194 per-month 51.7 | PER-DAY-AVG +0.331% (h1 +0.411 h2 +0.250) t 4.23 | PER-TRADE +0.272% t 5.83 median +0.087 win 0.525
+to 2026-11-15 practice, exit next any-bar day open: trades 3876 days 1194 per-month 51.7 | PER-DAY-AVG +0.098% (h1 +0.137 h2 +0.060) t 1.66 | PER-TRADE +0.113% t 2.87 median -0.037 win 0.489
+BEFORE 2025-12-18 practice: trades 3096 days 1005 per-month 48.2 | PER-DAY-AVG +0.324% (h1 +0.309 h2 +0.339) t 3.60 | PER-TRADE +0.256% t 4.75 median +0.041 win 0.513
+BEFORE 2025-12-18 spreadbet: trades 3096 days 1005 per-month 48.2 | PER-DAY-AVG +0.124% (h1 +0.109 h2 +0.139) t 1.38 | PER-TRADE +0.056% t 1.04 median -0.159 win 0.444
+SINCE 2025-12-18 practice: trades 780 days 189 per-month 72.8 | PER-DAY-AVG -0.162% (h1 -0.145 h2 -0.179) t -1.34 | PER-TRADE -0.081% t -0.92 median -0.128 win 0.458
+SINCE 2025-12-18 spreadbet: trades 780 days 189 per-month 72.8 | PER-DAY-AVG -0.362% (h1 -0.345 h2 -0.379) t -2.99 | PER-TRADE -0.281% t -3.18 median -0.328 win 0.391
+      trades   days  perday%  pertrade%  pertrade_sb%
+yr                                                   
+2020   212.0   69.0    1.267      1.464         1.264
+2021   661.0  199.0    0.087      0.050        -0.150
+2022   532.0  174.0    0.195      0.008        -0.192
+2023   482.0  178.0    0.321      0.276         0.076
+2024   534.0  188.0    0.363      0.363         0.163
+2025   686.0  202.0    0.336      0.191        -0.009
+2026   769.0  184.0   -0.202     -0.100        -0.300
+top syms by count {'XOM': (90, np.float64(0.04)), 'VZ': (87, np.float64(-0.053)), 'OXY': (78, np.float64(0.276)), 'MRK': (72, np.float64(-0.177)), 'KO': (70, np.float64(-0.055)), 'GM': (66, np.float64(-0.322)), 'AMD': (66, np.float64(0.728)), 'CCL': (64, np.float64(0.34))}
+trades per day: mean 3.25 max 23 ; share of days with 1 trade 0.289
+extreme results [0.4483, 0.3635, 0.2239, 0.2127] [-0.2511, -0.2272, -0.1951, -0.1542]
+
+===== RULE B =====  first 2020-08-11 last 2026-11-13  stale entry price share 0.039 stale decision price 0.045 funds share 0.171
+ALL practice: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG +0.176% (h1 +0.285 h2 +0.068) t 3.01 | PER-TRADE +0.068% t 2.43 median -0.476 win 0.358
+to 2026-11-15 practice: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG +0.176% (h1 +0.285 h2 +0.068) t 3.01 | PER-TRADE +0.068% t 2.43 median -0.476 win 0.358
+to 2026-11-15 EXCESS practice: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG +0.133% (h1 +0.225 h2 +0.040) t 2.39 | PER-TRADE +0.015% t 0.57 median -0.285 win 0.383
+to 2026-11-15 spreadbet: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG -0.024% (h1 +0.085 h2 -0.132) t -0.40 | PER-TRADE -0.132% t -4.74 median -0.676 win 0.328
+to 2026-11-15 GROSS: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG +0.231% (h1 +0.341 h2 +0.121) t 3.94 | PER-TRADE +0.123% t 4.40 median -0.421 win 0.365
+BEFORE 2025-12-18 practice: trades 5273 days 1137 per-month 82.2 | PER-DAY-AVG +0.206% (h1 +0.225 h2 +0.187) t 3.05 | PER-TRADE +0.085% t 2.63 median -0.465 win 0.364
+BEFORE 2025-12-18 spreadbet: trades 5273 days 1137 per-month 82.2 | PER-DAY-AVG +0.006% (h1 +0.025 h2 -0.013) t 0.09 | PER-TRADE -0.115% t -3.58 median -0.665 win 0.335
+SINCE 2025-12-18 practice: trades 1171 days 207 per-month 108.0 | PER-DAY-AVG +0.013% (h1 +0.034 h2 -0.009) t 0.14 | PER-TRADE -0.008% t -0.16 median -0.515 win 0.333
+SINCE 2025-12-18 spreadbet: trades 1171 days 207 per-month 108.0 | PER-DAY-AVG -0.187% (h1 -0.166 h2 -0.209) t -2.17 | PER-TRADE -0.208% t -4.17 median -0.715 win 0.296
+stop/target reached share 0.598
+LAST 1344 trade-days practice: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG +0.176% (h1 +0.285 h2 +0.068) t 3.01 | PER-TRADE +0.068% t 2.43 median -0.476 win 0.358
+LAST 1344 trade-days spreadbet: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG -0.024% (h1 +0.085 h2 -0.132) t -0.40 | PER-TRADE -0.132% t -4.74 median -0.676 win 0.328
+from 2021 practice: trades 6081 days 1270 per-month 86.5 | PER-DAY-AVG +0.186% (h1 +0.306 h2 +0.066) t 3.02 | PER-TRADE +0.065% t 2.22 median -0.476 win 0.356
+from 2021 spreadbet: trades 6081 days 1270 per-month 86.5 | PER-DAY-AVG -0.014% (h1 +0.106 h2 -0.134) t -0.23 | PER-TRADE -0.135% t -4.63 median -0.676 win 0.326
+from 2020 practice: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG +0.176% (h1 +0.285 h2 +0.068) t 3.01 | PER-TRADE +0.068% t 2.43 median -0.476 win 0.358
+from 2020 spreadbet: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG -0.024% (h1 +0.085 h2 -0.132) t -0.40 | PER-TRADE -0.132% t -4.74 median -0.676 win 0.328
+      trades   days  perday%  pertrade%  pertrade_sb%
+yr                                                   
+2020   363.0   74.0    0.014      0.116        -0.084
+2021   882.0  215.0    0.444      0.298         0.098
+2022  1057.0  206.0    0.105     -0.003        -0.203
+2023   972.0  213.0    0.358      0.162        -0.038
+2024   969.0  220.0    0.130      0.022        -0.178
+2025  1060.0  215.0    0.062     -0.041        -0.241
+2026  1141.0  201.0    0.004      0.000        -0.200
+top syms by count {'TLT': (210, np.float64(0.022)), 'SPY': (194, np.float64(0.006)), 'QQQ': (168, np.float64(0.016)), 'BABA': (140, np.float64(0.154)), 'IWM': (130, np.float64(-0.042)), 'TQQQ': (128, np.float64(0.101)), 'JD': (116, np.float64(0.079)), 'XOM': (111, np.float64(-0.004))}
+trades per day: mean 4.79 max 46 ; share of days with 1 trade 0.200
+extreme results [0.7368, 0.3678, 0.2524, 0.2404] [-0.089, -0.0628, -0.0593, -0.0588]
+
+===== RULE C =====  first 2020-08-12 last 2026-11-13  stale entry price share 0.064 stale decision price 0.063 funds share 0.058
+ALL practice: trades 4827 days 1380 per-month 64.3 | PER-DAY-AVG +0.092% (h1 +0.105 h2 +0.079) t 2.36 | PER-TRADE +0.115% t 4.32 median +0.013 win 0.507
+to 2026-11-15 practice: trades 4827 days 1380 per-month 64.3 | PER-DAY-AVG +0.092% (h1 +0.105 h2 +0.079) t 2.36 | PER-TRADE +0.115% t 4.32 median +0.013 win 0.507
+to 2026-11-15 EXCESS practice: trades 4827 days 1380 per-month 64.3 | PER-DAY-AVG +0.062% (h1 +0.059 h2 +0.066) t 2.05 | PER-TRADE +0.045% t 2.04 median -0.029 win 0.483
+to 2026-11-15 spreadbet: trades 4827 days 1380 per-month 64.3 | PER-DAY-AVG -0.108% (h1 -0.095 h2 -0.121) t -2.79 | PER-TRADE -0.085% t -3.20 median -0.187 win 0.427
+to 2026-11-15 GROSS: trades 4827 days 1380 per-month 64.3 | PER-DAY-AVG +0.150% (h1 +0.163 h2 +0.137) t 3.86 | PER-TRADE +0.173% t 6.51 median +0.072 win 0.531
+BEFORE 2025-12-18 practice: trades 4001 days 1167 per-month 62.4 | PER-DAY-AVG +0.101% (h1 +0.052 h2 +0.151) t 2.49 | PER-TRADE +0.138% t 4.63 median +0.031 win 0.514
+BEFORE 2025-12-18 spreadbet: trades 4001 days 1167 per-month 62.4 | PER-DAY-AVG -0.099% (h1 -0.148 h2 -0.049) t -2.42 | PER-TRADE -0.062% t -2.06 median -0.169 win 0.434
+SINCE 2025-12-18 practice: trades 826 days 213 per-month 76.2 | PER-DAY-AVG +0.038% (h1 +0.041 h2 +0.035) t 0.32 | PER-TRADE +0.001% t 0.01 median -0.059 win 0.473
+SINCE 2025-12-18 spreadbet: trades 826 days 213 per-month 76.2 | PER-DAY-AVG -0.162% (h1 -0.159 h2 -0.165) t -1.40 | PER-TRADE -0.199% t -3.56 median -0.259 win 0.389
+      trades   days  perday%  pertrade%  pertrade_sb%
+yr                                                   
+2020   273.0   83.0   -0.116     -0.063        -0.263
+2021   746.0  223.0    0.013      0.092        -0.108
+2022   897.0  217.0    0.070      0.137        -0.063
+2023   673.0  222.0    0.295      0.244         0.044
+2024   596.0  212.0    0.027      0.027        -0.173
+2025   846.0  217.0    0.188      0.249         0.049
+2026   796.0  206.0    0.029     -0.013        -0.213
+top syms by count {'WFC': (94, np.float64(-0.068)), 'UBER': (90, np.float64(0.102)), 'DIS': (85, np.float64(-0.044)), 'CSCO': (83, np.float64(0.027)), 'AAPL': (82, np.float64(-0.063)), 'AAL': (81, np.float64(-0.081)), 'CCL': (81, np.float64(-0.033)), 'NVDA': (80, np.float64(-0.006))}
+trades per day: mean 3.50 max 15 ; share of days with 1 trade 0.209
+extreme results [0.2533, 0.2425, 0.2003, 0.1869] [-0.1054, -0.0942, -0.0917, -0.0854]
+
+===== RULE D =====  first 2020-08-11 last 2026-11-13  stale entry price share 0.039 stale decision price 0.045 funds share 0.171
+ALL practice: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG -0.286% (h1 -0.397 h2 -0.175) t -4.87 | PER-TRADE -0.178% t -6.37 median +0.369 win 0.629
+to 2026-11-15 practice: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG -0.286% (h1 -0.397 h2 -0.175) t -4.87 | PER-TRADE -0.178% t -6.37 median +0.369 win 0.629
+to 2026-11-15 EXCESS practice: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG -0.242% (h1 -0.336 h2 -0.148) t -4.37 | PER-TRADE -0.125% t -4.71 median +0.185 win 0.582
+to 2026-11-15 spreadbet: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG -0.486% (h1 -0.597 h2 -0.375) t -8.27 | PER-TRADE -0.378% t -13.54 median +0.169 win 0.585
+to 2026-11-15 GROSS: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG -0.231% (h1 -0.341 h2 -0.121) t -3.94 | PER-TRADE -0.123% t -4.40 median +0.421 win 0.633
+BEFORE 2025-12-18 practice: trades 5273 days 1137 per-month 82.2 | PER-DAY-AVG -0.316% (h1 -0.337 h2 -0.295) t -4.68 | PER-TRADE -0.195% t -6.05 median +0.360 win 0.624
+BEFORE 2025-12-18 spreadbet: trades 5273 days 1137 per-month 82.2 | PER-DAY-AVG -0.516% (h1 -0.537 h2 -0.495) t -7.64 | PER-TRADE -0.395% t -12.25 median +0.160 win 0.581
+SINCE 2025-12-18 practice: trades 1171 days 207 per-month 108.0 | PER-DAY-AVG -0.120% (h1 -0.140 h2 -0.100) t -1.38 | PER-TRADE -0.100% t -2.00 median +0.400 win 0.653
+SINCE 2025-12-18 spreadbet: trades 1171 days 207 per-month 108.0 | PER-DAY-AVG -0.320% (h1 -0.340 h2 -0.300) t -3.70 | PER-TRADE -0.300% t -6.01 median +0.200 win 0.600
+stop/target reached share 0.598
+LAST 1344 trade-days practice: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG -0.286% (h1 -0.397 h2 -0.175) t -4.87 | PER-TRADE -0.178% t -6.37 median +0.369 win 0.629
+LAST 1344 trade-days spreadbet: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG -0.486% (h1 -0.597 h2 -0.375) t -8.27 | PER-TRADE -0.378% t -13.54 median +0.169 win 0.585
+from 2021 practice: trades 6081 days 1270 per-month 86.5 | PER-DAY-AVG -0.295% (h1 -0.417 h2 -0.173) t -4.78 | PER-TRADE -0.174% t -5.98 median +0.370 win 0.631
+from 2021 spreadbet: trades 6081 days 1270 per-month 86.5 | PER-DAY-AVG -0.495% (h1 -0.617 h2 -0.373) t -8.03 | PER-TRADE -0.374% t -12.83 median +0.170 win 0.586
+from 2020 practice: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG -0.286% (h1 -0.397 h2 -0.175) t -4.87 | PER-TRADE -0.178% t -6.37 median +0.369 win 0.629
+from 2020 spreadbet: trades 6444 days 1344 per-month 85.8 | PER-DAY-AVG -0.486% (h1 -0.597 h2 -0.375) t -8.27 | PER-TRADE -0.378% t -13.54 median +0.169 win 0.585
+      trades   days  perday%  pertrade%  pertrade_sb%
+yr                                                   
+2020   363.0   74.0   -0.128     -0.229        -0.429
+2021   882.0  215.0   -0.558     -0.412        -0.612
+2022  1057.0  206.0   -0.213     -0.109        -0.309
+2023   972.0  213.0   -0.468     -0.272        -0.472
+2024   969.0  220.0   -0.239     -0.130        -0.330
+2025  1060.0  215.0   -0.167     -0.065        -0.265
+2026  1141.0  201.0   -0.111     -0.108        -0.308
+top syms by count {'TLT': (210, np.float64(-0.082)), 'SPY': (194, np.float64(-0.066)), 'QQQ': (168, np.float64(-0.076)), 'BABA': (140, np.float64(-0.274)), 'IWM': (130, np.float64(-0.018)), 'TQQQ': (128, np.float64(-0.161)), 'JD': (116, np.float64(-0.199)), 'XOM': (111, np.float64(-0.116))}
+trades per day: mean 4.79 max 46 ; share of days with 1 trade 0.200
+extreme results [0.0878, 0.0616, 0.0581, 0.0576] [-0.738, -0.369, -0.2536, -0.2416]
+done secs 86
+exit=0 secs=90
