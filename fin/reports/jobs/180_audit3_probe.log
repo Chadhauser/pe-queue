@@ -1,0 +1,52 @@
+               total        used        free      shared  buff/cache   available
+Mem:           17984        7732        3127        1584        9160       10251
+6
+folders 108 crypto ['BTCUSD', 'ETHUSD', 'SOLUSD']
+stock syms 105 ['AAL', 'AAPL', 'ABBV', 'ADBE', 'AFRM', 'AMC', 'AMD', 'AMGN', 'AMZN', 'ARKK', 'ARM', 'AVGO', 'AXP', 'BA', 'BABA', 'BAC', 'C', 'CAT', 'CCL', 'COIN', 'COP', 'COST', 'CRM', 'CSCO', 'CVNA', 'CVX', 'DAL', 'DE', 'DIS', 'DKNG', 'F', 'GE', 'GILD', 'GLD', 'GM', 'GME', 'GOOGL', 'GS', 'HD', 'HOOD', 'INTC', 'IWM', 'JD', 'JNJ', 'JPM', 'KO', 'LCID', 'LLY', 'LOW', 'LUV', 'MA', 'MARA', 'MCD', 'META', 'MGM', 'MRK', 'MRNA', 'MS', 'MSFT', 'MSTR', 'MU', 'NFLX', 'NIO', 'NKE', 'NVDA', 'ORCL', 'OXY', 'PDD', 'PEP', 'PFE', 'PG', 'PLTR', 'PYPL', 'QCOM', 'QQQ', 'RCL', 'RIOT', 'RIVN', 'ROKU', 'SBUX', 'SHOP', 'SLB', 'SMCI', 'SNOW', 'SOFI', 'SPY', 'SQ', 'SQQQ', 'T', 'TGT', 'TLT', 'TMUS', 'TQQQ', 'TSLA', 'UAL', 'UBER', 'UNH', 'UPST', 'USO', 'V', 'VZ', 'WFC', 'WMT', 'WYNN', 'XOM']
+SPY 131 1m_2016-01.parquet 1m_2026-11.parquet
+AAPL 77 1m_2020-07.parquet 1m_2026-11.parquet
+XOM 77 1m_2020-07.parquet 1m_2026-11.parquet
+ts datetime64[us, UTC] {'open': dtype('float64'), 'high': dtype('float64'), 'low': dtype('float64'), 'close': dtype('float64'), 'volume': dtype('int64'), 'ticks': dtype('int64')} 7235
+                             open    high     low   close  volume  ticks
+ts                                                                      
+2024-06-03 13:30:00+00:00  191.16  191.47  191.09  191.43   18889    138
+2024-06-03 13:31:00+00:00  191.54  191.54  190.78  190.94   10191     91
+2024-06-03 13:32:00+00:00  190.93  191.01  190.81  191.01    1244     17
+2024-06-03 13:33:00+00:00  190.92  191.14  190.87  190.94    2887     23
+2024-06-03 13:34:00+00:00  191.00  191.32  190.97  191.32    8937     43
+                             open    high     low   close  volume  ticks
+ts                                                                      
+2024-06-28 19:57:00+00:00  208.82  209.26  208.71  209.24   40166    303
+2024-06-28 19:58:00+00:00  209.20  209.49  208.85  208.98   31235    288
+2024-06-28 19:59:00+00:00  208.98  209.20  208.32  208.62   46716    420
+AAPL 2024-06: bars/day all {'count': 19.0, 'mean': 380.7894736842105, 'std': 16.78815371811796, 'min': 320.0, '25%': 383.0, '50%': 387.0, '75%': 389.5, 'max': 390.0}
+reg bars/day {'count': 19.0, 'mean': 380.5263157894737, 'std': 16.764275578518582, 'min': 320.0, '25%': 382.5, '50%': 386.0, '75%': 389.5, 'max': 390.0}
+reg vol/day {datetime.date(2024, 6, 3): 387288, datetime.date(2024, 6, 4): 515389, datetime.date(2024, 6, 5): 856005, datetime.date(2024, 6, 6): 568370, datetime.date(2024, 6, 7): 900840}
+ticks describe {'count': 7230.0, 'mean': 30.013001383125864, 'std': 33.33790326971809, 'min': 1.0, '25%': 12.0, '50%': 20.0, '75%': 35.0, 'max': 433.0} share ticks==1 0.0024896265560165973
+AAPL 2024-06-12 iex bars 390 vol 3328339 trades 25549 first o 207.385 last c 213.17 first t 2024-06-12T13:30:00Z
+AAPL 2024-06-12 sip bars 390 vol 180706792 trades 1790136 first o 207.37 last c 213.08 first t 2024-06-12T13:30:00Z
+AAPL 2024-06-12 FILE bars 390 vol 3328339 ticks 25549 first o 205.43 last c 211.16 first ts 2024-06-12 13:30:00+00:00
+ SIP daily [{'c': 213.07, 'h': 220.2, 'l': 206.9, 'n': 1861010, 'o': 207.37, 't': '2024-06-12T04:00:00Z', 'v': 198134293, 'vw': 215.460162}]
+KO 2023-03-15 iex bars 373 vol 436676 trades 4710 first o 59.48 last c 60.46 first t 2023-03-15T13:30:00Z
+KO 2023-03-15 sip bars 390 vol 15226589 trades 161509 first o 59.43 last c 60.46 first t 2023-03-15T13:30:00Z
+KO 2023-03-15 FILE bars 373 vol 436676 ticks 4710 first o 53.31 last c 54.19 first ts 2023-03-15 13:30:00+00:00
+ SIP daily [{'c': 60.43, 'h': 60.475, 'l': 59.24, 'n': 164281, 'o': 59.43, 't': '2023-03-15T04:00:00Z', 'v': 21089905, 'vw': 60.044389}]
+SPY 2022-05-10 iex bars 390 vol 3031832 trades 22990 first o 404.7 last c 399.08 first t 2022-05-10T13:30:00Z
+SPY 2022-05-10 sip bars 390 vol 121250995 trades 1437779 first o 404.49 last c 399.07 first t 2022-05-10T13:30:00Z
+SPY 2022-05-10 FILE bars 390 vol 3031832 ticks 22990 first o 381.01 last c 375.72 first ts 2022-05-10 13:30:00+00:00
+ SIP daily [{'c': 399.09, 'h': 406.08, 'l': 394.82, 'n': 1467440, 'o': 404.49, 't': '2022-05-10T04:00:00Z', 'v': 135027626, 'vw': 399.85982}]
+quotes 200 {"next_page_token":"QUFQTHwxNzE4MTk5MzAwMTUzMDA4OTk5fE18MjA5Ljc3fDN8UHwyMDkuODF8MXxS","quotes":[{"ap":209.81,"as":3,"ax":"Q","bp":209.77,"bs":3,"bx":"Q","c":["R"],"t":"2024-06-12T13:35:00.017479312Z","z":"C"},{"ap":209.81,"as":3,"ax":"Q","bp":209.77,"bs":3,"bx":"M","c":["R"],"t":"2024-06-12T13:35:00.119493217Z","z":"C"},{"ap":209.81,"as":2,"ax":"Q","bp":209.77,"bs":3,"bx":"M","c":["R"],"t":"2024-06-12T13:35:00.151882451Z","z":"C"}],"symbol":"AAPL"}
+quotes2021 200 {"next_page_token":"QUFQTHwxNjEyOTY3NzAwMDAyMDAwMDAwfEt8MTM2LjUxfDV8VHwxMzYuNTN8NXw_","quotes":[{"ap":136.54,"as":1,"ax":"P","bp":136.51,"bs":5,"bx":"K","c":["?"],"t":"2021-02-10T14:35:00.001Z","z":"C"},{"ap":136.53,"as":5,"ax":"T","bp":136.51,"bs":3,"bx":"K","c":["?"],"t":"2021-02-10T14:35:00.002Z"
+daily_all2 154 files 254.0 MB {'sym': <StringDtype(na_value=nan)>, 'date': <StringDtype(na_value=nan)>, 'open': dtype('float64'), 'high': dtype('float64'), 'low': dtype('float64'), 'close': dtype('float64'), 'volume': dtype('int64')} 86411
+     sym        date   open  high    low   close  volume
+0  AACOW  2026-04-15  0.150  0.20  0.150  0.2000    1508
+1  AACOW  2026-04-16  0.230  0.24  0.230  0.2400   24101
+2  AACOW  2026-04-17  0.241  0.30  0.232  0.2999  126566
+daily_raw2 154 files 281.0 MB {'sym': <StringDtype(na_value=nan)>, 'date': <StringDtype(na_value=nan)>, 'open': dtype('float64'), 'high': dtype('float64'), 'low': dtype('float64'), 'close': dtype('float64'), 'volume': dtype('int64')} 86411
+    sym        date     open     high      low    close  volume
+0  AAAD  2026-06-03  49.9318  49.9318  49.9318  49.9318       2
+1  AAAD  2026-06-04  49.9901  49.9901  49.9901  49.9901       2
+2  AAAD  2026-06-05  49.8101  49.8101  49.8101  49.8101       2
+assets 33597 [{'sym': 'FRCIL', 'name': 'FIRST REP BK SAN FRANCISCO CALIF DEP SHS REPSTG 1/40TH INT PERP PFD SER I', 'status': 'active', 'exchange': 'OTC'}, {'sym': 'NVNIF', 'name': 'Nvni Group Limited Shs New US$0.00001', 'status': 'active', 'exchange': 'OTC'}] {'inactive': 19124, 'active': 14473}
+ig 5930 [('ACLLY', {'new_ok': True, 'short_ok': False, 'borrow_pct_year': 3.25, 'margin': '25%'}), ('BDRY', {'new_ok': False, 'short_ok': False, 'borrow_pct_year': 12.2, 'margin': '20%'}), ('IPAY', {'new_ok': False, 'short_ok': True, 'borrow_pct_year': 5.1, 'margin': '20%'})] 4433 3130
+exit=0 secs=7
