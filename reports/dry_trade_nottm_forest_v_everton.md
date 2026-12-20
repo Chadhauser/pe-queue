@@ -4,44 +4,54 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:17 UK):** Nottm Forest 1 Everton 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.42-0.32, the market's 1.12-1.05. The live trader: 2 positions on this game (2 counted, the rest watching only), -£9.07 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.75, both ways -£3.79. Both ways now: no-goal side on.
+**Bottom line (15:19 UK):** Nottm Forest 1 Everton 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.46-0.35, the market's 1.15-1.09. The live trader: 2 positions on this game (2 counted, the rest watching only), -£9.33 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.75, both ways -£3.79. Both ways now: goal side on.
+
+### WHAT CHANGED: less obvious market newly marked: lay Under 3.75 (Goal Lines); less obvious market newly marked: back Over 2.25 (Goal Lines) (15:19 UK, minute 52)
+**Score:** Nottm Forest 1 Everton 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 25% (the price says 27%); Nottm Forest normal 14% (price 13%); Everton quiet 11% (price 14%). Reading 170 seconds old.
+**Fair price v market:** Nottm Forest 70% v 77%, draw 22% v 19%, Everton 7% v 5%; over 1.5 goals 65% v 71%
+**Form:** the form book has no row for this game
+**Our expected goals:** Nottm Forest 0.42, Everton 0.32 (score 1-0; the market's prices summed to 1.12 and 1.05 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** matched £50.00 backing under 1.5 goals at 3.45 (resting offer); open now +£0.00 at the real price. Game total +£2.75.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now +£4.26 at the real price. Game total -£3.79.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.70 a minute over the last 5 (15 ticks, 4.40 to 3.45); a goal would have cost -£50.00. The goal side lost £0.77 a minute in drift; a goal would have paid +£15.19. Break-even: the no-goal side if a goal comes less than 35 in 100 in 10 minutes, the goal side if more than 34 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.16 a minute over the last 5 (18 ticks, 1.70 to 1.52); a goal would have cost -£25.36. The goal side lost £1.62 a minute in drift; a goal would have paid +£36.58. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 35 times in 100; the market says 27%; we say 25%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 52 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 171 s old).
+  - Recording: all 61 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 34 open, 16 suspended now). Not recordable in play (17, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Match Specials, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 0 (current score): back/lay 3.35/3.45 now, 4.00/4.10 5 minutes ago; one quiet minute +£1.85 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £35 at our resting price, £5 to take; should be 3.42 from the busy markets (behind by 0 steps).
+  - Correct score 2 - 0 (Nottm Forest scores next): back/lay 4.70/4.90 now, 5.00/5.20 5 minutes ago; one quiet minute +£0.60 per £50 backed; a goal now -£9.60; gap 2 steps; money waiting £689 at our resting price, £79 to take; should be 4.82 from the busy markets (behind by 0 steps).
+  - Correct score 1 - 1 (Everton scores next): back/lay 6.00/6.20 now, 5.90/6.20 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£10.43; gap 1 steps; money waiting £8 at our resting price, £564 to take; should be 6.57 from the busy markets (behind by 2 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 120 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 8 placed, 5 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Goal Lines: back Over 4.5 at 32.00: +£7.03 on £50 (+14.1p per £1), quiet minute -£3.16, gap 3 steps, money £60, implied 27.51**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 9.00: +£6.08 on £50 (+12.2p per £1), quiet minute -£2.34, gap 2 steps, money £69, implied 7.88**
+    - **Correct Score: back Any Other Home Win at 32.00: +£5.19 on £50 (+10.4p per £1), quiet minute -£2.86, gap 5 steps, money £78, implied 28.43**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 34.00: +£3.95 on £19 (+21.2p per £1), quiet minute -£3.50, gap 3 steps, money £19, implied 27.51**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 150.00: +£1.27 on £5 (+25.4p per £1), quiet minute -, gap - steps, money £5, implied 117.24**
+    - **Match Odds and Over/Under 3.5 Goals: back Everton/Over 3.5 Goals at 80.00: +£0.93 on £13 (+7.3p per £1), quiet minute -, gap - steps, money £13, implied 73.07**
+    - **Asian Handicap: back Nottm Forest -1 at 1.71: +£0.31 on £29 (+1.1p per £1), quiet minute +£0.11, gap 9 steps, money £29, implied 1.66**
+    - **Match Odds: back Everton at 19.50: +£0.29 on £15 (+1.9p per £1), quiet minute -£2.38, gap 2 steps, money £15, implied 18.77**
+    - **Over/Under 2.5 Goals: lay Under 2.5 Goals at 1.52: +£0.09 on £50 (+0.2p per £1), quiet minute -£0.79, gap 1 steps, money £72, implied 1.53**
+    - Both teams to Score?: back No at 1.69: -£0.02 on £6 (-0.4p per £1), quiet minute +£0.92, gap 1 steps, money £6, implied 1.68
+    - Over/Under 1.5 Goals: back Over 1.5 Goals at 1.41: -£0.05 on £6 (-0.8p per £1), quiet minute -£0.56, gap 1 steps, money £6, implied 1.41
+    - Half Time/Full Time: back Nottm Forest/Draw at 4.70: -£0.16 on £1 (-15.8p per £1), quiet minute -£1.40, gap 10 steps, money £1, implied 5.49
+  - Break-even, back Under 5.5 (Goal Lines): pays if a goal comes less than 42 in 100; the market says 25 in 100; we say 25 in 100.
+  - Break-even, back Over 2.25 (Goal Lines): pays if a goal comes more than 13 in 100; the market says 25 in 100; we say 25 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Over 2.25 (Goal Lines) at 2.56 for £50, £13 queued ahead, £0 matched; last trade: back Under 2 (Goal Lines) 2.09 out 2.06 +£0.03 (the side flipped). Running total -£0.26 on 3 trades.
+
+### WHAT CHANGED: shadow READINGS ALONE (rule 872) IN: backed under 1.5 goals at 3.45; less obvious market newly marked: back Nottm Forest/Yes (Match Odds and Both teams to Score) (15:18 UK, minute 52)
+**Score:** Nottm Forest 1 Everton 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 25% (the price says 27%); Nottm Forest normal 14% (price 13%); Everton quiet 11% (price 15%). Reading 104 seconds old.
+**Fair price v market:** Nottm Forest 70% v 74%, draw 22% v 20%, Everton 7% v 5%; over 1.5 goals 65% v 71%
 
 ### WHAT CHANGED: shadow READINGS ALONE (rule 872) OUT of under 1.5 goals: in 3.75, out 3.55, +£2.75 (target); less obvious market newly marked: lay Under 1.5 (Goal Lines) (15:17 UK, minute 51)
 **Score:** Nottm Forest 1 Everton 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 27% (the price says 27%); Nottm Forest normal 15% (price 13%); Everton normal 12% (price 15%). Reading 128 seconds old.
 **Fair price v market:** Nottm Forest 70% v 74%, draw 23% v 20%, Everton 8% v 6%; over 1.5 goals 66% v 72%
-**Form:** the form book has no row for this game
-**Our expected goals:** Nottm Forest 0.41, Everton 0.31 (score 1-0; the market's prices summed to 1.11 and 1.03 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** out of under 1.5 goals: in 3.75, out 3.55, +£2.75 (target); rested an offer to back under 1.5 goals at 3.55, £50.00. Game total +£2.75.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now +£2.76 at the real price. Game total -£3.79.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.28 a minute over the last 5 (12 ticks, 4.50 to 3.65); a goal would have cost -£50.00. The goal side lost £0.65 a minute in drift; a goal would have paid +£14.70. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.07 a minute over the last 5 (17 ticks, 1.73 to 1.56); a goal would have cost -£26.30. The goal side lost £1.49 a minute in drift; a goal would have paid +£35.60. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 27%; we say 27%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 51 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 128 s old).
-  - Recording: all 61 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 34 open, 16 suspended now). Not recordable in play (17, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Match Specials, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 3.55/3.65 now, 4.30/4.40 5 minutes ago; one quiet minute +£2.01 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £249 at our resting price, £3 to take; should be 3.57 from the busy markets (behind by 1 steps).
-  - Correct score 2 - 0 (Nottm Forest scores next): back/lay 4.90/5.00 now, 5.20/5.30 5 minutes ago; one quiet minute +£0.59 per £50 backed; a goal now -£11.19; gap 1 steps; money waiting £24 at our resting price, £43 to take; should be 5.13 from the busy markets (behind by 2 steps).
-  - Correct score 1 - 1 (Everton scores next): back/lay 6.00/6.20 now, 6.00/6.20 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£11.25; gap 1 steps; money waiting £826 at our resting price, £14 to take; should be 6.19 from the busy markets (behind by 0 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 7 placed, 5 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 29.00: +£7.40 on £50 (+14.8p per £1), quiet minute -£3.44, gap 2 steps, money £50, implied 24.77**
-    - **Goal Lines: back Over 4.5 at 28.00: +£5.42 on £50 (+10.8p per £1), quiet minute -£3.24, gap 4 steps, money £69, implied 24.77**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 8.00: +£3.65 on £50 (+7.3p per £1), quiet minute -£2.44, gap 1 steps, money £78, implied 7.33**
-    - **Match Odds and Over/Under 3.5 Goals: back Everton/Over 3.5 Goals at 70.00: +£3.42 on £14 (+23.6p per £1), quiet minute -, gap - steps, money £14, implied 55.51**
-    - **Asian Handicap: back Everton -0.5 at 16.50: +£2.30 on £50 (+4.6p per £1), quiet minute -£1.64, gap 4 steps, money £187, implied 15.48**
-    - **Correct Score: back Any Other Home Win at 32.00: +£2.28 on £44 (+5.1p per £1), quiet minute -£2.50, gap 2 steps, money £44, implied 29.84**
-    - **Draw no Bet: back Everton at 13.00: +£1.03 on £50 (+2.1p per £1), quiet minute +£11.11, gap 4 steps, money £50, implied 12.44**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.84: +£0.92 on £50 (+1.8p per £1), quiet minute -£1.47, gap 1 steps, money £67, implied 2.75**
-    - **Match Odds: back Everton at 16.00: +£0.72 on £50 (+1.4p per £1), quiet minute -£1.18, gap 2 steps, money £202, implied 15.48**
-    - **Everton Over/Under 1.5 Goals: back Over 1.5 Goals at 9.00: +£0.51 on £50 (+1.0p per £1), quiet minute -£1.64, gap 7 steps, money £125, implied 8.75**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 110.00: +£0.27 on £5 (+5.5p per £1), quiet minute -, gap - steps, money £5, implied 102.20**
-    - Half Time/Full Time: back Nottm Forest/Nottm Forest at 1.36: -£0.00 on £50 (-0.0p per £1), quiet minute +£0.28, gap 4 steps, money £1,389, implied 1.35
-  - Break-even, back Nottm Forest/Yes (Match Odds and Both teams to Score): pays if a goal comes more than 8 in 100; the market says 25 in 100; we say 27 in 100.
-  - Break-even, lay Under 1.5 (Goal Lines): pays if a goal comes more than 9 in 100; the market says 25 in 100; we say 27 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Under 2 (Goal Lines) 2.09 out 2.06 +£0.03 (the side flipped). Running total -£0.26 on 3 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Over 2.75 (Goal Lines); less obvious market newly marked: back Nottm Forest/Yes (Match Odds and Both teams to Score) (15:16 UK, minute 51)
 **Score:** Nottm Forest 1 Everton 0 (confirmed by Betfair's Correct Score and its goal-line markets)
