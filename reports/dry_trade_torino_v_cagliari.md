@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:46 UK):** Torino 1 Cagliari 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.98-0.78, the market's 1.35-1.14. The live trader: 4 positions on this game (2 counted, the rest watching only), -£92.32 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£4.61. Both ways now: no-goal side on.
+**Bottom line (15:47 UK):** Torino 1 Cagliari 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.99-0.79, the market's 1.37-1.16. The live trader: 4 positions on this game (2 counted, the rest watching only), -£96.04 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£4.61. Both ways now: no-goal side on.
 
 ### WHAT CHANGED: less obvious market newly marked: back Under 2.5 (Goal Lines) (15:46 UK, minute 84)
 **Score:** Torino 1 Cagliari 0 (confirmed by Betfair's Correct Score and its goal-line markets)

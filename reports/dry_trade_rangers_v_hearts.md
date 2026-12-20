@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:46 UK):** Rangers 4 Hearts 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.14-0.68, the market's 1.53-0.79. The live trader: 1 positions on this game (0 counted, the rest watching only), +£27.65 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£1.26, both ways -£3.98. Both ways now: no trade: the price is fair.
+**Bottom line (15:47 UK):** Rangers 4 Hearts 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.16-0.69, the market's 1.55-0.81. The live trader: 1 positions on this game (0 counted, the rest watching only), +£27.65 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£1.26, both ways -£3.98. Both ways now: no trade: the price is fair.
 
 ### WHAT CHANGED: GOAL 4 to Rangers: Rangers 4-0 Hearts (15:46 UK, minute 56)
 **Score:** Rangers 4 Hearts 0 (confirmed by Betfair's Correct Score and its goal-line markets)
