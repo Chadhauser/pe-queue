@@ -1,8 +1,8 @@
-# Paper record: trades against bets - Sat 19 Dec 2026 21:48 UK
+# Paper record: trades against bets - Sun 20 Dec 2026 00:24 UK
 
-**Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£471.87 on 77 settled, £3,081 staked (-15.3 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,371.01 on 4,915 settled, £153,265 staked (-7.4 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
+**Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,371.01 on 4,915 settled, £153,265 staked (-7.4 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
 
-**Shortlist first** (reports/shortlist.md, updated 2026-12-19 21:37 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
+**Shortlist first** (reports/shortlist.md, updated 2026-12-19 23:58 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - RAC-IP2: forward 225 of 100 honest; **record only: not real prices** (below its test) (record: 292 of 100); golden 20 of 20; price: raw place ticks (racing stream); 67 bets are the same position as RAC-IP1, counted there. **New gate (33):** honest past replay: none; live honest paper: 225 of 30, days 6 of 5; no clear honest replay, so it still needs the full 100: 225 of 100; date to 30 on 5 days: reached (counts only once a replay clears) / date to 100: reached, ££420 honest (record +636.30), +14.6 honest (record +17.5) per £100, halves +17.0 / +12.1 honest (record +23.2 / +11.2), 6 full (record 7) days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
 - RAC-IP1: forward 156 of 100 **gate numbers met (honest fills, counted once), needs Peter** (record: 156 of 100); golden 20 of 20; price: raw place ticks (racing stream). **New gate (33):** honest past replay: not clear (luck line t 1.95 not clear of the 509 versions it was chosen from (843)); live honest paper: 156 of 30, days 6 of 5; no clear honest replay, so it still needs the full 100: 156 of 100; date to 30 on 5 days: reached (counts only once a replay clears) / date to 100: reached, ££429 honest (record +427.96), +24.7 honest (record +24.6) per £100, halves +30.2 / +19.5 honest (record +30.1 / +19.4), 6 full (record 7) days; unseen evidence picked on 1-7 Dec (95 orders, 26.4 per £100); unseen 8-10 Dec 69 orders +36.4 per £100 (halves +39.3 / +35.2); luck score 3.0 v 3.48 (509 versions): NOT clear
 - M765-FB1: forward 9 of 100 honest (9 of 100 honest bets; not up overall; not up in both halves; golden 4 of 20) (record: 128 of 100); golden 4 of 20; price: one-minute snapshot (book_snap via map765 rec arrays). **New gate (33):** honest past replay: none; live honest paper: 9 of 30, days 6 of 5; no clear honest replay, so it still needs the full 100: 9 of 100; date to 30 on 5 days: 12 Jan 2027 (counts only once a replay clears) / date to 100: 31 Mar 2027, -££0 honest (record +38.70), -0.0 honest (record +3.0) per £100, halves +12.5 / -11.7 honest (record +10.8 / -4.7), 6 full (record 14) days; unseen evidence 4,875 matches 2024-26, +1.8
@@ -13,7 +13,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 77 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 0 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 Counted from the wide book's restart (07 Dec 2026 19:50 UK) only. Wide book restarted 7 Dec 2026 19:50 UK (order 792); the 21 Nov-7 Dec record is archived (paper_archive.*_21nov_to_7dec), not shown. Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
 
@@ -23,7 +23,8 @@ Settled paper bets, each bet counted once (the same bet from several rules once)
 
 | What lost | Bets | Per £100 | Why (from the stamps at the second of each order) | What has been changed |
 |---|---|---|---|---|
-| goals lay, in play | 8 | -47.6 | fair price said value on 0% of priced bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
+| goals lay, in play | 66 | -22.2 | signal NORMAL: 32 bets, +5.7; signal none: 31 bets, -53.3; fair price said value on 45% of priced bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
+| goals lay, before the off | 1 | -100.0 | not enough stamped bets | stamped (signal, fair price, form, match now); filter test in reports/gate_800.md; clinic (rule 779) for each losing rule |
 
 The record by day (body; order 801: no total is a headline):
 
