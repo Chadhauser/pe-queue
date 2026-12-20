@@ -1,24 +1,22 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 15:59 UK: PLANS -£52.41 counted, +£409.17 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£43.30.** At the £50 cap, a month of days like this so far: plans counted -£1,572.30, readings alone -£1,299.00 (one day: not a monthly rate). Games: 7 live, 1 about to start, 12 finished, 12 still to come.
+**Day's paper total, 16:00 UK: PLANS -£56.03 counted, +£479.29 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£42.26.** At the £50 cap, a month of days like this so far: plans counted -£1,680.90, readings alone -£1,267.80 (one day: not a monthly rate). Games: 6 live, 1 about to start, 13 finished, 12 still to come.
 
-**Before the game shows anything: +£49.04 (9 trades, 7 games) | Waits for what the game does: +£334.92 (12 trades, 9 games) | Readings alone: -£43.30 (7 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: +£48.52 (9 trades, 7 games) | Waits for what the game does: +£334.48 (12 trades, 9 games) | Readings alone: -£42.26 (7 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **Nottm Forest 2-1 Everton**, 90'. Expected goals ours 1.70 v market 3.36 v goals 3. Open: Late Goal 78 (Over 3.5 Goals, -£35.85, watching); Late Goal 80 Next Line (Over 3.5 Goals, -£34.27, watching); readings alone flat. Game: plans +£0.00 counted, -£70.12 watching; readings alone -£47.25. [page](dry_trade_nottm_forest_v_everton.md)
+- **Rangers 4-0 Hearts**, 70'. Expected goals ours 2.29 v market 2.89 v goals 4. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£27.65 watching; readings alone +£1.31. [page](dry_trade_rangers_v_hearts.md)
 
-- **Rangers 4-0 Hearts**, 69'. Expected goals ours 2.26 v market 2.85 v goals 4. Open: no plan open; readings alone in under 4.5 goals (+£1.26). Game: plans +£0.00 counted, +£27.65 watching; readings alone +£0.00. [page](dry_trade_rangers_v_hearts.md)
-
-- **Freiburg 1-1 Stuttgart**, 68'. Expected goals ours 1.98 v market 2.82 v goals 2. Open: no plan open; readings alone flat. Game: plans +£2.71 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_freiburg_v_stuttgart.md)
+- **Freiburg 1-1 Stuttgart**, 69'. Expected goals ours 2.01 v market 2.86 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.66 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_freiburg_v_stuttgart.md)
 
 - **Olympiakos 1-0 Panaitolikos**, 45'. Expected goals ours 0.00 v market 1.83 v goals 1. Open: no plan open; readings alone flat. Game: plans -£1.91 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_olympiakos_v_panaitolikos.md)
 
-- **Tenerife 0-0 Oviedo**, 42'. Expected goals ours 0.89 v market 0.96 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£4.86); readings alone flat. Game: plans -£4.86 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_tenerife_v_oviedo.md)
+- **Tenerife 0-0 Oviedo**, 43'. Expected goals ours 0.89 v market 0.98 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£5.30); readings alone flat. Game: plans -£5.30 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_tenerife_v_oviedo.md)
 
-- **Celta Vigo 0-0 Atletico Madrid**, 43'. Expected goals ours 1.00 v market 1.09 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£10.83); Lay The Draw Out On Favourite Goal (the draw, -£17.23); readings alone flat. Game: plans -£30.41 counted, +£0.00 watching; readings alone +£2.59. [page](dry_trade_celta_vigo_v_atletico_madrid.md)
+- **Celta Vigo 0-0 Atletico Madrid**, 44'. Expected goals ours 1.01 v market 1.23 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£10.83); Lay The Draw Out On Favourite Goal (the draw, -£17.75); readings alone in under 0.5 goals (-£0.27). Game: plans -£31.54 counted, +£0.00 watching; readings alone +£2.32. [page](dry_trade_celta_vigo_v_atletico_madrid.md)
 
-- **Go Ahead Eagles 0-0 Ajax**, 11'. Expected goals ours 0.41 v market 0.35 v goals 0. Open: Lay The Draw Out On Favourite Goal (the draw, -£4.65); readings alone flat. Game: plans -£4.65 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_go_ahead_eagles_v_ajax.md)
+- **Go Ahead Eagles 0-0 Ajax**, 12'. Expected goals ours 0.44 v market 0.39 v goals 0. Open: Lay The Draw Out On Favourite Goal (the draw, -£4.65); readings alone flat. Game: plans -£4.65 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_go_ahead_eagles_v_ajax.md)
 
 ## Starting
 
@@ -52,8 +50,10 @@
 
 - **Venezia 1-2 AC Monza**, FT. Expected goals ours 1.77 v market 2.63 v goals 3. Open: no plan open; readings alone flat. Game: plans -£27.55 counted, +£0.00 watching; readings alone -£3.34. [page](dry_trade_venezia_v_ac_monza.md)
 
+- **Nottm Forest 2-1 Everton**, FT. Expected goals ours 1.70 v market 3.36 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone -£47.25. [page](dry_trade_nottm_forest_v_everton.md)
+
 - **Sunderland 2-2 Crystal Palace**, FT. Expected goals ours 1.53 v market 2.78 v goals 4. Open: no plan open; readings alone flat. Game: plans -£33.97 counted, +£0.00 watching; readings alone +£2.93. [page](dry_trade_sunderland_v_crystal_palace.md)
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 15:59:00 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 16:00:16 UK on a change in any game. Plans and readings alone are kept apart and never added._
