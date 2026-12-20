@@ -4,46 +4,33 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:34 UK):** Rayo Vallecano 3 Malaga 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.28-0.56, the market's 1.69-0.80. The live trader: 6 positions on this game (5 counted, the rest watching only), +£108.20 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£6.27. Both ways now: no trade: the price is fair.
+**Bottom line (14:35 UK):** Rayo Vallecano 3 Malaga 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.31-0.58, the market's 1.71-0.82. The live trader: 6 positions on this game (5 counted, the rest watching only), +£110.26 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£6.27. Both ways now: no-goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 30% crossed below the no-goal side's break-even (35%); goal signal 30% crossed below the goal side's break-even (36%) (14:35 UK, minute 74)
+**Score:** Rayo Vallecano 3 Malaga 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 30% (the price says 32%); Rayo Vallecano normal 19% (price 19%); Malaga normal 11% (price 13%). Reading 88 seconds old.
+**Fair price v market:** Rayo Vallecano 99% v 98%, draw 1% v 2%, Malaga 0% v 0%; over 4.5 goals 35% v 53%
+**Form:** the form book has no row for this game
+**Our expected goals:** Rayo Vallecano 1.31, Malaga 0.58 (score 3-1; the market's prices summed to 1.71 and 0.82 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 4.5 goals at 2.14, £50.00. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 4.5 goals at 2.14, £50.00. Game total +£6.27.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 4.5 / over 4.5 goals: no goal paid +£2.66 a minute over the last 5 (29 ticks, 2.72 to 2.14); a goal would have cost -£50.00. The goal side lost £1.63 a minute in drift; a goal would have paid +£28.91. Break-even: the no-goal side if a goal comes less than 35 in 100 in 10 minutes, the goal side if more than 36 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 35 times in 100; the market says 32%; we say 30%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 73' 29% v 34% (3-1)
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 74 (Betfair clock, now); score 3-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 88 s old).
+- **WHY (Back Over 2.5 Early Trade First Goal, +£10.89):** this plan trades its own frozen rule just before kick-off; no lesson rests on it yet.
+- **WHY (Half-Time 1-1 Home Favourite Over 2.5 (10k floor), +£10.29):** this plan trades its own frozen rule at half-time; no lesson rests on it yet.
+- **WHY (Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time), +£10.29):** this plan trades its own frozen rule at half-time; no lesson rests on it yet.
+  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 25 open, 13 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. in: lay Under 0.5 Goals (First Half Goals 0.5) at 3.85 £2, now no price; getting out: the side flipped. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (14:33 UK, minute 71)
 **Score:** Rayo Vallecano 3 Malaga 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 30% (the price says 32%); Rayo Vallecano normal 17% (price 19%); Malaga normal 13% (price 13%). Reading 128 seconds old.
 **Fair price v market:** Rayo Vallecano 99% v 98%, draw 1% v 3%, Malaga 0% v 1%; over 4.5 goals 39% v 58%
-**Form:** the form book has no row for this game
-**Our expected goals:** Rayo Vallecano 1.24, Malaga 0.54 (score 3-1; the market's prices summed to 1.64 and 0.77 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£6.27.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 4.5 / over 4.5 goals: no goal paid +£2.07 a minute over the last 5 (24 ticks, 3.10 to 2.56); a goal would have cost -£50.00. The goal side lost £1.02 a minute in drift; a goal would have paid +£24.50. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 29 times in 100; the market says 34%; we say 30%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 76' ? v 41% (3-1); 71' 30% v 34%
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 71 (Betfair clock, now); score 3-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 128 s old).
-- **WHY (Back Over 2.5 Early Trade First Goal, +£10.89):** this plan trades its own frozen rule just before kick-off; no lesson rests on it yet.
-- **WHY (Half-Time 1-1 Home Favourite Over 2.5 (10k floor), +£10.29):** this plan trades its own frozen rule at half-time; no lesson rests on it yet.
-- **WHY (Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time), +£10.29):** this plan trades its own frozen rule at half-time; no lesson rests on it yet.
-  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 25 open, 13 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 3 - 1 (current score): back/lay 2.34/2.40 now, 2.82/2.88 5 minutes ago; one quiet minute +£1.96 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £6 at our resting price, £32 to take; should be 2.38 from the busy markets (behind by 1 steps).
-  - Correct score 4 - 1 (Rayo Vallecano scores next): no live price.
-  - Correct score 3 - 2 (Malaga scores next): back/lay 6.20/6.60 now, 6.40/6.60 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now +£9.09; gap 2 steps; money waiting £8 at our resting price, £3 to take; should be 6.81 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s, 11 s, 0 s. Offers rested at the true price inside the gap: 1 placed, 0 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Goal Lines: back Over 6.5 at 22.00: +£12.20 on £50 (+24.4p per £1), quiet minute -£4.63, gap 5 steps, money £68, implied 17.35**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 23.00: +£1.86 on £6 (+30.1p per £1), quiet minute -£4.81, gap 4 steps, money £6, implied 17.35**
-    - **Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.24: +£1.16 on £50 (+2.3p per £1), quiet minute -£0.98, gap 1 steps, money £159, implied 1.28**
-    - **Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.01: +£0.09 on £50 (+0.2p per £1), quiet minute -, gap - steps, money £248, implied 1.01**
-    - **Match Odds: lay Rayo Vallecano at 1.03: +£0.05 on £50 (+0.1p per £1), quiet minute -£0.10, gap 1 steps, money £89, implied 1.03**
-    - **Half Time/Full Time: back Draw/Draw at 38.00: +£0.03 on £2 (+1.6p per £1), quiet minute -, gap - steps, money £2, implied 36.68**
-    - Asian Handicap: back Rayo Vallecano -2 at 1.61: -£0.06 on £10 (-0.6p per £1), quiet minute +£0.18, gap 4 steps, money £10, implied 1.62
-    - Correct Score: lay Any Other Home Win at 2.62: -£0.07 on £1 (-6.7p per £1), quiet minute +£1.34, gap 7 steps, money £1, implied 2.48
-    - Rayo Vallecano +1: lay Rayo Vallecano +1 at 1.01: -£0.10 on £16 (-0.7p per £1), quiet minute -, gap - steps, money £16, implied 1.00
-    - Over/Under 4.5 Goals: back Under 4.5 Goals at 2.38: -£0.31 on £25 (-1.2p per £1), quiet minute +£1.88, gap 1 steps, money £25, implied 2.38
-    - Over/Under 8.5 Goals: lay Under 8.5 Goals at 1.01: -£0.40 on £50 (-0.8p per £1), quiet minute -, gap - steps, money £3,996, implied 1.00
-    - Match Odds and Over/Under 3.5 Goals: lay Rayo Vallecano/Over 3.5 Goals at 1.04: -£0.43 on £50 (-0.9p per £1), quiet minute -£0.10, gap 2 steps, money £1,930, implied 1.03
-  - Break-even, back Under 5 (Goal Lines): pays if a goal comes less than 53 in 100; the market says 30 in 100; we say 30 in 100.
-  - Break-even, back Under 5.25 (Goal Lines): pays if a goal comes less than 46 in 100; the market says 30 in 100; we say 30 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. in: lay Under 0.5 Goals (First Half Goals 0.5) at 3.85 £2, now no price; getting out: the side flipped. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (14:32 UK, minute 76)
 **Score:** Rayo Vallecano 3 Malaga 1 (confirmed by Betfair's Correct Score and its goal-line markets)

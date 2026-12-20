@@ -4,7 +4,73 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:25 UK):** SV Darmstadt 2 Greuther Furth 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.73-0.59, the market's 1.33-1.33. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£4.25. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 14:33 UK)
+**Final:** SV Darmstadt 2 Greuther Furth 0 (Betfair's Correct Score at the last look: 2-0). Goals at minutes: 7 SV Darmstadt, 12 SV Darmstadt.
+**Our expected goals v the score v the market:** ours 0.73-0.59 (total 1.32), the market's 1.33-1.33 (total 2.66), real goals 2-0 (2). The market was nearer the real total in this one game.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- SV Darmstadt v Greuther Furth, both ways, shadow: over 2.5 goals, in 1.11, out 1.12, 4.1 min, -£0.45 (not counted)
+- SV Darmstadt v Greuther Furth, both ways, shadow: under 2.5 goals, in 9.8, out 9.0, 3.1 min, +£1.71 (not counted)
+- SV Darmstadt v Greuther Furth, both ways, shadow: over 2.5 goals, in 1.25, out 1.28, 2.4 min, -£1.17 (not counted)
+- SV Darmstadt v Greuther Furth, both ways, shadow: under 2.5 goals, in 2.66, out 1.98, 11.1 min, +£4.16 (not counted)
+- the live trader made no trade on this game.
+**THE STACK, this game:** all plans +£0.00 on paper (0 positions): counted +£0.00 (0), watching +£0.00 (0, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; +£0.00 at the paper bank's 1% of £979 per trade's worst case. One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 6 minutes, a goal followed within 10 minutes in 0; quiet in 26 minutes, it stayed quiet for the next 10 in 26. Average 10-minute chance: ours 17%, the price's 25%.
+**Both ways:** minutes with the no-goal side on 24, the goal side on 4, the price fair 6, no reading 26. Shadow profit: no-goal side +£5.87, goal side -£1.62.
+**Peter's question, this game:** money one way (the no-goal side): the no-goal side +£5.87 in 24 minutes on, the goal side -£1.62 in 4 minutes on. What stood in the way: nothing measurable in one game; the bet delay is inside the fills.
+**What lost, why, and what would have changed it:**
+- both ways, shadow over 2.5 goals: -£0.45; why: side flipped. The other side would have made about +£0.45 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 2.5 goals: -£1.17; why: side flipped. The other side would have made about +£1.17 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- IDEA TO TEST (873, by 22 Dec 2026): 1 shadow trade(s) were in and out inside 3 minutes and lost -£1.17: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 1.32, the market 2.66, the game had 2: the market was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 26 of 26 quiet minutes and the high reading was followed by a goal in 0 of 6; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 10% of the minutes; the shadows made +£0.00 (readings alone) and +£4.25 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 7': GOAL, SV Darmstadt. Just before it: reading no band.
+- 12': GOAL, SV Darmstadt. Just before it: reading no band.
+- 78': minute 78 (2-0). reading NORMAL, goal in 10 minutes ours 21% v the price 32%. Then: no goal in the next 10 minutes. (lesson FB-L03: 105 of 172 games agreed, holding)
+- 90'-90': the longest quiet spell (2 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 136 of 162 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS, full-time table** (quiet-minute pay per £50 | a goal | distance from the busy markets in steps | gap in steps | money waiting | shadow profit):
+- Goal Lines: back Over 4.5 at 27.00 | quiet minute -£3.44 | a goal +£232.18 | -6.1 steps from the busy markets | gap 4 | money £19 | shadow +£0.00
+- Over/Under 4.5 Goals: back Over 4.5 Goals at 27.00 | quiet minute -£4.12 | a goal +£249.75 | -6.9 steps from the busy markets | gap 5 | money £17 | shadow +£0.00
+- Over/Under 3.5 Goals: back Over 3.5 Goals at 6.00 | quiet minute -£2.66 | a goal +£118.93 | -5.2 steps from the busy markets | gap 2 | money £30 | shadow +£0.00
+- Correct Score: back Any Other Home Win at 17.00 | quiet minute -£1.94 | a goal +£149.19 | -5.7 steps from the busy markets | gap 2 | money £8 | shadow +£0.00
+- Asian Handicap: back SV Darmstadt -2 at 1.77 | quiet minute +£0.38 | a goal +£1.47 | -2.4 steps from the busy markets | gap 5 | money £1 | shadow +£0.00
+- Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £2,750 | shadow +£0.00
+- Match Odds: back SV Darmstadt at 1.03 | quiet minute +£0.09 | a goal -£2.70 | -0.2 steps from the busy markets | gap 1 | money £15,643 | shadow +£0.00
+- Half Time/Full Time: back SV Darmstadt/SV Darmstadt at 1.03 | quiet minute +£0.28 | a goal -£2.25 | -0.7 steps from the busy markets | gap 2 | money £8,464 | shadow +£0.00
+- Over/Under 2.5 Goals: lay Over 2.5 Goals at 1.87 | quiet minute +£1.00 | a goal -£43.00 | 0.2 steps from the busy markets | gap 1 | money £28 | shadow +£0.00
+- Double Chance: lay Home or Draw at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £2,320 | shadow +£0.00
+- Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £2,179 | shadow +£0.00
+- Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £1,905 | shadow +£0.00
+- Shadow BOTH WAYS in the less obvious markets (not counted): 0 trades, +£0.00: no offer was reached in the queue
+- Correct score: trailed the busy markets by about 0 s in quiet play; re-formed after goals in 0 s, 0 s; resting offers at the true price inside the gap: 2 placed, 0 would have been taken.
+- Peter's question (13:56), this game: the money was in not shown by this game (no less obvious trade filled); the biggest stake the best one really took was £0. One game: not a result.
+
+**THE LESS OBVIOUS MARKETS, whole game rebuilt from the tape** (kick-off 12:30 to 14:33 UTC; 89 of 124 minutes priced; 60,486 rows from the diary's own feed, 143,862 from the main one-second stream). AFTER THE FACT: every minute before 12:30 UTC (the live section was down until then; see the note below). Per market, its best side each minute, averaged over the minutes it was open: value per £50 at the money really there | quiet-minute pay per £50 | a goal | distance from the busy markets in steps | gap in steps | money waiting (median) | live shadow profit:
+- Goal Lines: mostly back Over 5.5 | +£3.23 | -£2.00 | -£3.00 | 5.0 | 3.5 | £37 | none | marked in 58 of 87 minutes
+- Over/Under 5.5 Goals: mostly back Over 5.5 Goals | +£2.89 | -£1.40 | -£3.00 | 4.7 | 2.7 | £47 | none | marked in 58 of 72 minutes
+- First Half Goals 2.5: mostly back Over 2.5 Goals | +£2.87 | -£2.22 | -£1.91 | 11.6 | 4.1 | £58 | none | marked in 24 of 27 minutes
+- Over/Under 4.5 Goals: mostly back Over 4.5 Goals | +£2.29 | -£1.46 | -£1.26 | 4.9 | 1.8 | £69 | none | marked in 76 of 87 minutes
+- Correct Score: mostly back Any Other Away Win | +£1.84 | -£1.77 | no goal while open | 5.7 | 5.0 | £10 | none | marked in 40 of 89 minutes
+- Half Time Score: mostly back Any Unquoted  | +£1.47 | -£0.55 | -£2.74 | 10.0 | 10.0 | £12 | none | marked in 14 of 28 minutes
+- Over/Under 6.5 Goals: mostly back Over 6.5 Goals | +£1.31 | -£1.38 | -£2.00 | 4.5 | 3.9 | £11 | none | marked in 19 of 60 minutes
+- Over/Under 1.5 Goals: mostly back Under 1.5 Goals | +£1.25 | +£0.68 | no goal while open | 3.5 | 1.7 | £181 | none | marked in 6 of 7 minutes
+- Match Odds (busy market): mostly back Greuther Furth | +£1.06 | -£0.37 | +£3.06 | 3.0 | 2.1 | £24 | none | marked in 36 of 89 minutes
+- Over/Under 7.5 Goals: mostly back Over 7.5 Goals | +£0.82 | -£0.85 | -£7.89 | 3.9 | 4.1 | £15 | none | marked in 2 of 20 minutes
+- Over/Under 3.5 Goals: mostly back Over 3.5 Goals | +£0.80 | -£0.58 | -£0.69 | 3.7 | 1.6 | £98 | none | marked in 71 of 89 minutes
+- Asian Handicap: mostly back Greuther Furth -0.5 | +£0.53 | -£0.45 | +£2.88 | 4.4 | 6.2 | £21 | none | marked in 3 of 87 minutes
+- Match Odds and Over/Under 2.5 Goals: mostly back Greuther Furth/Over 2.5 Goals | +£0.21 | -£0.16 | +£2.88 | 3.3 | 6.6 | £38 | none | marked in 10 of 87 minutes
+- Both teams to Score?: mostly lay Yes | +£0.09 | +£0.24 | -£0.34 | 2.1 | 4.7 | £1 | none | marked in 6 of 89 minutes
+- Half Time: mostly back The Draw | +£0.04 | -£0.98 | -£5.56 | 7.9 | 14.2 | £5 | none | marked in 2 of 20 minutes
+- Match Odds and Both teams to Score: mostly back Greuther Furth/Yes | -£0.10 | +£0.20 | +£2.88 | 4.0 | 8.5 | £280 | none | marked in 6 of 87 minutes
+- Plain answer, this game, on real prices: the money was in the obvious (busy) markets. Best less obvious market: Match Odds and Both teams to Score (back Greuther Furth/Yes), +£0.13 a minute on £50 after its goal costs; best busy market: Over/Under 0.5 Goals, +£0.26 a minute. The stake the best less obvious one would really have taken: £50 (the median money waiting at its price, capped at Peter's £50). Shadow trades, not counted: busy markets 4 trades +£4.25; less obvious 0 trades +£0.00 (live only from 12:30 UTC). The value column is our model's reading of the busy markets, not a fill; first-half markets lean on our first-half goal timing. One game is a question for the data, not a result (card FB-39).
+- Goals seen on the tape: 19.0' SV Darmstadt (2-0).
+
+**Bottom line (14:35 UK):** SV Darmstadt 2 Greuther Furth 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.73-0.59, the market's 1.33-1.33. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£4.25. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (14:24 UK, minute 97)
 **Score:** SV Darmstadt 2 Greuther Furth 0 (confirmed by Betfair's Correct Score and its goal-line markets)
