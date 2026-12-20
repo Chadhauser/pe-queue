@@ -4,44 +4,55 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:57 UK):** Union Berlin 0 Hoffenheim 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.39-0.59, the market's 0.34-0.59. The live trader: 1 positions on this game (1 counted, the rest watching only), +£31.28 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on.
+**Bottom line (16:58 UK):** Union Berlin 0 Hoffenheim 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.39-0.59, the market's 0.34-0.59. The live trader: 1 positions on this game (1 counted, the rest watching only), +£31.28 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on.
+
+### WHAT CHANGED: less obvious market newly marked: back Over 5 (Goal Lines); less obvious market newly marked: back Over 4.5 (Goal Lines) (16:58 UK, minute 27)
+**Score:** Union Berlin 0 Hoffenheim 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 34% (the price says 33%); Union Berlin normal 13% (price 11%); Hoffenheim normal 21% (price 22%). Reading 106 seconds old.
+**Fair price v market:** Union Berlin 2% v 3%, draw 5% v 8%, Hoffenheim 93% v 90%; over 2.5 goals 98% v 95%
+**Form:** the form book has no row for this game
+**Our expected goals:** Union Berlin 0.39, Hoffenheim 0.59 (score 0-2; the market's prices summed to 0.34 and 0.59 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£2.18 a minute over the last 5 (6 ticks, 22.00 to 18.00); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£2.45. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 28 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£1.56 a minute over the last 5 (7 ticks, 5.10 to 4.40); a goal would have cost -£35.83. The goal side lost £0.38 a minute in drift; a goal would have paid +£9.25. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 29 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 33%; we say 34%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 27 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 106 s old).
+  - Recording: all 47 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 29 open, 13 suspended now). Not recordable in play (12, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 2 (current score): back/lay 18.00/19.50 now, 21.00/22.00 5 minutes ago; one quiet minute +£1.26 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £10 at our resting price, £82 to take; should be 18.46 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 2 (Union Berlin scores next): back/lay 14.50/15.00 now, 15.50/16.50 5 minutes ago; one quiet minute +£0.98 per £50 backed; a goal now -£34.23; gap 1 steps; money waiting £2 at our resting price, £18 to take; should be 15.76 from the busy markets (behind by 2 steps).
+  - Correct score 0 - 3 (Hoffenheim scores next): back/lay 9.80/10.50 now, 10.50/11.00 5 minutes ago; one quiet minute +£0.47 per £50 backed; a goal now -£32.60; gap 2 steps; money waiting £156 at our resting price, £21 to take; should be 10.58 from the busy markets (behind by 1 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 100 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 379 s. Offers rested at the true price inside the gap: 6 placed, 4 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **First Half Goals 3.5: back Over 3.5 Goals at 5.70: +£13.34 on £44 (+30.3p per £1), quiet minute -£2.34, gap 5 steps, money £44, implied 4.30**
+    - **First Half Goals 2.5: lay Under 2.5 Goals at 2.10: +£7.27 on £50 (+14.5p per £1), quiet minute -£1.63, gap 1 steps, money £372, implied 2.49**
+    - **Half Time Score: lay 0 - 2 at 2.14: +£6.47 on £50 (+12.9p per £1), quiet minute -£1.54, gap 3 steps, money £123, implied 2.49**
+    - **Goal Lines: back Over 6.5 at 6.40: +£3.73 on £50 (+7.5p per £1), quiet minute -£0.57, gap 3 steps, money £129, implied 5.86**
+    - **Correct Score: back Any Other Home Win at 65.00: +£3.30 on £36 (+9.1p per £1), quiet minute -£2.11, gap 6 steps, money £36, implied 58.38**
+    - **Asian Handicap: back Union Berlin -0.5 at 34.00: +£2.69 on £49 (+5.5p per £1), quiet minute -£0.95, gap 4 steps, money £49, implied 31.60**
+    - **Half Time: back The Draw at 48.00: +£2.62 on £7 (+35.8p per £1), quiet minute -£4.86, gap 5 steps, money £7, implied 34.65**
+    - **Match Odds and Both teams to Score: back Union Berlin/Yes at 34.00: +£1.79 on £32 (+5.5p per £1), quiet minute -, gap - steps, money £32, implied 31.60**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 6.60: +£1.32 on £12 (+10.8p per £1), quiet minute -£0.86, gap 2 steps, money £12, implied 5.86**
+    - **Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.46: +£0.53 on £26 (+2.1p per £1), quiet minute -£0.28, gap 3 steps, money £26, implied 1.50**
+    - **Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.07: +£0.47 on £50 (+0.9p per £1), quiet minute +£0.00, gap 1 steps, money £248, implied 1.08**
+    - Over/Under 8.5 Goals: back Over 8.5 Goals at 42.00: +£0.39 on £2 (+21.2p per £1), quiet minute -£0.80, gap 4 steps, money £2, implied 33.97
+  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
+  - Break-even, back Over 6.5 (Goal Lines): pays if a goal comes more than 8 in 100; the market says 35 in 100; we say 34 in 100.
+  - Break-even, lay Under 4.5 (Goal Lines): pays if a goal comes more than 9 in 100; the market says 35 in 100; we say 34 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Over 6.5 (Goal Lines) at 7.0 for £50, £118 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: less obvious market newly marked: back Over 4.75 (Goal Lines); BOTH WAYS no trade: the price is fair -> goal side on; goal signal 34% crossed above the goal side's break-even (28%); less obvious market newly marked: back Over 6 (Goal Lines) (16:57 UK, minute 27)
+**Score:** Union Berlin 0 Hoffenheim 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 34% (the price says 33%); Union Berlin normal 13% (price 11%); Hoffenheim normal 21% (price 22%). Reading 48 seconds old.
+**Fair price v market:** Union Berlin 2% v 3%, draw 5% v 8%, Hoffenheim 93% v 90%; over 2.5 goals 98% v 95%
 
 ### WHAT CHANGED: less obvious market newly marked: lay Under 7 (Goal Lines); BOTH WAYS goal side on -> no-goal side on; goal signal 34% crossed below the goal side's break-even (43%); BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 34% crossed above the no-goal side's break-even … (16:56 UK, minute 26)
 **Score:** Union Berlin 0 Hoffenheim 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 31%); Union Berlin normal 13% (price 11%); Hoffenheim normal 21% (price 21%). Reading 43 seconds old.
 **Fair price v market:** Union Berlin 2% v 3%, draw 5% v 8%, Hoffenheim 93% v 90%; over 2.5 goals 98% v 94%
-**Form:** the form book has no row for this game
-**Our expected goals:** Union Berlin 0.38, Hoffenheim 0.57 (score 0-2; the market's prices summed to 0.32 and 0.57 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** pulled the offer on over 2.5 goals at 1.06 (reading changed), nothing matched. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on over 2.5 goals at 1.06 (reading changed), nothing matched; rested an offer to back under 2.5 goals at 18.00, £50.00; pulled the offer on under 2.5 goals at 18.00 (reading changed), nothing matched. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£2.18 a minute over the last 5 (6 ticks, 22.00 to 18.00); a goal would have cost -£50.00. The goal side lost £0.19 a minute in drift; a goal would have paid +£2.45. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 43 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£1.56 a minute over the last 5 (7 ticks, 5.10 to 4.40); a goal would have cost -£35.83. The goal side lost £0.46 a minute in drift; a goal would have paid +£8.24. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 36 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 32%; we say 34%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 25' 34% v 31% (0-2); 26' 34% v 32%
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 26 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 43 s old).
-  - Recording: all 47 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 29 open, 13 suspended now). Not recordable in play (12, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 2 (current score): back/lay 17.50/18.00 now, 22.00/23.00 5 minutes ago; one quiet minute +£2.72 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £8 at our resting price, £67 to take; should be 17.46 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 2 (Union Berlin scores next): back/lay 14.00/14.50 now, 16.50/17.50 5 minutes ago; one quiet minute +£2.03 per £50 backed; a goal now -£33.88; gap 1 steps; money waiting £2 at our resting price, £18 to take; should be 15.16 from the busy markets (behind by 2 steps).
-  - Correct score 0 - 3 (Hoffenheim scores next): back/lay 9.60/10.00 now, 11.00/11.50 5 minutes ago; one quiet minute +£1.47 per £50 backed; a goal now -£32.48; gap 2 steps; money waiting £28 at our resting price, £21 to take; should be 10.22 from the busy markets (behind by 1 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 100 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 379 s. Offers rested at the true price inside the gap: 5 placed, 4 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 3.5: back Over 3.5 Goals at 5.40: +£12.50 on £50 (+25.0p per £1), quiet minute -£2.54, gap 5 steps, money £216, implied 4.25**
-    - **Goal Lines: back Over 6.5 at 7.00: +£5.64 on £50 (+11.3p per £1), quiet minute -£1.84, gap 3 steps, money £119, implied 6.18**
-    - **First Half Goals 2.5: lay Under 2.5 Goals at 2.22: +£5.22 on £50 (+10.4p per £1), quiet minute -£1.83, gap 2 steps, money £285, implied 2.51**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 7.00: +£1.74 on £15 (+11.3p per £1), quiet minute -£2.11, gap 3 steps, money £15, implied 6.18**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 1.91: +£1.52 on £50 (+3.0p per £1), quiet minute -£0.94, gap 1 steps, money £107, implied 1.84**
-    - **Correct Score: back Any Other Home Win at 65.00: +£1.12 on £21 (+5.2p per £1), quiet minute -£3.00, gap 7 steps, money £21, implied 60.57**
-    - **Over/Under 7.5 Goals: back Over 7.5 Goals at 17.50: +£1.11 on £5 (+21.0p per £1), quiet minute -£2.82, gap 4 steps, money £5, implied 14.20**
-    - **Half Time: back The Draw at 42.00: +£0.76 on £4 (+20.6p per £1), quiet minute -£2.80, gap 4 steps, money £4, implied 34.13**
-    - **Half Time Score: lay 0 - 2 at 2.22: +£0.75 on £7 (+10.4p per £1), quiet minute -£1.83, gap 2 steps, money £7, implied 2.51**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 3.40: +£0.65 on £8 (+7.7p per £1), quiet minute -£1.54, gap 2 steps, money £8, implied 3.11**
-    - **Over/Under 3.5 Goals: lay Under 3.5 Goals at 4.40: +£0.58 on £50 (+1.2p per £1), quiet minute -£1.63, gap 1 steps, money £642, implied 4.52**
-    - **Match Odds: back Union Berlin at 36.00: +£0.42 on £4 (+9.7p per £1), quiet minute -£0.53, gap 1 steps, money £4, implied 32.17**
-  - Break-even, back Over 6 (Goal Lines): pays if a goal comes more than 14 in 100; the market says 34 in 100; we say 34 in 100.
-  - Break-even, lay Under 6.75 (Goal Lines): pays if a goal comes more than 14 in 100; the market says 34 in 100; we say 34 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Over 6 (Goal Lines) at 8.24 for £50, £250 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; goal signal 33% crossed below the no-goal side's break-even (38%); less obvious market newly marked: back Over 6 (Goal Lines) (16:55 UK, minute 24)
 **Score:** Union Berlin 0 Hoffenheim 2 (confirmed by Betfair's Correct Score and its goal-line markets)
