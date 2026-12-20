@@ -4,44 +4,49 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:16 UK):** Deportivo 0 Real Madrid 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.47-1.59, the market's 0.63-2.07. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.83. Both ways now: no-goal side on.
+**Bottom line (21:17 UK):** Deportivo 0 Real Madrid 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.48-1.62, the market's 0.64-2.11. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.83. Both ways now: no-goal side on.
+
+### WHAT CHANGED: goal signal 32% crossed below the goal side's break-even (39%) (21:17 UK, minute 59)
+**Score:** Deportivo 0 Real Madrid 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 39%); Deportivo normal 9% (price 10%); Real Madrid normal 24% (price 29%). Reading 20 seconds old.
+**Fair price v market:** Deportivo 2% v 2%, draw 11% v 10%, Real Madrid 87% v 87%; over 1.5 goals 72% v 80%
+**Form:** the form book has no row for this game
+**Our expected goals:** Deportivo 0.48, Real Madrid 1.62 (score 0-1; the market's prices summed to 0.64 and 2.11 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** pulled the offer on under 1.5 goals at 5.40 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 5.10, £50.00. Game total -£1.83.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.88 a minute over the last 5 (12 ticks, 6.60 to 5.10); a goal would have cost -£50.00. The goal side lost £0.56 a minute in drift; a goal would have paid +£8.82. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 39 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.90 a minute over the last 5 (25 ticks, 2.22 to 1.86); a goal would have cost -£28.24. The goal side lost £1.61 a minute in drift; a goal would have paid +£22.74. Break-even: the no-goal side if a goal comes less than 40 in 100 in 10 minutes, the goal side if more than 41 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 37 times in 100; the market says 39%; we say 32%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 59' 32% v 39% (0-1)
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 59 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 20 s old).
+  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 34 open, 15 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 1 (current score): back/lay 5.00/5.10 now, 6.40/6.80 5 minutes ago; one quiet minute +£3.27 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £24 at our resting price, £24 to take; should be 5.06 from the busy markets (behind by 0 steps).
+  - Correct score 1 - 1 (Deportivo scores next): back/lay 11.50/12.50 now, 11.50/12.50 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£17.10; gap 2 steps; money waiting £381 at our resting price, £152 to take; should be 12.36 from the busy markets (behind by 1 steps).
+  - Correct score 0 - 2 (Real Madrid scores next): back/lay 3.80/3.90 now, 4.50/4.60 5 minutes ago; one quiet minute +£1.76 per £50 backed; a goal now -£21.69; gap 2 steps; money waiting £9 at our resting price, £1,108 to take; should be 4.17 from the busy markets (behind by 5 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 90 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 33 placed, 18 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Goal Lines: back Over 5.5 at 55.00: +£15.31 on £45 (+33.9p per £1), quiet minute -£4.57, gap 3 steps, money £45, implied 40.28**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 15.50: +£12.10 on £50 (+24.2p per £1), quiet minute -£3.64, gap 2 steps, money £84, implied 12.25**
+    - **Correct Score: back Any Other Away Win at 9.80: +£9.17 on £50 (+18.3p per £1), quiet minute -£2.19, gap 2 steps, money £460, implied 8.13**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 50.00: +£3.40 on £16 (+21.7p per £1), quiet minute -£4.93, gap 5 steps, money £16, implied 40.28**
+    - **Asian Handicap: lay Deportivo +2 at 1.51: +£1.80 on £50 (+3.6p per £1), quiet minute -£0.47, gap 1 steps, money £247, implied 1.61**
+    - **Over/Under 3.5 Goals: lay Under 3.5 Goals at 1.24: +£1.54 on £50 (+3.1p per £1), quiet minute -£1.06, gap 1 steps, money £672, implied 1.29**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.16: +£1.46 on £50 (+2.9p per £1), quiet minute -£1.56, gap 1 steps, money £104, implied 2.08**
+    - **Match Odds and Over/Under 3.5 Goals: back Draw/Over 3.5 Goals at 50.00: +£1.36 on £20 (+6.7p per £1), quiet minute -£2.36, gap 1 steps, money £20, implied 45.96**
+    - **Deportivo +2: back Real Madrid -2 at 3.95: +£0.14 on £7 (+2.1p per £1), quiet minute -£0.45, gap 5 steps, money £7, implied 3.81**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 160.00: +£0.08 on £16 (+0.5p per £1), quiet minute +£0.00, gap 9 steps, money £16, implied 156.02**
+    - Half Time/Full Time: lay Real Madrid/Real Madrid at 1.14: -£0.01 on £50 (-0.0p per £1), quiet minute -£0.18, gap 1 steps, money £135, implied 1.14
+    - Deportivo +3: back Draw at 5.90: -£0.09 on £10 (-1.0p per £1), quiet minute +£0.00, gap 3 steps, money £10, implied 5.86
+  - Break-even, back Under 3.75 (Goal Lines): pays if a goal comes less than 66 in 100; the market says 36 in 100; we say 32 in 100.
+  - Break-even, back Under 2 (Goal Lines): pays if a goal comes less than 64 in 100; the market says 36 in 100; we say 32 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 3.75 (Goal Lines) at 1.32 for £50, £250 queued ahead, £0 matched; last trade: back Over 3 (Goal Lines) 1.67 out 1.8 -£3.61 (the side flipped). Running total -£3.66 on 2 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Under 3.75 (Goal Lines) (21:16 UK, minute 58)
 **Score:** Deportivo 0 Real Madrid 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 39%); Deportivo normal 9% (price 10%); Real Madrid normal 24% (price 28%). Reading 19 seconds old.
 **Fair price v market:** Deportivo 2% v 2%, draw 11% v 10%, Real Madrid 87% v 87%; over 1.5 goals 73% v 81%
-**Form:** the form book has no row for this game
-**Our expected goals:** Deportivo 0.47, Real Madrid 1.59 (score 0-1; the market's prices summed to 0.63 and 2.07 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 1.5 goals at 5.90 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 5.40, £50.00. Game total -£1.83.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.90 a minute over the last 5 (11 ticks, 7.00 to 5.40); a goal would have cost -£50.00. The goal side lost £0.41 a minute in drift; a goal would have paid +£8.82. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 32 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.72 a minute over the last 5 (20 ticks, 2.28 to 1.94); a goal would have cost -£28.89. The goal side lost £1.39 a minute in drift; a goal would have paid +£22.31. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 38 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 37 times in 100; the market says 39%; we say 32%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 58' 32% v 39% (0-1)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 58 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 19 s old).
-  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 34 open, 15 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 1 (current score): back/lay 5.30/5.40 now, 6.40/6.80 5 minutes ago; one quiet minute +£2.54 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £84 at our resting price, £25 to take; should be 5.25 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 1 (Deportivo scores next): back/lay 12.00/12.50 now, 13.00/13.50 5 minutes ago; one quiet minute +£0.78 per £50 backed; a goal now -£18.25; gap 1 steps; money waiting £40 at our resting price, £14 to take; should be 12.35 from the busy markets (behind by 0 steps).
-  - Correct score 0 - 2 (Real Madrid scores next): back/lay 3.95/4.00 now, 4.40/4.50 5 minutes ago; one quiet minute +£1.23 per £50 backed; a goal now -£22.09; gap 1 steps; money waiting £38 at our resting price, £14 to take; should be 4.26 from the busy markets (behind by 3 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 33 placed, 18 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Goal Lines: back Over 5.5 at 48.00: +£13.56 on £50 (+27.4p per £1), quiet minute -£4.33, gap 3 steps, money £50, implied 36.94**
-    - **Correct Score: back Any Other Away Win at 9.20: +£7.73 on £50 (+15.5p per £1), quiet minute -£2.45, gap 3 steps, money £54, implied 7.83**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 13.50: +£7.72 on £50 (+15.4p per £1), quiet minute -£3.10, gap 2 steps, money £100, implied 11.48**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 4.70: +£3.65 on £50 (+7.3p per £1), quiet minute -£2.14, gap 2 steps, money £720, implied 4.31**
-    - **Asian Handicap: back Real Madrid -3.75 at 17.43: +£3.36 on £50 (+6.7p per £1), quiet minute -£2.38, gap 6 steps, money £93, implied 15.99**
-    - **Match Odds and Over/Under 3.5 Goals: back Draw/Over 3.5 Goals at 46.00: +£1.01 on £22 (+4.5p per £1), quiet minute -£2.73, gap 3 steps, money £22, implied 43.15**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 46.00: +£0.86 on £4 (+22.1p per £1), quiet minute -£4.18, gap 3 steps, money £4, implied 36.94**
-    - **Over/Under 2.5 Goals: lay Under 2.5 Goals at 1.94: +£0.40 on £49 (+0.8p per £1), quiet minute -£1.61, gap 1 steps, money £49, implied 1.98**
-    - **Deportivo Over/Under 2.5 Goals: back Over 2.5 Goals at 110.00: +£0.08 on £9 (+0.8p per £1), quiet minute -£3.33, gap 7 steps, money £9, implied 106.93**
-    - **Half Time/Full Time: back Real Madrid/Draw at 9.80: +£0.04 on £16 (+0.2p per £1), quiet minute -£0.45, gap 3 steps, money £16, implied 9.60**
-    - Both teams to Score?: back Yes at 2.86: -£0.09 on £4 (-2.2p per £1), quiet minute -£1.17, gap 2 steps, money £4, implied 2.89
-    - Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.01: -£0.15 on £50 (-0.3p per £1), quiet minute -, gap - steps, money £4,379, implied 1.01
-  - Break-even, back Under 3.75 (Goal Lines): pays if a goal comes less than 64 in 100; the market says 36 in 100; we say 32 in 100.
-  - Break-even, back Under 4 (Goal Lines): pays if a goal comes less than 60 in 100; the market says 36 in 100; we say 32 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 3.75 (Goal Lines) at 1.32 for £50, £250 queued ahead, £0 matched; last trade: back Over 3 (Goal Lines) 1.67 out 1.8 -£3.61 (the side flipped). Running total -£3.66 on 2 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Under 3.75 (Goal Lines); goal signal 32% crossed above the goal side's break-even (28%); less obvious market newly marked: back Real Madrid/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals) (21:15 UK, minute 57)
 **Score:** Deportivo 0 Real Madrid 1 (confirmed by Betfair's Correct Score and its goal-line markets)
