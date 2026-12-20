@@ -161,3 +161,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 887 18:02 UTC 20 Dec: one-page case for racing place lag (gate re-checked from files after today's racing settles; page only, nothing turned on); waiting: 1
 888 19:38 UTC 20 Dec: refine football toward what pays (losers off counted by their own records, paying states weighted, quiet-skip test, new frozen plans), starts after the last game settles; waiting: 1
 889 19:38 UTC 20 Dec: wins-and-losses review added to tonight's refine job (win rate v the rate each plan needs, average win v loss, what wins had that losses did not, ten worst losses, daily line) | 888 waiting: 1
+890 19:40 UTC 20 Dec: rule 39 written (every trade's worst case within 1% of the bank, per-game 2%, per-day 3%, losing plans to watch by themselves, only positive plans on the counted book); built into the trader by tonight's refine job | 888 waiting: 1
