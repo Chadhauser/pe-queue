@@ -760,3 +760,7 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-19T13:21 HEALED:  committed stray edits and pulled;
 2026-12-19T17:27 BREAK: memory: trader.py (pid 2482634) holds 5.2 GB, over the 5 GB line (order 741 memory guard)
 2026-12-19T21:22 BREAK: failed jobs 880_cards_from_the_barcelona_game;
+2026-12-19T23:10 BREAK: memory: only 0.5 GB free, under the 2 GB line (order 741 memory guard)
+2026-12-19T23:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-20T00:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-20T00:57 BREAK: weekly engine failed for Horse Racing(exit 1) Soccer(exit 1) (see reports/weekly_engine_latest.md)
