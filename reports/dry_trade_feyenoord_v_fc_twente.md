@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:31 UK):** Feyenoord 0 FC Twente 0 (goal lines only: Betfair's Correct Score not read). Our expected goals 0.00-0.00, the market's 0.00-0.00. The live trader: 2 positions on this game (1 counted, the rest watching only), -£3.96 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (13:33 UK):** Feyenoord 0 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.02-0.01. The live trader: 2 positions on this game (1 counted, the rest watching only), -£3.96 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
 ### WHAT CHANGED: Home Gains IN: BACK Feyenoord at 2.00 (watching only); Lay The Draw Out On Favourite Goal IN: LAY the draw at 4.20 (13:31 UK, minute 0)
 **Score:** Feyenoord 0 FC Twente 0 (goal lines only: Betfair's Correct Score not read)
