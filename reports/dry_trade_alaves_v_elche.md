@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:01 UK):** Alaves 2 Elche 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.99-0.50, the market's 1.49-0.91. The live trader: 6 positions on this game (5 counted, the rest watching only), +£81.78 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.51, both ways -£4.33. Both ways now: no trade: the price is fair.
+**Bottom line (19:03 UK):** Alaves 2 Elche 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.03-0.52, the market's 1.52-0.94. The live trader: 6 positions on this game (5 counted, the rest watching only), +£79.83 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.51, both ways -£4.33. Both ways now: no trade: the price is fair.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.65, out won, +£0.00 (settled by Betfair); GOAL 2 to Alaves: Alaves 2-0 Elche (18:59 UK, minute 71)
 **Score:** Alaves 2 Elche 0 (confirmed by Betfair's Correct Score and its goal-line markets)
