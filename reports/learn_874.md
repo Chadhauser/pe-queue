@@ -1,5 +1,3 @@
-MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
-
 # The learning loop and "what to look for" (job 874), Sun 20 Dec 2026, written 00:00 UTC
 
 Money: £0 real (real money is off). The loop added no new paper plan tonight, so £0 a month from it so far. Tier one.
