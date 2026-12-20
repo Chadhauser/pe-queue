@@ -4,15 +4,14 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:31 UK):** Atalanta 1 Napoli 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.80-0.70, the market's 0.83-0.72. The live trader: 1 positions on this game (1 counted, the rest watching only), +£6.82 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.01. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 31% against the market's 58%).
+**Bottom line (20:34 UK):** Atalanta 1 Napoli 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.80-0.70, the market's 0.83-0.72. The live trader: 1 positions on this game (1 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.01. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: HALF-TIME Atalanta 1-1 Napoli (20:31 UK, minute 45)
-**Score:** Atalanta 1 Napoli 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 31% against the market's 58%).
-**Goal signal, next 10 minutes:** total quiet 6% (the price says 37%); Atalanta quiet 3% (price 19%); Napoli quiet 3% (price 18%). Reading 6 seconds old.
-**Fair price v market:** Atalanta 34% v 20%, draw 36% v 26%, Napoli 31% v 58%; over 2.5 goals 79% v 90%
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 3 to Napoli: Atalanta 1-2 Napoli (20:34 UK, minute 45)
+**Score:** Atalanta 1 Napoli 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 7% (the price says 33%); Atalanta quiet 2% (price 18%); Napoli quiet 4% (price 15%). Reading 56 seconds old.
+**Fair price v market:** Atalanta 13% v 13%, draw 24% v 24%, Napoli 63% v 63%; over 3.5 goals 81% v 87%
 **Form:** the form book has no row for this game
-**Our expected goals:** Atalanta 0.80, Napoli 0.70 (score 1-1; the market's prices summed to 0.83 and 0.72 over the same minutes)
+**Our expected goals:** Atalanta 0.80, Napoli 0.70 (score 1-2; the market's prices summed to 0.83 and 0.72 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£1.01.
@@ -22,10 +21,15 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - the draw (back it / lay it): no goal paid +£3.06 a minute over the last 5 (18 ticks, 4.20 to 3.20); a goal would have cost +£0.06 (reopened price from our fair price). The goal side lost £2.70 a minute in drift; a goal would have paid +£2.28. Break-even: the no-goal side if a goal comes less than always in 10 minutes, the goal side if more than 92 in 100.
 - In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 34%; we say 6%. **NO TRADE: THE PRICE IS FAIR**
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 136 of 162 games agreed, strong). Facts: minute 45 (Betfair clock, now); reading QUIET (goal signal, 6 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
-  - Recording: all 47 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 27 open, 13 suspended now). Not recordable in play (12, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 136 of 162 games agreed, strong). Facts: minute 45 (Betfair clock, now); score 1-2 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 56 s old).
+  - Recording: all 47 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 24 open, 15 suspended now). Not recordable in play (12, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 5 (Goal Lines) 10.0 out 13.82 -£1.58 (the side flipped). Running total -£2.85 on 2 trades.
+
+### WHAT CHANGED: HALF-TIME Atalanta 1-1 Napoli (20:31 UK, minute 45)
+**Score:** Atalanta 1 Napoli 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 31% against the market's 58%).
+**Goal signal, next 10 minutes:** total quiet 6% (the price says 37%); Atalanta quiet 3% (price 19%); Napoli quiet 3% (price 18%). Reading 6 seconds old.
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 31% against the market's 68% (20:30 UK, minute 45)
 **Score:** Atalanta 1 Napoli 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
