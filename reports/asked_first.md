@@ -1,5 +1,5 @@
-BROKEN NOW: backtest_target (last output 2 days ago (limit 1500 min)); pair814_floor (last output 2 h 57 min ago (limit 30 min)); season810 (last output 2 days ago (limit 1800 min))
-As of 20 Dec 13:02 UK. The asker checks 123 things every 5 min, plus 66 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+BROKEN NOW: backtest_target (last output 2 days ago (limit 1500 min)); pair814_floor (last output 3 h 8 min ago (limit 30 min)); season810 (last output 2 days ago (limit 1800 min)); 90 of 100 database connections in use
+As of 20 Dec 13:13 UK. The asker checks 123 things every 5 min, plus 66 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 1.0 GB at 00:07Z; biggest process 5.0 GB (daily_e.py) at 10:03Z; kills: 0 server-wide, 13 inside a capped box (last 10:28Z python3 0.3 GB in its box); swap 3.8 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 22 breakdowns (2 critical, 20 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream ?, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: slow_rugby_ticks 6 h 12 min. Missed target: map765_forward (noticed after 31.3 min (target 30)); diary_markets (fixed after 116.1 min (target 60)); formbook837_ledger (fixed after 72.1 min (target 60)); papertrader (fixed after 71.9 min (target 60)); slow_rugby_ticks (fixed after 372.9 min (target 60)); lineups_out (fixed after 91.9 min (target 60)); goalcard (fixed after 126.4 min (target 60)); af_recorder_py (fixed after 325.2 min (target.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): espn.
@@ -30,9 +30,9 @@ COULD NOT FIX
 - 3 escalated earlier and asked once (not repeated): see watch.failures (python3 /root/pe-watchman/ledger.py show)
 
 NEXT 3 HOURS
-- football: 62 events start (first 13:15). Recorded now, of those inside each feed's window: fast stream 31/31; order book 49/49; extra market types 14/14
-- racing: 2 events start (first 13:03). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 2/2
-- tennis: 6 events start (first 13:05). Recorded now, of those inside each feed's window: tennis prices 6/6
+- football: 62 events start (first 13:15). Recorded now, of those inside each feed's window: fast stream 39/39; order book 49/49; extra market types 26/26
+- racing: 2 events start (first 13:15). Recorded now, of those inside each feed's window: fast stream 1/1; racing recorder 2/2
+- tennis: 5 events start (first 13:30). Recorded now, of those inside each feed's window: tennis prices 5/5
 - cricket: 2 events start (first 14:30). Recorded now, of those inside each feed's window: cricket prices 2/2
 - In play now (football match odds): fast stream 36/36; order book 36/36
 - For information (they do not list every match): Smarkets 0/62; Matchbook 26/62; live facts 27/27
@@ -43,7 +43,7 @@ DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 
 - 17 Dec: 49 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 18 Dec: 142 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 19 Dec: 286 on time, 0 late, 8 MISSED (4 of them T1 picks); worst start +0.2 s past due; stops and restarts 10
-- 20 Dec: 70 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 20 Dec: 71 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - The asker may restart the dry runner only while it is proved dry: yes (switch off, supervisor runs only t1_live.py, which locks itself to dry; every placer call in it is dry).
 
 FIRE DRILL 2026-W51 (three things frozen on purpose; targets critical: noticed 5, first fix 10 min; minor: noticed 30, fixed 60)
@@ -51,5 +51,5 @@ FIRE DRILL 2026-W51 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:00:28, noticed +9.7 min, first fix +10.0 min, fixed +20.0 min: PASS
 - mbvol (minor): frozen 05:00:28, noticed +19.8 min, first fix +20.0 min, fixed +24.9 min: PASS
 
-Checks: database 82/100 connections, up since 12 Dec 05:32; disk 413 GB free; memory 10.6 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 10:32.
-Watchman/breaks lines read this pass: 5; checked; checked; ack; checked; checked
+Checks: database 90/100 connections, up since 12 Dec 05:32; disk 413 GB free; memory 7.9 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 10:32.
+Watchman/breaks lines read this pass: 3; ack; checked; checked
