@@ -1,30 +1,30 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 14:38 UK: PLANS +£106.67 counted, +£478.10 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£0.49.** At the £50 cap, a month of days like this so far: plans counted +£3,200.10, readings alone -£14.70 (one day: not a monthly rate). Games: 10 live, 0 about to start, 5 finished, 17 still to come.
+**Day's paper total, 14:39 UK: PLANS +£84.06 counted, +£455.54 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£1.77.** At the £50 cap, a month of days like this so far: plans counted +£2,521.80, readings alone +£53.10 (one day: not a monthly rate). Games: 10 live, 0 about to start, 5 finished, 17 still to come.
 
-**Before the game shows anything: +£52.55 (7 trades, 5 games) | Waits for what the game does: +£420.20 (9 trades, 7 games) | Readings alone: -£0.49 (1 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: +£51.79 (7 trades, 5 games) | Waits for what the game does: +£409.18 (8 trades, 6 games) | Readings alone: +£1.77 (1 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **Rayo Vallecano 3-1 Malaga**, 75'. Expected goals ours 1.91 v market 2.57 v goals 4. Open: no plan open; readings alone in under 4.5 goals (-£0.49). Game: plans +£65.81 counted, +£25.21 watching; readings alone -£0.49. [page](dry_trade_rayo_vallecano_v_malaga.md)
+- **Rayo Vallecano 3-1 Malaga**, 77'. Expected goals ours 1.98 v market 2.65 v goals 4. Open: no plan open; readings alone in under 4.5 goals (-£0.78). Game: plans +£66.75 counted, +£25.94 watching; readings alone +£1.77. [page](dry_trade_rayo_vallecano_v_malaga.md)
 
-- **FC Vaduz 2-0 Lugano**, 74'. Expected goals ours 2.26 v market 3.62 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_fc_vaduz_v_lugano.md)
+- **FC Vaduz 2-0 Lugano**, 77'. Expected goals ours 2.40 v market 3.80 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_fc_vaduz_v_lugano.md)
 
-- **Feyenoord 1-0 FC Twente**, 51'. Expected goals ours 1.31 v market 1.55 v goals 1. Open: no plan open; readings alone flat. Game: plans +£5.21 counted, +£18.12 watching; readings alone +£0.00. [page](dry_trade_feyenoord_v_fc_twente.md)
+- **Feyenoord 1-0 FC Twente**, 48'. Expected goals ours 1.39 v market 1.63 v goals 1. Open: no plan open; readings alone flat. Game: plans -£12.69 counted, -£5.75 watching; readings alone +£0.00. [page](dry_trade_feyenoord_v_fc_twente.md)
 
-- **Torino 1-0 Cagliari**, 34'. Expected goals ours 0.49 v market 0.75 v goals 1. Open: no plan open; readings alone flat. Game: plans +£12.53 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_torino_v_cagliari.md)
+- **Torino 1-0 Cagliari**, 35'. Expected goals ours 0.51 v market 0.78 v goals 1. Open: no plan open; readings alone flat. Game: plans +£13.25 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_torino_v_cagliari.md)
 
-- **Brighton 1-0 Ipswich**, 35'. Expected goals ours 0.70 v market 1.22 v goals 1. Open: Lay Under 2.5 Out At 60 (Under 2.5 Goals, +£10.73); readings alone flat. Game: plans +£20.83 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_brighton_v_ipswich.md)
+- **Brighton 1-0 Ipswich**, 37'. Expected goals ours 0.74 v market 1.29 v goals 1. Open: no plan open; readings alone flat. Game: plans +£18.75 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_brighton_v_ipswich.md)
 
-- **Venezia 1-1 AC Monza**, 34'. Expected goals ours 0.54 v market 0.74 v goals 2. Open: no plan open; readings alone flat. Game: plans +£28.78 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_venezia_v_ac_monza.md)
+- **Venezia 1-1 AC Monza**, 36'. Expected goals ours 0.59 v market 0.79 v goals 2. Open: no plan open; readings alone flat. Game: plans +£27.56 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_venezia_v_ac_monza.md)
 
-- **Nottm Forest 0-0 Everton**, 36'. Expected goals ours 0.52 v market 1.05 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£2.66); readings alone flat. Game: plans -£25.52 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_nottm_forest_v_everton.md)
+- **Nottm Forest 0-0 Everton**, 39'. Expected goals ours 0.58 v market 1.14 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£2.95); readings alone flat. Game: plans -£27.04 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_nottm_forest_v_everton.md)
 
-- **Sunderland 0-1 Crystal Palace**, 36'. Expected goals ours 0.43 v market 0.73 v goals 1. Open: no plan open; readings alone flat. Game: plans -£24.11 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_sunderland_v_crystal_palace.md)
+- **Sunderland 0-1 Crystal Palace**, 37'. Expected goals ours 0.45 v market 0.75 v goals 1. Open: no plan open; readings alone flat. Game: plans -£24.90 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_sunderland_v_crystal_palace.md)
 
-- **Rangers 0-0 Hearts**, 3'. Expected goals ours 0.08 v market 0.08 v goals 0. Open: Back Favourite Out At 60 (Rangers, -£2.41, watching); readings alone flat. Game: plans +£0.00 counted, -£2.41 watching; readings alone +£0.00. [page](dry_trade_rangers_v_hearts.md)
+- **Rangers 0-0 Hearts**, 6'. Expected goals ours 0.20 v market 0.17 v goals 0. Open: Back Favourite Out At 60 (Rangers, -£1.83, watching); readings alone flat. Game: plans +£0.00 counted, -£1.83 watching; readings alone +£0.00. [page](dry_trade_rangers_v_hearts.md)
 
-- **Freiburg 0-0 Stuttgart**, 6'. Expected goals ours 0.14 v market 0.12 v goals 0. Open: Back Over 2.5 Early Trade First Goal (Over 2.5 Goals, -£3.91); readings alone flat. Game: plans -£3.91 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_freiburg_v_stuttgart.md)
+- **Freiburg 0-0 Stuttgart**, 7'. Expected goals ours 0.17 v market 0.15 v goals 0. Open: Back Over 2.5 Early Trade First Goal (Over 2.5 Goals, -£4.67); readings alone flat. Game: plans -£4.67 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_freiburg_v_stuttgart.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -44,4 +44,4 @@
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 14:38:06 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 14:39:21 UK on a change in any game. Plans and readings alone are kept apart and never added._
