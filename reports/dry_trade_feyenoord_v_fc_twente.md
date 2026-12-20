@@ -4,335 +4,339 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:06 UK):** Feyenoord 1 FC Twente 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.03-1.23, the market's 1.44-1.11. The live trader: 3 positions on this game (1 counted, the rest watching only), +£44.71 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£5.12. Both ways now: goal side on.
+**Bottom line (15:07 UK):** Feyenoord 0 FC Twente 4 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.04-1.26, the market's 1.47-1.12. The live trader: 3 positions on this game (1 counted, the rest watching only), +£47.53 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£5.12. Both ways now: no trade: the price is fair. Score corrected from Betfair's Correct Score: we showed 1-3, it is 0-4; SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void.
 
-### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (15:06 UK, minute 75)
-**Score:** Feyenoord 1 FC Twente 3 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 31% (the price says 37%); Feyenoord quiet 10% (price 25%); FC Twente high 22% (price 11%). Reading 65 seconds old.
-**Fair price v market:** Feyenoord 0% v 0%, draw 4% v 2%, FC Twente 96% v 98%; over 4.5 goals 40% v 57%
+### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Feyenoord 0-4 FC Twente (we showed 1-3); SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void; BOTH WAYS goal side on -> no trade: the price is fair (15:07 UK, minute 76)
+**Score:** Feyenoord 0 FC Twente 4 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 38%); Feyenoord quiet 10% (price 26%); FC Twente high 22% (price 12%). Reading 52 seconds old.
+**Fair price v market:** Feyenoord 0% v 0%, draw 0% v 2%, FC Twente 100% v 99%; over 4.5 goals 38% v 57%
 **Form:** the form book has no row for this game
-**Our expected goals:** Feyenoord 1.03, FC Twente 1.23 (score 1-3; the market's prices summed to 1.44 and 1.11 over the same minutes)
+**Our expected goals:** Feyenoord 1.04, FC Twente 1.26 (score 0-4; the market's prices summed to 1.47 and 1.12 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 1.5 goals: in 1.19, out won, +£5.34 (settled by Betfair); rested an offer to back over 4.5 goals at 1.76, £50.00. Game total +£5.12.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back over 4.5 goals at 1.76, £50.00; pulled the offer on over 4.5 goals: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles). Game total +£5.12.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 4.5 / over 4.5 goals: no goal paid +£1.33 a minute over the last 5 (16 ticks, 2.68 to 2.36); a goal would have cost -£50.00. The goal side lost £0.51 a minute in drift; a goal would have paid +£32.83. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 13 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 21 times in 100; the market says 37%; we say 31%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 72' 22% v 35% (1-3); 73' 35% v 36%; 74' 34% v 37%
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 75 (Betfair clock, now); score 1-3 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 65 s old).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 21 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 75' 31% v 37% (1-3); 76' 32% v 38% goal pending
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 76 (Betfair clock, now); score 0-4 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 52 s old).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 19 open, 2 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 2.5 Goals (First Half Goals 2.5) 7.6 out 8.0 -£0.75 (the side flipped). Running total -£0.75 on 2 trades.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (15:06 UK, minute 75)
+**Score:** Feyenoord 1 FC Twente 3 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 31% (the price says 37%); Feyenoord quiet 10% (price 25%); FC Twente high 22% (price 11%). Reading 65 seconds old.
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; shadow BOTH WAYS OUT of over 1.5 goals: in 1.19, out won, +£5.34 (settled by Betfair); GOAL 4 to FC Twente: Feyenoord 1-3 FC Twente (15:02 UK, minute 71)
 **Score:** Feyenoord 1 FC Twente 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 26% (the price says 35%); Feyenoord quiet 6% (price 24%); FC Twente high 20% (price 11%). Reading 64 seconds old.
-**Fair price v market:** Feyenoord 1% v 1%, draw 5% v 3%, FC Twente 94% v 97%; over 4.5 goals 46% v 62%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:02 UK, minute 69)
 **Score:** Feyenoord 1 FC Twente 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 26% against the market's 3%; our fair price for the away is 65% against the market's 97%).
-**Goal signal, next 10 minutes:** total high 30% (the price says 35%); Feyenoord quiet 8% (price 23%); FC Twente high 21% (price 12%). Reading 105 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: GOAL 3 to FC Twente: Feyenoord 1-2 FC Twente; BOTH WAYS no-goal side on -> no trade: the price is fair (14:57 UK, minute 66)
 **Score:** Feyenoord 1 FC Twente 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 62% against the market's 79%).
-**Goal signal, next 10 minutes:** total normal 27% (the price says 32%); Feyenoord quiet 9% (price 21%); FC Twente high 19% (price 11%). Reading 41 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back Under 3 (Goal Lines) (14:55 UK, minute 64)
 **Score:** Feyenoord 1 FC Twente 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 33% against the market's 3%; our fair price for the draw is 45% against the market's 16%; our fair price for the away is 22% against the market's 80%).
-**Goal signal, next 10 minutes:** total normal 30% (the price says 32%); Feyenoord quiet 8% (price 19%); FC Twente high 22% (price 13%). Reading 93 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: Second-Half Goal Over 0.5 At 60 OUT (more fill): LAY Over 2.5 Goals at 1.45 (watching only); less obvious market newly marked: lay Under 4.25 (Goal Lines); less obvious market newly marked: lay Over 3 (Goal Lines); BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal … (14:54 UK, minute 64)
 **Score:** Feyenoord 1 FC Twente 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 33% against the market's 16%; our fair price for the away is 22% against the market's 40%).
-**Goal signal, next 10 minutes:** total normal 30% (the price says 32%); Feyenoord quiet 8% (price 18%); FC Twente high 22% (price 13%). Reading 26 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: Second-Half Goal Over 0.5 At 60 OUT: LAY Over 2.5 Goals at 1.43 (watching only) (14:53 UK, minute 62)
 **Score:** Feyenoord 1 FC Twente 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 34% against the market's 16%; our fair price for the away is 23% against the market's 41%).
-**Goal signal, next 10 minutes:** total normal 31% (the price says 32%); Feyenoord quiet 8% (price 18%); FC Twente high 23% (price 13%). Reading 82 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: lay Feyenoord/Draw (Half Time/Full Time); less obvious market newly marked: back Under 3 (Goal Lines); less obvious market newly marked: back Over 3.25 (Goal Lines) (14:53 UK, minute 62)
 **Score:** Feyenoord 1 FC Twente 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 34% against the market's 17%; our fair price for the away is 23% against the market's 42%).
-**Goal signal, next 10 minutes:** total normal 31% (the price says 32%); Feyenoord quiet 8% (price 19%); FC Twente high 23% (price 14%). Reading 76 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: lay Draw/Yes (Match Odds and Both teams to Score); less obvious market newly marked: back Under 3 (Goal Lines); BOTH WAYS goal side on -> no trade: the price is fair (14:52 UK, minute 61)
 **Score:** Feyenoord 1 FC Twente 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 35% against the market's 17%; our fair price for the away is 23% against the market's 43%).
-**Goal signal, next 10 minutes:** total normal 32% (the price says 31%); Feyenoord quiet 8% (price 18%); FC Twente high 24% (price 13%). Reading 72 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: Second-Half Goal Over 0.5 At 60 IN: BACK Over 2.5 Goals at 1.38 (watching only) (14:51 UK, minute 60)
 **Score:** Feyenoord 1 FC Twente 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 35% against the market's 16%; our fair price for the away is 23% against the market's 44%).
-**Goal signal, next 10 minutes:** total high 32% (the price says 32%); Feyenoord quiet 9% (price 19%); FC Twente high 24% (price 14%). Reading 71 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> goal side on; goal signal 32% crossed above the no-goal side's break-even (30%) (14:51 UK, minute 60)
 **Score:** Feyenoord 1 FC Twente 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 35% against the market's 17%; our fair price for the away is 23% against the market's 43%).
-**Goal signal, next 10 minutes:** total high 32% (the price says 32%); Feyenoord quiet 9% (price 19%); FC Twente high 24% (price 14%). Reading 62 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (14:50 UK, minute 59)
 **Score:** Feyenoord 1 FC Twente 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 36% against the market's 17%; our fair price for the away is 23% against the market's 44%).
-**Goal signal, next 10 minutes:** total high 34% (the price says 32%); Feyenoord quiet 8% (price 19%); FC Twente high 25% (price 14%). Reading 74 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: GOAL 2 to FC Twente: Feyenoord 1-1 FC Twente (14:46 UK, minute 53)
 **Score:** Feyenoord 1 FC Twente 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 39% against the market's 17%; our fair price for the away is 25% against the market's 47%).
-**Goal signal, next 10 minutes:** total high 32% (the price says 31%); Feyenoord quiet 9% (price 18%); FC Twente high 22% (price 13%). Reading 144 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS goal side on -> no reading; BOTH WAYS no reading -> no trade: the price is fair (14:45 UK, minute 53)
 **Score:** Feyenoord 1 FC Twente 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 69% against the market's 14%; our fair price for the draw is 22% against the market's 37%; our fair price for the away is 9% against the market's 49%).
-**Goal signal, next 10 minutes:** total high 32% (the price says 34%); Feyenoord quiet 9% (price 17%); FC Twente high 22% (price 17%). Reading 127 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back Draw (FC Twente +1) (14:44 UK, minute 51)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 68% against the market's 48%).
-**Goal signal, next 10 minutes:** total high 34% (the price says 33%); Feyenoord quiet 9% (price 17%); FC Twente high 24% (price 17%). Reading 171 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS goal side on -> no reading; BOTH WAYS no reading -> goal side on (14:43 UK, minute 51)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 68% against the market's 49%).
-**Goal signal, next 10 minutes:** total high 34% (the price says 34%); Feyenoord quiet 9% (price 17%); FC Twente high 24% (price 17%). Reading 107 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back Draw/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals) (14:42 UK, minute 50)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 68% against the market's 49%).
-**Goal signal, next 10 minutes:** total high 39% (the price says 34%); Feyenoord quiet 11% (price 17%); FC Twente high 28% (price 17%). Reading 127 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back Draw/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals); less obvious market newly marked: back 1 - 1 (Correct Score) (14:41 UK, minute 49)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 68% against the market's 47%).
-**Goal signal, next 10 minutes:** total high 32% (the price says 34%); Feyenoord normal 18% (price 17%); FC Twente normal 14% (price 17%). Reading 133 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back 1 - 1 (Correct Score) (14:40 UK, minute 48)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 68% against the market's 43%; our fair price for the away is 11% against the market's 27%).
-**Goal signal, next 10 minutes:** total high 33% (the price says 34%); Feyenoord normal 18% (price 17%); FC Twente normal 15% (price 17%). Reading 132 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 11% against the market's 29% (14:39 UK, minute 48)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 11% against the market's 29%).
-**Goal signal, next 10 minutes:** total high 33% (the price says 34%); Feyenoord normal 18% (price 17%); FC Twente normal 15% (price 17%). Reading 68 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.19; less obvious market newly marked: back Over 3.75 (Goal Lines) (14:39 UK, minute 48)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 33% (the price says 34%); Feyenoord normal 18% (price 17%); FC Twente normal 15% (price 17%). Reading 60 seconds old.
-**Fair price v market:** Feyenoord 68% v 60%, draw 22% v 29%, FC Twente 11% v 10%; over 1.5 goals 81% v 84%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no reading -> goal side on (14:38 UK, minute 46)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 33% (the price says 34%); Feyenoord normal 18% (price 17%); FC Twente normal 15% (price 17%). Reading 75 seconds old.
-**Fair price v market:** Feyenoord 67% v 70%, draw 22% v 21%, FC Twente 11% v 10%; over 1.5 goals 82% v 85%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:35 UK, minute 49)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 150 seconds old); the price says 36% for the next 10 minutes.
-**Fair price v market:** Feyenoord 68% v 70%, draw 22% v 20%, FC Twente 11% v 9%; over 1.5 goals 81% v 85%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:30 UK, minute 45)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 125 seconds old); the price says 33% for the next 10 minutes.
-**Fair price v market:** Feyenoord 72% v 70%, draw 20% v 20%, FC Twente 8% v 10%; over 1.5 goals 80% v 86%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:25 UK, minute 45)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 99 seconds old); the price says 33% for the next 10 minutes.
-**Fair price v market:** Feyenoord 72% v 70%, draw 20% v 20%, FC Twente 8% v 10%; over 1.5 goals 80% v 86%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back Draw (FC Twente +1) (14:20 UK, minute 45)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 6% (the price says 33%); Feyenoord quiet 3% (price 18%); FC Twente quiet 3% (price 15%). Reading 162 seconds old.
-**Fair price v market:** Feyenoord 72% v 70%, draw 20% v 20%, FC Twente 8% v 9%; over 1.5 goals 80% v 86%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: HALF-TIME Feyenoord 1-0 FC Twente (14:18 UK, minute 45)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 289 seconds old); the price says 33% for the next 10 minutes.
-**Fair price v market:** Feyenoord 72% v 70%, draw 20% v 20%, FC Twente 8% v 9%; over 1.5 goals 80% v 86%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: lay Even (Total Goals Odd/Even); BOTH WAYS no-goal side on -> no reading (14:17 UK, minute 46)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 202 seconds old); the price says 33% for the next 10 minutes.
-**Fair price v market:** Feyenoord 67% v 70%, draw 22% v 21%, FC Twente 11% v 10%; over 1.5 goals 82% v 86%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: lay Under 5.5 (Goal Lines); BOTH WAYS no reading -> no-goal side on; less obvious market newly marked: lay Over 1.5 (Goal Lines) (14:16 UK, minute 42)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 15% (the price says 38%); Feyenoord quiet 8% (price 21%); FC Twente quiet 7% (price 17%). Reading 141 seconds old.
-**Fair price v market:** Feyenoord 71% v 70%, draw 20% v 20%, FC Twente 10% v 10%; over 1.5 goals 84% v 86%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (14:15 UK, minute 44)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 199 seconds old); the price says 40% for the next 10 minutes.
-**Fair price v market:** Feyenoord 71% v 70%, draw 20% v 21%, FC Twente 9% v 10%; over 1.5 goals 84% v 87%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading; less obvious market newly marked: back Under 1.5 (Goal Lines); BOTH WAYS no reading -> no trade: the price is fair (14:14 UK, minute 40)
 **Score:** Feyenoord 1 FC Twente 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **Goal signal, next 10 minutes:** total normal 22% (the price says 38%); Feyenoord quiet 12% (price 21%); FC Twente quiet 10% (price 17%). Reading 136 seconds old.
-**Fair price v market:** Feyenoord 71% v 70%, draw 19% v 20%, FC Twente 10% v 10%; over 1.5 goals 85% v 87%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: lay Over 2 (Goal Lines); less obvious market newly marked: back Under 2 (Goal Lines) (14:13 UK, minute 38)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 24% (the price says 37%); Feyenoord quiet 13% (price 20%); FC Twente quiet 11% (price 17%). Reading 178 seconds old.
-**Fair price v market:** Feyenoord 70% v 70%, draw 19% v 20%, FC Twente 10% v 10%; over 1.5 goals 86% v 87%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.11, out 1.14, -£0.02 (side flipped); less obvious market newly marked: lay Under 5.5 (Goal Lines) (14:12 UK, minute 38)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 24% (the price says 38%); Feyenoord quiet 13% (price 21%); FC Twente quiet 11% (price 17%). Reading 120 seconds old.
-**Fair price v market:** Feyenoord 70% v 71%, draw 19% v 19%, FC Twente 10% v 10%; over 1.5 goals 86% v 88%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on; goal signal 24% crossed below the no-goal side's break-even (30%) (14:11 UK, minute 38)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 24% (the price says 38%); Feyenoord quiet 13% (price 21%); FC Twente quiet 11% (price 17%). Reading 108 seconds old.
-**Fair price v market:** Feyenoord 70% v 71%, draw 19% v 19%, FC Twente 10% v 10%; over 1.5 goals 86% v 88%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back Over 1.5 Goals (First Half Goals 1.5) (14:10 UK, minute 37)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 28% (the price says 38%); Feyenoord quiet 15% (price 21%); FC Twente quiet 12% (price 17%). Reading 100 seconds old.
-**Fair price v market:** Feyenoord 70% v 72%, draw 19% v 19%, FC Twente 10% v 10%; over 1.5 goals 86% v 89%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back Over 3 (Goal Lines); less obvious market newly marked: lay Under 5.25 (Goal Lines) (14:09 UK, minute 35)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 28% (the price says 38%); Feyenoord quiet 15% (price 21%); FC Twente quiet 13% (price 17%). Reading 123 seconds old.
-**Fair price v market:** Feyenoord 70% v 70%, draw 19% v 20%, FC Twente 11% v 10%; over 1.5 goals 87% v 89%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.11; less obvious market newly marked: back Draw (FC Twente +1); less obvious market newly marked: back Feyenoord/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals) (14:07 UK, minute 35)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 28% (the price says 39%); Feyenoord quiet 15% (price 22%); FC Twente quiet 13% (price 18%). Reading 54 seconds old.
-**Fair price v market:** Feyenoord 70% v 70%, draw 19% v 20%, FC Twente 11% v 10%; over 1.5 goals 87% v 90%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: goal signal 30% crossed above the no-goal side's break-even (21%); BOTH WAYS no trade: the price is fair -> goal side on (14:06 UK, minute 34)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 30% (the price says 30%); Feyenoord normal 16% (price 16%); FC Twente normal 14% (price 14%). Reading 48 seconds old.
-**Fair price v market:** Feyenoord 70% v 69%, draw 19% v 20%, FC Twente 11% v 10%; over 1.5 goals 88% v 90%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back Over 4.75 (Goal Lines); less obvious market newly marked: back Over 1.5 Goals (First Half Goals 1.5) (14:05 UK, minute 32)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 30% (the price says 29%); Feyenoord normal 17% (price 16%); FC Twente normal 14% (price 13%). Reading 107 seconds old.
-**Fair price v market:** Feyenoord 70% v 70%, draw 19% v 20%, FC Twente 11% v 10%; over 1.5 goals 88% v 90%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back Under 3 (Goal Lines) (14:04 UK, minute 32)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 30% (the price says 29%); Feyenoord normal 17% (price 16%); FC Twente normal 14% (price 13%). Reading 46 seconds old.
-**Fair price v market:** Feyenoord 70% v 69%, draw 19% v 20%, FC Twente 11% v 11%; over 1.5 goals 88% v 90%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 30% crossed above the goal side's break-even (29%) (14:03 UK, minute 31)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 30% (the price says 29%); Feyenoord normal 16% (price 16%); FC Twente normal 14% (price 13%). Reading 41 seconds old.
-**Fair price v market:** Feyenoord 70% v 69%, draw 19% v 20%, FC Twente 11% v 11%; over 1.5 goals 89% v 90%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back Under 4.5 (Goal Lines); less obvious market newly marked: back Under 3 (Goal Lines); less obvious market newly marked: back Draw (FC Twente +1) (14:02 UK, minute 30)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 29% (the price says 29%); Feyenoord normal 16% (price 16%); FC Twente normal 13% (price 13%). Reading 40 seconds old.
-**Fair price v market:** Feyenoord 70% v 69%, draw 19% v 20%, FC Twente 11% v 11%; over 1.5 goals 89% v 91%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.09, out 1.10, -£0.17 (side flipped); less obvious market newly marked: back Under 3.25 (Goal Lines); BOTH WAYS goal side on -> no-goal side on; goal signal 29% crossed below the goal side's break-even (32%); less obvious market newly marked… (14:01 UK, minute 29)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 29% (the price says 29%); Feyenoord normal 16% (price 16%); FC Twente normal 13% (price 13%). Reading 35 seconds old.
-**Fair price v market:** Feyenoord 70% v 69%, draw 19% v 19%, FC Twente 11% v 12%; over 1.5 goals 89% v 91%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.09; goal signal 30% crossed below the no-goal side's break-even (32%) (14:00 UK, minute 28)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 30% (the price says 30%); Feyenoord normal 17% (price 16%); FC Twente normal 14% (price 13%). Reading 38 seconds old.
-**Fair price v market:** Feyenoord 70% v 68%, draw 19% v 20%, FC Twente 11% v 12%; over 1.5 goals 90% v 92%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious markets shadow trade closed: back Over 2.5 Goals (First Half Goals 2.5) 7.6 out 8.0 -£0.75 (the side flipped); BOTH WAYS no trade: the price is fair -> goal side on; goal signal 30% crossed above the goal side's break-even (19%); less obvious market newly marked: back Ove… (13:59 UK, minute 27)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 30% (the price says 29%); Feyenoord normal 16% (price 16%); FC Twente normal 14% (price 13%). Reading 45 seconds old.
-**Fair price v market:** Feyenoord 70% v 68%, draw 19% v 20%, FC Twente 12% v 12%; over 1.5 goals 90% v 92%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.08, out 1.09, +£-0.00 (reading turned) (13:58 UK, minute 26)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 30%); Feyenoord normal 17% (price 16%); FC Twente normal 14% (price 13%). Reading 40 seconds old.
-**Fair price v market:** Feyenoord 69% v 69%, draw 19% v 19%, FC Twente 12% v 12%; over 1.5 goals 90% v 93%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.08; BOTH WAYS goal side on -> no trade: the price is fair; goal signal 32% crossed below the goal side's break-even (35%) (13:58 UK, minute 26)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 30%); Feyenoord normal 17% (price 16%); FC Twente normal 14% (price 13%). Reading 35 seconds old.
-**Fair price v market:** Feyenoord 69% v 69%, draw 19% v 19%, FC Twente 12% v 12%; over 1.5 goals 90% v 93%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; goal signal 31% crossed above the no-goal side's break-even (25%); goal signal 31% crossed above the goal side's break-even (21%) (13:58 UK, minute 25)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 31% (the price says 29%); Feyenoord normal 17% (price 16%); FC Twente normal 14% (price 13%). Reading 81 seconds old.
-**Fair price v market:** Feyenoord 69% v 69%, draw 19% v 19%, FC Twente 12% v 11%; over 1.5 goals 91% v 93%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: goal signal 30% crossed below the no-goal side's break-even (31%) (13:57 UK, minute 24)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 30% (the price says 29%); Feyenoord normal 17% (price 16%); FC Twente normal 14% (price 13%). Reading 77 seconds old.
-**Fair price v market:** Feyenoord 69% v 68%, draw 19% v 20%, FC Twente 12% v 12%; over 1.5 goals 91% v 93%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 31% crossed above the no-goal side's break-even (28%); less obvious market newly marked: lay Over 2 (Goal Lines); less obvious market newly marked: back Draw (FC Twente +1) (13:56 UK, minute 23)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 31% (the price says 29%); Feyenoord normal 17% (price 16%); FC Twente normal 14% (price 13%). Reading 75 seconds old.
-**Fair price v market:** Feyenoord 69% v 67%, draw 19% v 20%, FC Twente 12% v 13%; over 1.5 goals 91% v 93%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on; goal signal 30% crossed below the no-goal side's break-even (34%); goal signal 30% crossed below the goal side's break-even (39%); less obvious market newly marked: lay Over 1.75 (Goal Lines) (13:55 UK, minute 22)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 30% (the price says 29%); Feyenoord normal 17% (price 16%); FC Twente normal 14% (price 13%). Reading 69 seconds old.
-**Fair price v market:** Feyenoord 69% v 67%, draw 19% v 20%, FC Twente 12% v 13%; over 1.5 goals 92% v 93%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: lay Under 6 (Goal Lines); BOTH WAYS no-goal side on -> goal side on; goal signal 30% crossed above the no-goal side's break-even (26%); goal signal 30% crossed above the goal side's break-even (24%); less obvious market newly marked: back Under 2.75 (… (13:54 UK, minute 21)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 30% (the price says 30%); Feyenoord normal 17% (price 16%); FC Twente normal 13% (price 13%). Reading 65 seconds old.
-**Fair price v market:** Feyenoord 69% v 66%, draw 19% v 20%, FC Twente 12% v 13%; over 1.5 goals 92% v 94%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.06, out 1.07, -£0.03 (side flipped); less obvious market newly marked: back Feyenoord/Yes (Match Odds and Both teams to Score) (13:53 UK, minute 20)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 29%); Feyenoord normal 18% (price 16%); FC Twente normal 14% (price 13%). Reading 77 seconds old.
-**Fair price v market:** Feyenoord 69% v 66%, draw 18% v 20%, FC Twente 12% v 14%; over 1.5 goals 92% v 94%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.06; BOTH WAYS goal side on -> no-goal side on; goal signal 32% crossed below the no-goal side's break-even (37%); goal signal 32% crossed below the goal side's break-even (43%) (13:52 UK, minute 20)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 29%); Feyenoord normal 18% (price 16%); FC Twente normal 14% (price 13%). Reading 70 seconds old.
-**Fair price v market:** Feyenoord 69% v 66%, draw 18% v 20%, FC Twente 12% v 14%; over 1.5 goals 92% v 94%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: goal signal 31% crossed above the no-goal side's break-even (27%) (13:52 UK, minute 18)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 31% (the price says 29%); Feyenoord normal 17% (price 16%); FC Twente normal 14% (price 13%). Reading 149 seconds old.
-**Fair price v market:** Feyenoord 69% v 67%, draw 18% v 20%, FC Twente 13% v 13%; over 1.5 goals 93% v 94%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back Any Unquoted  (Half Time Score); less obvious market newly marked: back Draw (FC Twente +1) (13:51 UK, minute 17)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 31% (the price says 30%); Feyenoord normal 17% (price 16%); FC Twente normal 14% (price 13%). Reading 144 seconds old.
-**Fair price v market:** Feyenoord 69% v 67%, draw 18% v 20%, FC Twente 13% v 13%; over 1.5 goals 93% v 95%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: goal signal 31% crossed below the no-goal side's break-even (31%); less obvious market newly marked: back Any Unquoted  (Half Time Score); less obvious market newly marked: back Under 3 (Goal Lines) (13:50 UK, minute 17)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 31% (the price says 30%); Feyenoord normal 17% (price 16%); FC Twente normal 14% (price 13%). Reading 79 seconds old.
-**Fair price v market:** Feyenoord 69% v 68%, draw 18% v 19%, FC Twente 13% v 13%; over 1.5 goals 93% v 95%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back Under 3 (Goal Lines); BOTH WAYS no trade: the price is fair -> goal side on (13:49 UK, minute 16)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 33% (the price says 30%); Feyenoord normal 18% (price 16%); FC Twente normal 15% (price 13%). Reading 71 seconds old.
-**Fair price v market:** Feyenoord 69% v 66%, draw 18% v 19%, FC Twente 13% v 14%; over 1.5 goals 93% v 95%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: less obvious market newly marked: back Over 4 (Goal Lines); goal signal 33% crossed above the no-goal side's break-even (31%) (13:48 UK, minute 15)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 33% (the price says 31%); Feyenoord normal 19% (price 17%); FC Twente normal 15% (price 14%). Reading 68 seconds old.
-**Fair price v market:** Feyenoord 69% v 66%, draw 18% v 19%, FC Twente 13% v 14%; over 1.5 goals 93% v 96%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: goal signal 33% crossed below the no-goal side's break-even (35%); less obvious market newly marked: back Over 4.25 (Goal Lines) (13:47 UK, minute 14)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 33% (the price says 30%); Feyenoord normal 19% (price 17%); FC Twente normal 15% (price 14%). Reading 64 seconds old.
-**Fair price v market:** Feyenoord 69% v 66%, draw 18% v 19%, FC Twente 13% v 14%; over 1.5 goals 93% v 96%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 33% crossed above the no-goal side's break-even (25%) (13:46 UK, minute 13)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 33% (the price says 30%); Feyenoord normal 18% (price 17%); FC Twente normal 15% (price 14%). Reading 63 seconds old.
-**Fair price v market:** Feyenoord 69% v 67%, draw 18% v 19%, FC Twente 13% v 14%; over 1.5 goals 94% v 96%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (13:44 UK, minute 12)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 31% (the price says 30%); Feyenoord normal 17% (price 16%); FC Twente normal 14% (price 13%). Reading 57 seconds old.
-**Fair price v market:** Feyenoord 69% v 67%, draw 18% v 19%, FC Twente 13% v 14%; over 1.5 goals 94% v 96%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 8 to 76 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Feyenoord: Feyenoord 1-0 FC Twente; less obvious market newly marked: back 1 - 0 (Half Time Score) (13:41 UK, minute 8)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 30%); Feyenoord normal 19% (price 17%); FC Twente normal 13% (price 14%). Reading 100 seconds old.
-**Fair price v market:** Feyenoord 68% v 66%, draw 18% v 19%, FC Twente 14% v 14%; over 1.5 goals 95% v 97%
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 48% against the market's 72%; our fair price for the away is 28% against the market's 11%; less obvious markets shadow trade closed: back Over 0.5 Goals (First Half Goals 0.5) 1.… (13:39 UK, minute 7)
 **Score:** Feyenoord 0 FC Twente 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
