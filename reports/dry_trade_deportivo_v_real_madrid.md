@@ -4,26 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:36 UK):** Deportivo 0 Real Madrid 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.69-2.08, the market's 0.89-2.72. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.81, both ways -£55.97. Both ways now: no-goal side on.
+**Bottom line (21:37 UK):** Deportivo 0 Real Madrid 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.70-2.11, the market's 0.90-2.76. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.81, both ways -£55.97. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (21:37 UK, minute 78)
+**Score:** Deportivo 0 Real Madrid 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total high 30% (the price says 37%); Deportivo normal 9% (price 11%); Real Madrid quiet 21% (price 26%). Reading 47 seconds old.
+**Fair price v market:** Deportivo 0% v 0%, draw 0% v 0%, Real Madrid 100% v 99%; over 2.5 goals 33% v 53%
+**Form:** the form book has no row for this game
+**Our expected goals:** Deportivo 0.70, Real Madrid 2.11 (score 0-2; the market's prices summed to 0.90 and 2.76 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** out of under 2.5 goals: in 2.12, out 2.16, -£0.93 (reading turned); rested an offer to back under 2.5 goals at 2.12, £50.00; pulled the offer on under 2.5 goals at 2.12 (reading changed), nothing matched. Game total +£0.81.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£55.97.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid -£3.25 a minute over the last 5 (-63 ticks, 1.31 to 1.94); a goal would have cost ?. The goal side made £8.95 a minute in drift; a goal would have paid +£57.73. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 37%; we say 30%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 78' 30% v 37% (0-2) goal pending
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 78 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 47 s old).
+  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 28 open, 19 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 3 (Goal Lines) 1.67 out 1.8 -£3.61 (the side flipped). Running total -£3.66 on 2 trades.
 
 ### WHAT CHANGED: shadow READINGS ALONE (rule 872) OUT of under 2.5 goals: in 2.12, out 2.16, -£0.93 (reading turned) (21:36 UK, minute 77)
 **Score:** Deportivo 0 Real Madrid 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 31% (the price says 36%); Deportivo normal 11% (price 11%); Real Madrid normal 21% (price 25%). Reading 45 seconds old.
 **Fair price v market:** Deportivo 0% v 0%, draw 1% v 1%, Real Madrid 99% v 99%; over 2.5 goals 35% v 53%
-**Form:** the form book has no row for this game
-**Our expected goals:** Deportivo 0.69, Real Madrid 2.08 (score 0-2; the market's prices summed to 0.89 and 2.72 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** matched £50.00 backing under 2.5 goals at 2.12 (resting offer); out of under 2.5 goals: in 2.12, out 2.16, -£0.93 (reading turned); rested an offer to back under 2.5 goals at 2.12, £50.00. Game total +£0.81.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now +£3.24 at the real price. Game total -£55.97.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£2.63 a minute over the last 5 (29 ticks, 2.74 to 2.16); a goal would have cost -£50.00. The goal side lost £1.54 a minute in drift; a goal would have paid +£28.91. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 35 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£1.15 a minute over the last 5 (14 ticks, 1.33 to 1.19); a goal would have cost -£19.21. The goal side lost £3.64 a minute in drift; a goal would have paid +£60.47. Break-even: the no-goal side if a goal comes less than 38 in 100 in 10 minutes, the goal side if more than 38 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 36%; we say 31%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 77 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 45 s old).
-  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 32 open, 15 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 3 (Goal Lines) 1.67 out 1.8 -£3.61 (the side flipped). Running total -£3.66 on 2 trades.
 
 ### WHAT CHANGED: shadow READINGS ALONE (rule 872) IN: backed under 2.5 goals at 2.12 (21:36 UK, minute 77)
 **Score:** Deportivo 0 Real Madrid 2 (confirmed by Betfair's Correct Score and its goal-line markets)
