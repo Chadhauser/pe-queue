@@ -4,44 +4,54 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:34 UK):** Schalke 04 1 Mgladbach 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.66-0.67, the market's 0.88-0.87. The live trader: 2 positions on this game (2 counted, the rest watching only), -£4.86 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.17. Both ways now: goal side on.
+**Bottom line (19:37 UK):** Schalke 04 1 Mgladbach 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.69-0.70, the market's 0.92-0.91. The live trader: 2 positions on this game (2 counted, the rest watching only), -£6.72 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.17. Both ways now: goal side on.
+
+### WHAT CHANGED: less obvious market newly marked: lay Under 1.75 (Goal Lines); less obvious market newly marked: back Schalke 04/Yes (Match Odds and Both teams to Score) (19:36 UK, minute 47)
+**Score:** Schalke 04 1 Mgladbach 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 30% (the price says 31%); Schalke 04 normal 15% (price 14%); Mgladbach normal 15% (price 17%). Reading 95 seconds old.
+**Fair price v market:** Schalke 04 64% v 67%, draw 24% v 22%, Mgladbach 12% v 10%; over 1.5 goals 78% v 81%
+**Form:** the form book has no row for this game
+**Our expected goals:** Schalke 04 0.66, Mgladbach 0.67 (score 1-0; the market's prices summed to 0.88 and 0.87 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** matched £50.00 backing over 1.5 goals at 1.23 (resting offer); open now -£0.40 at the real price. Game total -£1.17.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£0.36 a minute over the last 5 (2 ticks, 5.70 to 5.50); a goal would have cost -£50.00. The goal side lost £0.08 a minute in drift; a goal would have paid +£10.78. Break-even: the no-goal side if a goal comes less than 7 in 100 in 10 minutes, the goal side if more than 7 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.10 a minute over the last 5 (2 ticks, 2.00 to 1.98); a goal would have cost -£31.82. The goal side lost £0.10 a minute in drift; a goal would have paid +£31.47. Break-even: the no-goal side if a goal comes less than 3 in 100 in 10 minutes, the goal side if more than 3 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 7 times in 100; the market says 32%; we say 30%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 47 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 95 s old).
+  - Recording: all 47 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 11 suspended now). Not recordable in play (12, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 0 (current score): back/lay 5.00/5.10 now, 5.50/5.80 5 minutes ago; one quiet minute +£1.35 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £12 at our resting price, £596 to take; should be 5.24 from the busy markets (behind by 2 steps).
+  - Correct score 2 - 0 (Schalke 04 scores next): back/lay 6.00/6.40 now, 6.60/6.80 5 minutes ago; one quiet minute +£0.61 per £50 backed; a goal now -£20.45; gap 2 steps; money waiting £499 at our resting price, £34 to take; should be 6.26 from the busy markets (behind by 0 steps).
+  - Correct score 1 - 1 (Mgladbach scores next): back/lay 5.90/6.00 now, 5.60/5.90 5 minutes ago; one quiet minute -£0.17 per £50 backed; a goal now -£20.45; gap 1 steps; money waiting £2 at our resting price, £2 to take; should be 6.40 from the busy markets (behind by 2 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 12 placed, 6 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Correct Score: back Any Other Home Win at 24.00: +£11.78 on £50 (+23.6p per £1), quiet minute -£0.80, gap 1 steps, money £105, implied 19.05**
+    - **Goal Lines: back Over 5.5 at 46.00: +£8.32 on £39 (+21.4p per £1), quiet minute -£2.33, gap 4 steps, money £39, implied 37.15**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 170.00: +£3.13 on £17 (+18.2p per £1), quiet minute -, gap 82 steps, money £17, implied 140.97**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 4.70: +£2.52 on £36 (+7.0p per £1), quiet minute -£1.02, gap 2 steps, money £36, implied 4.32**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 14.00: +£2.49 on £13 (+19.2p per £1), quiet minute -£1.38, gap 1 steps, money £13, implied 11.53**
+    - **Match Odds: back Mgladbach at 9.80: +£0.77 on £50 (+1.5p per £1), quiet minute -£1.20, gap 1 steps, money £55, implied 9.48**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.08: +£0.75 on £50 (+1.5p per £1), quiet minute -£0.47, gap 2 steps, money £58, implied 2.03**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 50.00: +£0.72 on £2 (+31.9p per £1), quiet minute -£2.00, gap 1 steps, money £2, implied 37.15**
+    - **Asian Handicap: lay Mgladbach +1.25 at 1.62: +£0.50 on £27 (+1.9p per £1), quiet minute +£0.00, gap 6 steps, money £27, implied 1.67**
+    - **Half Time/Full Time: back Schalke 04/Schalke 04 at 1.50: +£0.02 on £2 (+1.0p per £1), quiet minute +£0.19, gap 6 steps, money £2, implied 1.47**
+    - Double Chance: back Home or Away at 1.28: -£0.07 on £50 (-0.1p per £1), quiet minute +£0.07, gap 5 steps, money £559, implied 1.28
+    - Both teams to Score?: back Yes at 1.80: -£0.12 on £50 (-0.2p per £1), quiet minute -£0.44, gap 3 steps, money £67, implied 1.79
+  - Break-even, back Schalke 04/Yes (Match Odds and Both teams to Score): pays if a goal comes more than 9 in 100; the market says 29 in 100; we say 30 in 100.
+  - Break-even, lay Under 4.5 (Goal Lines): pays if a goal comes more than 10 in 100; the market says 29 in 100; we say 30 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Schalke 04/Yes (Match Odds and Both teams to Score) at 4.6 for £50, £462 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.23; less obvious market newly marked: back Schalke 04/Yes (Match Odds and Both teams to Score) (19:35 UK, minute 47)
+**Score:** Schalke 04 1 Mgladbach 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 30% (the price says 31%); Schalke 04 normal 15% (price 14%); Mgladbach normal 15% (price 17%). Reading 87 seconds old.
+**Fair price v market:** Schalke 04 64% v 65%, draw 24% v 24%, Mgladbach 12% v 11%; over 1.5 goals 78% v 81%
 
 ### WHAT CHANGED: BOTH WAYS no reading -> goal side on (19:34 UK, minute 47)
 **Score:** Schalke 04 1 Mgladbach 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 30% (the price says 32%); Schalke 04 normal 15% (price 14%); Mgladbach normal 15% (price 17%). Reading 21 seconds old.
 **Fair price v market:** Schalke 04 64% v 64%, draw 24% v 24%, Mgladbach 12% v 11%; over 1.5 goals 78% v 82%
-**Form:** the form book has no row for this game
-**Our expected goals:** Schalke 04 0.66, Mgladbach 0.67 (score 1-0; the market's prices summed to 0.88 and 0.87 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of under 1.5 goals: in 6.20, out 5.90, +£0.22 (reading turned); rested an offer to back over 1.5 goals at 1.23, £50.00. Game total -£1.17.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£0.36 a minute over the last 5 (2 ticks, 5.70 to 5.50); a goal would have cost -£50.00. The goal side lost £0.08 a minute in drift; a goal would have paid +£10.78. Break-even: the no-goal side if a goal comes less than 7 in 100 in 10 minutes, the goal side if more than 7 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.10 a minute over the last 5 (2 ticks, 2.00 to 1.98); a goal would have cost -£31.82. The goal side lost £0.10 a minute in drift; a goal would have paid +£31.47. Break-even: the no-goal side if a goal comes less than 3 in 100 in 10 minutes, the goal side if more than 3 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 7 times in 100; the market says 32%; we say 30%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 48' ? v 33% (1-0); 49' ? v 34%
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 47 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 21 s old).
-  - Recording: all 47 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 11 suspended now). Not recordable in play (12, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 5.50/5.60 now, 5.50/5.80 5 minutes ago; one quiet minute +£0.35 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £45 at our resting price, £10 to take; should be 5.42 from the busy markets (behind by 1 steps).
-  - Correct score 2 - 0 (Schalke 04 scores next): back/lay 6.40/6.80 now, 6.40/6.80 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£18.66; gap 2 steps; money waiting £9 at our resting price, £432 to take; should be 6.73 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 1 (Mgladbach scores next): back/lay 5.60/5.80 now, 5.70/5.90 5 minutes ago; one quiet minute +£0.17 per £50 backed; a goal now -£23.27; gap 2 steps; money waiting £7 at our resting price, £435 to take; should be 6.13 from the busy markets (behind by 4 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 10 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 12 placed, 6 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Goal Lines: back Over 5.5 at 40.00: +£5.53 on £40 (+13.9p per £1), quiet minute -£0.42, gap 4 steps, money £40, implied 34.44**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 38.00: +£4.10 on £50 (+8.2p per £1), quiet minute +£0.45, gap 3 steps, money £83, implied 34.44**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 12.00: +£4.09 on £50 (+8.2p per £1), quiet minute +£0.39, gap 1 steps, money £234, implied 10.89**
-    - **Correct Score: back Any Other Away Win at 110.00: +£3.35 on £11 (+31.8p per £1), quiet minute +£0.00, gap 2 steps, money £11, implied 81.79**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 4.40: +£2.07 on £50 (+4.1p per £1), quiet minute +£0.00, gap 1 steps, money £171, implied 4.16**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 140.00: +£1.41 on £20 (+7.1p per £1), quiet minute -, gap - steps, money £20, implied 128.13**
-    - **Match Odds: lay The Draw at 4.20: +£1.18 on £50 (+2.4p per £1), quiet minute +£0.00, gap 1 steps, money £473, implied 4.37**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.02: +£0.38 on £50 (+0.8p per £1), quiet minute -£0.10, gap 1 steps, money £293, implied 1.98**
-    - **Asian Handicap: back Mgladbach -0.75 at 13.28: +£0.22 on £4 (+5.6p per £1), quiet minute -£0.03, gap 3 steps, money £4, implied 12.32**
-    - **Schalke 04 +2: back Mgladbach -2 at 160.00: +£0.16 on £6 (+2.5p per £1), quiet minute +£0.00, gap 13 steps, money £6, implied 153.04**
-    - **Draw no Bet: back Mgladbach at 6.60: +£0.13 on £5 (+2.7p per £1), quiet minute +£0.00, gap 3 steps, money £5, implied 6.27**
-    - **Schalke 04 +3: back Draw at 190.00: +£0.07 on £5 (+1.3p per £1), quiet minute +£0.30, gap 14 steps, money £5, implied 183.90**
-  - Break-even, back Schalke 04/Yes (Match Odds and Both teams to Score): pays if a goal comes more than -; the market says 29 in 100; we say -.
-  - Break-even, lay Draw (Mgladbach +1): pays if a goal comes more than 37 in 100; the market says 29 in 100; we say -.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of under 1.5 goals: in 6.20, out 5.90, +£0.22 (reading turned) (19:32 UK, minute 47)
 **Score:** Schalke 04 1 Mgladbach 0 (confirmed by Betfair's Correct Score and its goal-line markets)
