@@ -4,44 +4,50 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:54 UK):** Freiburg 1 Stuttgart 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.34-0.32, the market's 0.38-0.31. The live trader: 2 positions on this game (2 counted, the rest watching only), +£11.68 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.24. Both ways now: goal side on.
+**Bottom line (14:55 UK):** Freiburg 1 Stuttgart 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.35-0.34, the market's 0.39-0.32. The live trader: 2 positions on this game (2 counted, the rest watching only), +£11.68 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.24. Both ways now: goal side on.
+
+### WHAT CHANGED: less obvious market newly marked: back Over 4 (Goal Lines) (14:55 UK, minute 25)
+**Score:** Freiburg 1 Stuttgart 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 29% (the price says 28%); Freiburg normal 15% (price 15%); Stuttgart normal 15% (price 13%). Reading 49 seconds old.
+**Fair price v market:** Freiburg 68% v 63%, draw 20% v 22%, Stuttgart 12% v 14%; over 1.5 goals 88% v 91%
+**Form:** the form book has no row for this game
+**Our expected goals:** Freiburg 0.35, Stuttgart 0.34 (score 1-0; the market's prices summed to 0.39 and 0.32 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now -£0.45 at the real price. Game total -£0.24.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.18 a minute over the last 5 (3 ticks, 14.00 to 12.50); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£4.41. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 17 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.72 a minute over the last 5 (5 ticks, 3.65 to 3.40); a goal would have cost -£35.40. The goal side lost £0.28 a minute in drift; a goal would have paid +£12.92. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 18 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 19 times in 100; the market says 28%; we say 29%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 25' 29% v 28% (1-0)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 25 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 50 s old).
+  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 31 open, 14 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 0 (current score): back/lay 11.50/12.00 now, 13.50/14.00 5 minutes ago; one quiet minute +£1.63 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £8 at our resting price, £34 to take; should be 11.49 from the busy markets (behind by 0 steps).
+  - Correct score 2 - 0 (Freiburg scores next): back/lay 9.60/10.00 now, 10.50/11.50 5 minutes ago; one quiet minute +£1.47 per £50 backed; a goal now -£28.21; gap 2 steps; money waiting £173 at our resting price, £6 to take; should be 9.41 from the busy markets (behind by 2 steps).
+  - Correct score 1 - 1 (Stuttgart scores next): back/lay 8.60/9.00 now, 8.60/9.20 5 minutes ago; one quiet minute +£0.22 per £50 backed; a goal now -£30.45; gap 2 steps; money waiting £22 at our resting price, £24 to take; should be 9.42 from the busy markets (behind by 3 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 0 placed, 0 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **First Half Goals 2.5: back Over 2.5 Goals at 6.00: +£7.33 on £50 (+14.7p per £1), quiet minute -£1.77, gap 1 steps, money £102, implied 5.15**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 11.00: +£4.62 on £50 (+9.2p per £1), quiet minute -£1.30, gap 1 steps, money £65, implied 9.89**
+    - **Correct Score: back Any Other Away Win at 36.00: +£3.58 on £29 (+12.5p per £1), quiet minute -£2.00, gap 2 steps, money £29, implied 31.37**
+    - **Half Time Score: back 1 - 2 at 30.00: +£3.51 on £50 (+7.0p per £1), quiet minute -£3.06, gap 3 steps, money £71, implied 27.49**
+    - **Half Time: back Stuttgart at 26.00: +£3.50 on £28 (+12.4p per £1), quiet minute -£2.76, gap 3 steps, money £28, implied 22.70**
+    - **First Half Goals 3.5: back Over 3.5 Goals at 29.00: +£3.43 on £9 (+38.5p per £1), quiet minute -£3.00, gap 1 steps, money £9, implied 20.54**
+    - **Match Odds: lay The Draw at 4.50: +£2.24 on £45 (+5.0p per £1), quiet minute +£0.45, gap 1 steps, money £45, implied 4.82**
+    - **Goal Lines: back Over 5.5 at 10.50: +£2.15 on £50 (+4.3p per £1), quiet minute -£1.30, gap 2 steps, money £98, implied 9.89**
+    - **First Half Goals 1.5: lay Under 1.5 Goals at 2.16: +£1.34 on £50 (+2.7p per £1), quiet minute -£1.21, gap 1 steps, money £162, implied 2.25**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 27.00: +£0.62 on £50 (+1.2p per £1), quiet minute -£1.76, gap 5 steps, money £152, implied 26.16**
+    - **Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.28: +£0.49 on £50 (+1.0p per £1), quiet minute -£0.40, gap 2 steps, money £55, implied 1.30**
+    - **Match Odds and Both teams to Score: lay Draw/Yes at 4.70: +£0.42 on £50 (+0.8p per £1), quiet minute +£0.46, gap 4 steps, money £1,294, implied 4.82**
+  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
+  - Break-even, back Under 3 (Goal Lines): pays if a goal comes less than 59 in 100; the market says 29 in 100; we say 29 in 100.
+  - Break-even, back Over 3.75 (Goal Lines): pays if a goal comes more than 1 in 100; the market says 29 in 100; we say 29 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 2.5 Goals (First Half Goals 2.5) 7.0 out 7.6 -£1.46 (the side flipped). Running total -£1.46 on 1 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Under 3 (Goal Lines) (14:54 UK, minute 24)
 **Score:** Freiburg 1 Stuttgart 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 29% (the price says 27%); Freiburg normal 14% (price 15%); Stuttgart normal 15% (price 13%). Reading 50 seconds old.
 **Fair price v market:** Freiburg 68% v 62%, draw 20% v 23%, Stuttgart 12% v 16%; over 1.5 goals 89% v 91%
-**Form:** the form book has no row for this game
-**Our expected goals:** Freiburg 0.34, Stuttgart 0.32 (score 1-0; the market's prices summed to 0.38 and 0.31 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now -£0.45 at the real price. Game total -£0.24.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.23 a minute over the last 5 (3 ticks, 13.50 to 12.00); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£4.41. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 17 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.88 a minute over the last 5 (6 ticks, 3.65 to 3.35); a goal would have cost -£34.79. The goal side lost £0.35 a minute in drift; a goal would have paid +£12.92. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 21 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 20 times in 100; the market says 27%; we say 29%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 24' 29% v 27% (1-0)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 24 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 50 s old).
-  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 31 open, 14 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 12.00/12.50 now, 13.50/14.00 5 minutes ago; one quiet minute +£1.18 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £22 at our resting price, £33 to take; should be 11.54 from the busy markets (behind by 1 steps).
-  - Correct score 2 - 0 (Freiburg scores next): back/lay 10.00/10.50 now, 11.00/11.50 5 minutes ago; one quiet minute +£0.93 per £50 backed; a goal now -£27.46; gap 1 steps; money waiting £180 at our resting price, £4 to take; should be 9.72 from the busy markets (behind by 2 steps).
-  - Correct score 1 - 1 (Stuttgart scores next): back/lay 8.40/8.80 now, 8.80/9.20 5 minutes ago; one quiet minute +£0.45 per £50 backed; a goal now -£30.77; gap 2 steps; money waiting £22 at our resting price, £216 to take; should be 9.18 from the busy markets (behind by 3 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 0 placed, 0 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 2.5: back Over 2.5 Goals at 5.60: +£5.80 on £50 (+11.6p per £1), quiet minute -£1.75, gap 1 steps, money £58, implied 4.94**
-    - **Correct Score: back Any Other Away Win at 32.00: +£5.33 on £50 (+10.7p per £1), quiet minute -£1.67, gap 2 steps, money £96, implied 28.36**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 10.50: +£2.44 on £50 (+4.9p per £1), quiet minute -£1.48, gap 2 steps, money £69, implied 9.83**
-    - **First Half Goals 3.5: back Over 3.5 Goals at 27.00: +£1.54 on £4 (+37.9p per £1), quiet minute -£2.86, gap 1 steps, money £4, implied 19.20**
-    - **Match Odds: lay The Draw at 4.50: +£1.19 on £50 (+2.4p per £1), quiet minute +£0.23, gap 2 steps, money £599, implied 4.68**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 4.50: +£1.16 on £50 (+2.3p per £1), quiet minute -£1.06, gap 2 steps, money £587, implied 4.33**
-    - **Half Time Score: back 1 - 2 at 29.00: +£1.10 on £8 (+13.2p per £1), quiet minute -£2.65, gap 3 steps, money £8, implied 25.11**
-    - **Half Time: back Stuttgart at 24.00: +£0.94 on £6 (+14.8p per £1), quiet minute -£2.59, gap 3 steps, money £6, implied 20.50**
-    - **Asian Handicap: back Stuttgart -0.5 at 6.20: +£0.82 on £50 (+1.6p per £1), quiet minute -£1.18, gap 3 steps, money £335, implied 6.00**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 27.00: +£0.78 on £39 (+2.0p per £1), quiet minute -£2.06, gap 5 steps, money £39, implied 25.97**
-    - **Goal Lines: back Over 6.5 at 27.00: +£0.76 on £39 (+2.0p per £1), quiet minute -£1.88, gap 4 steps, money £39, implied 25.97**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 2.32: +£0.72 on £50 (+1.4p per £1), quiet minute -£0.77, gap 1 steps, money £219, implied 2.26**
-  - Break-even, back Under 3 (Goal Lines): pays if a goal comes less than 58 in 100; the market says 29 in 100; we say 29 in 100.
-  - Break-even, back Over 4 (Goal Lines): pays if a goal comes more than 6 in 100; the market says 29 in 100; we say 29 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 3 (Goal Lines) at 2.52 for £50, £250 queued ahead, £0 matched; last trade: back Over 2.5 Goals (First Half Goals 2.5) 7.0 out 7.6 -£1.46 (the side flipped). Running total -£1.46 on 1 trades.
 
 ### WHAT CHANGED: goal signal 34% crossed above the no-goal side's break-even (27%); less obvious market newly marked: lay Under 3.5 Goals (First Half Goals 3.5); less obvious market newly marked: back Over 4 (Goal Lines) (14:53 UK, minute 23)
 **Score:** Freiburg 1 Stuttgart 0 (confirmed by Betfair's Correct Score and its goal-line markets)
