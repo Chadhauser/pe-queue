@@ -4,6 +4,8 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
+**Bottom line (16:01 UK):** Besiktas 0 Rizespor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.00-0.00. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+
 ### 15:45 UK, PRE-MATCH PAGE (kick-off 16:00)
 **Market:** Besiktas back 1.35 / lay 1.36; The Draw back 6.20 / lay 6.40; Rizespor back 9.20 / lay 9.40. Money matched on match odds £46,730; over 2.5 goals back 1.39 / lay 1.40, under 3.45 / 3.55, £4,008 matched.
 **Form:** the form book has no row for this game
