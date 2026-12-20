@@ -1,0 +1,20 @@
+requests 1200
+got 1199 secs 480
+
+== RULE A at real quotes: sample 200, priced 200
+ gross: FILE price +0.523% | quote mid-to-mid +0.520% | buy at offer, exit at mid +0.501% | buy at offer, sell at bid +0.414%
+ after practice charges: FILE +0.438% | offer->bid +0.330% ; offer->bid with NO further charge +0.414%
+ bid-offer gap at entry mean 0.036% median 0.024% ; at exit mean 0.173% median 0.114%
+
+== RULE B at real quotes: sample 200, priced 199
+ gross: FILE price +0.149% | quote mid-to-mid +0.158% | buy at offer, exit at mid +0.121% | buy at offer, sell at bid +0.099%
+ after practice charges: FILE +0.094% | offer->bid +0.044% ; offer->bid with NO further charge +0.099%
+ bid-offer gap at entry mean 0.073% median 0.046% ; at exit mean 0.044% median 0.027%
+ D (short): FILE gross -0.149% | sell at bid, buy at offer -0.217% ; after practice charge -0.272% ; after spread bet charge -0.472%
+
+== RULE C at real quotes: sample 200, priced 200
+ gross: FILE price +0.060% | quote mid-to-mid +0.060% | buy at offer, exit at mid +0.041% | buy at offer, sell at bid +0.029%
+ after practice charges: FILE +0.001% | offer->bid -0.030% ; offer->bid with NO further charge +0.029%
+ bid-offer gap at entry mean 0.038% median 0.027% ; at exit mean 0.025% median 0.018%
+done secs 480 reqs 1200
+exit=0 secs=482
