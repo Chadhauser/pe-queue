@@ -1,16 +1,16 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 12:23 UK: PLANS -£9.80 counted, +£30.03 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted -£294.00, readings alone +£0.00 (one day: not a monthly rate). Games: 3 live, 0 about to start, 1 finished, 29 still to come.
+**Day's paper total, 12:24 UK: PLANS -£11.33 counted, +£29.38 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted -£339.90, readings alone +£0.00 (one day: not a monthly rate). Games: 3 live, 0 about to start, 1 finished, 29 still to come.
 
-**Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: -£0.65 (3 trades, 2 games) | Readings alone: +£0.00 (0 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: -£1.42 (3 trades, 2 games) | Readings alone: +£0.00 (0 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **NEC Nijmegen 1-0 ADO Den Haag**, 48'. Expected goals ours 1.60 v market 2.02 v goals 1. Open: no plan open; readings alone flat. Game: plans -£0.21 counted, +£21.07 watching; readings alone +£0.00. [page](dry_trade_nec_nijmegen_v_ado_den_haag.md)
+- **NEC Nijmegen 1-0 ADO Den Haag**, 50'. Expected goals ours 1.69 v market 2.12 v goals 1. Open: no plan open; readings alone flat. Game: plans -£0.99 counted, +£20.42 watching; readings alone +£0.00. [page](dry_trade_nec_nijmegen_v_ado_den_haag.md)
 
 - **Fiorentina 1-0 Bologna**, 45'. Expected goals ours 1.25 v market 1.23 v goals 1. Open: Back The Away Outsider At 15 When 0-0 Home Favourite (Bologna, -£14.00, watching); readings alone flat. Game: plans -£8.93 counted, +£8.96 watching; readings alone +£0.00. [page](dry_trade_fiorentina_v_bologna.md)
 
-- **Aberdeen 0-0 Celtic**, 22'. Expected goals ours 0.81 v market 0.71 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£0.75); Staged Over 2.5 At 10-20-30 (Over 2.5 Goals, -£3.08); readings alone flat. Game: plans -£3.84 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_aberdeen_v_celtic.md)
+- **Aberdeen 0-0 Celtic**, 24'. Expected goals ours 0.88 v market 0.78 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£0.99); Staged Over 2.5 At 10-20-30 (Over 2.5 Goals, -£3.61); readings alone flat. Game: plans -£4.59 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_aberdeen_v_celtic.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -22,4 +22,4 @@
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off)
 
-_Rebuilt 12:23:21 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 12:24:53 UK on a change in any game. Plans and readings alone are kept apart and never added._
