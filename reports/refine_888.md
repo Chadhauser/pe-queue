@@ -10,6 +10,10 @@ Must-haves that don't apply in full, and why: **11/12** (league, line-ups, form)
 - **10 plans moved counted → watch tonight, 1 moved watch → counted**, each by its own record (list below). The counted book now holds only plans that are up.
 - **Over the longer record the "wait" money is racing.** Football's "wait for the game" plans alone are flat forward: -£0.51 a trade over 254 trades. On the replay they were up in November (+£1.47 a trade over 322) and down in December (-£2.41 over 251). **This is the headline Peter asked for:** this week's football "wait" figure doesn't hold up on the longer record. Only half-time 0-0 and the away outsider are up on both, and neither is clear of luck.
 
+- **The long history settles it (Tier 3: 62,001 games, 2019-2026, minute prices plus known goal minutes; fills not judged).** Not one game state pays beyond luck.
+  - Backing goals at **half-time 0-0** (Over 0.5): **-£0.92 a game over 18,031 games**, down by more than luck in both halves of the period. This week's half-time 0-0 winners (+£208 on 60 trades) are the opposite of the long record. Tried: the other side (lay), which comes out about level. Became: both half-time 0-0 plans stay counted only while their own record stays up, and rule 39e moves them by itself if it doesn't.
+  - The late lays (0-0 at 60, margin of one or less at 78-80) are the closest to paying (+£0.34 to +£0.67 a game, inside luck). They are the next door to test with real fills.
+
 ## The main function
 1. **Live reading or fixed rule?** Fixed rules, judged and sized by their own records. The caps act at the second of entry, on the live book and the exit side's money.
 2. **Real prices, honest fills, today?** Yes. Sources: the trader's own fills (13-20 Dec), and 873's whole-game replay through the same engine on our 1-second tape (2 Nov-10 Dec, 1,461 trades, SEEN days). The 60-month history run is landing (see Tiers).
@@ -138,7 +142,7 @@ Must-haves that don't apply in full, and why: **11/12** (league, line-ups, form)
 | Half-Time 0-0 (10k floor) | 283 | 28 Jan |
 | Away Outsider at 15 | 44 | 19 Feb |
 | Under 1.5 Scalp | 11,469 at +£0.36 a trade | never at this average |
-- The dry-trade runner already covers every busy game that clears its money floor: 32 today, with 7 skipped as too thin at kick-off. The trader itself traded 45 games.
+- **The dates come from the trader, not the dry-trade runner.** The trader steps every football game on the stream that clears each plan's own money floor: 45 games today. The dry-trade runner (32 today, 12 at once) is a page for watching. Its cap of 12 is a measured CPU and memory limit (6 GB shared with the trader), so I left it alone: raising it wouldn't add a single trade to any plan's record.
 
 ## 6. What would make "that kind of money" real
 - **Today at the stake the market would really take** (the stake column, at most £50): counted +£127.45, watching +£330.62, the same as flat. Today the market's money wasn't the limit.
@@ -150,8 +154,20 @@ Must-haves that don't apply in full, and why: **11/12** (league, line-ups, form)
 - **Tier 1, real prices, honest fills:** DONE tonight for 2 Nov-28 Nov and 5-10 Dec (873's replay, 1,461 trades), plus the trader's own fills for 13-20 Dec.
   - Gaps: 29 Nov-4 Dec (873 found no mapped games) and 11-12 Dec (locked; 873's judge-once run failed on timeouts, its tickets are spent, and the forward record starts on 13 Dec).
 - **Tier 2, recordings before the 1-second tape:** nothing to add. The 1-second tape runs from 2 Nov, and before that we hold only Betfair's one-price-a-minute files, which is Tier 3.
-- **Tier 3, the long history** (minute prices joined to API-Football goal minutes from 2016, 104,644 games with goal events): running now as a capped background job, `refine888/tier3/`, with a heartbeat. Its first months land tonight; the full run time goes in the update line at the end of this report.
-- **The nightly learning loop:** `analyse.py` and `book39.py` now run in run_nightly.sh at 05:30 UTC each night, adding each new day by themselves.
+- **Tier 3, the long history: FINISHED 22:57 UTC, all 93 months.**
+  - The join: 63,977 Betfair games joined to API-Football. 62,085 agree with Betfair's settled result, 23 disagree (dropped), 1,381 had goal events that don't add up (dropped). **62,001 games used.**
+  - I read 50 games by hand: 49 are right, and 1 has no settlement held (left out).
+  - The states (£50; back price worsened by 3% of the odds-minus-one, 2% commission; "fills not judged; a guide, not a result"):
+    - HT 0-0, back Over 0.5: 18,031 games, wins 75.5% against 76.9% needed, **-£0.92 a game** (luck ±£0.42).
+    - HT 1-1, Over 2.5: 6,099 games, about level (lay +£0.12).
+    - HT 0-2, back Over 3.5: 2,609 games, -£2.37 (±£1.98). Tried: the lay. Became: no plan.
+    - 0-0 at 10 / 20 / 30, back Over 2.5, out at the next goal: -£3.3 / -£4.0 / -£4.4 a game over 28,700-48,500 games, down every year. Tried: the lay, about level. Became: Staged Over 2.5 stays on watch.
+    - 0-0 at 60, lay Over 0.5: 11,424 games, +£0.67 (±£0.74).
+    - 1-1 at 65, back Over 2.5: 7,030 games, -£1.10 (±£0.99). Tried: the lay. Became: that plan stays on watch.
+    - One up at 75, back the leader: 22,618 games, +£0.11. Laying the leader: -£1.25.
+    - Margin of one or less at 78 / 80, lay the next Over line: +£0.34 / +£0.57 (inside luck), shrinking from the first half of the period to the second.
+  - Capped view (£10 = 1% of a £1,000 bank), by year, worst day and longest run: `refine888/tier3/tier3.md`. Reruns skip months already done: `cd /root/pe-trader/refine888/tier3 && nohup nice -n 15 python3 tier3.py &`.
+- **The nightly learning loop:** `analyse.py` and `book39.py` now run in run_nightly.sh at 05:30 UTC each night, adding each new day to Tier 1 by themselves. Tier 3 gets no new days: Betfair's minute files we own end in Sep 2026.
 
 ## What lost, why, what it became
 - **The "before" plans (-£933.98 forward):** we paid the spread on a view the price already held. Tried: the other side (874 cards), and replays on 888 trades (-£1.71 a trade). Became: off the counted book, plus the three wait forms as new frozen plans.
