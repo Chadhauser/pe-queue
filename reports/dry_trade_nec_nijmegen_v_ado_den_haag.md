@@ -4,45 +4,34 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (11:52 UK):** NEC Nijmegen 1 ADO Den Haag 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.86-0.46, the market's 0.78-0.39. The live trader: 2 positions on this game (1 counted, the rest watching only), +£6.53 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (11:53 UK):** NEC Nijmegen 1 ADO Den Haag 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.88-0.47, the market's 0.81-0.41. The live trader: 2 positions on this game (1 counted, the rest watching only), +£22.65 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.09, out 1.10, +£-0.00 (reading turned) (11:53 UK, minute 35)
+**Score:** NEC Nijmegen 1 ADO Den Haag 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 30% (the price says 44%); NEC Nijmegen quiet 19% (price 29%); ADO Den Haag quiet 11% (price 15%). Reading 28 seconds old.
+**Fair price v market:** NEC Nijmegen 80% v 91%, draw 14% v 15%, ADO Den Haag 6% v 4%; over 1.5 goals 88% v 93%
+**Form:** the form book has no row for this game
+**Our expected goals:** NEC Nijmegen 0.86, ADO Den Haag 0.46 (score 1-0; the market's prices summed to 0.78 and 0.39 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of over 1.5 goals: in 1.09, out 1.10, -£0.00 (reading turned). Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 35 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 28 s old).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 30 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 2.5 Goals (First Half Goals 2.5) 6.0 out 6.2 -£0.04 (the side flipped). Running total -£0.04 on 1 trades.
+
+### WHAT CHANGED: less obvious market newly marked: back Over 4.75 (Goal Lines); BOTH WAYS goal side on -> no trade: the price is fair (11:52 UK, minute 35)
+**Score:** NEC Nijmegen 1 ADO Den Haag 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 30% (the price says 45%); NEC Nijmegen quiet 19% (price 29%); ADO Den Haag quiet 11% (price 16%). Reading 21 seconds old.
+**Fair price v market:** NEC Nijmegen 80% v 93%, draw 14% v 15%, ADO Den Haag 6% v 4%; over 1.5 goals 88% v 93%
 
 ### WHAT CHANGED: less obvious market newly marked: lay Under 5.5 (Goal Lines); less obvious market newly marked: back Over 3.75 (Goal Lines); less obvious market newly marked: lay Under 5 (Goal Lines) (11:51 UK, minute 34)
 **Score:** NEC Nijmegen 1 ADO Den Haag 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 31% (the price says 30%); NEC Nijmegen normal 20% (price 20%); ADO Den Haag normal 11% (price 11%). Reading 16 seconds old.
 **Fair price v market:** NEC Nijmegen 80% v 78%, draw 14% v 15%, ADO Den Haag 6% v 7%; over 1.5 goals 88% v 91%
-**Form:** the form book has no row for this game
-**Our expected goals:** NEC Nijmegen 0.84, ADO Den Haag 0.44 (score 1-0; the market's prices summed to 0.76 and 0.38 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now -£0.00 at the real price. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.28 a minute over the last 5 (3 ticks, 13.00 to 11.50); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£4.90. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 16 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.75 a minute over the last 5 (5 ticks, 3.50 to 3.25); a goal would have cost -£34.78. The goal side lost £0.34 a minute in drift; a goal would have paid +£13.24. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 21 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 20 times in 100; the market says 30%; we say 31%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 33' 31% v 31% (1-0); 34' 31% v 30%
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 34 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 16 s old).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 30 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 10.50/11.50 now, 11.50/12.50 5 minutes ago; one quiet minute +£0.85 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £14 at our resting price, £115 to take; should be 10.94 from the busy markets (behind by 0 steps).
-  - Correct score 2 - 0 (NEC Nijmegen scores next): back/lay 7.20/7.40 now, 7.60/8.00 5 minutes ago; one quiet minute +£0.79 per £50 backed; a goal now -£28.41; gap 1 steps; money waiting £8 at our resting price, £8 to take; should be 7.18 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 1 (ADO Den Haag scores next): back/lay 12.00/13.00 now, 12.50/13.50 5 minutes ago; one quiet minute +£0.38 per £50 backed; a goal now -£28.55; gap 2 steps; money waiting £292 at our resting price, £14 to take; should be 12.59 from the busy markets (behind by 0 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 12 placed, 7 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 2.5: back Over 2.5 Goals at 13.50: +£25.43 on £50 (+51.0p per £1), quiet minute -£4.13, gap 3 steps, money £50, implied 8.78**
-    - **Half Time Score: back Any Unquoted  at 25.00: +£10.66 on £33 (+32.5p per £1), quiet minute -£5.23, gap 12 steps, money £33, implied 18.51**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 12.00: +£5.94 on £50 (+11.9p per £1), quiet minute -£1.20, gap 1 steps, money £68, implied 10.53**
-    - **Goal Lines: back Over 5.5 at 11.50: +£3.61 on £50 (+7.2p per £1), quiet minute -£1.54, gap 3 steps, money £55, implied 10.53**
-    - **First Half Goals 1.5: lay Under 1.5 Goals at 1.58: +£2.61 on £25 (+10.3p per £1), quiet minute -£1.73, gap 2 steps, money £25, implied 1.78**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 34.00: +£1.42 on £8 (+17.5p per £1), quiet minute -£2.00, gap 3 steps, money £8, implied 28.37**
-    - **Half Time: back ADO Den Haag at 95.00: +£0.90 on £3 (+26.0p per £1), quiet minute -£4.41, gap 8 steps, money £3, implied 73.88**
-    - **Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.26: +£0.63 on £50 (+1.3p per £1), quiet minute -£0.32, gap 1 steps, money £536, implied 1.28**
-    - **Asian Handicap: back NEC Nijmegen -3.25 at 8.54: +£0.58 on £50 (+1.2p per £1), quiet minute -£0.42, gap 5 steps, money £56, implied 8.28**
-    - **Correct Score: back Any Other Home Win at 5.60: +£0.21 on £3 (+7.6p per £1), quiet minute -£0.88, gap 1 steps, money £3, implied 5.12**
-    - **Match Odds: back ADO Den Haag at 15.00: +£0.15 on £6 (+2.6p per £1), quiet minute -£0.65, gap 1 steps, money £6, implied 14.35**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 2.38: +£0.15 on £19 (+0.8p per £1), quiet minute -£0.74, gap 2 steps, money £19, implied 2.33**
-  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  - Break-even, lay Under 5 (Goal Lines): pays if a goal comes more than 12 in 100; the market says 32 in 100; we say 31 in 100.
-  - Break-even, back Over 2 (Goal Lines): pays if a goal comes more than 13 in 100; the market says 32 in 100; we say 31 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: lay Under 5 (Goal Lines) at 1.07 for £50, £3571 queued ahead, £0 matched; last trade: back Over 2.5 Goals (First Half Goals 2.5) 6.0 out 6.2 -£0.04 (the side flipped). Running total -£0.04 on 1 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Over 2.75 (Goal Lines); less obvious market newly marked: back Over 3 (Goal Lines) (11:50 UK, minute 33)
 **Score:** NEC Nijmegen 1 ADO Den Haag 0 (confirmed by Betfair's Correct Score and its goal-line markets)
