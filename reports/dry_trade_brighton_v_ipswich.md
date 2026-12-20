@@ -4,43 +4,48 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:40 UK):** Brighton 1 Ipswich 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.63-0.17, the market's 1.06-0.30. The live trader: 3 positions on this game (3 counted, the rest watching only), +£19.24 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£3.95. Both ways now: no trade: the price is fair.
+**Bottom line (14:41 UK):** Brighton 1 Ipswich 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.65-0.18, the market's 1.09-0.30. The live trader: 3 positions on this game (3 counted, the rest watching only), +£15.85 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£3.95. Both ways now: no-goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (14:41 UK, minute 40)
+**Score:** Brighton 1 Ipswich 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 22% (the price says 39%); Brighton quiet 17% (price 29%); Ipswich quiet 5% (price 9%). Reading 79 seconds old.
+**Fair price v market:** Brighton 88% v 90%, draw 9% v 9%, Ipswich 2% v 2%; over 1.5 goals 83% v 88%
+**Form:** the form book has no row for this game
+**Our expected goals:** Brighton 0.65, Ipswich 0.18 (score 1-0; the market's prices summed to 1.09 and 0.30 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 1.5 goals at 8.40, £50.00. Game total +£3.95.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.87 a minute over the last 5 (8 ticks, 10.00 to 8.40); a goal would have cost -£50.00. The goal side lost £0.26 a minute in drift; a goal would have paid +£5.88. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.44 a minute over the last 5 (19 ticks, 2.96 to 2.58); a goal would have cost -£32.38. The goal side lost £0.55 a minute in drift; a goal would have paid +£17.47. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 24 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 27 times in 100; the market says 39%; we say 22%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 38' 27% v 39% (1-0); 39' 24% v 39%
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 40 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 79 s old).
+  - Recording: all 61 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 39 open, 16 suspended now). Not recordable in play (17, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Match Specials, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 0 (current score): back/lay 8.00/8.20 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £1 at our resting price, £345 to take; should be 8.28 from the busy markets (behind by 1 steps).
+  - Correct score 2 - 0 (Brighton scores next): back/lay 4.70/4.90 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£27.12; gap 2 steps; money waiting £58 at our resting price, £876 to take; should be 5.02 from the busy markets (behind by 2 steps).
+  - Correct score 1 - 1 (Ipswich scores next): back/lay 16.50/17.50 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£26.01; gap 2 steps; money waiting £20 at our resting price, £9 to take; should be 17.79 from the busy markets (behind by 2 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 5 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 14 placed, 11 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **First Half Goals 1.5: back Over 1.5 Goals at 4.40: +£15.44 on £43 (+36.2p per £1), quiet minute -, gap 2 steps, money £43, implied 3.18**
+    - **Half Time Score: back 2 - 0 at 6.00: +£9.52 on £50 (+19.0p per £1), quiet minute -, gap 3 steps, money £123, implied 4.96**
+    - **Goal Lines: back Over 5.5 at 18.00: +£6.06 on £50 (+12.1p per £1), quiet minute -, gap 5 steps, money £92, implied 15.75**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 6.80: +£4.79 on £50 (+9.6p per £1), quiet minute -, gap 2 steps, money £56, implied 6.10**
+    - **First Half Goals 2.5: back Over 2.5 Goals at 36.00: +£3.20 on £3 (+96.2p per £1), quiet minute -, gap 4 steps, money £3, implied 17.99**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 18.50: +£3.18 on £21 (+15.2p per £1), quiet minute -, gap 2 steps, money £21, implied 15.75**
+    - **Asian Handicap: back Ipswich -0.5 at 55.00: +£2.61 on £50 (+5.2p per £1), quiet minute -, gap 7 steps, money £60, implied 51.24**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 2.98: +£2.05 on £50 (+4.1p per £1), quiet minute -, gap 2 steps, money £62, implied 2.82**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 50.00: +£1.53 on £50 (+3.1p per £1), quiet minute -, gap 5 steps, money £116, implied 47.57**
+    - **Match Odds: back Ipswich at 60.00: +£1.41 on £10 (+14.8p per £1), quiet minute -, gap 1 steps, money £10, implied 51.24**
+    - **Match Odds and Over/Under 3.5 Goals: back Brighton/Over 3.5 Goals at 3.20: +£0.99 on £50 (+2.0p per £1), quiet minute -, gap 5 steps, money £687, implied 3.09**
+    - **Half Time: back The Draw at 26.00: +£0.95 on £2 (+47.1p per £1), quiet minute -, gap 10 steps, money £2, implied 17.34**
+  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: Lay Under 2.5 Out At 60 OUT (more fill): BACK Under 2.5 Goals at 2.72 (14:38 UK, minute 37)
 **Score:** Brighton 1 Ipswich 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 20% (the price says 38%); Brighton quiet 13% (price 29%); Ipswich quiet 7% (price 9%). Reading 86 seconds old.
 **Fair price v market:** Brighton 89% v 89%, draw 9% v 9%, Ipswich 2% v 2%; over 1.5 goals 84% v 88%
-**Form:** the form book has no row for this game
-**Our expected goals:** Brighton 0.58, Ipswich 0.16 (score 1-0; the market's prices summed to 1.01 and 0.28 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 0.5 goals: in 1.09, out won, +£4.41 (settled by Betfair). Game total +£3.95.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£6.17 a minute over the last 5 (-46 ticks, 3.45 to 9.00); a goal would have cost -£50.00. The goal side made £2.52 a minute in drift; a goal would have paid +£20.58. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 2.5 / over 2.5 goals: no goal paid -£3.51 a minute over the last 5 (-59 ticks, 1.79 to 2.76); a goal would have cost -£40.06. The goal side made £4.43 a minute in drift; a goal would have paid +£49.87. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 38%; we say 20%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 37' 20% v 38% (1-0)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 37 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 86 s old).
-  - Recording: all 61 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 39 open, 17 suspended now). Not recordable in play (17, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Match Specials, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 8.80/9.20 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £63 at our resting price, £321 to take; should be 8.81 from the busy markets (behind by 1 steps).
-  - Correct score 2 - 0 (Brighton scores next): back/lay 5.00/5.20 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£30.22; gap 2 steps; money waiting £582 at our resting price, £665 to take; should be 5.30 from the busy markets (behind by 2 steps).
-  - Correct score 1 - 1 (Ipswich scores next): back/lay 16.50/17.00 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£18.17; gap 1 steps; money waiting £2 at our resting price, £21 to take; should be 17.14 from the busy markets (behind by 1 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 5 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 11 placed, 9 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 2.5: back Over 2.5 Goals at 19.00: +£18.72 on £50 (+37.4p per £1), quiet minute -, gap 2 steps, money £54, implied 13.56**
-    - **Half Time: back The Draw at 19.50: +£8.86 on £29 (+31.1p per £1), quiet minute -, gap 1 steps, money £29, implied 14.60**
-    - **First Half Goals 1.5: back Over 1.5 Goals at 3.15: +£5.70 on £50 (+11.4p per £1), quiet minute -, gap 2 steps, money £178, implied 2.79**
-    - **Asian Handicap: back Ipswich -0.5 at 48.00: +£4.97 on £50 (+9.9p per £1), quiet minute -, gap 3 steps, money £74, implied 42.81**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 16.50: +£4.73 on £36 (+13.2p per £1), quiet minute -, gap 1 steps, money £36, implied 14.30**
-    - **Match Odds and Over/Under 2.5 Goals: back Ipswich/Over 2.5 Goals at 48.00: +£4.69 on £47 (+9.9p per £1), quiet minute -, gap 5 steps, money £47, implied 42.81**
-    - **Match Odds and Both teams to Score: back Ipswich/Yes at 48.00: +£4.69 on £47 (+9.9p per £1), quiet minute -, gap 4 steps, money £47, implied 42.81**
-    - **Match Odds: back Ipswich at 50.00: +£3.74 on £26 (+14.5p per £1), quiet minute -, gap 1 steps, money £26, implied 42.81**
-    - **Half Time Score: back 1 - 1 at 17.00: +£2.56 on £21 (+12.3p per £1), quiet minute -, gap 23 steps, money £21, implied 14.86**
-    - **Goal Lines: back Over 5.5 at 16.60: +£2.19 on £16 (+13.9p per £1), quiet minute -, gap 2 steps, money £16, implied 14.30**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 6.20: +£1.99 on £27 (+7.2p per £1), quiet minute -, gap 1 steps, money £27, implied 5.68**
-    - **First Half Goals 3.5: back Over 3.5 Goals at 110.00: +£1.65 on £12 (+13.2p per £1), quiet minute -, gap - steps, money £12, implied 95.25**
-  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; shadow BOTH WAYS OUT of over 0.5 goals: in 1.09, out won, +£4.41 (settled by Betfair); GOAL 1 to Brighton: Brighton 1-0 Ipswich; Staged First Goal OUT (more fill): BACK Over 1.5 Goals at 1.11; Staged Over 2.5 At 10-20-30 OUT … (14:37 UK, minute 35)
 **Score:** Brighton 1 Ipswich 0 (confirmed by Betfair's Correct Score and its goal-line markets)
