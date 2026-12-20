@@ -1,11 +1,15 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 08:02 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 0 live, 0 about to start, 0 finished, 34 still to come.
+**Day's paper total, 08:02 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 1 live, 0 about to start, 0 finished, 33 still to come.
+
+## Live
+
+- **Adelaide United 0-0 Newcastle Jets**, 3'. Expected goals ours 0.09 v market 0.05 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_adelaide_united_v_newcastle_jets.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
-08:00 Adelaide United v Newcastle Jets; 11:00 Vizela v Penafiel; 11:15 NEC Nijmegen v ADO Den Haag; 11:30 Fiorentina v Bologna; 12:00 Aberdeen v Celtic; 12:30 SV Darmstadt v Greuther Furth; 13:00 Rayo Vallecano v Malaga; 13:00 FC Vaduz v Lugano; 13:00 Albacete v Mallorca; 13:30 Feyenoord v FC Twente; 14:00 Sunderland v Crystal Palace; 14:00 Brighton v Ipswich; 14:00 Nottm Forest v Everton; 14:00 Torino v Cagliari; 14:00 Venezia v AC Monza; 14:30 Freiburg v Stuttgart; 14:30 Rangers v Hearts; 15:00 Olympiakos v Panaitolikos; 15:15 Celta Vigo v Atletico Madrid; 15:15 Tenerife v Oviedo; 15:45 Go Ahead Eagles v Ajax; 16:00 Besiktas v Rizespor; 16:15 Palermo v Entella; 16:30 Arsenal v Man Utd; 16:30 Union Berlin v Hoffenheim; 17:00 Genoa v Udinese; 17:30 Alaves v Elche; 17:30 Getafe v Levante; 18:00 Club Football Estrela v Maritimo; 18:15 Westerlo v Gent; 18:30 Schalke 04 v Mgladbach; 19:00 PSV v PEC Zwolle; 19:45 Atalanta v Napoli; 20:00 Deportivo v Real Madrid
+11:00 Vizela v Penafiel; 11:15 NEC Nijmegen v ADO Den Haag; 11:30 Fiorentina v Bologna; 12:00 Aberdeen v Celtic; 12:30 SV Darmstadt v Greuther Furth; 13:00 Rayo Vallecano v Malaga; 13:00 FC Vaduz v Lugano; 13:00 Albacete v Mallorca; 13:30 Feyenoord v FC Twente; 14:00 Sunderland v Crystal Palace; 14:00 Brighton v Ipswich; 14:00 Nottm Forest v Everton; 14:00 Torino v Cagliari; 14:00 Venezia v AC Monza; 14:30 Freiburg v Stuttgart; 14:30 Rangers v Hearts; 15:00 Olympiakos v Panaitolikos; 15:15 Celta Vigo v Atletico Madrid; 15:15 Tenerife v Oviedo; 15:45 Go Ahead Eagles v Ajax; 16:00 Besiktas v Rizespor; 16:15 Palermo v Entella; 16:30 Arsenal v Man Utd; 16:30 Union Berlin v Hoffenheim; 17:00 Genoa v Udinese; 17:30 Alaves v Elche; 17:30 Getafe v Levante; 18:00 Club Football Estrela v Maritimo; 18:15 Westerlo v Gent; 18:30 Schalke 04 v Mgladbach; 19:00 PSV v PEC Zwolle; 19:45 Atalanta v Napoli; 20:00 Deportivo v Real Madrid
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off)
 
-_Rebuilt 08:02:05 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 08:02:43 UK on a change in any game. Plans and readings alone are kept apart and never added._
