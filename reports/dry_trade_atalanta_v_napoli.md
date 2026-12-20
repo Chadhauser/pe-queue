@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:29 UK):** Atalanta 2 Napoli 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.56-1.41, the market's 2.05-1.67. The live trader: 2 positions on this game (1 counted, the rest watching only), -£6.21 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.58, both ways -£7.78. Both ways now: no-goal side on.
+**Bottom line (21:30 UK):** Atalanta 2 Napoli 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.58-1.42, the market's 2.07-1.69. The live trader: 2 positions on this game (1 counted, the rest watching only), -£11.10 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.58, both ways -£7.78. Both ways now: no-goal side on.
 
 ### WHAT CHANGED: less obvious market newly marked: back Home or Away (Double Chance); less obvious market newly marked: back Under 4.75 (Goal Lines) (21:29 UK, minute 84)
 **Score:** Atalanta 2 Napoli 2 (confirmed by Betfair's Correct Score and its goal-line markets)
