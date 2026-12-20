@@ -769,3 +769,10 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-20T03:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
 2026-12-20T03:40 BREAK: shortlist: RAC-IP1 gate numbers met: the auditor has no check of its own for this rule: no email until it has (nightly email, 795)
 2026-12-20T04:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-20T05:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-20T06:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-20T07:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-20T08:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-20T08:28 BREAK: placer (dry) stopped for the UK day 2026-12-20: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+2026-12-20T09:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-20T09:20 BREAK: failed jobs 885_before_kickoff_v_what_the_game_did, 886_judge_rac_ip1_once_and_fix_the_two_emails;
