@@ -1,18 +1,18 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 13:53 UK: PLANS +£24.19 counted, +£417.24 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£725.70, readings alone +£0.00 (one day: not a monthly rate). Games: 4 live, 5 about to start, 4 finished, 19 still to come.
+**Day's paper total, 13:55 UK: PLANS +£21.88 counted, +£443.49 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£656.40, readings alone +£0.00 (one day: not a monthly rate). Games: 4 live, 5 about to start, 4 finished, 19 still to come.
 
-**Before the game shows anything: +£19.11 (4 trades, 2 games) | Waits for what the game does: +£401.94 (6 trades, 5 games) | Readings alone: +£0.00 (0 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: +£45.57 (5 trades, 3 games) | Waits for what the game does: +£401.43 (7 trades, 5 games) | Readings alone: +£0.00 (0 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
 - **SV Darmstadt 2-0 Greuther Furth**, 63'. Expected goals ours 0.91 v market 1.93 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_sv_darmstadt_v_greuther_furth.md)
 
-- **Rayo Vallecano 1-1 Malaga**, 45'. Expected goals ours 1.32 v market 1.62 v goals 2. Open: Half-Time 1-1 Home Favourite Over 2.5 (Over 2.5 Goals, +£0.00); readings alone flat. Game: plans -£9.96 counted, -£9.38 watching; readings alone +£0.00. [page](dry_trade_rayo_vallecano_v_malaga.md)
+- **Rayo Vallecano 1-1 Malaga**, 45'. Expected goals ours 1.32 v market 1.62 v goals 2. Open: Half-Time 1-1 Home Favourite Over 2.5 (Over 2.5 Goals, -£0.41); readings alone flat. Game: plans -£12.17 counted, -£9.59 watching; readings alone +£0.00. [page](dry_trade_rayo_vallecano_v_malaga.md)
 
 - **FC Vaduz 1-0 Lugano**, 45'. Expected goals ours 1.62 v market 2.09 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_fc_vaduz_v_lugano.md)
 
-- **Feyenoord 1-0 FC Twente**, 21'. Expected goals ours 0.72 v market 0.67 v goals 1. Open: no plan open; readings alone flat. Game: plans +£7.00 counted, +£15.90 watching; readings alone +£0.00. [page](dry_trade_feyenoord_v_fc_twente.md)
+- **Feyenoord 1-0 FC Twente**, 22'. Expected goals ours 0.75 v market 0.70 v goals 1. Open: no plan open; readings alone flat. Game: plans +£7.00 counted, +£15.90 watching; readings alone +£0.00. [page](dry_trade_feyenoord_v_fc_twente.md)
 
 ## Starting
 
@@ -38,8 +38,8 @@
 
 - **Fiorentina 1-3 Bologna**, FT. Expected goals ours 2.42 v market 2.96 v goals 4. Open: no plan open; readings alone flat. Game: plans +£15.40 counted, +£410.72 watching; readings alone +£0.00. [page](dry_trade_fiorentina_v_bologna.md)
 
-- **Aberdeen 0-3 Celtic**, FT. Expected goals ours 2.92 v market 3.49 v goals 3. Open: no plan open; readings alone flat. Game: plans +£5.83 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_aberdeen_v_celtic.md)
+- **Aberdeen 0-3 Celtic**, FT. Expected goals ours 2.92 v market 3.49 v goals 3. Open: no plan open; readings alone flat. Game: plans +£5.73 counted, +£26.46 watching; readings alone +£0.00. [page](dry_trade_aberdeen_v_celtic.md)
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 13:53:54 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 13:55:02 UK on a change in any game. Plans and readings alone are kept apart and never added._
