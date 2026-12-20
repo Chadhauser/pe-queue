@@ -1,9 +1,9 @@
 **Every row has had work in the last 3 days.** Idea cards past their date: none.
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Sun 20 Dec 2026 08:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Sun 20 Dec 2026 09:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
-Making money at honest fills (paper): Horse racing +£640 a month (101 bets in 4 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
+Making money at honest fills (paper): Horse racing +£633 a month (101 bets in 4 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
 **Football** · desk: Football, 20 Dec 2026: nothing live for money; the outsider over-shoot is now proved real on 3,426 in-play rushes (2 Nov-9 Dec), and the way to trade it is to rest offers, not take prices, due 24 Dec. Goal signal and fair price not used in this test: the card asked for the price shape alone first; the next version adds both (fair price must back the favourite and draw, no entry when the goal signal is HIGH). Must-have 7 applied (no lay at 5.0+: those legs were held, not laid); must-have 6: nightly back-test unchanged, see the trader's report.
 - one-second days: 17 (from 2026-12-04)
@@ -12,9 +12,9 @@ Making money at honest fills (paper): Horse racing +£640 a month (101 bets in 4
 - honest tests, last 7 days: 41
 - plans on paper: 28 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 50 of 30 on 4 days (Back Over 2.5 Early Trade First Goal)
-- pounds a month at honest fills: -£4,051 (226 bets in 4 d)
+- pounds a month at honest fills: -£3,984 (227 bets in 4 d)
 - days since anyone worked on it: 0 (2026-12-20, desk report)
-- ideas open: 69 (ideas/football.md)
+- ideas open: 70 (ideas/football.md)
 - next attempt due: 2026-12-20 (FB-04)
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-20
 
@@ -25,7 +25,7 @@ Making money at honest fills (paper): Horse racing +£640 a month (101 bets in 4
 - honest tests, last 7 days: 4
 - plans on paper: 4 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 101 of 30 on 4 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: +£640 (101 bets in 4 d)
+- pounds a month at honest fills: +£633 (101 bets in 4 d)
 - days since anyone worked on it: 0 (2026-12-20, desk report)
 - ideas open: 19 (ideas/racing.md)
 - next attempt due: 2026-12-21 (RC-01)
@@ -122,7 +122,7 @@ Making money at honest fills (paper): Horse racing +£640 a month (101 bets in 4
 - next attempt due: 2026-12-26 (RD-BASEBALL)
 - next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-22
 
-**Darts**
+**Darts** · desk: Darts, 20 Dec 2026: nothing live and nothing worth money yet. The break between legs is too wide to trade at real prices (a 20% gap), so the next try rests our offer in the much deeper World Championship books, and from today every darts set market is recorded so we can look for a lag. Pounds a month: none. (Must-have 3 only partly applies: there is no darts score feed yet. Must-have 6 does not apply: there is no darts plan to re-test.)
 - one-second days: 0; fixtures only (263 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
@@ -130,12 +130,12 @@ Making money at honest fills (paper): Horse racing +£640 a month (101 bets in 4
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
-- days since anyone worked on it: 2 (2026-12-18, session slow854)
-- ideas open: 2 (ideas/darts.md)
-- next attempt due: 2026-12-21 (DT-01)
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-20
+- days since anyone worked on it: 0 (2026-12-20, desk report)
+- ideas open: 3 (ideas/darts.md)
+- next attempt due: 2026-12-24 (DT-01)
+- next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-20
 
-**Snooker**
+**Snooker** · desk: Snooker (20 Dec 2026): nothing live, worth £0 a month at honest fills (no plan on paper). Snooker match odds are taped tick by tick since 3 Dec. Today's test found which side of a resting offer gets filled, and that sets the next route: rest one side only, with the drift (due 24 Dec).
 - one-second days: 0; fixtures only (298 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
@@ -143,10 +143,10 @@ Making money at honest fills (paper): Horse racing +£640 a month (101 bets in 4
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
-- days since anyone worked on it: 2 (2026-12-18, session slow854)
-- ideas open: 2 (ideas/snooker.md)
-- next attempt due: 2026-12-22 (SN-01)
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-20
+- days since anyone worked on it: 0 (2026-12-20, desk report)
+- ideas open: 3 (ideas/snooker.md)
+- next attempt due: 2026-12-23 (SN-02)
+- next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-20
 
 **Rugby (union and league)** · desk: Rugby: nothing live, worth £0. From today (19 Dec 2026) every rugby match is recorded second by second for the first time (match odds, handicap, total points), and two years of history show the match price gives back about 4 points of chance in the 10 minutes after a big score.
 - one-second days: 0; nothing recorded
