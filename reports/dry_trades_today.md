@@ -8,7 +8,8 @@
 
 - **Atalanta 2-2 Napoli**, 90'. Expected goals ours 3.11 v market 3.97 v goals 4. Open: Late Goal 80 Next Line (Over 4.5 Goals, -£31.53, watching); readings alone flat. Game: plans +£4.30 counted, -£31.53 watching; readings alone +£2.58. [page](dry_trade_atalanta_v_napoli.md)
 
-- **Deportivo 0-2 Real Madrid (goal pending)**, 78'. Expected goals ours 2.81 v market 3.66 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.81. [page](dry_trade_deportivo_v_real_madrid.md)
+- **Deportivo 0-3 Real Madrid**, 79'. Expected goals ours 2.84 v market 3.71 v goals 3. Open: Late Goal 78 (Over 3.5 Goals, +£0.00, watching); readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.81. [page](dry_trade_deportivo_v_real_madrid.md)
+  **BY HAND NOW (3 s old): GET IN: BACK Over 3.5 Goals at 2.12 (Late Goal 78)**
 
 ## Finished
 
@@ -74,4 +75,4 @@
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 21:37:16 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 21:37:39 UK on a change in any game. Plans and readings alone are kept apart and never added._
