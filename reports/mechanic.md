@@ -71,3 +71,4 @@
 - 2026-12-20T16:00Z stale: trader833 - heartbeat was 6 min old (limit 2): stopped [none], restarted [1033634 ]
 - 2026-12-20T16:35Z stale: replay873led - heartbeat_led was 1097 min old (limit 60): stopped [none], restarted [FAILED]
 - 2026-12-20T17:35Z stale: replay873led - heartbeat_led was 1157 min old (limit 60): stopped [none], restarted [FAILED]
+- 2026-12-20T18:40Z stale: replay873led - heartbeat_led was 1222 min old (limit 60): stopped [none], restarted [FAILED]
