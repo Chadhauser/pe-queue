@@ -1,3 +1,5 @@
+MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
+
 **Races held and how many join:** Betfair BSP files (win and place, every GB/IE race) **63,539 races, 591,472 runners**, 31 Dec 2021 to 9 Dec 2026, the backbone. Form book **328,513** rows (326,612 outside the lock); **315,272** join. Sporting Life rides **181,577**; **164,950** join (trainer and jockey back to Feb 2023). Betfair Basic WIN minute files **27,446** markets, Sep 2024 to Sep 2026; last price before the off joins on **247,753** runners (26,903 races). racing_iplow_hist **245,963**: not needed, because the BSP files carry the true in-running low for every runner. Racing API: inside the form book (160,097 rows). rpscrape: only 2 day files on the box, no history. Our tape outside the lock: racing_tape **262** races (2–8 Nov); one-second racing60 **304** races (1–9 Dec, SEEN). Analysed: **591,269 runners, 63,516 races**.
 
 Money: £0 real (real money is off). This adds £0 a month: nothing before the off beats the price, and the one in-running trade is a record on small money, not money. Tier one. Written Sun 20 Dec 2026, 01:05 UTC.

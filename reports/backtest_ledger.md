@@ -2,9 +2,9 @@
 
 Golden check: UNVERIFIED (rule 799a: backtester: 47 of 48 on 13 days agree with the tape).
 
-**Back-tester: 0 ideas tested today, 0 passed, 0 put on paper; 42 waiting; slot busy 15.5 of 24 hours.**
+**Back-tester: 0 ideas tested today, 0 passed, 0 put on paper; 40 waiting; slot busy 1.6 of 24 hours.**
 
-_Written 2026-12-19 09:45 UTC by /root/pe-backtester (rule 805). Each idea appears once, however often it is run again. Figures are on days the idea was not chosen on: per £100 at risk, real prices on offer, 2% commission, Betfair's results. Luck line = what the best of every version tried here, with no edge, would typically show. Every idea is tested four ways (806): plain, by goal-signal state (HIGH, NORMAL, LOW, or no signal), by fair-price gap (for us, level, against us), and both; and (810) by projected goals (each side's last 6) and by whether goals have run above or below the price over the last 28 days; "without" means the same bets on the same days with no condition. Halves, luck line, £ a month and verdict are for the best of them that passes, or the one the idea is about. The signal is recorded from 20 Nov and the fair price from 18 Nov, so conditioned tests use those days. £ a month = at £50 a bet / without our cap, taking 10% of the money there. Golden orders: checked only for an idea that clears its luck line; every other line is UNVERIFIED (rule 799) and none of them is on paper._
+_Written 2026-12-20 04:33 UTC by /root/pe-backtester (rule 805). Each idea appears once, however often it is run again. Figures are on days the idea was not chosen on: per £100 at risk, real prices on offer, 2% commission, Betfair's results. Luck line = what the best of every version tried here, with no edge, would typically show. Every idea is tested four ways (806): plain, by goal-signal state (HIGH, NORMAL, LOW, or no signal), by fair-price gap (for us, level, against us), and both; and (810) by projected goals (each side's last 6) and by whether goals have run above or below the price over the last 28 days; "without" means the same bets on the same days with no condition. Halves, luck line, £ a month and verdict are for the best of them that passes, or the one the idea is about. The signal is recorded from 20 Nov and the fair price from 18 Nov, so conditioned tests use those days. £ a month = at £50 a bet / without our cap, taking 10% of the money there. Golden orders: checked only for an idea that clears its luck line; every other line is UNVERIFIED (rule 799) and none of them is on paper._
 
 | When (UTC) | Idea | What | Who pays | Plain per £100 (bets) | Best goal-signal state | Best fair-price third | Both | Projected goals; season goals (810) | Best context split (811: league, form, manager, line-ups) | Halves | Luck line | £ a month | Verdict |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -437,8 +437,6 @@ _Written 2026-12-19 09:45 UTC by /root/pe-backtester (rule 805). Each idea appea
 
 ## Next up
 
-- 10125: Asian handicap: back the side in worse form on the main line before the off (AH cold side) (ht813 Asian handicap)
-- 10126: Asian handicap main line, back and lay, taken, before the off and in play, with the signal and the fair price (ht813 Asian handicap)
 - 386: Second look at idea 1: lay "Yes" at 40-50%, ten minutes before, frozen; only days after 8 Dec count (near miss 1)
 - 451: Second look at idea 390: back priced 1.01-1.5 when the goal signal turns HIGH, hold (near miss 390)
 - 452: Second look at idea 388: back priced 1.01-1.5 10 min into play, hold, only when the signal says NORMAL (lead from idea 388, frozen 10 Dec)
@@ -449,6 +447,8 @@ _Written 2026-12-19 09:45 UTC by /root/pe-backtester (rule 805). Each idea appea
 - 458: Second look at idea 413: offer to back priced 2.5-5 10 min before the off, out 10 min later (near miss 413)
 - 569: Second look at idea 429: back rated 80-90% 90 min into play, hold (near miss 429)
 - 570: Second look at idea 434: lay priced 2.5-4 2 min before the off, hold (near miss 434)
+- 571: Second look at idea 445: back rated 20-30% 2 min before the off, out i3300 (near miss 445)
+- 572: Second look at idea 439: back rated 30-40% 10 min before the off, out i20 ({"uk_ie": true}) (near miss 439)
 
 ## Cannot run yet, and why
 
@@ -458,3 +458,5 @@ _Written 2026-12-19 09:45 UTC by /root/pe-backtester (rule 805). Each idea appea
 - 126: Betfair tick history as a signal: ticks before 26 Nov were not kept; enough days by about 26 Dec
 - 127: Tennis next-event signal: no point-by-point feed is recorded
 - 128: Racing place market in running: the recordings hold almost no in-running place prices
+- 10125: Asian handicap: back the side in worse form on the main line before the off (AH cold side): fail: TapeLocked: TAPE LOCK (rule 35): reading /root/pe-sports/ht_ah/out/rec_orders_2026-12-12.parquet is a locked day (2026-12-12); locked 2026-12-11..2026-12-20; judge-once ticket needed
+- 10126: Asian handicap main line, back and lay, taken, before the off and in play, with the signal and the fair price: fail: TapeLocked: TAPE LOCK (rule 35): reading /root/pe-sports/ht_ah/out/rec_orders_2026-12-12.parquet is a locked day (2026-12-12); locked 2026-12-11..2026-12-20; judge-once ticket needed
