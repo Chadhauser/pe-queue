@@ -4,45 +4,57 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:18 UK):** Alaves 0 Elche 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.48-0.23, the market's 0.93-0.53. The live trader: 4 positions on this game (3 counted, the rest watching only), -£58.37 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.71. Both ways now: no reading.
+**Bottom line (18:19 UK):** Alaves 0 Elche 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.48-0.23, the market's 0.93-0.53. The live trader: 6 positions on this game (5 counted, the rest watching only), -£60.90 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.51, both ways -£0.71. Both ways now: no-goal side on.
+
+### WHAT CHANGED: BOTH WAYS no reading -> no-goal side on; less obvious market newly marked: back Under 1.75 (Goal Lines); less obvious market newly marked: back Under 2 (Goal Lines) (18:19 UK, minute 45)
+**Score:** Alaves 0 Elche 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 5% (the price says 27%); Alaves quiet 3% (price 17%); Elche quiet 1% (price 10%). Reading 170 seconds old.
+**Fair price v market:** Alaves 41% v 48%, draw 40% v 36%, Elche 19% v 16%; over 0.5 goals 71% v 78%
+**Form:** the form book has no row for this game
+**Our expected goals:** Alaves 0.48, Elche 0.23 (score 0-0; the market's prices summed to 0.93 and 0.53 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.27; now -£0.39 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.27; now -£0.39 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Over 1.5 Goals at 2.18 (Half-Time 0-0 Over 0.5 and 1.5, on the card as trade); the instruction is 76 seconds old.**
+**If you were trading this by hand, this is the moment and the price: BACK Over 1.5 Goals at 2.18 (Half-Time 0-0 Over 0.5 and 1.5 (10k floor), on the card as trade); the instruction is 76 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** out of under 0.5 goals: in 4.90, out 4.70, +£0.51 (reading turned); rested an offer to back under 0.5 goals at 4.80, £50.00. Game total +£0.51.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 4.80, £50.00. Game total -£0.71.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.63 a minute over the last 5 (8 ticks, 5.60 to 4.80); a goal would have cost -£50.00. The goal side lost £0.47 a minute in drift; a goal would have paid +£10.78. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£1.12 a minute over the last 5 (19 ticks, 2.04 to 1.83); a goal would have cost -£28.75. The goal side lost £1.08 a minute in drift; a goal would have paid +£26.80. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 29 in 100.
+- the draw (back it / lay it): no goal paid +£0.97 a minute over the last 5 (11 ticks, 3.10 to 2.82); a goal would have cost -£23.77 (reopened price from our fair price). The goal side lost £0.89 a minute in drift; a goal would have paid +£23.70. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 27%; we say 5%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' 5% v 27% (0-0)
+- **WHAT TO WATCH NOW:** half-time at 0-0: a second-half goal; back Over 0.5 and Over 1.5 at the break if the game is busy (£10,000+ matched) (lesson FB-L01: 21 of 33 games agreed, unclear). Facts: minute 45 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 170 s old).
+  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 38 open, 15 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 0 (current score): back/lay 4.60/4.80 now, 5.40/5.50 5 minutes ago; one quiet minute +£1.43 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £73 at our resting price, £946 to take; should be 4.67 from the busy markets (behind by 0 steps).
+  - Correct score 1 - 0 (Alaves scores next): back/lay 4.20/4.40 now, 4.60/4.70 5 minutes ago; one quiet minute +£0.67 per £50 backed; a goal now -£17.71; gap 2 steps; money waiting £59 at our resting price, £747 to take; should be 4.44 from the busy markets (behind by 1 steps).
+  - Correct score 0 - 1 (Elche scores next): back/lay 9.80/10.50 now, 11.00/11.50 5 minutes ago; one quiet minute +£0.93 per £50 backed; a goal now -£14.55; gap 2 steps; money waiting £987 at our resting price, £46 to take; should be 9.52 from the busy markets (behind by 3 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 5 placed, 5 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Correct Score: back Any Other Home Win at 55.00: +£4.06 on £21 (+19.6p per £1), quiet minute -£3.54, gap 2 steps, money £21, implied 45.08**
+    - **Match Odds and Over/Under 3.5 Goals: back Alaves/Over 3.5 Goals at 23.00: +£3.50 on £50 (+7.0p per £1), quiet minute -£2.86, gap 5 steps, money £154, implied 21.08**
+    - **Asian Handicap: back Alaves -2 at 14.92: +£2.36 on £50 (+4.7p per £1), quiet minute -£2.23, gap 6 steps, money £83, implied 13.88**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 15.00: +£1.53 on £36 (+4.2p per £1), quiet minute -£2.50, gap 2 steps, money £36, implied 14.12**
+    - **Match Odds: lay The Draw at 2.82: +£1.44 on £50 (+2.9p per £1), quiet minute -£0.71, gap 1 steps, money £2,230, implied 2.94**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 55.00: +£0.40 on £4 (+10.7p per £1), quiet minute -£4.15, gap 2 steps, money £4, implied 48.69**
+    - **Goal Lines: back Over 3.5 at 14.50: +£0.38 on £50 (+0.8p per £1), quiet minute -£2.50, gap 3 steps, money £130, implied 14.12**
+    - **Both teams to Score?: lay Yes at 3.85: +£0.10 on £7 (+1.5p per £1), quiet minute +£1.06, gap 3 steps, money £7, implied 3.97**
+    - **Double Chance: lay Home or Draw at 1.20: +£0.05 on £50 (+0.1p per £1), quiet minute +£0.25, gap 2 steps, money £643, implied 1.21**
+    - Over/Under 0.5 Goals: back Over 0.5 Goals at 1.27: -£0.04 on £6 (-0.6p per £1), quiet minute -£0.39, gap 1 steps, money £6, implied 1.27
+    - Alaves +2: lay Alaves +2 at 1.04: -£0.17 on £50 (-0.3p per £1), quiet minute -£0.10, gap 2 steps, money £1,000, implied 1.04
+    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.25 on £50 (-0.5p per £1), quiet minute -, gap - steps, money £4,144, implied 1.01
+  - Break-even, back Under 2 (Goal Lines): pays if a goal comes less than 56 in 100; the market says 27 in 100; we say 5 in 100.
+  - Break-even, back Under 1.75 (Goal Lines): pays if a goal comes less than 54 in 100; the market says 27 in 100; we say 5 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 2 (Goal Lines) at 1.47 for £50, £250 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: shadow READINGS ALONE (rule 872) OUT of under 0.5 goals: in 4.90, out 4.70, +£0.51 (reading turned); Half-Time 0-0 Over 0.5 and 1.5 IN: BACK Over 0.5 Goals at 1.27; Half-Time 0-0 Over 0.5 and 1.5 (10k floor) IN: BACK Over 0.5 Goals at 1.27; Half-Time 0-0 Over 0.5 and 1.5 IN (more fill… (18:18 UK, minute 47)
+**Score:** Alaves 0 Elche 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 199 seconds old); the price says 29% for the next 10 minutes.
+**Fair price v market:** Alaves 43% v 49%, draw 37% v 35%, Elche 20% v 16%; over 0.5 goals 75% v 79%
 
 ### WHAT CHANGED: shadow READINGS ALONE (rule 872) IN: backed under 0.5 goals at 4.90; less obvious market newly marked: back Under 1 (Goal Lines); BOTH WAYS no-goal side on -> no reading (18:18 UK, minute 46)
 **Score:** Alaves 0 Elche 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 183 seconds old); the price says 28% for the next 10 minutes.
 **Fair price v market:** Alaves 43% v 49%, draw 37% v 35%, Elche 20% v 16%; over 0.5 goals 75% v 78%
-**Form:** the form book has no row for this game
-**Our expected goals:** Alaves 0.48, Elche 0.23 (score 0-0; the market's prices summed to 0.93 and 0.53 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** matched £12.43 backing under 0.5 goals at 4.90 (resting offer); open now +£0.52 at the real price. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 0.5 goals at 5.10 (reading changed), nothing matched. Game total -£0.71.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£2.09 a minute over the last 5 (10 ticks, 5.70 to 4.70); a goal would have cost -£50.00. The goal side lost £0.47 a minute in drift; a goal would have paid +£10.78. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 30 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.07 a minute over the last 5 (18 ticks, 2.04 to 1.84); a goal would have cost -£28.30. The goal side lost £1.08 a minute in drift; a goal would have paid +£26.80. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- the draw (back it / lay it): no goal paid +£1.17 a minute over the last 5 (11 ticks, 3.20 to 2.86); a goal would have cost -£19.59 (reopened price from our fair price). The goal side lost £1.09 a minute in drift; a goal would have paid +£19.66. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 36 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 29 times in 100; the market says 28%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 136 of 162 games agreed, strong). Facts: minute 46 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 184 s old). NO TRADE: missing the goal reading (184 s old, must be under 180 s).
-  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 38 open, 21 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 0 (current score): back/lay 4.60/4.70 now, 5.80/5.90 5 minutes ago; one quiet minute +£2.50 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £18 at our resting price, £25 to take; should be 4.62 from the busy markets (behind by 0 steps).
-  - Correct score 1 - 0 (Alaves scores next): back/lay 4.20/4.70 now, 4.50/4.70 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£14.70; gap 5 steps; money waiting £3 at our resting price, £12 to take; should be 4.39 from the busy markets (behind by 1 steps).
-  - Correct score 0 - 1 (Elche scores next): back/lay 9.60/11.00 now, 11.00/11.50 5 minutes ago; one quiet minute +£0.45 per £50 backed; a goal now -£13.49; gap 4 steps; money waiting £3 at our resting price, £2 to take; should be 9.66 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 5 placed, 5 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Correct Score: back Any Other Home Win at 48.00: +£2.45 on £50 (+4.9p per £1), quiet minute -£8.69, gap 30 steps, money £65, implied 44.87**
-    - **Match Odds: lay The Draw at 2.86: +£0.72 on £50 (+1.4p per £1), quiet minute -£0.99, gap 2 steps, money £103, implied 2.94**
-    - **Asian Handicap: back Elche -0.5 at 6.20: +£0.62 on £50 (+1.2p per £1), quiet minute -£0.29, gap 3 steps, money £606, implied 6.02**
-    - **Over/Under 3.5 Goals: lay Under 3.5 Goals at 1.07: +£0.14 on £50 (+0.3p per £1), quiet minute -£0.28, gap 1 steps, money £466, implied 1.07**
-    - **Both teams to Score?: back No at 1.34: +£0.06 on £17 (+0.4p per £1), quiet minute +£0.57, gap 4 steps, money £17, implied 1.33**
-    - **Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.02: +£0.00 on £50 (+0.0p per £1), quiet minute -£0.10, gap 1 steps, money £129, implied 1.02**
-    - Double Chance: lay Home or Draw at 1.20: -£0.20 on £50 (-0.4p per £1), quiet minute +£0.00, gap 5 steps, money £647, implied 1.20
-    - Over/Under 2.5 Goals: back Over 2.5 Goals at 5.00: -£0.23 on £10 (-2.3p per £1), quiet minute -£1.96, gap 1 steps, money £10, implied 5.03
-    - Over/Under 1.5 Goals: lay Under 1.5 Goals at 1.85: -£0.26 on £11 (-2.3p per £1), quiet minute -£1.15, gap 2 steps, money £11, implied 1.83
-    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.26 on £50 (-0.5p per £1), quiet minute -, gap - steps, money £3,544, implied 1.00
-    - Goal Lines: lay Under 3.5 at 1.08: -£0.32 on £50 (-0.6p per £1), quiet minute -£0.28, gap 2 steps, money £1,739, implied 1.07
-    - Over/Under 0.5 Goals: lay Over 0.5 Goals at 1.28: -£0.35 on £50 (-0.7p per £1), quiet minute +£0.39, gap 2 steps, money £2,047, implied 1.28
-  - Break-even, back Under 1.25 (Goal Lines): pays if a goal comes less than 52 in 100; the market says 26 in 100; we say 8 in 100.
-  - Break-even, back Draw/No (Match Odds and Both teams to Score): pays if a goal comes less than 43 in 100; the market says 26 in 100; we say 8 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Under 0.75 (Goal Lines); less obvious market newly marked: back Under 1.75 (Goal Lines) (18:17 UK, minute 44)
 **Score:** Alaves 0 Elche 0 (confirmed by Betfair's Correct Score and its goal-line markets)
