@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 20:18 UK: PLANS +£90.73 counted, +£383.79 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£47.40.** At the £50 cap, a month of days like this so far: plans counted +£2,721.90, readings alone -£1,422.00 (one day: not a monthly rate). Games: 4 live, 0 about to start, 28 finished, 0 still to come.
+**Day's paper total, 20:19 UK: PLANS +£88.13 counted, +£383.79 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£47.40.** At the £50 cap, a month of days like this so far: plans counted +£2,643.90, readings alone -£1,422.00 (one day: not a monthly rate). Games: 4 live, 0 about to start, 28 finished, 0 still to come.
 
 **Before the game shows anything: -£81.98 (35 trades, 20 games) | Waits for what the game does: +£508.72 (53 trades, 24 games) | Readings alone: -£47.40 (16 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
@@ -8,11 +8,11 @@
 
 - **Schalke 04 1-1 Mgladbach**, 90'. Expected goals ours 2.61 v market 3.42 v goals 2. Open: Second-Half Goal Over 0.5 At 60 (Over 2.5 Goals, -£43.19, watching); Late Goal 80 Next Line (Over 2.5 Goals, -£38.29, watching); readings alone flat. Game: plans -£34.06 counted, -£81.48 watching; readings alone +£0.81. [page](dry_trade_schalke_04_v_mgladbach.md)
 
-- **PSV 1-0 PEC Zwolle**, 58'. Expected goals ours 2.31 v market 3.08 v goals 1. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 0.5 Goals, +£0.00); readings alone flat. Game: plans -£4.43 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_psv_v_pec_zwolle.md)
+- **PSV 1-0 PEC Zwolle**, 60'. Expected goals ours 2.41 v market 3.18 v goals 1. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 0.5 Goals, +£0.00); readings alone flat. Game: plans -£6.76 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_psv_v_pec_zwolle.md)
 
-- **Atalanta 0-1 Napoli**, 33'. Expected goals ours 1.22 v market 1.12 v goals 1. Open: no plan open; readings alone flat. Game: plans +£2.55 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_atalanta_v_napoli.md)
+- **Atalanta 0-1 Napoli**, 35'. Expected goals ours 1.29 v market 1.20 v goals 1. Open: no plan open; readings alone flat. Game: plans +£2.28 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_atalanta_v_napoli.md)
 
-- **Deportivo 0-0 Real Madrid (goal pending)**, 18'. Expected goals ours 0.69 v market 0.64 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_deportivo_v_real_madrid.md)
+- **Deportivo 0-0 Real Madrid (goal pending)**, 19'. Expected goals ours 0.73 v market 0.68 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_deportivo_v_real_madrid.md)
 
 ## Finished
 
@@ -74,4 +74,4 @@
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 20:18:41 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 20:19:51 UK on a change in any game. Plans and readings alone are kept apart and never added._
