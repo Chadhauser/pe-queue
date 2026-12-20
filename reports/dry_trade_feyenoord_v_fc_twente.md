@@ -4,43 +4,50 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:43 UK):** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.81-0.67, the market's 0.93-0.79. The live trader: 2 positions on this game (1 counted, the rest watching only), -£14.62 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.22. Both ways now: goal side on. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 68% against the market's 49%).
+**Bottom line (14:45 UK):** Feyenoord 1 FC Twente 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.81-0.67, the market's 0.93-0.79. The live trader: 2 positions on this game (1 counted, the rest watching only), -£69.20 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.22. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 69% against the market's 12%; our fair price for the draw is 22% against the market's 38%; our fair price for the away is 9% against the market's 45%).
+
+### WHAT CHANGED: less obvious market newly marked: back Draw (FC Twente +1) (14:44 UK, minute 51)
+**Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 68% against the market's 48%).
+**Goal signal, next 10 minutes:** total high 34% (the price says 33%); Feyenoord quiet 9% (price 17%); FC Twente high 24% (price 17%). Reading 171 seconds old.
+**Fair price v market:** Feyenoord 68% v 48%, draw 22% v 31%, FC Twente 10% v 21%; over 1.5 goals 78% v 80%
+**Form:** the form book has no row for this game
+**Our expected goals:** Feyenoord 0.81, FC Twente 0.67 (score 1-0; the market's prices summed to 0.93 and 0.79 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now -£1.38 at the real price. Game total -£0.22.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.54 a minute over the last 5 (10 ticks, 6.80 to 5.40); a goal would have cost -£50.00. The goal side lost £0.40 a minute in drift; a goal would have paid +£9.31. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.90 a minute over the last 5 (23 ticks, 2.28 to 1.91); a goal would have cost -£28.89. The goal side lost £1.27 a minute in drift; a goal would have paid +£24.10. Break-even: the no-goal side if a goal comes less than 40 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 34%; we say 34%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 51' 34% v 34% (1-0)
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 51 (Betfair clock, now); reading HIGH (goal signal, 171 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 0 (current score): back/lay 5.00/5.10 now, 5.60/5.90 5 minutes ago; one quiet minute +£1.54 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £193 at our resting price, £18 to take; should be 5.02 from the busy markets (behind by 0 steps).
+  - Correct score 2 - 0 (Feyenoord scores next): back/lay 9.80/10.00 now, 6.80/390.00 5 minutes ago; one quiet minute +£372.40 per £50 backed; a goal now -£22.33; gap 1 steps; money waiting £2 at our resting price, £42 to take; should be 10.25 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 1 (FC Twente scores next): back/lay 4.10/4.20 now, 1.58/5.70 5 minutes ago; one quiet minute +£3.50 per £50 backed; a goal now -£19.77; gap 1 steps; money waiting £10 at our resting price, £15 to take; should be 4.47 from the busy markets (behind by 3 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 21 placed, 7 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 15.50: +£7.09 on £31 (+22.6p per £1), quiet minute -, gap 2 steps, money £31, implied 12.40**
+    - **Goal Lines: back Over 4.5 at 15.00: +£6.82 on £36 (+18.7p per £1), quiet minute -, gap 3 steps, money £36, implied 12.40**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 5.00: +£4.13 on £50 (+8.3p per £1), quiet minute -, gap 2 steps, money £52, implied 4.54**
+    - **Correct Score: back Any Other Away Win at 44.00: +£3.96 on £23 (+17.4p per £1), quiet minute -, gap 5 steps, money £23, implied 36.74**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 46.00: +£3.20 on £32 (+10.1p per £1), quiet minute -£2.14, gap 6 steps, money £32, implied 40.96**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.16: +£1.21 on £50 (+2.4p per £1), quiet minute -£0.91, gap 2 steps, money £82, implied 2.09**
+    - **Match Odds: lay The Draw at 3.25: +£0.67 on £17 (+3.9p per £1), quiet minute -£0.47, gap 1 steps, money £17, implied 3.43**
+    - Asian Handicap: back Feyenoord -0.5 at 2.08: -£0.04 on £50 (-0.1p per £1), quiet minute -, gap 2 steps, money £525, implied 2.06
+    - Half Time/Full Time: back Feyenoord/FC Twente at 4.50: -£0.14 on £12 (-1.1p per £1), quiet minute -, gap - steps, money £12, implied 4.48
+    - Both teams to Score?: lay Yes at 1.50: -£0.15 on £8 (-1.9p per £1), quiet minute +£2.93, gap 3 steps, money £8, implied 1.48
+    - Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.01: -£0.19 on £50 (-0.4p per £1), quiet minute -, gap - steps, money £1,774, implied 1.01
+    - Over/Under 1.5 Goals: lay Over 1.5 Goals at 1.25: -£0.25 on £50 (-0.5p per £1), quiet minute +£0.24, gap 1 steps, money £143, implied 1.25
+  - Break-even, back Draw (FC Twente +1): pays if a goal comes less than 99 in 100; the market says 31 in 100; we say 34 in 100.
+  - Break-even, back 1 - 1 (Correct Score): pays if a goal comes less than 64 in 100; the market says 31 in 100; we say 34 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Draw (FC Twente +1) at 4.1 for £50, £1000 queued ahead, £0 matched; last trade: back Over 2.5 Goals (First Half Goals 2.5) 7.6 out 8.0 -£0.75 (the side flipped). Running total -£0.75 on 2 trades.
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no reading; BOTH WAYS no reading -> goal side on (14:43 UK, minute 51)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 68% against the market's 49%).
 **Goal signal, next 10 minutes:** total high 34% (the price says 34%); Feyenoord quiet 9% (price 17%); FC Twente high 24% (price 17%). Reading 107 seconds old.
-**Fair price v market:** Feyenoord 68% v 49%, draw 22% v 30%, FC Twente 10% v 21%; over 1.5 goals 78% v 81%
-**Form:** the form book has no row for this game
-**Our expected goals:** Feyenoord 0.81, FC Twente 0.67 (score 1-0; the market's prices summed to 0.93 and 0.79 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now -£1.16 at the real price. Game total -£0.22.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.54 a minute over the last 5 (10 ticks, 6.80 to 5.40); a goal would have cost -£50.00. The goal side lost £0.40 a minute in drift; a goal would have paid +£9.31. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 30 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.90 a minute over the last 5 (23 ticks, 2.28 to 1.91); a goal would have cost -£28.89. The goal side lost £1.27 a minute in drift; a goal would have paid +£24.10. Break-even: the no-goal side if a goal comes less than 40 in 100 in 10 minutes, the goal side if more than 35 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 34%; we say 34%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 57' ? v 38% (1-0)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 56 of 186 games agreed, weaker). Facts: minute 51 (Betfair clock, now); reading HIGH (goal signal, 107 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 5.40/5.50 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £229 at our resting price, £1 to take; should be 5.37 from the busy markets (behind by 1 steps).
-  - Correct score 2 - 0 (Feyenoord scores next): back/lay 9.60/10.00 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£24.42; gap 2 steps; money waiting £2 at our resting price, £16 to take; should be 10.09 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 1 (FC Twente scores next): back/lay 4.20/4.40 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£20.28; gap 2 steps; money waiting £11 at our resting price, £255 to take; should be 4.68 from the busy markets (behind by 4 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 21 placed, 7 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 13.50: +£8.51 on £43 (+19.7p per £1), quiet minute -£2.76, gap 2 steps, money £43, implied 11.07**
-    - **Goal Lines: back Over 4.5 at 13.00: +£6.37 on £42 (+15.2p per £1), quiet minute -, gap 3 steps, money £42, implied 11.07**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 4.70: +£4.97 on £50 (+9.9p per £1), quiet minute -£1.98, gap 1 steps, money £59, implied 4.21**
-    - **Match Odds: lay The Draw at 3.35: +£1.34 on £50 (+2.7p per £1), quiet minute -£4.55, gap 1 steps, money £395, implied 3.49**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 44.00: +£1.08 on £5 (+22.5p per £1), quiet minute -£3.82, gap 4 steps, money £5, implied 35.22**
-    - **Correct Score: back Any Other Away Win at 44.00: +£0.72 on £3 (+25.3p per £1), quiet minute -, gap 5 steps, money £3, implied 34.42**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.04: +£0.55 on £50 (+1.1p per £1), quiet minute -£1.15, gap 2 steps, money £121, implied 2.00**
-    - **Double Chance: back Home or Away at 1.41: +£0.03 on £50 (+0.1p per £1), quiet minute -, gap 4 steps, money £154, implied 1.40**
-    - Asian Handicap: lay FC Twente +0.75 at 1.65: -£0.01 on £1 (-0.8p per £1), quiet minute -£6.34, gap 4 steps, money £1, implied 1.65
-    - Half Time/Full Time: back Feyenoord/FC Twente at 4.50: -£0.09 on £11 (-0.8p per £1), quiet minute -, gap - steps, money £11, implied 4.47
-    - Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.01: -£0.12 on £50 (-0.2p per £1), quiet minute -, gap - steps, money £2,275, implied 1.01
-    - Over/Under 1.5 Goals: lay Over 1.5 Goals at 1.23: -£0.23 on £50 (-0.5p per £1), quiet minute +£0.40, gap 1 steps, money £67, implied 1.23
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 2.5 Goals (First Half Goals 2.5) 7.6 out 8.0 -£0.75 (the side flipped). Running total -£0.75 on 2 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Draw/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals) (14:42 UK, minute 50)
 **Score:** Feyenoord 1 FC Twente 0 (confirmed by Betfair's Correct Score and its goal-line markets)
