@@ -4,12 +4,12 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:52 UK):** Club Football Estrela 0 Maritimo 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.56-0.40, the market's 0.70-0.50. The live trader: 3 positions on this game (3 counted, the rest watching only), -£20.63 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.04, both ways -£51.54. Both ways now: no-goal side on.
+**Bottom line (18:57 UK):** Club Football Estrela 0 Maritimo 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.56-0.40, the market's 0.70-0.50. The live trader: 3 positions on this game (3 counted, the rest watching only), -£20.48 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.04, both ways -£51.54. Both ways now: no-goal side on.
 
-### WHAT CHANGED: shadow READINGS ALONE (rule 872) OUT of under 1.5 goals: in 4.90, out 4.50, +£0.04 (reading turned) (18:52 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:57 UK, minute 45)
 **Score:** Club Football Estrela 0 Maritimo 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 53 seconds old); the price says 26% for the next 10 minutes.
-**Fair price v market:** Club Football Estrela 11% v 15%, draw 26% v 29%, Maritimo 63% v 56%; over 1.5 goals 70% v 77%
+**Goal signal:** no fresh reading for this game (newest 51 seconds old); the price says 26% for the next 10 minutes.
+**Fair price v market:** Club Football Estrela 11% v 15%, draw 26% v 29%, Maritimo 63% v 56%; over 1.5 goals 70% v 78%
 **Form:** the form book has no row for this game
 **Our expected goals:** Club Football Estrela 0.56, Maritimo 0.40 (score 0-1; the market's prices summed to 0.70 and 0.50 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
@@ -20,28 +20,33 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 2.5 / over 2.5 goals: no goal paid +£1.06 a minute over the last 5 (19 ticks, 1.94 to 1.75); a goal would have cost -£29.36. The goal side lost £1.19 a minute in drift; a goal would have paid +£30.01. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 28 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 26%; we say 5%. **NO-GOAL SIDE ON**
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (53 s old, must be under 180 s) (rule 38).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (51 s old, must be under 180 s) (rule 38).
   - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 1 (current score): back/lay 4.40/4.60 now, 4.50/5.10 5 minutes ago; one quiet minute +£1.07 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £28 at our resting price, £14 to take; should be 4.41 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 1 (Club Football Estrela scores next): back/lay 4.30/4.50 now, 2.56/4.60 5 minutes ago; one quiet minute +£0.22 per £50 backed; a goal now -£24.50; gap 2 steps; money waiting £277 at our resting price, £25 to take; should be 4.74 from the busy markets (behind by 3 steps).
-  - Correct score 0 - 2 (Maritimo scores next): back/lay 8.00/8.40 now, 2.06/8.80 5 minutes ago; one quiet minute +£0.47 per £50 backed; a goal now -£2.40; gap 2 steps; money waiting £6 at our resting price, £3 to take; should be 7.96 from the busy markets (behind by 1 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 9 placed, 5 would have been taken.
+  - Correct score 0 - 1 (current score): back/lay 4.40/4.60 now, 4.40/4.60 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £27 at our resting price, £14 to take; should be 4.44 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 1 (Club Football Estrela scores next): back/lay 4.30/4.40 now, 4.30/4.40 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£25.21; gap 1 steps; money waiting £4 at our resting price, £25 to take; should be 4.76 from the busy markets (behind by 4 steps).
+  - Correct score 0 - 2 (Maritimo scores next): back/lay 7.80/8.40 now, 8.00/8.40 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£2.68; gap 3 steps; money waiting £6 at our resting price, £296 to take; should be 7.95 from the busy markets (behind by 1 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 10 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 9 placed, 5 would have been taken.
   - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 18.50: +£7.80 on £50 (+15.6p per £1), quiet minute -, gap 2 steps, money £70, implied 15.70**
-    - **Correct Score: back Any Other Home Win at 100.00: +£4.52 on £10 (+44.7p per £1), quiet minute -, gap 2 steps, money £10, implied 67.73**
-    - **Goal Lines: back Over 4.5 at 17.00: +£2.63 on £42 (+6.2p per £1), quiet minute -, gap 6 steps, money £42, implied 15.70**
-    - **Match Odds: lay The Draw at 3.50: +£2.01 on £50 (+4.0p per £1), quiet minute +£0.28, gap 1 steps, money £82, implied 3.70**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 5.70: +£1.85 on £37 (+5.0p per £1), quiet minute -£0.83, gap 3 steps, money £37, implied 5.34**
-    - **Maritimo +2: back Club Football Estrela -2 at 130.00: +£1.65 on £8 (+21.2p per £1), quiet minute -, gap 11 steps, money £8, implied 105.10**
-    - **Match Odds and Both teams to Score: lay Draw/Yes at 3.55: +£1.34 on £50 (+2.7p per £1), quiet minute -, gap 6 steps, money £809, implied 3.70**
-    - **Maritimo +3: back Draw at 150.00: +£1.01 on £7 (+15.1p per £1), quiet minute -, gap 11 steps, money £7, implied 127.71**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.36: +£0.88 on £46 (+1.9p per £1), quiet minute -£0.25, gap 2 steps, money £46, implied 2.29**
-    - **Match Odds and Over/Under 2.5 Goals: lay Draw/Under 2.5 Goals at 4.60: +£0.72 on £50 (+1.4p per £1), quiet minute -, gap 5 steps, money £754, implied 4.74**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 60.00: +£0.37 on £7 (+5.0p per £1), quiet minute +£0.00, gap 8 steps, money £7, implied 56.03**
-    - **Asian Handicap: back Club Football Estrela -0.5 at 6.40: +£0.36 on £50 (+0.7p per £1), quiet minute -, gap 3 steps, money £225, implied 6.25**
-  - Break-even, back 0 - 1 (Correct Score): pays if a goal comes less than 18 in 100; the market says 26 in 100; we say -.
-  - Break-even, lay 0 - 1 (Correct Score): pays if a goal comes more than 4 in 100; the market says 26 in 100; we say -.
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 18.50: +£8.45 on £50 (+16.9p per £1), quiet minute +£0.00, gap 2 steps, money £70, implied 15.53**
+    - **Correct Score: back Any Other Home Win at 100.00: +£4.59 on £10 (+45.4p per £1), quiet minute +£0.89, gap 1 steps, money £10, implied 67.40**
+    - **Goal Lines: back Over 4.5 at 17.00: +£3.13 on £42 (+7.4p per £1), quiet minute +£0.00, gap 6 steps, money £42, implied 15.53**
+    - **Match Odds: lay The Draw at 3.50: +£2.10 on £50 (+4.2p per £1), quiet minute +£0.00, gap 1 steps, money £66, implied 3.71**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 5.70: +£1.86 on £32 (+5.8p per £1), quiet minute +£0.00, gap 3 steps, money £32, implied 5.30**
+    - **Maritimo +2: back Club Football Estrela -2 at 130.00: +£1.66 on £8 (+21.5p per £1), quiet minute +£0.00, gap 11 steps, money £8, implied 104.90**
+    - **Match Odds and Both teams to Score: lay Draw/Yes at 3.55: +£1.43 on £50 (+2.9p per £1), quiet minute +£0.00, gap 6 steps, money £809, implied 3.71**
+    - **Maritimo +3: back Draw at 150.00: +£1.03 on £7 (+15.3p per £1), quiet minute +£0.00, gap 11 steps, money £7, implied 127.50**
+    - **Match Odds and Over/Under 2.5 Goals: lay Draw/Under 2.5 Goals at 4.60: +£0.92 on £50 (+1.8p per £1), quiet minute +£0.00, gap 5 steps, money £754, implied 4.76**
+    - **Over/Under 2.5 Goals: lay Under 2.5 Goals at 1.74: +£0.72 on £48 (+1.5p per £1), quiet minute +£0.00, gap 3 steps, money £48, implied 1.78**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 60.00: +£0.48 on £7 (+6.5p per £1), quiet minute +£0.00, gap 8 steps, money £7, implied 55.21**
+    - **Asian Handicap: back Club Football Estrela -0.5 at 6.40: +£0.33 on £50 (+0.7p per £1), quiet minute +£0.29, gap 2 steps, money £225, implied 6.25**
+  - Break-even, lay 0 - 1 (Correct Score): pays if a goal comes more than -; the market says 26 in 100; we say -.
+  - Break-even, back 1 - 2 (Correct Score): pays if a goal comes more than -; the market says 26 in 100; we say -.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: shadow READINGS ALONE (rule 872) OUT of under 1.5 goals: in 4.90, out 4.50, +£0.04 (reading turned) (18:52 UK, minute 45)
+**Score:** Club Football Estrela 0 Maritimo 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 53 seconds old); the price says 26% for the next 10 minutes.
+**Fair price v market:** Club Football Estrela 11% v 15%, draw 26% v 29%, Maritimo 63% v 56%; over 1.5 goals 70% v 77%
 
 ### WHAT CHANGED: less obvious market newly marked: back Draw (Club Football Estrela +1) (18:52 UK, minute 45)
 **Score:** Club Football Estrela 0 Maritimo 1 (confirmed by Betfair's Correct Score and its goal-line markets)
