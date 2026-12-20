@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:43 UK):** PSV 0 PEC Zwolle 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.47-0.25, the market's 1.44-0.27. The live trader: 2 positions on this game (2 counted, the rest watching only), -£12.58 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£3.94. Both ways now: no-goal side on.
+**Bottom line (19:44 UK):** PSV 0 PEC Zwolle 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.50-0.26, the market's 1.52-0.28. The live trader: 2 positions on this game (2 counted, the rest watching only), -£14.13 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£3.94. Both ways now: no-goal side on.
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed under 0.5 goals at 15.50; goal signal 22% crossed below the goal side's break-even (39%) (19:43 UK, minute 40)
 **Score:** PSV 0 PEC Zwolle 0 (confirmed by Betfair's Correct Score and its goal-line markets)
