@@ -4,45 +4,50 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:23 UK):** Sunderland 1 Crystal Palace 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.51-0.39, the market's 1.17-0.84. The live trader: 2 positions on this game (2 counted, the rest watching only), -£33.97 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£8.84. Both ways now: no-goal side on.
+**Bottom line (15:24 UK):** Sunderland 1 Crystal Palace 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.53-0.40, the market's 1.19-0.85. The live trader: 2 positions on this game (2 counted, the rest watching only), -£33.97 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£8.84. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow READINGS ALONE (rule 872) IN: backed under 3.5 goals at 2.48; shadow BOTH WAYS IN: backed under 3.5 goals at 2.48; less obvious market newly marked: back Crystal Palace/Under 3.5 Goals (Match Odds and Over/Under 3.5 Goals) (15:24 UK, minute 63)
+**Score:** Sunderland 1 Crystal Palace 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 22% (the price says 27%); Sunderland normal 14% (price 16%); Crystal Palace quiet 8% (price 11%). Reading 82 seconds old.
+**Fair price v market:** Sunderland 6% v 10%, draw 23% v 29%, Crystal Palace 71% v 62%; over 3.5 goals 53% v 60%
+**Form:** the form book has no row for this game
+**Our expected goals:** Sunderland 0.53, Crystal Palace 0.40 (score 1-2; the market's prices summed to 1.19 and 0.85 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** pulled the offer on under 3.5 goals at 2.50 (reading changed), nothing matched; rested an offer to back under 3.5 goals at 2.48, £50.00; matched £50.00 backing under 3.5 goals at 2.48 (resting offer); open now -£1.18 at the real price. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** pulled the offer on under 3.5 goals at 2.50 (reading changed), nothing matched; rested an offer to back under 3.5 goals at 2.48, £50.00; matched £50.00 backing under 3.5 goals at 2.48 (resting offer); open now -£1.18 at the real price. Game total +£8.84.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid +£1.82 a minute over the last 5 (23 ticks, 2.94 to 2.48); a goal would have cost -£50.00. The goal side lost £0.95 a minute in drift; a goal would have paid +£25.97. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£0.77 a minute over the last 5 (10 ticks, 1.37 to 1.27); a goal would have cost -£22.38. The goal side lost £2.40 a minute in drift; a goal would have paid +£61.18. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 28 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 27 times in 100; the market says 26%; we say 22%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 63' 22% v 26% (1-2)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 63 (Betfair clock, now); score 1-2 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 82 s old).
+- **WHY (Under 1.5 Time Decay Scalp, -£33.97):** this plan trades its own frozen rule at minute 15; no lesson rests on it yet.
+  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 27 open, 17 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 2 (current score): back/lay 2.54/2.56 now, 2.86/2.90 5 minutes ago; one quiet minute +£1.30 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £5 at our resting price, £19 to take; should be 2.53 from the busy markets (behind by 1 steps).
+  - Correct score 2 - 2 (Sunderland scores next): back/lay 3.65/3.75 now, 3.85/3.95 5 minutes ago; one quiet minute +£0.52 per £50 backed; a goal now -£2.20; gap 2 steps; money waiting £23 at our resting price, £2 to take; should be 3.95 from the busy markets (behind by 5 steps).
+  - Correct score 1 - 3 (Crystal Palace scores next): back/lay 8.20/8.60 now, 7.20/7.60 5 minutes ago; one quiet minute -£1.16 per £50 backed; a goal now +£9.99; gap 2 steps; money waiting £14 at our resting price, £27 to take; should be 8.81 from the busy markets (behind by 2 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s, 0 s. Offers rested at the true price inside the gap: 14 placed, 9 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Correct Score: back Any Other Home Win at 46.00: +£10.02 on £50 (+20.0p per £1), quiet minute -£3.60, gap 7 steps, money £56, implied 37.57**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 130.00: +£3.78 on £4 (+90.4p per £1), quiet minute -, gap - steps, money £4, implied 66.91**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 4.60: +£3.36 on £43 (+7.9p per £1), quiet minute -£1.81, gap 1 steps, money £43, implied 4.20**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 21.00: +£2.52 on £6 (+39.5p per £1), quiet minute -£3.64, gap 1 steps, money £6, implied 14.76**
+    - **Match Odds: lay The Draw at 3.50: +£0.72 on £50 (+1.4p per £1), quiet minute +£0.00, gap 1 steps, money £205, implied 3.60**
+    - **Asian Handicap: back Sunderland +1 at 1.39: +£0.12 on £32 (+0.4p per £1), quiet minute +£0.70, gap 1 steps, money £32, implied 1.37**
+    - Half Time/Full Time: back Crystal Palace/Sunderland at 9.40: -£0.02 on £4 (-0.4p per £1), quiet minute -£0.83, gap 7 steps, money £4, implied 9.27
+    - Over/Under 3.5 Goals: lay Under 3.5 Goals at 2.56: -£0.05 on £2 (-2.3p per £1), quiet minute -£1.43, gap 2 steps, money £2, implied 2.53
+    - Draw no Bet: lay Crystal Palace at 1.18: -£0.25 on £50 (-0.5p per £1), quiet minute -£0.27, gap 6 steps, money £600, implied 1.18
+    - Crystal Palace Over/Under 2.5 Goals: lay Over 2.5 Goals at 4.30: -£0.26 on £3 (-9.0p per £1), quiet minute +£1.26, gap 21 steps, money £3, implied 4.00
+    - Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.01: -£0.37 on £50 (-0.7p per £1), quiet minute -, gap - steps, money £6,549, implied 1.00
+    - Crystal Palace +2: lay Crystal Palace +2 at 1.03: -£0.41 on £50 (-0.8p per £1), quiet minute -, gap - steps, money £1,000, implied 1.02
+  - Break-even, lay 1 - 2 (Correct Score): pays if a goal comes more than 20 in 100; the market says 25 in 100; we say 22 in 100.
+  - Break-even, back 1 - 2 (Correct Score): pays if a goal comes less than 21 in 100; the market says 25 in 100; we say 22 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Under 1.5 Goals (First Half Goals 1.5) 1.09 out 1.1 -£0.29 (the side flipped). Running total -£0.68 on 3 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Draw (Sunderland +1) (15:23 UK, minute 62)
 **Score:** Sunderland 1 Crystal Palace 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 23% (the price says 26%); Sunderland normal 14% (price 16%); Crystal Palace normal 9% (price 10%). Reading 75 seconds old.
 **Fair price v market:** Sunderland 6% v 8%, draw 23% v 28%, Crystal Palace 70% v 64%; over 3.5 goals 54% v 60%
-**Form:** the form book has no row for this game
-**Our expected goals:** Sunderland 0.51, Crystal Palace 0.39 (score 1-2; the market's prices summed to 1.17 and 0.84 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** pulled the offer on under 3.5 goals at 2.58 (reading changed), nothing matched; rested an offer to back under 3.5 goals at 2.50, £50.00. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 3.5 goals: in 1.55, out 1.65, -£3.03 (side flipped); rested an offer to back under 3.5 goals at 2.58, £50.00; pulled the offer on under 3.5 goals at 2.58 (reading changed), nothing matched; rested an offer to back under 3.5 goals at 2.50, £50.00. Game total +£8.84.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid +£1.96 a minute over the last 5 (25 ticks, 3.00 to 2.50); a goal would have cost -£50.00. The goal side lost £1.01 a minute in drift; a goal would have paid +£24.99. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- under 4.5 / over 4.5 goals: no goal paid +£0.85 a minute over the last 5 (11 ticks, 1.38 to 1.27); a goal would have cost -£22.40. The goal side lost £2.19 a minute in drift; a goal would have paid +£60.38. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 28 times in 100; the market says 26%; we say 23%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 62' 23% v 26% (1-2)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 62 (Betfair clock, now); score 1-2 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 75 s old).
-- **WHY (Under 1.5 Time Decay Scalp, -£33.97):** this plan trades its own frozen rule at minute 15; no lesson rests on it yet.
-  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 27 open, 17 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 2 (current score): back/lay 2.48/2.50 now, 3.00/3.05 5 minutes ago; one quiet minute +£2.16 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £2 at our resting price, £37 to take; should be 2.47 from the busy markets (behind by 1 steps).
-  - Correct score 2 - 2 (Sunderland scores next): back/lay 3.90/4.00 now, 3.90/3.95 5 minutes ago; one quiet minute -£0.12 per £50 backed; a goal now +£0.93; gap 2 steps; money waiting £26 at our resting price, £7 to take; should be 4.19 from the busy markets (behind by 3 steps).
-  - Correct score 1 - 3 (Crystal Palace scores next): back/lay 7.40/7.80 now, 7.20/7.60 5 minutes ago; one quiet minute -£0.26 per £50 backed; a goal now +£8.52; gap 2 steps; money waiting £34 at our resting price, £20 to take; should be 7.85 from the busy markets (behind by 1 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s, 0 s. Offers rested at the true price inside the gap: 14 placed, 9 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 19.00: +£8.86 on £49 (+18.2p per £1), quiet minute -£3.81, gap 3 steps, money £49, implied 15.78**
-    - **Correct Score: back Any Other Home Win at 60.00: +£4.74 on £19 (+25.0p per £1), quiet minute -£3.87, gap 3 steps, money £19, implied 47.05**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 130.00: +£3.07 on £4 (+73.5p per £1), quiet minute -, gap - steps, money £4, implied 73.43**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 4.70: +£2.90 on £50 (+5.8p per £1), quiet minute -£2.19, gap 1 steps, money £667, implied 4.37**
-    - **Match Odds: lay The Draw at 3.65: +£0.62 on £20 (+3.1p per £1), quiet minute +£0.27, gap 1 steps, money £20, implied 3.83**
-    - Asian Handicap: back Sunderland -0.5 at 11.06: -£0.03 on £5 (-0.6p per £1), quiet minute -£1.60, gap 3 steps, money £5, implied 10.93
-    - Sunderland +1: back Crystal Palace -1 at 5.60: -£0.12 on £1 (-10.1p per £1), quiet minute +£5.51, gap 6 steps, money £1, implied 6.13
-    - Over/Under 3.5 Goals: back Under 3.5 Goals at 2.46: -£0.17 on £12 (-1.5p per £1), quiet minute +£2.05, gap 1 steps, money £12, implied 2.47
-    - Half Time/Full Time: back Crystal Palace/Crystal Palace at 1.55: -£0.21 on £50 (-0.4p per £1), quiet minute +£0.37, gap 4 steps, money £869, implied 1.55
-    - Total Goals Odd/Even: lay Even at 2.38: -£0.31 on £50 (-0.6p per £1), quiet minute +£0.62, gap 8 steps, money £838, implied 2.39
-    - Draw no Bet: lay Crystal Palace at 1.15: -£0.37 on £50 (-0.7p per £1), quiet minute -£0.27, gap 3 steps, money £624, implied 1.14
-    - Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.01: -£0.38 on £50 (-0.8p per £1), quiet minute -, gap - steps, money £9,619, implied 1.00
-  - Break-even, back Crystal Palace/Under 3.5 Goals (Match Odds and Over/Under 3.5 Goals): pays if a goal comes less than 38 in 100; the market says 24 in 100; we say 23 in 100.
-  - Break-even, back 1 - 2 (Correct Score): pays if a goal comes less than 30 in 100; the market says 24 in 100; we say 23 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Under 1.5 Goals (First Half Goals 1.5) 1.09 out 1.1 -£0.29 (the side flipped). Running total -£0.68 on 3 trades.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 3.5 goals: in 1.55, out 1.65, -£3.03 (side flipped) (15:22 UK, minute 60)
 **Score:** Sunderland 1 Crystal Palace 2 (confirmed by Betfair's Correct Score and its goal-line markets)
