@@ -1,20 +1,20 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 19:26 UK: PLANS +£200.75 counted, +£412.93 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£48.21.** At the £50 cap, a month of days like this so far: plans counted +£6,022.50, readings alone -£1,446.30 (one day: not a monthly rate). Games: 5 live, 0 about to start, 25 finished, 2 still to come.
+**Day's paper total, 19:27 UK: PLANS +£198.43 counted, +£411.80 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£48.21.** At the £50 cap, a month of days like this so far: plans counted +£5,952.90, readings alone -£1,446.30 (one day: not a monthly rate). Games: 5 live, 0 about to start, 25 finished, 2 still to come.
 
-**Before the game shows anything: -£101.29 (28 trades, 17 games) | Waits for what the game does: +£525.64 (51 trades, 23 games) | Readings alone: -£48.21 (15 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: -£101.29 (28 trades, 17 games) | Waits for what the game does: +£525.37 (51 trades, 23 games) | Readings alone: -£48.21 (15 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
 - **Getafe 1-0 Levante**, 90'. Expected goals ours 1.41 v market 2.24 v goals 1. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 0.5 Goals, +£0.00); Late Goal 78 (Over 0.5 Goals, +£0.00, watching); readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone -£3.35. [page](dry_trade_getafe_v_levante.md)
 
-- **Club Football Estrela 1-1 Maritimo**, 62'. Expected goals ours 1.42 v market 1.89 v goals 2. Open: Second-Half Goal Over 0.5 At 60 (Over 2.5 Goals, -£2.12, watching); readings alone flat. Game: plans +£28.51 counted, -£2.12 watching; readings alone +£0.04. [page](dry_trade_club_football_estrela_v_maritimo.md)
+- **Club Football Estrela 1-1 Maritimo**, 63'. Expected goals ours 1.45 v market 1.92 v goals 2. Open: Second-Half Goal Over 0.5 At 60 (Over 2.5 Goals, -£3.25, watching); readings alone flat. Game: plans +£27.02 counted, -£3.25 watching; readings alone +£0.04. [page](dry_trade_club_football_estrela_v_maritimo.md)
 
-- **Westerlo 2-0 Gent**, 50'. Expected goals ours 1.42 v market 1.81 v goals 2. Open: no plan open; readings alone flat. Game: plans +£21.95 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_westerlo_v_gent.md)
+- **Westerlo 2-0 Gent**, 52'. Expected goals ours 1.50 v market 1.90 v goals 2. Open: no plan open; readings alone flat. Game: plans +£21.39 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_westerlo_v_gent.md)
 
 - **Schalke 04 1-0 Mgladbach**, 45'. Expected goals ours 1.32 v market 1.61 v goals 1. Open: no plan open; readings alone flat. Game: plans -£5.26 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_schalke_04_v_mgladbach.md)
 
-- **PSV 0-0 PEC Zwolle**, 22'. Expected goals ours 1.01 v market 0.90 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£0.57); readings alone flat. Game: plans -£0.57 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_psv_v_pec_zwolle.md)
+- **PSV 0-0 PEC Zwolle**, 24'. Expected goals ours 1.10 v market 0.98 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£0.84); readings alone flat. Game: plans -£0.84 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_psv_v_pec_zwolle.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -74,4 +74,4 @@
 
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 19:26:11 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 19:27:12 UK on a change in any game. Plans and readings alone are kept apart and never added._
