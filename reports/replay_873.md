@@ -80,11 +80,11 @@ Game replay, learn by back-testing games. Opened 19 Dec. Check passed 19 Dec. Le
 ## What I need from you
 One yes/no: may I void the 52 judging tickets for 16–17 Dec (26 plans × 2 days) and judge those two days once more on every game? Only the check games were read. Your lock says no re-judging, so it's your call.
 
-## WHAT LANDED OVERNIGHT (written by the program, Sun 20 Dec 05:32 UTC; it rewrites this section every 30 minutes until all is in)
+## WHAT LANDED OVERNIGHT (written by the program, Sun 20 Dec 06:07 UTC; it rewrites this section every 30 minutes until all is in)
 
-**Learning set (unlocked days 2026-11-09 to 2026-12-09, 25 days, 518 games so far):** all frozen plans -£2,313.42 (-£5.83 a game, -£2,777.00 a month at the £50 cap, luck line ±£8.99, 44% of games up, worst game -£300.00).
+**Learning set (unlocked days 2026-11-08 to 2026-12-09, 26 days, 544 games so far):** all frozen plans -£2,445.68 (-£5.89 a game, -£2,820.00 a month at the £50 cap, luck line ±£8.69, 44% of games up, worst game -£300.00).
 
-Fixed-moment goal plans -£2,184.72 (-£5.50 a game, 397 games); back-a-side plans -£128.70 (-£0.32 a game, 397 games); readings alone +£32.40; both ways -£436.61. Halves: older 2026-11-09..2026-11-20 -£967.50, newer 2026-11-21..2026-12-09 -£1,345.92.
+Fixed-moment goal plans -£2,191.77 (-£5.28 a game, 415 games); back-a-side plans -£253.91 (-£0.61 a game, 415 games); readings alone +£32.40; both ways -£436.61. Halves: older 2026-11-08..2026-11-20 -£1,099.76, newer 2026-11-21..2026-12-09 -£1,345.92.
 
 Expected goals (full-detail days, 121 games): miss a game ours 1.22 v market 1.67; ours closer in 89, market in 32; real 2.88 a game, ours 2.67, market 3.05.
 
