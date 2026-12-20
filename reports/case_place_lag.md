@@ -35,6 +35,9 @@ The market had only about **20% of the stake we asked** at our price inside Betf
 
 Uncapped: the same on 96% of replay bets, because the money on offer, not the £50 cap, was the limit. The other 4% filled in full and could have taken more. The files do not say how much, so no uncapped figure is claimed.
 
+## Under rule 39 (caps from 21 Dec 2026; job 888, 20 Dec night)
+A lay's liability is now at most 1% of the paper bank (£10.40 on tonight's £1,040.11); £50 a stake stays the upper limit. The typical bet (£2.99 matched, £5.93 at risk) is untouched; 29 of the 122 live lays had more than £10.40 at risk and are cut. Live 16-20 Dec: +£133.73 becomes **+£82.28**, so about **£800 a month becomes about £494** at the live rate (5 days, inside luck). The real-speed copy: 3 of 20 cut, +£53.47 becomes +£20.94 (one day). The replay's monthly figure falls by about the same share (it fills small for the same reason). The gate result above does not change: the gate judges the flat record, the cap only sizes the money.
+
 ## Which version a real bet would copy
 - **The plan that passed** decided about 3 seconds after the signal. Its paper fills were priced as if it had acted at once, so no real bet made 3 seconds late could have got those prices. The record is proof of the edge, not of something a real bet could copy.
 - **The real-speed version** decides 0.08 s after Betfair publishes. That is the one a real bet would copy. It has 20 bets on 1 day of its own (5 needed). Its bets have not yet been checked by hand against the raw prices.
