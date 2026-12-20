@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:03 UK):** Nottm Forest 1 Everton 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.36-0.27, the market's 0.91-0.81. The live trader: 2 positions on this game (2 counted, the rest watching only), +£3.02 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.65. Both ways now: no reading.
+**Bottom line (15:04 UK):** Nottm Forest 1 Everton 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.36-0.27, the market's 0.93-0.83. The live trader: 2 positions on this game (2 counted, the rest watching only), +£3.44 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.65. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (15:02 UK, minute 47)
 **Score:** Nottm Forest 1 Everton 0 (confirmed by Betfair's Correct Score and its goal-line markets)
