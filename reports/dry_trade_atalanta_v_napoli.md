@@ -4,46 +4,51 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:26 UK):** Atalanta 2 Napoli 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.51-1.36, the market's 1.99-1.61. The live trader: 2 positions on this game (1 counted, the rest watching only), +£0.10 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.58, both ways -£7.78. Both ways now: no-goal side on.
+**Bottom line (21:27 UK):** Atalanta 2 Napoli 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.53-1.38, the market's 2.01-1.63. The live trader: 2 positions on this game (1 counted, the rest watching only), -£2.79 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.58, both ways -£7.78. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed under 4.5 goals at 1.64 (21:27 UK, minute 82)
+**Score:** Atalanta 2 Napoli 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 27% (the price says 32%); Atalanta normal 14% (price 17%); Napoli quiet 13% (price 16%). Reading 12 seconds old.
+**Fair price v market:** Atalanta 16% v 16%, draw 69% v 64%, Napoli 15% v 20%; over 4.5 goals 34% v 40%
+**Form:** the form book has no row for this game
+**Our expected goals:** Atalanta 1.53, Napoli 1.38 (score 2-2; the market's prices summed to 2.01 and 1.63 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** OPEN: Late Goal 80 Next Line on Over 4.5 Goals, in at 2.18; now -£7.09 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Over 4.5 Goals at 2.18 (Late Goal 80 Next Line, card: watch, paper only); the instruction is 124 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** pulled the offer on under 4.5 goals at 1.87 (reading changed), nothing matched. Game total +£2.58.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 4.5 goals at 1.82, £50.00; pulled the offer on under 4.5 goals at 1.82 (reading changed), nothing matched; rested an offer to back under 4.5 goals at 1.74, £50.00; pulled the offer on under 4.5 goals at 1.74 (reading changed), nothing matched; rested an offer to back under 4.5 goals at 1.64, £50.00; matched £50.00 backing under 4.5 goals at 1.64 (resting offer); open now -£0.60 at the real price. Game total -£7.78.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 4.5 / over 4.5 goals: no goal paid +£3.11 a minute over the last 5 (44 ticks, 2.16 to 1.64); a goal would have cost -£50.00. The goal side lost £2.79 a minute in drift; a goal would have paid +£43.61. Break-even: the no-goal side if a goal comes less than 38 in 100 in 10 minutes, the goal side if more than 39 in 100.
+- the draw (back it / lay it): no goal paid +£2.06 a minute over the last 5 (33 ticks, 1.90 to 1.57); a goal would have cost -£35.14 (reopened price from our fair price). The goal side lost £2.12 a minute in drift; a goal would have paid +£34.52. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 38 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 38 times in 100; the market says 32%; we say 27%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 80' 27% v 33% (2-2); 81' 28% v 33%; 82' 27% v 32%
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 82 (Betfair clock, now); score 2-2 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 12 s old).
+- **WHY (Staged Over 2.5 At 10-20-30, +£4.30):** this plan trades its own frozen rule at minutes 10, 20, 30; no lesson rests on it yet.
+  - Recording: all 47 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 21 open, 12 suspended now). Not recordable in play (12, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 2 - 2 (current score): back/lay 1.64/1.65 now, 2.12/2.16 5 minutes ago; one quiet minute +£3.03 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £67 at our resting price, £3 to take; should be 1.65 from the busy markets (behind by 1 steps).
+  - Correct score 3 - 2 (Atalanta scores next): back/lay 7.00/7.40 now, 5.20/5.50 5 minutes ago; one quiet minute -£2.57 per £50 backed; a goal now +£68.09; gap 2 steps; money waiting £367 at our resting price, £38 to take; should be 7.43 from the busy markets (behind by 1 steps).
+  - Correct score 2 - 3 (Napoli scores next): back/lay 5.50/5.70 now, 5.20/5.30 5 minutes ago; one quiet minute -£0.70 per £50 backed; a goal now +£29.89; gap 2 steps; money waiting £22 at our resting price, £530 to take; should be 5.91 from the busy markets (behind by 3 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s, 0 s, 0 s. Offers rested at the true price inside the gap: 17 placed, 15 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Goal Lines: back Over 5.5 at 13.00: +£7.92 on £50 (+15.8p per £1), quiet minute -£5.47, gap 4 steps, money £130, implied 11.01**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 13.00: +£7.12 on £45 (+15.8p per £1), quiet minute -£5.60, gap 4 steps, money £45, implied 11.01**
+    - **Correct Score: back Any Other Away Win at 36.00: +£6.28 on £50 (+12.6p per £1), quiet minute -£5.00, gap 6 steps, money £75, implied 31.36**
+    - Over/Under 6.5 Goals: back Over 6.5 Goals at 110.00: +£0.70 on £1 (+56.7p per £1), quiet minute -, gap - steps, money £1, implied 68.81
+    - Asian Handicap: lay Atalanta +1.5 at 1.05: -£0.02 on £1 (-2.3p per £1), quiet minute -, gap - steps, money £1, implied 1.03
+    - Over/Under 4.5 Goals: lay Over 4.5 Goals at 2.54: -£0.08 on £6 (-1.4p per £1), quiet minute +£2.53, gap 1 steps, money £6, implied 2.53
+    - Match Odds: back The Draw at 1.56: -£0.16 on £50 (-0.3p per £1), quiet minute +£2.06, gap 1 steps, money £257, implied 1.55
+    - Draw no Bet: lay Atalanta at 2.46: -£0.20 on £7 (-2.9p per £1), quiet minute +£1.26, gap 10 steps, money £7, implied 2.30
+    - Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.01: -£0.41 on £50 (-0.8p per £1), quiet minute -, gap - steps, money £4,032, implied 1.00
+    - Total Goals Odd/Even: back Even at 1.46: -£0.44 on £50 (-0.9p per £1), quiet minute +£0.00, gap 37 steps, money £1,096, implied 1.46
+    - Half Time/Full Time: back Napoli/Draw at 1.53: -£0.44 on £20 (-2.2p per £1), quiet minute +£2.01, gap 8 steps, money £20, implied 1.55
+    - Over/Under 8.5 Goals: lay Under 8.5 Goals at 1.01: -£0.49 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £5,993, implied 1.00
+  - Break-even, back Under 4.75 (Goal Lines): pays if a goal comes less than 60 in 100; the market says 32 in 100; we say 27 in 100.
+  - Break-even, back Draw/Yes (Match Odds and Both teams to Score): pays if a goal comes less than 43 in 100; the market says 32 in 100; we say 27 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 5 (Goal Lines) 10.0 out 13.82 -£1.58 (the side flipped). Running total -£2.85 on 2 trades.
 
 ### WHAT CHANGED: Late Goal 80 Next Line IN: BACK Over 4.5 Goals at 2.18 (watching only) (21:25 UK, minute 80)
 **Score:** Atalanta 2 Napoli 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 27% (the price says 33%); Atalanta normal 15% (price 17%); Napoli quiet 13% (price 16%). Reading 8 seconds old.
 **Fair price v market:** Atalanta 18% v 21%, draw 65% v 59%, Napoli 17% v 19%; over 4.5 goals 38% v 44%
-**Form:** the form book has no row for this game
-**Our expected goals:** Atalanta 1.49, Napoli 1.35 (score 2-2; the market's prices summed to 1.96 and 1.59 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** 21:25 Late Goal 80 Next Line: entry, Over 4.5 Goals, BACK, asked the best price on offer, got 2.18, stake £50.00, target none, stop none; why: filled 50.00 at 2.18 (watching only: not counted); OPEN: Late Goal 80 Next Line on Over 4.5 Goals, in at 2.18; now -£2.61 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 4.5 Goals at 2.18 (Late Goal 80 Next Line, card: watch, paper only); the instruction is 0 seconds old.**
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 4.5 goals at 1.87, £50.00; pulled the offer on under 4.5 goals at 1.87 (reading changed), nothing matched. Game total +£2.58.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 4.5 goals at 2.02 (reading changed), nothing matched; rested an offer to back under 4.5 goals at 1.87, £50.00; pulled the offer on under 4.5 goals at 1.87 (reading changed), nothing matched; rested an offer to back under 4.5 goals at 1.82, £50.00. Game total -£7.78.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 4.5 / over 4.5 goals: no goal paid +£2.58 a minute over the last 5 (33 ticks, 2.30 to 1.82); a goal would have cost -£50.00. The goal side lost £2.22 a minute in drift; a goal would have paid +£38.71. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 36 in 100.
-- the draw (back it / lay it): no goal paid +£1.84 a minute over the last 5 (31 ticks, 2.02 to 1.70); a goal would have cost -£32.62 (reopened price from our fair price). The goal side lost £1.90 a minute in drift; a goal would have paid +£32.13. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 37 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 33%; we say 27%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 79' 29% v 34% (2-2)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 80 (Betfair clock, now); score 2-2 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 8 s old).
-- **WHY (Staged Over 2.5 At 10-20-30, +£4.30):** this plan trades its own frozen rule at minutes 10, 20, 30; no lesson rests on it yet.
-  - Recording: all 47 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 21 open, 12 suspended now). Not recordable in play (12, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 2 - 2 (current score): back/lay 1.80/1.83 now, 2.32/2.34 5 minutes ago; one quiet minute +£2.73 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £9 at our resting price, £1,601 to take; should be 1.84 from the busy markets (behind by 2 steps).
-  - Correct score 3 - 2 (Atalanta scores next): back/lay 5.50/5.80 now, 5.20/5.40 5 minutes ago; one quiet minute -£0.69 per £50 backed; a goal now +£34.36; gap 3 steps; money waiting £5 at our resting price, £20 to take; should be 5.88 from the busy markets (behind by 2 steps).
-  - Correct score 2 - 3 (Napoli scores next): back/lay 5.60/6.00 now, 5.10/5.40 5 minutes ago; one quiet minute -£1.00 per £50 backed; a goal now +£24.52; gap 4 steps; money waiting £14 at our resting price, £5 to take; should be 6.20 from the busy markets (behind by 3 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s, 0 s, 0 s. Offers rested at the true price inside the gap: 17 placed, 15 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Goal Lines: back Over 6.5 at 55.00: +£9.79 on £33 (+30.0p per £1), quiet minute -£7.20, gap 9 steps, money £33, implied 41.47**
-    - **Correct Score: back Any Other Home Win at 30.00: +£6.74 on £50 (+13.5p per £1), quiet minute -£5.65, gap 8 steps, money £83, implied 25.92**
-    - **Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.12: +£0.89 on £50 (+1.8p per £1), quiet minute -£0.99, gap 1 steps, money £856, implied 1.14**
-    - Over/Under 6.5 Goals: back Over 6.5 Goals at 60.00: +£0.54 on £1 (+41.8p per £1), quiet minute -£7.45, gap 9 steps, money £1, implied 41.47
-    - **Match Odds: back The Draw at 1.70: +£0.04 on £12 (+0.3p per £1), quiet minute +£1.71, gap 2 steps, money £12, implied 1.68**
-    - Asian Handicap: lay Napoli +0 at 2.10: -£0.02 on £2 (-1.1p per £1), quiet minute +£0.41, gap 13 steps, money £2, implied 2.06
-    - Over/Under 4.5 Goals: lay Over 4.5 Goals at 2.20: -£0.03 on £2 (-1.5p per £1), quiet minute +£1.93, gap 1 steps, money £2, implied 2.19
-    - Draw no Bet: back Atalanta at 1.89: -£0.04 on £3 (-1.4p per £1), quiet minute -£0.55, gap 21 steps, money £3, implied 1.94
-    - Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.01: -£0.32 on £50 (-0.6p per £1), quiet minute -, gap - steps, money £4,032, implied 1.00
-    - Over/Under 8.5 Goals: lay Under 8.5 Goals at 1.01: -£0.48 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £5,993, implied 1.00
-    - Napoli +3: lay Napoli +3 at 1.02: -£0.69 on £41 (-1.7p per £1), quiet minute -, gap - steps, money £41, implied 1.00
-    - Half Time/Full Time: back Napoli/Atalanta at 4.40: -£0.96 on £10 (-9.6p per £1), quiet minute -£1.94, gap 17 steps, money £10, implied 4.79
-  - Break-even, back Under 4.25 (Goal Lines): pays if a goal comes less than 67 in 100; the market says 32 in 100; we say 29 in 100.
-  - Break-even, back Draw/Yes (Match Odds and Both teams to Score): pays if a goal comes less than 44 in 100; the market says 32 in 100; we say 29 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 4.25 (Goal Lines) at 4.78 for £50, £250 queued ahead, £0 matched; last trade: back Over 5 (Goal Lines) 10.0 out 13.82 -£1.58 (the side flipped). Running total -£2.85 on 2 trades.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (21:23 UK, minute 78)
 **Score:** Atalanta 2 Napoli 2 (confirmed by Betfair's Correct Score and its goal-line markets)
