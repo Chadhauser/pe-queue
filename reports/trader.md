@@ -1,130 +1,130 @@
-# The trader (paper) - Sun 20 Dec 2026 10:47 UTC
+# The trader (paper) - Sun 20 Dec 2026 17:46 UTC
 
-Before the game shows anything: -£8.46 a game over 61 games (luck ±£6.76), 34% up, down and clear of luck | Waits for what the game does: +£1.64 a game over 127 games (luck ±£3.06), 68% up, up inside luck | Readings alone: no trades yet (judge rule never released; the 872 shadow on the dry-trade page) (counted trades since 13 Dec, each once; job 885)
+Before the game shows anything: -£6.82 a game over 75 games (luck ±£5.63), 36% up, down and clear of luck | Waits for what the game does: +£1.65 a game over 162 games (luck ±£2.70), 67% up, up inside luck | Readings alone: no trades yet (judge rule never released; the 872 shadow on the dry-trade page) (counted trades since 13 Dec, each once; job 885)
 
 Nightly Trading email: last night's went (2026-12-20 03:40 UTC, confirmed in Sent).
 
+## Evening edition, Sun 20 Dec 17:46 UTC: today's counted trades so far (game | plan | in | out | held | profit | stake the market would have taken)
+- Adelaide United v Newcastle Jets | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.13 | out held to the result (plan rule) | to the final whistle | +£3.18 | market would have taken £4,539
+- Lingfield 20th Dec 11:33 (other place, runner 35856222) | Racing In-Running Place Lag, real speed | in 1.97 | out held to the result | to the result | -£5.77 | market would have taken £6
+- Lingfield 11:33 (other place, runner 35856222) | Racing In-Running Place Lag | in 1.97 | out held to the result | to the result | -£5.77 | market would have taken £6
+- Lingfield 20th Dec 12:03 (place, runner 42465989) | Racing In-Running Place Lag, real speed | in 2.32 | out held to the result | to the result | -£1.32 | market would have taken £1
+- Lingfield 12:03 (place, runner 42465989) | Racing In-Running Place Lag | in 2.32 | out held to the result | to the result | -£1.32 | market would have taken £1
+- Vizela v Penafiel | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.43 | out held to the result (plan rule) | to the final whistle | +£21.07 | market would have taken £209
+- Fakenham 12:15 (other place, runner 10066217) | Racing In-Running Place Lag | in 1.89 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Fakenham 20th Dec 12:15 (other place, runner 10066217) | Racing In-Running Place Lag, real speed | in 1.89 | out held to the result | to the result | +£1.96 | market would have taken £2
+- NEC Nijmegen v ADO Den Haag | Staged Over 2.5 At 10-20-30 | in 1.58 | out 1.36 | 8 min | +£2.74 | market would have taken £965 | exit retried: +£4.75 against the price just before the suspension
+- Aberdeen v Celtic | Staged First Goal | in 1.32 | out 1.12 | 8 min | +£5.83 | market would have taken £119 | exit retried: +£7.40 against the price just before the suspension
+- Lingfield 20th Dec 12:33 (place, runner 104153513) | Racing In-Running Place Lag, real speed | in 2.46 | out held to the result | to the result | +£19.60 | market would have taken £20
+- Lingfield 20th Dec 12:33 (other place, runner 105450739) | Racing In-Running Place Lag, real speed | in 4.40 | out held to the result | to the result | +£3.51 | market would have taken £4
+- Lingfield 12:33 (place, runner 104153513) | Racing In-Running Place Lag | in 2.46 | out held to the result | to the result | +£19.60 | market would have taken £20
+- Lingfield 12:33 (other place, runner 105450739) | Racing In-Running Place Lag | in 4.40 | out held to the result | to the result | +£3.51 | market would have taken £4
+- Fakenham 20th Dec 12:45 (place, runner 72923514) | Racing In-Running Place Lag, real speed | in 1.96 | out held to the result | to the result | +£3.21 | market would have taken £3
+- Fakenham 20th Dec 12:45 (other place, runner 97523544) | Racing In-Running Place Lag, real speed | in 3.00 | out held to the result | to the result | +£24.50 | market would have taken £75
+- Fakenham 12:45 (place, runner 72923514) | Racing In-Running Place Lag | in 1.96 | out held to the result | to the result | +£3.21 | market would have taken £3
+- Fakenham 12:45 (other place, runner 97523544) | Racing In-Running Place Lag | in 3.00 | out held to the result | to the result | +£24.50 | market would have taken £75
+- Fiorentina v Bologna | Back Over 2.5 Early Trade First Goal | in 1.84 | out 1.40 | 16 min | +£15.40 | market would have taken £1,666 | exit retried: +£21.05 against the price just before the suspension
+- Man City (W) v Everton (W) | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.14 | out held to the result (plan rule) | to the final whistle | +£6.86 | market would have taken £529
+- FC Heidenheim v Braunschweig | Staged First Goal | in 1.25 | out 1.06 | 1 min | +£2.93 | market would have taken £925 | exit retried: +£3.12 against the price just before the suspension
+- Fakenham 20th Dec 13:15 (place, runner 92253119) | Racing In-Running Place Lag | in 4.00 | out held to the result | to the result | +£3.26 | market would have taken £3
+- Fakenham 20th Dec 13:15 (place, runner 41677525) | Racing In-Running Place Lag | in 4.70 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Fakenham 20th Dec 13:15 (place, runner 92253119) | Racing In-Running Place Lag, real speed | in 4.00 | out held to the result | to the result | +£3.26 | market would have taken £3
+- Fakenham 20th Dec 13:15 (place, runner 41677525) | Racing In-Running Place Lag, real speed | in 4.70 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Aberdeen v Celtic | Staged Over 2.5 At 10-20-30 | in 1.63 | out 1.64 | 18 min | -£0.10 | market would have taken £667 | exit retried: +£4.10 against the price just before the suspension
+- Fakenham 20th Dec 13:45 (place, runner 91125396) | Racing In-Running Place Lag, real speed | in 4.00 | out held to the result | to the result | +£1.00 | market would have taken £1
+- Fakenham 20th Dec 13:45 (place, runner 106387408) | Racing In-Running Place Lag, real speed | in 4.80 | out held to the result | to the result | -£3.80 | market would have taken £1
+- Fakenham 20th Dec 13:45 (place, runner 91125396) | Racing In-Running Place Lag | in 4.00 | out held to the result | to the result | +£1.00 | market would have taken £1
+- Fakenham 20th Dec 13:45 (place, runner 106387408) | Racing In-Running Place Lag | in 4.80 | out held to the result | to the result | -£3.80 | market would have taken £1
+- FC Heidenheim v Braunschweig | Staged Over 2.5 At 10-20-30 | in 1.57 | out 1.33 | 11 min | +£2.91 | market would have taken £104 | exit retried: +£2.75 against the price just before the suspension
+- Rayo Vallecano v Malaga | Half-Time 1-1 Home Favourite Over 2.5 | in 1.21 | out held to the result (plan rule) | to the final whistle | +£10.29 | market would have taken £1,480
+- Rayo Vallecano v Malaga | Back Over 2.5 Early Trade First Goal | in 1.65 | out 1.35 | 6 min | +£10.89 | market would have taken £252 | exit retried: +£11.71 against the price just before the suspension
+- Rayo Vallecano v Malaga | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.21 | out held to the result (plan rule) | to the final whistle | +£10.29 | market would have taken £1,480
+- Rayo Vallecano v Malaga | Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | in 1.21 | out held to the result (plan rule) | to the final whistle | +£10.29 | market would have taken £1,480
+- Fakenham 14:15 (other place, runner 52951409) | Racing In-Running Place Lag | in 1.95 | out held to the result | to the result | +£1.49 | market would have taken £2
+- Fakenham 14:15 (place, runner 44495022) | Racing In-Running Place Lag | in 4.80 | out held to the result | to the result | +£1.97 | market would have taken £2
+- Fakenham 14:15 (place, runner 26725416) | Racing In-Running Place Lag | in 1.27 | out held to the result | to the result | -£0.54 | market would have taken £2
+- Fakenham 20th Dec 14:15 (place, runner 44495022) | Racing In-Running Place Lag, real speed | in 4.80 | out held to the result | to the result | +£1.97 | market would have taken £2
+- Fakenham 20th Dec 14:15 (place, runner 26725416) | Racing In-Running Place Lag, real speed | in 1.27 | out held to the result | to the result | -£0.54 | market would have taken £2
+- Lingfield 20th Dec 14:33 (other place, runner 6237219) | Racing In-Running Place Lag, real speed | in 2.00 | out held to the result | to the result | +£0.98 | market would have taken £1
+- FC Heidenheim v Braunschweig | Lay The Draw Out On Favourite Goal | in 4.60 | out 3.90 | 26 min | -£9.01 | market would have taken £295 | exit retried: -£1.51 against the price just before the suspension
+- Colchester v Fleetwood Town | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.31 | out held to the result (plan rule) | to the final whistle | +£7.60 | market would have taken £714
+- Lyon v Nancy | Back Over 2.5 Early Trade First Goal | in 1.74 | out 1.59 | 13 min | +£4.64 | market would have taken £349 | exit retried: +£17.24 against the price just before the suspension
+- Venezia v AC Monza | Staged First Goal | in 1.65 | out 1.19 | 1 min | +£6.40 | market would have taken £193 | exit retried: +£6.73 against the price just before the suspension
+- Venezia v AC Monza | Under 1.5 Time Decay Scalp | in 2.76 | out 8.60 | 7 min | -£33.95 | market would have taken £638 | exit retried: -£39.15 against the price just before the suspension
+- Sunderland v Crystal Palace | Under 1.5 Time Decay Scalp | in 2.32 | out 7.23 | 4 min | -£33.97 | market would have taken £517 | exit retried: -£35.30 against the price just before the suspension
+- Lingfield 20th Dec 15:03 (other place, runner 97560810) | Racing In-Running Place Lag, real speed | in 3.90 | out held to the result | to the result | +£2.94 | market would have taken £3
+- Lingfield 20th Dec 15:03 (other place, runner 6033813) | Racing In-Running Place Lag, real speed | in 2.04 | out held to the result | to the result | +£8.45 | market would have taken £9
+- Lingfield 20th Dec 15:03 (place, runner 4954916) | Racing In-Running Place Lag, real speed | in 3.30 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Lingfield 15:03 (other place, runner 97560810) | Racing In-Running Place Lag | in 3.90 | out held to the result | to the result | +£2.94 | market would have taken £3
+- Lingfield 15:03 (other place, runner 6033813) | Racing In-Running Place Lag | in 2.04 | out held to the result | to the result | +£8.45 | market would have taken £9
+- Lingfield 15:03 (place, runner 4954916) | Racing In-Running Place Lag | in 3.30 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Fakenham 20th Dec 15:15 (place, runner 45128857) | Racing In-Running Place Lag, real speed | in 2.82 | out held to the result | to the result | -£9.30 | market would have taken £5
+- Fakenham 20th Dec 15:15 (place, runner 52480734) | Racing In-Running Place Lag, real speed | in 1.11 | out held to the result | to the result | +£2.00 | market would have taken £2
+- Fakenham 20th Dec 15:15 (place, runner 45128857) | Racing In-Running Place Lag | in 2.82 | out held to the result | to the result | -£9.30 | market would have taken £5
+- Fakenham 20th Dec 15:15 (place, runner 52480734) | Racing In-Running Place Lag | in 1.12 | out held to the result | to the result | +£1.50 | market would have taken £2
+- Lingfield 20th Dec 15:33 (place, runner 59725249) | Racing In-Running Place Lag | in 4.10 | out held to the result | to the result | -£3.10 | market would have taken £1
+- Lingfield 20th Dec 15:33 (place, runner 59725249) | Racing In-Running Place Lag, real speed | in 4.10 | out held to the result | to the result | -£3.10 | market would have taken £1
+- Rayo Vallecano v Malaga | Lay The Draw Out On Favourite Goal | in 4.90 | out 4.01 | 7 min | -£11.12 | market would have taken £859 | exit retried: -£7.86 against the price just before the suspension
+- Samsunspor v Gaziantep FK | Staged First Goal | in 1.57 | out 1.17 | 8 min | +£11.03 | market would have taken £675 | exit retried: +£12.67 against the price just before the suspension
+- Samsunspor v Gaziantep FK | Lay The Draw Out On Favourite Goal | in 3.80 | out 5.47 | 33 min | +£14.96 | market would have taken £142 | exit retried: +£22.84 against the price just before the suspension
+- Samsunspor v Gaziantep FK | Back Over 2.5 Early Trade First Goal | in 1.81 | out 1.80 | 32 min | +£0.35 | market would have taken £107 | exit retried: +£20.19 against the price just before the suspension
+- Cambuur Leeuwarden v FC Groningen | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.62 | out held to the result (plan rule) | to the final whistle | +£15.19 | market would have taken £2,014
+- Feyenoord v FC Twente | Lay The Draw Out On Favourite Goal | in 4.20 | out 4.10 | 12 min | -£1.22 | market would have taken £145 | exit retried: +£0.00 against the price just before the suspension
+- Lyon v Nancy | Lay The Draw Out On Favourite Goal | in 4.90 | out 3.53 | 16 min | -£19.50 | market would have taken £150 | exit retried: -£11.17 against the price just before the suspension
+- Venezia v AC Monza | Back Over 2.5 Early Trade First Goal | in 2.00 | out 1.77 | 25 min | +£6.41 | market would have taken £625 | exit retried: +£24.29 against the price just before the suspension
+- Sunderland v Crystal Palace | Back Over 2.5 Early Trade First Goal | in 2.36 | out 2.56 | 5 min | -£3.90 | market would have taken £2,225 | exit retried: -£3.07 against the price just before the suspension
+- Brighton v Ipswich | Staged First Goal | in 1.35 | out 1.12 | 16 min | +£9.91 | market would have taken £334 | exit retried: -£0.55 against the price just before the suspension
+- Brighton v Ipswich | Staged Over 2.5 At 10-20-30 | in 1.88 | out 1.53 | 16 min | +£3.71 | market would have taken £117 | exit retried: +£0.50 against the price just before the suspension
+- Brighton v Ipswich | Lay Under 2.5 Out At 60 | in 2.14 | out 2.78 | 17 min | +£11.26 | market would have taken £971 | exit retried: +£0.26 against the price just before the suspension
+- Nottm Forest v Everton | Staged First Goal | in 1.63 | out 2.04 | 13 min | -£3.22 | market would have taken £770 | exit retried: -£0.13 against the price just before the suspension
+- Nottm Forest v Everton | Back Over 2.5 Early Trade First Goal | in 2.28 | out 2.35 | 5 min | -£1.78 | market would have taken £2,914 | exit retried: -£0.91 against the price just before the suspension
+- Torino v Cagliari | Staged First Goal | in 1.83 | out 1.22 | 5 min | +£8.17 | market would have taken £163 | exit retried: +£8.69 against the price just before the suspension
+- Torino v Cagliari | Back Over 2.5 Early Trade First Goal | in 2.26 | out 2.00 | 36 min | +£6.37 | market would have taken £580 | exit retried: +£26.76 against the price just before the suspension
+- Freiburg v Stuttgart | Back Over 2.5 Early Trade First Goal | in 1.65 | out 1.47 | 18 min | +£6.10 | market would have taken £412 | exit retried: +£15.39 against the price just before the suspension
+- Freiburg v Stuttgart | Staged Over 2.5 At 10-20-30 | in 1.84 | out 1.47 | 5 min | +£4.15 | market would have taken £588 | exit retried: +£5.72 against the price just before the suspension
+- Olympiakos v Panaitolikos | Staged First Goal | in 1.22 | out 1.10 | 5 min | +£1.78 | market would have taken £1,261
+- Olympiakos v Panaitolikos | Lay Under 2.5 Out At 60 | in 2.42 | out 4.37 | 7 min | +£21.87 | market would have taken £241 | exit retried: +£25.86 against the price just before the suspension
+- Panathinaikos v Iraklis | Half-Time 0-0 Over 0.5 and 1.5 | in 1.15 | out held to the result (plan rule) | to the final whistle | +£3.67 | market would have taken £187
+- Panathinaikos v Iraklis | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.15 | out held to the result (plan rule) | to the final whistle | +£3.67 | market would have taken £187
+- Celta Vigo v Atletico Madrid | Staged First Goal | in 1.84 | out 1.34 | 28 min | +£12.19 | market would have taken £1,230
+- Celta Vigo v Atletico Madrid | Half-Time 0-0 Over 0.5 and 1.5 | in 1.33 | out held to the result (plan rule) | to the final whistle | +£8.09 | market would have taken £2,234
+- Celta Vigo v Atletico Madrid | Under 1.5 Time Decay Scalp | in 2.72 | out 2.22 | 11 min | +£10.97 | market would have taken £161 | exit retried: +£1.01 against the price just before the suspension
+- Celta Vigo v Atletico Madrid | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.33 | out held to the result (plan rule) | to the final whistle | +£8.09 | market would have taken £2,234
+- Palermo v Entella | Back Over 2.5 Early Trade First Goal | in 1.66 | out 1.44 | 20 min | +£7.68 | market would have taken £1,749 | exit retried: +£15.06 against the price just before the suspension
+- Palermo v Entella | Staged Over 2.5 At 10-20-30 | in 1.83 | out 1.48 | 5 min | +£3.86 | market would have taken £477 | exit retried: +£4.88 against the price just before the suspension
+- Celta Vigo v Atletico Madrid | Lay The Draw Out On Favourite Goal | in 3.55 | out 5.10 | 50 min | +£14.87 | market would have taken £594 | exit retried: +£0.67 against the price just before the suspension
+- Celta Vigo v Atletico Madrid | Back Over 2.5 Early Trade First Goal | in 2.30 | out 3.95 | 33 min | -£20.89 | market would have taken £1,868 | exit retried: -£0.38 against the price just before the suspension
+- Tenerife v Oviedo | Staged First Goal | in 1.80 | out 2.90 | 41 min | -£6.32 | market would have taken £563
+- Tenerife v Oviedo | Half-Time 0-0 Over 0.5 and 1.5 | in 1.42 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £351
+- Tenerife v Oviedo | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.42 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £351
+- Panathinaikos v Iraklis | Staged Over 2.5 At 10-20-30 | in 1.60 | out 1.76 | 10 min | -£1.17 | market would have taken £287 | exit retried: +£0.92 against the price just before the suspension
+- Panathinaikos v Iraklis | Lay Under 2.5 Out At 60 | in 2.30 | out 1.40 | 26 min | -£32.14 | market would have taken £263 | exit retried: -£1.16 against the price just before the suspension
+- Thun v Sion | Staged First Goal | in 1.29 | out 1.53 | 23 min | -£5.34 | market would have taken £124 | exit retried: +£0.00 against the price just before the suspension
+- Thun v Sion | Half-Time 0-0 Over 0.5 and 1.5 | in 1.37 | out held to the result (plan rule) | to the final whistle | -£21.82 | market would have taken £264
+- Thun v Sion | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.37 | out held to the result (plan rule) | to the final whistle | -£21.82 | market would have taken £264
+- Besiktas v Rizespor | Staged First Goal | in 1.31 | out 1.16 | 24 min | +£6.34 | market would have taken £138 | exit retried: +£15.01 against the price just before the suspension
+- Go Ahead Eagles v Ajax | Staged First Goal | in 1.37 | out 1.48 | 6 min | -£1.24 | market would have taken £213 | exit retried: +£0.00 against the price just before the suspension
+- Go Ahead Eagles v Ajax | Half-Time 0-0 Over 0.5 and 1.5 | in 1.12 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £5,037
+- Go Ahead Eagles v Ajax | Lay The Draw Out On Favourite Goal | in 4.70 | out 3.60 | 45 min | -£15.28 | market would have taken £384 | exit retried: +£0.00 against the price just before the suspension
+- Go Ahead Eagles v Ajax | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.12 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £5,037
+- Besiktas v Rizespor | Staged Over 2.5 At 10-20-30 | in 1.61 | out 1.84 | 34 min | -£4.73 | market would have taken £188 | exit retried: +£9.10 against the price just before the suspension
+- Besiktas v Rizespor | Lay Under 2.5 Out At 60 | in 2.44 | out 2.40 | 24 min | -£0.85 | market would have taken £191 | exit retried: +£26.86 against the price just before the suspension
+Today so far: 104 counted trades, +£79.59, 67 won, worst -£33.97.
+- Racing In-Running Place Lag: 20 today, +£53.48
+- Racing In-Running Place Lag, real speed: 20 today, +£53.47
+- Staged First Goal: 13 today, +£48.46
+- Half-Time 1-1 Home Favourite Over 2.5 (10k floor): 3 today, +£38.22
+- Back Over 2.5 Early Trade First Goal: 11 today, +£31.27
+- Staged Over 2.5 At 10-20-30: 8 today, +£11.37
+- Half-Time 1-1 Home Favourite Over 2.5: 1 today, +£10.29
+- Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time): 1 today, +£10.29
+- Lay Under 2.5 Out At 60: 4 today, +£0.14
+- Lay The Draw Out On Favourite Goal: 7 today, -£26.30
+- Half-Time 0-0 Over 0.5 and 1.5 (10k floor): 8 today, -£34.09
+- Under 1.5 Time Decay Scalp: 3 today, -£56.95
+- Half-Time 0-0 Over 0.5 and 1.5: 5 today, -£60.06
+
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
-- Thurles 11:32 (place, runner 6047736) | Racing In-Running Place Lag | in 4.00 | out held to the result | to the result | +£1.94 | market would have taken £2
-- Konyaspor v Eyupspor | Staged First Goal | in 1.74 | out 1.31 | 14 min | +£10.72 | market would have taken £397 | exit retried: +£15.84 against the price just before the suspension
-- Wolfsburg v Arminia Bielefeld | Staged First Goal | in 1.09 | out exit due, never matched (market did not reopen before settling) | to the final whistle | +£1.47 | market would have taken £161 | exit retried: +£1.65 against the price just before the suspension
-- Hereford 12:25 (other place, runner 78957381) | Racing In-Running Place Lag | in 2.00 | out held to the result | to the result | -£1.00 | market would have taken £1
-- Hereford 12:25 (other place, runner 41101186) | Racing In-Running Place Lag | in 2.00 | out held to the result | to the result | +£1.00 | market would have taken £1
-- Ascot 12:35 (place, runner 13244011) | Racing In-Running Place Lag | in 3.50 | out held to the result | to the result | +£2.00 | market would have taken £2
-- Ascot 12:35 (place, runner 93543128) | Racing In-Running Place Lag | in 4.50 | out held to the result | to the result | -£7.00 | market would have taken £2
-- Ascot 12:35 (place, runner 98071765) | Racing In-Running Place Lag | in 4.30 | out held to the result | to the result | +£2.00 | market would have taken £2
-- Thurles 12:42 (other place, runner 92215859) | Racing In-Running Place Lag | in 2.24 | out held to the result | to the result | -£1.24 | market would have taken £1
-- Watford v Bolton | Back Over 2.5 Early Trade First Goal | in 1.90 | out 1.56 | 8 min | +£10.68 | market would have taken £111
-- Hereford 13:00 (place, runner 66378872) | Racing In-Running Place Lag | in 2.18 | out held to the result | to the result | +£3.92 | market would have taken £4
-- Ascot 13:10 (place, runner 50072263) | Racing In-Running Place Lag | in 2.86 | out held to the result | to the result | -£3.72 | market would have taken £2
-- Ascot 13:10 (other place, runner 275550) | Racing In-Running Place Lag | in 2.30 | out held to the result | to the result | +£8.39 | market would have taken £9
-- Ascot 13:10 (other place, runner 65185774) | Racing In-Running Place Lag | in 1.41 | out held to the result | to the result | -£0.51 | market would have taken £1
-- Ascot 13:10 (other place, runner 35981703) | Racing In-Running Place Lag | in 1.05 | out held to the result | to the result | +£3.92 | market would have taken £4
-- Thurles 13:17 (other place, runner 13129272) | Racing In-Running Place Lag | in 4.90 | out held to the result | to the result | +£3.35 | market would have taken £3
-- Thurles 13:17 (other place, runner 89760608) | Racing In-Running Place Lag | in 2.00 | out held to the result | to the result | +£42.35 | market would have taken £43
-- Hereford 13:32 (other place, runner 61496695) | Racing In-Running Place Lag | in 3.30 | out held to the result | to the result | +£4.89 | market would have taken £5
-- Hereford 13:32 (place, runner 82897605) | Racing In-Running Place Lag | in 3.20 | out held to the result | to the result | +£7.18 | market would have taken £7
-- Wolverhampton 13:39 (other place, runner 7536962) | Racing In-Running Place Lag | in 3.75 | out held to the result | to the result | +£3.26 | market would have taken £3
-- Wolfsburg v Arminia Bielefeld | Back Favourite Trade First Goal | in 2.08 | out 3.91 | 21 min | -£23.39 | market would have taken £386 | exit retried: -£20.67 against the price just before the suspension
-- Wolfsburg v Arminia Bielefeld | Back Over 2.5 Early Trade First Goal | in 1.81 | out 1.63 | 21 min | +£5.31 | market would have taken £865 | exit retried: +£16.74 against the price just before the suspension
-- Brentford v Newcastle | Half-Time 1-1 Home Favourite Over 2.5 | in 1.23 | out held to the result (plan rule) | to the final whistle | +£11.27 | market would have taken £195
-- Brentford v Newcastle | Back Over 2.5 Early Trade First Goal | in 1.65 | out 1.28 | 6 min | +£14.16 | market would have taken £1,464 | exit retried: +£16.21 against the price just before the suspension
-- Brentford v Newcastle | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.23 | out held to the result (plan rule) | to the final whistle | +£11.27 | market would have taken £195
-- Brentford v Newcastle | Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | in 1.23 | out held to the result (plan rule) | to the final whistle | +£11.27 | market would have taken £195
-- Birmingham v West Ham | Staged First Goal | in 1.89 | out 1.63 | 6 min | +£2.61 | market would have taken £117 | exit retried: +£3.73 against the price just before the suspension
-- Birmingham v West Ham | Under 1.5 Time Decay Scalp | in 2.92 | out 2.42 | 10 min | +£10.12 | market would have taken £282
-- Swansea v Preston | Staged First Goal | in 1.51 | out 1.17 | 5 min | +£4.75 | market would have taken £663 | exit retried: +£5.68 against the price just before the suspension
-- Millwall v Charlton | Back Favourite Trade First Goal | in 2.06 | out 3.81 | 4 min | -£22.96 | market would have taken £130 | exit retried: -£19.78 against the price just before the suspension
-- Millwall v Charlton | Back Over 2.5 Early Trade First Goal | in 2.04 | out 1.39 | 4 min | +£22.97 | market would have taken £1,320 | exit retried: +£24.87 against the price just before the suspension
-- Sabadell v Las Palmas | Half-Time 0-0 Over 0.5 and 1.5 | in 1.37 | out held to the result (plan rule) | to the final whistle | +£9.07 | market would have taken £320
-- Sabadell v Las Palmas | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.37 | out held to the result (plan rule) | to the final whistle | +£9.07 | market would have taken £320
-- Sheff Wed v Luton | Back Favourite Trade First Goal | in 2.20 | out 3.80 | 10 min | -£21.05 | market would have taken £319 | exit retried: -£18.47 against the price just before the suspension
-- Sheff Wed v Luton | Back Over 2.5 Early Trade First Goal | in 1.73 | out 1.40 | 10 min | +£11.65 | market would have taken £275 | exit retried: +£13.57 against the price just before the suspension
-- Swansea v Preston | Back Over 2.5 Early Trade First Goal | in 1.70 | out 2.76 | 32 min | -£19.20 | market would have taken £352
-- Hereford 14:03 (place, runner 46924691) | Racing In-Running Place Lag | in 3.00 | out held to the result | to the result | +£2.35 | market would have taken £2
-- Ascot 19th Dec 14:20 (place, runner 63444641) | Racing In-Running Place Lag | in 2.46 | out held to the result | to the result | -£1.46 | market would have taken £1
-- Ascot 19th Dec 14:20 (place, runner 52028862) | Racing In-Running Place Lag | in 1.43 | out held to the result | to the result | +£40.98 | market would have taken £42
-- Ascot 19th Dec 14:20 (other place, runner 10891595) | Racing In-Running Place Lag | in 1.50 | out held to the result | to the result | +£4.90 | market would have taken £5
-- Brentford v Newcastle | Back Favourite Trade First Goal | in 2.04 | out 1.52 | 7 min | +£16.79 | market would have taken £6,849 | exit retried: +£12.29 against the price just before the suspension
-- Birmingham v West Ham | Back Over 2.5 Early Trade First Goal | in 2.02 | out 3.50 | 33 min | -£21.14 | market would have taken £414
-- Swansea v Preston | Back Favourite Trade First Goal | in 1.53 | out 1.31 | 34 min | +£8.23 | market would have taken £633 | exit retried: +£13.13 against the price just before the suspension
-- Barnsley v Huddersfield | Back Favourite Trade First Goal | in 1.83 | out 3.75 | 13 min | -£25.88 | market would have taken £246 | exit retried: -£17.10 against the price just before the suspension
-- Sabadell v Las Palmas | Staged First Goal | in 1.81 | out 1.94 | 4 min | -£1.12 | market would have taken £710
-- Sevilla v Racing Santander | Staged Over 2.5 At 10-20-30 | in 1.56 | out 1.40 | 4 min | +£1.87 | market would have taken £401 | exit retried: +£2.52 against the price just before the suspension
-- Sabadell v Las Palmas | Back Over 2.5 Early Trade First Goal | in 2.20 | out 3.84 | 28 min | -£21.50 | market would have taken £792 | exit retried: -£0.45 against the price just before the suspension
-- Haydock 14:38 (place, runner 52849706) | Racing In-Running Place Lag | in 1.99 | out held to the result | to the result | -£1.06 | market would have taken £1
-- Haydock 14:38 (place, runner 49472224) | Racing In-Running Place Lag | in 2.26 | out held to the result | to the result | -£12.06 | market would have taken £10
-- Sevilla v Racing Santander | Back Favourite Trade First Goal | in 1.50 | out 1.22 | 18 min | +£11.25 | market would have taken £7,628 | exit retried: +£9.75 against the price just before the suspension
-- Basaksehir v Erzurum BB | Half-Time 1-1 Home Favourite Over 2.5 | in 1.22 | out held to the result (plan rule) | to the final whistle | -£50.00 | market would have taken £218
-- Basaksehir v Erzurum BB | Lay The Draw Out On Favourite Goal | in 4.70 | out 4.04 | 5 min | -£8.10 | market would have taken £270 | exit retried: -£7.01 against the price just before the suspension
-- Basaksehir v Erzurum BB | Back Favourite Trade First Goal | in 1.64 | out 1.66 | 4 min | -£0.60 | market would have taken £1,298
-- Basaksehir v Erzurum BB | Back Over 2.5 Early Trade First Goal | in 1.62 | out 1.27 | 5 min | +£13.59 | market would have taken £539 | exit retried: +£14.48 against the price just before the suspension
-- Basaksehir v Erzurum BB | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.22 | out held to the result (plan rule) | to the final whistle | -£50.00 | market would have taken £218
-- Basaksehir v Erzurum BB | Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | in 1.22 | out held to the result (plan rule) | to the final whistle | -£50.00 | market would have taken £218
-- Sabadell v Las Palmas | Lay The Draw Out On Favourite Goal | in 3.75 | out 3.10 | 27 min | -£10.48 | market would have taken £117 | exit retried: -£0.96 against the price just before the suspension
-- Sabadell v Las Palmas | Back Favourite Trade First Goal | in 1.83 | out 2.02 | 28 min | -£4.73 | market would have taken £661 | exit retried: -£1.65 against the price just before the suspension
-- Brentford U21 v Crystal Palace U21 | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.10 | out held to the result (plan rule) | to the final whistle | +£4.90 | market would have taken £388
-- Ascot 14:55 (place, runner 50562264) | Racing In-Running Place Lag | in 3.35 | out held to the result | to the result | +£8.19 | market would have taken £8
-- Ascot 14:55 (place, runner 39163275) | Racing In-Running Place Lag | in 4.20 | out held to the result | to the result | +£7.84 | market would have taken £8
-- Sassuolo v Parma | Staged First Goal | in 1.53 | out 1.22 | 20 min | +£12.32 | market would have taken £386 | exit retried: +£18.95 against the price just before the suspension
-- ACS Petrolul 52 v FC Voluntari | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.24 | out held to the result (plan rule) | to the final whistle | +£11.76 | market would have taken £458
-- Ascot 15:30 (other place, runner 83617684) | Racing In-Running Place Lag | in 2.52 | out held to the result | to the result | -£1.52 | market would have taken £1
-- Sassuolo v Parma | Back Over 2.5 Early Trade First Goal | in 1.92 | out 2.74 | 33 min | -£14.96 | market would have taken £1,615 | exit retried: +£0.00 against the price just before the suspension
-- LR Vicenza Virtus v Sudtirol | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.39 | out held to the result (plan rule) | to the final whistle | +£9.55 | market would have taken £1,276
-- Padova v Cesena | Back Over 2.5 Early Trade First Goal | in 2.02 | out 2.25 | 11 min | -£5.20 | market would have taken £796 | exit retried: -£0.29 against the price just before the suspension
-- Elversberg v Hamburger SV | Staged First Goal | in 1.28 | out 1.32 | 1 min | -£0.51 | market would have taken £264
-- Elversberg v Hamburger SV | Half-Time 0-0 Over 0.5 and 1.5 | in 1.48 | out held to the result (plan rule) | to the final whistle | +£23.27 | market would have taken £358
-- Elversberg v Hamburger SV | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.48 | out held to the result (plan rule) | to the final whistle | +£23.27 | market would have taken £358
-- Thurles 15:35 (other place, runner 101429264) | Racing In-Running Place Lag | in 3.85 | out held to the result | to the result | +£2.99 | market would have taken £3
-- Sassuolo v Parma | Lay The Draw Out On Favourite Goal | in 3.95 | out 3.30 | 42 min | -£9.85 | market would have taken £1,461 | exit retried: +£2.85 against the price just before the suspension
-- Sassuolo v Parma | Back Favourite Trade First Goal | in 1.81 | out 4.00 | 42 min | -£27.40 | market would have taken £350 | exit retried: -£21.33 against the price just before the suspension
-- Southampton v Blackburn | Half-Time 1-1 Home Favourite Over 2.5 | in 1.16 | out held to the result (plan rule) | to the final whistle | +£7.84 | market would have taken £787
-- Southampton v Blackburn | Staged Over 2.5 At 10-20-30 | in 1.79 | out 1.81 | 1 min | -£0.18 | market would have taken £197
-- Southampton v Blackburn | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.16 | out held to the result (plan rule) | to the final whistle | +£7.84 | market would have taken £787
-- Southampton v Blackburn | Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | in 1.16 | out held to the result (plan rule) | to the final whistle | +£7.84 | market would have taken £787
-- Burnley v Stoke | Back Over 2.5 Early Trade First Goal | in 2.06 | out 2.54 | 25 min | -£9.45 | market would have taken £1,066 | exit retried: +£0.00 against the price just before the suspension
-- Middlesbrough v Portsmouth | Half-Time 0-0 Over 0.5 and 1.5 | in 1.26 | out held to the result (plan rule) | to the final whistle | +£6.37 | market would have taken £2,184
-- Middlesbrough v Portsmouth | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.26 | out held to the result (plan rule) | to the final whistle | +£6.37 | market would have taken £2,184
-- Augsburg v Paderborn | Back Favourite Trade First Goal | in 1.56 | out 2.67 | 22 min | -£20.60 | market would have taken £992 | exit retried: -£17.59 against the price just before the suspension
-- Elversberg v Hamburger SV | Lay The Draw Out On Favourite Goal | in 4.50 | out 3.93 | 25 min | -£7.37 | market would have taken £952 | exit retried: +£0.33 against the price just before the suspension
-- Elversberg v Hamburger SV | Back Favourite Trade First Goal | in 1.72 | out 1.83 | 24 min | -£3.01 | market would have taken £971 | exit retried: +£0.51 against the price just before the suspension
-- Elversberg v Hamburger SV | Staged Over 2.5 At 10-20-30 | in 1.87 | out 1.71 | 2 min | +£1.45 | market would have taken £588 | exit retried: +£2.32 against the price just before the suspension
-- Elversberg v Hamburger SV | Lay Under 2.5 Out At 60 | in 2.16 | out 2.06 | 2 min | -£2.41 | market would have taken £527 | exit retried: +£0.53 against the price just before the suspension
-- Leverkusen v Eintracht Frankfurt | Back Favourite Trade First Goal | in 1.45 | out 1.23 | 13 min | +£8.75 | market would have taken £7,989 | exit retried: +£8.23 against the price just before the suspension
-- Wrexham v QPR | Half-Time 0-0 Over 0.5 and 1.5 | in 1.37 | out held to the result (plan rule) | to the final whistle | +£9.07 | market would have taken £725
-- Wrexham v QPR | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.37 | out held to the result (plan rule) | to the final whistle | +£9.07 | market would have taken £725
-- Man City v Hull | Staged First Goal | in 1.30 | out 1.49 | 21 min | -£6.36 | market would have taken £2,013 | exit retried: -£0.39 against the price just before the suspension
-- Man City v Hull | Staged Over 2.5 At 10-20-30 | in 1.51 | out 2.54 | 31 min | -£7.00 | market would have taken £2,742 | exit retried: -£0.40 against the price just before the suspension
-- Man City v Hull | Lay Under 2.5 Out At 60 | in 2.48 | out 1.65 | 21 min | -£25.15 | market would have taken £105 | exit retried: -£0.45 against the price just before the suspension
-- Leeds v Fulham | Staged First Goal | in 2.05 | out 2.22 | 9 min | -£2.55 | market would have taken £553
-- Leeds v Fulham | Half-Time 0-0 Over 0.5 and 1.5 | in 1.85 | out held to the result (plan rule) | to the final whistle | +£41.65 | market would have taken £124
-- Leeds v Fulham | Under 1.5 Time Decay Scalp | in 2.46 | out 2.04 | 13 min | +£10.09 | market would have taken £152
-- Leeds v Fulham | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.85 | out held to the result (plan rule) | to the final whistle | +£41.65 | market would have taken £124
-- Dundee Utd v Kilmarnock | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.52 | out held to the result (plan rule) | to the final whistle | -£20.35 | market would have taken £116
-- Blackpool v Burton Albion | Lay The Draw Out On Favourite Goal | in 4.00 | out 1.79 | 88 min | -£61.65 | market would have taken £169 | exit retried: -£11.65 against the price just before the suspension
-- Blackpool v Burton Albion | Back Favourite Trade First Goal | in 2.02 | out held to the result (plan rule) | to the final whistle | -£50.00 | market would have taken £1,340
-- Blackpool v Burton Albion | Back Over 2.5 Early Trade First Goal | in 1.75 | out 3.00 | 31 min | -£20.83 | market would have taken £277
-- Blackpool v Burton Albion | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.70 | out held to the result (plan rule) | to the final whistle | -£18.63 | market would have taken £179
-- Southampton v Blackburn | Back Favourite Trade First Goal | in 1.54 | out 1.59 | 14 min | -£1.57 | market would have taken £254
-- Wrexham v QPR | Back Over 2.5 Early Trade First Goal | in 2.22 | out 2.52 | 9 min | -£5.95 | market would have taken £517
-- Middlesbrough v Portsmouth | Staged First Goal | in 1.45 | out 1.47 | 0 min | -£0.23 | market would have taken £690
-- Middlesbrough v Portsmouth | Lay The Draw Out On Favourite Goal | in 4.80 | out 4.60 | 8 min | -£2.17 | market would have taken £101
-- Middlesbrough v Portsmouth | Back Favourite Trade First Goal | in 1.51 | out 1.52 | 8 min | -£0.33 | market would have taken £2,220
-- Gillingham v Cheltenham | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.76 | out held to the result (plan rule) | to the final whistle | -£17.89 | market would have taken £125
-- Derby v Lincoln | Half-Time 0-0 Over 0.5 and 1.5 | in 2.25 | out held to the result (plan rule) | to the final whistle | +£61.25 | market would have taken £286
-- Derby v Lincoln | Back Over 2.5 Early Trade First Goal | in 2.30 | out 3.50 | 26 min | -£17.05 | market would have taken £160 | exit retried: -£0.39 against the price just before the suspension
-- Derby v Lincoln | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 2.25 | out held to the result (plan rule) | to the final whistle | +£61.25 | market would have taken £286
-- Bournemouth v Coventry | Staged First Goal | in 1.44 | out 1.90 | 26 min | -£12.11 | market would have taken £263
-- Bournemouth v Coventry | Back Favourite Trade First Goal | in 1.44 | out 1.66 | 48 min | -£6.63 | market would have taken £2,123
-- Bournemouth v Coventry | Staged Over 2.5 At 10-20-30 | in 1.71 | out 3.90 | 36 min | -£9.36 | market would have taken £1,065
-- Bournemouth v Coventry | Lay Under 2.5 Out At 60 | in 2.14 | out 1.35 | 26 min | -£29.26 | market would have taken £140
-- Wigan v Peterborough | Back Over 2.5 Early Trade First Goal | in 1.88 | out 2.26 | 17 min | -£8.41 | market would have taken £105 | exit retried: -£0.38 against the price just before the suspension
-- Excelsior v AZ Alkmaar | Back Over 2.5 Early Trade First Goal | in 1.65 | out 1.73 | 5 min | -£2.31 | market would have taken £1,026
-- Wolverhampton 17:00 (other place, runner 4958776) | Racing In-Running Place Lag | in 3.50 | out held to the result | to the result | +£2.94 | market would have taken £3
-- Leeds v Fulham | Lay The Draw Out On Favourite Goal | in 3.45 | out 2.64 | 38 min | -£15.34 | market would have taken £4,159
-- Leeds v Fulham | Back Favourite Trade First Goal | in 1.96 | out 2.56 | 38 min | -£11.72 | market would have taken £5,464
-- Valencia v Espanyol | Back Over 2.5 Early Trade First Goal | in 2.30 | out 1.65 | 14 min | +£19.30 | market would have taken £124 | exit retried: +£27.10 against the price just before the suspension
-- Excelsior v AZ Alkmaar | Back Favourite Trade First Goal | in 2.02 | out 2.06 | 6 min | -£0.97 | market would have taken £839
 - AC Milan v Como | Staged First Goal | in 1.69 | out 1.70 | 1 min | -£0.10 | market would have taken £201 | exit retried: +£0.00 against the price just before the suspension
 - Liverpool v Tottenham | Staged First Goal | in 1.33 | out 1.14 | 16 min | +£8.02 | market would have taken £1,637 | exit retried: +£13.37 against the price just before the suspension
 - AC Milan v Como | Back Over 2.5 Early Trade First Goal | in 1.77 | out 3.20 | 38 min | -£22.34 | market would have taken £842
@@ -147,42 +147,111 @@ Last night's trades (game | plan | in | out | held | profit | stake the market w
 - FC Utrecht v Heerenveen | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.21 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £724
 - Arouca v Casa Pia | Back Over 2.5 Early Trade First Goal | in 2.02 | out 2.14 | 6 min | -£2.80 | market would have taken £1,037
 - Adelaide United v Newcastle Jets | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.13 | out held to the result (plan rule) | to the final whistle | +£3.18 | market would have taken £4,539
+- Lingfield 20th Dec 11:33 (other place, runner 35856222) | Racing In-Running Place Lag, real speed | in 1.97 | out held to the result | to the result | -£5.77 | market would have taken £6
+- Lingfield 11:33 (other place, runner 35856222) | Racing In-Running Place Lag | in 1.97 | out held to the result | to the result | -£5.77 | market would have taken £6
+- Lingfield 20th Dec 12:03 (place, runner 42465989) | Racing In-Running Place Lag, real speed | in 2.32 | out held to the result | to the result | -£1.32 | market would have taken £1
+- Lingfield 12:03 (place, runner 42465989) | Racing In-Running Place Lag | in 2.32 | out held to the result | to the result | -£1.32 | market would have taken £1
+- Vizela v Penafiel | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.43 | out held to the result (plan rule) | to the final whistle | +£21.07 | market would have taken £209
+- Fakenham 12:15 (other place, runner 10066217) | Racing In-Running Place Lag | in 1.89 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Fakenham 20th Dec 12:15 (other place, runner 10066217) | Racing In-Running Place Lag, real speed | in 1.89 | out held to the result | to the result | +£1.96 | market would have taken £2
+- NEC Nijmegen v ADO Den Haag | Staged Over 2.5 At 10-20-30 | in 1.58 | out 1.36 | 8 min | +£2.74 | market would have taken £965 | exit retried: +£4.75 against the price just before the suspension
+- Aberdeen v Celtic | Staged First Goal | in 1.32 | out 1.12 | 8 min | +£5.83 | market would have taken £119 | exit retried: +£7.40 against the price just before the suspension
+- Lingfield 20th Dec 12:33 (place, runner 104153513) | Racing In-Running Place Lag, real speed | in 2.46 | out held to the result | to the result | +£19.60 | market would have taken £20
+- Lingfield 20th Dec 12:33 (other place, runner 105450739) | Racing In-Running Place Lag, real speed | in 4.40 | out held to the result | to the result | +£3.51 | market would have taken £4
+- Lingfield 12:33 (place, runner 104153513) | Racing In-Running Place Lag | in 2.46 | out held to the result | to the result | +£19.60 | market would have taken £20
+- Lingfield 12:33 (other place, runner 105450739) | Racing In-Running Place Lag | in 4.40 | out held to the result | to the result | +£3.51 | market would have taken £4
+- Fakenham 20th Dec 12:45 (place, runner 72923514) | Racing In-Running Place Lag, real speed | in 1.96 | out held to the result | to the result | +£3.21 | market would have taken £3
+- Fakenham 20th Dec 12:45 (other place, runner 97523544) | Racing In-Running Place Lag, real speed | in 3.00 | out held to the result | to the result | +£24.50 | market would have taken £75
+- Fakenham 12:45 (place, runner 72923514) | Racing In-Running Place Lag | in 1.96 | out held to the result | to the result | +£3.21 | market would have taken £3
+- Fakenham 12:45 (other place, runner 97523544) | Racing In-Running Place Lag | in 3.00 | out held to the result | to the result | +£24.50 | market would have taken £75
+- Fiorentina v Bologna | Back Over 2.5 Early Trade First Goal | in 1.84 | out 1.40 | 16 min | +£15.40 | market would have taken £1,666 | exit retried: +£21.05 against the price just before the suspension
+- Man City (W) v Everton (W) | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.14 | out held to the result (plan rule) | to the final whistle | +£6.86 | market would have taken £529
+- FC Heidenheim v Braunschweig | Staged First Goal | in 1.25 | out 1.06 | 1 min | +£2.93 | market would have taken £925 | exit retried: +£3.12 against the price just before the suspension
+- Fakenham 20th Dec 13:15 (place, runner 92253119) | Racing In-Running Place Lag | in 4.00 | out held to the result | to the result | +£3.26 | market would have taken £3
+- Fakenham 20th Dec 13:15 (place, runner 41677525) | Racing In-Running Place Lag | in 4.70 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Fakenham 20th Dec 13:15 (place, runner 92253119) | Racing In-Running Place Lag, real speed | in 4.00 | out held to the result | to the result | +£3.26 | market would have taken £3
+- Fakenham 20th Dec 13:15 (place, runner 41677525) | Racing In-Running Place Lag, real speed | in 4.70 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Aberdeen v Celtic | Staged Over 2.5 At 10-20-30 | in 1.63 | out 1.64 | 18 min | -£0.10 | market would have taken £667 | exit retried: +£4.10 against the price just before the suspension
+- Fakenham 20th Dec 13:45 (place, runner 91125396) | Racing In-Running Place Lag, real speed | in 4.00 | out held to the result | to the result | +£1.00 | market would have taken £1
+- Fakenham 20th Dec 13:45 (place, runner 106387408) | Racing In-Running Place Lag, real speed | in 4.80 | out held to the result | to the result | -£3.80 | market would have taken £1
+- Fakenham 20th Dec 13:45 (place, runner 91125396) | Racing In-Running Place Lag | in 4.00 | out held to the result | to the result | +£1.00 | market would have taken £1
+- Fakenham 20th Dec 13:45 (place, runner 106387408) | Racing In-Running Place Lag | in 4.80 | out held to the result | to the result | -£3.80 | market would have taken £1
+- FC Heidenheim v Braunschweig | Staged Over 2.5 At 10-20-30 | in 1.57 | out 1.33 | 11 min | +£2.91 | market would have taken £104 | exit retried: +£2.75 against the price just before the suspension
+- Rayo Vallecano v Malaga | Half-Time 1-1 Home Favourite Over 2.5 | in 1.21 | out held to the result (plan rule) | to the final whistle | +£10.29 | market would have taken £1,480
+- Rayo Vallecano v Malaga | Back Over 2.5 Early Trade First Goal | in 1.65 | out 1.35 | 6 min | +£10.89 | market would have taken £252 | exit retried: +£11.71 against the price just before the suspension
+- Rayo Vallecano v Malaga | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.21 | out held to the result (plan rule) | to the final whistle | +£10.29 | market would have taken £1,480
+- Rayo Vallecano v Malaga | Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | in 1.21 | out held to the result (plan rule) | to the final whistle | +£10.29 | market would have taken £1,480
+- Fakenham 14:15 (other place, runner 52951409) | Racing In-Running Place Lag | in 1.95 | out held to the result | to the result | +£1.49 | market would have taken £2
+- Fakenham 14:15 (place, runner 44495022) | Racing In-Running Place Lag | in 4.80 | out held to the result | to the result | +£1.97 | market would have taken £2
+- Fakenham 14:15 (place, runner 26725416) | Racing In-Running Place Lag | in 1.27 | out held to the result | to the result | -£0.54 | market would have taken £2
+- Fakenham 20th Dec 14:15 (place, runner 44495022) | Racing In-Running Place Lag, real speed | in 4.80 | out held to the result | to the result | +£1.97 | market would have taken £2
+- Fakenham 20th Dec 14:15 (place, runner 26725416) | Racing In-Running Place Lag, real speed | in 1.27 | out held to the result | to the result | -£0.54 | market would have taken £2
+- Lingfield 20th Dec 14:33 (other place, runner 6237219) | Racing In-Running Place Lag, real speed | in 2.00 | out held to the result | to the result | +£0.98 | market would have taken £1
+- FC Heidenheim v Braunschweig | Lay The Draw Out On Favourite Goal | in 4.60 | out 3.90 | 26 min | -£9.01 | market would have taken £295 | exit retried: -£1.51 against the price just before the suspension
+- Colchester v Fleetwood Town | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.31 | out held to the result (plan rule) | to the final whistle | +£7.60 | market would have taken £714
+- Lyon v Nancy | Back Over 2.5 Early Trade First Goal | in 1.74 | out 1.59 | 13 min | +£4.64 | market would have taken £349 | exit retried: +£17.24 against the price just before the suspension
+- Venezia v AC Monza | Staged First Goal | in 1.65 | out 1.19 | 1 min | +£6.40 | market would have taken £193 | exit retried: +£6.73 against the price just before the suspension
+- Venezia v AC Monza | Under 1.5 Time Decay Scalp | in 2.76 | out 8.60 | 7 min | -£33.95 | market would have taken £638 | exit retried: -£39.15 against the price just before the suspension
+- Sunderland v Crystal Palace | Under 1.5 Time Decay Scalp | in 2.32 | out 7.23 | 4 min | -£33.97 | market would have taken £517 | exit retried: -£35.30 against the price just before the suspension
+- Lingfield 20th Dec 15:03 (other place, runner 97560810) | Racing In-Running Place Lag, real speed | in 3.90 | out held to the result | to the result | +£2.94 | market would have taken £3
+- Lingfield 20th Dec 15:03 (other place, runner 6033813) | Racing In-Running Place Lag, real speed | in 2.04 | out held to the result | to the result | +£8.45 | market would have taken £9
+- Lingfield 20th Dec 15:03 (place, runner 4954916) | Racing In-Running Place Lag, real speed | in 3.30 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Lingfield 15:03 (other place, runner 97560810) | Racing In-Running Place Lag | in 3.90 | out held to the result | to the result | +£2.94 | market would have taken £3
+- Lingfield 15:03 (other place, runner 6033813) | Racing In-Running Place Lag | in 2.04 | out held to the result | to the result | +£8.45 | market would have taken £9
+- Lingfield 15:03 (place, runner 4954916) | Racing In-Running Place Lag | in 3.30 | out held to the result | to the result | +£1.96 | market would have taken £2
+- Fakenham 20th Dec 15:15 (place, runner 45128857) | Racing In-Running Place Lag, real speed | in 2.82 | out held to the result | to the result | -£9.30 | market would have taken £5
+- Fakenham 20th Dec 15:15 (place, runner 52480734) | Racing In-Running Place Lag, real speed | in 1.11 | out held to the result | to the result | +£2.00 | market would have taken £2
+- Fakenham 20th Dec 15:15 (place, runner 45128857) | Racing In-Running Place Lag | in 2.82 | out held to the result | to the result | -£9.30 | market would have taken £5
+- Fakenham 20th Dec 15:15 (place, runner 52480734) | Racing In-Running Place Lag | in 1.12 | out held to the result | to the result | +£1.50 | market would have taken £2
+- Lingfield 20th Dec 15:33 (place, runner 59725249) | Racing In-Running Place Lag | in 4.10 | out held to the result | to the result | -£3.10 | market would have taken £1
+- Lingfield 20th Dec 15:33 (place, runner 59725249) | Racing In-Running Place Lag, real speed | in 4.10 | out held to the result | to the result | -£3.10 | market would have taken £1
+- Rayo Vallecano v Malaga | Lay The Draw Out On Favourite Goal | in 4.90 | out 4.01 | 7 min | -£11.12 | market would have taken £859 | exit retried: -£7.86 against the price just before the suspension
+- Samsunspor v Gaziantep FK | Staged First Goal | in 1.57 | out 1.17 | 8 min | +£11.03 | market would have taken £675 | exit retried: +£12.67 against the price just before the suspension
+- Samsunspor v Gaziantep FK | Lay The Draw Out On Favourite Goal | in 3.80 | out 5.47 | 33 min | +£14.96 | market would have taken £142 | exit retried: +£22.84 against the price just before the suspension
+- Samsunspor v Gaziantep FK | Back Over 2.5 Early Trade First Goal | in 1.81 | out 1.80 | 32 min | +£0.35 | market would have taken £107 | exit retried: +£20.19 against the price just before the suspension
+- Cambuur Leeuwarden v FC Groningen | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.62 | out held to the result (plan rule) | to the final whistle | +£15.19 | market would have taken £2,014
+- Feyenoord v FC Twente | Lay The Draw Out On Favourite Goal | in 4.20 | out 4.10 | 12 min | -£1.22 | market would have taken £145 | exit retried: +£0.00 against the price just before the suspension
+- Lyon v Nancy | Lay The Draw Out On Favourite Goal | in 4.90 | out 3.53 | 16 min | -£19.50 | market would have taken £150 | exit retried: -£11.17 against the price just before the suspension
+- Venezia v AC Monza | Back Over 2.5 Early Trade First Goal | in 2.00 | out 1.77 | 25 min | +£6.41 | market would have taken £625 | exit retried: +£24.29 against the price just before the suspension
+- Sunderland v Crystal Palace | Back Over 2.5 Early Trade First Goal | in 2.36 | out 2.56 | 5 min | -£3.90 | market would have taken £2,225 | exit retried: -£3.07 against the price just before the suspension
+- Brighton v Ipswich | Staged First Goal | in 1.35 | out 1.12 | 16 min | +£9.91 | market would have taken £334 | exit retried: -£0.55 against the price just before the suspension
+- Brighton v Ipswich | Staged Over 2.5 At 10-20-30 | in 1.88 | out 1.53 | 16 min | +£3.71 | market would have taken £117 | exit retried: +£0.50 against the price just before the suspension
+- Brighton v Ipswich | Lay Under 2.5 Out At 60 | in 2.14 | out 2.78 | 17 min | +£11.26 | market would have taken £971 | exit retried: +£0.26 against the price just before the suspension
+- Nottm Forest v Everton | Staged First Goal | in 1.63 | out 2.04 | 13 min | -£3.22 | market would have taken £770 | exit retried: -£0.13 against the price just before the suspension
+- Nottm Forest v Everton | Back Over 2.5 Early Trade First Goal | in 2.28 | out 2.35 | 5 min | -£1.78 | market would have taken £2,914 | exit retried: -£0.91 against the price just before the suspension
+- Torino v Cagliari | Staged First Goal | in 1.83 | out 1.22 | 5 min | +£8.17 | market would have taken £163 | exit retried: +£8.69 against the price just before the suspension
+- Torino v Cagliari | Back Over 2.5 Early Trade First Goal | in 2.26 | out 2.00 | 36 min | +£6.37 | market would have taken £580 | exit retried: +£26.76 against the price just before the suspension
+- Freiburg v Stuttgart | Back Over 2.5 Early Trade First Goal | in 1.65 | out 1.47 | 18 min | +£6.10 | market would have taken £412 | exit retried: +£15.39 against the price just before the suspension
+- Freiburg v Stuttgart | Staged Over 2.5 At 10-20-30 | in 1.84 | out 1.47 | 5 min | +£4.15 | market would have taken £588 | exit retried: +£5.72 against the price just before the suspension
+- Olympiakos v Panaitolikos | Staged First Goal | in 1.22 | out 1.10 | 5 min | +£1.78 | market would have taken £1,261
+- Olympiakos v Panaitolikos | Lay Under 2.5 Out At 60 | in 2.42 | out 4.37 | 7 min | +£21.87 | market would have taken £241 | exit retried: +£25.86 against the price just before the suspension
+- Panathinaikos v Iraklis | Half-Time 0-0 Over 0.5 and 1.5 | in 1.15 | out held to the result (plan rule) | to the final whistle | +£3.67 | market would have taken £187
+- Panathinaikos v Iraklis | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.15 | out held to the result (plan rule) | to the final whistle | +£3.67 | market would have taken £187
+- Celta Vigo v Atletico Madrid | Staged First Goal | in 1.84 | out 1.34 | 28 min | +£12.19 | market would have taken £1,230
+- Celta Vigo v Atletico Madrid | Half-Time 0-0 Over 0.5 and 1.5 | in 1.33 | out held to the result (plan rule) | to the final whistle | +£8.09 | market would have taken £2,234
+- Celta Vigo v Atletico Madrid | Under 1.5 Time Decay Scalp | in 2.72 | out 2.22 | 11 min | +£10.97 | market would have taken £161 | exit retried: +£1.01 against the price just before the suspension
+- Celta Vigo v Atletico Madrid | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.33 | out held to the result (plan rule) | to the final whistle | +£8.09 | market would have taken £2,234
+- Palermo v Entella | Back Over 2.5 Early Trade First Goal | in 1.66 | out 1.44 | 20 min | +£7.68 | market would have taken £1,749 | exit retried: +£15.06 against the price just before the suspension
+- Palermo v Entella | Staged Over 2.5 At 10-20-30 | in 1.83 | out 1.48 | 5 min | +£3.86 | market would have taken £477 | exit retried: +£4.88 against the price just before the suspension
+- Celta Vigo v Atletico Madrid | Lay The Draw Out On Favourite Goal | in 3.55 | out 5.10 | 50 min | +£14.87 | market would have taken £594 | exit retried: +£0.67 against the price just before the suspension
+- Celta Vigo v Atletico Madrid | Back Over 2.5 Early Trade First Goal | in 2.30 | out 3.95 | 33 min | -£20.89 | market would have taken £1,868 | exit retried: -£0.38 against the price just before the suspension
+- Tenerife v Oviedo | Staged First Goal | in 1.80 | out 2.90 | 41 min | -£6.32 | market would have taken £563
+- Tenerife v Oviedo | Half-Time 0-0 Over 0.5 and 1.5 | in 1.42 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £351
+- Tenerife v Oviedo | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.42 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £351
+- Panathinaikos v Iraklis | Staged Over 2.5 At 10-20-30 | in 1.60 | out 1.76 | 10 min | -£1.17 | market would have taken £287 | exit retried: +£0.92 against the price just before the suspension
+- Panathinaikos v Iraklis | Lay Under 2.5 Out At 60 | in 2.30 | out 1.40 | 26 min | -£32.14 | market would have taken £263 | exit retried: -£1.16 against the price just before the suspension
+- Thun v Sion | Staged First Goal | in 1.29 | out 1.53 | 23 min | -£5.34 | market would have taken £124 | exit retried: +£0.00 against the price just before the suspension
+- Thun v Sion | Half-Time 0-0 Over 0.5 and 1.5 | in 1.37 | out held to the result (plan rule) | to the final whistle | -£21.82 | market would have taken £264
+- Thun v Sion | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.37 | out held to the result (plan rule) | to the final whistle | -£21.82 | market would have taken £264
+- Besiktas v Rizespor | Staged First Goal | in 1.31 | out 1.16 | 24 min | +£6.34 | market would have taken £138 | exit retried: +£15.01 against the price just before the suspension
+- Go Ahead Eagles v Ajax | Staged First Goal | in 1.37 | out 1.48 | 6 min | -£1.24 | market would have taken £213 | exit retried: +£0.00 against the price just before the suspension
+- Go Ahead Eagles v Ajax | Half-Time 0-0 Over 0.5 and 1.5 | in 1.12 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £5,037
+- Go Ahead Eagles v Ajax | Lay The Draw Out On Favourite Goal | in 4.70 | out 3.60 | 45 min | -£15.28 | market would have taken £384 | exit retried: +£0.00 against the price just before the suspension
+- Go Ahead Eagles v Ajax | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.12 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £5,037
+- Besiktas v Rizespor | Staged Over 2.5 At 10-20-30 | in 1.61 | out 1.84 | 34 min | -£4.73 | market would have taken £188 | exit retried: +£9.10 against the price just before the suspension
+- Besiktas v Rizespor | Lay Under 2.5 Out At 60 | in 2.44 | out 2.40 | 24 min | -£0.85 | market would have taken £191 | exit retried: +£26.86 against the price just before the suspension
 
 THE STACK, last 24 hours (per game: every plan's total, counted and watching apart; each trade once):
-- THE STACK, this game: Konyaspor v Eyupspor (2026-12-19): all plans -£39.28 (2 positions); counted +£10.72 (1); watching -£50.00 (1, not counted)
-- THE STACK, this game: Watford v Bolton (2026-12-19): all plans +£10.68 (1 position); counted +£10.68 (1); watching +£0.00 (0, not counted)
-- THE STACK, this game: Wolfsburg v Arminia Bielefeld (2026-12-19): all plans -£66.61 (4 positions); counted +£6.78 (2); watching -£73.39 (2, not counted)
-- THE STACK, this game: Millwall v Charlton (2026-12-19): all plans -£99.99 (4 positions); counted +£22.97 (1); watching -£122.96 (3, not counted)
-- THE STACK, this game: Sheff Wed v Luton (2026-12-19): all plans -£9.40 (2 positions); counted -£9.40 (2); watching +£0.00 (0, not counted)
-- THE STACK, this game: Brentford v Newcastle (2026-12-19): all plans +£42.22 (3 positions); counted +£25.43 (2); watching +£16.79 (1, not counted)
-- THE STACK, this game: Birmingham v West Ham (2026-12-19): all plans -£8.41 (3 positions); counted -£8.41 (3); watching +£0.00 (0, not counted)
-- THE STACK, this game: Swansea v Preston (2026-12-19): all plans -£147.85 (7 positions); counted -£14.45 (2); watching -£133.40 (5, not counted)
-- THE STACK, this game: Barnsley v Huddersfield (2026-12-19): all plans -£25.88 (1 position); counted -£25.88 (1); watching +£0.00 (0, not counted)
-- THE STACK, this game: Sevilla v Racing Santander (2026-12-19): all plans +£168.21 (3 positions); counted +£1.87 (1); watching +£166.34 (2, not counted)
-- THE STACK, this game: Basaksehir v Erzurum BB (2026-12-19): all plans -£170.11 (7 positions); counted -£44.51 (3); watching -£125.60 (4, not counted)
-- THE STACK, this game: Sabadell v Las Palmas (2026-12-19): all plans -£28.76 (5 positions); counted -£24.03 (4); watching -£4.73 (1, not counted)
-- THE STACK, this game: Brentford U21 v Crystal Palace U21 (2026-12-19): all plans +£4.90 (1 position); counted +£4.90 (1); watching +£0.00 (0, not counted)
-- THE STACK, this game: ACS Petrolul 52 v FC Voluntari (2026-12-19): all plans +£11.76 (1 position); counted +£11.76 (1); watching +£0.00 (0, not counted)
-- THE STACK, this game: LR Vicenza Virtus v Sudtirol (2026-12-19): all plans +£9.55 (1 position); counted +£9.55 (1); watching +£0.00 (0, not counted)
-- THE STACK, this game: Padova v Cesena (2026-12-19): all plans -£5.20 (1 position); counted -£5.20 (1); watching +£0.00 (0, not counted)
-- THE STACK, this game: Sassuolo v Parma (2026-12-19): all plans +£53.21 (7 positions); counted -£12.49 (3); watching +£65.70 (4, not counted)
-- THE STACK, this game: Burnley v Stoke (2026-12-19): all plans -£9.45 (1 position); counted -£9.45 (1); watching +£0.00 (0, not counted)
-- THE STACK, this game: Augsburg v Paderborn (2026-12-19): all plans -£49.55 (3 positions); counted +£0.00 (0); watching -£49.55 (3, not counted)
-- THE STACK, this game: Elversberg v Hamburger SV (2026-12-19): all plans -£160.13 (10 positions); counted +£14.43 (5); watching -£174.56 (5, not counted)
-- THE STACK, this game: Leverkusen v Eintracht Frankfurt (2026-12-19): all plans +£22.72 (2 positions); counted +£8.75 (1); watching +£13.97 (1, not counted)
-- THE STACK, this game: Man City v Hull (2026-12-19): all plans -£38.51 (3 positions); counted -£38.51 (3); watching +£0.00 (0, not counted)
-- THE STACK, this game: Dundee Utd v Kilmarnock (2026-12-19): all plans -£20.35 (1 position); counted -£20.35 (1); watching +£0.00 (0, not counted)
-- THE STACK, this game: Blackpool v Burton Albion (2026-12-19): all plans -£170.03 (5 positions); counted -£151.11 (4); watching -£18.92 (1, not counted)
-- THE STACK, this game: Southampton v Blackburn (2026-12-19): all plans +£6.09 (3 positions); counted +£7.66 (2); watching -£1.57 (1, not counted)
-- THE STACK, this game: Wrexham v QPR (2026-12-19): all plans +£41.83 (3 positions); counted +£3.12 (2); watching +£38.71 (1, not counted)
-- THE STACK, this game: Middlesbrough v Portsmouth (2026-12-19): all plans -£119.36 (7 positions); counted +£3.97 (3); watching -£123.33 (4, not counted)
-- THE STACK, this game: Gillingham v Cheltenham (2026-12-19): all plans -£17.89 (1 position); counted -£17.89 (1); watching +£0.00 (0, not counted)
-- THE STACK, this game: Derby v Lincoln (2026-12-19): all plans +£44.20 (2 positions); counted +£44.20 (2); watching +£0.00 (0, not counted)
-- THE STACK, this game: Bournemouth v Coventry (2026-12-19): all plans -£26.98 (5 positions); counted -£57.36 (4); watching +£30.38 (1, not counted)
-- THE STACK, this game: Wigan v Peterborough (2026-12-19): all plans -£68.39 (4 positions); counted -£8.41 (1); watching -£59.98 (3, not counted)
-- THE STACK, this game: Leeds v Fulham (2026-12-19): all plans +£123.07 (7 positions); counted +£33.85 (4); watching +£89.22 (3, not counted)
-- THE STACK, this game: Valencia v Espanyol (2026-12-19): all plans -£30.70 (2 positions); counted +£19.30 (1); watching -£50.00 (1, not counted)
-- THE STACK, this game: Excelsior v AZ Alkmaar (2026-12-19): all plans +£65.32 (3 positions); counted -£3.28 (2); watching +£68.60 (1, not counted)
 - THE STACK, this game: Galatasaray v Alanyaspor (2026-12-19): all plans +£59.77 (2 positions); counted +£0.00 (0); watching +£59.77 (2, not counted)
 - THE STACK, this game: AC Milan v Como (2026-12-19): all plans -£147.44 (5 positions); counted -£22.44 (2); watching -£125.00 (3, not counted)
 - THE STACK, this game: RB Leipzig v Dortmund (2026-12-19): all plans +£53.65 (2 positions); counted +£0.00 (0); watching +£53.65 (2, not counted)
@@ -199,61 +268,90 @@ THE STACK, last 24 hours (per game: every plan's total, counted and watching apa
 - THE STACK, this game: Almeria v Valladolid (2026-12-19): all plans -£10.32 (2 positions); counted +£12.21 (1); watching -£22.53 (1, not counted)
 - THE STACK, this game: Arouca v Casa Pia (2026-12-19): all plans -£152.80 (4 positions); counted -£2.80 (1); watching -£150.00 (3, not counted)
 - THE STACK, this game: Adelaide United v Newcastle Jets (2026-12-20): all plans +£3.18 (1 position); counted +£3.18 (1); watching +£0.00 (0, not counted)
-THE STACK (frozen book, six legs, record from 20 Dec 2026): 1 games on 1 days of 30 on 5 for the gate; counted +£3.18 over 1 games (+£3.18 a game, 100% up); with watching legs +£3.18 (+£3.18 a game); worst game +£3.18; bank version (0.5% a leg) +£0.62.
+- THE STACK, this game: Vizela v Penafiel (2026-12-20): all plans +£21.07 (1 position); counted +£21.07 (1); watching +£0.00 (0, not counted)
+- THE STACK, this game: NEC Nijmegen v ADO Den Haag (2026-12-20): all plans -£14.08 (3 positions); counted +£2.74 (1); watching -£16.82 (2, not counted)
+- THE STACK, this game: Fiorentina v Bologna (2026-12-20): all plans +£426.12 (4 positions); counted +£15.40 (1); watching +£410.72 (3, not counted)
+- THE STACK, this game: Man City (W) v Everton (W) (2026-12-20): all plans +£6.86 (1 position); counted +£6.86 (1); watching +£0.00 (0, not counted)
+- THE STACK, this game: Aberdeen v Celtic (2026-12-20): all plans +£32.19 (3 positions); counted +£5.73 (2); watching +£26.46 (1, not counted)
+- THE STACK, this game: FC Heidenheim v Braunschweig (2026-12-20): all plans -£24.16 (4 positions); counted -£3.17 (3); watching -£20.99 (1, not counted)
+- THE STACK, this game: Colchester v Fleetwood Town (2026-12-20): all plans +£7.60 (1 position); counted +£7.60 (1); watching +£0.00 (0, not counted)
+- THE STACK, this game: FC Vaduz v Lugano (2026-12-20): all plans +£14.46 (1 position); counted +£0.00 (0); watching +£14.46 (1, not counted)
+- THE STACK, this game: Rayo Vallecano v Malaga (2026-12-20): all plans -£5.94 (4 positions); counted +£10.06 (3); watching -£16.00 (1, not counted)
+- THE STACK, this game: Samsunspor v Gaziantep FK (2026-12-20): all plans +£110.93 (5 positions); counted +£26.34 (3); watching +£84.59 (2, not counted)
+- THE STACK, this game: Cambuur Leeuwarden v FC Groningen (2026-12-20): all plans +£15.19 (1 position); counted +£15.19 (1); watching +£0.00 (0, not counted)
+- THE STACK, this game: Feyenoord v FC Twente (2026-12-20): all plans -£2.23 (3 positions); counted -£1.22 (1); watching -£1.01 (2, not counted)
+- THE STACK, this game: Lyon v Nancy (2026-12-20): all plans -£0.81 (4 positions); counted -£14.86 (2); watching +£14.05 (2, not counted)
+- THE STACK, this game: Brighton v Ipswich (2026-12-20): all plans +£24.88 (3 positions); counted +£24.88 (3); watching +£0.00 (0, not counted)
+- THE STACK, this game: Venezia v AC Monza (2026-12-20): all plans -£17.74 (7 positions); counted -£21.14 (3); watching +£3.40 (4, not counted)
+- THE STACK, this game: Torino v Cagliari (2026-12-20): all plans -£35.46 (4 positions); counted +£14.54 (2); watching -£50.00 (2, not counted)
+- THE STACK, this game: Sunderland v Crystal Palace (2026-12-20): all plans +£52.29 (3 positions); counted -£37.87 (2); watching +£90.16 (1, not counted)
+- THE STACK, this game: Nottm Forest v Everton (2026-12-20): all plans -£105.00 (4 positions); counted -£5.00 (2); watching -£100.00 (2, not counted)
+- THE STACK, this game: Rangers v Hearts (2026-12-20): all plans +£9.86 (1 position); counted +£0.00 (0); watching +£9.86 (1, not counted)
+- THE STACK, this game: Olympiakos v Panaitolikos (2026-12-20): all plans +£23.65 (2 positions); counted +£23.65 (2); watching +£0.00 (0, not counted)
+- THE STACK, this game: Freiburg v Stuttgart (2026-12-20): all plans -£10.64 (4 positions); counted +£10.25 (2); watching -£20.89 (2, not counted)
+- THE STACK, this game: Palermo v Entella (2026-12-20): all plans +£11.54 (2 positions); counted +£11.54 (2); watching +£0.00 (0, not counted)
+- THE STACK, this game: Celta Vigo v Atletico Madrid (2026-12-20): all plans +£75.19 (8 positions); counted +£25.23 (5); watching +£49.96 (3, not counted)
+- THE STACK, this game: Tenerife v Oviedo (2026-12-20): all plans -£52.69 (4 positions); counted -£31.32 (2); watching -£21.37 (2, not counted)
+- THE STACK, this game: Panathinaikos v Iraklis (2026-12-20): all plans +£147.25 (4 positions); counted -£29.64 (3); watching +£176.89 (1, not counted)
+- THE STACK, this game: Thun v Sion (2026-12-20): all plans -£53.56 (4 positions); counted -£27.16 (2); watching -£26.40 (2, not counted)
+- THE STACK, this game: Go Ahead Eagles v Ajax (2026-12-20): all plans -£66.52 (4 positions); counted -£41.52 (3); watching -£25.00 (1, not counted)
+- THE STACK, this game: Besiktas v Rizespor (2026-12-20): all plans +£0.76 (3 positions); counted +£0.76 (3); watching +£0.00 (0, not counted)
+THE STACK (frozen book, six legs, record from 20 Dec 2026): 22 games on 1 days of 30 on 5 for the gate; counted -£4.36 over 21 games (-£0.21 a game, 71% up); with watching legs +£1.14 (+£0.05 a game); worst game -£51.29; bank version (0.5% a leg) +£1.20.
 
 LEARNING LOOP (874), Sun 20 Dec 04:45 UTC: 9 lessons, 1196 game-scores in all (766 new tonight); no new plan tonight (none cleared its luck line on unlocked games)
 
 Plans (trades of 100 | profit per game | win rate | worst loss):
-- Staged First Goal: 38 of 100 | +£1.75 a game | 55% | worst -£12.11 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 38 of 30, days 4 of 5; no clear honest replay, so it still needs the full 100: 38 of 100
+- Staged First Goal: 51 of 100 | +£2.26 a game | 59% | worst -£12.11 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 51 of 30, days 5 of 5; no clear honest replay, so it still needs the full 100: 51 of 100
 - Half-Time 0-2 Home Favourite Over 3.5: 1 of 100 | -£50.00 a game | 0% | worst -£50.00 | new gate (33): honest past replay: none; live honest paper: 1 of 30, days 1 of 5; no clear honest replay, so it still needs the full 100: 1 of 100
-- Half-Time 1-1 Home Favourite Over 2.5: 4 of 100 | -£4.78 a game | 75% | worst -£50.00 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 4 of 30, days 2 of 5; no clear honest replay, so it still needs the full 100: 4 of 100
-- Half-Time 0-0 Over 0.5 and 1.5: 10 of 100 | +£12.44 a game | 70% | worst -£25.00 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 10 of 30, days 3 of 5; no clear honest replay, so it still needs the full 100: 10 of 100
+- Half-Time 1-1 Home Favourite Over 2.5: 5 of 100 | -£1.77 a game | 80% | worst -£50.00 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 5 of 30, days 3 of 5; no clear honest replay, so it still needs the full 100: 5 of 100
+- Half-Time 0-0 Over 0.5 and 1.5: 15 of 100 | +£4.29 a game | 60% | worst -£25.00 | in a trade now | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 15 of 30, days 4 of 5; no clear honest replay, so it still needs the full 100: 15 of 100
 - Half-Time 0-2 Home Favourite Over 3.5 (10k floor): 1 of 100 | -£50.00 a game | 0% | worst -£50.00 | new gate (33): honest past replay: none; live honest paper: 1 of 30, days 1 of 5; no clear honest replay, so it still needs the full 100: 1 of 100
-- Half-Time 1-1 Home Favourite Over 2.5 (10k floor): 7 of 100 | +£1.26 a game | 86% | worst -£50.00 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 7 of 30, days 2 of 5; no clear honest replay, so it still needs the full 100: 7 of 100
-- Half-Time 0-0 Over 0.5 and 1.5 (10k floor): 24 of 100 | +£4.68 a game | 71% | worst -£25.00 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 24 of 30, days 4 of 5; no clear honest replay, so it still needs the full 100: 24 of 100
-- Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time): 4 of 100 | -£4.78 a game | 75% | worst -£50.00 | new gate (33): honest past replay: none; live honest paper: 4 of 30, days 2 of 5; no clear honest replay, so it still needs the full 100: 4 of 100
+- Half-Time 1-1 Home Favourite Over 2.5 (10k floor): 10 of 100 | +£4.70 a game | 90% | worst -£50.00 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 10 of 30, days 3 of 5; no clear honest replay, so it still needs the full 100: 10 of 100
+- Half-Time 0-0 Over 0.5 and 1.5 (10k floor): 31 of 100 | +£2.42 a game | 68% | worst -£25.00 | in a trade now | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 31 of 30, days 4 of 5; no clear honest replay, so it still needs the full 100: 31 of 100
+- Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time): 5 of 100 | -£1.77 a game | 80% | worst -£50.00 | new gate (33): honest past replay: none; live honest paper: 5 of 30, days 3 of 5; no clear honest replay, so it still needs the full 100: 5 of 100
 - Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time): 1 of 100 | -£50.00 a game | 0% | worst -£50.00 | new gate (33): honest past replay: none; live honest paper: 1 of 30, days 1 of 5; no clear honest replay, so it still needs the full 100: 1 of 100
-- Lay The Draw Out On Favourite Goal: 21 of 100 | -£10.88 a game | 10% | worst -£61.65 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 21 of 30, days 4 of 5; no clear honest replay, so it still needs the full 100: 21 of 100
-- Back Over 2.5 Early Trade First Goal: 50 of 100 | -£2.44 a game | 40% | worst -£22.70 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 50 of 30, days 4 of 5; no clear honest replay, so it still needs the full 100: 50 of 100
-- Under 1.5 Time Decay Scalp: 3 of 100 | +£10.16 a game | 100% | worst +£10.09 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 3 of 30, days 2 of 5; no clear honest replay, so it still needs the full 100: 3 of 100
-- Staged Over 2.5 At 10-20-30: 14 of 100 | -£1.04 a game | 50% | worst -£10.04 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 14 of 30, days 4 of 5; no clear honest replay, so it still needs the full 100: 14 of 100
-- Lay Under 2.5 Out At 60: 7 of 100 | -£3.58 a game | 43% | worst -£29.26 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 7 of 30, days 4 of 5; no clear honest replay, so it still needs the full 100: 7 of 100
-- Racing In-Running Place Lag: 100 of 100 | +£0.77 a game | 65% | worst -£49.98 | new gate (33): honest past replay: clear; live honest paper: 101 of 30, days 4 of 5; not ready: 1 more days
-- TRADING, no trade yet: Lay Correct Score 0-0, Racing In-Running Place Lag, real speed (needs no goal reading; the first goal is seen in 96.5% of 282 busy games (at or above 95%))
+- Lay The Draw Out On Favourite Goal: 28 of 100 | -£9.10 a game | 14% | worst -£61.65 | in a trade now | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 28 of 30, days 5 of 5; no clear honest replay, so it still needs the full 100: 28 of 100
+- Back Over 2.5 Early Trade First Goal: 61 of 100 | -£1.49 a game | 46% | worst -£22.70 | in a trade now | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 61 of 30, days 5 of 5; no clear honest replay, so it still needs the full 100: 61 of 100
+- Under 1.5 Time Decay Scalp: 6 of 100 | -£4.41 a game | 67% | worst -£33.97 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 6 of 30, days 3 of 5; no clear honest replay, so it still needs the full 100: 6 of 100
+- Staged Over 2.5 At 10-20-30: 22 of 100 | -£0.14 a game | 55% | worst -£10.04 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 22 of 30, days 5 of 5; no clear honest replay, so it still needs the full 100: 22 of 100
+- Lay Under 2.5 Out At 60: 11 of 100 | -£2.26 a game | 45% | worst -£32.14 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 11 of 30, days 5 of 5; no clear honest replay, so it still needs the full 100: 11 of 100
+- Racing In-Running Place Lag: 100 of 100 | +£0.77 a game | 65% | worst -£49.98 | new gate (33): honest past replay: clear; live honest paper: 121 of 30, days 5 of 5; **Ready for Peter's decision**
+- Racing In-Running Place Lag, real speed: 20 of 100 | +£2.67 a game | 70% | worst -£9.30 | new gate (33): honest past replay: none; live honest paper: 20 of 30, days 1 of 5; no clear honest replay, so it still needs the full 100: 20 of 100
+- TRADING, no trade yet: Lay Correct Score 0-0 (the first goal is seen in 96.5% of 282 busy games (at or above 95%))
 - WATCHING, needs every goal with its side: Home Gains, Serie A Home Lay 4.0-4.9, Back Favourite Out At 60, Back Over 2.5 At 65 When 1-1, Lay Over 3.5 At 65 When Away Leads 2-1, Back The Away Outsider At 15 When 0-0 Home Favourite (that reading agrees 95.1% of 61 new-subscription games, needs above 95%)
 - WATCHING, needs every goal with its side and goals so far at a minute: Second-Half Goal Over 0.5 At 60, Late Goal 80 Next Line, Back The Draw At 80 When 2-2 (that reading agrees 95.1% of 61 new-subscription games, needs above 95%)
 - WATCHING, needs goals so far at a minute: Late Goal 78 (that reading agrees 94.9% of 294, under 95%)
 - WATCHING, needs the half-time score with sides and goals so far at a minute: Second-Half Goals After 55 (that reading agrees 94.9% of 294, under 95%)
 - WAITING, engine not built: Racing Pre-Off Scalp, Racing Back-To-Lay Front-Runner, Tennis Back The Break-Down Server, Live Judgement Fixed Rule
 - Back Favourite Trade First Goal: 42 of 100, LEFT: 2 standard errors below zero
-- Racing In-Running Place Lag: 100 of 100, judged on its first 100: up £77.31 after commission; tests not met: first 50 (-42.04); clear of luck (average £+0.77 a bet less 2 x £1.16 = £-1.55, needs above £0); 1 since
+- Racing In-Running Place Lag: 100 of 100, judged on its first 100: up £77.31 after commission; tests not met: first 50 (-42.04); clear of luck (average £+0.77 a bet less 2 x £1.16 = £-1.55, needs above £0); 21 since
 
-New paper proof gate (849; Peter, 18 Dec 2026 05:26): a plan reaches Peter when its honest replay on past data it was not chosen on is clear (up overall and in each half, clear of its luck line, golden orders 18+ of 20) AND 30 live honest paper trades on 5+ separate days are up and in line with it. Plans ready for Peter's decision on that route today: 0. A plan with no clear honest past replay still needs the full 100.
+New paper proof gate (849; Peter, 18 Dec 2026 05:26): a plan reaches Peter when its honest replay on past data it was not chosen on is clear (up overall and in each half, clear of its luck line, golden orders 18+ of 20) AND 30 live honest paper trades on 5+ separate days are up and in line with it. Plans ready for Peter's decision on that route today: 1. A plan with no clear honest past replay still needs the full 100.
 
 Trades a week, date to 30 (new gate) and date to 100 (forward once a plan has 7 days of counted trades; replay before that, never counted):
 | plan | now | trades a week | from | honest past replay | date to 30 on 5 days | date to 100 |
 |---|---|---|---|---|---|---|
-| Back Over 2.5 Early Trade First Goal | TRADING (50 counted) | 4.7 | tape replay 26 in 39 days | not clear | 21 Dec 2026 (counts only once a replay clears) | 05 Mar 2027 |
-| Half-Time 0-0 Over 0.5 and 1.5 | TRADING (10 counted) | 1.8 | tape replay 11 in 43 days | not clear | 08 Mar 2027 (counts only once a replay clears) | 07 Dec 2027 |
-| Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | TRADING (24 counted) | 2.9 | tape replay 18 in 43 days | not clear | 03 Jan 2027 (counts only once a replay clears) | 20 Jun 2027 |
+| Back Over 2.5 Early Trade First Goal | TRADING (61 counted) | 4.7 | tape replay 26 in 39 days | not clear | reached (counts only once a replay clears) | 17 Feb 2027 |
+| Half-Time 0-0 Over 0.5 and 1.5 | TRADING (15 counted) | 1.8 | tape replay 11 in 43 days | not clear | 17 Feb 2027 (counts only once a replay clears) | 18 Nov 2027 |
+| Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | TRADING (31 counted) | 2.9 | tape replay 18 in 43 days | not clear | 21 Dec 2026 (counts only once a replay clears) | 03 Jun 2027 |
 | Half-Time 0-2 Home Favourite Over 3.5 | TRADING (1 counted) | 0.0 | tape replay 0 in 43 days | none | no rate yet (counts only once a replay clears) | no rate yet |
 | Half-Time 0-2 Home Favourite Over 3.5 (10k floor) | TRADING (1 counted) | 0.0 | tape replay 0 in 43 days | none | no rate yet (counts only once a replay clears) | no rate yet |
-| Half-Time 1-1 Home Favourite Over 2.5 | TRADING (4 counted) | 1.6 | tape replay 10 in 43 days | not clear | 11 Apr 2027 (counts only once a replay clears) | 05 Feb 2028 |
-| Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | TRADING (7 counted) | 1.8 | tape replay 11 in 43 days | not clear | 20 Mar 2027 (counts only once a replay clears) | 19 Dec 2027 |
+| Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time) | TRADING (1 counted) | - | no replay yet | none | no rate yet (counts only once a replay clears) | no rate yet |
+| Half-Time 1-1 Home Favourite Over 2.5 | TRADING (5 counted) | 1.6 | tape replay 10 in 43 days | not clear | 07 Apr 2027 (counts only once a replay clears) | 01 Feb 2028 |
+| Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | TRADING (10 counted) | 1.8 | tape replay 11 in 43 days | not clear | 08 Mar 2027 (counts only once a replay clears) | 07 Dec 2027 |
+| Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | TRADING (5 counted) | - | no replay yet | none | no rate yet (counts only once a replay clears) | no rate yet |
 | Lay Correct Score 0-0 | TRADING | - | no replay yet | none | no rate yet (counts only once a replay clears) | no rate yet |
-| Lay The Draw Out On Favourite Goal | TRADING (21 counted) | 39.3 | tape replay 219 in 39 days | not clear | 22 Dec 2026 (counts only once a replay clears) | 03 Jan 2027 |
-| Lay Under 2.5 Out At 60 | TRADING (7 counted) | 8.4 | tape replay 47 in 39 days | not clear | 08 Jan 2027 (counts only once a replay clears) | 07 Mar 2027 |
-| Racing In-Running Place Lag | TRADING (101 counted) | 166.5 | honest replay 333 in 14 days | clear | 21 Dec 2026 | reached |
-| Racing In-Running Place Lag, real speed | TRADING | - | no replay yet | none | no rate yet (counts only once a replay clears) | no rate yet |
-| Staged First Goal | TRADING (38 counted) | 6.6 | tape replay 37 in 39 days | not clear | 21 Dec 2026 (counts only once a replay clears) | 23 Feb 2027 |
-| Staged Over 2.5 At 10-20-30 | TRADING (14 counted) | 30.2 | tape replay 168 in 39 days | not clear | 24 Dec 2026 (counts only once a replay clears) | 09 Jan 2027 |
-| Under 1.5 Time Decay Scalp | TRADING (3 counted) | 0.5 | tape replay 3 in 39 days | not clear | 06 Dec 2027 (counts only once a replay clears) | 03 Jun 2030 |
+| Lay The Draw Out On Favourite Goal | TRADING (28 counted) | 39.3 | tape replay 219 in 39 days | not clear | 21 Dec 2026 (counts only once a replay clears) | 02 Jan 2027 |
+| Lay Under 2.5 Out At 60 | TRADING (11 counted) | 8.4 | tape replay 47 in 39 days | not clear | 05 Jan 2027 (counts only once a replay clears) | 04 Mar 2027 |
+| Racing In-Running Place Lag | TRADING (121 counted) | 166.5 | honest replay 333 in 14 days | clear | reached | reached |
+| Racing In-Running Place Lag, real speed | TRADING (20 counted) | - | no replay yet | none | no rate yet (counts only once a replay clears) | no rate yet |
+| Staged First Goal | TRADING (51 counted) | 6.6 | tape replay 37 in 39 days | not clear | reached (counts only once a replay clears) | 10 Feb 2027 |
+| Staged Over 2.5 At 10-20-30 | TRADING (22 counted) | 30.2 | tape replay 168 in 39 days | not clear | 22 Dec 2026 (counts only once a replay clears) | 07 Jan 2027 |
+| Under 1.5 Time Decay Scalp | TRADING (6 counted) | 0.5 | tape replay 3 in 39 days | not clear | 28 Oct 2027 (counts only once a replay clears) | 25 Apr 2030 |
 | Back Favourite Out At 60 | WATCHING | 24.4 | tape replay 136 in 39 days | not clear | never while watching | never while watching |
 | Back Over 2.5 At 65 When 1-1 | WATCHING | 1.6 | tape replay 9 in 39 days | not clear | never while watching | never while watching |
 | Back The Away Outsider At 15 When 0-0 Home Favourite | WATCHING | - | no replay yet | none | never while watching | never while watching |
 | Back The Draw At 80 When 2-2 | WATCHING | 2.5 | tape replay 14 in 39 days | not clear | never while watching | never while watching |
-| Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time) | WATCHING (1 counted) | - | no replay yet | none | never while watching | never while watching |
-| Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | WATCHING (4 counted) | - | no replay yet | none | never while watching | never while watching |
 | Home Gains | WATCHING | 12.0 | tape replay 67 in 39 days | not clear | never while watching | never while watching |
 | Late Goal 78 | WATCHING | 23.7 | tape replay 132 in 39 days | not clear | never while watching | never while watching |
 | Late Goal 80 Next Line | WATCHING | 14.7 | tape replay 82 in 39 days | not clear | never while watching | never while watching |
@@ -329,6 +427,10 @@ Chosen by builder, plans now TRADING (change any of these as a new plan):
 - Half-Time 1-1 Home Favourite Over 2.5 (10k floor), entry moment: during the half-time break, first price seen
 - Half-Time 0-0 Over 0.5 and 1.5 (10k floor), split: half the stake on each line
 - Half-Time 0-0 Over 0.5 and 1.5 (10k floor), exit: none written: held to the result
+- Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time), exit: none written: held to the result (one more goal wins it)
+- Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time), entry moment: during the half-time break, first price seen
+- Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time), exit: none written: held to the result (Over 3.5 wins once two more goals go in)
+- Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time), entry moment: during the half-time break (the quiet spell in match odds), first price seen
 - Under 1.5 Time Decay Scalp, time limit: out at 45 minutes if the target is not reached
 - Lay Under 2.5 Out At 60, entry minute: at 20 minutes (tried for the 3 minutes after), only if the price is in the band (the proposal gave the band, not the minute)
 - Racing In-Running Place Lag, reading of "out 20%": as research coded it: win mid (both sides quoted, lay/back at most 1.3) now at least 1/(1-0.20) = 1.25 times its value 2 s earlier, on a 0.2 s clock
@@ -350,21 +452,21 @@ Chosen by builder, plans now TRADING (change any of these as a new plan):
 - Racing In-Running Place Lag, real speed, dead heats: settled as Betfair settles; the replay does not apply dead-heat reductions
 - Racing In-Running Place Lag, real speed, more than one horse per race: allowed (research did), one bet per horse
 
-Watching only, not counted (69 in the last 24 hours; 167 in all, -£1,070.79):
-- Burgos v Girona | Second-Half Goals After 55 | in 2.41 | out held to the result (plan rule) | to the final whistle | +£69.09 | market would have taken £136
-- RB Leipzig v Dortmund | Late Goal 78 | in 1.77 | out held to the result (plan rule) | to the final whistle | +£18.86 | market would have taken £245
-- RB Leipzig v Dortmund | Late Goal 80 Next Line | in 1.71 | out exit due, never matched (market did not reopen before settling) | to the final whistle | +£34.79 | market would have taken £740 | exit retried: +£24.86 against the price just before the suspension
-- Liverpool v Tottenham | Second-Half Goal Over 0.5 At 60 | in 1.32 | out exit due, never matched (market did not reopen before settling) | to the final whistle | +£15.68 | market would have taken £191 | exit retried: +£36.80 against the price just before the suspension
-- Liverpool v Tottenham | Back Over 2.5 At 65 When 1-1 | in 1.42 | out held to the result (plan rule) | to the final whistle | +£20.58 | market would have taken £3,232
-- Burgos v Girona | Late Goal 78 | in 2.10 | out held to the result (plan rule) | to the final whistle | +£26.95 | market would have taken £333
-- Fortuna Sittard v Sparta Rotterdam | Late Goal 78 | in 2.32 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £195
-- Fortuna Sittard v Sparta Rotterdam | Late Goal 80 Next Line | in 2.28 | out exit due, never matched (market did not reopen before settling) | to the final whistle | -£50.00 | market would have taken £379 | exit retried: -£2.07 against the price just before the suspension
-- Roma v Juventus | Late Goal 78 | in 4.84 | out held to the result (plan rule) | to the final whistle | +£1.46 | market would have taken £136
-- LA ST Pierre De Milizac v Paris St-G | Late Goal 78 | in 1.54 | out held to the result (plan rule) | to the final whistle | +£13.23 | market would have taken £227
-- Barcelona v Real Sociedad | Late Goal 78 | in 4.38 | out held to the result (plan rule) | to the final whistle | -£50.00 | market would have taken £165
-- Almeria v Valladolid | Home Gains | in 2.02 | out 3.68 | 10 min | -£22.53 | market would have taken £1,133 | exit retried: -£18.86 against the price just before the suspension
-- Arouca v Casa Pia | Second-Half Goals After 55 | in 2.21 | out held to the result (plan rule) | to the final whistle | -£50.00 | market would have taken £129
-- Arouca v Casa Pia | Second-Half Goal Over 0.5 At 60 | in 1.51 | out exit due, never matched (market did not reopen before settling) | to the final whistle | -£50.00 | market would have taken £583 | exit retried: -£2.10 against the price just before the suspension
-- Arouca v Casa Pia | Late Goal 80 Next Line | in 2.54 | out exit due, never matched (market did not reopen before settling) | to the final whistle | -£50.00 | market would have taken £425 | exit retried: -£3.53 against the price just before the suspension
+Watching only, not counted (57 in the last 24 hours; 203 in all, -£488.72):
+- Sunderland v Crystal Palace | Late Goal 80 Next Line | in 2.84 | out exit due, never matched (market did not reopen before settling) | to the final whistle | +£90.16 | market would have taken £892 | exit retried: +£133.65 against the price just before the suspension
+- Nottm Forest v Everton | Late Goal 78 | in 6.41 | out held to the result (plan rule) | to the final whistle | -£50.00 | market would have taken £186
+- Nottm Forest v Everton | Late Goal 80 Next Line | in 2.58 | out exit due, never matched (market did not reopen before settling) | to the final whistle | -£50.00 | market would have taken £851 | exit retried: -£3.58 against the price just before the suspension
+- Freiburg v Stuttgart | Late Goal 80 Next Line | in 2.52 | out 5.82 | 8 min | -£29.21 | market would have taken £1,243 | exit retried: -£3.44 against the price just before the suspension
+- Rangers v Hearts | Back Favourite Out At 60 | in 1.58 | out 1.32 | 18 min | +£9.86 | market would have taken £1,136 | exit retried: +£10.99 against the price just before the suspension
+- Freiburg v Stuttgart | Late Goal 78 | in 6.18 | out held to the result (plan rule) | to the final whistle | +£8.32 | market would have taken £147
+- Celta Vigo v Atletico Madrid | Late Goal 80 Next Line | in 2.80 | out exit due, never matched (market did not reopen before settling) | to the final whistle | +£88.20 | market would have taken £138 | exit retried: +£96.92 against the price just before the suspension
+- Thun v Sion | Second-Half Goal Over 0.5 At 60 | in 1.28 | out 1.32 | 1 min | -£1.40 | market would have taken £106 | exit retried: +£0.12 against the price just before the suspension
+- Celta Vigo v Atletico Madrid | Second-Half Goals After 55 | in 2.42 | out held to the result (plan rule) | to the final whistle | -£13.24 | market would have taken £243
+- Celta Vigo v Atletico Madrid | Late Goal 78 | in 12.00 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £108
+- Tenerife v Oviedo | Second-Half Goal Over 0.5 At 60 | in 1.68 | out 2.80 | 21 min | -£19.97 | market would have taken £411 | exit retried: -£0.63 against the price just before the suspension
+- Tenerife v Oviedo | Late Goal 80 Next Line | in 2.72 | out 2.80 | 1 min | -£1.40 | market would have taken £1,050 | exit retried: -£1.03 against the price just before the suspension
+- Panathinaikos v Iraklis | Late Goal 78 | in 4.61 | out held to the result (plan rule) | to the final whistle | +£176.89 | market would have taken £170
+- Thun v Sion | Late Goal 78 | in 5.90 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £104
+- Go Ahead Eagles v Ajax | Late Goal 78 | in 2.12 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £1,334
 
 Back-test on the tape 2026-12-03 to 2026-12-13 (never counts toward the 100): Home Gains 20 trades +£7.58 a trade; Late Goal 78 121 trades -£7.95 a trade; Late Goal 80 Next Line 49 trades -£6.15 a trade; Lay The Draw Out On Favourite Goal 68 trades +£2.08 a trade; Staged Over 2.5 At 10-20-30 55 trades -£0.82 a trade; Back Favourite Out At 60 55 trades -£0.25 a trade; Second-Half Goal Over 0.5 At 60 44 trades -£0.06 a trade; Serie A Home Lay 4.0-4.9 1 trades -£75.74 a trade; Half-Time 1-1 Home Favourite Over 2.5 9 trades -£4.14 a trade; Lay Under 2.5 Out At 60 18 trades -£1.36 a trade; Staged First Goal 68 trades -£1.89 a trade; Under 1.5 Time Decay Scalp 5 trades +£4.82 a trade; Half-Time 0-0 Over 0.5 and 1.5 10 trades -£1.11 a trade.
