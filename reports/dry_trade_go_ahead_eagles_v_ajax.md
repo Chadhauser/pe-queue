@@ -4,7 +4,90 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:42 UK):** Go Ahead Eagles 0 Ajax 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.10-1.62, the market's 1.21-2.23. The live trader: 5 positions on this game (4 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.45, both ways -£5.63. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 17:50 UK)
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 4 times; the shadows stood aside each time.
+**Final:** Go Ahead Eagles 0 Ajax 0 (Betfair's Correct Score at the last look: 0-0). Goals at minutes: none.
+**Our expected goals v the score v the market:** ours 1.10-1.62 (total 2.72), the market's 1.21-2.23 (total 3.44), real goals 0-0 (0). Ours was nearer the real total in this one game.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Go Ahead Eagles v Ajax, Staged First Goal, in 1.37, out 1.48, 6.0 min, -£1.24, market would take £213
+- Go Ahead Eagles v Ajax, Half-Time 0-0 Over 0.5 and 1.5, in 1.12, out held to the result (plan rule), None min, -£25.00, market would take £5,037
+- Go Ahead Eagles v Ajax, Late Goal 78, in 2.12, out held to the result (plan rule), None min, -£25.00, market would take £1,334 (watching only, not counted)
+- Go Ahead Eagles v Ajax, Lay The Draw Out On Favourite Goal, in 4.7, out 3.6, 44.8 min, -£15.28, market would take £384
+- Go Ahead Eagles v Ajax, Half-Time 0-0 Over 0.5 and 1.5 (10k floor), in 1.12, out held to the result (plan rule), None min, -£25.00, market would take £5,037
+- Go Ahead Eagles v Ajax, readings alone, shadow: under 0.5 goals, in 4.8, out 4.9, 1.1 min, -£1.02 (not counted)
+- Go Ahead Eagles v Ajax, readings alone, shadow: under 0.5 goals, in 3.5, out 3.3, 1.7 min, +£0.57 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: under 0.5 goals, in 29.0, out 28.0, 2.0 min, +£0.29 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: over 0.5 goals, in 1.06, out 1.09, 6.2 min, -£0.67 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: under 0.5 goals, in 13.0, out 9.2, 24.2 min, +£4.89 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: over 0.5 goals, in 1.16, out 1.18, 1.4 min, -£0.85 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: under 0.5 goals, in 6.4, out 6.8, 1.5 min, -£2.94 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: over 0.5 goals, in 1.2, out 1.21, 0.5 min, -£0.41 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: under 0.5 goals, in 5.8, out 6.0, 0.9 min, -£1.67 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: over 0.5 goals, in 1.21, out 1.23, 1.4 min, -£0.81 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: over 0.5 goals, in 1.24, out 1.27, 1.7 min, -£1.18 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: under 0.5 goals, in 4.9, out 4.9, 1.0 min, +£-0.00 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: over 0.5 goals, in 1.29, out 1.35, 2.7 min, -£2.22 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: under 0.5 goals, in 3.5, out 3.3, 1.7 min, +£0.57 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: over 0.5 goals, in 2.18, out 2.28, 1.4 min, -£4.14 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: under 0.5 goals, in 1.65, out 1.56, 3.0 min, +£2.82 (not counted)
+- Go Ahead Eagles v Ajax, both ways, shadow: under 0.5 goals, in 1.44, out 1.42, 0.7 min, +£0.69 (not counted)
+**THE STACK, this game:** all plans -£91.52 on paper (5 positions): counted -£66.52 (4), watching -£25.00 (1, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** -£66.52; -£21.11 at the paper bank's 1% of £979 per trade's worst case. One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 51 minutes, a goal followed within 10 minutes in 0; quiet in 3 minutes, it stayed quiet for the next 10 in 3. Average 10-minute chance: ours 29%, the price's 33%.
+**Both ways:** minutes with the no-goal side on 27, the goal side on 19, the price fair 27, no reading 20. Shadow profit: no-goal side +£4.65, goal side -£10.28.
+**Peter's question, this game:** money one way (the no-goal side): the no-goal side +£4.65 in 27 minutes on, the goal side -£10.28 in 19 minutes on. What stood in the way: our reading was not below the no-goal break-even, so it was no better than the price; the gap between back and lay plus commission put the no-goal break-even under the market's own chance.
+**What lost, why, and what would have changed it:**
+- Staged First Goal : -£1.24; why: 1.48. The other side would have made about +£1.24 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Half-Time 0-0 Over 0.5 and 1.5 : -£25.00; why: held to the result (plan rule). The other side would have made about +£25.00 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Late Goal 78 : -£25.00; why: held to the result (plan rule). The other side would have made about +£25.00 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Lay The Draw Out On Favourite Goal : -£15.28; why: 3.6. The other side would have made about +£15.28 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Half-Time 0-0 Over 0.5 and 1.5 (10k floor) : -£25.00; why: held to the result (plan rule). The other side would have made about +£25.00 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- readings alone, shadow under 0.5 goals: -£1.02; why: reading turned. The other side would have made about +£1.02 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.67; why: side flipped. The other side would have made about +£0.67 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.85; why: side flipped. The other side would have made about +£0.85 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 0.5 goals: -£2.94; why: side flipped. The other side would have made about +£2.94 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.41; why: side flipped. The other side would have made about +£0.41 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 0.5 goals: -£1.67; why: side flipped. The other side would have made about +£1.67 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.81; why: reading turned. The other side would have made about +£0.81 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£1.18; why: side flipped. The other side would have made about +£1.18 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£2.22; why: reading turned. The other side would have made about +£2.22 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£4.14; why: reading turned. The other side would have made about +£4.14 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT WATCH: the lost-state guard fired 4 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 9 shadow trade(s) were in and out inside 3 minutes and lost -£15.24: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+- IDEA TO TEST (873, by 22 Dec 2026): 2 under(s) backed above 10.0, +£5.18: does a quiet minute pay for the goal that loses the stake, over every recorded game?
+- IDEA TO TEST (873, by 22 Dec 2026): Half-Time 0-0 Over 0.5 and 1.5 lost -£25.00 held to the result; the plan is frozen: would its target and stop have cut it, over every game it traded?
+- IDEA TO TEST (873, by 22 Dec 2026): Late Goal 78 lost -£25.00 held to the result; the plan is frozen: would its target and stop have cut it, over every game it traded?
+- IDEA TO TEST (873, by 22 Dec 2026): Half-Time 0-0 Over 0.5 and 1.5 (10k floor) lost -£25.00 held to the result; the plan is frozen: would its target and stop have cut it, over every game it traded?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 2.72, the market 3.44, the game had 0: ours was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 3 of 3 quiet minutes and the high reading was followed by a goal in 0 of 51; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 29% of the minutes; the shadows made -£0.45 (readings alone) and -£5.63 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 45': half-time at 0-0 (0-0). reading QUIET, goal in 10 minutes ours 7% v the price 36%. Then: no goal in the next 45 minutes. (lesson FB-L01: 21 of 33 games agreed, unclear)
+- 60': minute 60, level (0-0). reading HIGH, goal in 10 minutes ours 31% v the price 36%. Then: no goal in the next 10 minutes.
+- 78': minute 78 (0-0). reading no band. Then: no goal in the next 10 minutes. (lesson FB-L03: 105 of 172 games agreed, holding)
+- 89'-90': the longest quiet spell (2 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 136 of 162 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS, full-time table** (quiet-minute pay per £50 | a goal | distance from the busy markets in steps | gap in steps | money waiting | shadow profit):
+- Over/Under 4.5 Goals: back Over 4.5 Goals at 21.00 | quiet minute -£0.43 | a goal +£124.11 | -7.6 steps from the busy markets | gap 2 | money £36 | shadow +£0.00
+- Over/Under 3.5 Goals: back Over 3.5 Goals at 7.20 | quiet minute -£0.53 | a goal +£77.31 | -4.4 steps from the busy markets | gap 2 | money £72 | shadow +£0.00
+- Goal Lines: back Over 3.5 at 7.20 | quiet minute -£0.51 | a goal +£80.63 | -4.9 steps from the busy markets | gap 3 | money £70 | shadow +£0.00
+- Match Odds: lay The Draw at 3.25 | quiet minute -£0.31 | a goal +£16.42 | 4.9 steps from the busy markets | gap 1 | money £765 | shadow +£0.00
+- Over/Under 2.5 Goals: back Over 2.5 Goals at 3.05 | quiet minute -£0.32 | a goal +£45.10 | -4.6 steps from the busy markets | gap 2 | money £412 | shadow +£0.00
+- Correct Score: back 3 - 2 at 150.00 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £6 | shadow +£0.00
+- Asian Handicap: back Ajax -1.5 at 4.47 | quiet minute -£0.25 | a goal +£24.45 | -5.1 steps from the busy markets | gap 7 | money £75 | shadow +£0.00
+- Over/Under 5.5 Goals: back Over 5.5 Goals at 65.00 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £4 | shadow +£0.00
+- Over/Under 0.5 Goals: back Under 0.5 Goals at 8.00 | quiet minute +£0.48 | a goal -£50.00 | -1.3 steps from the busy markets | gap 1 | money £7 | shadow +£0.00
+- Over/Under 1.5 Goals: lay Over 1.5 Goals at 1.64 | quiet minute +£0.06 | a goal -£21.10 | 0.5 steps from the busy markets | gap 1 | money £5 | shadow +£0.00
+- Both teams to Score?: lay Yes at 2.56 | quiet minute +£0.08 | a goal -£29.35 | 2.2 steps from the busy markets | gap 2 | money £23 | shadow -£0.19
+- Match Odds and Over/Under 2.5 Goals: back Ajax/Over 2.5 Goals at 4.60 | quiet minute -£0.20 | a goal +£39.09 | -2.5 steps from the busy markets | gap 4 | money £145 | shadow +£0.00
+- Shadow BOTH WAYS in the less obvious markets (not counted): 7 trades, -£2.33: lay No (Both teams to Score?) 2.6->2.56 £5 -£0.08 (the side flipped); back Yes (Both teams to Score?) 1.64->1.67 £1 -£0.02 (the side flipped); back Yes (Both teams to Score?) 1.7->1.69 £3 +£0.02 (the side flipped); lay No (Both teams to Score?) 2.44->2.38 £4 -£0.09 (the side flipped); back Yes (Both teams to Score?) 1.72->1.72 £3 +£0.00 (the side flipped); lay No (Both teams to Score?) 2.28->2.24 £1 -£0.02 (the side flipped); lay Under 1.5 Goals (First Half Goals 1.5) 1.22->1.17 £50 -£2.14 (the side flipped)
+- Correct score: trailed the busy markets by about 0 s in quiet play; re-formed after goals in no goals; resting offers at the true price inside the gap: 13 placed, 8 would have been taken.
+- Peter's question (13:56), this game: the money was in neither (the less obvious markets lost on paper); the biggest stake the best one really took was £50. One game: not a result.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (17:54 UK):** Go Ahead Eagles 0 Ajax 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.10-1.62, the market's 1.21-2.23. The live trader: 5 positions on this game (4 counted, the rest watching only), -£91.52 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.45, both ways -£5.63. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (17:42 UK, minute 98)
 **Score:** Go Ahead Eagles 0 Ajax 0 (confirmed by Betfair's Correct Score and its goal-line markets)

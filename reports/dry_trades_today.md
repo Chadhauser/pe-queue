@@ -1,25 +1,22 @@
 # Dry trades today, 2026-12-20 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 17:52 UK: PLANS +£126.53 counted, +£491.14 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£45.41.** At the £50 cap, a month of days like this so far: plans counted +£3,795.90, readings alone -£1,362.30 (one day: not a monthly rate). Games: 7 live, 1 about to start, 19 finished, 5 still to come.
+**Day's paper total, 17:53 UK: PLANS +£107.87 counted, +£491.14 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£45.41.** At the £50 cap, a month of days like this so far: plans counted +£3,236.10, readings alone -£1,362.30 (one day: not a monthly rate). Games: 6 live, 1 about to start, 20 finished, 5 still to come.
 
-**Before the game shows anything: -£98.06 (29 trades, 17 games) | Waits for what the game does: +£426.02 (44 trades, 20 games) | Readings alone: -£45.41 (12 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: -£99.16 (29 trades, 17 games) | Waits for what the game does: +£425.52 (44 trades, 20 games) | Readings alone: -£45.41 (12 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **Besiktas 3-0 Rizespor (goal pending)**, 90'. Expected goals ours 2.47 v market 3.43 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.76 counted, +£0.00 watching; readings alone +£2.80. [page](dry_trade_besiktas_v_rizespor.md)
+- **Palermo 4-0 Entella**, 75'. Expected goals ours 1.85 v market 2.42 v goals 5. Open: no plan open; readings alone flat. Game: plans +£11.54 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_palermo_v_entella.md)
 
-- **Palermo 4-0 Entella**, 73'. Expected goals ours 1.85 v market 2.42 v goals 4. Open: no plan open; readings alone flat. Game: plans +£11.54 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_palermo_v_entella.md)
+- **Arsenal 3-2 Man Utd**, 62'. Expected goals ours 1.63 v market 1.86 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone -£1.11. [page](dry_trade_arsenal_v_man_utd.md)
 
-- **Arsenal 3-2 Man Utd**, 60'. Expected goals ours 1.63 v market 1.86 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone -£1.11. [page](dry_trade_arsenal_v_man_utd.md)
+- **Union Berlin 0-3 Hoffenheim (goal pending)**, 62'. Expected goals ours 1.73 v market 2.18 v goals 3. Open: no plan open; readings alone flat. Game: plans +£29.81 counted, +£0.00 watching; readings alone -£0.92. [page](dry_trade_union_berlin_v_hoffenheim.md)
 
-- **Union Berlin 0-3 Hoffenheim**, 60'. Expected goals ours 1.73 v market 2.18 v goals 3. Open: no plan open; readings alone flat. Game: plans +£46.58 counted, +£0.00 watching; readings alone -£0.92. [page](dry_trade_union_berlin_v_hoffenheim.md)
+- **Genoa 0-0 Udinese**, 45'. Expected goals ours 0.54 v market 1.05 v goals 0. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 1.5 Goals, -£1.17); readings alone flat. Game: plans +£13.26 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_genoa_v_udinese.md)
 
-- **Genoa 0-0 Udinese**, 45'. Expected goals ours 0.54 v market 1.05 v goals 0. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 1.5 Goals, -£0.85); readings alone flat. Game: plans +£13.87 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_genoa_v_udinese.md)
+- **Getafe 0-0 Levante**, 20'. Expected goals ours 0.13 v market 0.42 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£0.27); Back Over 2.5 Early Trade First Goal (Over 2.5 Goals, -£20.00); readings alone flat. Game: plans -£20.27 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_getafe_v_levante.md)
 
-- **Getafe 0-0 Levante**, 18'. Expected goals ours 0.13 v market 0.36 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£0.09); Back Over 2.5 Early Trade First Goal (Over 2.5 Goals, -£19.19); readings alone flat. Game: plans -£19.28 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_getafe_v_levante.md)
-  **BY HAND NOW (37 s old): GET IN: BACK Over 1.5 Goals at 1.83 (Staged First Goal)**
-
-- **Alaves 0-0 Elche**, 18'. Expected goals ours 0.22 v market 0.49 v goals 0. Open: Lay The Draw Out On Favourite Goal (the draw, -£2.74); Back Over 2.5 Early Trade First Goal (Over 2.5 Goals, -£12.99); Back Favourite Out At 60 (Alaves, +£1.09, watching); readings alone flat. Game: plans -£15.73 counted, +£1.09 watching; readings alone +£0.00. [page](dry_trade_alaves_v_elche.md)
+- **Alaves 0-0 Elche**, 20'. Expected goals ours 0.22 v market 0.49 v goals 0. Open: Lay The Draw Out On Favourite Goal (the draw, -£2.74); Back Over 2.5 Early Trade First Goal (Over 2.5 Goals, -£13.28); Back Favourite Out At 60 (Alaves, +£1.09, watching); readings alone flat. Game: plans -£16.02 counted, +£1.09 watching; readings alone +£0.00. [page](dry_trade_alaves_v_elche.md)
 
 ## Starting
 
@@ -69,6 +66,8 @@
 
 - **Go Ahead Eagles 0-0 Ajax**, FT. Expected goals ours 2.72 v market 3.44 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone -£0.45. [page](dry_trade_go_ahead_eagles_v_ajax.md)
 
+- **Besiktas 3-0 Rizespor**, FT. Expected goals ours 2.47 v market 3.43 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.76 counted, +£0.00 watching; readings alone +£2.80. [page](dry_trade_besiktas_v_rizespor.md)
+
 Skipped at the start: CD Olimpia v CD Marathon (only £1,236 matched at kick-off); Wellington Phoenix (W) v Brisbane Roar FC (W) (only £5,237 matched at kick-off); Minebea Mitsumi FC v Briobecca Urayasu SC (only £1,699 matched at kick-off); Azul Claro Numazu v Iwate Grulla Morioka (only £1,161 matched at kick-off); FC Tiamo Hirakata v ReinMeer Aomori (only £1,114 matched at kick-off); Vizela v Penafiel (only £12,470 matched at kick-off); Albacete v Mallorca (only £12,830 matched at kick-off)
 
-_Rebuilt 17:52:38 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 17:53:53 UK on a change in any game. Plans and readings alone are kept apart and never added._

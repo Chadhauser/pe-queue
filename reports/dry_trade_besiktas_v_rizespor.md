@@ -4,12 +4,12 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:52 UK):** Besiktas 3 Rizespor 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.84-0.64, the market's 2.40-1.03. The live trader: 3 positions on this game (3 counted, the rest watching only), +£0.76 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.80, both ways +£5.00. Both ways now: no trade: the price is fair.
+**Bottom line (17:53 UK):** Besiktas 3 Rizespor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.84-0.64, the market's 2.40-1.03. The live trader: 3 positions on this game (3 counted, the rest watching only), +£0.76 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.80, both ways +£5.00. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (17:52 UK, minute 90)
-**Score:** Besiktas 3 Rizespor 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**Goal signal, next 10 minutes:** total quiet 5% (the price says 4%); Besiktas high 3% (price 2%); Rizespor normal 1% (price 1%). Reading 160 seconds old.
-**Fair price v market:** Besiktas 100% v 99%, draw 0% v 0%, Rizespor 0% v 0%; over 3.5 goals 10% v 4%
+### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (17:53 UK, minute 90)
+**Score:** Besiktas 3 Rizespor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 2% (the price says ?); Besiktas no reading 0% (price ?); Rizespor no reading 2% (price ?). Reading 136 seconds old.
+**Fair price v market:** Besiktas 100% v ?, draw 0% v ?, Rizespor 0% v ?; over 3.5 goals 10% v ?
 **Form:** the form book has no row for this game
 **Our expected goals:** Besiktas 1.84, Rizespor 0.64 (score 3-0; the market's prices summed to 2.40 and 1.03 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
@@ -17,14 +17,24 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£5.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 96' ? v 4% (3-0) goal pending; 90' 5% v 4% goal pending
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 97' ? v ? (3-0); 90' 2% v ?
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 3-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 137 s old).
 - **WHY (Staged First Goal, +£6.34):** 0-0 early: back the first goal in three slices, out when it comes (40 of 75 games agreed, holding). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
 - **WHY (Staged Over 2.5 At 10-20-30, -£4.73):** this plan trades its own frozen rule at minutes 10, 20, 30; no lesson rests on it yet.
 - **WHY (Lay Under 2.5 Out At 60, -£0.85):** this plan trades its own frozen rule at minute 20; no lesson rests on it yet.
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 24 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: FULL-TIME Besiktas 3-0 Rizespor; BOTH WAYS no trade: the price is fair -> no reading (17:52 UK, minute 97)
+**Score:** Besiktas 3 Rizespor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 181 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Besiktas 100% v ?, draw 0% v ?, Rizespor 0% v ?; over 3.5 goals 0% v ?
+
+### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (17:52 UK, minute 90)
+**Score:** Besiktas 3 Rizespor 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total quiet 5% (the price says 4%); Besiktas high 3% (price 2%); Rizespor normal 1% (price 1%). Reading 160 seconds old.
+**Fair price v market:** Besiktas 100% v 99%, draw 0% v 0%, Rizespor 0% v 0%; over 3.5 goals 10% v 4%
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (17:51 UK, minute 96)
 **Score:** Besiktas 3 Rizespor 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
