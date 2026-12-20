@@ -4,44 +4,54 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:19 UK):** Celta Vigo 0 Atletico Madrid 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.39-0.63, the market's 0.52-0.84. The live trader: 6 positions on this game (6 counted, the rest watching only), +£0.92 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£9.47, both ways -£14.56. Both ways now: no reading.
+**Bottom line (16:21 UK):** Celta Vigo 0 Atletico Madrid 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.39-0.63, the market's 0.53-0.86. The live trader: 6 positions on this game (6 counted, the rest watching only), -£2.16 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£9.47, both ways -£14.56. Both ways now: goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.36; less obvious market newly marked: back Over 3.25 (Goal Lines) (16:21 UK, minute 46)
+**Score:** Celta Vigo 0 Atletico Madrid 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 24% (the price says 25%); Celta Vigo normal 10% (price 11%); Atletico Madrid normal 14% (price 14%). Reading 99 seconds old.
+**Fair price v market:** Celta Vigo 6% v 5%, draw 19% v 19%, Atletico Madrid 75% v 76%; over 1.5 goals 69% v 73%
+**Form:** the form book has no row for this game
+**Our expected goals:** Celta Vigo 0.39, Atletico Madrid 0.63 (score 0-1; the market's prices summed to 0.53 and 0.86 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 1.5 Goals, in at 1.33; now -£0.91 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 1.5 Goals, in at 1.33; now -£0.91 if closed at the real price
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£9.47.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back over 1.5 goals at 1.36, £50.00; matched £50.00 backing over 1.5 goals at 1.36 (resting offer); open now -£0.72 at the real price. Game total -£14.56.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£0.25 a minute over the last 5 (2 ticks, 3.95 to 3.85); a goal would have cost -£50.00. The goal side lost £0.07 a minute in drift; a goal would have paid +£17.15. Break-even: the no-goal side if a goal comes less than 5 in 100 in 10 minutes, the goal side if more than 4 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.12 a minute over the last 5 (2 ticks, 1.64 to 1.62); a goal would have cost -£28.70. The goal side lost £0.23 a minute in drift; a goal would have paid +£43.96. Break-even: the no-goal side if a goal comes less than 4 in 100 in 10 minutes, the goal side if more than 5 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 5 times in 100; the market says 25%; we say 24%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 46' 24% v 25% (0-1)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 46 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 99 s old).
+  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 34 open, 15 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 1 (current score): back/lay 3.80/3.85 now, 3.90/4.00 5 minutes ago; one quiet minute +£0.38 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £89 at our resting price, £1 to take; should be 3.78 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 1 (Celta Vigo scores next): back/lay 6.40/6.60 now, 6.40/6.80 5 minutes ago; one quiet minute +£0.30 per £50 backed; a goal now -£14.08; gap 1 steps; money waiting £623 at our resting price, £1 to take; should be 6.73 from the busy markets (behind by 1 steps).
+  - Correct score 0 - 2 (Atletico Madrid scores next): back/lay 4.80/5.10 now, 4.80/5.00 5 minutes ago; one quiet minute -£0.20 per £50 backed; a goal now -£10.29; gap 3 steps; money waiting £834 at our resting price, £79 to take; should be 4.92 from the busy markets (behind by 0 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 13 placed, 10 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Match Odds: back Celta Vigo at 19.00: +£2.63 on £32 (+8.3p per £1), quiet minute -£0.71, gap 3 steps, money £32, implied 17.21**
+    - **Correct Score: back 3 - 1 at 140.00: +£2.43 on £34 (+7.2p per £1), quiet minute -£0.48, gap 7 steps, money £34, implied 127.96**
+    - **Match Odds and Over/Under 3.5 Goals: back Celta Vigo/Over 3.5 Goals at 65.00: +£2.14 on £50 (+4.3p per £1), quiet minute -£1.05, gap 6 steps, money £50, implied 61.08**
+    - **Goal Lines: back Over 4.5 at 23.00: +£2.02 on £50 (+4.0p per £1), quiet minute -£1.15, gap 3 steps, money £105, implied 21.69**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 24.00: +£0.43 on £5 (+8.6p per £1), quiet minute -£0.80, gap 1 steps, money £5, implied 21.69**
+    - **Atletico Madrid +1: lay Atletico Madrid +1 at 1.06: +£0.02 on £50 (+0.0p per £1), quiet minute +£0.00, gap 2 steps, money £69, implied 1.06**
+    - **Double Chance: lay Draw or Away at 1.06: +£0.02 on £50 (+0.0p per £1), quiet minute +£0.00, gap 2 steps, money £914, implied 1.06**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 6.80: +£0.02 on £18 (+0.1p per £1), quiet minute -£0.57, gap 1 steps, money £18, implied 6.68**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.64: +£0.01 on £50 (+0.0p per £1), quiet minute -£0.44, gap 3 steps, money £165, implied 2.61**
+    - Atletico Madrid +2: lay Atletico Madrid +2 at 1.01: -£0.00 on £23 (-0.0p per £1), quiet minute -, gap - steps, money £23, implied 1.01
+    - Both teams to Score?: lay Yes at 2.32: -£0.01 on £1 (-0.8p per £1), quiet minute -£0.27, gap 6 steps, money £1, implied 2.33
+    - Celta Vigo Over/Under 2.5 Goals: lay Under 2.5 Goals at 1.02: -£0.02 on £50 (-0.0p per £1), quiet minute -, gap - steps, money £1,000, implied 1.02
+  - Break-even, back Over 3.25 (Goal Lines): pays if a goal comes more than 2 in 100; the market says 24 in 100; we say 24 in 100.
+  - Break-even, back Over 3 (Goal Lines): pays if a goal comes more than 2 in 100; the market says 24 in 100; we say 24 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Over 3.25 (Goal Lines) at 7.03 for £50, £250 queued ahead, £0 matched; last trade: lay Over 1 (Goal Lines) 1.49 out 1.48 -£0.34 (the side flipped). Running total -£5.66 on 3 trades.
+
+### WHAT CHANGED: BOTH WAYS no reading -> goal side on (16:20 UK, minute 46)
+**Score:** Celta Vigo 0 Atletico Madrid 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 24% (the price says 25%); Celta Vigo normal 10% (price 11%); Atletico Madrid normal 14% (price 14%). Reading 67 seconds old.
+**Fair price v market:** Celta Vigo 6% v 5%, draw 19% v 20%, Atletico Madrid 75% v 75%; over 1.5 goals 69% v 74%
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (16:17 UK, minute 47)
 **Score:** Celta Vigo 0 Atletico Madrid 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 114 seconds old); the price says 26% for the next 10 minutes.
 **Fair price v market:** Celta Vigo 6% v 5%, draw 19% v 19%, Atletico Madrid 75% v 76%; over 1.5 goals 68% v 74%
-**Form:** the form book has no row for this game
-**Our expected goals:** Celta Vigo 0.39, Atletico Madrid 0.63 (score 0-1; the market's prices summed to 0.49 and 0.81 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 1.5 Goals, in at 1.33; now -£0.37 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 1.5 Goals, in at 1.33; now -£0.37 if closed at the real price
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£9.47.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 1.5 goals at 4.00 (reading changed), nothing matched. Game total -£14.56.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£0.13 a minute over the last 5 (-1 ticks, 3.90 to 3.95); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£17.15. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 2.5 / over 2.5 goals: no goal paid +£0.00 a minute over the last 5 (0 ticks, 1.64 to 1.64); a goal would have cost -£29.24. The goal side made £0.00 a minute in drift; a goal would have paid +£44.64. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 26%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (114 s old, must be under 180 s) (rule 38).
-  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 34 open, 15 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 1 (current score): back/lay 3.90/4.00 now, 3.90/4.00 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £74 at our resting price, £7 to take; should be 3.91 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 1 (Celta Vigo scores next): back/lay 6.40/6.80 now, 6.40/6.80 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£6.56; gap 2 steps; money waiting £579 at our resting price, £516 to take; should be 6.87 from the busy markets (behind by 1 steps).
-  - Correct score 0 - 2 (Atletico Madrid scores next): back/lay 4.80/5.00 now, 4.80/5.00 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£18.06; gap 2 steps; money waiting £7 at our resting price, £582 to take; should be 4.92 from the busy markets (behind by 0 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 100 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 12 placed, 10 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Match Odds and Both teams to Score: back Celta Vigo/Yes at 19.00: +£4.26 on £50 (+8.5p per £1), quiet minute -£0.45, gap 4 steps, money £179, implied 17.18**
-    - **Match Odds: back Celta Vigo at 19.00: +£4.26 on £50 (+8.5p per £1), quiet minute +£0.00, gap 1 steps, money £110, implied 17.18**
-    - **Match Odds and Over/Under 2.5 Goals: back Celta Vigo/Over 2.5 Goals at 19.00: +£4.26 on £50 (+8.5p per £1), quiet minute +£0.00, gap 4 steps, money £56, implied 17.18**
-    - **Match Odds and Over/Under 3.5 Goals: back Celta Vigo/Over 3.5 Goals at 75.00: +£3.16 on £14 (+23.4p per £1), quiet minute +£0.00, gap 2 steps, money £14, implied 59.57**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 22.00: +£3.09 on £41 (+7.5p per £1), quiet minute -£0.80, gap 3 steps, money £41, implied 20.08**
-    - **Atletico Madrid +1: back Draw at 22.00: +£1.84 on £50 (+3.7p per £1), quiet minute +£0.00, gap 3 steps, money £51, implied 20.81**
-    - **Correct Score: back 3 - 1 at 170.00: +£1.74 on £6 (+31.0p per £1), quiet minute +£0.00, gap 3 steps, money £6, implied 127.17**
-    - **Celta Vigo Over/Under 2.5 Goals: back Over 2.5 Goals at 55.00: +£1.65 on £19 (+8.9p per £1), quiet minute +£0.00, gap 6 steps, money £19, implied 49.50**
-    - **Atletico Madrid +2: back Draw at 130.00: +£0.93 on £8 (+12.1p per £1), quiet minute +£0.00, gap 8 steps, money £8, implied 113.70**
-    - **Draw no Bet: back Celta Vigo at 15.50: +£0.46 on £7 (+6.6p per £1), quiet minute +£0.29, gap 3 steps, money £7, implied 14.07**
-    - **Asian Handicap: back Celta Vigo -0.5 at 19.02: +£0.24 on £3 (+8.6p per £1), quiet minute +£0.00, gap 3 steps, money £3, implied 17.18**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 80.00: +£0.09 on £8 (+1.1p per £1), quiet minute +£0.00, gap 49 steps, money £8, implied 77.55**
-  - Break-even, back Odd (Total Goals Odd/Even): pays if a goal comes less than 10 in 100; the market says 24 in 100; we say -.
-  - Break-even, lay Odd (Total Goals Odd/Even): pays if a goal comes more than -; the market says 24 in 100; we say -.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay Over 1 (Goal Lines) 1.49 out 1.48 -£0.34 (the side flipped). Running total -£5.66 on 3 trades.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:14 UK, minute 45)
 **Score:** Celta Vigo 0 Atletico Madrid 1 (confirmed by Betfair's Correct Score and its goal-line markets)
