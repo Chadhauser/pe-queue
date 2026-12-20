@@ -6,6 +6,8 @@ Golden check: UNVERIFIED (rule 799a: map765: code changed since the check (fwd_7
 
 **Tandem (827):** entries when all three agree pay under -1.3 older / +4.9 newer on 13,589, over -1.4 / -1.1 on 81 (not chosen) per £100 on 13670 bets over 3 unseen (24/25-26/27; chosen on 6 older) seasons; best exit: hold (+2.1 per GBP100 on newer seasons; every exit loses on older ones); fair gap alone fails the real-book tape (-2.5 on 853) (reports/tandem.md)
 
+**Judgement (live):** 636 ENTER verdicts today (2106 HOLD/OUT), 3655 settled, £-1,301.66; best exit so far: hold to the end (£-431.09, all bets; repeats on one match inflate it: one bet per match-market and the split at the top of reports/judge.md) (reports/judge.md)
+
 **Form book (826):** 708 teams, 44,726 horses, 9,549 dogs, 2,713 tennis players, 1,686 cricket sides; minute-scale ideas tested on 7.7 years (Jan 2019-Sep 2026): 39 run, 4 clear on the years, 3 of them agree with the 40-day tape and are on forward paper from 13 Dec (G2, G3, G1: lay/back over-under 2.5 while 0-0 at 10/20/30): 0 forward bets, £+0 at £50 (reports/form_book.md)
 
 **Head trader: commissioned 0 today; data map (19:41 UTC): football A 0 min / B 5 min, joined 1169/1323 (88%); racing A 0 min / B 19 min, joined 1794/1794 (100%), GB/IE 256/256 (100%); greyhounds A 0 min / B 19 min, joined 1935/2010 (96%), GB/IE 1050/1050 (100%); tennis A 5 min / B 51 min, joined 949/972 (97%), stopped: Betfair tennis before the start; cricket A 0 min / B 0 min, joined 145/163 (88%); golf A 1 min / B 17 min, joined 0/1 (0%); basketball A 0 min / B -, joined no Betfair events recorded.** (reports/head_trader.md, reports/data_map.md)
