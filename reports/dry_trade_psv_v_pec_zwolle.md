@@ -4,25 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:51 UK):** PSV 1 PEC Zwolle 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 3.03-0.52, the market's 3.87-0.82. The live trader: 6 positions on this game (4 counted, the rest watching only), -£149.75 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£8.20, both ways +£18.22. Both ways now: no-goal side on.
+**Bottom line (20:54 UK):** PSV 1 PEC Zwolle 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 3.03-0.52, the market's 3.87-0.82. The live trader: 6 positions on this game (4 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£8.20, both ways +£18.22. Both ways now: no-goal side on.
+
+### WHAT CHANGED: FULL-TIME PSV 1-0 PEC Zwolle (20:54 UK, minute 90)
+**Score:** PSV 1 PEC Zwolle 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 2% (the price says ?); PSV no reading 1% (price ?); PEC Zwolle no reading 1% (price ?). Reading 15 seconds old.
+**Fair price v market:** PSV 97% v ?, draw 3% v ?, PEC Zwolle 0% v ?; over 1.5 goals 15% v ?
+**Form:** the form book has no row for this game
+**Our expected goals:** PSV 3.03, PEC Zwolle 0.52 (score 1-0; the market's prices summed to 3.87 and 0.82 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.09; now no price if closed at the real price; OPEN: Late Goal 78 on Over 1.5 Goals, in at 1.79; now no price if closed at the real price; OPEN: Late Goal 80 Next Line on Over 1.5 Goals, in at 2.02; now no price if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.09; now no price if closed at the real price
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£8.20.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£18.22.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.79 a minute over the last 5 (35 ticks, 1.58 to 1.23); a goal would have cost -£50.00. The goal side lost £5.07 a minute in drift; a goal would have paid +£86.24. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 37 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 36 times in 100; the market says 19%; we say 19%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 15 s old).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 18 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 3.5 (Goal Lines) 1.7 out 1.72 -£0.58 (the side flipped). Running total -£2.26 on 2 trades.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:51 UK, minute 90)
 **Score:** PSV 1 PEC Zwolle 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 6% (the price says 8%); PSV normal 5% (price 7%); PEC Zwolle quiet 1% (price 2%). Reading 22 seconds old.
 **Fair price v market:** PSV 97% v 99%, draw 3% v 2%, PEC Zwolle 0% v 0%; over 1.5 goals 15% v 8%
-**Form:** the form book has no row for this game
-**Our expected goals:** PSV 3.03, PEC Zwolle 0.52 (score 1-0; the market's prices summed to 3.87 and 0.82 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.09; now no price if closed at the real price; OPEN: Late Goal 78 on Over 1.5 Goals, in at 1.79; now -£49.91 if closed at the real price; OPEN: Late Goal 80 Next Line on Over 1.5 Goals, in at 2.02; now -£49.90 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.09; now no price if closed at the real price
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£8.20.
-**BOTH WAYS shadow trader (not counted):** out of under 1.5 goals: in 1.80, out 1.41, +£13.55 (reading turned). Game total +£18.22.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.79 a minute over the last 5 (35 ticks, 1.58 to 1.23); a goal would have cost -£50.00. The goal side lost £5.07 a minute in drift; a goal would have paid +£86.24. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 37 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 36 times in 100; the market says 19%; we say 19%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 88' 23% v 26% (1-0); 90' 19% v 19%
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 105 of 172 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 22 s old).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 3.5 (Goal Lines) 1.7 out 1.72 -£0.58 (the side flipped). Running total -£2.26 on 2 trades.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of under 1.5 goals: in 1.80, out 1.41, +£13.55 (reading turned) (20:46 UK, minute 87)
 **Score:** PSV 1 PEC Zwolle 0 (confirmed by Betfair's Correct Score and its goal-line markets)
