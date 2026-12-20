@@ -80,11 +80,11 @@ Game replay, learn by back-testing games. Opened 19 Dec. Check passed 19 Dec. Le
 ## What I need from you
 One yes/no: may I void the 52 judging tickets for 16–17 Dec (26 plans × 2 days) and judge those two days once more on every game? Only the check games were read. Your lock says no re-judging, so it's your call.
 
-## WHAT LANDED OVERNIGHT (written by the program, Sun 20 Dec 06:43 UTC; it rewrites this section every 30 minutes until all is in)
+## WHAT LANDED OVERNIGHT (written by the program, Sun 20 Dec 06:48 UTC; it rewrites this section every 30 minutes until all is in)
 
-**Learning set (unlocked days 2026-11-06 to 2026-12-09, 28 days, 609 games so far):** all frozen plans -£2,337.45 (-£5.19 a game, -£2,502.00 a month at the £50 cap, luck line ±£8.16, 45% of games up, worst game -£300.00).
+**Learning set (unlocked days 2026-11-05 to 2026-12-09, 29 days, 622 games so far):** all frozen plans -£2,332.53 (-£5.09 a game, -£2,412.00 a month at the £50 cap, luck line ±£8.04, 44% of games up, worst game -£300.00).
 
-Fixed-moment goal plans -£2,230.94 (-£4.96 a game, 450 games); back-a-side plans -£106.51 (-£0.24 a game, 450 games); readings alone +£32.40; both ways -£436.61. Halves: older 2026-11-06..2026-11-19 -£824.85, newer 2026-11-20..2026-12-09 -£1,512.60.
+Fixed-moment goal plans -£2,197.27 (-£4.80 a game, 458 games); back-a-side plans -£135.26 (-£0.30 a game, 458 games); readings alone +£32.40; both ways -£436.61. Halves: older 2026-11-05..2026-11-18 -£822.52, newer 2026-11-19..2026-12-09 -£1,510.01.
 
 Expected goals (full-detail days, 121 games): miss a game ours 1.22 v market 1.67; ours closer in 89, market in 32; real 2.88 a game, ours 2.67, market 3.05.
 
@@ -94,6 +94,6 @@ Per game lines: /root/pe-desks/replay873/out/learning_games.md; per plan, by rea
 
 **New frozen plans, honest replay on unlocked days (not judged yet):** NP873-1 13 trades -£27.30; NP873-2 2 trades +£1.43; NP873-3 5 trades +£0.77
 
-Existing plans' judged answer: read-back failed (TapeLocked('TAPE LOCK (rule 35): reading /root/pe-desks/replay873/out/judge/2026-12-11/replay_trades.jsonl is a locked day (2026-12-11); locked 2026-12-11..2026-12-20; judge-once ticket needed')).
+Existing plans' judged answer: read-back failed (AlreadyJudged('refused: rule 959b9e58e9c9 (873 read back the judged answers of judge873.py once (existing frozen plans, locked days) + golden check v the live record) was already judged on 2026-12-10.).
 
 **Long history (93 months, 224,638 matches; one price a minute, no fills judged):** goal reading agrees with Betfair's settlement in 51% of matches. Market's kick-off expected goals 2.78 v real 2.40 (120,295 matches). Half-time 0-0, a second-half goal: happened 75.3% v priced 75.1% (38,137). Minute 60 level, another goal: happened 50.9% v priced 62.3% (40,787). Minute 65 at 1-1, a third goal: happened 48.8% v priced 58.2% (12,847).
