@@ -11,19 +11,20 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 2 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 4 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | football | 00:30 | Once Caldas v America de Cali S.A | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | NORMAL 22% (38s) \| -2.9 \| - |
 | football | 03:01 | Wellington Phoenix (W) v Brisbane Roar FC (W) | Under 1.5 Goals | back | taken | 6.00 | £37.54 | lost | -£37.54 | 67483 | trade | none \| - \| - |
-| football | 04:55 | FC Tiamo Hirakata v ReinMeer Aomori | Under 1.5 Goals | back | taken | 5.30 | £12.54 | open | - | 67483 | trade | none \| - \| - |
+| football | 04:55 | FC Tiamo Hirakata v ReinMeer Aomori | Under 1.5 Goals | back | taken | 5.30 | £12.54 | lost | -£9.17 | 67483 | trade | none \| - \| - |
+| football | 05:30 | FC Tiamo Hirakata v ReinMeer Aomori | Under 2.5 Goals | back | taken | 1.18 | £14.25 | lost | -£14.25 | 924 | bet | not stamped yet |
 
-Today's total: -£30.68 on 2 settled of 3 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£30.53, bank now £1,495.97, skipped 2,855.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£30.68 on 2 settled, £88 staked (-35.0 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,401.69 on 4,917 settled, £153,352 staked (-7.4 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£54.10 on 4 settled of 4 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£39.70, bank now £1,486.80, skipped 2,855.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£54.10 on 4 settled, £114 staked (-47.3 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,425.11 on 4,919 settled, £153,379 staked (-7.4 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£30.68 on 2 settled bets, each bet once.
+Search book day figure (body only, order 801): -£54.10 on 4 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
