@@ -1,4 +1,4 @@
-# 763 forward paper: the drip and the mirror, forward days only (from 5 Dec 2026), updated 19 Dec 06:30 UTC
+# 763 forward paper: the drip and the mirror, forward days only (from 5 Dec 2026), updated 20 Dec 06:30 UTC
 
 Golden check: UNVERIFIED (rule 799a: mirror763: 16 of 43 on 9 days agree with the tape).
 Paper only. Real best back/lay on offer from our recorded books (bin/rec_books.py), Betfair's result, 2% commission.
@@ -21,11 +21,11 @@ Traceback (most recent call last):
   File "/usr/local/lib/python3.12/dist-packages/pandas/io/common.py", line 939, in get_handle
     handle = open(handle, ioargs.mode)
              ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/root/pe-builder/lock/tapelock.py", line 328, in _audit
+  File "/root/pe-builder/lock/tapelock.py", line 488, in _audit
     check_path(path, 'reading')
-  File "/root/pe-builder/lock/tapelock.py", line 271, in check_path
+  File "/root/pe-builder/lock/tapelock.py", line 430, in check_path
     raise TapeLocked(f'TAPE LOCK (rule 35): {who} {p} is a locked day ({ds[0]}); locked {lock_start(now)}..{today(now)}; judge-once ticket needed')
-tapelock.TapeLocked: TAPE LOCK (rule 35): reading /root/pe-sports/drip763/out/rb_2026-12-10.parquet is a locked day (2026-12-10); locked 2026-12-10..2026-12-19; judge-once ticket needed
+tapelock.TapeLocked: TAPE LOCK (rule 35): reading /root/pe-sports/drip763/out/rb_2026-12-11.parquet is a locked day (2026-12-11); locked 2026-12-11..2026-12-20; judge-once ticket needed
 ```
 
 Logged example matches (real books polled every 15 s):
