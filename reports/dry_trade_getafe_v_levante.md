@@ -4,45 +4,50 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:04 UK):** Getafe 0 Levante 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.67-0.47, the market's 0.96-0.75. The live trader: 4 positions on this game (4 counted, the rest watching only), -£118.15 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£3.35, both ways -£14.55. Both ways now: no trade: the price is fair.
+**Bottom line (19:06 UK):** Getafe 0 Levante 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.69-0.48, the market's 0.99-0.77. The live trader: 4 positions on this game (4 counted, the rest watching only), -£126.19 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£3.35, both ways -£14.55. Both ways now: no-goal side on.
 
-### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 19% crossed above the goal side's break-even (19%); less obvious market newly marked: back Under 1.75 (Goal Lines) (19:04 UK, minute 74)
+### WHAT CHANGED: less obvious market newly marked: back Under 1.25 (Goal Lines); less obvious market newly marked: back Draw/No (Match Odds and Both teams to Score) (19:06 UK, minute 74)
 **Score:** Getafe 0 Levante 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total quiet 19% (the price says 24%); Getafe normal 11% (price 13%); Levante quiet 8% (price 10%). Reading 31 seconds old.
-**Fair price v market:** Getafe 20% v 23%, draw 65% v 63%, Levante 15% v 14%; over 0.5 goals 38% v 41%
+**Goal signal, next 10 minutes:** total quiet 19% (the price says 21%); Getafe normal 11% (price 12%); Levante normal 8% (price 9%). Reading 36 seconds old.
+**Fair price v market:** Getafe 20% v 20%, draw 65% v 67%, Levante 15% v 13%; over 0.5 goals 38% v 37%
 **Form:** the form book has no row for this game
 **Our expected goals:** Getafe 0.67, Levante 0.47 (score 0-0; the market's prices summed to 0.96 and 0.75 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.44; now -£20.73 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.44; now -£20.73 if closed at the real price
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.44; now -£23.13 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.44; now -£23.13 if closed at the real price
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£3.35.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 1.70, £50.00; pulled the offer on under 0.5 goals at 1.70 (reading changed), nothing matched. Game total -£14.55.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£14.55.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - under 0.5 / over 0.5 goals: no goal paid +£1.21 a minute over the last 5 (21 ticks, 1.91 to 1.70); a goal would have cost -£50.00. The goal side lost £1.30 a minute in drift; a goal would have paid +£55.86. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 19 in 100.
 - under 1.5 / over 1.5 goals: no goal paid +£0.44 a minute over the last 5 (5 ticks, 1.16 to 1.11); a goal would have cost -£15.88. The goal side lost £3.39 a minute in drift; a goal would have paid +£102.38. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 25 in 100.
 - the draw (back it / lay it): no goal paid +£0.74 a minute over the last 5 (12 ticks, 1.71 to 1.59); a goal would have cost -£36.68 (reopened price from our fair price). The goal side lost £0.76 a minute in drift; a goal would have paid +£36.03. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 17 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 19 times in 100; the market says 24%; we say 19%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 73' 19% v 23% (0-0); 74' 19% v 24%
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 136 of 162 games agreed, strong). Facts: minute 74 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 32 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 136 of 162 games agreed, strong). Facts: minute 74 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 36 s old).
   - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 38 open, 13 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 0 (current score): back/lay 1.68/1.69 now, 1.89/1.91 5 minutes ago; one quiet minute +£1.28 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £6 at our resting price, £2,393 to take; should be 1.69 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 0 (Getafe scores next): back/lay 5.10/5.20 now, 5.20/5.40 5 minutes ago; one quiet minute +£0.38 per £50 backed; a goal now +£41.09; gap 1 steps; money waiting £23 at our resting price, £5 to take; should be 5.26 from the busy markets (behind by 1 steps).
-  - Correct score 0 - 1 (Levante scores next): back/lay 8.00/8.40 now, 6.60/6.80 5 minutes ago; one quiet minute -£1.90 per £50 backed; a goal now +£48.87; gap 2 steps; money waiting £9 at our resting price, £508 to take; should be 8.29 from the busy markets (behind by 0 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 19 placed, 13 would have been taken.
+  - Correct score 0 - 0 (current score): back/lay 1.58/1.61 now, 1.85/1.87 5 minutes ago; one quiet minute +£1.58 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £74 at our resting price, £2,517 to take; should be 1.61 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 0 (Getafe scores next): back/lay 5.60/5.80 now, 4.70/4.80 5 minutes ago; one quiet minute -£1.72 per £50 backed; a goal now +£56.84; gap 2 steps; money waiting £21 at our resting price, £711 to take; should be 5.80 from the busy markets (behind by 1 steps).
+  - Correct score 0 - 1 (Levante scores next): back/lay 7.80/8.40 now, 7.60/7.80 5 minutes ago; one quiet minute -£0.71 per £50 backed; a goal now +£54.08; gap 3 steps; money waiting £25 at our resting price, £15 to take; should be 8.16 from the busy markets (behind by 0 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 20 placed, 14 would have been taken.
   - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 1.5 Goals: back Over 1.5 Goals at 10.50: +£0.52 on £50 (+1.0p per £1), quiet minute -£3.39, gap 2 steps, money £83, implied 10.20**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 70.00: +£0.35 on £3 (+12.4p per £1), quiet minute -£5.06, gap 3 steps, money £3, implied 61.03**
-    - **Correct Score: back 2 - 0 at 36.00: +£0.24 on £3 (+7.8p per £1), quiet minute -£2.61, gap 5 steps, money £3, implied 32.74**
-    - Over/Under 0.5 Goals: back Over 0.5 Goals at 2.44: -£0.16 on £11 (-1.5p per £1), quiet minute -£1.30, gap 1 steps, money £11, implied 2.45
-    - Goal Lines: lay Under 1.5 at 1.11: -£0.16 on £50 (-0.3p per £1), quiet minute -£0.55, gap 2 steps, money £2,151, implied 1.11
-    - Both teams to Score?: back No at 1.05: -£0.21 on £50 (-0.4p per £1), quiet minute +£0.27, gap 2 steps, money £2,904, implied 1.05
-    - Match Odds: back Levante at 7.20: -£0.32 on £14 (-2.3p per £1), quiet minute -£2.70, gap 1 steps, money £14, implied 7.24
-    - Getafe +2: lay Getafe +2 at 1.02: -£0.33 on £50 (-0.7p per £1), quiet minute -, gap - steps, money £1,000, implied 1.01
-    - Over/Under 3.5 Goals: lay Under 3.5 Goals at 1.01: -£0.40 on £50 (-0.8p per £1), quiet minute -, gap - steps, money £3,619, implied 1.00
-    - Asian Handicap: back Getafe +0.75 at 1.08: -£0.41 on £50 (-0.8p per £1), quiet minute +£0.62, gap 2 steps, money £1,586, implied 1.09
+    - **Over/Under 1.5 Goals: back Over 1.5 Goals at 12.50: +£0.47 on £50 (+0.9p per £1), quiet minute -£3.63, gap 2 steps, money £69, implied 12.16**
+    - **Correct Score: back 2 - 0 at 46.00: +£0.18 on £2 (+7.6p per £1), quiet minute -£3.09, gap 3 steps, money £2, implied 41.91**
+    - Draw no Bet: back Levante at 2.44: -£0.02 on £2 (-0.8p per £1), quiet minute +£1.60, gap 7 steps, money £2, implied 2.47
+    - Over/Under 0.5 Goals: lay Over 0.5 Goals at 2.66: -£0.07 on £5 (-1.6p per £1), quiet minute +£1.78, gap 1 steps, money £5, implied 2.65
+    - Over/Under 2.5 Goals: back Over 2.5 Goals at 80.00: -£0.07 on £3 (-2.3p per £1), quiet minute -£4.50, gap 4 steps, money £3, implied 80.28
+    - Goal Lines: back Under 2.5 at 1.01: -£0.14 on £50 (-0.3p per £1), quiet minute +£0.10, gap 1 steps, money £2,493, implied 1.01
+    - Match Odds: back Levante at 7.20: -£0.23 on £14 (-1.7p per £1), quiet minute -£1.08, gap 1 steps, money £14, implied 7.20
+    - Both teams to Score?: lay No at 1.05: -£0.28 on £50 (-0.6p per £1), quiet minute -£0.29, gap 1 steps, money £2,854, implied 1.05
+    - Getafe +2: lay Getafe +2 at 1.02: -£0.34 on £50 (-0.7p per £1), quiet minute -, gap - steps, money £1,000, implied 1.01
+    - Asian Handicap: back Getafe +0.75 at 1.08: -£0.43 on £50 (-0.9p per £1), quiet minute +£0.09, gap 2 steps, money £2,211, implied 1.09
+    - Over/Under 3.5 Goals: lay Under 3.5 Goals at 1.01: -£0.43 on £50 (-0.9p per £1), quiet minute -, gap - steps, money £3,619, implied 1.00
     - Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.01: -£0.49 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £3,123, implied 1.00
-    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.50 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £3,360, implied 1.00
-  - Break-even, back Under 1.75 (Goal Lines): pays if a goal comes less than 50 in 100; the market says 22 in 100; we say 19 in 100.
-  - Break-even, back Under 1.25 (Goal Lines): pays if a goal comes less than 48 in 100; the market says 22 in 100; we say 19 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 1.75 (Goal Lines) at 1.1 for £50, £250 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
+  - Break-even, back Draw/No (Match Odds and Both teams to Score): pays if a goal comes less than 32 in 100; the market says 20 in 100; we say 19 in 100.
+  - Break-even, lay Under 1.25 (Goal Lines): pays if a goal comes more than 7 in 100; the market says 20 in 100; we say 19 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Draw/No (Match Odds and Both teams to Score) at 1.97 for £50, £1704 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 19% crossed above the goal side's break-even (19%); less obvious market newly marked: back Under 1.75 (Goal Lines) (19:04 UK, minute 74)
+**Score:** Getafe 0 Levante 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 19% (the price says 24%); Getafe normal 11% (price 13%); Levante quiet 8% (price 10%). Reading 31 seconds old.
+**Fair price v market:** Getafe 20% v 23%, draw 65% v 63%, Levante 15% v 14%; over 0.5 goals 38% v 41%
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (19:03 UK, minute 73)
 **Score:** Getafe 0 Levante 0 (confirmed by Betfair's Correct Score and its goal-line markets)
