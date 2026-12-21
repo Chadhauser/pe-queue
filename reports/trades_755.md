@@ -225,3 +225,10 @@ The tables above stop at 17 Dec: the lock (must-have 35) refuses reading the for
 | GV32-OU25-BACK | 19 Dec | taken | 224 | -148.33 | -6.6 | 25 of 25 |
 | GV32-OU25-BACK | 19 Dec | offered | 32 | -26.25 | -8.2 | |
 | RACIP23 (watch, racing in-play place lay 2-3, £10 liability) | 19 Dec | taken, survived the 1.2 s delay | 3 | -12.10 | | 7 of 7 |
+| GV3-OU25-BACK | 20 Dec | taken | 192 | +217.23 | +11.3 | 25 of 25 |
+| GV3-OU25-BACK | 20 Dec | offered | 27 | +5.74 | +2.1 | |
+| GV32-OU25-BACK | 20 Dec | taken | 191 | -108.39 | -5.7 | 25 of 25 |
+| GV32-OU25-BACK | 20 Dec | offered | 26 | -46.31 | -17.8 | |
+| RACIP23 (watch, racing in-play place lay 2-3, £10 liability) | 20 Dec | taken, survived the 1.2 s delay | 1 | -10.00 | | 1 of 1 |
+
+Known days so far (taken): GV3, 3-17 Dec plus 19-20 Dec: 2,119 orders, -£1,686.38, -8.0 per £100. GV32, 15-17 Dec plus 19-20 Dec: 614 orders, -£255.32, -4.2 per £100. GV3 and GV32 on 20 Dec were judged under rule hashes 580cd332 / 0c404d8a. These differ from 19 Dec only by a notes file left out of the frozen set; the rule files are identical (improver/d21/TICKET_NOTES_d21.md).
