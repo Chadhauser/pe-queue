@@ -4,7 +4,54 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:27 UK):** Maccabi Haifa 0 Maccabi Tel Aviv 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.39-1.54, the market's 1.82-1.95. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£4.25, both ways -£11.34. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 20:35 UK)
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 5 times; the shadows stood aside each time.
+**Final:** Maccabi Haifa 0 Maccabi Tel Aviv 1 (Betfair's Correct Score at the last look: 0-1). Goals at minutes: 13 Maccabi Tel Aviv.
+**Our expected goals v the score v the market:** ours 1.39-1.54 (total 2.93), the market's 1.82-1.95 (total 3.77), real goals 0-1 (1). Ours was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Maccabi Haifa v Maccabi Tel Aviv, readings alone, shadow: under 1.5 goals, in 2.9, out 2.74, 1.6 min, +£2.86 (not counted)
+- Maccabi Haifa v Maccabi Tel Aviv, readings alone, shadow: under 1.5 goals, in 2.22, out 1.95, 5.1 min, +£1.39 (not counted)
+- Maccabi Haifa v Maccabi Tel Aviv, both ways, shadow: over 1.5 goals, in 1.08, out 1.09, 7.4 min, -£0.76 (not counted)
+- Maccabi Haifa v Maccabi Tel Aviv, both ways, shadow: over 1.5 goals, in 1.19, out 1.22, 3.1 min, -£1.34 (not counted)
+- Maccabi Haifa v Maccabi Tel Aviv, both ways, shadow: over 1.5 goals, in 1.26, out 1.28, 1.5 min, -£1.06 (not counted)
+- Maccabi Haifa v Maccabi Tel Aviv, both ways, shadow: over 1.5 goals, in 1.3, out 1.33, 3.2 min, -£1.49 (not counted)
+- Maccabi Haifa v Maccabi Tel Aviv, both ways, shadow: over 1.5 goals, in 1.35, out 1.4, 1.9 min, -£1.79 (not counted)
+- Maccabi Haifa v Maccabi Tel Aviv, both ways, shadow: over 1.5 goals, in 1.48, out 1.51, 1.3 min, -£1.88 (not counted)
+- Maccabi Haifa v Maccabi Tel Aviv, both ways, shadow: under 1.5 goals, in 2.9, out 2.8, 1.1 min, +£1.74 (not counted)
+- Maccabi Haifa v Maccabi Tel Aviv, both ways, shadow: under 1.5 goals, in 2.44, out 2.4, 1.4 min, +£0.81 (not counted)
+- Maccabi Haifa v Maccabi Tel Aviv, both ways, shadow: under 1.5 goals, in 2.22, out 2.14, 2.1 min, +£0.37 (not counted)
+- Maccabi Haifa v Maccabi Tel Aviv, both ways, shadow: over 1.5 goals, in 2.08, out 2.36, 1.2 min, -£5.94 (not counted)
+- the live trader made no trade on this game.
+**THE STACK, this game:** all plans +£0.00 on paper (0 positions): counted +£0.00 (0), watching +£0.00 (0, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,135, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 62 minutes, a goal followed within 10 minutes in 6; quiet in 4 minutes, it stayed quiet for the next 10 in 4. Average 10-minute chance: ours 28%, the price's 33%.
+**Both ways:** minutes with the no-goal side on 26, the goal side on 14, the price fair 34, no reading 6. Shadow profit: no-goal side +£2.92, goal side -£14.26.
+**Peter's question, this game:** money one way (the no-goal side): the no-goal side +£2.92 in 26 minutes on, the goal side -£14.26 in 14 minutes on. What stood in the way: nothing measurable in one game; the bet delay is inside the fills.
+**What lost, why, and what would have changed it:**
+- both ways, shadow over 1.5 goals: -£0.76; why: reading turned. The other side would have made about +£0.76 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 1.5 goals: -£1.34; why: side flipped. The other side would have made about +£1.34 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 1.5 goals: -£1.06; why: reading turned. The other side would have made about +£1.06 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 1.5 goals: -£1.49; why: reading turned. The other side would have made about +£1.49 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 1.5 goals: -£1.79; why: reading turned. The other side would have made about +£1.79 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 1.5 goals: -£1.88; why: reading turned. The other side would have made about +£1.88 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 1.5 goals: -£5.94; why: side flipped. The other side would have made about +£5.94 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT WATCH: the lost-state guard fired 5 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 4 shadow trade(s) were in and out inside 3 minutes and lost -£10.67: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 2.93, the market 3.77, the game had 1: ours was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 4 of 4 quiet minutes and the high reading was followed by a goal in 6 of 62; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 42% of the minutes; the shadows made +£4.25 (readings alone) and -£11.34 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 13': GOAL, Maccabi Tel Aviv. Just before it: reading HIGH, goal in 10 minutes ours 31% v the price 29%.
+- 78': minute 78 (0-1). reading HIGH, goal in 10 minutes ours 28% v the price 35%. Then: no goal in the next 10 minutes. (lesson FB-L03: 140 of 228 games agreed, weaker)
+- 43'-45': the longest quiet spell (3 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 252 of 319 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (20:35 UK):** Maccabi Haifa 0 Maccabi Tel Aviv 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.39-1.54, the market's 1.82-1.95. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£4.25, both ways -£11.34. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (20:27 UK, minute 98)
 **Score:** Maccabi Haifa 0 Maccabi Tel Aviv 1 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +59,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Maccabi Haifa 0% v ?, draw 0% v ?, Maccabi Tel Aviv 100% v ?; over 1.5 goals 0% v ?
 **Form:** the form book has no row for this game
 **Our expected goals:** Maccabi Haifa 1.39, Maccabi Tel Aviv 1.54 (score 0-1; the market's prices summed to 1.82 and 1.95 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£4.25.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£11.34.
