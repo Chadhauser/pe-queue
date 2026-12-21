@@ -4,14 +4,14 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:55 UK):** Universitatea Craiova 5 Otelul Galati 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.72-0.49, the market's 1.45-1.45. The live trader: 2 positions on this game (1 counted, the rest watching only), +£15.66 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£66.13. Both ways now: no reading.
+**Bottom line (19:58 UK):** Universitatea Craiova 5 Otelul Galati 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.72-0.49, the market's 1.45-1.45. The live trader: 2 positions on this game (1 counted, the rest watching only), +£15.66 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£66.13. Both ways now: no reading.
 
 ### WHAT CHANGED: FULL-TIME Universitatea Craiova 5-0 Otelul Galati (19:55 UK, minute 90)
 **Score:** Universitatea Craiova 5 Otelul Galati 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **Goal signal:** no fresh reading for this game (newest 6 seconds old); the price says ? for the next 10 minutes.
 **Form:** the form book has no row for this game
 **Our expected goals:** Universitatea Craiova 1.72, Otelul Galati 0.49 (score 5-0; the market's prices summed to 1.45 and 1.45 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£66.13.
