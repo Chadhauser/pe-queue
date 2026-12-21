@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 4 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 6 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -19,14 +19,14 @@ Search book: 4 rules on paper, 4 settled today; 0 promoted to the shortlist so f
 | football | 09:25 | Persipani Paniai v Persekabpas Pasuruan | Under 1.5 Goals | back | taken | 6.40 | £7.79 | won | +£41.22 | 67483 | trade | none \| - \| - |
 | football | 11:30 | Bengaluru United v Chanmari FC | Under 2.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 924 | bet | NORMAL 25% (45s) \| -1.3 \| - |
 | football | 11:32 | Lazio U20 v Hellas Verona U20 | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | NORMAL 24% (49s) \| -0.4 \| - |
-| football | 12:30 | Shabana v KCB | Under 2.5 Goals | back | taken | 1.14 | £50.00 | open | - | 924 | bet | NORMAL 20% (53s) \| - \| - |
-| football | 12:30 | Bac Ninh FC v Thanh Hoa | Under 2.5 Goals | back | taken | 1.17 | £29.18 | open | - | 924 | bet | NORMAL 24% (4s) \| -1.6 \| - |
+| football | 12:30 | Shabana v KCB | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | NORMAL 20% (53s) \| - \| - |
+| football | 12:30 | Bac Ninh FC v Thanh Hoa | Under 2.5 Goals | back | taken | 1.17 | £29.18 | won | +£4.86 | 924 | bet | NORMAL 24% (4s) \| -1.6 \| - |
 
-Today's total: +£65.23 on 4 settled of 6 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£76.96 on 6 settled of 6 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£41.22, bank now £1,490.79, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£65.23 on 4 settled, £158 staked (+41.3 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,846.62 on 4,979 settled, £155,912 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£76.96 on 6 settled, £237 staked (+32.5 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,834.90 on 4,981 settled, £155,991 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£65.23 on 4 settled bets, each bet once.
+Search book day figure (body only, order 801): +£76.96 on 6 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
