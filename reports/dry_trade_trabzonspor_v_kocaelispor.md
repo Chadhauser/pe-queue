@@ -4,46 +4,50 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:37 UK):** Trabzonspor 0 Kocaelispor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.43-0.15, the market's 0.49-0.23. The live trader: 7 positions on this game (3 counted, the rest watching only), -£133.73 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.69, both ways +£4.67. Both ways now: no trade: the price is fair.
+**Bottom line (18:39 UK):** Trabzonspor 0 Kocaelispor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.48-0.17, the market's 0.56-0.26. The live trader: 7 positions on this game (3 counted, the rest watching only), -£187.53 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.69, both ways +£4.67. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: Back The Away Outsider At 15 When 0-0 Home Favourite OUT: LAY Kocaelispor at 13.00 (watching only); Back The Away Outsider At 15 When 0-0 Home Favourite OUT (more fill): BACK Kocaelispor at 12.50 (watching only); less obvious market newly marked: back Under 0.75 (Goal Lines) (18:38 UK, minute 81)
+**Score:** Trabzonspor 0 Kocaelispor 0 (goal lines only: Betfair's Correct Score not read)
+**Goal signal, next 10 minutes:** total normal 21% (the price says 27%); Trabzonspor quiet 15% (price 19%); Kocaelispor quiet 6% (price 9%). Reading 29 seconds old.
+**Fair price v market:** Trabzonspor 20% v 25%, draw 71% v 67%, Kocaelispor 9% v 7%; over 0.5 goals 31% v 35%
+**Form:** the form book has no row for this game
+**Our expected goals:** Trabzonspor 0.47, Kocaelispor 0.16 (score 0-0; the market's prices summed to 0.54 and 0.25 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Trabzonspor 1.93, Kocaelispor 1.19, total 3.12 (ratings to 2026-12-16, 44+ games each); rest of game from minute 81: 0.51; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (from the kick-off prices): 2.85.
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.30; now -£27.43 if closed at the real price; OPEN: Late Goal 78 on Over 1.5 Goals, in at 12.00; now -£9.62 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.30; now -£27.43 if closed at the real price; 18:37 Back The Away Outsider At 15 When 0-0 Home Favourite: exit, Kocaelispor, LAY, asked the best price on offer, got 13.00, stake £24.00, target none, stop none; why: try 1: lay 24.00: filled; (watching only: not counted); 18:37 Back The Away Outsider At 15 When 0-0 Home Favourite: exit, Kocaelispor, BACK, asked the best price on offer, got 12.50, stake £0.96, target none, stop none; why: try 2: back 0.96: filled; (watching only: not counted)
+**If you were trading this by hand, this is the moment and the price: BACK Over 1.5 Goals at 12.00 (Late Goal 78, card: watch, paper only); the instruction is 214 seconds old.**
+**If you were trading this by hand, this is the moment and the price: GET OUT, BACK Kocaelispor at 12.50 or better (Back The Away Outsider At 15 When 0-0 Home Favourite, card: watch, paper only; why: try 2: back 0.96: filled;); the instruction is 90 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£2.69.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£4.67.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 140 of 228 games agreed, weaker). Facts: minute 81 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 53 s old).
+  - Recording: all 28 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 28 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 0 (current score): back/lay 1.51/1.54 now, 1.66/1.69 5 minutes ago; one quiet minute +£0.95 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £39 at our resting price, £443 to take; should be 1.54 from the busy markets (behind by 2 steps).
+  - Correct score 1 - 0 (Trabzonspor scores next): back/lay 4.30/4.60 now, 4.30/4.50 5 minutes ago; one quiet minute -£0.22 per £50 backed; a goal now +£56.90; gap 3 steps; money waiting £7 at our resting price, £264 to take; should be 4.72 from the busy markets (behind by 3 steps).
+  - Correct score 0 - 1 (Kocaelispor scores next): back/lay 13.50/15.00 now, 10.50/11.50 5 minutes ago; one quiet minute -£2.33 per £50 backed; a goal now +£81.86; gap 3 steps; money waiting £5 at our resting price, £82 to take; should be 14.43 from the busy markets (behind by 0 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 26 placed, 22 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Goal Lines: back Over 1.5 at 15.00: +£1.65 on £38 (+4.4p per £1), quiet minute -£3.68, gap 8 steps, money £38, implied 14.10**
+    - **Match Odds and Over/Under 2.5 Goals: back Trabzonspor/Over 2.5 Goals at 150.00: +£1.44 on £7 (+21.7p per £1), quiet minute -, gap 15 steps, money £7, implied 120.80**
+    - **Over/Under 1.5 Goals: back Over 1.5 Goals at 17.50: +£0.64 on £3 (+21.7p per £1), quiet minute -£3.95, gap 3 steps, money £3, implied 14.10**
+    - **Correct Score: back 2 - 0 at 38.00: +£0.60 on £2 (+29.1p per £1), quiet minute -£2.80, gap 6 steps, money £2, implied 28.86**
+    - Kocaelispor +2: lay Kocaelispor +2 at 1.04: -£0.00 on £50 (-0.0p per £1), quiet minute -, gap - steps, money £990, implied 1.04
+    - Asian Handicap: back Trabzonspor -1.5 at 26.00: -£0.01 on £15 (-0.0p per £1), quiet minute +£0.00, gap 25 steps, money £15, implied 25.51
+    - Over/Under 2.5 Goals: lay Under 2.5 Goals at 1.01: -£0.01 on £50 (-0.0p per £1), quiet minute -, gap - steps, money £1,200, implied 1.01
+    - Match Odds: back Trabzonspor at 3.95: -£0.07 on £8 (-0.8p per £1), quiet minute -£1.00, gap 1 steps, money £8, implied 3.92
+    - Draw no Bet: back Trabzonspor at 1.29: -£0.10 on £50 (-0.2p per £1), quiet minute +£0.74, gap 3 steps, money £320, implied 1.29
+    - Over/Under 0.5 Goals: lay Over 0.5 Goals at 2.84: -£0.13 on £10 (-1.3p per £1), quiet minute +£1.32, gap 1 steps, money £10, implied 2.84
+    - Trabzonspor +3: lay Trabzonspor +3 at 1.01: -£0.34 on £34 (-1.0p per £1), quiet minute -, gap - steps, money £34, implied 1.00
+    - Over/Under 3.5 Goals: lay Under 3.5 Goals at 1.01: -£0.45 on £50 (-0.9p per £1), quiet minute -, gap - steps, money £1,781, implied 1.00
+  - Break-even, back No (Both teams to Score?): pays if a goal comes less than 45 in 100; the market says 27 in 100; we say 21 in 100.
+  - Break-even, back Home or Away (Double Chance): pays if a goal comes more than 9 in 100; the market says 27 in 100; we say 21 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back No (Both teams to Score?) at 1.04 for £50, £1650 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: Back The Away Outsider At 15 When 0-0 Home Favourite OUT: LAY Kocaelispor at 13.00 (watching only) (18:37 UK, minute 79)
 **Score:** Trabzonspor 0 Kocaelispor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 22% (the price says 25%); Trabzonspor normal 16% (price 17%); Kocaelispor quiet 6% (price 8%). Reading 52 seconds old.
 **Fair price v market:** Trabzonspor 22% v 25%, draw 68% v 67%, Kocaelispor 10% v 8%; over 0.5 goals 34% v 35%
-**Form:** Trabzonspor 15 points from last 6, scoring 1.7 and conceding 0.5 a game; Kocaelispor 12 points, 1.5 and 0.8. Rating gap +245 to Trabzonspor. Rest 8 v 8 days.
-**Our expected goals:** Trabzonspor 0.43, Kocaelispor 0.15 (score 0-0; the market's prices summed to 0.49 and 0.23 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Trabzonspor 1.93, Kocaelispor 1.19, total 3.12 (ratings to 2026-12-16, 44+ games each); rest of game from minute 79: 0.58; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (from the kick-off prices): 2.85.
-**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.30; now -£27.43 if closed at the real price; OPEN: Late Goal 78 on Over 1.5 Goals, in at 12.00; now -£6.82 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.30; now -£27.43 if closed at the real price; 18:37 Back The Away Outsider At 15 When 0-0 Home Favourite: exit, Kocaelispor, LAY, asked the best price on offer, got 13.00, stake £24.00, target none, stop none; why: try 1: lay 24.00: filled; (watching only: not counted); OPEN: Back The Away Outsider At 15 When 0-0 Home Favourite on Kocaelispor, in at 6.00; now -£27.78 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 1.5 Goals at 12.00 (Late Goal 78, card: watch, paper only); the instruction is 119 seconds old.**
-**If you were trading this by hand, this is the moment and the price: GET OUT, LAY Kocaelispor at 13.00 or better (Back The Away Outsider At 15 When 0-0 Home Favourite, card: watch, paper only; why: try 1: lay 24.00: filled;); the instruction is -0 seconds old.**
-**If you were trading this by hand, this is the moment and the price: LAY Kocaelispor at 13.00 (Back The Away Outsider At 15 When 0-0 Home Favourite, card: watch, paper only); the instruction is -0 seconds old.**
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£2.69.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£4.67.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 79' 22% v 25% (0-0)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 140 of 228 games agreed, weaker). Facts: minute 79 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 52 s old).
-  - Recording: all 28 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 28 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 0 (current score): back/lay 1.52/1.54 now, 1.83/1.84 5 minutes ago; one quiet minute +£1.91 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £83 at our resting price, £25 to take; should be 1.54 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 0 (Trabzonspor scores next): back/lay 4.60/4.80 now, 4.00/4.10 5 minutes ago; one quiet minute -£1.46 per £50 backed; a goal now +£62.42; gap 2 steps; money waiting £220 at our resting price, £2 to take; should be 4.79 from the busy markets (behind by 1 steps).
-  - Correct score 0 - 1 (Kocaelispor scores next): back/lay 13.00/14.00 now, 10.00/11.50 5 minutes ago; one quiet minute -£1.79 per £50 backed; a goal now +£70.95; gap 2 steps; money waiting £173 at our resting price, £77 to take; should be 13.87 from the busy markets (behind by 1 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 24 placed, 21 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Goal Lines: back Over 1.5 at 15.00: +£1.53 on £39 (+3.9p per £1), quiet minute -£4.59, gap 4 steps, money £39, implied 14.16**
-    - **Over/Under 1.5 Goals: back Over 1.5 Goals at 15.50: +£0.71 on £10 (+7.4p per £1), quiet minute -£4.59, gap 3 steps, money £10, implied 14.16**
-    - **Correct Score: back 2 - 0 at 32.00: +£0.13 on £2 (+5.4p per £1), quiet minute -£4.25, gap 4 steps, money £2, implied 29.78**
-    - Both teams to Score?: back No at 1.03: -£0.00 on £6 (-0.0p per £1), quiet minute +£0.37, gap 2 steps, money £6, implied 1.03
-    - Asian Handicap: back Trabzonspor +0 at 1.31: -£0.01 on £6 (-0.2p per £1), quiet minute -£0.07, gap 9 steps, money £6, implied 1.31
-    - Over/Under 2.5 Goals: lay Under 2.5 Goals at 1.01: -£0.01 on £50 (-0.0p per £1), quiet minute -, gap - steps, money £1,200, implied 1.01
-    - Over/Under 0.5 Goals: lay Over 0.5 Goals at 2.86: -£0.06 on £3 (-1.8p per £1), quiet minute +£2.28, gap 1 steps, money £3, implied 2.85
-    - Match Odds: lay Trabzonspor at 3.95: -£0.07 on £18 (-0.4p per £1), quiet minute +£1.63, gap 1 steps, money £18, implied 3.99
-    - Draw no Bet: back Trabzonspor at 1.31: -£0.08 on £50 (-0.2p per £1), quiet minute +£0.00, gap 5 steps, money £322, implied 1.31
-    - Trabzonspor +3: lay Trabzonspor +3 at 1.01: -£0.34 on £34 (-1.0p per £1), quiet minute -, gap - steps, money £34, implied 1.00
-    - Double Chance: lay Home or Draw at 1.09: -£0.35 on £50 (-0.7p per £1), quiet minute -£0.19, gap 2 steps, money £210, implied 1.08
-    - Over/Under 3.5 Goals: lay Under 3.5 Goals at 1.01: -£0.45 on £50 (-0.9p per £1), quiet minute -, gap - steps, money £1,781, implied 1.00
-  - Break-even, back Under 0.75 (Goal Lines): pays if a goal comes less than 49 in 100; the market says 24 in 100; we say 22 in 100.
-  - Break-even, back No (Both teams to Score?): pays if a goal comes less than 41 in 100; the market says 24 in 100; we say 22 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 0.75 (Goal Lines) at 1.4 for £50, £20 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Under 0.75 (Goal Lines) (18:36 UK, minute 78)
 **Score:** Trabzonspor 0 Kocaelispor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
