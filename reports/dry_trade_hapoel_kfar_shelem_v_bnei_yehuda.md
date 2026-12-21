@@ -4,21 +4,26 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:29 UK):** Hapoel Kfar Shelem 2 Bnei Yehuda 2 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.21-0.37, the market's 0.30-0.30. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (18:30 UK):** Hapoel Kfar Shelem 2 Bnei Yehuda 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.21-0.37, the market's 0.30-0.30. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (18:30 UK, minute 71)
+**Score:** Hapoel Kfar Shelem 2 Bnei Yehuda 3 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 35% (the price says ?); Hapoel Kfar Shelem no reading 6% (price ?); Bnei Yehuda no reading 28% (price ?). Reading 59 seconds old.
+**Form:** the form book has no row for this game
+**Our expected goals:** Hapoel Kfar Shelem 0.21, Bnei Yehuda 0.37 (score 2-3; the market's prices summed to 0.30 and 0.30 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- needs 5 minutes of prices in play first
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 71' 35% v ? (2-2) goal pending
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 139 of 362 games agreed, weaker). Facts: minute 71 (Betfair clock, now); score 2-3 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 59 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: GOAL 5: Hapoel Kfar Shelem 2-2 Bnei Yehuda (pending Betfair settlement) (18:29 UK, minute 69)
 **Score:** Hapoel Kfar Shelem 2 Bnei Yehuda 2 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **Goal signal, next 10 minutes:** total normal 34% (the price says ?); Hapoel Kfar Shelem no reading 14% (price ?); Bnei Yehuda no reading 20% (price ?). Reading 56 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Hapoel Kfar Shelem 0.20, Bnei Yehuda 0.30 (score 2-2; the market's prices summed to 0.30 and 0.30 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (18:28 UK, minute 69)
 **Score:** Hapoel Kfar Shelem 2 Bnei Yehuda 2 (confirmed by Betfair's Correct Score and its goal-line markets)
