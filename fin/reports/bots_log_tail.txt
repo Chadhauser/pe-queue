@@ -1,4 +1,3 @@
-2026-12-17 15:50:19 K4 exit BDSX
 2026-12-17 15:50:20 K4 exit PRLD
 2026-12-17 15:52:18 K4 new ['COOK', 'CHRN', 'ALOY', 'CCSI']
 2026-12-17 15:52:19 K7 new []
@@ -58,3 +57,4 @@
 2026-12-21 15:58:04 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-21 15:58:05 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-21 15:58:06 GET /positions/IWM -> 404 {'code': 40410000, 'message': 'position does not exist'}
+2026-12-21 16:10:18 SETTLE {'ORB': {'pnl_usd': None, 'fills': 0}, 'ORB_SPY': {'pnl_usd': None, 'fills': 0}, 'ORB_IWM': {'pnl_usd': None, 'fills': 0}, 'M7B': {'pnl_usd': None, 'fills': 0}, 'K2': {'pnl_usd': None, 'fills': 0}, 'K2_sell': {'pnl_usd': None, 'fills': 0, 'n': 0}, 'K2_buy': {'pnl_usd': None, 'fills': 0, 'n': 0}, 'K4_closed_priced_today': 10, 'E1_closed_priced_today': 0}
