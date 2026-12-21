@@ -1,12 +1,12 @@
-# Boxing Day pack, Sat 26 Dec 2026 (draft, built Mon 21 Dec 09:13 UTC; final Fri 25 Dec 20:00 UTC)
+# Boxing Day pack, Sat 26 Dec 2026 (draft, built Mon 21 Dec 09:17 UTC; final Fri 25 Dec 20:00 UTC)
 **Money: £0 real.** The bot stays on paper. Anything you trade, you place yourself, by hand, in your Betfair app, at your stake. UK time = UTC in December. Nothing here is proven: no line is clear of luck on all its records.
 
 ## Your two games
-1. **12:30 Aston Villa v Leeds** (English Premier League). £2,324 on match odds already, £102 on the goal lines; TV slot; form book: 2.2 goals expected, the market 2.7; 0-0 at 20 min 55%, 0-0 at half-time 30%, 1-1 at half-time with the home favourite 11%.
-2. **17:30 Hull v Liverpool** (English Premier League). £14,340 on match odds already, £4 on the goal lines; TV slot; form book: 2.6 goals expected, the market 3.0; 0-0 at 20 min 51%, 0-0 at half-time 26%.
-Reserve: **20:00 Newcastle v Man City**. £2,365 on match odds already, £1 on the goal lines; TV slot; form book: 3.2 goals expected, the market 3.2; 0-0 at 20 min 50%, 0-0 at half-time 24%.
+1. **12:30 Aston Villa v Leeds** (English Premier League). £2,324 on match odds already, £102 on the goal lines; TV slot (by kick-off time; not checked against a TV guide); form book: 2.2 goals expected, the market 2.7; 0-0 at 20 min 55%, 0-0 at half-time 30%, 1-1 at half-time with the home favourite 11%.
+2. **17:30 Hull v Liverpool** (English Premier League). £14,340 on match odds already, £4 on the goal lines; TV slot (by kick-off time; not checked against a TV guide); form book: 2.6 goals expected, the market 3.0; 0-0 at 20 min 51%, 0-0 at half-time 26%.
+Reserve: **20:00 Newcastle v Man City**. £2,365 on match odds already, £1 on the goal lines; TV slot (by kick-off time; not checked against a TV guide); form book: 3.2 goals expected, the market 3.2; 0-0 at 20 min 50%, 0-0 at half-time 24%.
 Money five days out is thin; what counts is in play. On the trader's own fills the market would have taken a median £434 (Staged First Goal) and £560-£790 (half-time plans) at the price shown, so a £10-£50 stake fills (refine_888).
-Picked by data, not by who plays: TV slot, money, a form book row, no overlap, and how often the game should reach a state the card acts on.
+Picked by data, not by who plays: TV slot, money, a form book row, no overlap, and how often the game should reach a state the card acts on. The rule was written on 21 Dec after the listing was seen (build_pack.py).
 
 ## Your card
 **Every line: no score on the screen, no trade. Market suspended and no goal shown: no trade until it reopens and the score is clear.**
@@ -46,7 +46,7 @@ Hand timing: every instruction the screen showed on 2026-12-20 (the days with an
 
 ## Racing on Boxing Day
 £2 measuring step: job 892 was still building its dry run when this page was made. It runs only on your own command, never by itself, and is not on.
-Betfair has not loaded the race cards yet (it lists only ante-post: Leopardstown 26th Dec, Kempton 26th Dec). Kempton's King George is 14:07. The rebuild adds each meeting with its first and last race.
+Betfair has not loaded the race cards yet (it lists only ante-post: Leopardstown 26th Dec, Kempton 26th Dec). The rebuild adds each meeting with its first and last race.
 
 ## The day: every football game on Betfair (UK time)
 58 games. Busiest: 15:00-16:00 (47 kick-offs), 12:00-13:00 (4 kick-offs).
