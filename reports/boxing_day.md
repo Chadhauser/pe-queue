@@ -1,10 +1,10 @@
-# Boxing Day pack, Sat 26 Dec 2026 (draft, built Mon 21 Dec 09:17 UTC; final Fri 25 Dec 20:00 UTC)
+# Boxing Day pack, Sat 26 Dec 2026 (draft, built Mon 21 Dec 20:03 UTC; final Fri 25 Dec 20:00 UTC)
 **Money: £0 real.** The bot stays on paper. Anything you trade, you place yourself, by hand, in your Betfair app, at your stake. UK time = UTC in December. Nothing here is proven: no line is clear of luck on all its records.
 
 ## Your two games
-1. **12:30 Aston Villa v Leeds** (English Premier League). £2,324 on match odds already, £102 on the goal lines; TV slot (by kick-off time; not checked against a TV guide); form book: 2.2 goals expected, the market 2.7; 0-0 at 20 min 55%, 0-0 at half-time 30%, 1-1 at half-time with the home favourite 11%.
-2. **17:30 Hull v Liverpool** (English Premier League). £14,340 on match odds already, £4 on the goal lines; TV slot (by kick-off time; not checked against a TV guide); form book: 2.6 goals expected, the market 3.0; 0-0 at 20 min 51%, 0-0 at half-time 26%.
-Reserve: **20:00 Newcastle v Man City**. £2,365 on match odds already, £1 on the goal lines; TV slot (by kick-off time; not checked against a TV guide); form book: 3.2 goals expected, the market 3.2; 0-0 at 20 min 50%, 0-0 at half-time 24%.
+1. **12:30 Aston Villa v Leeds** (English Premier League). £4,350 on match odds already, £102 on the goal lines; TV slot (by kick-off time; not checked against a TV guide); form book: 2.2 goals expected, the market 2.6; our xG from the stats 3.0 (Aston Villa 1.73, Leeds 1.31; ratings to 2026-12-16; the market has been nearer on unseen seasons: read it, do not bet it); 0-0 at 20 min 56%, 0-0 at half-time 30%, 1-1 at half-time with the home favourite 11%.
+2. **17:30 Hull v Liverpool** (English Premier League). £19,792 on match odds already, £4 on the goal lines; TV slot (by kick-off time; not checked against a TV guide); form book: 2.6 goals expected, the market 3.1; our xG from the stats 3.0 (Hull 1.07, Liverpool 1.97; ratings to 2026-12-16; the market has been nearer on unseen seasons: read it, do not bet it); 0-0 at 20 min 50%, 0-0 at half-time 25%.
+Reserve: **20:00 Newcastle v Man City**. £3,466 on match odds already, £1 on the goal lines; TV slot (by kick-off time; not checked against a TV guide); form book: 3.2 goals expected, the market 3.2; our xG from the stats 3.3 (Newcastle 1.14, Man City 2.12; ratings to 2026-12-16; the market has been nearer on unseen seasons: read it, do not bet it); 0-0 at 20 min 49%, 0-0 at half-time 23%.
 Money five days out is thin; what counts is in play. On the trader's own fills the market would have taken a median £434 (Staged First Goal) and £560-£790 (half-time plans) at the price shown, so a £10-£50 stake fills (refine_888).
 Picked by data, not by who plays: TV slot, money, a form book row, no overlap, and how often the game should reach a state the card acts on. The rule was written on 21 Dec after the listing was seen (build_pack.py).
 
@@ -15,14 +15,14 @@ Picked by data, not by who plays: TV slot, money, a form book row, no overlap, a
 - **Do:** BACK Over 1.5 Goals, a third of your stake each time. Ask the screen's price; lowest to accept is one tick below it.
 - **Get out:** The first goal: when the market reopens, LAY Over 1.5 at the screen's price (highest to accept one tick above). Lay stake = your back stake x back price / lay price (same profit whatever happens). No goal: nothing to do; the stake is lost at full time.
 - **Worst case per £10:** -£10 (no goal all game).
-- **Record:** +£0.31 per £10 a game over 74 games (13-20 Dec, won 42), just outside luck on its own games, not allowing for the other plans tried (luck ±£0.30). 1-second replay 2 Nov-10 Dec: down (-£0.38 per £10, 44 trades). 62,001-game record: backing goals at 0-0 early (Over 2.5, out at the goal) loses beyond luck every year. Nearest that pays: none early.
+- **Record:** +£0.30 per £10 a game over 76 games (13-21 Dec, won 43), inside luck (luck ±£0.30). 1-second replay 2 Nov-10 Dec: down (-£0.38 per £10, 44 trades). 62,001-game record: backing goals at 0-0 early (Over 2.5, out at the goal) loses beyond luck every year. Nearest that pays: none early.
 - **By hand:** in: HAND-TRADEABLE, good a median 500 s, 94% for 20 s+ (35 shown); out on a goal: HAND-TRADEABLE, good a median 97 s, 79% for 20 s+ (34 shown).
 ### Half-Time 0-0 Over 0.5 and 1.5  [HAND-TRADEABLE]
 - **Look for:** 0-0 at half-time. The screen shows GET IN during the break.
 - **Do:** BACK Over 0.5 Goals with half your stake and Over 1.5 Goals with the other half. Ask the screen's price; lowest to accept one tick below.
 - **Get out:** No exit: held to the final whistle (the plan's own rule).
 - **Worst case per £10:** -£10 (no second-half goal).
-- **Record:** +£1.48 per £10 a game over 21 games (16-20 Dec, won 13), inside luck (luck ±£2.40). Its twin (lower money floor, the same bet: stake once): 41 games, +£0.67 a game. 1-second replay: +£0.39 per £10 (20 trades). 62,001-game record: backing Over 0.5 at half-time 0-0 loses -£0.18 per £10 a game over 18,031 games, beyond luck. This week is the opposite of the long record.
+- **Record:** +£1.26 per £10 a game over 22 games (16-21 Dec, won 13), inside luck (luck ±£2.34). Its twin (lower money floor, the same bet: stake once): 42 games, +£0.57 a game. 1-second replay: +£0.39 per £10 (20 trades). 62,001-game record: backing Over 0.5 at half-time 0-0 loses -£0.18 per £10 a game over 18,031 games, beyond luck. This week is the opposite of the long record.
 - **By hand:** in: HAND-TRADEABLE, good a median 600 s, 100% for 20 s+ (11 shown).
 ### Half-Time 1-1 Home Favourite Over 2.5 (10k floor)  [HAND-TRADEABLE]
 - **Look for:** 1-1 at half-time and the home side was the favourite before kick-off.
@@ -45,14 +45,14 @@ Hand timing: every instruction the screen showed on 2026-12-20 (the days with an
 **Tue 22 Dec, Inter v Lazio, 20:00 UK** (Italian Super Cup; the busiest evening game on Betfair for 22-23 Dec: £19,134 matched on 21 Dec). Open the Trade tab from 19:50 and just watch the instructions. Proposed test alert: **20:10 UK** in that game, sent only after the chat has told you the time. Backup: Wed 23 Dec, Olympiakos v AEK Athens, 18:00 UK.
 
 ## Racing on Boxing Day
-£2 measuring step: job 892 was still building its dry run when this page was made. It runs only on your own command, never by itself, and is not on.
-Betfair has not loaded the race cards yet (it lists only ante-post: Leopardstown 26th Dec, Kempton 26th Dec). The rebuild adds each meeting with its first and last race.
+£2 measuring step: job 892: report written (reports/dry_892.md). It runs only on your own command, never by itself, and is not on.
+Betfair has not loaded the race cards yet (it lists only ante-post: Aintree 26th Dec, Leopardstown 26th Dec, Kempton 26th Dec). The rebuild adds each meeting with its first and last race.
 
 ## The day: every football game on Betfair (UK time)
-58 games. Busiest: 15:00-16:00 (47 kick-offs), 12:00-13:00 (4 kick-offs).
+70 games. Busiest: 15:00-16:00 (57 kick-offs), 12:00-13:00 (6 kick-offs).
 - **08:40** (1): Western Sydney Wanderers v Newcastle Jets
-- **12:30** (4): Aston Villa v Leeds, Sheff Utd v Middlesbrough, Bolton v Burnley, Club Brugge v Charleroi
-- **15:00** (47): Tottenham v Bournemouth, Fulham v Brighton, Everton v Sunderland, Ipswich v Brentford, Portsmouth v Watford, Lincoln v West Brom, QPR v Bristol City, Cardiff v Millwall, Stoke v Wrexham, Bradford v Stockport, Celtic v Motherwell, Cheltenham v Port Vale, West Ham v Norwich, Tranmere v Accrington, Charlton v Southampton, Dunfermline v Raith, Blackburn v Birmingham, St Johnstone v Aberdeen, Preston v Derby, Huddersfield v Blackpool, Notts Co v Cambridge Utd, Leicester v AFC Wimbledon, Bristol Rovers v Walsall, Dundee v St Mirren, Stevenage v Reading, Shrewsbury v Swindon, Rotherham v Rochdale, Livingston v Stenhousemuir, Oxford Utd v Plymouth, Peterborough v Wycombe, Burton Albion v Sheff Wed, Falkirk v Dundee Utd, Chesterfield v Northampton, Wolves v Swansea, Partick v Queens Park, Barnet v Colchester, Luton v Bromley, Salford City v Grimsby, Oldham v York City, Crawley Town v Gillingham, Mansfield v Barnsley, Doncaster v Wigan, MK Dons v Leyton Orient, Kortrijk v Cercle Brugge, Exeter v Newport County, Fleetwood Town v Crewe, Walton & Hersham v Hampton and Richmond
+- **12:30** (6): Aston Villa v Leeds, Sheff Utd v Middlesbrough, Bolton v Burnley, Club Brugge v Charleroi, Aldershot v Woking, Eastleigh v Worthing
+- **15:00** (57): Fulham v Brighton, Tottenham v Bournemouth, Everton v Sunderland, Ipswich v Brentford, Notts Co v Cambridge Utd, Cardiff v Millwall, Portsmouth v Watford, Lincoln v West Brom, QPR v Bristol City, West Ham v Norwich, Stoke v Wrexham, Bradford v Stockport, Celtic v Motherwell, Blackburn v Birmingham, Tranmere v Accrington, Bristol Rovers v Walsall, Cheltenham v Port Vale, Charlton v Southampton, Dunfermline v Raith, St Johnstone v Aberdeen, Preston v Derby, Huddersfield v Blackpool, Oxford Utd v Plymouth, Wolves v Swansea, Rotherham v Rochdale, Leicester v AFC Wimbledon, Luton v Bromley, Partick v Queens Park, Dundee v St Mirren, Peterborough v Wycombe, Shrewsbury v Swindon, Exeter v Newport County, Stevenage v Reading, Livingston v Stenhousemuir, Scunthorpe v Altrincham, Burton Albion v Sheff Wed, Falkirk v Dundee Utd, Chesterfield v Northampton, Doncaster v Wigan, Barnet v Colchester, Oldham v York City, Hartlepool v Boston Utd, Gateshead v Carlisle, Fleetwood Town v Crewe, Mansfield v Barnsley, Salford City v Grimsby, Harrogate Town v FC Halifax Town, Crawley Town v Gillingham, MK Dons v Leyton Orient, Boreham Wood v Wealdstone, Solihull Moors v Tamworth FC, Kidderminster v Forest Green, Kortrijk v Cercle Brugge, Yeovil v Sutton Utd, Walton & Hersham v Hampton and Richmond, Southend v Hornchurch, Barrow v AFC Fylde
 - **17:15** (1): Oud-Heverlee Leuven v Westerlo
 - **17:30** (1): Hull v Liverpool
 - **17:45** (1): Kilmarnock v Rangers
