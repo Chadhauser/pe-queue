@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 15 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 17 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -30,14 +30,15 @@ Search book: 4 rules on paper, 15 settled today; 0 promoted to the shortlist so 
 | football | 17:55 | Ham-Kam v Kongsvinger | Under 1.5 Goals | back | taken | 6.60 | £15.12 | won | +£33.98 | 67483 | trade | none \| - \| - |
 | football | 18:00 | TMT FC v BK Milan | Under 2.5 Goals | back | taken | 1.03 | £2.00 | won | +£0.06 | 924 | bet | none \| - \| - |
 | football | 18:30 | Digenis Ypsona v Omonia FC Aradippou | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | NORMAL 23% (44s) \| -0.1 \| - |
-| football | 19:26 | Maccabi Haifa v Maccabi Tel Aviv | Under 1.5 Goals | back | taken | 7.20 | £8.78 | closed at 2.60, waiting for the result | - | 67483 | trade | none \| - \| - |
-| football | 19:55 | Birmingham U21 v Reading U21 | Under 1.5 Goals | back | taken | 7.00 | £39.77 | open | - | 67483 | trade | none \| - \| - |
+| football | 19:26 | Maccabi Haifa v Maccabi Tel Aviv | Under 1.5 Goals | back | taken | 7.20 | £8.78 | won | +£31.88 | 67483 | trade | none \| - \| - |
+| football | 19:55 | Birmingham U21 v Reading U21 | Under 1.5 Goals | back | taken | 7.00 | £39.77 | lost | -£39.77 | 67483 | trade | none \| - \| - |
+| football | 20:57 | Athletic Bilbao v Betis | Under 1.5 Goals | back | taken | 6.80 | £50.00 | open | - | 67483 | trade | not stamped yet |
 
-Today's total: +£50.61 on 15 settled of 17 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£31.50, bank now £1,481.07, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£50.61 on 15 settled, £548 staked (+9.2 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,861.24 on 4,990 settled, £156,302 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: +£42.72 on 17 settled of 18 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£33.76, bank now £1,483.33, skipped 2,872.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£42.72 on 17 settled, £596 staked (+7.2 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,869.13 on 4,992 settled, £156,351 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£50.61 on 15 settled bets, each bet once.
+Search book day figure (body only, order 801): +£42.72 on 17 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
