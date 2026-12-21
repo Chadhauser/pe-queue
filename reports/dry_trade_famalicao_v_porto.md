@@ -4,45 +4,37 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:13 UK):** Famalicao 0 Porto 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.19-0.60, the market's 0.18-0.56. The live trader: 2 positions on this game (0 counted, the rest watching only), +£14.75 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on.
+**Bottom line (21:14 UK):** Famalicao 0 Porto 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.19-0.62, the market's 0.19-0.58. The live trader: 2 positions on this game (0 counted, the rest watching only), +£38.55 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 87% against the market's 72%).
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 87% against the market's 72%; BOTH WAYS goal side on -> no trade: the price is fair (21:14 UK, minute 26)
+**Score:** Famalicao 0 Porto 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 87% against the market's 72%).
+**Goal signal, next 10 minutes:** total normal 28% (the price says 30%); Famalicao normal 7% (price 8%); Porto normal 21% (price 22%). Reading 8 seconds old.
+**Fair price v market:** Famalicao 3% v 8%, draw 10% v 19%, Porto 87% v 72%; over 1.5 goals 86% v 93%
+**Form:** the form book has no row for this game
+**Our expected goals:** Famalicao 0.19, Porto 0.62 (score 0-1; the market's prices summed to 0.19 and 0.58 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Famalicao 1.04, Porto 1.13, total 2.17 (ratings to 2026-12-16, 248+ games each); rest of game from minute 25: 1.69; chances so far 0.00-0.86 (on target 0-3, shots 0-4, Sofascore, 103 s old, its minute 24); running total 2.55. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.94.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** pulled the offer on over 1.5 goals: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles). Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid -£6.52 a minute over the last 5 (-48 ticks, 3.65 to 10.50); a goal would have cost ?. The goal side made £2.03 a minute in drift; a goal would have paid +£13.36. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 30%; we say 28%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 26' 28% v 30% (0-1) goal pending
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed) (rule 38).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 25 open, 5 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay Under 2.5 Goals (First Half Goals 2.5) 1.26 out 1.25 -£0.08 (the side flipped). Running total -£0.66 on 4 trades.
+
+### WHAT CHANGED: goal signal 27% crossed above the no-goal side's break-even (14%); less obvious market newly marked: back Over 4 (Goal Lines); less obvious market newly marked: back Over 1.5 Goals (First Half Goals 1.5) (21:14 UK, minute 25)
+**Score:** Famalicao 0 Porto 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total normal 27% (the price says 28%); Famalicao normal 8% (price 7%); Porto normal 19% (price 21%). Reading 46 seconds old.
+**Fair price v market:** Famalicao 3% v 2%, draw 10% v 10%, Porto 87% v 89%; over 1.5 goals 87% v 91%
 
 ### WHAT CHANGED: less obvious market newly marked: back Porto/Over 2.5 Goals (Match Odds and Over/Under 2.5 Goals); BOTH WAYS no trade: the price is fair -> goal side on; goal signal 26% crossed below the no-goal side's break-even (30%); goal signal 26% crossed above the goal side's break-even (17%); … (21:13 UK, minute 24)
 **Score:** Famalicao 0 Porto 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 26% (the price says 27%); Famalicao normal 6% (price 7%); Porto normal 20% (price 20%). Reading 45 seconds old.
 **Fair price v market:** Famalicao 3% v 2%, draw 10% v 9%, Porto 87% v 89%; over 1.5 goals 87% v 91%
-**Form:** the form book has no row for this game
-**Our expected goals:** Famalicao 0.18, Porto 0.57 (score 0-1; the market's prices summed to 0.17 and 0.53 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Famalicao 1.04, Porto 1.13, total 2.17 (ratings to 2026-12-16, 248+ games each); rest of game from minute 24: 1.71; chances so far 0.00-0.86 (on target 0-3, shots 0-4, Sofascore, 3 s old, its minute 24); running total 2.57. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.94.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back over 1.5 goals at 1.10, £50.00. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.13 a minute over the last 5 (5 ticks, 14.00 to 11.50); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£4.41. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 17 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.02 a minute over the last 5 (7 ticks, 3.70 to 3.35); a goal would have cost -£33.91. The goal side lost £0.42 a minute in drift; a goal would have paid +£12.47. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 27%; we say 26%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 24' 26% v 27% (0-1)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 24 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 45 s old).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 30 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 1 (current score): back/lay 11.00/12.00 now, 12.50/13.50 5 minutes ago; one quiet minute +£1.23 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £89 at our resting price, £13 to take; should be 11.49 from the busy markets (behind by 0 steps).
-  - Correct score 1 - 1 (Famalicao scores next): back/lay 18.00/19.50 now, 20.00/21.00 5 minutes ago; one quiet minute +£0.75 per £50 backed; a goal now -£29.64; gap 3 steps; money waiting £20 at our resting price, £64 to take; should be 19.30 from the busy markets (behind by 1 steps).
-  - Correct score 0 - 2 (Porto scores next): back/lay 5.90/6.20 now, 6.40/6.80 5 minutes ago; one quiet minute +£0.95 per £50 backed; a goal now -£29.48; gap 2 steps; money waiting £162 at our resting price, £35 to take; should be 6.22 from the busy markets (behind by 1 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 65 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 15 placed, 13 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 2.5: back Over 2.5 Goals at 5.80: +£7.61 on £50 (+15.2p per £1), quiet minute -£2.26, gap 3 steps, money £94, implied 4.95**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 11.00: +£4.59 on £50 (+9.2p per £1), quiet minute -£2.33, gap 2 steps, money £159, implied 9.89**
-    - **Half Time Score: back Any Unquoted  at 8.80: +£2.23 on £16 (+14.2p per £1), quiet minute -£2.00, gap 6 steps, money £16, implied 7.57**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 4.60: +£2.05 on £50 (+4.1p per £1), quiet minute -£1.06, gap 1 steps, money £53, implied 4.35**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 30.00: +£1.96 on £16 (+12.4p per £1), quiet minute -£2.65, gap 2 steps, money £16, implied 26.18**
-    - **First Half Goals 1.5: back Over 1.5 Goals at 1.86: +£1.96 on £50 (+3.9p per £1), quiet minute -£1.06, gap 2 steps, money £96, implied 1.77**
-    - **Goal Lines: back Over 6.5 at 29.00: +£1.49 on £17 (+8.6p per £1), quiet minute -£2.35, gap 3 steps, money £17, implied 26.18**
-    - **Correct Score: back Any Other Away Win at 3.80: +£1.19 on £23 (+5.2p per £1), quiet minute -£0.77, gap 2 steps, money £23, implied 3.56**
-    - **Over/Under 3.5 Goals: lay Under 3.5 Goals at 1.75: +£0.65 on £50 (+1.3p per £1), quiet minute -£0.69, gap 1 steps, money £84, implied 1.79**
-    - **Asian Handicap: lay Famalicao +2.25 at 1.86: +£0.30 on £50 (+0.6p per £1), quiet minute -£0.06, gap 9 steps, money £179, implied 1.89**
-    - **Match Odds: back Famalicao at 40.00: +£0.26 on £6 (+4.1p per £1), quiet minute -£2.27, gap 2 steps, money £6, implied 37.67**
-    - **Half Time: back The Draw at 11.50: +£0.22 on £4 (+6.1p per £1), quiet minute -£1.67, gap 1 steps, money £4, implied 10.64**
-  - Break-even, lay Over 2 (Goal Lines): pays if a goal comes less than 46 in 100; the market says 29 in 100; we say 26 in 100.
-  - Break-even, lay Under 3 (Goal Lines): pays if a goal comes more than 9 in 100; the market says 29 in 100; we say 26 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: lay Over 2 (Goal Lines) at 1.09 for £50, £2778 queued ahead, £0 matched; last trade: lay Under 2.5 Goals (First Half Goals 2.5) 1.26 out 1.25 -£0.08 (the side flipped). Running total -£0.66 on 4 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: lay Under 2.5 Goals (First Half Goals 2.5) (21:12 UK, minute 23)
 **Score:** Famalicao 0 Porto 1 (confirmed by Betfair's Correct Score and its goal-line markets)
