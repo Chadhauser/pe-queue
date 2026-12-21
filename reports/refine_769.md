@@ -1,11 +1,11 @@
-# 769 refine: offers and fair value on all the history (20 Dec 2026 02:37 UTC)
+# 769 refine: offers and fair value on all the history (21 Dec 2026 02:41 UTC)
 
 **Bottom line.** No offer pattern survives yet: 1487 hills on the find years, 0 clear of the luck line, 0 held on the confirm year after the fill haircut and 2% commission. No new paper rule from this; the map keeps refining nightly. Same answer elsewhere: football pre-play 2019-2026 274 hills / 0 clear; racing pre-off 2024-2026 10 hills / 0 clear; racing BSP + in-running lay 0 hills / 0 clear; racing BSP lay + in-running back 0 hills / 0 clear; tennis in play 2024-2026 0 hills / 0 clear.
 Fair value in use (in play, football; learns only corrections to the price): on unseen Jul 2025-Jun 2026 history it BEATS the price: +0.32 thousandths of log loss (range +0.13 to +0.48). Inputs kept: subs, league; dropped: ltp_bias, clock, shape, reds, momentum, cross. Where it does not beat the price, the offer map uses the price itself.
 (Version 1, which re-learned the price from scratch, is not used: +0.01 against the price, range -0.23 to +0.22, never clear of zero.)
 Closer to real money? Not directly: it closes a route. Resting offers in play at the last price lose about 8 to 10 per GBP 100 on the confirm year, in every fair-value band; the takers who fill us are the ones who know the price is about to move. Pre-play football and pre-off racing (least picking-off) were searched next: also nothing clear of luck.
 On forward paper from 769: nothing yet (nothing confirmed). Nearest candidate to the gate is unchanged by this work.
-Since last run: days: 34 -> 35.
+Since last run: no change.
 
 ## 1. Fill test on history, calibrated on our recorded one-second days
 History files (incl. the football "tick" files) hold one last traded price a minute, no money traded. Fill test = a later minute prints through our price. Checked order by order on 35 recorded days against the real queue-aware fill. Full table: out/fill_calibration.csv.
