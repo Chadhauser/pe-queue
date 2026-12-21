@@ -1,9 +1,9 @@
-**No work in 3+ days: Golf (3 d).** **Idea cards past their date: FB-09 (Football), FB-17 (Football), FB-27 (Football).**
+**Every row has had work in the last 3 days.** **Idea cards past their date: FB-09 (Football), FB-17 (Football), FB-27 (Football).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Mon 21 Dec 2026 08:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Mon 21 Dec 2026 09:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
-Making money at honest fills (paper): Horse racing +£1,188 a month (141 bets in 5 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
+Making money at honest fills (paper): Horse racing +£1,178 a month (141 bets in 5 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
 **Football** · desk: MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
 - one-second days: 18 (from 2026-12-04)
@@ -12,7 +12,7 @@ Making money at honest fills (paper): Horse racing +£1,188 a month (141 bets in
 - honest tests, last 7 days: 43
 - plans on paper: 32 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 69 of 30 on 5 days (Back Over 2.5 Early Trade First Goal)
-- pounds a month at honest fills: -£2,579 (329 bets in 5 d)
+- pounds a month at honest fills: -£2,558 (329 bets in 5 d)
 - days since anyone worked on it: 0 (2026-12-21, desk report)
 - ideas open: 72 (ideas/football.md)
 - next attempt due: 2026-12-20 (FB-09) **PAST ITS DATE: FB-09, FB-17, FB-27**
@@ -25,13 +25,13 @@ Making money at honest fills (paper): Horse racing +£1,188 a month (141 bets in
 - honest tests, last 7 days: 4
 - plans on paper: 4 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 121 of 30 on 5 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: +£1,188 (141 bets in 5 d)
+- pounds a month at honest fills: +£1,178 (141 bets in 5 d)
 - days since anyone worked on it: 0 (2026-12-21, desk report)
 - ideas open: 19 (ideas/racing.md)
 - next attempt due: 2026-12-22 (RC-01)
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-21
 
-**Greyhounds** · desk: Greyhounds, 19 Dec 2026: nothing live, £0 a month; the dogs' win-leads-place pair was tried on the honest fills on both sides and with both exits, and it is down at the money really there (about £7 a bet), so the next try is resting our own place offer by 24 Dec.
+**Greyhounds** · desk: Greyhounds, 21 Dec 2026: nothing live, £0 a month; resting our own back offer 20-60 s before the off, instead of taking the price, turned the same 361 dog bets from +2.7 to +11.6 per £100 (+£327 on £2,809). That is not yet clear of luck, so it gets a longer replay on 1 Nov-11 Dec by 24 Dec.
 - one-second days: 6 (from 2026-12-15)
 - outside data paired: GB/IE 100%, overseas 94%
 - fair price / signal: calibrated: greyhounds beats 0/level 35/worse 54
@@ -39,9 +39,9 @@ Making money at honest fills (paper): Horse racing +£1,188 a month (141 bets in
 - plans on paper: 0 frozen on the trader; 2 older paper rules
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
-- days since anyone worked on it: 2 (2026-12-19, desk report)
+- days since anyone worked on it: 0 (2026-12-21, desk report)
 - ideas open: 5 (ideas/greyhounds.md)
-- next attempt due: 2026-12-22 (GR-02)
+- next attempt due: 2026-12-23 (GR-01)
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-21
 
 **Tennis** · desk: Tennis, 20 Dec 2026: nothing live, worth £0 (1 frozen plan waiting, 0 of 30 live paper bets); resting the back instead of taking it on our fair price signal tried 12 ways and lost 5-6 per £100 both ways round, so the next try rests only at the change of ends, when nobody can see a point first.
@@ -70,7 +70,7 @@ Making money at honest fills (paper): Horse racing +£1,188 a month (141 bets in
 - next attempt due: 2026-12-24 (CR-SIG877)
 - next step: (e) the trade built from that: in and out, honest fills, chosen on older days and judged once on newer; date: 2026-12-21
 
-**Golf**
+**Golf** · desk: Golf, 21 Dec 2026: nothing live, £0 a month at honest fills (no plan yet). No goal signal: golf has no live "what happens next" reading yet (card RD-GOLF, due 25 Dec). Six years of Betfair golf history show the winner market makes about 1.1 two-tick round trips an hour per leading player (675 tournaments, Jan 2020-Apr 2026), enough to be worth pricing at honest fills on our own tape when it unlocks on 28 Dec.
 - one-second days: 0; 3 d on 854's recorder
 - outside data paired: 0%
 - fair price / signal: calibrated: golf beats 0/level 10/worse 12
@@ -78,10 +78,10 @@ Making money at honest fills (paper): Horse racing +£1,188 a month (141 bets in
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
-- days since anyone worked on it: 3 (2026-12-18, session slow854) **STALE**
-- ideas open: 2 (ideas/golf.md)
-- next attempt due: 2026-12-21 (GF-01)
-- next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-21
+- days since anyone worked on it: 0 (2026-12-21, desk report)
+- ideas open: 3 (ideas/golf.md)
+- next attempt due: 2026-12-25 (RD-GOLF)
+- next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-21
 
 **American football** · desk: American football: nothing live, worth £0 a month; from 19 Dec 2026 05:24 UTC we record every Betfair NFL and college game in play each second (moneyline, handicap, total points, with the money waiting), and the first market-lag test on old minute data could not see a lag either way. Goal signal not used: it is football only and this sport has no next-score reading yet (card RD-AMERICANFO builds one). Fair price not used: none exists for this sport yet. Must-haves 6 and 7 do not apply today: no bet or plan exists to re-test or price.
 - one-second days: 0; nothing recorded
