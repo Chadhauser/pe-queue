@@ -1,16 +1,16 @@
 # Dry trades today, 2026-12-21 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 19:59 UK: PLANS -£20.23 counted, -£72.37 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£2.01.** At the £50 cap, a month of days like this so far: plans counted -£606.90, readings alone +£60.30 (one day: not a monthly rate). Games: 7 live, 2 about to start, 12 finished, 2 still to come.
+**Day's paper total, 20:00 UK: PLANS -£20.23 counted, -£73.15 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£5.55.** At the £50 cap, a month of days like this so far: plans counted -£606.90, readings alone +£166.50 (one day: not a monthly rate). Games: 8 live, 1 about to start, 12 finished, 2 still to come.
 
 Trader's own record today (football, settled, each trade once, 3 games; this is the record that counts, the totals above are this page's games only): counted -£20.23, watching -£86.70. In the paper bank (settled bets only, each once): football -£6.65 on 3 bets; bank £1,134.31 from £1,000 on 2026-12-16.
 
-**Before the game shows anything: -£45.41 (4 trades, 2 games) | Waits for what the game does: -£47.19 (4 trades, 2 games) | Readings alone: +£2.01 (2 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: -£45.41 (4 trades, 2 games) | Waits for what the game does: -£47.19 (4 trades, 2 games) | Readings alone: +£5.55 (2 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **Maccabi Haifa 0-1 Maccabi Tel Aviv**, 69'. Expected goals ours 2.30 v market 2.86 v goals 1. Open: no plan open; readings alone in under 1.5 goals (-£0.68). Game: plans +£0.00 counted, +£0.00 watching; readings alone -£0.68. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_maccabi_haifa_v_maccabi_tel_aviv.md)
+- **Maccabi Haifa 0-1 Maccabi Tel Aviv**, 70'. Expected goals ours 2.34 v market 2.90 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£2.86. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_maccabi_haifa_v_maccabi_tel_aviv.md)
 
-- **Rio Ave 1-2 Benfica**, 54'. Expected goals ours 2.08 v market 2.51 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 3.09 pre-match, 1.48 still to come. [page](dry_trade_rio_ave_v_benfica.md)
+- **Rio Ave 1-2 Benfica**, 55'. Expected goals ours 2.12 v market 2.56 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 3.09 pre-match, 1.41 still to come. [page](dry_trade_rio_ave_v_benfica.md)
 
 - **Wolves U21 0-0 Derby U21**, 45'. Expected goals ours 1.34 v market 1.85 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_wolves_u21_v_derby_u21.md)
 
@@ -20,11 +20,11 @@ Trader's own record today (football, settled, each trade once, 3 games; this is 
 
 - **Leicester U21 1-0 Chelsea U21**, 45'. Expected goals ours 1.81 v market 1.91 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_leicester_u21_v_chelsea_u21.md)
 
-- **Celta Vigo B 1-0 Eldense**, 25'. Expected goals ours 0.13 v market 0.63 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 3.05 pre-match, 2.38 still to come, chances so far 0.00 (stats feed 103 s old). [page](dry_trade_celta_vigo_b_v_eldense.md)
+- **Celta Vigo B 1-0 Eldense**, 27'. Expected goals ours 0.16 v market 0.69 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 3.05 pre-match, 2.31 still to come, chances so far 0.00 (stats feed 55 s old). [page](dry_trade_celta_vigo_b_v_eldense.md)
+
+- **Chelsea 0-0 Aston Villa**, 0'. Expected goals ours 0.00 v market 0.00 v goals 0. Open: Home Gains (Chelsea, -£0.47, watching); Back Over 2.5 Early Trade First Goal (Over 2.5 Goals, -£0.31, watching); readings alone flat. Game: plans +£0.00 counted, -£0.78 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£0.78). Stats xG (ours, 897): 3.15 pre-match. [page](dry_trade_chelsea_v_aston_villa.md)
 
 ## Starting
-
-- Chelsea v Aston Villa, kick-off 20:00, match odds £1,166,336 matched. [page](dry_trade_chelsea_v_aston_villa.md)
 
 - Athletic Bilbao v Betis, kick-off 20:00, match odds £401,628 matched. [page](dry_trade_athletic_bilbao_v_betis.md)
 
@@ -60,4 +60,4 @@ Trader's own record today (football, settled, each trade once, 3 games; this is 
 
 Skipped at the start: TMT FC v BK Milan (only £364 matched at kick-off (floor £2,000)); Everton U21 v West Brom U21 (only £1,018 matched at kick-off (floor £2,000)); Newcastle U21 v Bournemouth U21 (only £640 matched at kick-off (floor £2,000)); Sunderland U21 v Fulham U21 (only £299 matched at kick-off (floor £2,000)); Tottenham U21 v Brighton U21 (only £181 matched at kick-off (floor £2,000)); O Elvas CAD v Malveira (only £139 matched at kick-off (floor £2,000))
 
-_Rebuilt 19:59:04 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 20:00:26 UK on a change in any game. Plans and readings alone are kept apart and never added._
