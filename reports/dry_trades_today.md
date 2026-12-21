@@ -1,10 +1,10 @@
 # Dry trades today, 2026-12-21 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 18:29 UK: PLANS -£31.25 counted, -£104.48 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£2.69.** At the £50 cap, a month of days like this so far: plans counted -£937.50, readings alone +£80.70 (one day: not a monthly rate). Games: 12 live, 1 about to start, 0 finished, 15 still to come.
+**Day's paper total, 18:29 UK: PLANS -£31.36 counted, -£104.77 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£2.69.** At the £50 cap, a month of days like this so far: plans counted -£940.80, readings alone +£80.70 (one day: not a monthly rate). Games: 12 live, 1 about to start, 0 finished, 15 still to come.
 
 Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching -£14.33. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,139.86 from £1,000 on 2026-12-16.
 
-**Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: -£18.14 (1 trades, 1 games) | Readings alone: +£2.69 (1 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: -£18.25 (2 trades, 2 games) | Readings alone: +£2.69 (1 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
@@ -26,11 +26,12 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 - **Digenis Ypsona 1-0 Omonia FC Aradippou**, 70'. Expected goals ours 0.35 v market 0.42 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_digenis_ypsona_v_omonia_fc_aradippou.md)
 
-- **Hapoel Kfar Shelem 2-2 Bnei Yehuda**, 69'. Expected goals ours 0.50 v market 0.59 v goals 4. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_hapoel_kfar_shelem_v_bnei_yehuda.md)
+- **Hapoel Kfar Shelem 2-2 Bnei Yehuda (goal pending)**, 69'. Expected goals ours 0.50 v market 0.59 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_hapoel_kfar_shelem_v_bnei_yehuda.md)
 
 - **Olympiakos Nicosia FC 1-1 Pafos FC**, 70'. Expected goals ours 0.44 v market 0.53 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_olympiakos_nicosia_fc_v_pafos_fc.md)
 
-- **Universitatea Craiova 0-0 Otelul Galati**, 26'. Expected goals ours 0.47 v market 0.48 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, -£14.55 watching; readings alone +£0.00. [page](dry_trade_universitatea_craiova_v_otelul_galati.md)
+- **Universitatea Craiova 0-0 Otelul Galati**, 26'. Expected goals ours 0.47 v market 0.48 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£0.11); readings alone flat. Game: plans -£0.11 counted, -£14.84 watching; readings alone +£0.00. [page](dry_trade_universitatea_craiova_v_otelul_galati.md)
+  **BY HAND NOW (2 s old): GET IN: BACK Over 1.5 Goals at 1.46 (Staged First Goal)**
 
 ## Starting
 
@@ -42,4 +43,4 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 Skipped at the start: TMT FC v BK Milan (only £364 matched at kick-off (floor £2,000))
 
-_Rebuilt 18:29:16 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 18:29:37 UK on a change in any game. Plans and readings alone are kept apart and never added._
