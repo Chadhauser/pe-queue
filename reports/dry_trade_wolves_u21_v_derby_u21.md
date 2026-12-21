@@ -4,24 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:26 UK):** Wolves U21 0 Derby U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.46-0.33, the market's 0.36-0.36. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.43. Both ways now: goal side on.
+**Bottom line (19:27 UK):** Wolves U21 0 Derby U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.49-0.35, the market's 0.38-0.38. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.43. Both ways now: goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 0.5 goals at 1.08; goal signal 31% crossed above the no-goal side's break-even (26%) (19:27 UK, minute 27)
+**Score:** Wolves U21 0 Derby U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 31% (the price says 30%); Wolves U21 normal 18% (price 15%); Derby U21 normal 12% (price 15%). Reading 8 seconds old.
+**Form:** the form book has no row for this game
+**Our expected goals:** Wolves U21 0.49, Derby U21 0.35 (score 0-0; the market's prices summed to 0.38 and 0.38 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** matched £0.01 backing over 0.5 goals at 1.08 (resting offer); open now -£0.00 at the real price. Game total -£0.43.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.75 a minute over the last 5 (5 ticks, 16.50 to 14.00); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£3.92. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 19 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£1.40 a minute over the last 5 (7 ticks, 4.40 to 3.85); a goal would have cost -£34.29. The goal side lost £0.36 a minute in drift; a goal would have paid +£10.34. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 30%; we say 31%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 59 of 112 games agreed, unclear). Facts: minute 27 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 8 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: goal signal 31% crossed below the no-goal side's break-even (35%) (19:26 UK, minute 26)
 **Score:** Wolves U21 0 Derby U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 31% (the price says 30%); Wolves U21 normal 19% (price 15%); Derby U21 normal 13% (price 15%). Reading 11 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Wolves U21 0.46, Derby U21 0.33 (score 0-0; the market's prices summed to 0.36 and 0.36 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back over 0.5 goals at 1.08, £50.00; pulled the offer on over 0.5 goals at 1.08 (reading changed), nothing matched; rested an offer to back over 0.5 goals at 1.08, £50.00. Game total -£0.43.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£2.70 a minute over the last 5 (8 ticks, 18.50 to 14.50); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£3.43. Break-even: the no-goal side if a goal comes less than 35 in 100 in 10 minutes, the goal side if more than 21 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£2.11 a minute over the last 5 (9 ticks, 4.80 to 3.95); a goal would have cost -£33.45. The goal side lost £0.44 a minute in drift; a goal would have paid +£9.98. Break-even: the no-goal side if a goal comes less than 39 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 35 times in 100; the market says 30%; we say 31%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 25' 32% v 30% (0-0); 26' 31% v 30%
-- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 59 of 112 games agreed, unclear). Facts: minute 26 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 11 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (19:25 UK, minute 25)
 **Score:** Wolves U21 0 Derby U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
