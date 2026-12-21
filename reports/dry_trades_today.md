@@ -1,18 +1,18 @@
 # Dry trades today, 2026-12-21 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 21:30 UK: PLANS -£20.23 counted, -£115.87 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£7.44.** At the £50 cap, a month of days like this so far: plans counted -£606.90, readings alone +£223.20 (one day: not a monthly rate). Games: 3 live, 0 about to start, 19 finished, 1 still to come.
+**Day's paper total, 21:32 UK: PLANS -£20.23 counted, -£89.47 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£7.44.** At the £50 cap, a month of days like this so far: plans counted -£606.90, readings alone +£223.20 (one day: not a monthly rate). Games: 3 live, 0 about to start, 19 finished, 1 still to come.
 
-Trader's own record today (football, settled, each trade once, 3 games; this is the record that counts, the totals above are this page's games only): counted -£20.23, watching -£86.70. In the paper bank (settled bets only, each once): football -£6.65 on 3 bets; bank £1,123.94 from £1,000 on 2026-12-16.
+Trader's own record today (football, settled, each trade once, 5 games; this is the record that counts, the totals above are this page's games only): counted -£20.23, watching -£47.36. In the paper bank (settled bets only, each once): football -£6.65 on 3 bets; bank £1,123.94 from £1,000 on 2026-12-16.
 
-**Before the game shows anything: -£45.41 (4 trades, 2 games) | Waits for what the game does: -£47.19 (4 trades, 2 games) | Readings alone: +£7.44 (3 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: -£26.00 (6 trades, 4 games) | Waits for what the game does: -£27.26 (6 trades, 4 games) | Readings alone: +£7.44 (3 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **Chelsea 0-2 Aston Villa**, 72'. Expected goals ours 2.47 v market 3.25 v goals 2. Open: Half-Time 0-2 Home Favourite Over 3.5 (Over 3.5 Goals, -£21.88, watching); readings alone flat. Game: plans +£0.00 counted, -£58.85 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£58.85). Stats xG (ours, 897): 3.15 pre-match, 0.87 still to come, chances so far 1.43 (stats feed 84 s old). [page](dry_trade_chelsea_v_aston_villa.md)
+- **Chelsea 0-2 Aston Villa**, 73'. Expected goals ours 2.51 v market 3.31 v goals 2. Open: Half-Time 0-2 Home Favourite Over 3.5 (Over 3.5 Goals, -£23.53, watching); readings alone flat. Game: plans +£0.00 counted, -£62.86 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£62.86). Stats xG (ours, 897): 3.15 pre-match, 0.79 still to come, chances so far 1.43 (stats feed 41 s old). [page](dry_trade_chelsea_v_aston_villa.md)
 
-- **Athletic Bilbao 2-1 Betis**, 67'. Expected goals ours 2.14 v market 3.06 v goals 3. Open: Second-Half Goal Over 0.5 At 60 (Over 2.5 Goals, +£0.00, watching); readings alone flat. Game: plans +£0.00 counted, +£15.35 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£15.35). Stats xG (ours, 897): 3.06 pre-match, 1.01 still to come, chances so far 1.43 (stats feed 100 s old). [page](dry_trade_athletic_bilbao_v_betis.md)
+- **Athletic Bilbao 2-1 Betis**, 68'. Expected goals ours 2.18 v market 3.10 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£45.76 watching; readings alone +£0.00. Trader's own settled record: +£0.00 counted, +£23.91 watching (2 trades; page shows +£45.76). Kinds: before the game +£8.23, waits for the game +£15.68, readings alone (plans) +£0.00. Stats xG (ours, 897): 3.06 pre-match, 0.94 still to come, chances so far 1.43 (stats feed 162 s old). [page](dry_trade_athletic_bilbao_v_betis.md)
 
-- **Famalicao 1-2 Porto**, 42'. Expected goals ours 1.25 v market 1.30 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 2.17 pre-match, 1.35 still to come. [page](dry_trade_famalicao_v_porto.md)
+- **Famalicao 1-2 Porto**, 43'. Expected goals ours 1.26 v market 1.33 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record: +£0.00 counted, +£15.43 watching (2 trades; page shows +£0.00). Kinds: before the game +£11.18, waits for the game +£4.25, readings alone (plans) +£0.00. Stats xG (ours, 897): 2.17 pre-match, 1.31 still to come. [page](dry_trade_famalicao_v_porto.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -60,4 +60,4 @@ Trader's own record today (football, settled, each trade once, 3 games; this is 
 
 Skipped at the start: TMT FC v BK Milan (only £364 matched at kick-off (floor £2,000)); Everton U21 v West Brom U21 (only £1,018 matched at kick-off (floor £2,000)); Newcastle U21 v Bournemouth U21 (only £640 matched at kick-off (floor £2,000)); Sunderland U21 v Fulham U21 (only £299 matched at kick-off (floor £2,000)); Tottenham U21 v Brighton U21 (only £181 matched at kick-off (floor £2,000)); O Elvas CAD v Malveira (only £139 matched at kick-off (floor £2,000))
 
-_Rebuilt 21:30:42 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 21:32:30 UK on a change in any game. Plans and readings alone are kept apart and never added._
