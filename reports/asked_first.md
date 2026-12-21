@@ -1,6 +1,6 @@
 BROKEN NOW: season810 (last output 3 days ago (limit 1800 min))
-As of 21 Dec 04:29 UK. The asker checks 123 things every 5 min, plus 66 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 3.2 GB at 01:07Z; biggest process 7.8 GB (nightly873.py) at 00:58Z; kills: 0 server-wide, 0 inside a capped box; swap 4.0 GB. Research is capped at 10 GB (order 741).
+As of 21 Dec 04:49 UK. The asker checks 123 things every 5 min, plus 66 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 3.2 GB at 01:07Z; biggest process 7.8 GB (nightly873.py) at 00:58Z; kills: 0 server-wide, 3 inside a capped box (last 04:39Z python3 4.2 GB in its box); swap 4.0 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 9 breakdowns (0 critical, 9 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: pair814_floor 14 h 15 min. Missed target: af_recorder_py (fixed after 325.2 min (target 60)); pair814_floor (fixed after 855.1 min (target 60)); map765_forward (fixed after 60.7 min (target 60)); tenniscoll (fixed after 135.4 min (target 60)).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): backtest_idea, backtest_target, bookrec, stream.
 Daily (the last line of each day; today updates every pass):
@@ -44,5 +44,5 @@ FIRE DRILL 2026-W51 (three things frozen on purpose; targets critical: noticed 5
 - extrarec (minor): frozen 05:00:28, noticed +9.7 min, first fix +10.0 min, fixed +20.0 min: PASS
 - mbvol (minor): frozen 05:00:28, noticed +19.8 min, first fix +20.0 min, fixed +24.9 min: PASS
 
-Checks: database 77/100 connections, up since 12 Dec 05:32; disk 399 GB free; memory 7.7 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 03:29.
+Checks: database 71/100 connections, up since 12 Dec 05:32; disk 399 GB free; memory 9.0 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 03:29.
 Watchman/breaks lines read this pass: 8; checked; checked; checked; ack; checked; checked; checked; ack
