@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:56 UK):** Universitatea Craiova 1 Otelul Galati 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.78-0.18, the market's 0.65-0.65. The live trader: 2 positions on this game (1 counted, the rest watching only), -£5.79 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.46. Both ways now: no reading.
+**Bottom line (18:57 UK):** Universitatea Craiova 1 Otelul Galati 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.78-0.18, the market's 0.67-0.67. The live trader: 2 positions on this game (1 counted, the rest watching only), -£5.79 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.46. Both ways now: no reading.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:55 UK, minute 41)
 **Score:** Universitatea Craiova 1 Otelul Galati 0 (confirmed by Betfair's Correct Score and its goal-line markets)
