@@ -4,7 +4,93 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:02 UK):** Trabzonspor 0 Kocaelispor 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.61-0.22, the market's 0.76-0.35. The live trader: 7 positions on this game (3 counted, the rest watching only), -£125.91 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.69, both ways +£4.67. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 19:05 UK)
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 1 times; the shadows stood aside each time.
+**Final:** Trabzonspor 0 Kocaelispor 1 (Betfair's Correct Score at the last look: 0-1). Goals at minutes: 90 Kocaelispor.
+**Our expected goals v the score v the market:** ours 0.61-0.22 (total 0.83), the market's 0.76-0.35 (total 1.11), real goals 0-1 (1). The market was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Trabzonspor 1.93, Kocaelispor 1.19, total 3.12 (ratings to 2026-12-16, 44+ games each); rest of game from minute 95: 0.02; chances so far: no live stats feed for this game. Clock: our clock (half-time assumed). The market's before kick-off: this diary did not read the goal lines before the off.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Trabzonspor v Kocaelispor, Staged First Goal, in 1.62, out 2.36, 18.6 min, -£5.23, market would take £103
+- Trabzonspor v Kocaelispor, Half-Time 0-0 Over 0.5 and 1.5, in 1.3, out held to the result (plan rule), None min, -£17.65, market would take £155
+- Trabzonspor v Kocaelispor, Back Favourite Out At 60, in 1.64, out 2.16, 48.0 min, -£12.04, market would take £1,245 (watching only, not counted)
+- Trabzonspor v Kocaelispor, Late Goal 78, in 12.0, out held to the result (plan rule), None min, -£25.00, market would take £117 (watching only, not counted)
+- Trabzonspor v Kocaelispor, Back Over 2.5 Early Trade First Goal, in 1.86, out 3.25, 32.7 min, -£21.38, market would take £472 (watching only, not counted)
+- Trabzonspor v Kocaelispor, Half-Time 0-0 Over 0.5 and 1.5 (10k floor), in 1.3, out held to the result (plan rule), None min, -£17.65, market would take £155
+- Trabzonspor v Kocaelispor, Back The Away Outsider At 15 When 0-0 Home Favourite, in 6.0, out 12.98, 81.7 min, -£26.96, market would take £250 (watching only, not counted)
+- Trabzonspor v Kocaelispor, readings alone, shadow: under 0.5 goals, in 2.3, out 2.18, 2.0 min, +£2.69 (not counted)
+- Trabzonspor v Kocaelispor, readings alone, shadow: under 0.5 goals, in 2.16, out 2.16, 0.2 min, +£0.00 (not counted)
+- Trabzonspor v Kocaelispor, readings alone, shadow: under 0.5 goals, in 2.16, out 2.16, 0.2 min, +£0.00 (not counted)
+- Trabzonspor v Kocaelispor, both ways, shadow: over 0.5 goals, in 1.57, out 1.68, 1.0 min, -£3.28 (not counted)
+- Trabzonspor v Kocaelispor, both ways, shadow: under 0.5 goals, in 2.5, out 2.16, 5.0 min, +£7.71 (not counted)
+- Trabzonspor v Kocaelispor, both ways, shadow: under 0.5 goals, in 1.98, out 1.97, 2.2 min, +£0.24 (not counted)
+**THE STACK, this game:** all plans -£125.91 on paper (7 positions): counted -£40.53 (3), watching -£85.38 (4, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** -£40.53; in the paper bank: -£7.56 on 2 settled bets (bank £1,132, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 0 minutes, a goal followed within 10 minutes in 0; quiet in 5 minutes, it stayed quiet for the next 10 in 0. Average 10-minute chance: ours 22%, the price's 26%.
+**Both ways:** minutes with the no-goal side on 7, the goal side on 1, the price fair 20, no reading 12. Shadow profit: no-goal side +£7.95, goal side -£3.28.
+**Peter's question, this game:** money one way (the no-goal side): the no-goal side +£7.95 in 7 minutes on, the goal side -£3.28 in 1 minutes on. What stood in the way: nothing measurable in one game; the bet delay is inside the fills.
+**What lost, why, and what would have changed it:**
+- Staged First Goal : -£5.23; why: 2.36. The other side would have made about +£5.23 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Half-Time 0-0 Over 0.5 and 1.5 : -£17.65; why: held to the result (plan rule). The other side would have made about +£17.65 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Back Favourite Out At 60 : -£12.04; why: 2.16. The other side would have made about +£12.04 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Late Goal 78 : -£25.00; why: held to the result (plan rule). The other side would have made about +£25.00 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Back Over 2.5 Early Trade First Goal : -£21.38; why: 3.25. The other side would have made about +£21.38 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Half-Time 0-0 Over 0.5 and 1.5 (10k floor) : -£17.65; why: held to the result (plan rule). The other side would have made about +£17.65 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Back The Away Outsider At 15 When 0-0 Home Favourite : -£26.96; why: 12.98. The other side would have made about +£26.96 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- both ways, shadow over 0.5 goals: -£3.28; why: side flipped. The other side would have made about +£3.28 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT WATCH: the lost-state guard fired 1 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 1 shadow trade(s) were in and out inside 3 minutes and lost -£3.28: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+- IDEA TO TEST (873, by 22 Dec 2026): Half-Time 0-0 Over 0.5 and 1.5 lost -£17.65 held to the result; the plan is frozen: would its target and stop have cut it, over every game it traded?
+- IDEA TO TEST (873, by 22 Dec 2026): Late Goal 78 lost -£25.00 held to the result; the plan is frozen: would its target and stop have cut it, over every game it traded?
+- IDEA TO TEST (873, by 22 Dec 2026): Half-Time 0-0 Over 0.5 and 1.5 (10k floor) lost -£17.65 held to the result; the plan is frozen: would its target and stop have cut it, over every game it traded?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 0.83, the market 1.11, the game had 1: the market was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 0 of 5 quiet minutes and the high reading was followed by a goal in 0 of 0; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 50% of the minutes; the shadows made +£2.69 (readings alone) and +£4.67 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 90': GOAL, Kocaelispor. Just before it: reading QUIET, goal in 10 minutes ours 19% v the price 17%.
+- 60': minute 60, level (0-0). reading NORMAL, goal in 10 minutes ours 25% v the price 30%. Then: no goal in the next 10 minutes.
+- 78': minute 78 (0-0). reading NORMAL, goal in 10 minutes ours 21% v the price 25%. Then: no goal in the next 10 minutes. (lesson FB-L03: 140 of 228 games agreed, weaker)
+- 87'-90': the longest quiet spell (5 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 252 of 319 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS, full-time table** (quiet-minute pay per £50 | a goal | distance from the busy markets in steps | gap in steps | money waiting | shadow profit):
+- Match Odds: back The Draw at 1.08 | quiet minute +£1.98 | a goal -£49.33 | -2.1 steps from the busy markets | gap 1 | money £46 | shadow +£0.00
+- Correct Score: back 0 - 0 at 1.07 | quiet minute +£2.00 | a goal -£50.00 | -1.1 steps from the busy markets | gap 1 | money £2 | shadow +£0.00
+- Over/Under 0.5 Goals: back Under 0.5 Goals at 1.06 | quiet minute +£2.11 | a goal -£50.00 | -0.1 steps from the busy markets | gap 1 | money £5 | shadow +£0.00
+- Double Chance: back Draw or Away at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £4 | shadow +£0.00
+- Kocaelispor +1: back Kocaelispor +1 at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £4 | shadow +£0.00
+- Match Odds and Over/Under 2.5 Goals: back Draw/Under 2.5 Goals at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £4 | shadow +£0.00
+- Match Odds and Both teams to Score: back Draw/No at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £4 | shadow +£0.00
+- Draw no Bet: back Kocaelispor at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £4 | shadow +£0.00
+- Both teams to Score?: lay No at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £33 | shadow +£0.00
+- Over/Under 1.5 Goals: lay Under 1.5 Goals at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £2,915 | shadow +£0.00
+- Over/Under 2.5 Goals: lay Under 2.5 Goals at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £134 | shadow +£0.00
+- Over/Under 3.5 Goals: lay Under 3.5 Goals at 1.01 | quiet minute - | a goal - | - steps from the busy markets | gap None | money £1,147 | shadow +£0.00
+- Shadow BOTH WAYS in the less obvious markets (not counted): 0 trades, +£0.00: no offer was reached in the queue
+- Correct score: trailed the busy markets by about 0 s in quiet play; re-formed after goals in no goals; resting offers at the true price inside the gap: 34 placed, 29 would have been taken.
+- Peter's question (13:56), this game: the money was in not shown by this game (no less obvious trade filled); the biggest stake the best one really took was £0. One game: not a result.
+
+**THE LESS OBVIOUS MARKETS, whole game rebuilt from the tape** (kick-off 17:00 to 19:05 UTC; 111 of 126 minutes priced; 19,995 rows from the diary's own feed, 254,922 from the main one-second stream). AFTER THE FACT: every minute before 17:00 UTC (the live section was down until then; see the note below). Per market, its best side each minute, averaged over the minutes it was open: value per £50 at the money really there | quiet-minute pay per £50 | a goal | distance from the busy markets in steps | gap in steps | money waiting (median) | live shadow profit:
+- Both teams to Score?: mostly back No | +£13.34 | +£0.41 | no goal while open | 39.1 | 4.8 | £701 | none | marked in 75 of 105 minutes
+- Double Chance: mostly back Draw or Away | +£6.12 | +£0.05 | no goal while open | 16.4 | 4.1 | £1,448 | none | marked in 69 of 107 minutes
+- Correct Score: mostly back Any Other Home Win | +£3.82 | -£0.96 | no goal while open | 6.8 | 6.7 | £32 | none | marked in 69 of 111 minutes
+- Goal Lines: mostly back Over 2.5 | +£1.69 | -£3.60 | no goal while open | 5.1 | 5.6 | £39 | none | marked in 4 of 31 minutes
+- Over/Under 3.5 Goals: mostly back Over 3.5 Goals | +£1.42 | -£1.47 | no goal while open | 7.3 | 9.2 | £22 | none | marked in 66 of 91 minutes
+- Match Odds (busy market): mostly lay The Draw | +£1.32 | +£0.09 | no goal while open | 3.3 | 1.1 | £154 | none | marked in 78 of 111 minutes
+- Asian Handicap: mostly back Trabzonspor -1.5 | +£0.98 | -£0.11 | no goal while open | 7.6 | 11.0 | £11 | none | marked in 2 of 33 minutes
+- Over/Under 4.5 Goals: mostly back Over 4.5 Goals | +£0.76 | -£1.42 | no goal while open | 7.9 | 16.8 | £20 | none | marked in 17 of 80 minutes
+- Over/Under 2.5 Goals: mostly back Over 2.5 Goals | +£0.75 | -£1.22 | no goal while open | 4.2 | 4.4 | £37 | none | marked in 51 of 100 minutes
+- Over/Under 1.5 Goals: mostly back Over 1.5 Goals | +£0.47 | -£0.65 | no goal while open | 3.5 | 4.0 | £47 | none | marked in 43 of 110 minutes
+- Over/Under 0.5 Goals (busy market): mostly back Under 0.5 Goals | -£0.12 | +£0.46 | no goal while open | 0.6 | 1.0 | £71 | none | marked in 1 of 111 minutes
+- Draw no Bet: mostly back Trabzonspor | -£0.12 | +£0.39 | no goal while open | 4.0 | 7.9 | £12 | none | marked in 1 of 35 minutes
+- Kocaelispor +1: mostly back Kocaelispor +1 | -£0.88 | - | no goal while open | 142.5 | 202.7 | £7 | none | marked in 0 of 33 minutes
+- Total Goals Odd/Even: mostly back Even | -£1.18 | +£0.57 | no goal while open | 3.7 | 12.4 | £389 | none | marked in 0 of 32 minutes
+- Match Odds and Over/Under 2.5 Goals: mostly back Draw/Under 2.5 Goals | -£1.41 | +£1.07 | no goal while open | 3.5 | 12.8 | £478 | none | marked in 0 of 31 minutes
+- Match Odds and Both teams to Score: mostly back Draw/No | -£1.63 | +£2.74 | no goal while open | 3.7 | 14.4 | £467 | none | marked in 0 of 31 minutes
+- Plain answer, this game, on real prices: the money was in the less obvious markets. Best less obvious market: Match Odds and Both teams to Score (back Draw/No), +£0.62 a minute on £50 after its goal costs; best busy market: Over/Under 0.5 Goals, +£0.44 a minute. The stake the best less obvious one would really have taken: £50 (the median money waiting at its price, capped at Peter's £50). Shadow trades, not counted: busy markets 3 trades +£4.67; less obvious 0 trades +£0.00 (live only from 17:00 UTC). The value column is our model's reading of the busy markets, not a fill; first-half markets lean on our first-half goal timing. One game is a question for the data, not a result (card FB-39).
+- Goals seen on the tape: 90.0' Kocaelispor (0-1).
+
+**Bottom line (19:05 UK):** Trabzonspor 0 Kocaelispor 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.61-0.22, the market's 0.76-0.35. The live trader: 7 positions on this game (3 counted, the rest watching only), -£125.91 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.69, both ways +£4.67. Both ways now: no reading.
 
 ### WHAT CHANGED: HALF-TIME Trabzonspor 0-1 Kocaelispor (19:00 UK, minute 45)
 **Score:** Trabzonspor 0 Kocaelispor 1 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +98,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Trabzonspor 25% v ?, draw 31% v ?, Kocaelispor 45% v ?; over 1.5 goals 79% v ?
 **Form:** the form book has no row for this game
 **Our expected goals:** Trabzonspor 0.61, Kocaelispor 0.22 (score 0-1; the market's prices summed to 0.76 and 0.35 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Trabzonspor 1.93, Kocaelispor 1.19, total 3.12 (ratings to 2026-12-16, 44+ games each); rest of game from minute 95: 0.02; chances so far: no live stats feed for this game. Clock: our clock (half-time assumed). The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£2.69.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£4.67.
