@@ -22,10 +22,12 @@ Search book: 4 rules on paper, 7 settled today; 0 promoted to the shortlist so f
 | football | 12:30 | Shabana v KCB | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | NORMAL 20% (53s) \| - \| - |
 | football | 12:30 | Bac Ninh FC v Thanh Hoa | Under 2.5 Goals | back | taken | 1.17 | £29.18 | won | +£4.86 | 924 | bet | NORMAL 24% (4s) \| -1.6 \| - |
 | football | 14:31 | Police FC v Gor Mahia FC | Under 2.5 Goals | back | taken | 1.16 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 24% (28s) \| - \| - |
+| football | 15:30 | Mumbai City FC v Inter Kashi | Under 2.5 Goals | back | taken | 1.16 | £50.00 | open | - | 924 | bet | NORMAL 23% (44s) \| - \| - |
+| football | 15:30 | Mardin Buyuksehir Belediyespor v Pendikspor | Under 2.5 Goals | back | taken | 1.16 | £50.00 | open | - | 924 | bet | NORMAL 15% (8s) \| -1.6 \| - |
 
-Today's total: +£26.96 on 7 settled of 7 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£26.96 on 7 settled of 9 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£41.22, bank now £1,490.79, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£26.96 on 7 settled, £287 staked (+9.4 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,884.90 on 4,982 settled, £156,041 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£26.96 on 7 settled, £287 staked (+9.4 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,884.90 on 4,982 settled, £156,041 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): +£26.96 on 7 settled bets, each bet once.
 
