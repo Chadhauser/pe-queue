@@ -4,44 +4,49 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:18 UK):** Universitatea Craiova 1 Otelul Galati 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.01-0.24, the market's 0.93-0.93. The live trader: 2 positions on this game (1 counted, the rest watching only), -£17.21 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.59. Both ways now: no-goal side on.
+**Bottom line (19:19 UK):** Universitatea Craiova 1 Otelul Galati 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.03-0.24, the market's 0.95-0.95. The live trader: 2 positions on this game (1 counted, the rest watching only), -£19.38 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.59. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed under 1.5 goals at 3.70; less obvious markets shadow trade closed: back Over 2 (Goal Lines) 1.77 out 1.87 +£-0.00 (the side flipped); less obvious market newly marked: back Under 3 (Goal Lines) (19:19 UK, minute 55)
+**Score:** Universitatea Craiova 1 Otelul Galati 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 26% (the price says 29%); Universitatea Craiova high 20% (price 15%); Otelul Galati quiet 6% (price 15%). Reading 3 seconds old.
+**Form:** the form book has no row for this game
+**Our expected goals:** Universitatea Craiova 1.03, Otelul Galati 0.24 (score 1-0; the market's prices summed to 0.95 and 0.95 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** matched £14.54 backing under 1.5 goals at 3.70 (resting offer); open now +£0.60 at the real price. Game total -£1.59.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.07 a minute over the last 5 (12 ticks, 4.30 to 3.55); a goal would have cost -£50.00. The goal side lost £0.64 a minute in drift; a goal would have paid +£15.19. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.16 a minute over the last 5 (18 ticks, 1.70 to 1.52); a goal would have cost -£26.06. The goal side lost £1.69 a minute in drift; a goal would have paid +£37.10. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 29 times in 100; the market says 29%; we say 26%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 55 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 3 s old).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 0 (current score): back/lay 3.45/3.55 now, 4.20/4.40 5 minutes ago; one quiet minute +£2.35 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £17 at our resting price, £244 to take; should be 3.53 from the busy markets (behind by 0 steps).
+  - Correct score 2 - 0 (Universitatea Craiova scores next): back/lay 3.50/3.60 now, 3.80/3.90 5 minutes ago; one quiet minute +£0.82 per £50 backed; a goal now -£9.92; gap 2 steps; money waiting £234 at our resting price, £9 to take; should be 3.64 from the busy markets (behind by 2 steps).
+  - Correct score 1 - 1 (Otelul Galati scores next): back/lay 11.00/12.00 now, 11.00/12.50 5 minutes ago; one quiet minute +£0.41 per £50 backed; a goal now -£13.48; gap 2 steps; money waiting £86 at our resting price, £73 to take; should be 12.05 from the busy markets (behind by 1 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 14 placed, 7 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 8.20: +£3.93 on £50 (+7.9p per £1), quiet minute -£2.79, gap 2 steps, money £108, implied 7.47**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 30.00: +£2.51 on £16 (+15.5p per £1), quiet minute -£3.89, gap 3 steps, money £16, implied 25.48**
+    - **Correct Score: back Any Other Home Win at 15.00: +£2.03 on £21 (+9.6p per £1), quiet minute -£2.81, gap 2 steps, money £21, implied 13.43**
+    - **Goal Lines: back Over 4.5 at 29.00: +£1.96 on £17 (+11.6p per £1), quiet minute -£4.17, gap 4 steps, money £17, implied 25.48**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 130.00: +£1.82 on £9 (+20.2p per £1), quiet minute -, gap - steps, money £9, implied 106.01**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.90: +£1.39 on £50 (+2.8p per £1), quiet minute -£1.58, gap 1 steps, money £153, implied 2.78**
+    - **Asian Handicap: back Otelul Galati -0.5 at 75.00: +£1.06 on £13 (+8.1p per £1), quiet minute -£1.05, gap 4 steps, money £13, implied 67.98**
+    - **Match Odds: back Otelul Galati at 80.00: +£0.31 on £2 (+15.4p per £1), quiet minute +£0.58, gap 1 steps, money £2, implied 67.98**
+    - Both teams to Score?: lay Yes at 4.00: -£0.03 on £1 (-3.0p per £1), quiet minute +£1.24, gap 1 steps, money £1, implied 3.94
+    - Universitatea Craiova +2: lay Universitatea Craiova +2 at 1.01: -£0.12 on £14 (-0.9p per £1), quiet minute -, gap - steps, money £14, implied 1.00
+    - Over/Under 1.5 Goals: lay Over 1.5 Goals at 1.40: -£0.17 on £19 (-0.9p per £1), quiet minute +£0.56, gap 1 steps, money £19, implied 1.40
+    - Draw no Bet: lay Universitatea Craiova at 1.02: -£0.17 on £50 (-0.3p per £1), quiet minute -, gap - steps, money £1,353, implied 1.02
+  - Break-even, back Under 3 (Goal Lines): pays if a goal comes less than 52 in 100; the market says 26 in 100; we say 28 in 100.
+  - Break-even, back Under 1.75 (Goal Lines): pays if a goal comes less than 49 in 100; the market says 26 in 100; we say 28 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 3 (Goal Lines) at 1.28 for £50, £174 queued ahead, £0 matched; last trade: back Over 2 (Goal Lines) 1.77 out 1.87 +£-0.00 (the side flipped). Running total -£0.05 on 2 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Under 2 (Goal Lines); BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 28% crossed below the no-goal side's break-even (32%); less obvious market newly marked: back Over 2 (Goal Lines) (19:18 UK, minute 54)
 **Score:** Universitatea Craiova 1 Otelul Galati 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 28% (the price says 29%); Universitatea Craiova high 22% (price 15%); Otelul Galati quiet 6% (price 15%). Reading 14 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Universitatea Craiova 1.01, Otelul Galati 0.24 (score 1-0; the market's prices summed to 0.93 and 0.93 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 1.5 goals at 3.70, £50.00. Game total -£1.59.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.38 a minute over the last 5 (12 ticks, 4.60 to 3.70); a goal would have cost -£50.00. The goal side lost £0.65 a minute in drift; a goal would have paid +£14.21. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.13 a minute over the last 5 (18 ticks, 1.74 to 1.56); a goal would have cost -£26.49. The goal side lost £1.56 a minute in drift; a goal would have paid +£35.51. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 32 times in 100; the market says 29%; we say 28%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 54' 28% v 29% (1-0)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 54 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 14 s old).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 3.70/3.75 now, 4.20/4.30 5 minutes ago; one quiet minute +£1.44 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £4 at our resting price, £16 to take; should be 3.71 from the busy markets (behind by 0 steps).
-  - Correct score 2 - 0 (Universitatea Craiova scores next): back/lay 3.55/3.65 now, 3.80/3.85 5 minutes ago; one quiet minute +£0.54 per £50 backed; a goal now -£11.36; gap 2 steps; money waiting £210 at our resting price, £19 to take; should be 3.68 from the busy markets (behind by 2 steps).
-  - Correct score 1 - 1 (Otelul Galati scores next): back/lay 11.00/11.50 now, 11.50/12.50 5 minutes ago; one quiet minute +£0.85 per £50 backed; a goal now -£16.71; gap 1 steps; money waiting £2 at our resting price, £67 to take; should be 12.24 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 14 placed, 7 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 7.60: +£4.28 on £50 (+8.6p per £1), quiet minute -£2.25, gap 2 steps, money £120, implied 6.88**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 29.00: +£3.97 on £15 (+25.6p per £1), quiet minute -£3.33, gap 1 steps, money £15, implied 22.64**
-    - **Goal Lines: back Over 3.5 at 7.40: +£2.86 on £50 (+5.7p per £1), quiet minute -£2.25, gap 3 steps, money £60, implied 6.88**
-    - **Correct Score: back Any Other Home Win at 14.00: +£2.68 on £22 (+12.2p per £1), quiet minute -£2.58, gap 3 steps, money £22, implied 12.24**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 120.00: +£1.48 on £5 (+29.6p per £1), quiet minute -, gap - steps, money £5, implied 90.78**
-    - **Asian Handicap: back Otelul Galati -0.5 at 75.00: +£1.32 on £12 (+11.4p per £1), quiet minute -£1.05, gap 4 steps, money £12, implied 65.98**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.74: +£0.99 on £50 (+2.0p per £1), quiet minute -£1.23, gap 1 steps, money £89, implied 2.65**
-    - **Match Odds: back Otelul Galati at 80.00: +£0.38 on £2 (+18.8p per £1), quiet minute +£0.00, gap 1 steps, money £2, implied 65.98**
-    - Both teams to Score?: back No at 1.34: -£0.02 on £1 (-1.5p per £1), quiet minute +£0.43, gap 2 steps, money £1, implied 1.35
-    - Universitatea Craiova +2: lay Universitatea Craiova +2 at 1.01: -£0.12 on £14 (-0.9p per £1), quiet minute -, gap - steps, money £14, implied 1.00
-    - Draw no Bet: lay Universitatea Craiova at 1.02: -£0.15 on £50 (-0.3p per £1), quiet minute -, gap - steps, money £1,353, implied 1.02
-    - Over/Under 1.5 Goals: back Over 1.5 Goals at 1.37: -£0.24 on £50 (-0.5p per £1), quiet minute -£0.58, gap 1 steps, money £106, implied 1.37
-  - Break-even, back Over 2 (Goal Lines): pays if a goal comes more than 4 in 100; the market says 27 in 100; we say 28 in 100.
-  - Break-even, back Over 2.25 (Goal Lines): pays if a goal comes more than 11 in 100; the market says 27 in 100; we say 28 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Over 2 (Goal Lines) at 1.77 for £20, £8 queued ahead, £0 matched; last trade: lay 1 - 0 (Correct Score) 4.7 out 4.6 -£0.05 (the side flipped). Running total -£0.05 on 1 trades.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 28% crossed above the no-goal side's break-even (24%); goal signal 28% crossed below the goal side's break-even (29%); less obvious market newly marked: back Over 2 (Goal Lines) (19:17 UK, minute 53)
 **Score:** Universitatea Craiova 1 Otelul Galati 0 (confirmed by Betfair's Correct Score and its goal-line markets)
