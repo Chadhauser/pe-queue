@@ -4,24 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:52 UK):** Ham-Kam 1 Kongsvinger 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.94-0.43, the market's 0.89-0.89. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£4.38. Both ways now: no trade: the price is fair.
+**Bottom line (18:55 UK):** Ham-Kam 1 Kongsvinger 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.94-0.43, the market's 0.89-0.89. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£4.38. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:55 UK, minute 90)
+**Score:** Ham-Kam 1 Kongsvinger 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 6% (the price says 11%); Ham-Kam quiet 4% (price 5%); Kongsvinger quiet 2% (price 5%). Reading 23 seconds old.
+**Form:** the form book has no row for this game
+**Our expected goals:** Ham-Kam 0.94, Kongsvinger 0.43 (score 1-0; the market's prices summed to 0.89 and 0.89 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£4.38.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 72' 31% v 36% (1-0); 73' 33% v 37%; 74' 33% v 38%; 76' 31% v 39%; 77' 30% v 38%; 78' 29% v 38%; 79' 29% v 39%; 80' 31% v 39%; 82' 31% v 38%; 83' 30% v 37%; 84' 31% v 34%; 85' 30% v 35%; 86' 30% v 31%; 88' 22% v 24%; 89' 20% v 20%; 90' 17% v 18%
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 140 of 228 games agreed, weaker). Facts: minute 90 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 23 s old).
+  - Recording: all 26 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.50, out 1.60, -£3.80 (reading turned) (18:34 UK, minute 72)
 **Score:** Ham-Kam 1 Kongsvinger 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 31% (the price says 36%); Ham-Kam normal 21% (price 18%); Kongsvinger quiet 10% (price 18%). Reading 24 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Ham-Kam 0.52, Kongsvinger 0.25 (score 1-0; the market's prices summed to 0.47 and 0.47 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 1.5 goals: in 1.50, out 1.60, -£3.80 (reading turned). Game total -£4.38.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 71' 30% v 36% (1-0)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 139 of 362 games agreed, weaker). Facts: minute 72 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 24 s old).
-  - Recording: all 26 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.50; BOTH WAYS no trade: the price is fair -> goal side on; goal signal 30% crossed above the no-goal side's break-even (26%); goal signal 30% crossed above the goal side's break-even (25%) (18:32 UK, minute 70)
 **Score:** Ham-Kam 1 Kongsvinger 0 (confirmed by Betfair's Correct Score and its goal-line markets)
