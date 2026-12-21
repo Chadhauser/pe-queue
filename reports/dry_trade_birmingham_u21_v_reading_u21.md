@@ -4,25 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:36 UK):** Birmingham U21 0 Reading U21 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.57-2.12, the market's 1.67-1.81. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (20:37 UK):** Birmingham U21 0 Reading U21 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.59-2.18, the market's 1.72-1.85. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no-goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (20:37 UK, minute 77)
+**Score:** Birmingham U21 0 Reading U21 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 30% (the price says 37%); Birmingham U21 quiet 6% (price 20%); Reading U21 high 25% (price 16%). Reading 11 seconds old.
+**Fair price v market:** Birmingham U21 0% v 1%, draw 2% v 1%, Reading U21 98% v 99%; over 2.5 goals 34% v 54%
+**Form:** the form book has no row for this game
+**Our expected goals:** Birmingham U21 0.59, Reading U21 2.18 (score 0-2; the market's prices summed to 1.72 and 1.85 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 2.5 goals at 2.20, £50.00. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 2.5 goals at 2.20, £50.00. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£2.94 a minute over the last 5 (33 ticks, 2.86 to 2.20); a goal would have cost -£50.00. The goal side lost £1.59 a minute in drift; a goal would have paid +£28.91. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£1.53 a minute over the last 5 (19 ticks, 1.41 to 1.22); a goal would have cost -£17.95. The goal side lost £3.50 a minute in drift; a goal would have paid +£52.11. Break-even: the no-goal side if a goal comes less than 46 in 100 in 10 minutes, the goal side if more than 40 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 37 times in 100; the market says 37%; we say 30%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 75' 32% v 36% (0-2); 77' 30% v 37%
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 140 of 228 games agreed, weaker). Facts: minute 77 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 11 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: goal signal 32% crossed below the goal side's break-even (35%) (20:36 UK, minute 75)
 **Score:** Birmingham U21 0 Reading U21 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 36%); Birmingham U21 quiet 7% (price 20%); Reading U21 high 25% (price 16%). Reading 10 seconds old.
 **Fair price v market:** Birmingham U21 0% v 1%, draw 2% v 1%, Reading U21 98% v 99%; over 2.5 goals 37% v 56%
-**Form:** the form book has no row for this game
-**Our expected goals:** Birmingham U21 0.57, Reading U21 2.12 (score 0-2; the market's prices summed to 1.67 and 1.81 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£2.43 a minute over the last 5 (29 ticks, 2.92 to 2.34); a goal would have cost -£50.00. The goal side lost £1.44 a minute in drift; a goal would have paid +£26.95. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 35 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£1.10 a minute over the last 5 (14 ticks, 1.39 to 1.25); a goal would have cost -£20.30. The goal side lost £3.06 a minute in drift; a goal would have paid +£52.52. Break-even: the no-goal side if a goal comes less than 35 in 100 in 10 minutes, the goal side if more than 37 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 33 times in 100; the market says 36%; we say 32%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 74' 32% v 36% (0-2)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 140 of 228 games agreed, weaker). Facts: minute 75 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 10 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: goal signal 32% crossed below the no-goal side's break-even (33%); goal signal 32% crossed above the goal side's break-even (32%) (20:35 UK, minute 74)
 **Score:** Birmingham U21 0 Reading U21 2 (confirmed by Betfair's Correct Score and its goal-line markets)
