@@ -164,3 +164,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 891 19:44 UTC 20 Dec: refine job widened to everything recorded (tier 1 one-second tape honest fills; tier 2 earlier recordings; tier 3 minute prices 2019-2026 joined to known goal minutes), caps and wins/losses over all of it | 888 waiting: 1
 887 done: gate THROUGH; case at reports/case_place_lag.md
 892 08:42 UTC 21 Dec: Peter chose B: £2 measuring step for racing place lag at real speed: BUILD and DRY RUN on today's racing (nothing turned on; switch untouched); session alive: 1 | REAL_MONEY_OFF present: yes
+893 09:00 UTC 21 Dec: the Boxing Day pack (two games chosen by data, Peter's card, hand-tradeable check, rehearsal game); session alive: 1
