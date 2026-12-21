@@ -4,27 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:16 UK):** Nottingham Forest U21 0 Borussia Dortmund U21 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.00-0.00, the market's 0.23-0.22. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 38% against the market's 64%).
+**Bottom line (19:17 UK):** Nottingham Forest U21 1 Borussia Dortmund U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.25-0.24. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 38% against the market's 62% (19:16 UK, minute 16)
-**Score:** Nottingham Forest U21 0 Borussia Dortmund U21 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 38% against the market's 62%).
-**Goal signal:** no fresh reading for this game (newest 45 seconds old); the price says 29% for the next 10 minutes.
-**Fair price v market:** Nottingham Forest U21 38% v 62%, draw 27% v 26%, Borussia Dortmund U21 35% v 31%; over 0.5 goals 92% v 94%
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Nottingham Forest U21: Nottingham Forest U21 1-0 Borussia Dortmund U21 (19:17 UK, minute 17)
+**Score:** Nottingham Forest U21 1 Borussia Dortmund U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 56 seconds old); the price says 28% for the next 10 minutes.
+**Fair price v market:** Nottingham Forest U21 61% v 67%, draw 21% v 19%, Borussia Dortmund U21 17% v 13%; over 1.5 goals 92% v 93%
 **Form:** the form book has no row for this game
-**Our expected goals:** Nottingham Forest U21 0.00, Borussia Dortmund U21 0.00 (score 0-0; the market's prices summed to 0.22 and 0.20 over the same minutes)
+**Our expected goals:** Nottingham Forest U21 0.00, Borussia Dortmund U21 0.00 (score 1-0; the market's prices summed to 0.25 and 0.24 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£3.81 a minute over the last 5 (9 ticks, 25.00 to 18.00); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£2.94. Break-even: the no-goal side if a goal comes less than 43 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.63 a minute over the last 5 (8 ticks, 5.60 to 4.80); a goal would have cost -£34.44. The goal side lost £0.31 a minute in drift; a goal would have paid +£8.24. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- the draw (back it / lay it): no goal paid +£0.24 a minute over the last 5 (1 ticks, 4.20 to 4.10); a goal would have cost -£5.61 (reopened price from our fair price). The goal side lost £0.26 a minute in drift; a goal would have paid +£7.57. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 43 times in 100; the market says 28%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (45 s old, must be under 180 s) (rule 38).
+- under 1.5 / over 1.5 goals: no goal paid -£8.27 a minute over the last 5 (-58 ticks, 5.20 to 30.00); a goal would have cost -£50.00. The goal side made £1.62 a minute in drift; a goal would have paid +£13.23. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- under 2.5 / over 2.5 goals: no goal paid -£5.38 a minute over the last 5 (-62 ticks, 2.40 to 5.20); a goal would have cost -£46.00. The goal side made £3.32 a minute in drift; a goal would have paid +£31.02. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 28%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 16' ? v 29% (0-0) goal pending
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (56 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 38% against the market's 62% (19:16 UK, minute 16)
+**Score:** Nottingham Forest U21 0 Borussia Dortmund U21 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 38% against the market's 62%).
+**Goal signal:** no fresh reading for this game (newest 45 seconds old); the price says 29% for the next 10 minutes.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:15 UK, minute 15)
 **Score:** Nottingham Forest U21 0 Borussia Dortmund U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
