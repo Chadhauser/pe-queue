@@ -1,9 +1,9 @@
 **Every row has had work in the last 3 days.** **Idea cards past their date: FB-09 (Football), FB-17 (Football), FB-27 (Football).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Mon 21 Dec 2026 16:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Mon 21 Dec 2026 17:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
-Making money at honest fills (paper): Horse racing +£1,116 a month (202 bets in 5 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
+Making money at honest fills (paper): Horse racing +£1,235 a month (204 bets in 5 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
 **Football** · desk: MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
 - one-second days: 18 (from 2026-12-04)
@@ -12,7 +12,7 @@ Making money at honest fills (paper): Horse racing +£1,116 a month (202 bets in
 - honest tests, last 7 days: 44
 - plans on paper: 32 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 69 of 30 on 5 days (Back Over 2.5 Early Trade First Goal)
-- pounds a month at honest fills: -£2,415 (329 bets in 5 d)
+- pounds a month at honest fills: -£2,396 (329 bets in 5 d)
 - days since anyone worked on it: 0 (2026-12-21, desk report)
 - ideas open: 72 (ideas/football.md)
 - next attempt due: 2026-12-20 (FB-09) **PAST ITS DATE: FB-09, FB-17, FB-27**
@@ -24,8 +24,8 @@ Making money at honest fills (paper): Horse racing +£1,116 a month (202 bets in
 - fair price / signal: calibrated: horse racing beats 0/level 55/worse 74
 - honest tests, last 7 days: 4
 - plans on paper: 4 frozen on the trader (2 waiting: engine not built); 4 older paper rules
-- live honest paper bets: 151 of 30 on 6 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: +£1,116 (202 bets in 5 d)
+- live honest paper bets: 152 of 30 on 6 days (Racing In-Running Place Lag)
+- pounds a month at honest fills: +£1,235 (204 bets in 5 d)
 - days since anyone worked on it: 0 (2026-12-21, desk report)
 - ideas open: 19 (ideas/racing.md)
 - next attempt due: 2026-12-22 (RC-01)
@@ -162,7 +162,7 @@ Making money at honest fills (paper): Horse racing +£1,116 a month (202 bets in
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-22
 
 **Ice hockey** · desk: Ice hockey: nothing live, worth £0; the other three hockey markets (puck line, total goals, 60-minute) are now recorded beside the money line, and NHL goals move the money line by a median 11 points inside a spread wide enough to rest our own offers in, which is the next test (due 24 Dec).
-- one-second days: 0; fixtures only (375 in 30 d), no prices
+- one-second days: 0; fixtures only (371 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
@@ -188,7 +188,7 @@ Making money at honest fills (paper): Horse racing +£1,116 a month (202 bets in
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-21
 
 **Volleyball** · desk: Volleyball: nothing live, £0 a month. No goal signal was used, because volleyball has no goals; its stand-in is today's comeback reading, which is still within luck. No fair price was used, because none is built yet; the reading was measured against the market's own price. No exchange lists any volleyball today (Betfair, Smarkets and Matchbook all show 0 on 21 Dec). The first "what happens next" reading (a beaten favourite coming back) won 35% against the 31% its price implied over 389 matches. That gap is small enough to be luck, so it does not go on the trader yet. With no bets, the nightly re-test and the rule against laying at 5.0 or longer have nothing to act on.
-- one-second days: 0; fixtures only (61 in 30 d), no prices
+- one-second days: 0; fixtures only (60 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
