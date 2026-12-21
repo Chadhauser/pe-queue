@@ -1,6 +1,6 @@
 BROKEN NOW: season810 (last output 3 days ago (limit 1800 min))
-As of 21 Dec 06:29 UK. The asker checks 123 things every 5 min, plus 66 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 3.2 GB at 01:07Z; biggest process 7.8 GB (nightly873.py) at 00:58Z; kills: 0 server-wide, 9 inside a capped box (last 05:40Z python3 2.4 GB in its box); swap 3.5 GB. Research is capped at 10 GB (order 741).
+As of 21 Dec 06:39 UK. The asker checks 123 things every 5 min, plus 66 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 3.2 GB at 01:07Z; biggest process 7.8 GB (nightly873.py) at 00:58Z; kills: 0 server-wide, 10 inside a capped box (last 06:32Z python3 1.7 GB in its box); swap 3.5 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 9 breakdowns (0 critical, 9 minor; 2 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 3, Smarkets 0, Matchbook 0, order book 2, live events 0, ESPN facts 0. Slowest fix: pair814_floor 14 h 15 min. Missed target: af_recorder_py (fixed after 325.2 min (target 60)); pair814_floor (fixed after 855.1 min (target 60)); map765_forward (fixed after 60.7 min (target 60)); tenniscoll (fixed after 135.4 min (target 60)). Fire drill: 3 freezes on purpose (0 missed a target); their minutes are inside the lost counts.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): afevents, backtest_idea, backtest_target, espn.
 Daily (the last line of each day; today updates every pass):
@@ -27,11 +27,12 @@ FIXED WITHOUT YOU (last 24 h)
 
 COULD NOT FIX
 - none
+- Warnings, output still flowing (a repair session starts after 2 h): fwd737 repeat "Traceback (most recent call last):"
 - 1 escalated earlier and asked once (not repeated): see watch.failures (python3 /root/pe-watchman/ledger.py show)
 
 NEXT 3 HOURS
-- football: 6 events start (first 08:00). Recorded now, of those inside each feed's window: fast stream 1/1; order book 6/6
-- cricket: 6 events start (first 06:30). Recorded now, of those inside each feed's window: cricket prices 6/6
+- football: 6 events start (first 08:00). Recorded now, of those inside each feed's window: fast stream 6/6; order book 6/6
+- cricket: 2 events start (first 08:00). Recorded now, of those inside each feed's window: cricket prices 2/2
 - For information (they do not list every match): Smarkets 0/6; Matchbook 1/6
 - Next 3 hours all covered on our feeds: yes
 
@@ -46,5 +47,5 @@ FIRE DRILL 2026-W52 (three things frozen on purpose; targets critical: noticed 5
 - bookrec (critical): frozen 05:09:22, noticed +2.5 min, first fix +2.7 min, fixed +3.5 min: PASS
 - mbvol (minor): frozen 05:09:22, noticed +15.8 min, first fix +16.0 min, fixed +19.8 min: PASS
 
-Checks: database 68/100 connections, up since 12 Dec 05:32; disk 393 GB free; memory 8.8 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 03:29.
+Checks: database 72/100 connections, up since 12 Dec 05:32; disk 393 GB free; memory 10.0 GB free; clock synced yes (+0.9 s v Betfair); Betfair login 06:29.
 Watchman/breaks lines read this pass: 7; checked; checked; checked; ack; checked; checked; ack
