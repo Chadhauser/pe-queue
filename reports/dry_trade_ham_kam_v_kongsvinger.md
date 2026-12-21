@@ -4,14 +4,14 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:48 UK):** Ham-Kam 1 Kongsvinger 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.88-0.40, the market's 0.81-0.81. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£4.38. Both ways now: no trade: the price is fair.
+**Bottom line (18:51 UK):** Ham-Kam 1 Kongsvinger 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.93-0.42, the market's 0.87-0.87. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£4.38. Both ways now: no trade: the price is fair.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.50, out 1.60, -£3.80 (reading turned) (18:34 UK, minute 72)
 **Score:** Ham-Kam 1 Kongsvinger 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 31% (the price says 36%); Ham-Kam normal 21% (price 18%); Kongsvinger quiet 10% (price 18%). Reading 24 seconds old.
 **Form:** the form book has no row for this game
 **Our expected goals:** Ham-Kam 0.52, Kongsvinger 0.25 (score 1-0; the market's prices summed to 0.47 and 0.47 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: no kick-off prices on this diary.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** out of over 1.5 goals: in 1.50, out 1.60, -£3.80 (reading turned). Game total -£4.38.
