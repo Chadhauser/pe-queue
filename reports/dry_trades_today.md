@@ -8,7 +8,7 @@ Trader's own record today (football, settled, each trade once, 6 games; this is 
 
 ## Live
 
-- **Famalicao 3-3 Porto**, 65'. Expected goals ours 2.04 v market 1.86 v goals 6. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£15.43 watching; readings alone +£0.00. Trader's own settled record: +£0.00 counted, +£15.43 watching (2 trades; page shows +£15.43). Kinds: before the game +£11.18, waits for the game +£4.25, readings alone (plans) +£0.00. Stats xG (ours, 897): 2.17 pre-match, 0.77 still to come. [page](dry_trade_famalicao_v_porto.md)
+- **Famalicao 3-3 Porto**, 66'. Expected goals ours 2.08 v market 1.86 v goals 6. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£15.43 watching; readings alone +£0.00. Trader's own settled record: +£0.00 counted, +£15.43 watching (2 trades; page shows +£15.43). Kinds: before the game +£11.18, waits for the game +£4.25, readings alone (plans) +£0.00. Stats xG (ours, 897): 2.17 pre-match, 0.75 still to come. [page](dry_trade_famalicao_v_porto.md)
 
 - **Chapelton 1-1 Montego Bay United**, 8'. Expected goals ours 0.27 v market 0.21 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_chapelton_v_montego_bay_united.md)
 
@@ -58,4 +58,4 @@ Trader's own record today (football, settled, each trade once, 6 games; this is 
 
 Skipped at the start: TMT FC v BK Milan (only £364 matched at kick-off (floor £2,000)); Everton U21 v West Brom U21 (only £1,018 matched at kick-off (floor £2,000)); Newcastle U21 v Bournemouth U21 (only £640 matched at kick-off (floor £2,000)); Sunderland U21 v Fulham U21 (only £299 matched at kick-off (floor £2,000)); Tottenham U21 v Brighton U21 (only £181 matched at kick-off (floor £2,000)); O Elvas CAD v Malveira (only £139 matched at kick-off (floor £2,000))
 
-_Rebuilt 22:14:18 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 22:14:35 UK on a change in any game. Plans and readings alone are kept apart and never added._
