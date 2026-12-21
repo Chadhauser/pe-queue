@@ -1,24 +1,26 @@
-# Trader's desk (rules 824, 839, 858): 20 Dec 2026
-**Bottom line: nothing live. Desk rules make £0 a month on paper; forward record £0. No new frozen plan tonight because the one idea tested did not pass. One idea written and tested once: D019, backing a horse at starting price (BSP) after its price shortens sharply in the last 5 minutes. 2,872 bets over 25 months: -£3,363, -2.3 per £100, t -0.73. These horses win just as often as their BSP says.** Paper and research only. No order call, nothing in /root/pe-real.
-Data health: Betfair Basic one-minute WIN prices, GB/IE, Sep 2024 to Sep 2026, settled on Betfair's own BSP files. 3,114 triggers, 2,872 joined to BSP (92%). All outside the ten-day lock (11-20 Dec locked). No locked day read, no judge ticket used.
+# Trader's desk (rules 824, 839, 858): 21 Dec 2026
+**Bottom line: nothing live. Desk rules make £0 a month on paper; forward record £0. No new frozen plan tonight, because the one idea tested did not pass. Tested once as written: D020, card TD-D004 attempt 2. It backs the next goals line from minute 80 when a side leads by one. Over 25 months: 6,464 bets, -£2,419, -0.75 per £100, t -0.45. The Over landed 37.9% of the time against 38.0% priced. The late Over price in one-goal games is right on average.** Paper and research only. No order call, nothing in /root/pe-real.
+Data health: Betfair Basic one-minute files from Aug 2024 to Sep 2026 (the map839 build), with API-Football true goals and Betfair settlement. 791 days, 6,464 matches. All outside the ten-day lock (12-21 Dec locked). No locked day read, no judge ticket used.
+Must-have test: the rule is a fixed minute and price band, so it is rule to the data (question 1 fails). I ran it because the card names this exact attempt (rule 858 order). Attempt 3 is the reading-led route (847).
 
-## Tonight's idea (written 05:01 UTC, before any test; card TD-D005, attempt 3)
-- D019: when a GB/IE horse's price drops 15% or more from one print to the next in the last 5 minutes, landing between 3.0 and 4.9, back it at BSP with £50 and hold to the result. Reason: on the November archive and early-December tape (SEEN), these horses won 37 of 135 against 32.9 expected. Backing at BSP pays no spread.
-- Result: 2,872 bets, 695 won against 705 expected at BSP. First half +£1,835, second half -£5,198. Dropped as a test. Card stays OPEN.
-- Rule 790: laying at BSP instead, -0.2 per £100 (t -0.21). Backing at the trigger price, a best case with no fill model, -3.5. Only one price band was up: 3.6-4.2, +1.3 per £100 on 836 bets. That is not a pass.
-- Golden orders: I read 3 of 3 bets back from the raw prices and the BSP file. All matched (trigger, BSP, result).
+## Tonight's idea (written 05:01 UTC, before any test; card TD-D004)
+- D020: at the 80-minute checkpoint (85 if 80 does not qualify), one side leads by exactly one, 1 or 3 goals so far, and the next Over line is priced 2.0-6.0. Back that Over with £50, one tick worse than the print, and hold to the result. Reason (13 Dec): the trailing side throws men forward and the leader sits deep, and Under backers treat the game as dead.
+- Result: Aug24-Jun25 -£3,106 (t -0.84), Jul25-Jun26 +£1,105 (t 0.29), Jul-Sep26 -£418 on 234 bets. At the raw print with no tick worse it is +£773 (+0.24 per £100), so the one tick is the whole loss. Card stays OPEN. Next attempt due 28 Dec (below).
+- Rule 790 checks. Other side (lay the Over at the same moments): -£4,686, t -1.48. Other exit: none on minute files. Where it wins: Over priced 2.5-6.0 made +£4,900 on 4,088 bets, while 2.0-2.5 lost £7,319. Entering at 80 was flat (+£326 on 5,556); entering at 85 lost £2,745 on 908. I saw these splits after the test, so they are pointers, not passes. Splitting by price after the fact is how the grid fooled us.
+- Golden orders: 3 of 3 results match Betfair settlement. 2 of 3 prices equal the raw minute print. The third (Mansfield v Bristol Rovers, 2.60) falls between the table's prints of 2.5 and 2.7. The tick files probably hold finer prints than the minute table, but I have not proved it.
+- Map cells covering this state were looked at on 16-17 Dec, so this test is marked SEEN-by-map. A pass would not have counted as clean on its own.
 
 ## 3 most interesting things
-- The starting price already holds the late steam. The +12% edge seen on the tape came from too few races: 37 winners against 33 expected looked like a lead, but over 2,872 it is 695 against 705.
-- After a one-minute "steam", the price drifted back out by the off more often than it kept shortening: BSP was longer than the trigger price 1,591 times and shorter 1,189 times. Many one-minute steams are one print bouncing (4.9 → 5.8 → 4.8). A real steam needs the one-second best back price and a move that holds.
-- The racing desk's map (876r) tested TD-D015 (lay horses back from a break of 180+ days, BSP under 4.0) on 2,894 runners from 2022 to 2026. It came out level. Its +7.5 per £100 on 161 bets was luck. Check 14 (the idea-card check) is failing again: 17 cards on the football and racing desks break the card format. The check has already sent them back to those desks, so I left them alone.
+- After 6,464 games the late Over sits within 0.1 point of fair. Late goals are not under-priced in one-goal games. The 12 Dec matches that started this idea were ordinary variance.
+- The real cost is the spread. Fair at the print, one tick worse, -0.75 per £100. Any route that takes the price here gives it away. Resting at the mid is the only version left with a reason (847).
+- I fixed a scorekeeper bug. Since 19 Dec, an attempt-only line in results.jsonl (D018's gym replay) had been replacing D018's test record, so score.py crashed. Its summary also said "Dropped", which rule 858 forbids. Both are fixed (tools/score.py, backup .bak_21dec).
 
 ## Tomorrow
-- 22 Dec: TD-D015 re-judge on 15-21 Dec through a judge-once ticket, as the card says. Then TD-D017.
-- 23 Dec: TD-D003, D012 and D014. All three rest our own offer instead of taking the price (the rule 847 route).
-- 27 Dec: TD-D005 next attempt. Read a sustained steam off the one-second tape and take the price on the exchange that has not moved yet (shared with TD-D007).
+- 22 Dec: TD-D017 (true goals at the tape second, 2 Nov-9 Dec). Warning: the over-rate for those 60 games was already seen on 17 Dec, so this attempt can only be record-only. TD-D015 re-judge through a judge-once ticket, if the racing desk has not done it.
+- 23 Dec: TD-D006, D012, D014, D018 (resting offers and QUIET-led entries). 28 Dec: TD-D004 attempt 3, the Under side only while the goal signal reads QUIET, resting at the mid.
+- Not done tonight: the watch of yesterday's tape. Yesterday is inside the ten-day lock (856), so step 1 as briefed cannot run on it. The watch now has to use 2 Nov-11 Dec, which is already seen.
 
 What I need from you: nothing.
-Started unasked: worked card TD-D005 six days early, on 25 months of history nobody had used for steamers, so the racing desk does not carry a lead that is not there into the Christmas meetings.
-Next obvious thing not yet done: the desk still has no line of its own in PLAN.md. Its cards duplicate the racing desk's (876r worked TD-D001 and TD-D015 today). One owner per card would stop double work.
-Where I disagree or it is already covered: the 839 one-plan-a-night map still clashes with 847, as I said on 19 Dec. I propose this desk works only its TD cards in due order and stops fixed-minute football map plans. Stopping: map plans. Starting: nothing new.
+Started unasked: fixed the score.md crash and its rule-858 wording, so the desk score is generated again instead of edited by hand.
+Next obvious thing not yet done: rewrite step 1 of the desk brief (WATCH yesterday's tape) to fit the ten-day lock, for example by watching day T-11 each night.
+Where I disagree or it is already covered: my 19-20 Dec point stands. The TD cards are fixed-minute rules, and three of their next attempts sit on days already seen. Stopping: any card attempt on seen days (TD-D017's goes in as record-only). Starting: nothing new.
