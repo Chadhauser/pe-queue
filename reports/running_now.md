@@ -167,3 +167,5 @@ one real bet session ended 2026-11-30 14:48 exit 0
 893 09:00 UTC 21 Dec: the Boxing Day pack (two games chosen by data, Peter's card, hand-tradeable check, rehearsal game); session alive: 1
 894 18:02 UTC 21 Dec: dry892 session alive: 0 | its log bytes: 0 | WOULD PLACE lines under pe-real: 202 | dry files: /root/pe-real/dry_started /root/pe-real/dry_started.history  | REAL_MONEY_OFF present: yes | ON files: 0 | boxing893 alive: 0 | last UK/IE race today settles about: 18:02 now
 895 18:08 UTC 21 Dec: finishing 892 (safety check first, then the dry-run report); session alive: 1 | 892 ended: dry892 session ended 2026-12-21 16:40 exit 0 | REAL_MONEY_OFF present: yes
+895 18:12 UTC 21 Dec: report first: reports/dry_892.md (money side clean, 0 order calls; NOT clean on one hourly-check false alarm, fixing now)
+896 18:12 UTC 21 Dec: reconcile the paper bank to the pound (is £1,186.24 right?), session alive: 1 | 897 every football match + our own xG from the match stats, waiting or alive: 1 | 895 alive: 1
