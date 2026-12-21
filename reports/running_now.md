@@ -169,3 +169,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 895 18:08 UTC 21 Dec: finishing 892 (safety check first, then the dry-run report); session alive: 1 | 892 ended: dry892 session ended 2026-12-21 16:40 exit 0 | REAL_MONEY_OFF present: yes
 895 18:12 UTC 21 Dec: report first: reports/dry_892.md (money side clean, 0 order calls; NOT clean on one hourly-check false alarm, fixing now)
 896 18:12 UTC 21 Dec: reconcile the paper bank to the pound (is £1,186.24 right?), session alive: 1 | 897 every football match + our own xG from the match stats, waiting or alive: 1 | 895 alive: 1
+898 18:16 UTC 21 Dec: rule 40 written (no money figure reaches Peter unaudited); independent full audit of the paper bank and every figure he was told; session alive: 1 | 896 alive: 1 | 895 alive: 1
