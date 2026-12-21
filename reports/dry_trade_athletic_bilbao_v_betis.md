@@ -4,29 +4,38 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:32 UK):** Athletic Bilbao 2 Betis 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.13-1.05, the market's 1.94-1.16. The live trader: 4 positions on this game (0 counted, the rest watching only), +£45.76 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.38. Both ways now: no trade: the price is fair.
+**Bottom line (21:33 UK):** Athletic Bilbao 2 Betis 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.15-1.10, the market's 1.99-1.20. The live trader: 4 positions on this game (0 counted, the rest watching only), +£50.52 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.38. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: the state of the game is back: readings and shadows resume (21:32 UK, minute 68)
+### WHAT CHANGED: the state of the game is back: readings and shadows resume (21:33 UK, minute 69)
 **Score:** Athletic Bilbao 2 Betis 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 32% (the price says 35%); Athletic Bilbao quiet 9% (price 18%); Betis high 23% (price 16%). Reading 52 seconds old.
-**Fair price v market:** Athletic Bilbao 78% v 64%, draw 18% v 27%, Betis 4% v 9%; over 3.5 goals 55% v 66%
+**Goal signal, next 10 minutes:** total high 31% (the price says 33%); Athletic Bilbao quiet 9% (price 18%); Betis high 22% (price 16%). Reading 43 seconds old.
+**Fair price v market:** Athletic Bilbao 78% v 64%, draw 18% v 28%, Betis 4% v 9%; over 3.5 goals 54% v 63%
 **Form:** the form book has no row for this game
-**Our expected goals:** Athletic Bilbao 1.13, Betis 1.05 (score 2-1; the market's prices summed to 1.94 and 1.16 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Athletic Bilbao 1.92, Betis 1.14, total 3.06 (ratings to 2026-12-16, 543+ games each); rest of game from minute 68: 0.94; chances so far 0.86-0.57 (on target 3-2, shots 15-4, Sofascore, 162 s old, its minute 66); running total 2.38. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.11.
+**Our expected goals:** Athletic Bilbao 1.14, Betis 1.07 (score 2-1; the market's prices summed to 1.96 and 1.18 over the same minutes)
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£3.38.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid -£4.73 a minute over the last 5 (-92 ticks, 1.58 to 3.00); a goal would have cost -£50.00. The goal side made £8.11 a minute in drift; a goal would have paid +£86.24. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 4.5 / over 4.5 goals: no goal paid -£1.73 a minute over the last 5 (-24 ticks, 1.15 to 1.39); a goal would have cost -£30.83. The goal side made £11.98 a minute in drift; a goal would have paid +£210.60. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 35%; we say 32%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 67' 31% v 35% (2-1); 68' 32% v 35%
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 139 of 362 games agreed, weaker). Facts: minute 68 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 52 s old).
+- under 3.5 / over 3.5 goals: no goal paid -£4.83 a minute over the last 5 (-95 ticks, 1.53 to 2.96); a goal would have cost -£50.00. The goal side made £8.90 a minute in drift; a goal would have paid +£93.10. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- under 4.5 / over 4.5 goals: no goal paid -£1.75 a minute over the last 5 (-24 ticks, 1.13 to 1.37); a goal would have cost -£30.91. The goal side made £12.89 a minute in drift; a goal would have paid +£234.68. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 36%; we say 31%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 139 of 362 games agreed, weaker). Facts: minute 69 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 43 s old).
 - **WHY (Back Over 2.5 Early Trade First Goal, +£8.23):** this plan trades its own frozen rule just before kick-off; no lesson rests on it yet.
 - **WHY (Second-Half Goal Over 0.5 At 60, +£15.68):** this plan trades its own frozen rule at minute 60; no lesson rests on it yet.
   - Recording: all 43 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 28 open, 15 suspended now). Not recordable in play (15, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay Under 3.25 (Goal Lines) 1.89 out 1.85 -£0.04 (the side flipped). Running total -£0.04 on 1 trades.
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 78% against the market's 63% (21:33 UK, minute 69)
+**Score:** Athletic Bilbao 2 Betis 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 78% against the market's 63%).
+**Goal signal, next 10 minutes:** total high 31% (the price says 34%); Athletic Bilbao quiet 9% (price 18%); Betis high 22% (price 16%). Reading 37 seconds old.
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume (21:32 UK, minute 68)
+**Score:** Athletic Bilbao 2 Betis 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 35%); Athletic Bilbao quiet 9% (price 18%); Betis high 23% (price 16%). Reading 52 seconds old.
+**Fair price v market:** Athletic Bilbao 78% v 64%, draw 18% v 27%, Betis 4% v 9%; over 3.5 goals 55% v 66%
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (21:30 UK, minute 66)
 **Score:** Athletic Bilbao 2 Betis 1 (confirmed by Betfair's Correct Score and its goal-line markets)
