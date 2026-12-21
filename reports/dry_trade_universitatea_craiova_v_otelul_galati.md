@@ -4,14 +4,14 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:51 UK):** Universitatea Craiova 1 Otelul Galati 0 (goal lines only: Betfair's Correct Score not read). Our expected goals 0.78-0.18, the market's 0.63-0.63. The live trader: 2 positions on this game (1 counted, the rest watching only), -£1.07 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.46. Both ways now: no trade: the price is fair.
+**Bottom line (18:55 UK):** Universitatea Craiova 1 Otelul Galati 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.78-0.18, the market's 0.64-0.64. The live trader: 2 positions on this game (1 counted, the rest watching only), -£3.71 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.46. Both ways now: no reading.
 
 ### WHAT CHANGED: HALF-TIME Universitatea Craiova 1-0 Otelul Galati (18:50 UK, minute 45)
 **Score:** Universitatea Craiova 1 Otelul Galati 0 (goal lines only: Betfair's Correct Score not read)
 **Goal signal, next 10 minutes:** total quiet 6% (the price says 29%); Universitatea Craiova quiet 5% (price 15%); Otelul Galati quiet 1% (price 15%). Reading 43 seconds old.
 **Form:** the form book has no row for this game
 **Our expected goals:** Universitatea Craiova 0.78, Otelul Galati 0.18 (score 1-0; the market's prices summed to 0.63 and 0.63 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.46.
