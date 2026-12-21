@@ -1,5 +1,3 @@
-MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
-
 Football, 21 Dec 2026: nothing live for money (paper -£2,624 a month at honest fills); today's two tests had no edge: backing the draw on our fair price lost 5-6p per £100 on 3 days (tried: the lay side and four versions; it became a lay-only run after correcting our price's 4.6-point lean, due 24 Dec), and the quiet-games test on the server was too heavy to finish, so it moves to an overnight slot.
 Must-haves: 7 kept (no lay at 5.0+); 6 is the nightly loop's job, not changed here; 3 (form) does not apply: today's tests used the fair price and goal signal, not form.
 1. Data to the trade? Yes. The draw test goes in when our fair draw price is 6+ points from the market at that second, and comes out when the gap closes, the goal signal reads high, a goal goes in, or after 10 minutes.
