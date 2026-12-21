@@ -4,14 +4,62 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:59 UK):** Wolves U21 1 Derby U21 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.81-1.18, the market's 1.96-1.96. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£8.86. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 21:03 UK)
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 2 times; the shadows stood aside each time.
+**Final:** Wolves U21 1 Derby U21 3 (Betfair's Correct Score at the last look: 1-3). Goals at minutes: 63 Derby U21, 74 Derby U21, 78 Derby U21, 90 Wolves U21.
+**Our expected goals v the score v the market:** ours 1.81-1.18 (total 2.99), the market's 1.96-1.96 (total 3.92), real goals 1-3 (4). The market was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Wolves U21 v Derby U21, both ways, shadow: over 0.5 goals, in 1.06, out 1.07, 1.2 min, -£0.43 (not counted)
+- Wolves U21 v Derby U21, both ways, shadow: over 0.5 goals, in 1.08, out 1.09, 2.3 min, +£-0.00 (not counted)
+- Wolves U21 v Derby U21, both ways, shadow: over 0.5 goals, in 1.1, out lost, 0.9 min, +£-0.00 (not counted)
+- Wolves U21 v Derby U21, both ways, shadow: over 0.5 goals, in 1.11, out 1.13, 2.1 min, -£0.02 (not counted)
+- Wolves U21 v Derby U21, both ways, shadow: over 0.5 goals, in 1.12, out 1.14, 1.2 min, -£0.88 (not counted)
+- Wolves U21 v Derby U21, both ways, shadow: over 0.5 goals, in 1.18, out 1.22, 3.1 min, -£0.69 (not counted)
+- Wolves U21 v Derby U21, both ways, shadow: over 0.5 goals, in 1.21, out 1.23, 1.7 min, -£0.49 (not counted)
+- Wolves U21 v Derby U21, both ways, shadow: over 0.5 goals, in 1.25, out 1.33, 5.1 min, -£3.01 (not counted)
+- Wolves U21 v Derby U21, both ways, shadow: over 0.5 goals, in 1.33, out won, 2.9 min, +£16.17 (not counted)
+- Wolves U21 v Derby U21, both ways, shadow: over 1.5 goals, in 1.49, out 1.59, 3.3 min, -£1.79 (not counted)
+- the live trader made no trade on this game.
+**THE STACK, this game:** all plans +£0.00 on paper (0 positions): counted +£0.00 (0), watching +£0.00 (0, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,124, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 75 minutes, a goal followed within 10 minutes in 28; quiet in 3 minutes, it stayed quiet for the next 10 in 2. Average 10-minute chance: ours 29%, the price's 34%.
+**Both ways:** minutes with the no-goal side on 21, the goal side on 28, the price fair 27, no reading 17. Shadow profit: no-goal side +£0.00, goal side +£8.86.
+**Peter's question, this game:** money one way (the goal side): the no-goal side +£0.00 in 21 minutes on, the goal side +£8.86 in 28 minutes on. What stood in the way: our reading was not below the no-goal break-even, so it was no better than the price; the gap between back and lay plus commission put the no-goal break-even under the market's own chance.
+**What lost, why, and what would have changed it:**
+- both ways, shadow over 0.5 goals: -£0.43; why: side flipped. The other side would have made about +£0.43 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.02; why: reading turned. The other side would have made about +£0.02 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.88; why: side flipped. The other side would have made about +£0.88 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.69; why: reading turned. The other side would have made about +£0.69 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.49; why: reading turned. The other side would have made about +£0.49 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£3.01; why: reading turned. The other side would have made about +£3.01 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 1.5 goals: -£1.79; why: reading turned. The other side would have made about +£1.79 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT WATCH: the lost-state guard fired 2 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 4 shadow trade(s) were in and out inside 3 minutes and lost -£1.82: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 2.99, the market 3.92, the game had 4: the market was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 2 of 3 quiet minutes and the high reading was followed by a goal in 28 of 75; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 29% of the minutes; the shadows made +£0.00 (readings alone) and +£8.86 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 63': GOAL, Derby U21. Just before it: reading NORMAL, goal in 10 minutes ours 31% v the price 36%.
+- 74': GOAL, Derby U21. Just before it: reading HIGH, goal in 10 minutes ours 31% v the price 41%.
+- 78': GOAL, Derby U21. Just before it: reading HIGH, goal in 10 minutes ours 32% v the price 40%.
+- 90': GOAL, Wolves U21. Just before it: reading NORMAL, goal in 10 minutes ours 17% v the price 22%.
+- 45': half-time at 0-0 (0-0). reading no band. Then: a goal came at 63' (Derby U21). (lesson FB-L01: 36 of 57 games agreed, weaker)
+- 60': minute 60, level (0-0). reading HIGH, goal in 10 minutes ours 33% v the price 35%. Then: a goal came at 63' (Derby U21).
+- 44'-45': the longest quiet spell (2 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 252 of 319 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (21:04 UK):** Wolves U21 1 Derby U21 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.81-1.18, the market's 1.96-1.96. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£8.86. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (20:56 UK, minute 95)
 **Score:** Wolves U21 1 Derby U21 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 181 seconds old); the price says ? for the next 10 minutes.
 **Form:** the form book has no row for this game
 **Our expected goals:** Wolves U21 1.81, Derby U21 1.18 (score 1-3; the market's prices summed to 1.96 and 1.96 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£8.86.
