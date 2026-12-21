@@ -1,37 +1,37 @@
 # Dry trades today, 2026-12-21 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 18:29 UK: PLANS -£31.36 counted, -£104.77 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£2.69.** At the £50 cap, a month of days like this so far: plans counted -£940.80, readings alone +£80.70 (one day: not a monthly rate). Games: 12 live, 1 about to start, 0 finished, 15 still to come.
+**Day's paper total, 18:29 UK: PLANS -£32.15 counted, -£105.20 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£2.69.** At the £50 cap, a month of days like this so far: plans counted -£964.50, readings alone +£80.70 (one day: not a monthly rate). Games: 12 live, 1 about to start, 0 finished, 15 still to come.
 
 Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching -£14.33. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,139.86 from £1,000 on 2026-12-16.
 
-**Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: -£18.25 (2 trades, 2 games) | Readings alone: +£2.69 (1 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: -£18.86 (2 trades, 2 games) | Readings alone: +£2.69 (1 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **Ham-Kam 1-0 Kongsvinger**, 66'. Expected goals ours 0.56 v market 0.65 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_ham_kam_v_kongsvinger.md)
+- **Ham-Kam 1-0 Kongsvinger**, 67'. Expected goals ours 0.59 v market 0.70 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_ham_kam_v_kongsvinger.md)
 
-- **Trabzonspor 0-0 Kocaelispor**, 71'. Expected goals ours 0.38 v market 0.47 v goals 0. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 0.5 Goals, -£18.14); Back The Away Outsider At 15 When 0-0 Home Favourite (Kocaelispor, -£18.75, watching); readings alone flat. Game: plans -£31.25 counted, -£89.93 watching; readings alone +£2.69. [page](dry_trade_trabzonspor_v_kocaelispor.md)
+- **Trabzonspor 0-0 Kocaelispor**, 72'. Expected goals ours 0.41 v market 0.50 v goals 0. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 0.5 Goals, -£18.75); Back The Away Outsider At 15 When 0-0 Home Favourite (Kocaelispor, -£18.75, watching); readings alone flat. Game: plans -£32.04 counted, -£90.36 watching; readings alone +£2.69. Trader's own settled record for this game: none settled yet (page shows -£122.40). [page](dry_trade_trabzonspor_v_kocaelispor.md)
 
-- **Al-Ittihad 2-3 Al-Shabab (KSA)**, 66'. Expected goals ours 0.73 v market 0.00 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_al_ittihad_v_al_shabab_ksa.md)
+- **Al-Ittihad 2-3 Al-Shabab (KSA) (goal pending)**, 67'. Expected goals ours 0.78 v market 0.00 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_ittihad_v_al_shabab_ksa.md)
 
-- **Maccabi Kabilio Jaffa 1-1 FC Ashdod**, 70'. Expected goals ours 0.51 v market 0.57 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_maccabi_kabilio_jaffa_v_fc_ashdod.md)
+- **Maccabi Kabilio Jaffa 1-1 FC Ashdod**, 71'. Expected goals ours 0.55 v market 0.61 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_maccabi_kabilio_jaffa_v_fc_ashdod.md)
 
-- **Bristol City (W) 1-1 Nottm Forest (W)**, 72'. Expected goals ours 0.44 v market 0.49 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_bristol_city_w_v_nottm_forest_w.md)
+- **Bristol City (W) 1-1 Nottm Forest (W)**, 73'. Expected goals ours 0.47 v market 0.52 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_bristol_city_w_v_nottm_forest_w.md)
 
-- **Ironi Modiin 1-1 Hapoel Kfar Saba**, 74'. Expected goals ours 0.46 v market 0.52 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_ironi_modiin_v_hapoel_kfar_saba.md)
+- **Ironi Modiin 1-1 Hapoel Kfar Saba**, 75'. Expected goals ours 0.49 v market 0.55 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_ironi_modiin_v_hapoel_kfar_saba.md)
 
-- **Wolfsburg (W) 2-1 1. FC Union Berlin (W)**, 71'. Expected goals ours 0.50 v market 0.61 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_wolfsburg_w_v_1_fc_union_berlin_w.md)
+- **Wolfsburg (W) 2-1 1. FC Union Berlin (W)**, 72'. Expected goals ours 0.54 v market 0.65 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_wolfsburg_w_v_1_fc_union_berlin_w.md)
 
-- **Manisa FK 4-0 Sariyer G.K.**, 14'. Expected goals ours 0.00 v market 0.11 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_manisa_fk_v_sariyer_g_k.md)
+- **Manisa FK 4-0 Sariyer G.K.**, 14'. Expected goals ours 0.00 v market 0.11 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_manisa_fk_v_sariyer_g_k.md)
 
-- **Digenis Ypsona 1-0 Omonia FC Aradippou**, 70'. Expected goals ours 0.35 v market 0.42 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_digenis_ypsona_v_omonia_fc_aradippou.md)
+- **Digenis Ypsona 1-0 Omonia FC Aradippou**, 72'. Expected goals ours 0.40 v market 0.48 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_digenis_ypsona_v_omonia_fc_aradippou.md)
 
-- **Hapoel Kfar Shelem 2-2 Bnei Yehuda (goal pending)**, 69'. Expected goals ours 0.50 v market 0.59 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_hapoel_kfar_shelem_v_bnei_yehuda.md)
+- **Hapoel Kfar Shelem 2-2 Bnei Yehuda (goal pending)**, 71'. Expected goals ours 0.59 v market 0.59 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_hapoel_kfar_shelem_v_bnei_yehuda.md)
 
-- **Olympiakos Nicosia FC 1-1 Pafos FC**, 70'. Expected goals ours 0.44 v market 0.53 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. [page](dry_trade_olympiakos_nicosia_fc_v_pafos_fc.md)
+- **Olympiakos Nicosia FC 1-1 Pafos FC**, 71'. Expected goals ours 0.47 v market 0.56 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_olympiakos_nicosia_fc_v_pafos_fc.md)
 
-- **Universitatea Craiova 0-0 Otelul Galati**, 26'. Expected goals ours 0.47 v market 0.48 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£0.11); readings alone flat. Game: plans -£0.11 counted, -£14.84 watching; readings alone +£0.00. [page](dry_trade_universitatea_craiova_v_otelul_galati.md)
-  **BY HAND NOW (2 s old): GET IN: BACK Over 1.5 Goals at 1.46 (Staged First Goal)**
+- **Universitatea Craiova 0-0 Otelul Galati**, 27'. Expected goals ours 0.50 v market 0.51 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£0.11); readings alone flat. Game: plans -£0.11 counted, -£14.84 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£14.95). [page](dry_trade_universitatea_craiova_v_otelul_galati.md)
+  **BY HAND NOW (21 s old): GET IN: BACK Over 1.5 Goals at 1.46 (Staged First Goal)**
 
 ## Starting
 
@@ -43,4 +43,4 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 Skipped at the start: TMT FC v BK Milan (only £364 matched at kick-off (floor £2,000))
 
-_Rebuilt 18:29:37 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 18:29:56 UK on a change in any game. Plans and readings alone are kept apart and never added._

@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:29 UK):** Maccabi Kabilio Jaffa 1 FC Ashdod 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.17-0.34, the market's 0.28-0.28. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£4.69. Both ways now: no trade: the price is fair.
+**Bottom line (18:29 UK):** Maccabi Kabilio Jaffa 1 FC Ashdod 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.19-0.37, the market's 0.30-0.30. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£4.69. Both ways now: goal side on.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 2.5 goals: in 1.49, out 1.64, -£4.69 (reading turned) (18:29 UK, minute 70)
 **Score:** Maccabi Kabilio Jaffa 1 FC Ashdod 1 (confirmed by Betfair's Correct Score and its goal-line markets)

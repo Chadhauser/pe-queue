@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:29 UK):** Trabzonspor 0 Kocaelispor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.28-0.10, the market's 0.32-0.15. The live trader: 6 positions on this game (3 counted, the rest watching only), -£139.32 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.69, both ways +£4.43. Both ways now: no-goal side on.
+**Bottom line (18:29 UK):** Trabzonspor 0 Kocaelispor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.30-0.11, the market's 0.34-0.16. The live trader: 6 positions on this game (3 counted, the rest watching only), -£141.15 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.69, both ways +£4.43. Both ways now: no-goal side on.
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed under 0.5 goals at 1.98 (18:29 UK, minute 71)
 **Score:** Trabzonspor 0 Kocaelispor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
