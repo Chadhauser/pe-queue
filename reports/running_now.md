@@ -170,3 +170,6 @@ one real bet session ended 2026-11-30 14:48 exit 0
 895 18:12 UTC 21 Dec: report first: reports/dry_892.md (money side clean, 0 order calls; NOT clean on one hourly-check false alarm, fixing now)
 896 18:12 UTC 21 Dec: reconcile the paper bank to the pound (is £1,186.24 right?), session alive: 1 | 897 every football match + our own xG from the match stats, waiting or alive: 1 | 895 alive: 1
 898 18:16 UTC 21 Dec: rule 40 written (no money figure reaches Peter unaudited); independent full audit of the paper bank and every figure he was told; session alive: 1 | 896 alive: 1 | 895 alive: 1
+899 18:20 UTC 21 Dec: Peter: just settle them correctly. Big audit (898) and reconcile (896) stopped; one simple settle session alive: 1 | audit898 alive: 0 | bank896 alive: 0 | xg897 waiting or alive: 1
+899 18:20 UTC 21 Dec: 896 and 898 were still running (PIDs 4011743, 4017490) and editing bank.py; stopped by exact PID as the 899 line ordered
+899 done: bank £1,139.86; cause: 30 racing bets counted twice (+£46.47) and the page list at measuring stakes, not bank stakes (£50.53)
