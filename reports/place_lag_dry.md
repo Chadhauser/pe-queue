@@ -77,10 +77,10 @@ Signals handed over: 75. Would place: 58. Refused: 17. Stops: 0. Publish to woul
 | 16:32:12 | Wolverhampton 21st Dec 16:30 | PLACE | 86754163 | 2.6 | 2.6 (£9.23) | would place £2.00 at 2.6 | no bet: 0.0 at 3.2 (market took 0.0) | loser | +0.00 | +0.00 | 141.8 |
 | 17:02:48 | Wolverhampton 21st Dec 17:00 | OTHER_PLACE | 101789453 | 1.65 | 1.65 (£1.67) | would place £2.00 at 1.65 | bet: 1.67 at 1.65 (market took 1.67) | loser | +0.00 | +1.64 | 212.8 |
 | 17:31:28 | Wolverhampton 21st Dec 17:30 | OTHER_PLACE | 97400849 | 2.84 | 2.84 (£2.00) | would place £2.00 at 2.84 | no bet: 0.0 at 820.0 (market took 0.0) | loser | +0.00 | +0.00 | 124.5 |
-| 18:00:51 | Wolverhampton 21st Dec 18:00 | OTHER_PLACE | 100272421 | 2.44 | 2.44 (£4.00) | would place £2.00 at 2.44 | bet: 6.0 at 2.24 (market took 6.0) | open |  |  | 134.4 |
-| 18:00:59 | Wolverhampton 21st Dec 18:00 | OTHER_PLACE | 94417908 | 1.6 | 1.6 (£7.00) | would place £2.00 at 1.6 | no bet: 0.0 at 830.0 (market took 0.0) | open |  |  | 147.1 |
+| 18:00:51 | Wolverhampton 21st Dec 18:00 | OTHER_PLACE | 100272421 | 2.44 | 2.44 (£4.00) | would place £2.00 at 2.44 | bet: 6.0 at 2.24 (market took 6.0) | loser | +1.96 | +1.96 | 134.4 |
+| 18:00:59 | Wolverhampton 21st Dec 18:00 | OTHER_PLACE | 94417908 | 1.6 | 1.6 (£7.00) | would place £2.00 at 1.6 | no bet: 0.0 at 830.0 (market took 0.0) | winner | +0.00 | +0.00 | 147.1 |
 | 18:00:59 | Wolverhampton 21st Dec 18:00 | PLACE | 94417908 | 2.64 | 2.64 (£12.15) | refused: already an instruction on this runner in this race | no bet: 0.0 at 980.0 (market took 0.0) | open |  |  | 160.3 |
 
-Settled would-places: 55. Dry £2 fill-or-kill: £+18.62; paper at £2 on the same signals: £+16.05. Matched (dry, all or nothing): 44% of the lays that won, 32% of those that lost. Lost to the delay (paper had no fill): 28.
+Settled would-places: 57. Dry £2 fill-or-kill: £+20.58; paper at £2 on the same signals: £+18.01. Matched (dry, all or nothing): 46% of the lays that won, 30% of those that lost. Lost to the delay (paper had no fill): 29.
 
 Dry: the real column is what the placer would have sent; nothing was sent. Written by /root/pe-real/place_lag.py.
