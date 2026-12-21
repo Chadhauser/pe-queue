@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-21 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 20:47 UK: PLANS -£20.23 counted, -£187.96 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£7.44.** At the £50 cap, a month of days like this so far: plans counted -£606.90, readings alone +£223.20 (one day: not a monthly rate). Games: 7 live, 1 about to start, 14 finished, 1 still to come.
+**Day's paper total, 20:48 UK: PLANS -£20.23 counted, -£183.26 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£7.44.** At the £50 cap, a month of days like this so far: plans counted -£606.90, readings alone +£223.20 (one day: not a monthly rate). Games: 7 live, 1 about to start, 14 finished, 1 still to come.
 
 Trader's own record today (football, settled, each trade once, 3 games; this is the record that counts, the totals above are this page's games only): counted -£20.23, watching -£86.70. In the paper bank (settled bets only, each once): football -£6.65 on 3 bets; bank £1,135.29 from £1,000 on 2026-12-16.
 
@@ -8,19 +8,20 @@ Trader's own record today (football, settled, each trade once, 3 games; this is 
 
 ## Live
 
-- **Wolves U21 0-3 Derby U21**, 89'. Expected goals ours 2.98 v market 3.88 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_wolves_u21_v_derby_u21.md)
+- **Wolves U21 0-3 Derby U21**, 90'. Expected goals ours 2.99 v market 3.92 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_wolves_u21_v_derby_u21.md)
 
-- **Birmingham U21 0-2 Reading U21**, 85'. Expected goals ours 3.05 v market 3.96 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.50. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_birmingham_u21_v_reading_u21.md)
+- **Birmingham U21 0-2 Reading U21**, 87'. Expected goals ours 3.11 v market 4.07 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.50. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_birmingham_u21_v_reading_u21.md)
 
-- **Nottingham Forest U21 2-0 Borussia Dortmund U21**, 91'. Expected goals ours 0.00 v market 3.80 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_nottingham_forest_u21_v_borussia_dortmund_u21.md)
+- **Nottingham Forest U21 2-0 Borussia Dortmund U21**, 93'. Expected goals ours 0.00 v market 3.94 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_nottingham_forest_u21_v_borussia_dortmund_u21.md)
 
-- **Leicester U21 2-1 Chelsea U21**, 83'. Expected goals ours 3.44 v market 4.04 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_leicester_u21_v_chelsea_u21.md)
+- **Leicester U21 2-1 Chelsea U21**, 84'. Expected goals ours 3.48 v market 4.09 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_leicester_u21_v_chelsea_u21.md)
 
-- **Celta Vigo B 1-3 Eldense**, 60'. Expected goals ours 0.38 v market 1.89 v goals 4. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 3.05 pre-match, 1.21 still to come. [page](dry_trade_celta_vigo_b_v_eldense.md)
+- **Celta Vigo B 1-3 Eldense**, 61'. Expected goals ours 0.38 v market 1.93 v goals 4. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 3.05 pre-match, 1.18 still to come. [page](dry_trade_celta_vigo_b_v_eldense.md)
 
-- **Chelsea 0-2 Aston Villa**, 45'. Expected goals ours 1.43 v market 1.67 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, -£23.17 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£23.17). Stats xG (ours, 897): 3.15 pre-match, 1.84 still to come, chances so far 1.14 (stats feed 10 s old). [page](dry_trade_chelsea_v_aston_villa.md)
+- **Chelsea 0-2 Aston Villa**, 45'. Expected goals ours 1.43 v market 1.67 v goals 2. Open: Half-Time 0-2 Home Favourite Over 3.5 (Over 3.5 Goals, -£0.28, watching); readings alone flat. Game: plans +£0.00 counted, -£24.64 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£24.64). Stats xG (ours, 897): 3.15 pre-match, 1.84 still to come, chances so far 1.14 (stats feed 103 s old). [page](dry_trade_chelsea_v_aston_villa.md)
+  **BY HAND NOW (45 s old): GET IN: BACK Over 3.5 Goals at 1.80 (Half-Time 0-2 Home Favourite Over 3.5)**
 
-- **Athletic Bilbao 0-1 Betis**, 45'. Expected goals ours 1.39 v market 1.85 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, -£92.42 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£92.42). Stats xG (ours, 897): 3.06 pre-match, 1.78 still to come, chances so far 1.14 (stats feed 67 s old). [page](dry_trade_athletic_bilbao_v_betis.md)
+- **Athletic Bilbao 0-1 Betis**, 45'. Expected goals ours 1.39 v market 1.85 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, -£86.25 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£86.25). Stats xG (ours, 897): 3.06 pre-match, 1.78 still to come, chances so far 1.14 (stats feed 67 s old). [page](dry_trade_athletic_bilbao_v_betis.md)
 
 ## Starting
 
@@ -62,4 +63,4 @@ Trader's own record today (football, settled, each trade once, 3 games; this is 
 
 Skipped at the start: TMT FC v BK Milan (only £364 matched at kick-off (floor £2,000)); Everton U21 v West Brom U21 (only £1,018 matched at kick-off (floor £2,000)); Newcastle U21 v Bournemouth U21 (only £640 matched at kick-off (floor £2,000)); Sunderland U21 v Fulham U21 (only £299 matched at kick-off (floor £2,000)); Tottenham U21 v Brighton U21 (only £181 matched at kick-off (floor £2,000)); O Elvas CAD v Malveira (only £139 matched at kick-off (floor £2,000))
 
-_Rebuilt 20:47:10 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 20:48:30 UK on a change in any game. Plans and readings alone are kept apart and never added._
