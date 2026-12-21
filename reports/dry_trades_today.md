@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-21 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 18:48 UK: PLANS -£52.40 counted, -£126.44 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£2.69.** At the £50 cap, a month of days like this so far: plans counted -£1,572.00, readings alone +£80.70 (one day: not a monthly rate). Games: 14 live, 3 about to start, 0 finished, 11 still to come.
+**Day's paper total, 18:50 UK: PLANS -£52.40 counted, -£119.07 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£2.69.** At the £50 cap, a month of days like this so far: plans counted -£1,572.00, readings alone +£80.70 (one day: not a monthly rate). Games: 14 live, 3 about to start, 0 finished, 11 still to come.
 
 Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching -£14.33. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,139.86 from £1,000 on 2026-12-16.
 
@@ -30,8 +30,7 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 - **Olympiakos Nicosia FC 1-1 Pafos FC**, 90'. Expected goals ours 0.98 v market 1.30 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_olympiakos_nicosia_fc_v_pafos_fc.md)
 
-- **Universitatea Craiova 0-0 Otelul Galati (goal pending)**, 45'. Expected goals ours 0.96 v market 1.26 v goals 0. Open: no plan open; readings alone flat. Game: plans +£6.11 counted, -£14.55 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£8.44). [page](dry_trade_universitatea_craiova_v_otelul_galati.md)
-  **BY HAND NOW (39 s old): GET OUT: LAY Over 1.5 Goals at 1.42 (Staged First Goal)**
+- **Universitatea Craiova 1-0 Otelul Galati**, 45'. Expected goals ours 0.96 v market 1.26 v goals 1. Open: no plan open; readings alone flat. Game: plans +£6.11 counted, -£7.18 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£1.07). [page](dry_trade_universitatea_craiova_v_otelul_galati.md)
 
 - **Maccabi Haifa 0-1 Maccabi Tel Aviv**, 17'. Expected goals ours 0.59 v market 0.51 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_maccabi_haifa_v_maccabi_tel_aviv.md)
 
@@ -51,4 +50,4 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 Skipped at the start: TMT FC v BK Milan (only £364 matched at kick-off (floor £2,000))
 
-_Rebuilt 18:48:52 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 18:50:07 UK on a change in any game. Plans and readings alone are kept apart and never added._
