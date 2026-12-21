@@ -4,24 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (22:44 UK):** Chapelton 2 Montego Bay United 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.34-1.43, the market's 0.86-0.86. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (22:46 UK):** Chapelton 2 Montego Bay United 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.35-1.48, the market's 0.92-0.92. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no-goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 26% crossed below the no-goal side's break-even (38%) (22:46 UK, minute 41)
+**Score:** Chapelton 2 Montego Bay United 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 26% (the price says 57%); Chapelton quiet 3% (price 29%); Montego Bay United quiet 22% (price 29%). Reading 1 seconds old.
+**Form:** the form book has no row for this game
+**Our expected goals:** Chapelton 0.35, Montego Bay United 1.48 (score 2-1; the market's prices summed to 0.92 and 0.92 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** pulled the offer on under 3.5 goals at 48.00 (reading changed), nothing matched; rested an offer to back under 3.5 goals at 38.00, £50.00. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid +£3.09 a minute over the last 5 (6 ticks, 50.00 to 38.00); a goal would have cost -£50.00. The goal side lost £0.10 a minute in drift; a goal would have paid +£1.47. Break-even: the no-goal side if a goal comes less than 38 in 100 in 10 minutes, the goal side if more than 40 in 100.
+- under 4.5 / over 4.5 goals: no goal paid -£1.03 a minute over the last 5 (-4 ticks, 7.00 to 7.80); a goal would have cost -£40.79. The goal side made £0.00 a minute in drift; a goal would have paid +£6.12. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than 38 times in 100; the market says 57%; we say 26%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 39' 33% v 54% (2-1)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 41 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 1 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 33% crossed above the no-goal side's break-even (9%) (22:44 UK, minute 39)
 **Score:** Chapelton 2 Montego Bay United 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 33% (the price says 54%); Chapelton quiet 4% (price 27%); Montego Bay United normal 29% (price 27%). Reading 2 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Chapelton 0.34, Montego Bay United 1.43 (score 2-1; the market's prices summed to 0.86 and 0.86 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 3.5 goals at 50.00, £50.00; pulled the offer on under 3.5 goals at 50.00 (reading changed), nothing matched; rested an offer to back under 3.5 goals at 50.00, £50.00; pulled the offer on under 3.5 goals at 50.00 (reading changed), nothing matched; rested an offer to back under 3.5 goals at 48.00, £50.00; pulled the offer on under 3.5 goals at 48.00 (reading changed), nothing matched. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid +£0.47 a minute over the last 5 (1 ticks, 44.00 to 42.00); a goal would have cost -£50.00. The goal side lost £0.10 a minute in drift; a goal would have paid +£1.47. Break-even: the no-goal side if a goal comes less than 9 in 100 in 10 minutes, the goal side if more than 40 in 100.
-- under 4.5 / over 4.5 goals: no goal paid -£0.98 a minute over the last 5 (-4 ticks, 7.40 to 8.20); a goal would have cost -£41.19. The goal side made £0.17 a minute in drift; a goal would have paid +£6.12. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than 9 times in 100; the market says 54%; we say 33%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 35' 41% v 56% (2-1); 37' 40% v 56%; 38' 38% v 56%
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 139 of 362 games agreed, weaker). Facts: minute 39 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 2 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (22:40 UK, minute 35)
 **Score:** Chapelton 2 Montego Bay United 1 (confirmed by Betfair's Correct Score and its goal-line markets)
