@@ -4,13 +4,14 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:32 UK):** Digenis Ypsona 1 Omonia FC Aradippou 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.22-0.23, the market's 0.27-0.27. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.99. Both ways now: no trade: the price is fair.
+**Bottom line (18:34 UK):** Digenis Ypsona 1 Omonia FC Aradippou 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.26-0.27, the market's 0.32-0.32. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.99. Both ways now: no trade: the price is fair.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 2.16, out 2.26, -£0.51 (reading turned) (18:32 UK, minute 74)
 **Score:** Digenis Ypsona 1 Omonia FC Aradippou 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 22% (the price says 26%); Digenis Ypsona normal 11% (price 13%); Omonia FC Aradippou normal 12% (price 13%). Reading 20 seconds old.
 **Form:** the form book has no row for this game
 **Our expected goals:** Digenis Ypsona 0.22, Omonia FC Aradippou 0.23 (score 1-0; the market's prices summed to 0.27 and 0.27 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: no kick-off prices on this diary.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** matched £11.50 backing over 1.5 goals at 2.16 (resting offer); out of over 1.5 goals: in 2.16, out 2.26, -£0.51 (reading turned). Game total -£0.99.
