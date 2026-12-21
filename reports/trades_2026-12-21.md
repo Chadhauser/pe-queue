@@ -24,10 +24,11 @@ Search book: 4 rules on paper, 9 settled today; 0 promoted to the shortlist so f
 | football | 14:31 | Police FC v Gor Mahia FC | Under 2.5 Goals | back | taken | 1.16 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 24% (28s) \| - \| - |
 | football | 15:30 | Mumbai City FC v Inter Kashi | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 23% (44s) \| - \| - |
 | football | 15:30 | Mardin Buyuksehir Belediyespor v Pendikspor | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 15% (8s) \| -1.6 \| - |
+| football | 17:31 | Al-Ittifaq Maqaba v Al Khalidiyah | Under 2.5 Goals | back | taken | 1.21 | £50.00 | open | - | 924 | bet | NORMAL 26% (50s) \| - \| - |
 
-Today's total: +£42.64 on 9 settled of 9 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£42.64 on 9 settled of 10 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£41.22, bank now £1,490.79, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£42.64 on 9 settled, £387 staked (+11.0 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,869.22 on 4,984 settled, £156,141 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£42.64 on 9 settled, £387 staked (+11.0 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,869.22 on 4,984 settled, £156,141 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): +£42.64 on 9 settled bets, each bet once.
 
