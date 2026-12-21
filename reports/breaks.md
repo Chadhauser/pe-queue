@@ -807,3 +807,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-21T00:58 BREAK: memory: nightly873.py (pid 1883496) holds 7.8 GB, over the 5 GB line (order 741 memory guard)
 2026-12-21T01:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
 2026-12-21T01:20 BREAK: tennis silent 6 hours on stream_ticks;
+2026-12-21T02:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-21T02:20 BREAK: tennis silent 6 hours on stream_ticks;
