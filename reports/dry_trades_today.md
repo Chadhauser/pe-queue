@@ -22,7 +22,7 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 - **Wolfsburg (W) 3-1 1. FC Union Berlin (W)**, 75'. Expected goals ours 0.66 v market 0.79 v goals 4. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_wolfsburg_w_v_1_fc_union_berlin_w.md)
 
-- **Manisa FK 4-0 Sariyer G.K.**, 17'. Expected goals ours 0.00 v market 0.11 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_manisa_fk_v_sariyer_g_k.md)
+- **Manisa FK 4-0 Sariyer G.K.**, 18'. Expected goals ours 0.00 v market 0.11 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_manisa_fk_v_sariyer_g_k.md)
 
 - **Digenis Ypsona 1-0 Omonia FC Aradippou**, 74'. Expected goals ours 0.45 v market 0.55 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_digenis_ypsona_v_omonia_fc_aradippou.md)
 
@@ -44,4 +44,4 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 Skipped at the start: TMT FC v BK Milan (only £364 matched at kick-off (floor £2,000))
 
-_Rebuilt 18:33:20 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 18:33:41 UK on a change in any game. Plans and readings alone are kept apart and never added._
