@@ -4,44 +4,55 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:42 UK):** Chelsea 0 Aston Villa 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.85-0.57, the market's 0.86-0.59. The live trader: 2 positions on this game (0 counted, the rest watching only), -£21.27 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.02. Both ways now: no-goal side on.
+**Bottom line (20:43 UK):** Chelsea 0 Aston Villa 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.85-0.57, the market's 0.97-0.68. The live trader: 2 positions on this game (0 counted, the rest watching only), -£21.65 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.02. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed under 2.5 goals at 7.60 (20:43 UK, minute 44)
+**Score:** Chelsea 0 Aston Villa 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 9% (the price says 41%); Chelsea quiet 6% (price 22%); Aston Villa quiet 3% (price 19%). Reading 26 seconds old.
+**Fair price v market:** Chelsea 7% v 9%, draw 12% v 16%, Aston Villa 81% v 75%; over 2.5 goals 91% v 87%
+**Form:** Chelsea 7 points from last 6, scoring 1.8 and conceding 2.0 a game; Aston Villa 10 points, 2.8 and 1.7. Rating gap +16 to Chelsea. Rest 9 v 8 days.
+**Our expected goals:** Chelsea 0.85, Aston Villa 0.57 (score 0-2; the market's prices summed to 0.97 and 0.68 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Chelsea 1.92, Aston Villa 1.24, total 3.15 (ratings to 2026-12-16, 275+ games each); rest of game from minute 44: 1.87; chances so far 0.29-0.57 (on target 1-2, shots 5-4, Sofascore, 108 s old, its minute 42); running total 2.73. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.19.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** pulled the offer on under 2.5 goals at 8.20 (reading changed), nothing matched; rested an offer to back under 2.5 goals at 7.60, £50.00; matched £50.00 backing under 2.5 goals at 7.60 (resting offer); open now -£1.28 at the real price. Game total +£0.02.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£1.81 a minute over the last 5 (7 ticks, 9.00 to 7.60); a goal would have cost -£50.00. The goal side lost £0.26 a minute in drift; a goal would have paid +£6.37. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 29 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£1.21 a minute over the last 5 (15 ticks, 2.72 to 2.42); a goal would have cost -£32.11. The goal side lost £0.70 a minute in drift; a goal would have paid +£18.16. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 28 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 27 times in 100; the market says 41%; we say 9%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 44' 9% v 41% (0-2)
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 252 of 319 games agreed, strong). Facts: minute 44 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 26 s old).
+  - Recording: all 61 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 36 open, 17 suspended now). Not recordable in play (17, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Match Specials, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 2 (current score): back/lay 7.40/7.60 now, 8.60/8.80 5 minutes ago; one quiet minute +£1.55 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £100 at our resting price, £32 to take; should be 7.61 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 2 (Chelsea scores next): back/lay 5.50/5.60 now, 6.00/6.20 5 minutes ago; one quiet minute +£1.05 per £50 backed; a goal now -£26.45; gap 1 steps; money waiting £9 at our resting price, £13 to take; should be 5.75 from the busy markets (behind by 2 steps).
+  - Correct score 0 - 3 (Aston Villa scores next): back/lay 10.00/10.50 now, 11.00/11.50 5 minutes ago; one quiet minute +£0.93 per £50 backed; a goal now -£25.21; gap 1 steps; money waiting £42 at our resting price, £42 to take; should be 10.80 from the busy markets (behind by 1 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 10 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s. Offers rested at the true price inside the gap: 2 placed, 2 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **First Half Goals 2.5: back Over 2.5 Goals at 8.20: +£17.20 on £31 (+55.0p per £1), quiet minute -£5.71, gap 5 steps, money £31, implied 5.20**
+    - **Correct Score: back Any Other Home Win at 29.00: +£6.82 on £50 (+13.6p per £1), quiet minute +£0.00, gap 1 steps, money £126, implied 25.03**
+    - **Goal Lines: back Over 6.5 at 20.00: +£4.35 on £50 (+8.7p per £1), quiet minute -£9.82, gap 120 steps, money £67, implied 18.05**
+    - **First Half Goals 3.5: back Over 3.5 Goals at 110.00: +£4.01 on £4 (+113.8p per £1), quiet minute -, gap - steps, money £4, implied 50.43**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 7.40: +£3.94 on £50 (+7.9p per £1), quiet minute -£1.75, gap 3 steps, money £414, implied 6.74**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 21.00: +£2.45 on £17 (+14.1p per £1), quiet minute -£1.96, gap 2 steps, money £17, implied 18.05**
+    - **Half Time Score: lay 0 - 2 at 1.14: +£2.04 on £27 (+7.6p per £1), quiet minute -£1.96, gap 2 steps, money £27, implied 1.24**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 3.15: +£1.49 on £50 (+3.0p per £1), quiet minute -£1.19, gap 1 steps, money £945, implied 3.02**
+    - **Match Odds: back Chelsea at 11.50: +£1.32 on £50 (+2.6p per £1), quiet minute -£0.83, gap 1 steps, money £139, implied 11.00**
+    - **Asian Handicap: back Chelsea -0.5 at 11.50: +£1.32 on £50 (+2.6p per £1), quiet minute -£9.89, gap 137 steps, money £231, implied 11.00**
+    - **Over/Under 3.5 Goals: lay Under 3.5 Goals at 2.42: +£1.25 on £50 (+2.5p per £1), quiet minute -£1.17, gap 1 steps, money £125, implied 2.51**
+    - **Draw no Bet: back Chelsea at 9.60: +£0.59 on £46 (+1.3p per £1), quiet minute -£0.48, gap 3 steps, money £46, implied 9.29**
+  - Break-even, back Under 3.75 (Goal Lines): pays if a goal comes less than 40 in 100; the market says 33 in 100; we say 9 in 100.
+  - Break-even, back Aston Villa/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals): pays if a goal comes less than 40 in 100; the market says 33 in 100; we say 9 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: goal signal 9% crossed below the goal side's break-even (29%) (20:43 UK, minute 44)
+**Score:** Chelsea 0 Aston Villa 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 9% (the price says 41%); Chelsea quiet 6% (price 22%); Aston Villa quiet 3% (price 19%). Reading 9 seconds old.
+**Fair price v market:** Chelsea 7% v 9%, draw 12% v 16%, Aston Villa 81% v 75%; over 2.5 goals 91% v 87%
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (20:41 UK, minute 42)
 **Score:** Chelsea 0 Aston Villa 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 15% (the price says 41%); Chelsea quiet 9% (price 22%); Aston Villa quiet 5% (price 19%). Reading 5 seconds old.
 **Fair price v market:** Chelsea 7% v 9%, draw 12% v 16%, Aston Villa 80% v 75%; over 2.5 goals 92% v 88%
-**Form:** Chelsea 7 points from last 6, scoring 1.8 and conceding 2.0 a game; Aston Villa 10 points, 2.8 and 1.7. Rating gap +16 to Chelsea. Rest 9 v 8 days.
-**Our expected goals:** Chelsea 0.84, Aston Villa 0.56 (score 0-2; the market's prices summed to 0.84 and 0.57 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Chelsea 1.92, Aston Villa 1.24, total 3.15 (ratings to 2026-12-16, 275+ games each); rest of game from minute 43: 1.90; chances so far 0.29-0.57 (on target 1-2, shots 5-4, Sofascore, 47 s old, its minute 42); running total 2.76. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.19.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 2.5 goals at 8.20, £50.00. Game total +£0.02.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£14.10 a minute over the last 5 (29 ticks, 20.00 to 8.20); a goal would have cost -£50.00. The goal side made £3.52 a minute in drift; a goal would have paid +£26.95. Break-even: the no-goal side if a goal comes less than 74 in 100 in 10 minutes, the goal side if more than always.
-- under 3.5 / over 3.5 goals: no goal paid +£1.45 a minute over the last 5 (19 ticks, 2.94 to 2.56); a goal would have cost -£32.07. The goal side made £0.71 a minute in drift; a goal would have paid +£27.08. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than 74 times in 100; the market says 41%; we say 15%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 39' 22% v 39% (0-2); 41' 18% v 40%
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 42 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 5 s old).
-  - Recording: all 61 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 36 open, 17 suspended now). Not recordable in play (17, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Match Specials, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 2 (current score): back/lay 8.00/8.20 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £152 at our resting price, £54 to take; should be 8.11 from the busy markets (behind by 0 steps).
-  - Correct score 1 - 2 (Chelsea scores next): back/lay 5.80/6.00 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£26.17; gap 2 steps; money waiting £66 at our resting price, £23 to take; should be 6.03 from the busy markets (behind by 1 steps).
-  - Correct score 0 - 3 (Aston Villa scores next): back/lay 10.50/11.50 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£24.75; gap 2 steps; money waiting £246 at our resting price, £29 to take; should be 10.83 from the busy markets (behind by 0 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 10 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s. Offers rested at the true price inside the gap: 2 placed, 2 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 3.5: back Over 3.5 Goals at 50.00: +£10.45 on £11 (+97.3p per £1), quiet minute -, gap 4 steps, money £11, implied 24.84**
-    - **First Half Goals 2.5: back Over 2.5 Goals at 5.20: +£10.35 on £27 (+38.1p per £1), quiet minute -, gap 1 steps, money £27, implied 3.70**
-    - **Half Time Score: lay 0 - 2 at 1.25: +£4.10 on £50 (+8.2p per £1), quiet minute -, gap 2 steps, money £480, implied 1.37**
-    - **Correct Score: back Any Other Home Win at 28.00: +£2.74 on £21 (+12.9p per £1), quiet minute -, gap 1 steps, money £21, implied 24.33**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 18.50: +£2.39 on £21 (+11.5p per £1), quiet minute -, gap 3 steps, money £21, implied 16.29**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 6.60: +£1.90 on £50 (+3.8p per £1), quiet minute -, gap 1 steps, money £79, implied 6.25**
-    - **Half Time: back The Draw at 85.00: +£1.46 on £6 (+25.2p per £1), quiet minute -, gap 10 steps, money £6, implied 66.56**
-    - **Match Odds: back Chelsea at 11.50: +£1.39 on £50 (+2.8p per £1), quiet minute -, gap 1 steps, money £99, implied 10.99**
-    - **Goal Lines: back Over 6.5 at 17.00: +£1.21 on £50 (+2.4p per £1), quiet minute -, gap 6 steps, money £81, implied 16.29**
-    - **Over/Under 3.5 Goals: lay Under 3.5 Goals at 2.56: +£0.48 on £44 (+1.1p per £1), quiet minute -, gap 1 steps, money £44, implied 2.62**
-    - **Over/Under 7.5 Goals: back Over 7.5 Goals at 55.00: +£0.42 on £5 (+8.6p per £1), quiet minute -, gap 3 steps, money £5, implied 49.63**
-    - **Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.52: +£0.13 on £50 (+0.3p per £1), quiet minute -, gap 1 steps, money £394, implied 1.53**
-  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 2 to Aston Villa: Chelsea 0-2 Aston Villa (20:38 UK, minute 37)
 **Score:** Chelsea 0 Aston Villa 2 (confirmed by Betfair's Correct Score and its goal-line markets)
