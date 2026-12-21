@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-21 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 22:32 UK: PLANS -£20.23 counted, -£264.39 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£16.96.** At the £50 cap, a month of days like this so far: plans counted -£606.90, readings alone +£508.80 (one day: not a monthly rate). Games: 2 live, 0 about to start, 21 finished, 0 still to come.
+**Day's paper total, 22:33 UK: PLANS -£20.23 counted, -£264.39 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£16.96.** At the £50 cap, a month of days like this so far: plans counted -£606.90, readings alone +£508.80 (one day: not a monthly rate). Games: 2 live, 0 about to start, 21 finished, 0 still to come.
 
 Trader's own record today (football, settled, each trade once, 6 games; this is the record that counts, the totals above are this page's games only): counted -£20.23, watching -£278.72. In the paper bank (settled bets only, each once): football -£6.65 on 3 bets; bank £1,123.94 from £1,000 on 2026-12-16.
 
@@ -8,9 +8,9 @@ Trader's own record today (football, settled, each trade once, 6 games; this is 
 
 ## Live
 
-- **Famalicao 3-3 Porto (goal pending)**, 84'. Expected goals ours 2.66 v market 1.86 v goals 6. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£15.43 watching; readings alone +£0.00. Trader's own settled record: +£0.00 counted, +£15.43 watching (2 trades; page shows +£15.43). Kinds: before the game +£11.18, waits for the game +£4.25, readings alone (plans) +£0.00. Stats xG (ours, 897): 2.17 pre-match, 0.30 still to come. [page](dry_trade_famalicao_v_porto.md)
+- **Famalicao 3-3 Porto (goal pending)**, 85'. Expected goals ours 2.68 v market 1.86 v goals 6. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£15.43 watching; readings alone +£0.00. Trader's own settled record: +£0.00 counted, +£15.43 watching (2 trades; page shows +£15.43). Kinds: before the game +£11.18, waits for the game +£4.25, readings alone (plans) +£0.00. Stats xG (ours, 897): 2.17 pre-match, 0.25 still to come. [page](dry_trade_famalicao_v_porto.md)
 
-- **Chapelton 2-1 Montego Bay United**, 27'. Expected goals ours 1.20 v market 1.03 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_chapelton_v_montego_bay_united.md)
+- **Chapelton 2-1 Montego Bay United**, 28'. Expected goals ours 1.24 v market 1.08 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_chapelton_v_montego_bay_united.md)
 
 ## Finished
 
@@ -58,4 +58,4 @@ Trader's own record today (football, settled, each trade once, 6 games; this is 
 
 Skipped at the start: TMT FC v BK Milan (only £364 matched at kick-off (floor £2,000)); Everton U21 v West Brom U21 (only £1,018 matched at kick-off (floor £2,000)); Newcastle U21 v Bournemouth U21 (only £640 matched at kick-off (floor £2,000)); Sunderland U21 v Fulham U21 (only £299 matched at kick-off (floor £2,000)); Tottenham U21 v Brighton U21 (only £181 matched at kick-off (floor £2,000)); O Elvas CAD v Malveira (only £139 matched at kick-off (floor £2,000))
 
-_Rebuilt 22:32:41 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 22:33:38 UK on a change in any game. Plans and readings alone are kept apart and never added._
