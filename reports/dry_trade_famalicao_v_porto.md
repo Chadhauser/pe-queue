@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:06 UK):** Famalicao 0 Porto 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.13-0.43, the market's 0.12-0.39. The live trader: 2 positions on this game (0 counted, the rest watching only), +£18.23 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (21:07 UK):** Famalicao 0 Porto 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.14-0.45, the market's 0.13-0.42. The live trader: 2 positions on this game (0 counted, the rest watching only), +£18.23 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Porto: Famalicao 0-1 Porto (21:04 UK, minute 15)
 **Score:** Famalicao 0 Porto 1 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +12,7 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Famalicao 3% v 3%, draw 9% v 9%, Porto 88% v 88%; over 1.5 goals 90% v 93%
 **Form:** the form book has no row for this game
 **Our expected goals:** Famalicao 0.10, Porto 0.36 (score 0-1; the market's prices summed to 0.10 and 0.32 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Famalicao 1.04, Porto 1.13, total 2.17 (ratings to 2026-12-16, 248+ games each); rest of game from minute 17: 1.85; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.94.
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Famalicao 1.04, Porto 1.13, total 2.17 (ratings to 2026-12-16, 248+ games each); rest of game from minute 19: 1.81; chances so far 0.00-0.86 (on target 0-3, shots 0-4, Sofascore, 71 s old, its minute 18); running total 2.67. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.94.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
