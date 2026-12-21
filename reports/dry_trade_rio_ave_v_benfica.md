@@ -4,45 +4,50 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:31 UK):** Rio Ave 1 Benfica 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.28-1.44, the market's 0.29-1.65. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£6.28. Both ways now: no-goal side on.
+**Bottom line (19:32 UK):** Rio Ave 1 Benfica 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.28-1.44, the market's 0.29-1.65. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£6.28. Both ways now: no-goal side on.
+
+### WHAT CHANGED: less obvious market newly marked: back 1 - 2 (Half Time Score) (19:32 UK, minute 44)
+**Score:** Rio Ave 1 Benfica 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 10% (the price says 43%); Rio Ave quiet 2% (price 7%); Benfica quiet 8% (price 36%). Reading 65 seconds old.
+**Fair price v market:** Rio Ave 1% v 1%, draw 6% v 6%, Benfica 93% v 93%; over 3.5 goals 87% v 89%
+**Form:** Rio Ave 5 points from last 6, scoring 0.8 and conceding 1.7 a game; Benfica 18 points, 2.8 and 0.8. Rating gap -351 to Rio Ave. Rest 9 v 7 days.
+**Our expected goals:** Rio Ave 0.28, Benfica 1.44 (score 1-2; the market's prices summed to 0.29 and 1.65 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Rio Ave 1.03, Benfica 2.07, total 3.09 (ratings to 2026-12-16, 282+ games each); rest of game from minute 44: 1.84; chances so far: feed 893 s old (stale, not shown). Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now +£6.92 at the real price. Game total -£6.28.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid +£1.70 a minute over the last 5 (4 ticks, 11.50 to 9.80); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£4.90. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£0.80 a minute over the last 5 (5 ticks, 3.30 to 3.05); a goal would have cost -£33.16. The goal side lost £0.46 a minute in drift; a goal would have paid +£14.00. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 25 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 44%; we say 10%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 252 of 319 games agreed, strong). Facts: minute 44 (Betfair clock, now); score 1-2 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 65 s old).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 23 open, 1 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 2 (current score): back/lay 9.20/9.40 now, 11.00/11.50 5 minutes ago; one quiet minute +£2.19 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £34 at our resting price, £3 to take; should be 9.08 from the busy markets (behind by 1 steps).
+  - Correct score 2 - 2 (Rio Ave scores next): back/lay 22.00/24.00 now, 24.00/26.00 5 minutes ago; one quiet minute +£0.82 per £50 backed; a goal now -£25.01; gap 2 steps; money waiting £17 at our resting price, £39 to take; should be 22.89 from the busy markets (behind by 0 steps).
+  - Correct score 1 - 3 (Benfica scores next): back/lay 5.00/5.20 now, 5.60/5.70 5 minutes ago; one quiet minute +£0.94 per £50 backed; a goal now -£26.80; gap 2 steps; money waiting £7 at our resting price, £189 to take; should be 5.02 from the busy markets (behind by 1 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 15 s, 6 s, 0 s. Offers rested at the true price inside the gap: 5 placed, 3 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Half Time Score: lay 1 - 2 at 1.05: +£6.53 on £40 (+16.4p per £1), quiet minute -£2.79, gap 1 steps, money £40, implied 1.26**
+    - Half Time: back The Draw at 55.00: +£1.32 on £2 (+79.3p per £1), quiet minute -, gap - steps, money £2, implied 30.08
+    - **Over/Under 7.5 Goals: back Over 7.5 Goals at 14.50: +£0.80 on £19 (+4.2p per £1), quiet minute -£2.42, gap 4 steps, money £19, implied 13.66**
+    - **Over/Under 8.5 Goals: back Over 8.5 Goals at 42.00: +£0.28 on £7 (+3.9p per £1), quiet minute -£3.09, gap 5 steps, money £7, implied 39.65**
+    - Asian Handicap: lay Rio Ave +2 at 2.58: -£0.01 on £1 (-0.7p per £1), quiet minute -£0.40, gap 16 steps, money £1, implied 2.59
+    - Correct Score: back Any Other Away Win at 1.86: -£0.01 on £1 (-0.9p per £1), quiet minute -£0.43, gap 2 steps, money £1, implied 1.86
+    - Total Goals Odd/Even: lay Odd at 2.00: -£0.02 on £1 (-2.2p per £1), quiet minute +£0.00, gap 8 steps, money £1, implied 1.98
+    - Benfica +2: lay Benfica +2 at 1.01: -£0.02 on £3 (-0.9p per £1), quiet minute -, gap - steps, money £3, implied 1.00
+    - Over/Under 4.5 Goals: lay Over 4.5 Goals at 1.54: -£0.02 on £7 (-0.3p per £1), quiet minute +£0.51, gap 1 steps, money £7, implied 1.55
+    - Over/Under 3.5 Goals: back Under 3.5 Goals at 9.00: -£0.03 on £1 (-2.7p per £1), quiet minute +£1.92, gap 1 steps, money £1, implied 9.08
+    - Match Odds: back Rio Ave at 80.00: -£0.03 on £1 (-2.4p per £1), quiet minute -£2.50, gap 4 steps, money £1, implied 80.34
+    - Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.22: -£0.08 on £50 (-0.2p per £1), quiet minute -£0.50, gap 1 steps, money £179, implied 1.22
+  - Break-even, back Draw (Rio Ave +2): pays if a goal comes less than 100 in 100; the market says 35 in 100; we say 10 in 100.
+  - Break-even, back 1 - 2 (Half Time Score): pays if a goal comes less than 38 in 100; the market says 35 in 100; we say 10 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back 1 - 3 (Correct Score) 5.7 out 5.7 +£0.00 (the side flipped). Running total +£0.00 on 2 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back 1 - 2 (Correct Score) (19:31 UK, minute 44)
 **Score:** Rio Ave 1 Benfica 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 10% (the price says 44%); Rio Ave quiet 2% (price 7%); Benfica quiet 8% (price 37%). Reading 62 seconds old.
 **Fair price v market:** Rio Ave 1% v 1%, draw 6% v 6%, Benfica 93% v 93%; over 3.5 goals 87% v 90%
-**Form:** Rio Ave 5 points from last 6, scoring 0.8 and conceding 1.7 a game; Benfica 18 points, 2.8 and 0.8. Rating gap -351 to Rio Ave. Rest 9 v 7 days.
-**Our expected goals:** Rio Ave 0.28, Benfica 1.44 (score 1-2; the market's prices summed to 0.29 and 1.65 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Rio Ave 1.03, Benfica 2.07, total 3.09 (ratings to 2026-12-16, 282+ games each); rest of game from minute 44: 1.84; chances so far: feed 830 s old (stale, not shown). Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now +£2.45 at the real price. Game total -£6.28.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid +£1.70 a minute over the last 5 (4 ticks, 11.50 to 9.80); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£4.90. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- under 4.5 / over 4.5 goals: no goal paid +£0.80 a minute over the last 5 (5 ticks, 3.30 to 3.05); a goal would have cost -£33.16. The goal side lost £0.46 a minute in drift; a goal would have paid +£14.00. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 44%; we say 10%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 44' 10% v 44% (1-2)
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 252 of 319 games agreed, strong). Facts: minute 44 (Betfair clock, now); score 1-2 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 62 s old).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 23 open, 1 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 2 (current score): back/lay 9.60/10.00 now, 11.00/11.50 5 minutes ago; one quiet minute +£1.47 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £25 at our resting price, £74 to take; should be 9.69 from the busy markets (behind by 0 steps).
-  - Correct score 2 - 2 (Rio Ave scores next): back/lay 24.00/25.00 now, 26.00/27.00 5 minutes ago; one quiet minute +£0.78 per £50 backed; a goal now -£25.14; gap 1 steps; money waiting £6 at our resting price, £7 to take; should be 23.93 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 3 (Benfica scores next): back/lay 5.30/5.50 now, 5.60/5.70 5 minutes ago; one quiet minute +£0.36 per £50 backed; a goal now -£27.10; gap 2 steps; money waiting £36 at our resting price, £172 to take; should be 5.19 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 15 s, 6 s, 0 s. Offers rested at the true price inside the gap: 5 placed, 3 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 7.5 Goals: back Over 7.5 Goals at 14.00: +£0.90 on £9 (+10.5p per £1), quiet minute -£2.00, gap 2 steps, money £9, implied 12.43**
-    - **Half Time: lay Benfica at 1.02: +£0.72 on £50 (+1.4p per £1), quiet minute -£0.40, gap 1 steps, money £160, implied 1.04**
-    - **Over/Under 8.5 Goals: back Over 8.5 Goals at 40.00: +£0.38 on £3 (+11.6p per £1), quiet minute -£2.40, gap 5 steps, money £3, implied 35.13**
-    - **Correct Score: back 1 - 3 at 5.30: +£0.19 on £50 (+0.4p per £1), quiet minute +£0.36, gap 2 steps, money £172, implied 5.19**
-    - **Asian Handicap: back Benfica -2 at 1.61: +£0.04 on £13 (+0.3p per £1), quiet minute -£0.53, gap 10 steps, money £13, implied 1.59**
-    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.65: -£0.01 on £2 (-0.4p per £1), quiet minute -£0.67, gap 1 steps, money £2, implied 1.66
-    - Over/Under 6.5 Goals: back Over 6.5 Goals at 5.20: -£0.02 on £6 (-0.3p per £1), quiet minute -£1.30, gap 2 steps, money £6, implied 5.13
-    - Total Goals Odd/Even: lay Odd at 2.00: -£0.02 on £1 (-2.1p per £1), quiet minute +£0.00, gap 8 steps, money £1, implied 1.98
-    - Benfica +2: lay Benfica +2 at 1.01: -£0.02 on £3 (-0.8p per £1), quiet minute -, gap - steps, money £3, implied 1.00
-    - Match Odds: back Rio Ave at 80.00: -£0.04 on £1 (-3.3p per £1), quiet minute -£1.54, gap 7 steps, money £1, implied 81.09
-    - Double Chance: back Draw or Away at 1.01: -£0.13 on £50 (-0.3p per £1), quiet minute +£0.00, gap 1 steps, money £194, implied 1.01
-    - Draw no Bet: back Benfica at 1.01: -£0.16 on £50 (-0.3p per £1), quiet minute +£0.00, gap 1 steps, money £155, implied 1.01
-  - Break-even, back 1 - 2 (Correct Score): pays if a goal comes less than 23 in 100; the market says 36 in 100; we say 10 in 100.
-  - Break-even, back Draw (Rio Ave +2): pays if a goal comes less than 21 in 100; the market says 36 in 100; we say 10 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back 1 - 2 (Correct Score) at 9.8 for £50, £12 queued ahead, £0 matched; last trade: back 1 - 3 (Correct Score) 5.7 out 5.7 +£0.00 (the side flipped). Running total +£0.00 on 2 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back 1 - 2 (Half Time Score) (19:30 UK, minute 43)
 **Score:** Rio Ave 1 Benfica 2 (confirmed by Betfair's Correct Score and its goal-line markets)

@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-21 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 19:31 UK: PLANS -£20.23 counted, -£72.37 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£2.69.** At the £50 cap, a month of days like this so far: plans counted -£606.90, readings alone +£80.70 (one day: not a monthly rate). Games: 7 live, 1 about to start, 11 finished, 5 still to come.
+**Day's paper total, 19:32 UK: PLANS -£20.23 counted, -£72.37 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£2.69.** At the £50 cap, a month of days like this so far: plans counted -£606.90, readings alone +£80.70 (one day: not a monthly rate). Games: 8 live, 0 about to start, 11 finished, 5 still to come.
 
 Trader's own record today (football, settled, each trade once, 3 games; this is the record that counts, the totals above are this page's games only): counted -£20.23, watching -£86.70. In the paper bank (settled bets only, each once): football -£6.65 on 3 bets; bank £1,133.21 from £1,000 on 2026-12-16.
 
@@ -18,13 +18,11 @@ Trader's own record today (football, settled, each trade once, 3 games; this is 
 
 - **Birmingham U21 0-0 Reading U21**, 31'. Expected goals ours 1.18 v market 1.11 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_birmingham_u21_v_reading_u21.md)
 
-- **Nottingham Forest U21 2-0 Borussia Dortmund U21**, 31'. Expected goals ours 0.00 v market 0.97 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_nottingham_forest_u21_v_borussia_dortmund_u21.md)
+- **Nottingham Forest U21 2-0 Borussia Dortmund U21**, 32'. Expected goals ours 0.00 v market 1.00 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_nottingham_forest_u21_v_borussia_dortmund_u21.md)
 
 - **Leicester U21 1-0 Chelsea U21**, 29'. Expected goals ours 1.29 v market 1.10 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_leicester_u21_v_chelsea_u21.md)
 
-## Starting
-
-- Celta Vigo B v Eldense, kick-off 19:30, match odds £17,698 matched. [page](dry_trade_celta_vigo_b_v_eldense.md)
+- **Celta Vigo B 0-0 Eldense**, 1'. Expected goals ours 0.00 v market 0.00 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 3.05 pre-match, 3.03 still to come. [page](dry_trade_celta_vigo_b_v_eldense.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -56,4 +54,4 @@ Trader's own record today (football, settled, each trade once, 3 games; this is 
 
 Skipped at the start: TMT FC v BK Milan (only £364 matched at kick-off (floor £2,000)); Everton U21 v West Brom U21 (only £1,018 matched at kick-off (floor £2,000)); Newcastle U21 v Bournemouth U21 (only £640 matched at kick-off (floor £2,000)); Sunderland U21 v Fulham U21 (only £299 matched at kick-off (floor £2,000)); Tottenham U21 v Brighton U21 (only £181 matched at kick-off (floor £2,000))
 
-_Rebuilt 19:31:42 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 19:32:48 UK on a change in any game. Plans and readings alone are kept apart and never added._
