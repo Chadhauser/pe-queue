@@ -1,11 +1,11 @@
 **Every row has had work in the last 3 days.** **Idea cards past their date: FB-09 (Football), FB-17 (Football), FB-27 (Football).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Mon 21 Dec 2026 18:27 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Mon 21 Dec 2026 19:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
-Paper bank: £1,139.86 (from £1,000 on 2026-12-16), settled bets only, each once.
+Paper bank: £1,132.30 (from £1,000 on 2026-12-16), settled bets only, each once.
 
-Making money at honest fills (paper): Horse racing +£1,312 a month (208 bets in 5 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
+Making money at honest fills (paper): Horse racing +£1,303 a month (208 bets in 5 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
 **Football** · desk: MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
 - one-second days: 18 (from 2026-12-04)
@@ -14,9 +14,9 @@ Making money at honest fills (paper): Horse racing +£1,312 a month (208 bets in
 - honest tests, last 7 days: 44
 - plans on paper: 32 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 69 of 30 on 5 days (Back Over 2.5 Early Trade First Goal)
-- pounds a month at honest fills: -£2,375 (329 bets in 5 d)
+- pounds a month at honest fills: -£2,589 (332 bets in 5 d)
 - days since anyone worked on it: 0 (2026-12-21, desk report)
-- ideas open: 72 (ideas/football.md)
+- ideas open: 73 (ideas/football.md)
 - next attempt due: 2026-12-20 (FB-09) **PAST ITS DATE: FB-09, FB-17, FB-27**
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-21
 
@@ -27,7 +27,7 @@ Making money at honest fills (paper): Horse racing +£1,312 a month (208 bets in
 - honest tests, last 7 days: 4
 - plans on paper: 4 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 154 of 30 on 6 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: +£1,312 (208 bets in 5 d)
+- pounds a month at honest fills: +£1,303 (208 bets in 5 d)
 - days since anyone worked on it: 0 (2026-12-21, desk report)
 - ideas open: 19 (ideas/racing.md)
 - next attempt due: 2026-12-22 (RC-01)
@@ -164,7 +164,7 @@ Making money at honest fills (paper): Horse racing +£1,312 a month (208 bets in
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-22
 
 **Ice hockey** · desk: Ice hockey: nothing live, worth £0; the other three hockey markets (puck line, total goals, 60-minute) are now recorded beside the money line, and NHL goals move the money line by a median 11 points inside a spread wide enough to rest our own offers in, which is the next test (due 24 Dec).
-- one-second days: 0; fixtures only (370 in 30 d), no prices
+- one-second days: 0; fixtures only (365 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
