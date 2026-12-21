@@ -4,25 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:02 UK):** Maccabi Haifa 0 Maccabi Tel Aviv 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.13-1.31, the market's 1.45-1.59. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.86, both ways -£6.58. Both ways now: no-goal side on.
+**Bottom line (20:03 UK):** Maccabi Haifa 0 Maccabi Tel Aviv 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.15-1.33, the market's 1.47-1.61. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.86, both ways -£6.58. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed under 1.5 goals at 2.44; BOTH WAYS no trade: the price is fair -> no-goal side on (20:03 UK, minute 73)
+**Score:** Maccabi Haifa 0 Maccabi Tel Aviv 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 29% (the price says 35%); Maccabi Haifa normal 15% (price 18%); Maccabi Tel Aviv quiet 13% (price 17%). Reading 41 seconds old.
+**Fair price v market:** Maccabi Haifa 4% v 4%, draw 19% v 21%, Maccabi Tel Aviv 77% v 74%; over 1.5 goals 51% v 58%
+**Form:** the form book has no row for this game
+**Our expected goals:** Maccabi Haifa 1.13, Maccabi Tel Aviv 1.31 (score 0-1; the market's prices summed to 1.45 and 1.59 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£2.86.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 1.5 goals at 2.44, £50.00; matched £50.00 backing under 1.5 goals at 2.44 (resting offer); open now +£0.00 at the real price. Game total -£6.58.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.25 a minute over the last 5 (28 ticks, 3.00 to 2.44); a goal would have cost -£50.00. The goal side lost £1.12 a minute in drift; a goal would have paid +£24.99. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.16 a minute over the last 5 (15 ticks, 1.42 to 1.27); a goal would have cost -£20.90. The goal side lost £3.00 a minute in drift; a goal would have paid +£51.88. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 37 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 37%; we say 29%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 73' 29% v 37% (0-1)
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 139 of 362 games agreed, weaker). Facts: minute 73 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 41 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: goal signal 28% crossed below the goal side's break-even (29%) (20:02 UK, minute 72)
 **Score:** Maccabi Haifa 0 Maccabi Tel Aviv 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 28% (the price says 35%); Maccabi Haifa normal 14% (price 17%); Maccabi Tel Aviv normal 14% (price 17%). Reading 46 seconds old.
 **Fair price v market:** Maccabi Haifa 4% v 5%, draw 19% v 20%, Maccabi Tel Aviv 77% v 74%; over 1.5 goals 53% v 60%
-**Form:** the form book has no row for this game
-**Our expected goals:** Maccabi Haifa 1.11, Maccabi Tel Aviv 1.30 (score 0-1; the market's prices summed to 1.42 and 1.57 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£2.86.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£6.58.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.07 a minute over the last 5 (23 ticks, 3.15 to 2.60); a goal would have cost -£50.00. The goal side lost £0.98 a minute in drift; a goal would have paid +£23.52. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.05 a minute over the last 5 (14 ticks, 1.45 to 1.31); a goal would have cost -£22.12. The goal side lost £2.44 a minute in drift; a goal would have paid +£52.59. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 32 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 29 times in 100; the market says 36%; we say 28%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 72' 28% v 36% (0-1)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 139 of 362 games agreed, weaker). Facts: minute 72 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 46 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: goal signal 29% crossed above the goal side's break-even (29%) (20:01 UK, minute 71)
 **Score:** Maccabi Haifa 0 Maccabi Tel Aviv 1 (confirmed by Betfair's Correct Score and its goal-line markets)
