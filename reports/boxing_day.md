@@ -1,0 +1,65 @@
+# Boxing Day pack, Sat 26 Dec 2026 (draft, built Mon 21 Dec 09:13 UTC; final Fri 25 Dec 20:00 UTC)
+**Money: £0 real.** The bot stays on paper. Anything you trade, you place yourself, by hand, in your Betfair app, at your stake. UK time = UTC in December. Nothing here is proven: no line is clear of luck on all its records.
+
+## Your two games
+1. **12:30 Aston Villa v Leeds** (English Premier League). £2,324 on match odds already, £102 on the goal lines; TV slot; form book: 2.2 goals expected, the market 2.7; 0-0 at 20 min 55%, 0-0 at half-time 30%, 1-1 at half-time with the home favourite 11%.
+2. **17:30 Hull v Liverpool** (English Premier League). £14,340 on match odds already, £4 on the goal lines; TV slot; form book: 2.6 goals expected, the market 3.0; 0-0 at 20 min 51%, 0-0 at half-time 26%.
+Reserve: **20:00 Newcastle v Man City**. £2,365 on match odds already, £1 on the goal lines; TV slot; form book: 3.2 goals expected, the market 3.2; 0-0 at 20 min 50%, 0-0 at half-time 24%.
+Money five days out is thin; what counts is in play. On the trader's own fills the market would have taken a median £434 (Staged First Goal) and £560-£790 (half-time plans) at the price shown, so a £10-£50 stake fills (refine_888).
+Picked by data, not by who plays: TV slot, money, a form book row, no overlap, and how often the game should reach a state the card acts on.
+
+## Your card
+**Every line: no score on the screen, no trade. Market suspended and no goal shown: no trade until it reopens and the score is clear.**
+### Staged First Goal  [HAND-TRADEABLE]
+- **Look for:** 0-0 at 20 minutes (again at 27 and 35 if still 0-0). The screen shows GET IN.
+- **Do:** BACK Over 1.5 Goals, a third of your stake each time. Ask the screen's price; lowest to accept is one tick below it.
+- **Get out:** The first goal: when the market reopens, LAY Over 1.5 at the screen's price (highest to accept one tick above). Lay stake = your back stake x back price / lay price (same profit whatever happens). No goal: nothing to do; the stake is lost at full time.
+- **Worst case per £10:** -£10 (no goal all game).
+- **Record:** +£0.31 per £10 a game over 74 games (13-20 Dec, won 42), just outside luck on its own games, not allowing for the other plans tried (luck ±£0.30). 1-second replay 2 Nov-10 Dec: down (-£0.38 per £10, 44 trades). 62,001-game record: backing goals at 0-0 early (Over 2.5, out at the goal) loses beyond luck every year. Nearest that pays: none early.
+- **By hand:** in: HAND-TRADEABLE, good a median 500 s, 94% for 20 s+ (35 shown); out on a goal: HAND-TRADEABLE, good a median 97 s, 79% for 20 s+ (34 shown).
+### Half-Time 0-0 Over 0.5 and 1.5  [HAND-TRADEABLE]
+- **Look for:** 0-0 at half-time. The screen shows GET IN during the break.
+- **Do:** BACK Over 0.5 Goals with half your stake and Over 1.5 Goals with the other half. Ask the screen's price; lowest to accept one tick below.
+- **Get out:** No exit: held to the final whistle (the plan's own rule).
+- **Worst case per £10:** -£10 (no second-half goal).
+- **Record:** +£1.48 per £10 a game over 21 games (16-20 Dec, won 13), inside luck (luck ±£2.40). Its twin (lower money floor, the same bet: stake once): 41 games, +£0.67 a game. 1-second replay: +£0.39 per £10 (20 trades). 62,001-game record: backing Over 0.5 at half-time 0-0 loses -£0.18 per £10 a game over 18,031 games, beyond luck. This week is the opposite of the long record.
+- **By hand:** in: HAND-TRADEABLE, good a median 600 s, 100% for 20 s+ (11 shown).
+### Half-Time 1-1 Home Favourite Over 2.5 (10k floor)  [HAND-TRADEABLE]
+- **Look for:** 1-1 at half-time and the home side was the favourite before kick-off.
+- **Do:** BACK Over 2.5 Goals. Ask the screen's price; lowest to accept one tick below.
+- **Get out:** No exit: held to the final whistle.
+- **Worst case per £10:** -£10 (no more goals).
+- **Record:** +£0.94 per £10 a game over 10 games (16-20 Dec, won 9), inside luck (luck ±£2.49). 1-second replay: -£1.15 per £10 (18 trades). 62,001-game record: Over 2.5 at half-time 1-1 about level over 6,099 games.
+- **By hand:** in: HAND-TRADEABLE, good a median 600 s, 67% for 20 s+ (3 shown).
+
+**Sizes (rule 39), for a stake S you choose:** each line's worst case is its stake, so S at most 1% of your betting bank (bank £500: S £5; £1,000: £10; £2,000: £20). At most 2 x S at risk in one game. When the day's losses reach 3 x S, no new trade that day. Staged First Goal is three bets of S/3: each must be at least Betfair's minimum bet.
+
+**Not on your card:**
+- Under 1.5 Time Decay Scalp: in: not measured (2 shown); out on a goal: hand-tradeable (5 shown)
+- Back The Away Outsider At 15 When 0-0 Home Favourite: no instruction shown on the screen yet, so not measured by hand
+- Racing In-Running Place Lag: bot only: it decides in 0.08 s
+- Racing In-Running Place Lag, real speed: bot only: it decides in 0.08 s
+Hand timing: every instruction the screen showed on 2026-12-20 (the days with any; re-measured after the 22-23 Dec games), seconds until the price passed its limit (one tick), a suspended market counted as gone. Rule: median 20 s or more = hand-tradeable; under 3 shown = not measured.
+
+## Rehearsal (no money)
+**Tue 22 Dec, Inter v Lazio, 20:00 UK** (Italian Super Cup; the busiest evening game on Betfair for 22-23 Dec: £19,134 matched on 21 Dec). Open the Trade tab from 19:50 and just watch the instructions. Proposed test alert: **20:10 UK** in that game, sent only after the chat has told you the time. Backup: Wed 23 Dec, Olympiakos v AEK Athens, 18:00 UK.
+
+## Racing on Boxing Day
+£2 measuring step: job 892 was still building its dry run when this page was made. It runs only on your own command, never by itself, and is not on.
+Betfair has not loaded the race cards yet (it lists only ante-post: Leopardstown 26th Dec, Kempton 26th Dec). Kempton's King George is 14:07. The rebuild adds each meeting with its first and last race.
+
+## The day: every football game on Betfair (UK time)
+58 games. Busiest: 15:00-16:00 (47 kick-offs), 12:00-13:00 (4 kick-offs).
+- **08:40** (1): Western Sydney Wanderers v Newcastle Jets
+- **12:30** (4): Aston Villa v Leeds, Sheff Utd v Middlesbrough, Bolton v Burnley, Club Brugge v Charleroi
+- **15:00** (47): Tottenham v Bournemouth, Fulham v Brighton, Everton v Sunderland, Ipswich v Brentford, Portsmouth v Watford, Lincoln v West Brom, QPR v Bristol City, Cardiff v Millwall, Stoke v Wrexham, Bradford v Stockport, Celtic v Motherwell, Cheltenham v Port Vale, West Ham v Norwich, Tranmere v Accrington, Charlton v Southampton, Dunfermline v Raith, Blackburn v Birmingham, St Johnstone v Aberdeen, Preston v Derby, Huddersfield v Blackpool, Notts Co v Cambridge Utd, Leicester v AFC Wimbledon, Bristol Rovers v Walsall, Dundee v St Mirren, Stevenage v Reading, Shrewsbury v Swindon, Rotherham v Rochdale, Livingston v Stenhousemuir, Oxford Utd v Plymouth, Peterborough v Wycombe, Burton Albion v Sheff Wed, Falkirk v Dundee Utd, Chesterfield v Northampton, Wolves v Swansea, Partick v Queens Park, Barnet v Colchester, Luton v Bromley, Salford City v Grimsby, Oldham v York City, Crawley Town v Gillingham, Mansfield v Barnsley, Doncaster v Wigan, MK Dons v Leyton Orient, Kortrijk v Cercle Brugge, Exeter v Newport County, Fleetwood Town v Crewe, Walton & Hersham v Hampton and Richmond
+- **17:15** (1): Oud-Heverlee Leuven v Westerlo
+- **17:30** (1): Hull v Liverpool
+- **17:45** (1): Kilmarnock v Rangers
+- **19:45** (2): Standard v Union St Gilloise, RAAL La Louviere v Waasland-Beveren
+- **20:00** (1): Newcastle v Man City
+
+## After the day
+A review page writes itself at 23:30 UK on 26 Dec (reports/boxing_day_review.md): each instruction shown, whether a hand could have taken it, what it made on paper at £10, and your own trades if you log them under My trades (the DONE section links there).
+
+**What I need from you:** nothing now. Tuesday 19:50 UK: have the Trade tab open for Inter v Lazio.
