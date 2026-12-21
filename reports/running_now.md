@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-21 08:34 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-21 17:03 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **M765-FB1**: £0 a month at £50 a bet, £0 uncapped; 9 of 100 forward paper orders, too early to read. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -165,3 +165,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 887 done: gate THROUGH; case at reports/case_place_lag.md
 892 08:42 UTC 21 Dec: Peter chose B: £2 measuring step for racing place lag at real speed: BUILD and DRY RUN on today's racing (nothing turned on; switch untouched); session alive: 1 | REAL_MONEY_OFF present: yes
 893 09:00 UTC 21 Dec: the Boxing Day pack (two games chosen by data, Peter's card, hand-tradeable check, rehearsal game); session alive: 1
+894 18:02 UTC 21 Dec: dry892 session alive: 0 | its log bytes: 0 | WOULD PLACE lines under pe-real: 202 | dry files: /root/pe-real/dry_started /root/pe-real/dry_started.history  | REAL_MONEY_OFF present: yes | ON files: 0 | boxing893 alive: 0 | last UK/IE race today settles about: 18:02 now
