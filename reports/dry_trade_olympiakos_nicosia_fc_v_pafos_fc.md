@@ -4,11 +4,11 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:59 UK):** Olympiakos Nicosia FC 1 Pafos FC 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.43-0.55, the market's 0.65-0.65. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.24. Both ways now: no reading.
+**Bottom line (19:01 UK):** Olympiakos Nicosia FC 1 Pafos FC 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.43-0.55, the market's 0.65-0.65. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.24. Both ways now: no reading.
 
-### WHAT CHANGED: FULL-TIME Olympiakos Nicosia FC 1-1 Pafos FC (18:54 UK, minute 90)
+### WHAT CHANGED: HALF-TIME Olympiakos Nicosia FC 1-1 Pafos FC (19:00 UK, minute 45)
 **Score:** Olympiakos Nicosia FC 1 Pafos FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total quiet 3% (the price says ?); Olympiakos Nicosia FC no reading 2% (price ?); Pafos FC no reading 2% (price ?). Reading 55 seconds old.
+**Goal signal:** no fresh reading for this game (newest 353 seconds old); the price says ? for the next 10 minutes.
 **Form:** the form book has no row for this game
 **Our expected goals:** Olympiakos Nicosia FC 0.43, Pafos FC 0.55 (score 1-1; the market's prices summed to 0.65 and 0.65 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
@@ -17,11 +17,16 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.24.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 75' 27% v 30% (1-1); 76' 25% v 31%; 77' 25% v 31%; 78' 26% v 31%; 80' 26% v 30%; 81' 26% v 30%; 82' 25% v 29%; 83' 25% v 29%; 84' 23% v 29%; 85' 24% v 30%; 86' 23% v 27%; 87' 21% v 25%; 88' 21% v 24%; 89' 18% v 22%; 90' 17% v 18%; 90' 7% v 11%
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 140 of 228 games agreed, weaker). Facts: minute 90 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 56 s old).
-  - Recording: all 23 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 6 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 42' ? v ? (1-1); 43' ? v ?; 44' ? v ?
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 252 of 319 games agreed, strong). Facts: minute 45 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 354 s old). NO TRADE: missing the goal reading (354 s old, must be under 180 s).
+  - Recording: all 23 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: FULL-TIME Olympiakos Nicosia FC 1-1 Pafos FC (18:54 UK, minute 90)
+**Score:** Olympiakos Nicosia FC 1 Pafos FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 3% (the price says ?); Olympiakos Nicosia FC no reading 2% (price ?); Pafos FC no reading 2% (price ?). Reading 55 seconds old.
+**Form:** the form book has no row for this game
 
 ### WHAT CHANGED: goal signal 25% crossed above the goal side's break-even (23%) (18:33 UK, minute 74)
 **Score:** Olympiakos Nicosia FC 1 Pafos FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
