@@ -4,25 +4,34 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:59 UK):** Celta Vigo B 1 Eldense 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.07-0.09, the market's 0.31-0.39. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (20:02 UK):** Celta Vigo B 1 Eldense 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.09-0.12, the market's 0.33-0.42. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume (20:01 UK, minute 29)
+**Score:** Celta Vigo B 1 Eldense 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 19% (the price says 26%); Celta Vigo B quiet 7% (price 11%); Eldense quiet 11% (price 15%). Reading 28 seconds old.
+**Fair price v market:** Celta Vigo B 58% v 52%, draw 25% v 27%, Eldense 17% v 20%; over 1.5 goals 83% v 88%
+**Form:** the form book has no row for this game
+**Our expected goals:** Celta Vigo B 0.09, Eldense 0.12 (score 1-0; the market's prices summed to 0.33 and 0.42 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Celta Vigo B 1.91, Eldense 1.14, total 3.05 (ratings to 2026-12-16, 12+ games each); rest of game from minute 29: 2.25; chances so far 0.29-0.00 (on target 1-0, shots 4-5, Sofascore, 52 s old, its minute 29); running total 2.54. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.72.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid -£7.59 a minute over the last 5 (-138 ticks, 1.54 to 6.40); a goal would have cost ?. The goal side made £7.77 a minute in drift; a goal would have paid +£20.93. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 26%; we say 19%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 29' 19% v 26% (1-0) goal pending
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 252 of 319 games agreed, strong). Facts: minute 29 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 28 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 58% against the market's 34%; our fair price for the away is 17% against the market's 37% (20:01 UK, minute 29)
+**Score:** Celta Vigo B 1 Eldense 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 58% against the market's 34%; our fair price for the away is 17% against the market's 37%).
+**Goal signal, next 10 minutes:** total quiet 19% (the price says 26%); Celta Vigo B quiet 7% (price 11%); Eldense quiet 11% (price 15%). Reading 4 seconds old.
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Celta Vigo B: Celta Vigo B 1-0 Eldense (19:58 UK, minute 25)
 **Score:** Celta Vigo B 1 Eldense 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 15% (the price says 25%); Celta Vigo B normal 9% (price 10%); Eldense quiet 7% (price 14%). Reading 6 seconds old.
 **Fair price v market:** Celta Vigo B 57% v 52%, draw 25% v 27%, Eldense 18% v 21%; over 1.5 goals 85% v 88%
-**Form:** the form book has no row for this game
-**Our expected goals:** Celta Vigo B 0.06, Eldense 0.07 (score 1-0; the market's prices summed to 0.28 and 0.35 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Celta Vigo B 1.91, Eldense 1.14, total 3.05 (ratings to 2026-12-16, 12+ games each); rest of game from minute 27: 2.31; chances so far 0.00-0.00 (on target 0-0, shots 3-5, Sofascore, 55 s old, its minute 27); running total 2.31. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.72.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£8.05 a minute over the last 5 (-74 ticks, 2.92 to 15.00); a goal would have cost ?. The goal side made £3.47 a minute in drift; a goal would have paid +£15.63. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- the draw (back it / lay it): no goal paid -£1.43 a minute over the last 5 (-11 ticks, 3.30 to 3.85); a goal would have cost -£8.53 (reopened price from our fair price). The goal side made £1.21 a minute in drift; a goal would have paid +£9.59. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 26%; we say 16%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 25 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 6 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (19:58 UK, minute 25)
 **Score:** Celta Vigo B 0 Eldense 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
