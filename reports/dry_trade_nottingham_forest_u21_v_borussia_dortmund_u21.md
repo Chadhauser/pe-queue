@@ -4,25 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:22 UK):** Nottingham Forest U21 2 Borussia Dortmund U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.28-1.38. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (20:23 UK):** Nottingham Forest U21 2 Borussia Dortmund U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.29-1.41. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:17 UK, minute 62)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:22 UK, minute 67)
 **Score:** Nottingham Forest U21 2 Borussia Dortmund U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 19 seconds old); the price says 37% for the next 10 minutes.
-**Fair price v market:** Nottingham Forest U21 93% v 91%, draw 6% v 7%, Borussia Dortmund U21 1% v 1%; over 2.5 goals 56% v 75%
+**Goal signal:** no fresh reading for this game (newest 23 seconds old); the price says 36% for the next 10 minutes.
+**Fair price v market:** Nottingham Forest U21 95% v 93%, draw 4% v 5%, Borussia Dortmund U21 1% v 1%; over 2.5 goals 49% v 69%
 **Form:** the form book has no row for this game
-**Our expected goals:** Nottingham Forest U21 0.00, Borussia Dortmund U21 0.00 (score 2-0; the market's prices summed to 1.18 and 1.24 over the same minutes)
+**Our expected goals:** Nottingham Forest U21 0.00, Borussia Dortmund U21 0.00 (score 2-0; the market's prices summed to 1.28 and 1.38 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£2.05 a minute over the last 5 (9 ticks, 5.20 to 4.30); a goal would have cost -£50.00. The goal side lost £0.52 a minute in drift; a goal would have paid +£13.23. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 28 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£1.50 a minute over the last 5 (26 ticks, 1.96 to 1.70); a goal would have cost -£27.21. The goal side lost £1.51 a minute in drift; a goal would have paid +£29.25. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 34 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 29 times in 100; the market says 37%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 58' ? v 37% (2-0); 59' ? v 38%; 60' ? v 37%; 61' ? v 37%; 62' ? v 37%
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (19 s old, must be under 180 s) (rule 38).
+- under 2.5 / over 2.5 goals: no goal paid +£2.59 a minute over the last 5 (15 ticks, 4.30 to 3.40); a goal would have cost -£50.00. The goal side lost £0.76 a minute in drift; a goal would have paid +£16.66. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£1.31 a minute over the last 5 (20 ticks, 1.70 to 1.50); a goal would have cost -£25.00. The goal side lost £1.87 a minute in drift; a goal would have paid +£36.16. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 34 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 37%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 63' ? v 37% (2-0); 64' ? v 37%; 65' ? v 37%; 66' ? v 36%; 67' ? v 37%
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (23 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:17 UK, minute 62)
+**Score:** Nottingham Forest U21 2 Borussia Dortmund U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 19 seconds old); the price says 37% for the next 10 minutes.
+**Fair price v market:** Nottingham Forest U21 93% v 91%, draw 6% v 7%, Borussia Dortmund U21 1% v 1%; over 2.5 goals 56% v 75%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:12 UK, minute 57)
 **Score:** Nottingham Forest U21 2 Borussia Dortmund U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
