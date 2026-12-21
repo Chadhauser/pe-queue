@@ -4,23 +4,28 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:22 UK):** Digenis Ypsona 1 Omonia FC Aradippou 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.11-0.11, the market's 0.13-0.13. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (18:24 UK):** Digenis Ypsona 1 Omonia FC Aradippou 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.13-0.14, the market's 0.16-0.16. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; goal signal 24% crossed above the no-goal side's break-even (23%); goal signal 24% crossed above the goal side's break-even (20%) (18:24 UK, minute 67)
+**Score:** Digenis Ypsona 1 Omonia FC Aradippou 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 24% (the price says 27%); Digenis Ypsona quiet 11% (price 14%); Omonia FC Aradippou normal 13% (price 14%). Reading 9 seconds old.
+**Form:** the form book has no row for this game
+**Our expected goals:** Digenis Ypsona 0.13, Omonia FC Aradippou 0.14 (score 1-0; the market's prices summed to 0.16 and 0.16 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back over 1.5 goals at 1.79, £50.00. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.51 a minute over the last 5 (18 ticks, 2.70 to 2.34); a goal would have cost -£50.00. The goal side lost £0.78 a minute in drift; a goal would have paid +£31.85. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 20 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.79 a minute over the last 5 (10 ticks, 1.34 to 1.24); a goal would have cost -£21.37. The goal side lost £2.00 a minute in drift; a goal would have paid +£71.45. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 22 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 27%; we say 24%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 65' 24% v 27% (1-0)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 67 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 9 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: goal signal 24% crossed below the no-goal side's break-even (25%) (18:22 UK, minute 65)
 **Score:** Digenis Ypsona 1 Omonia FC Aradippou 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 24% (the price says 27%); Digenis Ypsona normal 11% (price 13%); Omonia FC Aradippou normal 12% (price 13%). Reading 10 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Digenis Ypsona 0.11, Omonia FC Aradippou 0.11 (score 1-0; the market's prices summed to 0.13 and 0.13 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.66 a minute over the last 5 (21 ticks, 2.90 to 2.48); a goal would have cost -£50.00. The goal side lost £1.14 a minute in drift; a goal would have paid +£26.95. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 30 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.77 a minute over the last 5 (10 ticks, 1.38 to 1.28); a goal would have cost -£22.18. The goal side lost £2.20 a minute in drift; a goal would have paid +£60.20. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 27%; we say 24%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 63' 24% v 27% (1-0)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 65 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 10 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (18:20 UK, minute 63)
 **Score:** Digenis Ypsona 1 Omonia FC Aradippou 0 (confirmed by Betfair's Correct Score and its goal-line markets)

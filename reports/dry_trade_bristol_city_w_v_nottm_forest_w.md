@@ -4,23 +4,28 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:23 UK):** Bristol City (W) 1 Nottm Forest (W) 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.15-0.14, the market's 0.16-0.16. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.00. Both ways now: no trade: the price is fair.
+**Bottom line (18:24 UK):** Bristol City (W) 1 Nottm Forest (W) 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.17-0.15, the market's 0.18-0.18. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.00. Both ways now: no-goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 26% crossed below the goal side's break-even (26%) (18:24 UK, minute 68)
+**Score:** Bristol City (W) 1 Nottm Forest (W) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 26% (the price says 29%); Bristol City (W) normal 14% (price 14%); Nottm Forest (W) normal 12% (price 14%). Reading 15 seconds old.
+**Form:** the form book has no row for this game
+**Our expected goals:** Bristol City (W) 0.17, Nottm Forest (W) 0.15 (score 1-1; the market's prices summed to 0.18 and 0.18 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of over 2.5 goals: in 1.62, out 1.65, -£3.00 (reading turned); rested an offer to back under 2.5 goals at 2.42, £50.00. Game total -£3.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£3.56 a minute over the last 5 (35 ticks, 3.30 to 2.42); a goal would have cost -£50.00. The goal side lost £1.02 a minute in drift; a goal would have paid +£28.91. Break-even: the no-goal side if a goal comes less than 42 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£1.47 a minute over the last 5 (19 ticks, 1.46 to 1.27); a goal would have cost -£19.83. The goal side lost £2.40 a minute in drift; a goal would have paid +£56.20. Break-even: the no-goal side if a goal comes less than 43 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 42 times in 100; the market says 29%; we say 26%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 67' 26% v 29% (1-1)
+- **WHAT TO WATCH NOW:** 1-1 around minute 65: do NOT hold an Over 2.5 back to the end; a goalless 25 minutes costs the stake (lesson FB-L07: 26 of 69 games agreed, unclear). Facts: minute 68 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 15 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 2.5 goals: in 1.62, out 1.65, -£3.00 (reading turned) (18:23 UK, minute 66)
 **Score:** Bristol City (W) 1 Nottm Forest (W) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 26% (the price says 28%); Bristol City (W) normal 14% (price 14%); Nottm Forest (W) normal 12% (price 14%). Reading 66 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Bristol City (W) 0.13, Nottm Forest (W) 0.12 (score 1-1; the market's prices summed to 0.14 and 0.14 over the same minutes)
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 2.5 goals: in 1.62, out 1.65, -£3.00 (reading turned). Game total -£3.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£1.88 a minute over the last 5 (22 ticks, 3.10 to 2.60); a goal would have cost -£50.00. The goal side lost £0.79 a minute in drift; a goal would have paid +£25.48. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£0.82 a minute over the last 5 (11 ticks, 1.43 to 1.32); a goal would have cost -£22.50. The goal side lost £2.27 a minute in drift; a goal would have paid +£51.97. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 30 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 27 times in 100; the market says 30%; we say 26%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** 1-1 around minute 65: do NOT hold an Over 2.5 back to the end; a goalless 25 minutes costs the stake (lesson FB-L07: 26 of 69 games agreed, unclear). Facts: minute 66 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 66 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (18:22 UK, minute 66)
 **Score:** Bristol City (W) 1 Nottm Forest (W) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
