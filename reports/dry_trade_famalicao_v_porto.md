@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:53 UK):** Famalicao 1 Porto 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.30-0.98, the market's 0.44-1.26. The live trader: 2 positions on this game (0 counted, the rest watching only), +£15.43 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£29.12. Both ways now: no reading.
+**Bottom line (21:54 UK):** Famalicao 1 Porto 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.30-0.98, the market's 0.45-1.29. The live trader: 2 positions on this game (0 counted, the rest watching only), +£15.43 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£29.12. Both ways now: no reading.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of under 4.5 goals: in 5.30, out 5.30, +£0.00 (reading turned) (21:50 UK, minute 47)
 **Score:** Famalicao 1 Porto 3 (confirmed by Betfair's Correct Score and its goal-line markets)
