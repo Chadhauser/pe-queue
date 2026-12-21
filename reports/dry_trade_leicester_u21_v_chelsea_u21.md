@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:09 UK):** Leicester U21 1 Chelsea U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.78-1.03, the market's 0.79-1.47. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 46% against the market's 71%; our fair price for the away is 25% against the market's 10%).
+**Bottom line (20:10 UK):** Leicester U21 1 Chelsea U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.78-1.03, the market's 0.79-1.47. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 44% against the market's 71%; our fair price for the away is 29% against the market's 10%).
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:09 UK, minute 52)
+### WHAT CHANGED: BOTH WAYS no reading -> goal side on (20:10 UK, minute 46)
 **Score:** Leicester U21 1 Chelsea U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 46% against the market's 71%; our fair price for the away is 25% against the market's 10%).
-**Goal signal:** no fresh reading for this game (newest 58 seconds old); the price says 42% for the next 10 minutes.
-**Fair price v market:** Leicester U21 46% v 71%, draw 28% v 19%, Chelsea U21 25% v 10%; over 1.5 goals 84% v 88%
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 44% against the market's 71%; our fair price for the away is 29% against the market's 10%).
+**Goal signal, next 10 minutes:** total high 38% (the price says 36%); Leicester U21 high 25% (price 11%); Chelsea U21 quiet 13% (price 25%). Reading 64 seconds old.
+**Fair price v market:** Leicester U21 44% v 71%, draw 27% v 19%, Chelsea U21 29% v 10%; over 1.5 goals 88% v 87%
 **Form:** the form book has no row for this game
 **Our expected goals:** Leicester U21 0.78, Chelsea U21 1.03 (score 1-0; the market's prices summed to 0.79 and 1.47 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - under 1.5 / over 1.5 goals: no goal paid +£0.47 a minute over the last 5 (2 ticks, 8.80 to 8.40); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£6.86. Break-even: the no-goal side if a goal comes less than 9 in 100 in 10 minutes, the goal side if more than 11 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.23 a minute over the last 5 (3 ticks, 2.64 to 2.58); a goal would have cost -£34.29. The goal side made £0.00 a minute in drift; a goal would have paid +£21.73. Break-even: the no-goal side if a goal comes less than 6 in 100 in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than 9 times in 100; the market says 42%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 47' ? v 38% (1-0); 48' ? v 39%; 49' ? v 40%; 50' ? v 41%; 51' ? v 41%
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (58 s old, must be under 180 s) (rule 38).
+- under 2.5 / over 2.5 goals: no goal paid +£0.23 a minute over the last 5 (3 ticks, 2.64 to 2.58); a goal would have cost -£34.29. The goal side made £0.06 a minute in drift; a goal would have paid +£22.16. Break-even: the no-goal side if a goal comes less than 6 in 100 in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than 9 times in 100; the market says 37%; we say 38%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 52' ? v 42% (1-0); 46' 38% v 37%
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 139 of 362 games agreed, weaker). Facts: minute 46 (Betfair clock, now); reading HIGH (goal signal, 64 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:09 UK, minute 52)
+**Score:** Leicester U21 1 Chelsea U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 46% against the market's 71%; our fair price for the away is 25% against the market's 10%).
+**Goal signal:** no fresh reading for this game (newest 58 seconds old); the price says 42% for the next 10 minutes.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (20:04 UK, minute 47)
 **Score:** Leicester U21 1 Chelsea U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
