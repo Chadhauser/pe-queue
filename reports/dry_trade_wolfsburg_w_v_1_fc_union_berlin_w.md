@@ -4,24 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:47 UK):** Wolfsburg (W) 4 1. FC Union Berlin (W) 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.79-0.30, the market's 0.64-0.64. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£2.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 3-1, it is 4-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 70 to 85 are void.
+**Bottom line (18:52 UK):** Wolfsburg (W) 4 1. FC Union Berlin (W) 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by the goal signal's score feed (events collector); Correct Score fits [(4, 1), (5, 0)]). Our expected goals 0.79-0.30, the market's 0.64-0.64. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£2.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 3-1, it is 4-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 70 to 85 are void.
 
-### WHAT CHANGED: GOAL 5: Wolfsburg (W) 4-0 1. FC Union Berlin (W) (pending Betfair settlement) (18:45 UK, minute 87)
-**Score:** Wolfsburg (W) 4 1. FC Union Berlin (W) 0 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**Goal signal, next 10 minutes:** total normal 16% (the price says ?); Wolfsburg (W) no reading 9% (price ?); 1. FC Union Berlin (W) no reading 7% (price ?). Reading 61 seconds old.
+### WHAT CHANGED: FULL-TIME Wolfsburg (W) 4-1 1. FC Union Berlin (W) (18:52 UK, minute 90)
+**Score:** Wolfsburg (W) 4 1. FC Union Berlin (W) 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by the goal signal's score feed (events collector); Correct Score fits [(4, 1), (5, 0)])
+**Goal signal, next 10 minutes:** total quiet 5% (the price says ?); Wolfsburg (W) no reading 3% (price ?); 1. FC Union Berlin (W) no reading 2% (price ?). Reading 68 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Wolfsburg (W) 0.77, 1. FC Union Berlin (W) 0.29 (score 4-0; the market's prices summed to 0.64 and 0.64 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: no kick-off prices on this diary.
+**Our expected goals:** Wolfsburg (W) 0.79, 1. FC Union Berlin (W) 0.30 (score 4-1; the market's prices summed to 0.64 and 0.64 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£2.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 86' 19% v 34% (4-0) goal pending
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and the score is not confirmed: NO TRADE until Betfair settles what happened (rule 38).
-  - Recording: all 26 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 20 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 87' 16% v ? (4-0) goal pending; 88' 12% v ? goal pending; 90' 5% v ? (4-1) goal pending; 90' 3% v ?
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 140 of 228 games agreed, weaker). Facts: minute 90 (Betfair clock, now); score 4-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 68 s old).
+  - Recording: all 26 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 19 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: GOAL 5: Wolfsburg (W) 4-0 1. FC Union Berlin (W) (pending Betfair settlement) (18:45 UK, minute 87)
+**Score:** Wolfsburg (W) 4 1. FC Union Berlin (W) 0 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total normal 16% (the price says ?); Wolfsburg (W) no reading 9% (price ?); 1. FC Union Berlin (W) no reading 7% (price ?). Reading 61 seconds old.
+**Form:** the form book has no row for this game
 
 **SCORE WAS WRONG HERE: readings and shadow trades from minute 70 to 85 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Wolfsburg (W) 4-0 1. FC Union Berlin (W) (we showed 3-1); SCORE WAS WRONG HERE: readings and shadow trades from minute 70 to 85 are void (18:43 UK, minute 85)
