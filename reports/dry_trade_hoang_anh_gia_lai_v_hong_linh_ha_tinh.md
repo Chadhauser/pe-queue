@@ -4,25 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (11:37 UK):** Hoang Anh Gia Lai 1 Hong Linh Ha Tinh 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.88-1.07, the market's 1.03-1.25. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£18.05. Both ways now: no-goal side on.
+**Bottom line (11:38 UK):** Hoang Anh Gia Lai 1 Hong Linh Ha Tinh 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.89-1.09, the market's 1.04-1.27. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£18.05. Both ways now: goal side on.
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> goal side on; goal signal 25% crossed above the goal side's break-even (10%) (11:38 UK, minute 82)
+**Score:** Hoang Anh Gia Lai 1 Hong Linh Ha Tinh 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 25% (the price says 28%); Hoang Anh Gia Lai normal 9% (price 12%); Hong Linh Ha Tinh normal 16% (price 16%). Reading 7 seconds old.
+**Fair price v market:** Hoang Anh Gia Lai 87% v 78%, draw 12% v 20%, Hong Linh Ha Tinh 1% v 3%; over 1.5 goals 23% v 34%
+**Form:** the form book has no row for this game
+**Our expected goals:** Hoang Anh Gia Lai 0.89, Hong Linh Ha Tinh 1.09 (score 1-0; the market's prices summed to 1.04 and 1.27 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.31.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of over 1.5 goals: in 2.30, out 2.98, -£11.41 (side flipped); rested an offer to back under 1.5 goals at 1.61, £50.00; pulled the offer on under 1.5 goals at 1.61 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 1.59, £50.00; pulled the offer on under 1.5 goals at 1.59 (reading changed), nothing matched; rested an offer to back over 1.5 goals at 2.96, £50.00. Game total -£18.05.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.92 a minute over the last 5 (30 ticks, 1.83 to 1.53); a goal would have cost -£50.00. The goal side lost £0.95 a minute in drift; a goal would have paid +£82.32. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 10 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 28 times in 100; the market says 28%; we say 25%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 81' 25% v 27% (1-0)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 82 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 7 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 2.30, out 2.98, -£11.41 (side flipped) (11:36 UK, minute 80)
 **Score:** Hoang Anh Gia Lai 1 Hong Linh Ha Tinh 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 25% (the price says 28%); Hoang Anh Gia Lai normal 10% (price 12%); Hong Linh Ha Tinh normal 16% (price 16%). Reading 15 seconds old.
 **Fair price v market:** Hoang Anh Gia Lai 85% v 75%, draw 14% v 22%, Hong Linh Ha Tinh 1% v 3%; over 1.5 goals 27% v 37%
-**Form:** the form book has no row for this game
-**Our expected goals:** Hoang Anh Gia Lai 0.87, Hong Linh Ha Tinh 1.05 (score 1-0; the market's prices summed to 1.01 and 1.23 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.31.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 1.5 goals: in 2.30, out 2.98, -£11.41 (side flipped); rested an offer to back under 1.5 goals at 1.61, £50.00. Game total -£18.05.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.08 a minute over the last 5 (34 ticks, 1.94 to 1.60); a goal would have cost -£50.00. The goal side lost £3.02 a minute in drift; a goal would have paid +£52.92. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 36 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.64 a minute over the last 5 (7 ticks, 1.15 to 1.08); a goal would have cost -£14.06. The goal side lost £5.35 a minute in drift; a goal would have paid +£92.41. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 37 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 29 times in 100; the market says 26%; we say 25%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 80' 25% v 26% (1-0)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 80 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 15 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on; goal signal 25% crossed below the no-goal side's break-even (29%); goal signal 25% crossed below the goal side's break-even (36%) (11:36 UK, minute 80)
 **Score:** Hoang Anh Gia Lai 1 Hong Linh Ha Tinh 0 (confirmed by Betfair's Correct Score and its goal-line markets)
