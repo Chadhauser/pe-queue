@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:38 UK):** Abo Qair Semads 0 Wadi degla 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.61-0.86, the market's 0.72-1.05. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£14.62. Both ways now: no trade: the price is fair.
+**Bottom line (16:39 UK):** Abo Qair Semads 0 Wadi degla 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.62-0.87, the market's 0.73-1.07. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£14.62. Both ways now: no-goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 18% crossed below the no-goal side's break-even (22%) (16:39 UK, minute 76)
+**Score:** Abo Qair Semads 0 Wadi degla 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 18% (the price says 21%); Abo Qair Semads normal 8% (price 9%); Wadi degla quiet 10% (price 13%). Reading 14 seconds old.
+**Fair price v market:** Abo Qair Semads 11% v 13%, draw 71% v 68%, Wadi degla 18% v 19%; over 0.5 goals 31% v 35%
+**Form:** the form book has no row for this game
+**Our expected goals:** Abo Qair Semads 0.62, Wadi degla 0.87 (score 0-0; the market's prices summed to 0.73 and 1.07 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.13.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 1.54, £50.00. Game total -£14.62.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.40 a minute over the last 5 (22 ticks, 1.76 to 1.54); a goal would have cost -£50.00. The goal side lost £1.90 a minute in drift; a goal would have paid +£67.62. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 22 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.45 a minute over the last 5 (5 ticks, 1.13 to 1.08); a goal would have cost -£13.31. The goal side lost £3.44 a minute in drift; a goal would have paid +£126.00. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 21 in 100.
+- the draw (back it / lay it): no goal paid +£0.93 a minute over the last 5 (14 ticks, 1.61 to 1.47); a goal would have cost -£40.00 (reopened price from our fair price). The goal side lost £0.96 a minute in drift; a goal would have paid +£39.26. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 20 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 22 times in 100; the market says 21%; we say 18%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 75' 19% v 21% (0-0); 76' 18% v 21%
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 76 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 14 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: goal signal 19% crossed below the goal side's break-even (20%) (16:38 UK, minute 75)
 **Score:** Abo Qair Semads 0 Wadi degla 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 19% (the price says 21%); Abo Qair Semads normal 8% (price 9%); Wadi degla normal 11% (price 13%). Reading 13 seconds old.
 **Fair price v market:** Abo Qair Semads 12% v 12%, draw 70% v 67%, Wadi degla 18% v 21%; over 0.5 goals 33% v 36%
-**Form:** the form book has no row for this game
-**Our expected goals:** Abo Qair Semads 0.61, Wadi degla 0.86 (score 0-0; the market's prices summed to 0.72 and 1.05 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.13.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 0.5 goals: in 2.48, out 2.60, -£2.89 (reading turned). Game total -£14.62.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.05 a minute over the last 5 (17 ticks, 1.76 to 1.59); a goal would have cost -£50.00. The goal side lost £1.69 a minute in drift; a goal would have paid +£66.64. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 20 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.36 a minute over the last 5 (4 ticks, 1.13 to 1.09); a goal would have cost -£14.47. The goal side lost £3.73 a minute in drift; a goal would have paid +£113.18. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- the draw (back it / lay it): no goal paid +£0.85 a minute over the last 5 (13 ticks, 1.63 to 1.50); a goal would have cost -£39.49 (reopened price from our fair price). The goal side lost £0.81 a minute in drift; a goal would have paid +£38.83. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 17 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 17 times in 100; the market says 21%; we say 19%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 74' 18% v 22% (0-0)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 75 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 13 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 0.5 goals: in 2.48, out 2.60, -£2.89 (reading turned) (16:37 UK, minute 73)
 **Score:** Abo Qair Semads 0 Wadi degla 0 (confirmed by Betfair's Correct Score and its goal-line markets)
