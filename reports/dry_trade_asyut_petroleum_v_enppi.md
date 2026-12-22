@@ -4,7 +4,54 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:01 UK):** Asyut Petroleum 1 ENPPI 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.60-1.32, the market's 0.75-1.70. The live trader: 1 positions on this game (1 counted, the rest watching only), +£55.37 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.36, both ways -£3.66. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 17:08 UK)
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 3 times; the shadows stood aside each time.
+**Final:** Asyut Petroleum 1 ENPPI 2 (Betfair's Correct Score at the last look: 1-2). Goals at minutes: 58 ENPPI, 80 Asyut Petroleum, 88 ENPPI.
+**Our expected goals v the score v the market:** ours 0.60-1.32 (total 1.92), the market's 0.75-1.70 (total 2.46), real goals 1-2 (3). The market was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.18.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Asyut Petroleum v ENPPI, Half-Time 0-0 Over 0.5 and 1.5 (10k floor), in 1.4, out held to the result (plan rule), None min, +£55.37, market would take £164
+- Asyut Petroleum v ENPPI, readings alone, shadow: under 0.5 goals, in 3.8, out 3.5, 4.7 min, +£2.67 (not counted)
+- Asyut Petroleum v ENPPI, readings alone, shadow: under 1.5 goals, in 2.24, out 2.3, 1.2 min, -£1.31 (not counted)
+- Asyut Petroleum v ENPPI, both ways, shadow: over 0.5 goals, in 1.25, out 1.26, 1.2 min, -£0.08 (not counted)
+- Asyut Petroleum v ENPPI, both ways, shadow: over 0.5 goals, in 1.28, out 1.33, 6.1 min, -£1.88 (not counted)
+- Asyut Petroleum v ENPPI, both ways, shadow: under 0.5 goals, in 3.8, out 3.45, 19.2 min, +£3.16 (not counted)
+- Asyut Petroleum v ENPPI, both ways, shadow: over 0.5 goals, in 1.45, out 1.56, 4.1 min, -£1.06 (not counted)
+- Asyut Petroleum v ENPPI, both ways, shadow: under 1.5 goals, in 2.24, out 2.3, 1.2 min, -£1.31 (not counted)
+- Asyut Petroleum v ENPPI, both ways, shadow: over 1.5 goals, in 1.83, out 2.1, 5.3 min, -£1.96 (not counted)
+- Asyut Petroleum v ENPPI, both ways, shadow: under 1.5 goals, in 1.88, out 1.9, 1.2 min, -£0.53 (not counted)
+**THE STACK, this game:** all plans +£55.37 on paper (1 positions): counted +£55.37 (1), watching +£0.00 (0, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£55.37; in the paper bank: +£12.23 on 1 settled bets (bank £1,120, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 3 minutes, a goal followed within 10 minutes in 0; quiet in 16 minutes, it stayed quiet for the next 10 in 6. Average 10-minute chance: ours 20%, the price's 23%.
+**Both ways:** minutes with the no-goal side on 16, the goal side on 23, the price fair 30, no reading 12. Shadow profit: no-goal side +£1.32, goal side -£4.98.
+**Peter's question, this game:** money one way (the no-goal side): the no-goal side +£1.32 in 16 minutes on, the goal side -£4.98 in 23 minutes on. What stood in the way: our reading was not below the no-goal break-even, so it was no better than the price; the gap between back and lay plus commission put the no-goal break-even under the market's own chance.
+**What lost, why, and what would have changed it:**
+- readings alone, shadow under 1.5 goals: -£1.31; why: reading turned. The other side would have made about +£1.31 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.08; why: reading turned. The other side would have made about +£0.08 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£1.88; why: reading turned. The other side would have made about +£1.88 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£1.06; why: reading turned. The other side would have made about +£1.06 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 1.5 goals: -£1.31; why: reading turned. The other side would have made about +£1.31 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 1.5 goals: -£1.96; why: reading turned. The other side would have made about +£1.96 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 1.5 goals: -£0.53; why: reading turned. The other side would have made about +£0.53 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT WATCH: the lost-state guard fired 3 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 4 shadow trade(s) were in and out inside 3 minutes and lost -£3.23: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 1.92, the market 2.46, the game had 3: the market was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 6 of 16 quiet minutes and the high reading was followed by a goal in 0 of 3; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 37% of the minutes; the shadows made +£1.36 (readings alone) and -£3.66 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 58': GOAL, ENPPI. Just before it: reading NORMAL, goal in 10 minutes ours 21% v the price 24%.
+- 80': GOAL, Asyut Petroleum. Just before it: reading QUIET, goal in 10 minutes ours 13% v the price 29%.
+- 88': GOAL, ENPPI. Just before it: reading QUIET, goal in 10 minutes ours 19% v the price 22%.
+- 45': half-time at 0-0 (0-0). reading QUIET, goal in 10 minutes ours 3% v the price 23%. Then: a goal came at 58' (ENPPI). (lesson FB-L01: 39 of 62 games agreed, weaker)
+- 78': minute 78 (0-1). reading NORMAL, goal in 10 minutes ours 19% v the price 28%. Then: a goal came at 80' (Asyut Petroleum). (lesson FB-L03: 146 of 239 games agreed, holding)
+- 79'-90': the longest quiet spell (12 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 297 of 389 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (17:08 UK):** Asyut Petroleum 1 ENPPI 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.60-1.32, the market's 0.75-1.70. The live trader: 1 positions on this game (1 counted, the rest watching only), +£55.37 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.36, both ways -£3.66. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (17:01 UK, minute 98)
 **Score:** Asyut Petroleum 1 ENPPI 2 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +59,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Asyut Petroleum 0% v ?, draw 0% v ?, ENPPI 100% v ?; over 3.5 goals 0% v ?
 **Form:** the form book has no row for this game
 **Our expected goals:** Asyut Petroleum 0.60, ENPPI 1.32 (score 1-2; the market's prices summed to 0.75 and 1.70 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.18.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£1.36.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£3.66.
