@@ -827,3 +827,23 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-21T10:20 BREAK: tennis silent 6 hours on stream_ticks;
 2026-12-21T11:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
 2026-12-21T11:20 BREAK: racing silent 6 hours on stream_ticks;
+2026-12-21T11:58 BREAK: placer (dry) stopped for the UK day 2026-12-21: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+2026-12-21T12:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-21T13:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-21T13:56 BREAK: place-lag measuring step (dry) stopped for 2026-12-21: recorder outage: paper engine heartbeat unreadable (JSONDecodeError)
+2026-12-21T14:00 NOTE: the place-lag dry STOP of 13:56 above was a false alarm from a code fault (one half-written heartbeat read), fixed and tested; dry only, nothing sent; lifted by builder 892 (record kept). With real money only Peter lifts a stop.
+2026-12-21T14:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-21T15:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-21T15:26 BREAK: place-lag measuring step (dry) stopped for 2026-12-21: recorder outage: no price reached the paper engine for 61 s with 2 race(s) in running
+2026-12-21T15:28 NOTE: the place-lag dry STOP of 15:26 above was a false alarm (races had finished; the racing recorder was connected). Rule fixed to read the recorder's own heartbeat; dry only, nothing sent; lifted by builder 892 (record kept). With real money only Peter lifts a stop.
+2026-12-21T16:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-21T17:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-21T18:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-21T19:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1232: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-21T20:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1232: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-21T21:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1232: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-21T22:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1232: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-21T23:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1232: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-22T00:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1232: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-22T01:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1232: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+2026-12-22T01:20 BREAK: tennis silent 6 hours on stream_ticks; tennis silent 6 hours on xx_tape;
