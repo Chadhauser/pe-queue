@@ -4,26 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:33 UK):** Ghazl El Mahallah 0 Al Mokawloon 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.50-0.66, the market's 0.61-0.85. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£10.17. Both ways now: goal side on. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 16% against the market's 50%; our fair price for the away is 82% against the market's 31%).
+**Bottom line (19:34 UK):** Ghazl El Mahallah 0 Al Mokawloon 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.53-0.68, the market's 0.63-0.88. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£10.17. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 16% against the market's 50%; our fair price for the away is 82% against the market's 31% (19:33 UK, minute 64)
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; BOTH WAYS goal side on -> no trade: the price is fair (19:33 UK, minute 65)
 **Score:** Ghazl El Mahallah 0 Al Mokawloon 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 16% against the market's 50%; our fair price for the away is 82% against the market's 31%).
-**Goal signal, next 10 minutes:** total normal 20% (the price says 24%); Ghazl El Mahallah normal 10% (price 11%); Al Mokawloon quiet 10% (price 13%). Reading 41 seconds old.
-**Fair price v market:** Ghazl El Mahallah 2% v 6%, draw 16% v 50%, Al Mokawloon 82% v 31%; over 1.5 goals 43% v 55%
+**Goal signal, next 10 minutes:** total normal 19% (the price says 23%); Ghazl El Mahallah normal 10% (price 11%); Al Mokawloon quiet 9% (price 12%). Reading 15 seconds old.
+**Fair price v market:** Ghazl El Mahallah 2% v 1%, draw 15% v 26%, Al Mokawloon 82% v 72%; over 1.5 goals 42% v 51%
 **Form:** the form book has no row for this game
-**Our expected goals:** Ghazl El Mahallah 0.50, Al Mokawloon 0.66 (score 0-1; the market's prices summed to 0.61 and 0.85 over the same minutes)
+**Our expected goals:** Ghazl El Mahallah 0.51, Al Mokawloon 0.67 (score 0-1; the market's prices summed to 0.62 and 0.87 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 1.92.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** pulled the offer on over 1.5 goals: we have lost the state of this game. Game total -£10.17.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.03 a minute over the last 5 (11 ticks, 2.32 to 2.10); a goal would have cost -£50.00. The goal side lost £0.82 a minute in drift; a goal would have paid +£38.22. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 18 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.41 a minute over the last 5 (5 ticks, 1.25 to 1.20); a goal would have cost -£20.24. The goal side lost £2.03 a minute in drift; a goal would have paid +£79.81. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 20 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 17 times in 100; the market says 22%; we say 20%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed) (rule 38).
+- under 1.5 / over 1.5 goals: no goal paid +£0.75 a minute over the last 5 (8 ticks, 2.24 to 2.08); a goal would have cost -£50.00. The goal side lost £0.90 a minute in drift; a goal would have paid +£40.18. Break-even: the no-goal side if a goal comes less than 13 in 100 in 10 minutes, the goal side if more than 18 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 13 times in 100; the market says 23%; we say 19%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 65' 19% v 23% (0-1)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 65 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 15 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 16% against the market's 50%; our fair price for the away is 82% against the market's 31% (19:33 UK, minute 64)
+**Score:** Ghazl El Mahallah 0 Al Mokawloon 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 16% against the market's 50%; our fair price for the away is 82% against the market's 31%).
+**Goal signal, next 10 minutes:** total normal 20% (the price says 24%); Ghazl El Mahallah normal 10% (price 11%); Al Mokawloon quiet 10% (price 13%). Reading 41 seconds old.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; goal signal 20% crossed above the no-goal side's break-even (17%); goal signal 20% crossed above the goal side's break-even (18%) (19:32 UK, minute 64)
 **Score:** Ghazl El Mahallah 0 Al Mokawloon 1 (confirmed by Betfair's Correct Score and its goal-line markets)
