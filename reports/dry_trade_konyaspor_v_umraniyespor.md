@@ -4,25 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:00 UK):** Konyaspor 2 Umraniyespor 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.86-0.56, the market's 2.15-0.66. The live trader: 1 positions on this game (1 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.20, both ways +£23.98. Both ways now: no trade: the price is fair.
+**Bottom line (13:01 UK):** Konyaspor 2 Umraniyespor 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.89-0.57, the market's 2.18-0.67. The live trader: 1 positions on this game (1 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.20, both ways +£23.98. Both ways now: goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (13:01 UK, minute 76)
+**Score:** Konyaspor 2 Umraniyespor 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 29% (the price says 32%); Konyaspor normal 22% (price 22%); Umraniyespor normal 8% (price 10%). Reading 6 seconds old.
+**Fair price v market:** Konyaspor 90% v 88%, draw 10% v 10%, Umraniyespor 1% v 1%; over 3.5 goals 41% v 50%
+**Form:** the form book has no row for this game
+**Our expected goals:** Konyaspor 1.89, Umraniyespor 0.57 (score 2-1; the market's prices summed to 2.18 and 0.67 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Konyaspor 1.78, Umraniyespor 1.19, total 2.97 (ratings to 2026-12-16, 34+ games each); rest of game from minute 76: 0.65; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.17.
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 1-1 Home Favourite Over 2.5 (10k floor) on Over 2.5 Goals, in at 1.20; now no price if closed at the real price
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.20.
+**BOTH WAYS shadow trader (not counted):** out of over 2.5 goals: in 1.52, out won, +£25.48 (settled by Betfair); rested an offer to back over 3.5 goals at 2.04, £50.00. Game total +£23.98.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid +£1.68 a minute over the last 5 (18 ticks, 2.32 to 1.98); a goal would have cost -£50.00. The goal side lost £1.03 a minute in drift; a goal would have paid +£40.67. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 20 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£1.93 a minute over the last 5 (23 ticks, 1.40 to 1.17); a goal would have cost -£14.65. The goal side lost £1.62 a minute in drift; a goal would have paid +£99.92. Break-even: the no-goal side if a goal comes less than 57 in 100 in 10 minutes, the goal side if more than 14 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 32%; we say 29%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 73' 31% v 32% (2-1); 74' 30% v 33%; 75' 28% v 32%
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 76 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 6 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; shadow BOTH WAYS OUT of over 2.5 goals: in 1.52, out won, +£25.48 (settled by Betfair); GOAL 3 to Konyaspor: Konyaspor 2-1 Umraniyespor (12:58 UK, minute 72)
 **Score:** Konyaspor 2 Umraniyespor 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 26% (the price says 32%); Konyaspor normal 20% (price 22%); Umraniyespor quiet 6% (price 9%). Reading 32 seconds old.
 **Fair price v market:** Konyaspor 88% v 88%, draw 11% v 11%, Umraniyespor 1% v 1%; over 3.5 goals 47% v 55%
-**Form:** the form book has no row for this game
-**Our expected goals:** Konyaspor 1.78, Umraniyespor 0.53 (score 2-1; the market's prices summed to 2.06 and 0.63 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Konyaspor 1.78, Umraniyespor 1.19, total 2.97 (ratings to 2026-12-16, 34+ games each); rest of game from minute 75: 0.68; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.17.
-**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 1-1 Home Favourite Over 2.5 (10k floor) on Over 2.5 Goals, in at 1.20; now no price if closed at the real price
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.20.
-**BOTH WAYS shadow trader (not counted):** out of over 2.5 goals: in 1.52, out won, +£25.48 (settled by Betfair). Game total +£23.98.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid -£4.13 a minute over the last 5 (-80 ticks, 1.35 to 2.30); a goal would have cost ?. The goal side made £11.98 a minute in drift; a goal would have paid +£63.00. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- the draw (back it / lay it): no goal paid -£7.39 a minute over the last 5 (-89 ticks, 2.30 to 8.80); a goal would have cost -£37.89 (reopened price from our fair price). The goal side made £7.22 a minute in drift; a goal would have paid +£37.34. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 37%; we say 26%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 71' 29% v 36% (1-1) goal pending; 72' 26% v 37% goal pending
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 72 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 32 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 39% against the market's 88% (12:56 UK, minute 70)
 **Score:** Konyaspor 1 Umraniyespor 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
