@@ -1,26 +1,27 @@
-# Trader's desk (rules 824, 839, 858): 21 Dec 2026
-**Bottom line: nothing live. Desk rules make £0 a month on paper; forward record £0. No new frozen plan tonight, because the one idea tested did not pass. Tested once as written: D020, card TD-D004 attempt 2. It backs the next goals line from minute 80 when a side leads by one. Over 25 months: 6,464 bets, -£2,419, -0.75 per £100, t -0.45. The Over landed 37.9% of the time against 38.0% priced. The late Over price in one-goal games is right on average.** Paper and research only. No order call, nothing in /root/pe-real.
-Data health: Betfair Basic one-minute files from Aug 2024 to Sep 2026 (the map839 build), with API-Football true goals and Betfair settlement. 791 days, 6,464 matches. All outside the ten-day lock (12-21 Dec locked). No locked day read, no judge ticket used.
-Must-have test: the rule is a fixed minute and price band, so it is rule to the data (question 1 fails). I ran it because the card names this exact attempt (rule 858 order). Attempt 3 is the reading-led route (847).
+# Trader's desk (rules 824, 839, 858): 22 Dec 2026
+**Bottom line: nothing is live. Desk rules make £0 a month on paper, and the forward record is £0. There is no new frozen plan tonight. Two cards were due today and both were worked as written. Neither clears 1 standard error. TD-D015 (lay horses back from 180+ days off at BSP) was re-judged once on locked days: 12 bets, +£185, t 0.96. TD-D017 (lay Over 3.5 at 65 minutes when the away side leads 2-1) was run at the real second: 48 bets, -£338, t -1.52. Both cards stay OPEN with their next attempt on 29 Dec.** Paper and research only. No order call, nothing in /root/pe-real.
+Data health: s755 in-play recorder is connected (heartbeat 05:23 UTC, 29 markets) and the main stream is idle with nothing in play. D015 used Sporting Life x Betfair's BSP file. BSP rows only reach 19 Dec: 20-21 Dec were not loaded yet. D017 used s755 in-play books for 3-9 Dec (SEEN, unlocked). One judge-once ticket was used: T20261222050122154018.
 
-## Tonight's idea (written 05:01 UTC, before any test; card TD-D004)
-- D020: at the 80-minute checkpoint (85 if 80 does not qualify), one side leads by exactly one, 1 or 3 goals so far, and the next Over line is priced 2.0-6.0. Back that Over with £50, one tick worse than the print, and hold to the result. Reason (13 Dec): the trailing side throws men forward and the leader sits deep, and Under backers treat the game as dead.
-- Result: Aug24-Jun25 -£3,106 (t -0.84), Jul25-Jun26 +£1,105 (t 0.29), Jul-Sep26 -£418 on 234 bets. At the raw print with no tick worse it is +£773 (+0.24 per £100), so the one tick is the whole loss. Card stays OPEN. Next attempt due 28 Dec (below).
-- Rule 790 checks. Other side (lay the Over at the same moments): -£4,686, t -1.48. Other exit: none on minute files. Where it wins: Over priced 2.5-6.0 made +£4,900 on 4,088 bets, while 2.0-2.5 lost £7,319. Entering at 80 was flat (+£326 on 5,556); entering at 85 lost £2,745 on 908. I saw these splits after the test, so they are pointers, not passes. Splitting by price after the fact is how the grid fooled us.
-- Golden orders: 3 of 3 results match Betfair settlement. 2 of 3 prices equal the raw minute print. The third (Mansfield v Bristol Rovers, 2.60) falls between the table's prints of 2.5 and 2.7. The tick files probably hold finer prints than the minute table, but I have not proved it.
-- Map cells covering this state were looked at on 16-17 Dec, so this test is marked SEEN-by-map. A pass would not have counted as clean on its own.
+## Today's two card attempts (frozen rules, nothing re-fitted)
+- TD-D015: lay at BSP a GB/IE runner back from 180+ days whose BSP is under 4.0, liability £50. Reason: SP money reads old form, and trainers use the first run back as a prep.
+  - Result on 15-19 Dec: 12 bets, +£184.72, t 0.96. 3 won against 4.95 priced. Golden orders 3 of 3; the join agrees with the winner 99.8% of the time.
+  - Against that, the racing map has 2,894 such runners since 2022 and they come out level. The lead is not proven. Next attempt (29 Dec): the in-running side.
+  - Honest gap: Betfair's BSP file had no rows for 20-21 Dec when the ticket was taken, so this rule can never be judged on those two days.
+- TD-D017: at 65 minutes with the away side 2-1 up, lay Over 3.5 with a £50 backer stake below 5.0, held to the result. Reason: away sides drop deep, and Over backers price a siege.
+  - Score and minute came from our goal feed at that second. Fills used the trader's own fills.take with Betfair's recorded bet delay, settled on Betfair's result.
+  - Result: 48 bets, -£337.62, -36.3 per £100 of liability, t -1.52, halves -39 / -298. Over 3.5 landed 33 times against 30.6 priced.
+  - Rule 790, the other side (back the Over): +£25, t 0.08. So the price at the live second is right both ways. Next attempt (29 Dec): lay only while the goal signal reads QUIET.
 
 ## 3 most interesting things
-- After 6,464 games the late Over sits within 0.1 point of fair. Late goals are not under-priced in one-goal games. The 12 Dec matches that started this idea were ordinary variance.
-- The real cost is the spread. Fair at the print, one tick worse, -0.75 per £100. Any route that takes the price here gives it away. Resting at the mid is the only version left with a reason (847).
-- I fixed a scorekeeper bug. Since 19 Dec, an attempt-only line in results.jsonl (D018's gym replay) had been replacing D018's test record, so score.py crashed. Its summary also said "Dropped", which rule 858 forbids. Both are fixed (tools/score.py, backup .bak_21dec).
+- **The first D017 run was wrong, and I threw it out.** Our main tape (stream_ticks) holds Over/Under prices only for the first few minutes of play. At minute 65 the "price on offer" was about 80 minutes old (73 of 81 bets). That run showed laying at 2.5-3.5 and -£2,657. The real minute-65 lay price is 1.31-2.16. The bad run is kept as orders_D017_tape_INVALID_stale_prices.csv.
+- **The trader's fills.take will fill on a book of any age.** It checks for a suspension but not how old the book is. The gym uses s755 from 3 Dec, but before 3 Dec it reads Over/Under from stream_ticks. Its earlier Over/Under tape replays (D017 5 trades, D018 16) may have priced off stale books. I have not checked this. It is the trader owner's to confirm; I changed nothing in /root/pe-trader.
+- With fresh books, the Over 3.5 price at 65 in 1-2 games is fair. The +13 per £100 that chose D017 came from one-minute files, which do not show what was on offer at that second.
 
-## Tomorrow
-- 22 Dec: TD-D017 (true goals at the tape second, 2 Nov-9 Dec). Warning: the over-rate for those 60 games was already seen on 17 Dec, so this attempt can only be record-only. TD-D015 re-judge through a judge-once ticket, if the racing desk has not done it.
-- 23 Dec: TD-D006, D012, D014, D018 (resting offers and QUIET-led entries). 28 Dec: TD-D004 attempt 3, the Under side only while the goal signal reads QUIET, resting at the mid.
-- Not done tonight: the watch of yesterday's tape. Yesterday is inside the ten-day lock (856), so step 1 as briefed cannot run on it. The watch now has to use 2 Nov-11 Dec, which is already seen.
+## Tomorrow (23 Dec)
+- Cards due: TD-D006 (back the late draw only while the signal reads QUIET), TD-D012 (resting back after a late consolation goal), TD-D014 (rest the Under lay at the mid) and TD-D018 (Under 2.5 at 1-1 while QUIET).
+- I will check that every Over/Under book is from s755 and less than 30 s old before any fill. TD-D012 is match odds on the tape; TD-D006 and TD-D014 need the QUIET reading history, and I will confirm it is held.
 
 What I need from you: nothing.
-Started unasked: fixed the score.md crash and its rule-858 wording, so the desk score is generated again instead of edited by hand.
-Next obvious thing not yet done: rewrite step 1 of the desk brief (WATCH yesterday's tape) to fit the ten-day lock, for example by watching day T-11 each night.
-Where I disagree or it is already covered: my 19-20 Dec point stands. The TD cards are fixed-minute rules, and three of their next attempts sit on days already seen. Stopping: any card attempt on seen days (TD-D017's goes in as record-only). Starting: nothing new.
+Started unasked: a rule-38 stale-book guard in the desk's own D017 test (more than 30 s old at the trigger means no trade; 5 stood aside). I also fixed fb_extract.py, which the ten-day lock refused because of its `interval` query; it now uses explicit dates (backup .bak_22dec).
+Next obvious thing not yet done: an age limit on the book inside fills.take, plus a check of the gym's pre-3 Dec Over/Under replays. Both belong to the trader owner, so they are flagged here, not changed.
+Where I disagree or it is already covered: yesterday's warning held. TD-D017's over-rate was partly seen on 17 Dec, so today's -£338 is a record, not a clean verdict. Stopping: Over/Under tests on stream_ticks books. Starting: nothing new.
