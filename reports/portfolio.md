@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (3 d), Baseball (3 d), Rugby (union and league) (3 d).** **Idea cards past their date: FB-02 (Football), FB-05 (Football), FB-08 (Football), FB-16 (Football), FB-17 (Football), FB-18 (Football), FB-27 (Football), FB-40 (Football), FB-42 (Football), FB-49 (Football), FB-50 (Football), TN-01 (Tennis), RD-TENNIS (Tennis).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Tue 22 Dec 2026 08:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Tue 22 Dec 2026 09:13 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,123.94 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -9,7 +9,7 @@ Making money at honest fills (paper): Horse racing +£121 in 5 d (161 bets, each
 
 **Football** · desk: Football, 22 Dec 2026: nothing live for real money (£0; paper -£2,371 a month (not a monthly rate: under 20 days of record) at honest fills); today's two tests found no trade to freeze: the staged first-goal plan made its money only where our own price said the bet was too dear (11 games), and the quiet-games Under is up on later days in every match state, so the next try is one frozen 46-60 minute pocket judged on clean days from 28 Dec.
 - one-second days: 19 (from 2026-12-04)
-- outside data paired: 87%
+- outside data paired: 86%
 - fair price / signal: calibrated: goal signal beats 53/level 22/worse 1; fair price beats 1/level 58/worse 8
 - honest tests, last 7 days: 45
 - plans on paper: 32 frozen on the trader (1 waiting: engine not built); 17 older paper rules
@@ -48,7 +48,7 @@ Making money at honest fills (paper): Horse racing +£121 in 5 d (161 bets, each
 
 **Tennis** · desk: Tennis, 20 Dec 2026: nothing live, worth £0 (1 frozen plan waiting, 0 of 30 live paper bets); resting the back instead of taking it on our fair price signal tried 12 ways and lost 5-6 per £100 both ways round, so the next try rests only at the change of ends, when nobody can see a point first.
 - one-second days: 19 (from 2026-12-04)
-- outside data paired: singles 98%, doubles 35%
+- outside data paired: singles 96%, doubles 33%
 - fair price / signal: calibrated: tennis beats 1/level 68/worse 7
 - honest tests, last 7 days: 0
 - plans on paper: 1 frozen on the trader (1 waiting: engine not built)
