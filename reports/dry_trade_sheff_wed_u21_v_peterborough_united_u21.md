@@ -4,24 +4,34 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:10 UK):** Sheff Wed U21 1 Peterborough United U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.97-1.05, the market's 1.30-1.30. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on.
+**Bottom line (14:11 UK):** Sheff Wed U21 1 Peterborough United U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.99-1.08, the market's 1.32-1.32. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.17. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.12, out 1.13, -£0.17 (side flipped) (14:11 UK, minute 50)
+**Score:** Sheff Wed U21 1 Peterborough United U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 42% (the price says 42%); Sheff Wed U21 normal 19% (price 21%); Peterborough United U21 normal 23% (price 21%). Reading 21 seconds old.
+**Form:** the form book has no row for this game
+**Our expected goals:** Sheff Wed U21 0.99, Peterborough United U21 1.08 (score 1-0; the market's prices summed to 1.32 and 1.32 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** matched £18.65 backing over 1.5 goals at 1.12 (resting offer); out of over 1.5 goals: in 1.12, out 1.13, -£0.17 (side flipped); rested an offer to back under 1.5 goals at 9.20, £50.00. Game total -£0.17.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£10.97 a minute over the last 5 (23 ticks, 19.50 to 9.20); a goal would have cost -£50.00. The goal side lost £0.27 a minute in drift; a goal would have paid +£4.90. Break-even: the no-goal side if a goal comes less than 69 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£7.37 a minute over the last 5 (41 ticks, 4.80 to 2.74); a goal would have cost -£23.91. The goal side made £1.16 a minute in drift; a goal would have paid +£28.62. Break-even: the no-goal side if a goal comes less than 75 in 100 in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than 69 times in 100; the market says 42%; we say 42%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 50' 42% v 42% (1-0)
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 50 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 21 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.12; BOTH WAYS goal side on -> no-goal side on; goal signal 42% crossed below the no-goal side's break-even (69%) (14:11 UK, minute 50)
+**Score:** Sheff Wed U21 1 Peterborough United U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 42% (the price says 42%); Sheff Wed U21 normal 19% (price 21%); Peterborough United U21 normal 23% (price 21%). Reading 10 seconds old.
+**Form:** the form book has no row for this game
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (14:09 UK, minute 48)
 **Score:** Sheff Wed U21 1 Peterborough United U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 41% (the price says 42%); Sheff Wed U21 normal 19% (price 21%); Peterborough United U21 normal 23% (price 21%). Reading 17 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Sheff Wed U21 0.95, Peterborough United U21 1.02 (score 1-0; the market's prices summed to 1.27 and 1.27 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back over 1.5 goals at 1.12, £50.00. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.80 a minute over the last 5 (6 ticks, 13.50 to 10.50); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£4.90. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.55 a minute over the last 5 (10 ticks, 3.45 to 2.98); a goal would have cost -£33.57. The goal side made £1.67 a minute in drift; a goal would have paid +£29.31. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than 36 times in 100; the market says 42%; we say 41%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 46' 40% v 41% (1-0)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 48 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 17 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (14:07 UK, minute 46)
 **Score:** Sheff Wed U21 1 Peterborough United U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
