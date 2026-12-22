@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:29 UK):** Braga 2 Academico de Viseu 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.98-0.75, the market's 2.36-1.06. The live trader: 4 positions on this game (1 counted, the rest watching only), +£41.13 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.23, both ways -£6.90. Both ways now: no-goal side on.
+**Bottom line (20:30 UK):** Braga 2 Academico de Viseu 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.99-0.75, the market's 2.39-1.07. The live trader: 4 positions on this game (1 counted, the rest watching only), +£34.49 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.23, both ways -£6.90. Both ways now: no-goal side on.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of under 3.5 goals: in 1.39, out 1.34, +£1.83 (reading turned) (20:29 UK, minute 87)
 **Score:** Braga 2 Academico de Viseu 1 (confirmed by Betfair's Correct Score and its goal-line markets)
