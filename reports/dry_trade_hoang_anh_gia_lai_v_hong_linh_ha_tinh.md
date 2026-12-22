@@ -4,24 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (11:44 UK):** Hoang Anh Gia Lai 1 Hong Linh Ha Tinh 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.95-1.19, the market's 1.13-1.40. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£24.77. Both ways now: goal side on.
+**Bottom line (11:46 UK):** Hoang Anh Gia Lai 1 Hong Linh Ha Tinh 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.96-1.22, the market's 1.16-1.44. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£24.77. Both ways now: no-goal side on.
 
-### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (11:44 UK, minute 88)
+### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on; goal signal 16% crossed below the goal side's break-even (29%) (11:46 UK, minute 90)
 **Score:** Hoang Anh Gia Lai 1 Hong Linh Ha Tinh 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total normal 22% (the price says 22%); Hoang Anh Gia Lai quiet 7% (price 9%); Hong Linh Ha Tinh normal 15% (price 13%). Reading 2 seconds old.
-**Fair price v market:** Hoang Anh Gia Lai 93% v 87%, draw 7% v 12%, Hong Linh Ha Tinh 0% v 1%; over 1.5 goals 13% v 22%
+**Goal signal, next 10 minutes:** total quiet 16% (the price says 17%); Hoang Anh Gia Lai quiet 5% (price 7%); Hong Linh Ha Tinh normal 11% (price 10%). Reading 5 seconds old.
+**Fair price v market:** Hoang Anh Gia Lai 95% v 88%, draw 5% v 10%, Hong Linh Ha Tinh 0% v 1%; over 1.5 goals 9% v 17%
 **Form:** the form book has no row for this game
-**Our expected goals:** Hoang Anh Gia Lai 0.95, Hong Linh Ha Tinh 1.19 (score 1-0; the market's prices summed to 1.13 and 1.40 over the same minutes)
+**Our expected goals:** Hoang Anh Gia Lai 0.96, Hong Linh Ha Tinh 1.22 (score 1-0; the market's prices summed to 1.16 and 1.44 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.31.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£24.77.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.43 a minute over the last 5 (19 ticks, 1.49 to 1.30); a goal would have cost -£50.00. The goal side lost £2.34 a minute in drift; a goal would have paid +£127.40. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 16 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 22 times in 100; the market says 22%; we say 22%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 85' 24% v 28% (1-0) goal pending
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 88 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 2 s old).
+- under 1.5 / over 1.5 goals: no goal paid +£1.69 a minute over the last 5 (21 ticks, 1.43 to 1.22); a goal would have cost -£50.00. The goal side lost £5.85 a minute in drift; a goal would have paid +£142.10. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 29 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 17%; we say 16%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 88' 22% v 22% (1-0)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 5 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (11:44 UK, minute 88)
+**Score:** Hoang Anh Gia Lai 1 Hong Linh Ha Tinh 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 22% (the price says 22%); Hoang Anh Gia Lai quiet 7% (price 9%); Hong Linh Ha Tinh normal 15% (price 13%). Reading 2 seconds old.
+**Fair price v market:** Hoang Anh Gia Lai 93% v 87%, draw 7% v 12%, Hong Linh Ha Tinh 0% v 1%; over 1.5 goals 13% v 22%
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (11:41 UK, minute 85)
 **Score:** Hoang Anh Gia Lai 1 Hong Linh Ha Tinh 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
