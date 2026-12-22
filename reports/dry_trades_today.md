@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-22 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 11:25 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.01.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.30 (one day: not a monthly rate). Games: 2 live, 2 about to start, 3 finished, 55 still to come.
+**Day's paper total, 11:27 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.01.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.30 (one day: not a monthly rate). Games: 2 live, 2 about to start, 3 finished, 55 still to come.
 
 Trader's own record today (football, settled, each trade once, 0 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,123.94 from £1,000 on 2026-12-16.
 
@@ -10,7 +10,7 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 - **Hoang Anh Gia Lai 1-0 Hong Linh Ha Tinh**, 68'. Expected goals ours 1.60 v market 1.84 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_hoang_anh_gia_lai_v_hong_linh_ha_tinh.md)
 
-- **Rayong FC 1-0 Sisaket United**, 26'. Expected goals ours 0.78 v market 0.69 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_rayong_fc_v_sisaket_united.md)
+- **Rayong FC 1-0 Sisaket United**, 27'. Expected goals ours 0.81 v market 0.72 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_rayong_fc_v_sisaket_united.md)
 
 ## Starting
 
@@ -32,4 +32,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: SV Estrella v SV Racing Club Aruba (only £943 matched at kick-off (floor £2,000)); Arnett Gardens FC v Racing United FC (only £1,356 matched at kick-off (floor £2,000)); Dhaka Abahani v Rahmatganj MFS (only £1,221 matched at kick-off (floor £2,000)); Kasem Bundit Uni U21 v Kanchanaburi Power FC U21 (only £1,036 matched at kick-off (floor £2,000)); Brothers Union v Fortis FC Limited (only £463 matched at kick-off (floor £2,000)); Chonburi FC U21 v Port FC U21 (only £399 matched at kick-off (floor £2,000)); GC Mascara U20 v MB Ain Hadjar U20 (only £1,718 matched at kick-off (floor £2,000)); Sululta Ketema v Dire Dawa Kenema (only £67 matched at kick-off (floor £2,000)); Ninh Binh v Viettel FC (only £1,711 matched at kick-off (floor £2,000)); Farense U23 v Penafiel U23 (only £916 matched at kick-off (floor £2,000)); Sporting Braga U23 v Estrela U23 (only £228 matched at kick-off (floor £2,000)); Portimonense SC U23 v Leixoes U23 (only £281 matched at kick-off (floor £2,000))
 
-_Rebuilt 11:25:58 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 11:27:01 UK on a change in any game. Plans and readings alone are kept apart and never added._
