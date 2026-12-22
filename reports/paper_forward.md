@@ -1,4 +1,4 @@
-# Forward paper - Monday 21 December 2026, 23:32 UTC
+# Forward paper - Tuesday 22 December 2026, 00:07 UTC
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-21 23:29 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - RAC-IP2: forward 225 of 100 honest; **record only: not real prices** (below its test) (record: 292 of 100); golden 20 of 20; price: raw place ticks (racing stream); 67 bets are the same position as RAC-IP1, counted there. **New gate (33):** honest past replay: none; live honest paper: 225 of 30, days 6 of 5; no clear honest replay, so it still needs the full 100: 225 of 100; date to 30 on 5 days: reached (counts only once a replay clears) / date to 100: reached, ££420 honest (record +636.30), +14.6 honest (record +17.5) per £100, halves +17.0 / +12.1 honest (record +23.2 / +11.2), 6 full (record 7) days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 18 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 0 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 **ORDER 775 (Peter, 6 Dec 2026): forward paper is never empty.** Every way that passes the league's test (300+ filled orders, profit after commission in both halves) is on forward paper the same day as a CANDIDATE, with one line saying who pays. A way whose trade is a lay at 5.0 or longer is barred (listed below, not traded), and no single lay at 5.0 or longer is ever placed on paper. The 21 Nov entry rule (three slices, fluke bar) now decides what a way is CALLED, not whether it is papered: no way here has passed it, so every one is a candidate, and nothing is proven. The gate to real money is unchanged.
 
@@ -19,7 +19,7 @@ Wide book restarted 07 Dec 2026 19:50 UK (order 792); trades and totals count fr
 
 Counted from the paper trades (grid.paper_trades), written every 10 minutes from the day's recorded prices by the same one test. Proof gate: the way's bar of settled paper orders (1,000 for a way that backs selections priced 5.0 or longer, 100 for every other way), profit after commission overall and in each half, in line with the test, then Peter's yes. The same bet given by two ways is counted for each way. Paper only.
 
-**The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-21; 223 since it started, 223 settled.
+**The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-22; 223 since it started, 223 settled.
 
 Stopped by rule 799 (forward far below its test; whole test family; records kept): 18 rules: Way 10881, Way 10882, Way 10883, Way 10902, Way 10903, Way 10904, Way 11016, Way 11017, Way 11018, Way 11022, Way 11023, Way 11024, Way 11028, Way 11029, Way 11030, Way 11037, Way 11038, Way 11039. Table: reports/test_v_forward.md.
 

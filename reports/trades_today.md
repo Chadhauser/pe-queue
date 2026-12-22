@@ -1,4 +1,4 @@
-# Paper trades 2026-12-21 (UK)
+# Paper trades 2026-12-22 (UK)
 
 **Shortlist first** (reports/shortlist.md, updated 2026-12-21 23:29 UTC; the only rules with real evidence, their proof-gate counts are NOT reset):
 - RAC-IP2: forward 225 of 100 honest; **record only: not real prices** (below its test) (record: 292 of 100); golden 20 of 20; price: raw place ticks (racing stream); 67 bets are the same position as RAC-IP1, counted there. **New gate (33):** honest past replay: none; live honest paper: 225 of 30, days 6 of 5; no clear honest replay, so it still needs the full 100: 225 of 100; date to 30 on 5 days: reached (counts only once a replay clears) / date to 100: reached, ££420 honest (record +636.30), +14.6 honest (record +17.5) per £100, halves +17.0 / +12.1 honest (record +23.2 / +11.2), 6 full (record 7) days; unseen evidence 1-7 Dec 188 orders, 10.2 per £100; unseen 8-10 Dec 117 orders +34.6 per £100 (halves +40.0 / +31.9); but picked after seeing all ten days; luck score 3.5 v 3.55 (509 versions): NOT clear
@@ -11,37 +11,11 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 18 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 0 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
-| Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| football | 00:31 | Waterhouse FC v Portmore Utd | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | NORMAL 21% (15s) \| -1.3 \| - |
-| football | 09:25 | Persipani Paniai v Persekabpas Pasuruan | Under 1.5 Goals | back | taken | 6.40 | £7.79 | won | +£41.22 | 67483 | trade | none \| - \| - |
-| football | 11:30 | Bengaluru United v Chanmari FC | Under 2.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 924 | bet | NORMAL 25% (45s) \| -1.3 \| - |
-| football | 11:32 | Lazio U20 v Hellas Verona U20 | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | NORMAL 24% (49s) \| -0.4 \| - |
-| football | 12:30 | Shabana v KCB | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | NORMAL 20% (53s) \| - \| - |
-| football | 12:30 | Bac Ninh FC v Thanh Hoa | Under 2.5 Goals | back | taken | 1.17 | £29.18 | won | +£4.86 | 924 | bet | NORMAL 24% (4s) \| -1.6 \| - |
-| football | 14:31 | Police FC v Gor Mahia FC | Under 2.5 Goals | back | taken | 1.16 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 24% (28s) \| - \| - |
-| football | 15:30 | Mumbai City FC v Inter Kashi | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 23% (44s) \| - \| - |
-| football | 15:30 | Mardin Buyuksehir Belediyespor v Pendikspor | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 15% (8s) \| -1.6 \| - |
-| football | 17:31 | Al-Ittifaq Maqaba v Al Khalidiyah | Under 2.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 924 | bet | NORMAL 26% (50s) \| - \| - |
-| football | 17:55 | Wolfsburg (W) v 1. FC Union Berlin (W) | Under 1.5 Goals | back | taken | 8.00 | £16.74 | lost | -£16.74 | 67483 | trade | none \| - \| - |
-| football | 17:55 | Ironi Modiin v Hapoel Kfar Saba | Under 1.5 Goals | back | taken | 5.70 | £26.96 | lost | -£26.96 | 67483 | trade | none \| - \| - |
-| football | 17:55 | Ham-Kam v Kongsvinger | Under 1.5 Goals | back | taken | 6.60 | £15.12 | won | +£33.98 | 67483 | trade | none \| - \| - |
-| football | 18:00 | TMT FC v BK Milan | Under 2.5 Goals | back | taken | 1.03 | £2.00 | won | +£0.06 | 924 | bet | none \| - \| - |
-| football | 18:30 | Digenis Ypsona v Omonia FC Aradippou | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | NORMAL 23% (44s) \| -0.1 \| - |
-| football | 19:26 | Maccabi Haifa v Maccabi Tel Aviv | Under 1.5 Goals | back | taken | 7.20 | £8.78 | won | +£31.88 | 67483 | trade | none \| - \| - |
-| football | 19:55 | Birmingham U21 v Reading U21 | Under 1.5 Goals | back | taken | 7.00 | £39.77 | lost | -£39.77 | 67483 | trade | none \| - \| - |
-| football | 20:57 | Athletic Bilbao v Betis | Under 1.5 Goals | back | taken | 6.80 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
+No paper trades today yet: ORDER 775 - if ways are on paper and their markets were open, this is a breakdown (the asker repairs it). Slate cleared 21 Nov 2026 18:31 UK; the earlier record is archived, not shown.
 
-Today's total: -£7.28 on 18 settled of 18 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£4.10, bank now £1,453.66, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£7.28 on 18 settled, £646 staked (-1.1 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,919.13 on 4,993 settled, £156,401 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
-
-Search book day figure (body only, order 801): -£7.28 on 18 settled bets, each bet once.
-
-**What lost and why (order 801: no loss total in any headline; each bet counted once)**
-
-| What lost | Bets | Per £100 | Why (from the stamps at the second of each order) | What has been changed |
-|---|---|---|---|---|
-**The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-21; 223 since it started, 223 settled.
+Today's total: £0.00 on 0 settled of 0 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,453.66, skipped 2,872.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,919.13 on 4,993 settled, £156,401 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+**The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-22; 223 since it started, 223 settled.
