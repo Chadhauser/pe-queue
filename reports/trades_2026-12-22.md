@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 6 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 8 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -21,12 +21,13 @@ Search book: 4 rules on paper, 6 settled today; 0 promoted to the shortlist so f
 | football | 10:06 | Kasem Bundit Uni U21 v Kanchanaburi Power FC U21 | Under 2.5 Goals | back | taken | 1.19 | £34.10 | won | +£6.35 | 924 | bet | none \| - \| - |
 | football | 11:30 | Hoang Anh Gia Lai v Hong Linh Ha Tinh | Under 2.5 Goals | back | taken | 1.15 | £50.00 | won | +£7.35 | 924 | bet | NORMAL 24% (33s) \| - \| - |
 | football | 11:54 | Portimonense SC U23 v Leixoes U23 | Under 1.5 Goals | back | taken | 5.70 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
-| football | 14:15 | Samail v Oman FC | Under 2.5 Goals | back | taken | 1.21 | £50.00 | open | - | 924 | bet | NORMAL 25% (48s) \| -1.7 \| - |
-| football | 14:25 | Kasimpasa v Malatya Yesilyurt Belediyespor | Under 1.5 Goals | back | taken | 9.40 | £16.63 | open | - | 67483 | trade | not stamped yet |
+| football | 14:15 | Samail v Oman FC | Under 2.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 924 | bet | NORMAL 25% (48s) \| -1.7 \| - |
+| football | 14:25 | Kasimpasa v Malatya Yesilyurt Belediyespor | Under 1.5 Goals | back | taken | 9.40 | £16.63 | lost | -£16.63 | 67483 | trade | none \| - \| - |
+| football | 14:33 | Stade Gabesien v Kairouan | Under 2.5 Goals | back | taken | 1.13 | £35.18 | open | - | 924 | bet | NORMAL 19% (36s) \| - \| - |
 
-Today's total: +£207.44 on 6 settled of 8 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£176.02, bank now £1,629.68, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£207.44 on 6 settled, £249 staked (+83.3 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,711.69 on 4,999 settled, £156,650 staked (-7.5 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: +£201.10 on 8 settled of 9 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£159.39, bank now £1,613.05, skipped 2,872.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£201.10 on 8 settled, £316 staked (+63.7 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,718.03 on 5,001 settled, £156,716 staked (-7.5 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£207.44 on 6 settled bets, each bet once.
+Search book day figure (body only, order 801): +£201.10 on 8 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-22; 223 since it started, 223 settled.
