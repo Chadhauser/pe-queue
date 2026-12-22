@@ -4,45 +4,56 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:27 UK):** Barnet 0 Leicester 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.37-0.62, the market's 0.33-0.54. The live trader: 1 positions on this game (0 counted, the rest watching only), +£3.27 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on.
+**Bottom line (19:28 UK):** Barnet 0 Leicester 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.38-0.64, the market's 0.34-0.57. The live trader: 1 positions on this game (0 counted, the rest watching only), +£2.99 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.02. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.09, out 1.10, -£0.02 (reading turned); less obvious market newly marked: lay Under 3.75 (Goal Lines) (19:28 UK, minute 29)
+**Score:** Barnet 0 Leicester 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 30% (the price says 29%); Barnet normal 12% (price 11%); Leicester normal 18% (price 18%). Reading 19 seconds old.
+**Fair price v market:** Barnet 8% v 9%, draw 16% v 16%, Leicester 76% v 75%; over 1.5 goals 88% v 91%
+**Form:** the form book has no row for this game
+**Our expected goals:** Barnet 0.38, Leicester 0.64 (score 0-1; the market's prices summed to 0.34 and 0.57 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: the two sides are not in the same rated division. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.35.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** matched £2.34 backing over 1.5 goals at 1.09 (resting offer); out of over 1.5 goals: in 1.09, out 1.10, -£0.02 (reading turned). Game total -£0.02.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.35 a minute over the last 5 (6 ticks, 15.50 to 12.50); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£3.92. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 32 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.85 a minute over the last 5 (12 ticks, 4.10 to 3.45); a goal would have cost -£33.60. The goal side lost £0.49 a minute in drift; a goal would have paid +£11.14. Break-even: the no-goal side if a goal comes less than 35 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 32 times in 100; the market says 30%; we say 30%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 29' 30% v 30% (0-1)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 29 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 19 s old).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 30 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 1 (current score): back/lay 12.00/13.00 now, 14.00/15.00 5 minutes ago; one quiet minute +£1.51 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £292 at our resting price, £10 to take; should be 12.20 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 1 (Barnet scores next): back/lay 11.00/12.00 now, 13.50/14.00 5 minutes ago; one quiet minute +£1.63 per £50 backed; a goal now -£30.78; gap 2 steps; money waiting £15 at our resting price, £47 to take; should be 12.22 from the busy markets (behind by 1 steps).
+  - Correct score 0 - 2 (Leicester scores next): back/lay 7.80/8.20 now, 9.00/9.60 5 minutes ago; one quiet minute +£1.67 per £50 backed; a goal now -£29.53; gap 2 steps; money waiting £61 at our resting price, £9 to take; should be 8.12 from the busy markets (behind by 1 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 7 placed, 3 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **First Half Goals 1.5: back Over 1.5 Goals at 2.12: +£4.61 on £50 (+9.2p per £1), quiet minute -£1.53, gap 2 steps, money £142, implied 1.92**
+    - **Half Time Score: back 1 - 2 at 19.00: +£4.48 on £28 (+15.9p per £1), quiet minute -£2.86, gap 3 steps, money £28, implied 16.09**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 10.50: +£4.35 on £35 (+12.4p per £1), quiet minute -£2.35, gap 2 steps, money £35, implied 9.17**
+    - **Goal Lines: back Over 5.5 at 10.50: +£2.72 on £22 (+12.4p per £1), quiet minute -£2.52, gap 2 steps, money £22, implied 9.17**
+    - **First Half Goals 2.5: lay Under 2.5 Goals at 1.15: +£2.00 on £50 (+4.0p per £1), quiet minute -£0.80, gap 2 steps, money £402, implied 1.20**
+    - **Half Time: back Barnet at 55.00: +£1.66 on £6 (+28.4p per £1), quiet minute -£4.13, gap 4 steps, money £6, implied 41.99**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 28.00: +£1.52 on £10 (+15.7p per £1), quiet minute -£2.81, gap 3 steps, money £10, implied 23.74**
+    - **Correct Score: back Any Other Away Win at 5.70: +£1.40 on £23 (+6.1p per £1), quiet minute -£1.53, gap 2 steps, money £23, implied 5.28**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 4.40: +£1.18 on £23 (+5.2p per £1), quiet minute -£1.91, gap 3 steps, money £23, implied 4.12**
+    - **Over/Under 3.5 Goals: lay Under 3.5 Goals at 1.80: +£0.63 on £50 (+1.3p per £1), quiet minute -£1.09, gap 5 steps, money £56, implied 1.84**
+    - Over/Under 7.5 Goals: back Over 7.5 Goals at 85.00: +£0.34 on £2 (+18.5p per £1), quiet minute -£8.99, gap 92 steps, money £2, implied 70.29
+    - Asian Handicap: lay Barnet +1.5 at 1.96: -£0.02 on £2 (-1.1p per £1), quiet minute -£0.32, gap 8 steps, money £2, implied 1.96
+  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
+  - Break-even, lay Under 3.75 (Goal Lines): pays if a goal comes more than 10 in 100; the market says 32 in 100; we say 30 in 100.
+  - Break-even, back Under 3.25 (Goal Lines): pays if a goal comes less than 50 in 100; the market says 32 in 100; we say 30 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: lay Under 3.75 (Goal Lines) at 1.54 for £50, £232 queued ahead, £0 matched; last trade: lay The Draw (Half Time) 2.66 out 2.58 -£0.28 (the side flipped). Running total -£0.28 on 1 trades.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.09; less obvious market newly marked: back Over 4 (Goal Lines); less obvious market newly marked: back Under 3.25 (Goal Lines); BOTH WAYS goal side on -> no trade: the price is fair; goal signal 30% crossed below the no-goal side's break… (19:28 UK, minute 29)
+**Score:** Barnet 0 Leicester 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 30% (the price says 30%); Barnet normal 12% (price 12%); Leicester normal 18% (price 18%). Reading 13 seconds old.
+**Fair price v market:** Barnet 8% v 9%, draw 16% v 16%, Leicester 76% v 75%; over 1.5 goals 88% v 92%
 
 ### WHAT CHANGED: less obvious market newly marked: lay Under 4 (Goal Lines) (19:27 UK, minute 28)
 **Score:** Barnet 0 Leicester 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 31% (the price says 30%); Barnet normal 12% (price 12%); Leicester normal 19% (price 18%). Reading 19 seconds old.
 **Fair price v market:** Barnet 8% v 9%, draw 16% v 16%, Leicester 76% v 74%; over 1.5 goals 89% v 92%
-**Form:** the form book has no row for this game
-**Our expected goals:** Barnet 0.37, Leicester 0.62 (score 0-1; the market's prices summed to 0.33 and 0.54 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: the two sides are not in the same rated division. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.35.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on over 1.5 goals at 1.09 (reading changed), nothing matched; rested an offer to back over 1.5 goals at 1.09, £50.00. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.45 a minute over the last 5 (4 ticks, 15.50 to 13.50); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£3.92. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 19 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.79 a minute over the last 5 (11 ticks, 4.20 to 3.55); a goal would have cost -£34.44. The goal side lost £0.43 a minute in drift; a goal would have paid +£11.24. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 28 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 30%; we say 31%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 28' 31% v 30% (0-1)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 28 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 19 s old).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 30 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 1 (current score): back/lay 12.50/13.00 now, 14.00/15.00 5 minutes ago; one quiet minute +£1.51 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £45 at our resting price, £7 to take; should be 12.92 from the busy markets (behind by 0 steps).
-  - Correct score 1 - 1 (Barnet scores next): back/lay 11.50/12.50 now, 13.50/14.00 5 minutes ago; one quiet minute +£1.18 per £50 backed; a goal now -£31.11; gap 2 steps; money waiting £47 at our resting price, £45 to take; should be 12.63 from the busy markets (behind by 1 steps).
-  - Correct score 0 - 2 (Leicester scores next): back/lay 8.00/8.60 now, 9.00/9.40 5 minutes ago; one quiet minute +£0.91 per £50 backed; a goal now -£29.70; gap 3 steps; money waiting £50 at our resting price, £66 to take; should be 8.41 from the busy markets (behind by 0 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 7 placed, 3 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Half Time Score: back Any Unquoted  at 15.50: +£7.22 on £26 (+27.6p per £1), quiet minute -£3.71, gap 4 steps, money £26, implied 11.92**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 26.00: +£5.27 on £30 (+17.4p per £1), quiet minute -£2.76, gap 3 steps, money £30, implied 21.72**
-    - **First Half Goals 1.5: back Over 1.5 Goals at 2.04: +£4.55 on £50 (+9.1p per £1), quiet minute -£1.46, gap 1 steps, money £99, implied 1.85**
-    - **Goal Lines: back Over 5.5 at 9.80: +£2.93 on £24 (+12.4p per £1), quiet minute -£2.38, gap 2 steps, money £24, implied 8.56**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 4.20: +£2.73 on £50 (+5.5p per £1), quiet minute -£1.89, gap 3 steps, money £105, implied 3.92**
-    - **First Half Goals 2.5: back Over 2.5 Goals at 7.20: +£2.31 on £8 (+29.5p per £1), quiet minute -£3.29, gap 2 steps, money £8, implied 5.46**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 2.22: +£1.72 on £50 (+3.4p per £1), quiet minute -£1.05, gap 3 steps, money £55, implied 2.12**
-    - **Correct Score: back Any Other Away Win at 5.50: +£1.48 on £22 (+6.8p per £1), quiet minute +£0.18, gap 1 steps, money £22, implied 5.07**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 10.00: +£1.24 on £8 (+14.7p per £1), quiet minute -£2.38, gap 1 steps, money £8, implied 8.56**
-    - **Over/Under 7.5 Goals: back Over 7.5 Goals at 75.00: +£0.35 on £2 (+16.8p per £1), quiet minute -£8.99, gap 94 steps, money £2, implied 62.96**
-    - **Over/Under 2.5 Goals: lay Under 2.5 Goals at 3.55: +£0.20 on £27 (+0.7p per £1), quiet minute -£1.14, gap 1 steps, money £27, implied 3.63**
-    - Half Time: back Barnet at 44.00: +£0.17 on £2 (+11.4p per £1), quiet minute -£3.23, gap 6 steps, money £2, implied 38.71
-  - Break-even, back Over 4 (Goal Lines): pays if a goal comes more than 13 in 100; the market says 32 in 100; we say 31 in 100.
-  - Break-even, lay Under 5.25 (Goal Lines): pays if a goal comes more than 13 in 100; the market says 32 in 100; we say 31 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Over 4 (Goal Lines) at 3.78 for £50, £126 queued ahead, £0 matched; last trade: lay The Draw (Half Time) 2.66 out 2.58 -£0.28 (the side flipped). Running total -£0.28 on 1 trades.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; less obvious market newly marked: lay Under 5.25 (Goal Lines) (19:26 UK, minute 27)
 **Score:** Barnet 0 Leicester 1 (confirmed by Betfair's Correct Score and its goal-line markets)
