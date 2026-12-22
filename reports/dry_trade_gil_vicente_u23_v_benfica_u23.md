@@ -4,27 +4,32 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:46 UK):** Gil Vicente U23 1 Benfica U23 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.34-1.86, the market's 1.62-2.27. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.08. Both ways now: goal side on. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 79% against the market's 58%; our fair price for the away is 12% against the market's 27%).
+**Bottom line (16:47 UK):** Gil Vicente U23 1 Benfica U23 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.35-1.89, the market's 1.65-2.32. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.08. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 82% against the market's 9%; our fair price for the away is 11% against the market's 90%).
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; goal signal 35% crossed above the goal side's break-even (31%) (16:46 UK, minute 87)
+**Score:** Gil Vicente U23 1 Benfica U23 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 79% against the market's 58%; our fair price for the away is 12% against the market's 28%).
+**Goal signal, next 10 minutes:** total normal 35% (the price says 43%); Gil Vicente U23 quiet 14% (price 18%); Benfica U23 normal 21% (price 25%). Reading 15 seconds old.
+**Fair price v market:** Gil Vicente U23 9% v 13%, draw 79% v 58%, Benfica U23 12% v 28%; over 2.5 goals 22% v 43%
+**Form:** the form book has no row for this game
+**Our expected goals:** Gil Vicente U23 1.34, Benfica U23 1.86 (score 1-1; the market's prices summed to 1.62 and 2.27 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.34.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now -£17.71 at the real price. Game total -£3.08.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£2.29 a minute over the last 5 (31 ticks, 2.22 to 1.80); a goal would have cost -£50.00. The goal side lost £2.04 a minute in drift; a goal would have paid +£44.59. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£1.00 a minute over the last 5 (11 ticks, 1.19 to 1.08); a goal would have cost -£16.94. The goal side lost £5.53 a minute in drift; a goal would have paid +£106.17. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 34 in 100.
+- the draw (back it / lay it): no goal paid +£1.40 a minute over the last 5 (25 ticks, 2.00 to 1.75); a goal would have cost -£40.55 (reopened price from our fair price). The goal side lost £1.23 a minute in drift; a goal would have paid +£40.11. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 43%; we say 35%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 87' 35% v 43% (1-1)
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: goal signal 37% crossed below the goal side's break-even (40%) (16:45 UK, minute 86)
 **Score:** Gil Vicente U23 1 Benfica U23 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 77% against the market's 56%; our fair price for the away is 13% against the market's 29%).
 **Goal signal, next 10 minutes:** total high 37% (the price says 46%); Gil Vicente U23 quiet 15% (price 20%); Benfica U23 normal 22% (price 27%). Reading 14 seconds old.
-**Fair price v market:** Gil Vicente U23 10% v 14%, draw 77% v 56%, Benfica U23 13% v 29%; over 2.5 goals 24% v 46%
-**Form:** the form book has no row for this game
-**Our expected goals:** Gil Vicente U23 1.32, Benfica U23 1.84 (score 1-1; the market's prices summed to 1.58 and 2.23 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.34.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now -£14.77 at the real price. Game total -£3.08.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£2.92 a minute over the last 5 (33 ticks, 2.48 to 1.91); a goal would have cost -£50.00. The goal side lost £2.27 a minute in drift; a goal would have paid +£34.30. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 40 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£0.79 a minute over the last 5 (9 ticks, 1.20 to 1.11); a goal would have cost -£18.59. The goal side lost £5.43 a minute in drift; a goal would have paid +£93.55. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 37 in 100.
-- the draw (back it / lay it): no goal paid +£1.60 a minute over the last 5 (23 ticks, 2.14 to 1.84); a goal would have cost -£38.84 (reopened price from our fair price). The goal side lost £1.33 a minute in drift; a goal would have paid +£38.57. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 26 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 37 times in 100; the market says 46%; we say 37%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 86' 37% v 46% (1-1)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 86 (Betfair clock, now); reading HIGH (goal signal, 14 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: goal signal 36% crossed above the no-goal side's break-even (36%); goal signal 36% crossed above the goal side's break-even (36%) (16:44 UK, minute 85)
 **Score:** Gil Vicente U23 1 Benfica U23 1 (confirmed by Betfair's Correct Score and its goal-line markets)
