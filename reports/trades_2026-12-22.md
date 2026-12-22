@@ -24,10 +24,11 @@ Search book: 4 rules on paper, 9 settled today; 0 promoted to the shortlist so f
 | football | 14:15 | Samail v Oman FC | Under 2.5 Goals | back | taken | 1.21 | £50.00 | won | +£10.29 | 924 | bet | NORMAL 25% (48s) \| -1.7 \| - |
 | football | 14:25 | Kasimpasa v Malatya Yesilyurt Belediyespor | Under 1.5 Goals | back | taken | 9.40 | £16.63 | lost | -£16.63 | 67483 | trade | none \| - \| - |
 | football | 14:33 | Stade Gabesien v Kairouan | Under 2.5 Goals | back | taken | 1.13 | £35.18 | won | +£4.48 | 924 | bet | NORMAL 19% (36s) \| - \| - |
+| football | 15:54 | Adana 1954 FK v Amed Sportif Faaliyetler | Under 1.5 Goals | back | taken | 7.60 | £19.60 | open | - | 67483 | trade | not stamped yet |
 
-Today's total: +£205.59 on 9 settled of 9 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£205.59 on 9 settled of 10 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£159.39, bank now £1,613.05, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£205.59 on 9 settled, £351 staked (+58.6 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,713.55 on 5,002 settled, £156,752 staked (-7.5 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£205.59 on 9 settled, £351 staked (+58.6 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,713.55 on 5,002 settled, £156,752 staked (-7.5 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): +£205.59 on 9 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-22; 223 since it started, 223 settled.
