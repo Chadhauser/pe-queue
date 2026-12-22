@@ -4,26 +4,43 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (22:03 UK):** Sporting Lisbon 0 Estoril Praia 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.28-0.30, the market's 1.99-0.44. The live trader: 3 positions on this game (1 counted, the rest watching only), +£17.32 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£49.23. Both ways now: no trade: the price is fair.
+**Bottom line (22:05 UK):** Sporting Lisbon 0 Estoril Praia 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.32-0.30, the market's 2.03-0.45. The live trader: 3 positions on this game (1 counted, the rest watching only), +£26.92 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£49.23. Both ways now: goal side on. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 41% against the market's 64%).
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 41% against the market's 64% (22:05 UK, minute 48)
+**Score:** Sporting Lisbon 0 Estoril Praia 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 41% against the market's 64%).
+**Goal signal, next 10 minutes:** total high 37% (the price says 45%); Sporting Lisbon quiet 30% (price 38%); Estoril Praia normal 6% (price 7%). Reading 43 seconds old.
+**Fair price v market:** Sporting Lisbon 41% v 64%, draw 30% v 24%, Estoril Praia 29% v 24%; over 1.5 goals 85% v 93%
+**Form:** the form book has no row for this game
+**Our expected goals:** Sporting Lisbon 1.32, Estoril Praia 0.30 (score 0-1; the market's prices summed to 2.03 and 0.45 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Sporting Lisbon 2.28, Estoril Praia 0.85, total 3.13 (ratings to 2026-12-21, 214+ games each); rest of game from minute 48: 1.69; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.53.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** matched £50.00 backing over 1.5 goals at 1.12 (resting offer); open now -£0.44 at the real price. Game total -£49.23.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.15 a minute over the last 5 (4 ticks, 10.50 to 9.40); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£5.39. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 14 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.13 a minute over the last 5 (2 ticks, 2.96 to 2.92); a goal would have cost -£34.26. The goal side lost £0.07 a minute in drift; a goal would have paid +£17.50. Break-even: the no-goal side if a goal comes less than 4 in 100 in 10 minutes, the goal side if more than 4 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 19 times in 100; the market says 41%; we say 37%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 48 (Betfair clock, now); reading HIGH (goal signal, 43 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
+  - Recording: all 26 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Under 1.5 Goals (First Half Goals 1.5) 1.29 out 1.29 +£0.00 (the side flipped). Running total -£1.67 on 7 trades.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.12 (22:05 UK, minute 48)
+**Score:** Sporting Lisbon 0 Estoril Praia 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 37% (the price says 40%); Sporting Lisbon normal 30% (price 34%); Estoril Praia normal 6% (price 6%). Reading 31 seconds old.
+**Fair price v market:** Sporting Lisbon 41% v 50%, draw 30% v 25%, Estoril Praia 29% v 25%; over 1.5 goals 85% v 89%
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (22:04 UK, minute 48)
+**Score:** Sporting Lisbon 0 Estoril Praia 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 37% (the price says 41%); Sporting Lisbon normal 30% (price 35%); Estoril Praia normal 6% (price 6%). Reading 13 seconds old.
+**Fair price v market:** Sporting Lisbon 41% v 50%, draw 30% v 25%, Estoril Praia 29% v 25%; over 1.5 goals 85% v 90%
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (22:03 UK, minute 47)
 **Score:** Sporting Lisbon 0 Estoril Praia 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 36% (the price says 40%); Sporting Lisbon normal 31% (price 34%); Estoril Praia normal 5% (price 6%). Reading 10 seconds old.
 **Fair price v market:** Sporting Lisbon 41% v 49%, draw 30% v 26%, Estoril Praia 29% v 25%; over 1.5 goals 85% v 90%
-**Form:** the form book has no row for this game
-**Our expected goals:** Sporting Lisbon 1.28, Estoril Praia 0.30 (score 0-1; the market's prices summed to 1.99 and 0.44 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Sporting Lisbon 2.28, Estoril Praia 0.85, total 3.13 (ratings to 2026-12-21, 214+ games each); rest of game from minute 47: 1.73; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.53.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back over 1.5 goals at 1.12, £50.00; pulled the offer on over 1.5 goals at 1.12 (reading changed), nothing matched. Game total -£49.23.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£0.92 a minute over the last 5 (3 ticks, 10.50 to 9.60); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£5.88. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than always.
-- under 2.5 / over 2.5 goals: no goal paid +£0.41 a minute over the last 5 (6 ticks, 2.96 to 2.84); a goal would have cost -£34.58. The goal side lost £0.19 a minute in drift; a goal would have paid +£17.50. Break-even: the no-goal side if a goal comes less than 11 in 100 in 10 minutes, the goal side if more than 10 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 16 times in 100; the market says 40%; we say 36%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 46' 37% v 39% (0-1); 47' 36% v 40%
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 47 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 10 s old).
-- The less obvious markets feed is late (65 s old): not shown, do nothing on it.
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; BOTH WAYS no reading -> goal side on (22:02 UK, minute 46)
 **Score:** Sporting Lisbon 0 Estoril Praia 1 (confirmed by Betfair's Correct Score and its goal-line markets)
