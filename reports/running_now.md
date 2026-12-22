@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-22 03:41 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-22 04:45 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **M765-FB1**: £0 a month at £50 a bet, £0 uncapped; 9 of 100 forward paper orders, too early to read. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -174,3 +174,6 @@ one real bet session ended 2026-11-30 14:48 exit 0
 899 18:20 UTC 21 Dec: 896 and 898 were still running (PIDs 4011743, 4017490) and editing bank.py; stopped by exact PID as the 899 line ordered
 899 done: bank £1,139.86; cause: 30 racing bets counted twice (+£46.47) and the page list at measuring stakes, not bank stakes (£50.53)
 895 done: NOT clean: money side clean (0 order calls, switch OFF, no PLACE_LAG gate/control row); 7 old red pe-real tests (one-placer false alarm on pe-desks/diary + 6 oneshot tape-lock, same as 892) and 3 timed out; reports/dry_892.md
+900 04:48 UTC 22 Dec: fixing the 3 red checks from the nightly email (recorder check ERR; two memory peaks from the safety tests); session alive: 1
+901 05:04 UTC 22 Dec: nightly email only when trading is stopped; Friday email is the one weekly summary; session alive: 1
+901 done: nightly email only when trading stops; weekly Friday summary
