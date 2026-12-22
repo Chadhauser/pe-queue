@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:41 UK):** Asyut Petroleum 0 ENPPI 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.27-0.64, the market's 0.26-0.64. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.96. Both ways now: no-goal side on.
+**Bottom line (15:43 UK):** Asyut Petroleum 0 ENPPI 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.28-0.65, the market's 0.26-0.66. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.96. Both ways now: no-goal side on.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:43 UK, minute 43)
+**Score:** Asyut Petroleum 0 ENPPI 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 8% (the price says 28%); Asyut Petroleum quiet 2% (price 8%); ENPPI quiet 5% (price 20%). Reading 66 seconds old.
+**Fair price v market:** Asyut Petroleum 14% v 13%, draw 43% v 39%, ENPPI 43% v 49%; over 0.5 goals 66% v 72%
+**Form:** the form book has no row for this game
+**Our expected goals:** Asyut Petroleum 0.27, ENPPI 0.64 (score 0-0; the market's prices summed to 0.26 and 0.64 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.18.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 0.5 goals at 3.90, £50.00; pulled the offer on under 0.5 goals at 3.90 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 3.85, £50.00; pulled the offer on under 0.5 goals at 3.85 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 3.80, £50.00; matched £31.75 backing under 0.5 goals at 3.80 before the offer was pulled (markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles)); open now -£0.81 at the real price. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 3.90, £50.00; pulled the offer on under 0.5 goals at 3.90 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 3.85, £50.00; pulled the offer on under 0.5 goals at 3.85 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 3.80, £50.00; matched £31.75 backing under 0.5 goals at 3.80 before the offer was pulled (markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles)); open now -£0.81 at the real price. Game total -£1.96.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.29 a minute over the last 5 (7 ticks, 4.30 to 3.80); a goal would have cost -£50.00. The goal side lost £0.36 a minute in drift; a goal would have paid +£16.66. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 18 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.60 a minute over the last 5 (10 ticks, 1.72 to 1.62); a goal would have cost -£27.37. The goal side lost £0.89 a minute in drift; a goal would have paid +£37.72. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 19 in 100.
+- the draw (back it / lay it): no goal paid +£0.69 a minute over the last 5 (9 ticks, 2.74 to 2.56); a goal would have cost -£32.24 (reopened price from our fair price). The goal side lost £0.71 a minute in drift; a goal would have paid +£31.72. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 18 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 21 times in 100; the market says 28%; we say 7%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 40' 14% v 27% (0-0); 41' 11% v 27%; 42' 9% v 28%; 43' 7% v 28%
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 297 of 389 games agreed, strong). Facts: minute 43 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 66 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 14% crossed below the no-goal side's break-even (16%) (15:38 UK, minute 40)
 **Score:** Asyut Petroleum 0 ENPPI 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 14% (the price says 27%); Asyut Petroleum quiet 4% (price 8%); ENPPI quiet 9% (price 19%). Reading 5 seconds old.
 **Fair price v market:** Asyut Petroleum 14% v 15%, draw 41% v 38%, ENPPI 45% v 47%; over 0.5 goals 68% v 74%
-**Form:** the form book has no row for this game
-**Our expected goals:** Asyut Petroleum 0.27, ENPPI 0.62 (score 0-0; the market's prices summed to 0.24 and 0.59 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.18.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 4.00, £50.00. Game total -£1.96.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£0.98 a minute over the last 5 (4 ticks, 4.40 to 4.00); a goal would have cost -£50.00. The goal side lost £0.37 a minute in drift; a goal would have paid +£15.19. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than 19 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.53 a minute over the last 5 (9 ticks, 1.76 to 1.67); a goal would have cost -£28.00. The goal side lost £0.71 a minute in drift; a goal would have paid +£36.03. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than 16 in 100.
-- the draw (back it / lay it): no goal paid +£0.51 a minute over the last 5 (7 ticks, 2.82 to 2.68); a goal would have cost -£31.59 (reopened price from our fair price). The goal side lost £0.61 a minute in drift; a goal would have paid +£31.08. Break-even: the no-goal side if a goal comes less than 14 in 100 in 10 minutes, the goal side if more than 16 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 16 times in 100; the market says 27%; we say 14%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 40 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 5 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: goal signal 16% crossed below the goal side's break-even (17%) (15:36 UK, minute 38)
 **Score:** Asyut Petroleum 0 ENPPI 0 (confirmed by Betfair's Correct Score and its goal-line markets)
