@@ -8,8 +8,8 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (20:43 UK, minute 86)
 **Score:** Charlton U21 1 Stoke U21 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 39% (the price says 44%); Charlton U21 normal 26% (price 26%); Stoke U21 quiet 13% (price 17%). Reading 55 seconds old.
-**Fair price v market:** Charlton U21 15% v 25%, draw 75% v 60%, Stoke U21 10% v 14%; over 2.5 goals 27% v 44%
+**Goal signal, next 10 minutes:** total normal 35% (the price says 42%); Charlton U21 normal 23% (price 25%); Stoke U21 quiet 13% (price 17%). Reading 17 seconds old.
+**Fair price v market:** Charlton U21 15% v 26%, draw 75% v 60%, Stoke U21 10% v 14%; over 2.5 goals 27% v 42%
 **Form:** the form book has no row for this game
 **Our expected goals:** Charlton U21 2.20, Stoke U21 1.43 (score 1-1; the market's prices summed to 2.69 and 1.65 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.07.
@@ -22,8 +22,18 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - the draw (back it / lay it): no goal paid +£12.68 a minute over the last 5 (98 ticks, 3.90 to 1.70); a goal would have cost -£28.94 (reopened price from our fair price). The goal side lost £12.92 a minute in drift; a goal would have paid +£28.63. Break-even: the no-goal side if a goal comes less than 81 in 100 in 10 minutes, the goal side if more than 82 in 100.
 - In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 42%; we say 39%. **NO TRADE: THE PRICE IS FAIR**
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 86 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 55 s old).
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 86 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 17 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 75% against the market's 59% (20:43 UK, minute 86)
+**Score:** Charlton U21 1 Stoke U21 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 75% against the market's 59%).
+**Goal signal, next 10 minutes:** total high 39% (the price says 44%); Charlton U21 normal 26% (price 26%); Stoke U21 quiet 13% (price 17%). Reading 61 seconds old.
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume (20:43 UK, minute 86)
+**Score:** Charlton U21 1 Stoke U21 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 39% (the price says 44%); Charlton U21 normal 26% (price 26%); Stoke U21 quiet 13% (price 17%). Reading 55 seconds old.
+**Fair price v market:** Charlton U21 15% v 25%, draw 75% v 60%, Stoke U21 10% v 14%; over 2.5 goals 27% v 44%
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 75% against the market's 59% (20:43 UK, minute 86)
 **Score:** Charlton U21 1 Stoke U21 1 (confirmed by Betfair's Correct Score and its goal-line markets)
