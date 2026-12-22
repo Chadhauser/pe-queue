@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:41 UK):** Maroons FC 2 Express 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.76-1.06, the market's 0.70-1.29. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.26, both ways -£1.85. Both ways now: no trade: the price is fair.
+**Bottom line (14:42 UK):** Maroons FC 2 Express 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.77-1.07, the market's 0.71-1.30. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.26, both ways -£1.85. Both ways now: no trade: the price is fair.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (14:41 UK, minute 83)
 **Score:** Maroons FC 2 Express 1 (confirmed by Betfair's Correct Score and its goal-line markets)
