@@ -8,6 +8,7 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 8 times; the shadows stood aside each time.
 **Final:** Sporting Lisbon 3 Estoril Praia 1. Goals at minutes: 36 Estoril Praia, 50 Sporting Lisbon, 62 Sporting Lisbon, 75 Sporting Lisbon.
 **Our expected goals v the score v the market:** ours 2.57-0.66 (total 3.23), the market's 3.75-0.99 (total 4.73), real goals 3-1 (4). The market was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Sporting Lisbon 2.28, Estoril Praia 0.85, total 3.13 (ratings to 2026-12-21, 214+ games each); rest of game from minute 95: 0.02; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
 - Sporting Lisbon v Estoril Praia, Staged First Goal, in 1.25, out 1.13, 15.4 min, +£8.38, market would take £144
 - Sporting Lisbon v Estoril Praia, Staged Over 2.5 At 10-20-30, in 1.77, out 1.54, 15.4 min, +£2.57, market would take £310 (watching only, not counted)
