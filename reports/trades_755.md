@@ -214,7 +214,7 @@ Same rule, price model and stake as GV3; the signal is v3.2 (weights pinned 14 D
 
 ## Under the ten-day lock: days judged once by ticket (added 20 Dec 2026 by the improver)
 
-The tables above stop at 17 Dec: the lock (must-have 35) refuses reading the forward books' day files from 10 Dec on except once per frozen rule per day, under a ticket logged in /root/pe-builder/lock/judged.log. Each line is that one look (golden check of 25 orders + the day's totals, in one process). 18 Dec was judged golden-only (no totals read), so it stays unreported until 28 Dec.
+The tables above now cover OPEN days only (to the newest day the lock opens; 22 Dec: to 12 Dec), because the loop's rebuild failed on locked day files from 19 Dec until the improver made it skip them on 22 Dec. The 18 Dec build that also showed 13-17 Dec is kept as improver/archive/d22/trades_755_built_18dec_with_13to17.md; the known-days totals below include those days. the lock (must-have 35) refuses reading the forward books' day files from 10 Dec on except once per frozen rule per day, under a ticket logged in /root/pe-builder/lock/judged.log. Each line is that one look (golden check of 25 orders + the day's totals, in one process). 18 Dec was judged golden-only (no totals read), so it stays unreported until 28 Dec.
 
 | rule | day | method | orders | profit £ | per £100 | golden |
 |---|---|---|---|---|---|---|
@@ -228,5 +228,10 @@ The tables above stop at 17 Dec: the lock (must-have 35) refuses reading the for
 | GV32-OU25-BACK | 20 Dec | taken | 191 | -108.39 | -5.7 | 25 of 25 |
 | GV32-OU25-BACK | 20 Dec | offered | 26 | -46.31 | -17.8 | |
 | RACIP23 (watch, racing in-play place lay 2-3, £10 liability) | 20 Dec | taken, survived the 1.2 s delay | 1 | -10.00 | | 1 of 1 |
+| GV3-OU25-BACK | 21 Dec | taken | 56 | -206.93 | -37.0 | 25 of 25 |
+| GV3-OU25-BACK | 21 Dec | offered | 12 | -46.09 | -38.4 | |
+| GV32-OU25-BACK | 21 Dec | taken | 54 | -242.91 | -45.0 | 25 of 25 |
+| GV32-OU25-BACK | 21 Dec | offered | 7 | -70.00 | -100.0 | |
+| RACIP23 (watch, racing in-play place lay 2-3, £10 liability) | 21 Dec | taken, survived the 1.2 s delay | 2 | +12.67 | | 7 of 7 |
 
-Known days so far (taken): GV3, 3-17 Dec plus 19-20 Dec: 2,119 orders, -£1,686.38, -8.0 per £100. GV32, 15-17 Dec plus 19-20 Dec: 614 orders, -£255.32, -4.2 per £100. GV3 and GV32 on 20 Dec were judged under rule hashes 580cd332 / 0c404d8a. These differ from 19 Dec only by a notes file left out of the frozen set; the rule files are identical (improver/d21/TICKET_NOTES_d21.md).
+Known days so far (taken): GV3, 3-17 Dec plus 19-21 Dec: 2,175 orders, -£1,893.31, -8.7 per £100. GV32, 15-17 Dec plus 19-21 Dec: 668 orders, -£498.23, -7.5 per £100. GV3 and GV32 on 20 Dec were judged under rule hashes 580cd332 / 0c404d8a. These differ from 19 Dec only by a notes file left out of the frozen set; the rule files are identical (improver/d21/TICKET_NOTES_d21.md). 21 Dec is back under 19 Dec's hashes 058bd6f47c22 / e53d51815bc7 (improver/d22/TICKET_NOTES_d22.md).
