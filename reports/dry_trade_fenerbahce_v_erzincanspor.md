@@ -4,45 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:10 UK):** Fenerbahce 2 Erzincanspor 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.54-0.21, the market's 1.44-0.22. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (18:11 UK):** Fenerbahce 2 Erzincanspor 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.60-0.22, the market's 1.55-0.24. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: less obvious market newly marked: lay Under 6 (Goal Lines) (18:10 UK, minute 38)
-**Score:** Fenerbahce 2 Erzincanspor 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 33% (the price says 50%); Fenerbahce quiet 28% (price 44%); Erzincanspor quiet 5% (price 7%). Reading 34 seconds old.
-**Fair price v market:** Fenerbahce 95% v 97%, draw 4% v 3%, Erzincanspor 1% v 1%; over 3.5 goals 92% v 96%
+### WHAT CHANGED: less obvious market newly marked: back Over 7.75 (Goal Lines) (18:11 UK, minute 40)
+**Score:** Fenerbahce 2 Erzincanspor 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total normal 27% (the price says 56%); Fenerbahce quiet 23% (price 48%); Erzincanspor quiet 3% (price 8%). Reading 34 seconds old.
+**Fair price v market:** Fenerbahce 95% v 99%, draw 4% v 1%, Erzincanspor 1% v 0%; over 3.5 goals 91% v 97%
 **Form:** the form book has no row for this game
-**Our expected goals:** Fenerbahce 1.54, Erzincanspor 0.21 (score 2-1; the market's prices summed to 1.44 and 0.22 over the same minutes)
+**Our expected goals:** Fenerbahce 1.60, Erzincanspor 0.22 (score 2-1; the market's prices summed to 1.55 and 0.24 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.57.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid -£1.43 a minute over the last 5 (-4 ticks, 24.00 to 28.00); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£2.45. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 4.5 / over 4.5 goals: no goal paid +£1.81 a minute over the last 5 (8 ticks, 6.40 to 5.40); a goal would have cost -£38.57. The goal side lost £0.33 a minute in drift; a goal would have paid +£6.53. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 33 in 100.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 50%; we say 34%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 38' 34% v 50% (2-1)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 38 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 34 s old).
-  - Recording: all 32 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 23 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 2 - 1 (current score): back/lay 19.00/24.00 now, 23.00/24.00 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£50.00; gap 6 steps; money waiting £5 at our resting price, £6 to take; should be 25.41 from the busy markets (behind by 4 steps).
-  - Correct score 3 - 1 (Fenerbahce scores next): back/lay 7.80/8.40 now, 8.80/9.60 5 minutes ago; one quiet minute +£1.40 per £50 backed; a goal now -£35.91; gap 3 steps; money waiting £7 at our resting price, £6 to take; should be 8.97 from the busy markets (behind by 4 steps).
-  - Correct score 2 - 2 (Erzincanspor scores next): back/lay 55.00/70.00 now, 60.00/75.00 5 minutes ago; one quiet minute +£0.70 per £50 backed; a goal now -£29.68; gap 3 steps; money waiting £5 at our resting price, £2 to take; should be 63.08 from the busy markets (behind by 0 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 115 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 22 s, 0 s, 0 s. Offers rested at the true price inside the gap: 2 placed, 1 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Goal Lines: back Over 6.5 at 2.72: +£4.40 on £50 (+8.8p per £1), quiet minute -£1.28, gap 15 steps, money £86, implied 2.47**
-    - **Asian Handicap: lay Erzincanspor +3 at 2.24: +£2.44 on £50 (+4.9p per £1), quiet minute -£0.39, gap 11 steps, money £70, implied 2.42**
-    - **Over/Under 8.5 Goals: back Over 8.5 Goals at 11.50: +£2.34 on £10 (+23.4p per £1), quiet minute -£2.07, gap 6 steps, money £10, implied 9.15**
-    - **Correct Score: back Any Other Home Win at 1.35: +£0.76 on £21 (+3.7p per £1), quiet minute -£0.36, gap 3 steps, money £21, implied 1.30**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 1.22: +£0.64 on £50 (+1.3p per £1), quiet minute -£0.24, gap 2 steps, money £86, implied 1.20**
-    - **Over/Under 7.5 Goals: back Over 7.5 Goals at 5.00: +£0.48 on £4 (+10.9p per £1), quiet minute -£1.94, gap 11 steps, money £4, implied 4.43**
-    - **Half Time Score: lay 2 - 1 at 1.82: +£0.16 on £15 (+1.1p per £1), quiet minute -£3.04, gap 1 steps, money £15, implied 1.86**
-    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 2.46: +£0.11 on £2 (+7.1p per £1), quiet minute -£0.58, gap 2 steps, money £2, implied 2.68
-    - Total Goals Odd/Even: lay Odd at 2.00: -£0.01 on £1 (-1.1p per £1), quiet minute +£0.00, gap 13 steps, money £1, implied 2.00
-    - Erzincanspor +3: lay Erzincanspor +3 at 3.10: -£0.03 on £9 (-0.3p per £1), quiet minute +£0.39, gap 25 steps, money £9, implied 3.13
-    - Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.67: -£0.04 on £31 (-0.1p per £1), quiet minute -£0.81, gap 18 steps, money £31, implied 1.68
-    - Over/Under 3.5 Goals: back Over 3.5 Goals at 1.04: -£0.09 on £50 (-0.2p per £1), quiet minute +£0.00, gap 1 steps, money £115, implied 1.04
-  - Break-even, lay Under 6 (Goal Lines): pays if a goal comes more than 10 in 100; the market says 43 in 100; we say 33 in 100.
-  - Break-even, back Over 7.75 (Goal Lines): pays if a goal comes more than 11 in 100; the market says 43 in 100; we say 33 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: lay Under 6 (Goal Lines) at 1.72 for £50, £347 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
+- under 4.5 / over 4.5 goals: no goal paid -£7.64 a minute over the last 5 (-46 ticks, 5.90 to 25.00); a goal would have cost ?. The goal side made £1.08 a minute in drift; a goal would have paid +£7.47. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 56%; we say 27%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 40' 27% v 56% (2-1) goal pending
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 40 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 34 s old).
+  - Recording: all 32 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 20 open, 3 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: less obvious market newly marked: lay Under 6 (Goal Lines) (18:10 UK, minute 38)
+**Score:** Fenerbahce 2 Erzincanspor 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 33% (the price says 50%); Fenerbahce quiet 28% (price 44%); Erzincanspor quiet 5% (price 7%). Reading 34 seconds old.
+**Fair price v market:** Fenerbahce 95% v 97%, draw 4% v 3%, Erzincanspor 1% v 1%; over 3.5 goals 92% v 96%
 
 ### WHAT CHANGED: less obvious market newly marked: back Over 5.5 (Goal Lines) (18:08 UK, minute 36)
 **Score:** Fenerbahce 2 Erzincanspor 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
