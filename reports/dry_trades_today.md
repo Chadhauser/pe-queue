@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-22 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 08:15 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 0 live, 3 about to start, 0 finished, 69 still to come.
+**Day's paper total, 08:16 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 0 live, 3 about to start, 0 finished, 69 still to come.
 
 Trader's own record today (football, settled, each trade once, 0 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,123.94 from £1,000 on 2026-12-16.
 
@@ -20,4 +20,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: SV Estrella v SV Racing Club Aruba (only £943 matched at kick-off (floor £2,000)); Arnett Gardens FC v Racing United FC (only £1,356 matched at kick-off (floor £2,000))
 
-_Rebuilt 08:15:13 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 08:16:07 UK on a change in any game. Plans and readings alone are kept apart and never added._
