@@ -4,25 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:35 UK):** Basaksehir 1 Bursaspor 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.88-0.51, the market's 1.01-0.61. The live trader: 2 positions on this game (1 counted, the rest watching only), +£16.77 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.66. Both ways now: no trade: the price is fair.
+**Bottom line (16:37 UK):** Basaksehir 1 Bursaspor 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.90-0.53, the market's 1.04-0.63. The live trader: 2 positions on this game (1 counted, the rest watching only), +£28.21 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.66. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 74% against the market's 90%).
 
-### WHAT CHANGED: less obvious market newly marked: back Over 3.75 (Goal Lines) (16:35 UK, minute 47)
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 74% against the market's 90% (16:37 UK, minute 48)
 **Score:** Basaksehir 1 Bursaspor 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**Goal signal, next 10 minutes:** total high 31% (the price says 38%); Basaksehir normal 18% (price 22%); Bursaspor quiet 13% (price 17%). Reading 13 seconds old.
-**Fair price v market:** Basaksehir 73% v 73%, draw 19% v 20%, Bursaspor 8% v 7%; over 1.5 goals 79% v 88%
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 74% against the market's 90%).
+**Goal signal, next 10 minutes:** total high 32% (the price says 39%); Basaksehir normal 18% (price 22%); Bursaspor quiet 13% (price 17%). Reading 37 seconds old.
+**Fair price v market:** Basaksehir 74% v 90%, draw 19% v 20%, Bursaspor 7% v 7%; over 1.5 goals 79% v 88%
 **Form:** the form book has no row for this game
-**Our expected goals:** Basaksehir 0.88, Bursaspor 0.51 (score 1-0; the market's prices summed to 1.01 and 0.61 over the same minutes)
+**Our expected goals:** Basaksehir 0.90, Bursaspor 0.53 (score 1-0; the market's prices summed to 1.04 and 0.63 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.26.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£1.66.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 46' 31% v 31% (1-0)
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 26 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 47' 31% v 38% (1-0) goal pending; 48' 32% v 39% goal pending
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 48 (Betfair clock, now); reading HIGH (goal signal, 37 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 24 open, 2 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay Under 1.5 Goals (First Half Goals 1.5) 1.73 out 1.71 -£0.22 (the side flipped). Running total -£0.22 on 1 trades.
+
+### WHAT CHANGED: less obvious market newly marked: back Over 3.75 (Goal Lines) (16:35 UK, minute 47)
+**Score:** Basaksehir 1 Bursaspor 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total high 31% (the price says 38%); Basaksehir normal 18% (price 22%); Bursaspor quiet 13% (price 17%). Reading 13 seconds old.
+**Fair price v market:** Basaksehir 73% v 73%, draw 19% v 20%, Bursaspor 8% v 7%; over 1.5 goals 79% v 88%
 
 ### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (16:34 UK, minute 46)
 **Score:** Basaksehir 1 Bursaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
