@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:37 UK):** Inter 0 Lazio 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.75-0.48, the market's 0.72-0.45. The live trader: 2 positions on this game (1 counted, the rest watching only), -£21.31 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£2.86. Both ways now: no trade: the price is fair.
+**Bottom line (20:38 UK):** Inter 0 Lazio 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.77-0.50, the market's 0.74-0.46. The live trader: 2 positions on this game (1 counted, the rest watching only), -£21.98 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£2.86. Both ways now: no trade: the price is fair.
 
 ### WHAT CHANGED: less obvious market newly marked: back Draw/Yes (Match Odds and Both teams to Score) (20:35 UK, minute 31)
 **Score:** Inter 0 Lazio 1 (confirmed by Betfair's Correct Score and its goal-line markets)
