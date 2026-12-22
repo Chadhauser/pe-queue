@@ -4,24 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (12:31 UK):** Al-Zulfi SC 1 Al-Akhdoud 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.36-0.15, the market's 0.31-0.12. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (12:32 UK):** Al-Zulfi SC 1 Al-Akhdoud 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.37-0.16, the market's 0.33-0.13. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 71 seconds).
 
-### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (12:31 UK, minute 16)
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: Betfair's Correct Score has disagreed with our score for 65 seconds (12:32 UK, minute 16)
 **Score:** Al-Zulfi SC 1 Al-Akhdoud 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**Goal signal, next 10 minutes:** total normal 28% (the price says 28%); Al-Zulfi SC normal 20% (price 20%); Al-Akhdoud normal 8% (price 8%). Reading 3 seconds old.
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 65 seconds).
+**Goal signal, next 10 minutes:** total normal 28% (the price says 28%); Al-Zulfi SC normal 20% (price 20%); Al-Akhdoud normal 8% (price 8%). Reading 62 seconds old.
 **Fair price v market:** Al-Zulfi SC 86% v 94%, draw 11% v 12%, Al-Akhdoud 4% v 4%; over 1.5 goals 90% v 94%
 **Form:** the form book has no row for this game
 **Our expected goals:** Al-Zulfi SC 0.36, Al-Akhdoud 0.15 (score 1-0; the market's prices summed to 0.31 and 0.12 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.04.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 1.5 goals at 14.00 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 13.50, £50.00; pulled the offer on under 1.5 goals: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles). Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - under 2.5 / over 2.5 goals: no goal paid -£8.32 a minute over the last 5 (-63 ticks, 4.20 to 25.00); a goal would have cost ?. The goal side made £1.53 a minute in drift; a goal would have paid +£10.79. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
 - In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 28%; we say 28%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 15' 28% v 26% (1-0)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 16 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 3 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 16' 28% v 28% (1-0) goal pending
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (12:31 UK, minute 16)
+**Score:** Al-Zulfi SC 1 Al-Akhdoud 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total normal 28% (the price says 28%); Al-Zulfi SC normal 20% (price 20%); Al-Akhdoud normal 8% (price 8%). Reading 3 seconds old.
+**Fair price v market:** Al-Zulfi SC 86% v 94%, draw 11% v 12%, Al-Akhdoud 4% v 4%; over 1.5 goals 90% v 94%
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on; goal signal 29% crossed below the no-goal side's break-even (44%); goal signal 29% crossed below the goal side's break-even (35%) (12:29 UK, minute 14)
 **Score:** Al-Zulfi SC 1 Al-Akhdoud 0 (confirmed by Betfair's Correct Score and its goal-line markets)

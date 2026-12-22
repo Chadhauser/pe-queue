@@ -4,24 +4,28 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (12:30 UK):** Al-Raed (KSA) 1 Al-Jndal 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.26-0.19, the market's 0.21-0.12. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (12:32 UK):** Al-Raed (KSA) 1 Al-Jndal 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.29-0.22, the market's 0.24-0.15. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Al-Raed (KSA): Al-Raed (KSA) 1-0 Al-Jndal (12:27 UK, minute 11)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (12:32 UK, minute 16)
 **Score:** Al-Raed (KSA) 1 Al-Jndal 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 25% (the price says 23%); Al-Raed (KSA) normal 13% (price 14%); Al-Jndal high 12% (price 9%). Reading 52 seconds old.
-**Fair price v market:** Al-Raed (KSA) 76% v 71%, draw 17% v 19%, Al-Jndal 8% v 9%; over 1.5 goals 88% v 90%
+**Goal signal, next 10 minutes:** total normal 26% (the price says 23%); Al-Raed (KSA) normal 14% (price 14%); Al-Jndal high 12% (price 9%). Reading 56 seconds old.
+**Fair price v market:** Al-Raed (KSA) 76% v 65%, draw 17% v 22%, Al-Jndal 7% v 12%; over 1.5 goals 86% v 89%
 **Form:** the form book has no row for this game
-**Our expected goals:** Al-Raed (KSA) 0.20, Al-Jndal 0.14 (score 1-0; the market's prices summed to 0.15 and 0.08 over the same minutes)
+**Our expected goals:** Al-Raed (KSA) 0.27, Al-Jndal 0.20 (score 1-0; the market's prices summed to 0.22 and 0.14 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.62.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- the draw (back it / lay it): no goal paid -£3.11 a minute over the last 5 (-20 ticks, 3.65 to 5.30); a goal would have cost -£19.80 (reopened price from our fair price). The goal side made £2.50 a minute in drift; a goal would have paid +£20.62. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 22%; we say 25%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 11 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 52 s old).
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 12' 18% v 23% (1-0); 13' 26% v 23%; 15' 26% v 22%; 16' 26% v 23%
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 16 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 56 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Al-Raed (KSA): Al-Raed (KSA) 1-0 Al-Jndal (12:27 UK, minute 11)
+**Score:** Al-Raed (KSA) 1 Al-Jndal 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 25% (the price says 23%); Al-Raed (KSA) normal 13% (price 14%); Al-Jndal high 12% (price 9%). Reading 52 seconds old.
+**Fair price v market:** Al-Raed (KSA) 76% v 71%, draw 17% v 19%, Al-Jndal 8% v 9%; over 1.5 goals 88% v 90%
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (12:26 UK, minute 11)
 **Score:** Al-Raed (KSA) 0 Al-Jndal 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
