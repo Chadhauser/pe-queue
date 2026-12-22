@@ -8,7 +8,7 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **Hoang Anh Gia Lai 0-0 Hong Linh Ha Tinh**, 41'. Expected goals ours 0.95 v market 0.87 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_hoang_anh_gia_lai_v_hong_linh_ha_tinh.md)
+- **Hoang Anh Gia Lai 0-0 Hong Linh Ha Tinh**, 42'. Expected goals ours 0.96 v market 0.90 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_hoang_anh_gia_lai_v_hong_linh_ha_tinh.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -24,4 +24,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: SV Estrella v SV Racing Club Aruba (only £943 matched at kick-off (floor £2,000)); Arnett Gardens FC v Racing United FC (only £1,356 matched at kick-off (floor £2,000)); Dhaka Abahani v Rahmatganj MFS (only £1,221 matched at kick-off (floor £2,000)); Kasem Bundit Uni U21 v Kanchanaburi Power FC U21 (only £1,036 matched at kick-off (floor £2,000)); Brothers Union v Fortis FC Limited (only £463 matched at kick-off (floor £2,000)); Chonburi FC U21 v Port FC U21 (only £399 matched at kick-off (floor £2,000)); GC Mascara U20 v MB Ain Hadjar U20 (only £1,718 matched at kick-off (floor £2,000)); Sululta Ketema v Dire Dawa Kenema (only £67 matched at kick-off (floor £2,000))
 
-_Rebuilt 10:42:07 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 10:42:39 UK on a change in any game. Plans and readings alone are kept apart and never added._
