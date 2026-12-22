@@ -107,3 +107,4 @@
 - 2026-12-22T04:05Z stale: replay873led - heartbeat_led was 3227 min old (limit 60): stopped [none], restarted [FAILED]
 - 2026-12-22T05:05Z stale: replay873led - heartbeat_led was 3287 min old (limit 60): stopped [none], restarted [FAILED]
 - 2026-12-22T05:10Z stale: safepath - last_night.md was 29965270 min old (limit 1560): stopped [none], restarted [1061378 ]
+- 2026-12-22T06:05Z stale: replay873led - heartbeat_led was 3347 min old (limit 60): stopped [none], restarted [FAILED]
