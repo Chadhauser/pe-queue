@@ -1,16 +1,28 @@
 # Dry trade: Maroons FC v Express, Ugandan Premier League, kick-off 13:00 UK Tue 22 Dec 2026
 PAPER ONLY: nothing here places a bet. Betfair event 36462583; Betfair lists Maroons FC first (home); Betfair's listing gives no venue.
 How our expected goals is built (first version): every minute the goal signal gives the chance of a goal in the next 10 minutes and which side is likelier to score it; we turn that into goals per minute and add it up per team since kick-off. The market's figure is the same sum from the next goal line's price, spread over the minutes by the usual timing of goals. Not yet scored against real goals.
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.31.
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:02 UK):** Maroons FC 0 Express 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.02-0.03, the market's 0.01-0.02. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (13:05 UK):** Maroons FC 0 Express 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.03-0.05, the market's 0.02-0.03. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:05 UK, minute 4)
+**Score:** Maroons FC 0 Express 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 21% (the price says 17%); Maroons FC normal 8% (price 6%); Express high 13% (price 10%). Reading 31 seconds old.
+**Fair price v market:** Maroons FC 22% v 22%, draw 32% v 33%, Express 46% v 45%; over 0.5 goals 83% v 85%
+**Form:** the form book has no row for this game
+**Our expected goals:** Maroons FC 0.03, Express 0.05 (score 0-0; the market's prices summed to 0.02 and 0.03 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.31.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- needs 5 minutes of prices in play first
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 0' ? v 13% (0-0); 1' ? v 15%; 3' 23% v 17%; 4' 21% v 17%
+- **WHAT TO WATCH NOW:** 0-0 early: backing a side before the first goal has lost; wait for a goal and read the game after it (lesson FB-L04: 262 of 479 games agreed, weaker). Facts: minute 4 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 31 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### 12:45 UK, PRE-MATCH PAGE (kick-off 13:00)
 **Market:** Maroons FC back 4.10 / lay 4.70; The Draw back 3.30 / lay 3.40; Express back 2.10 / lay 2.14. Money matched on match odds £2,386; over 2.5 goals back 2.34 / lay 2.56, under 1.64 / 1.73, £1,502 matched.
 **Form:** the form book has no row for this game
 **Plans this game qualifies for (the live trader) and what each is waiting for:** the trader has not listed this game yet (it lists games once match odds are on its stream).
-**Peter's future card, each football plan's honest live paper record to today:** Half-Time 0-0 Over 0.5 and 1.5 22 trades +£138.11 (trade); Half-Time 0-0 Over 0.5 and 1.5 (10k floor) 42 trades +£120.64 (trade); Staged First Goal 61 trades +£90.56 (trade); Half-Time 1-1 Home Favourite Over 2.5 (10k floor) 10 trades +£47.02 (trade); Staged Over 2.5 At 10-20-30 24 trades -£4.02 (watch, paper only); Under 1.5 Time Decay Scalp 9 trades -£4.78 (watch, paper only); Half-Time 1-1 Home Favourite Over 2.5 5 trades -£8.84 (watch, paper only); Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) 5 trades -£8.84 (watch, paper only); Lay Under 2.5 Out At 60 11 trades -£24.91 (watch, paper only); Half-Time 0-2 Home Favourite Over 3.5 1 trades -£50.00 (watch, paper only); Half-Time 0-2 Home Favourite Over 3.5 (10k floor) 1 trades -£50.00 (watch, paper only); Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time) 1 trades -£50.00 (watch, paper only); Back Over 2.5 Early Trade First Goal 69 trades -£123.32 (watch, paper only); Lay The Draw Out On Favourite Goal 30 trades -£244.73 (watch, paper only); Back Favourite Trade First Goal 42 trades -£279.66 (watch, paper only)
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the minute (Betfair's in-play clock not read), the goal reading (none, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
