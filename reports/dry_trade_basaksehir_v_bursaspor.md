@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:16 UK):** Basaksehir 2 Bursaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.66-1.16, the market's 1.86-1.39. The live trader: 3 positions on this game (1 counted, the rest watching only), +£23.42 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£46.30. Both ways now: no trade: the price is fair.
+**Bottom line (17:16 UK):** Basaksehir 2 Bursaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.68-1.18, the market's 1.89-1.41. The live trader: 3 positions on this game (1 counted, the rest watching only), +£22.41 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£46.30. Both ways now: no trade: the price is fair.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 2.5 goals: in 2.14, out 3.30, -£35.80 (reading turned) (17:16 UK, minute 87)
 **Score:** Basaksehir 2 Bursaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
