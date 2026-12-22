@@ -1,4 +1,4 @@
-# BUILT, NOTHING SWITCHED ON: clean, with two expected flags (the hourly placer check is red until Peter approves the new hash; today's dry run is still running). Tue 22 Dec 2026, 08:00 UTC. Real money £0.
+# BUILT, NOTHING SWITCHED ON: clean, with two expected flags (the hourly placer check is red until Peter approves the new hash; today's dry run to 17:15 UTC: 33 signals, 0 lay-path disagreements with the intake, 1 stops). Tue 22 Dec 2026, 08:00 UTC. Real money £0.
 
 Racing place lag, £2 lay. Must-haves 2-6 and 11-19 are research and back-test rules and do not apply here: this job builds the sender for a plan that is frozen and was judged in judge_886. Applied here: 1 (£ a month, below), 7 (no lay at 5.0 or longer, in code), 8 (the dry intake is watched by the mechanic as `placelagdry`), 9 (no order call outside placer.py, real money off) and 10.
 
@@ -54,8 +54,28 @@ Racing place lag, £2 lay. Must-haves 2-6 and 11-19 are research and back-test r
 
   The full history by gap is in judge_886.
 
-## Today's dry run
-Running. It fills in after racing.
+## Today's dry run (Tue 22 Dec, written 17:15 UTC by work/904/dryrun_904.py, read only)
+- **Signals handed over: 33** (first 13:03, last 17:00 UTC). The intake (892's rules): **11 would place, 22 refused**. The new placer lay path, run on the same instructions: **11 would place, 22 refused**.
+- **Bet for bet:** both would place on 11; the order the lay path built is identical to the intake's request on 11 of 11; every intake would-place matches its paper twin on market, runner and price: 11 of 11. Disagreements: **0**.
+- **Intake refusals by first reason:** 22 × stopped: could not write the row (InvalidTextRepresentation).
+- **STOPs:** intake 1; 13:48 could not write the row (InvalidTextRepresentation). Lay path (dry_lag) 0.
+- **Speed:** Betfair publish to would-send median 156 ms, 90th 243 ms, worst 275 ms. The lay path's own checks: median 26.6 ms, worst 94.7 ms. A real order adds that on top, plus the database write before the send.
+- **Settled would-places: 11.** Dry £2 fill-or-kill **£+5.88**; paper at £2 on the same signals £+5.88; paper at its own size (up to £50) £+0.00. The lay path's own dry ledger on the 11 it also placed and has settled: £+5.88.
+- Matched (all or nothing): 33% of the lays that won (9), 0% of those that lost (2). No fill on paper (the price went within the bet delay): 8.
+- **Pounds a month** (today times 22 racing days; one day, inside luck): **£+129 at £2**; £+0 at the £50 cap (= uncapped: paper asks at most £50).
+
+| gap to fair price (for us) | bets | dry £2 | paper £2 |
+|---|---|---|---|
+| 5-10% | 4 | £+1.96 | £+1.96 |
+| 10-20% | 2 | £+1.96 | £+1.96 |
+| 20% and over | 5 | £+1.96 | £+1.96 |
+
+- Lay path dry rows written today: 37.
+
+### Safety at this time
+- /root/REAL_MONEY_OFF: **present**. ON files: **0**.
+- Gate rows: 1 (RACE_TEST passed=False). Control rows: 2 (RACE_TEST enabled=False, T1 enabled=False). PLACE_LAG gate rows: **0**, control rows: **0**.
+- Order, cancel, replace and update calls today: **0**. How counted: lines dated 2026-12-22 that match place/cancel/replace/updateOrders in placer.log 0, onecall.log 0, t1_live.log 0, place_lag.log 0, checks.log 0, place_lag_http.log 0. Also: real.orders rows today 0; real lay rows 0, sent 0; refused network attempts in the intake's tripwire log today 0.
 
 ## What is left that is Peter's
 See the end of this report and /root/pe-real/PETER_STEPS_place_lag.md (on the server only).
