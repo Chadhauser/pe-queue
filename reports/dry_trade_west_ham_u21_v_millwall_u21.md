@@ -4,25 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:40 UK):** West Ham U21 1 Millwall U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.57-1.41, the market's 1.69-1.91. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£10.12. Both ways now: no trade: the price is fair.
+**Bottom line (20:41 UK):** West Ham U21 1 Millwall U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.58-1.42, the market's 1.71-1.94. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£10.12. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: goal signal 30% crossed below the no-goal side's break-even (31%) (20:38 UK, minute 81)
+### WHAT CHANGED: goal signal 29% crossed above the no-goal side's break-even (28%); goal signal 29% crossed above the goal side's break-even (28%) (20:41 UK, minute 84)
 **Score:** West Ham U21 1 Millwall U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 30% (the price says 33%); West Ham U21 normal 16% (price 15%); Millwall U21 quiet 14% (price 18%). Reading 5 seconds old.
-**Fair price v market:** West Ham U21 82% v 79%, draw 16% v 19%, Millwall U21 2% v 2%; over 1.5 goals 35% v 42%
+**Goal signal, next 10 minutes:** total high 29% (the price says 32%); West Ham U21 normal 15% (price 14%); Millwall U21 normal 15% (price 18%). Reading 2 seconds old.
+**Fair price v market:** West Ham U21 85% v 81%, draw 14% v 18%, Millwall U21 1% v 2%; over 1.5 goals 28% v 36%
 **Form:** the form book has no row for this game
-**Our expected goals:** West Ham U21 1.53, Millwall U21 1.37 (score 1-0; the market's prices summed to 1.65 and 1.86 over the same minutes)
+**Our expected goals:** West Ham U21 1.58, Millwall U21 1.42 (score 1-0; the market's prices summed to 1.71 and 1.94 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.48.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£10.12.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.25 a minute over the last 5 (33 ticks, 2.14 to 1.74); a goal would have cost -£50.00. The goal side lost £2.13 a minute in drift; a goal would have paid +£45.08. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 32 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.79 a minute over the last 5 (9 ticks, 1.20 to 1.11); a goal would have cost -£15.52. The goal side lost £4.18 a minute in drift; a goal would have paid +£79.52. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 34 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 33%; we say 30%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 79' 31% v 34% (1-0); 80' 32% v 33%
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 81 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 5 s old).
+- under 1.5 / over 1.5 goals: no goal paid +£1.98 a minute over the last 5 (32 ticks, 1.90 to 1.58); a goal would have cost -£50.00. The goal side lost £2.27 a minute in drift; a goal would have paid +£57.82. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 28 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.64 a minute over the last 5 (7 ticks, 1.14 to 1.07); a goal would have cost -£13.92. The goal side lost £5.06 a minute in drift; a goal would have paid +£96.96. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 34 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 28 times in 100; the market says 32%; we say 29%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 81' 30% v 33% (1-0); 82' 29% v 32%; 83' 29% v 32%
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 84 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 2 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: goal signal 30% crossed below the no-goal side's break-even (31%) (20:38 UK, minute 81)
+**Score:** West Ham U21 1 Millwall U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 30% (the price says 33%); West Ham U21 normal 16% (price 15%); Millwall U21 quiet 14% (price 18%). Reading 5 seconds old.
+**Fair price v market:** West Ham U21 82% v 79%, draw 16% v 19%, Millwall U21 2% v 2%; over 1.5 goals 35% v 42%
 
 ### WHAT CHANGED: goal signal 31% crossed below the goal side's break-even (32%) (20:36 UK, minute 79)
 **Score:** West Ham U21 1 Millwall U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)

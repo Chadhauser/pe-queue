@@ -4,47 +4,39 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:40 UK):** Notts Co 1 Blackpool 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.26-1.07, the market's 1.54-1.20. The live trader: 6 positions on this game (1 counted, the rest watching only), +£3.40 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.82, both ways +£11.52. Both ways now: no trade: the price is fair.
+**Bottom line (20:41 UK):** Notts Co 1 Blackpool 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.28-1.08, the market's 1.56-1.21. The live trader: 6 positions on this game (1 counted, the rest watching only), +£3.40 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.82, both ways +£11.52. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed under 3.5 goals at 1.40 (20:41 UK, minute 84)
+**Score:** Notts Co 1 Blackpool 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 22% (the price says 26%); Notts Co quiet 13% (price 17%); Blackpool normal 10% (price 9%). Reading 15 seconds old.
+**Fair price v market:** Notts Co 1% v 1%, draw 14% v 15%, Blackpool 85% v 84%; over 3.5 goals 25% v 29%
+**Form:** the form book has no row for this game
+**Our expected goals:** Notts Co 1.28, Blackpool 1.08 (score 1-2; the market's prices summed to 1.56 and 1.21 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Notts Co 1.77, Blackpool 1.03, total 2.80 (ratings to 2026-12-21, 12+ games each); rest of game from minute 84: 0.36; chances so far: feed 306 s old (stale, not shown). Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.91.
+**What we did (the live trader's frozen plans, paper):** OPEN: Late Goal 78 on Over 2.5 Goals, in at 2.40; now no price if closed at the real price; OPEN: Back Over 2.5 At 65 When 1-1 on Over 2.5 Goals, in at 1.58; now no price if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Over 2.5 Goals at 2.40 (Late Goal 78, card: watch, paper only); the instruction is 384 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£2.82.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 3.5 goals at 1.40, £50.00; matched £50.00 backing under 3.5 goals at 1.40 (resting offer); open now -£0.70 at the real price. Game total +£11.52.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid +£1.96 a minute over the last 5 (28 ticks, 1.68 to 1.40); a goal would have cost -£50.00. The goal side lost £2.06 a minute in drift; a goal would have paid +£91.14. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 18 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£29.78 a minute over the last 5 (168 ticks, 4.20 to 1.04); a goal would have cost +£98.00. The goal side lost £1.03 a minute in drift; a goal would have paid +£304.89. Break-even: the no-goal side if a goal comes less than always in 10 minutes, the goal side if more than 3 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 28 times in 100; the market says 25%; we say 22%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 84' 22% v 25% (1-2)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 84 (Betfair clock, now); score 1-2 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 15 s old).
+- **WHY (Staged First Goal, +£3.40):** 0-0 early: back the first goal in three slices, out when it comes (63 of 121 games agreed, unclear). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
+  - Recording: all 34 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 23 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay 1 - 1 (Correct Score) 2.8 out 2.76 -£0.12 (the side flipped). Running total -£0.83 on 2 trades.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (20:41 UK, minute 84)
+**Score:** Notts Co 1 Blackpool 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 22% (the price says 25%); Notts Co quiet 13% (price 16%); Blackpool normal 10% (price 9%). Reading 3 seconds old.
+**Fair price v market:** Notts Co 1% v 1%, draw 14% v 15%, Blackpool 85% v 84%; over 3.5 goals 25% v 28%
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 3 to Blackpool: Notts Co 1-2 Blackpool (20:37 UK, minute 80)
 **Score:** Notts Co 1 Blackpool 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 22% (the price says 26%); Notts Co quiet 12% (price 17%); Blackpool normal 10% (price 9%). Reading 6 seconds old.
 **Fair price v market:** Notts Co 3% v 3%, draw 18% v 19%, Blackpool 80% v 78%; over 3.5 goals 34% v 36%
-**Form:** the form book has no row for this game
-**Our expected goals:** Notts Co 1.22, Blackpool 1.04 (score 1-2; the market's prices summed to 1.47 and 1.17 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Notts Co 1.77, Blackpool 1.03, total 2.80 (ratings to 2026-12-21, 12+ games each); rest of game from minute 83: 0.39; chances so far: feed 245 s old (stale, not shown). Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.91.
-**What we did (the live trader's frozen plans, paper):** OPEN: Late Goal 78 on Over 2.5 Goals, in at 2.40; now no price if closed at the real price; OPEN: Back Over 2.5 At 65 When 1-1 on Over 2.5 Goals, in at 1.58; now no price if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 2.5 Goals at 2.40 (Late Goal 78, card: watch, paper only); the instruction is 135 seconds old.**
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£2.82.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£11.52.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid -£2.86 a minute over the last 5 (-46 ticks, 1.15 to 1.61); a goal would have cost -£50.00. The goal side made £17.64 a minute in drift; a goal would have paid +£362.60. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 4.5 / over 4.5 goals: no goal paid -£0.64 a minute over the last 5 (-7 ticks, 1.03 to 1.10); a goal would have cost -£18.01. The goal side made £39.20 a minute in drift; a goal would have paid +£1584.33. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 26%; we say 22%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 80 (Betfair clock, now); score 1-2 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 6 s old).
-- **WHY (Staged First Goal, +£3.40):** 0-0 early: back the first goal in three slices, out when it comes (63 of 121 games agreed, unclear). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
-  - Recording: all 34 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 22 open, 1 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 2 (current score): back/lay 1.59/1.63 now, 5.90/6.20 5 minutes ago; one quiet minute +£27.48 per £50 backed; a goal now -£50.00; gap 4 steps; money waiting £4 at our resting price, £261 to take; should be 1.57 from the busy markets (behind by 4 steps).
-  - Correct score 2 - 2 (Notts Co scores next): back/lay 5.10/6.40 now, 17.50/19.00 5 minutes ago; one quiet minute +£19.29 per £50 backed; a goal now +£58.15; gap 11 steps; money waiting £12 at our resting price, £8 to take; should be 5.54 from the busy markets (behind by 2 steps).
-  - Correct score 1 - 3 (Blackpool scores next): back/lay 6.80/9.80 now, 42.00/48.00 5 minutes ago; one quiet minute +£38.20 per £50 backed; a goal now +£93.28; gap 15 steps; money waiting £40 at our resting price, £57 to take; should be 9.40 from the busy markets (behind by 6 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 5 s, 0 s. Offers rested at the true price inside the gap: 24 placed, 14 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Asian Handicap: back Notts Co +1.25 at 1.24: +£0.52 on £50 (+1.0p per £1), quiet minute -£1.80, gap 9 steps, money £135, implied 1.22**
-    - **Over/Under 3.5 Goals: back Under 3.5 Goals at 1.59: +£0.34 on £50 (+0.7p per £1), quiet minute -£2.81, gap 1 steps, money £115, implied 1.57**
-    - **Correct Score: back 1 - 2 at 1.59: +£0.34 on £50 (+0.7p per £1), quiet minute +£27.48, gap 4 steps, money £261, implied 1.57**
-    - Match Odds: back Notts Co at 38.00: +£0.10 on £2 (+6.3p per £1), quiet minute -£8.82, gap 1 steps, money £2, implied 35.06
-    - Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.07: +£0.01 on £1 (+0.9p per £1), quiet minute +£0.37, gap 1 steps, money £1, implied 1.08
-    - Double Chance: lay Draw or Away at 1.03: -£0.06 on £50 (-0.1p per £1), quiet minute -, gap - steps, money £100, implied 1.03
-    - Blackpool +1: back Blackpool +1 at 1.01: -£0.07 on £4 (-1.9p per £1), quiet minute -£9.99, gap 348 steps, money £4, implied 1.03
-    - Half Time/Full Time: back Notts Co/Notts Co at 30.00: -£0.32 on £2 (-16.1p per £1), quiet minute -, gap - steps, money £2, implied 35.06
-    - Draw no Bet: back Notts Co at 24.00: -£0.49 on £3 (-14.4p per £1), quiet minute -, gap - steps, money £3, implied 28.59
-    - Total Goals Odd/Even: back Odd at 1.41: -£0.69 on £50 (-1.4p per £1), quiet minute +£8.27, gap 13 steps, money £162, implied 1.42
-    - Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.02: -£0.94 on £50 (-1.9p per £1), quiet minute -, gap - steps, money £606, implied 1.00
-    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.03: -£0.95 on £50 (-1.9p per £1), quiet minute -, gap - steps, money £658, implied 1.01
-  - Break-even, back 1 - 2 (Correct Score): pays if a goal comes less than 85 in 100; the market says 24 in 100; we say 24 in 100.
-  - Break-even, back Odd (Total Goals Odd/Even): pays if a goal comes less than 75 in 100; the market says 24 in 100; we say 24 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back 1 - 2 (Correct Score) at 1.63 for £50, £4 queued ahead, £0 matched; last trade: lay 1 - 1 (Correct Score) 2.8 out 2.76 -£0.12 (the side flipped). Running total -£0.83 on 2 trades.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (20:37 UK, minute 79)
 **Score:** Notts Co 1 Blackpool 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
