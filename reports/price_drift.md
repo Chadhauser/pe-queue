@@ -2,7 +2,7 @@
 
 **On paper now: rules worth £4,541 a month at £50 a bet if every test edge holds. 2 of 30 rules DRIFTED: GRY-FP1, GRY-FP2. 18 are getting the odds they were tested at, 8 have too few paper bets to say (20 on 3 days needed).**
 
-_Updated 2026-12-22 06:11 UTC every day by /root/pe-sports/season810/drift.py (job 810); chaser check 11 reads it. DRIFTED = the average odds on paper are outside what the test itself would give for that many bets, 99 times in 100. This report only compares odds, so the goal signal and the fair price are not used in it._
+_Updated 2026-12-22 06:42 UTC every day by /root/pe-sports/season810/drift.py (job 810); chaser check 11 reads it. DRIFTED = the average odds on paper are outside what the test itself would give for that many bets, 99 times in 100. This report only compares odds, so the goal signal and the fair price are not used in it._
 
 | Rule | Where | Test odds (bets) | Paper odds (bets) | Normal range | Verdict | Is it picking different matches? |
 |---|---|---|---|---|---|---|
