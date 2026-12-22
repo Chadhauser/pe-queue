@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 12 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 14 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -27,14 +27,14 @@ Search book: 4 rules on paper, 12 settled today; 0 promoted to the shortlist so 
 | football | 15:54 | Adana 1954 FK v Amed Sportif Faaliyetler | Under 1.5 Goals | back | taken | 7.60 | £19.60 | lost | -£19.60 | 67483 | trade | none \| - \| - |
 | football | 16:24 | Basaksehir v Bursaspor | Under 1.5 Goals | back | taken | 5.30 | £11.32 | lost | -£11.32 | 67483 | trade | none \| - \| - |
 | football | 16:28 | Asyut Petroleum v ENPPI | Under 2.5 Goals | back | taken | 1.17 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 21% (14s) \| +1.1 \| - |
-| football | 16:31 | FK Sumqayit v Kapaz Ganja | Under 2.5 Goals | back | taken | 1.20 | £11.19 | open | - | 924 | bet | NORMAL 26% (55s) \| -0.2 \| - |
-| football | 16:55 | Jeddah Club v Al-Anwar Club | Under 2.5 Goals | back | taken | 1.19 | £50.00 | open | - | 924 | bet | not stamped yet |
+| football | 16:31 | FK Sumqayit v Kapaz Ganja | Under 2.5 Goals | back | taken | 1.20 | £11.19 | won | +£2.19 | 924 | bet | NORMAL 26% (55s) \| -0.2 \| - |
+| football | 16:55 | Jeddah Club v Al-Anwar Club | Under 2.5 Goals | back | taken | 1.19 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 26% (27s) \| +2.8 \| - |
 
-Today's total: +£124.67 on 12 settled of 14 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£76.86 on 14 settled of 14 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£128.47, bank now £1,582.13, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£124.67 on 12 settled, £432 staked (+28.9 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,794.47 on 5,005 settled, £156,833 staked (-7.5 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£76.86 on 14 settled, £493 staked (+15.6 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,842.27 on 5,007 settled, £156,894 staked (-7.5 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£124.67 on 12 settled bets, each bet once.
+Search book day figure (body only, order 801): +£76.86 on 14 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
