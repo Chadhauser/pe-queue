@@ -6,10 +6,10 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 
 **Bottom line (20:55 UK):** Luton 4 Crystal Palace U21 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 2.83-0.81, the market's 3.36-1.17. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.34, both ways +£8.54. Both ways now: no reading.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:55 UK, minute 90)
+### WHAT CHANGED: FULL-TIME Luton 4-1 Crystal Palace U21 (20:55 UK, minute 90)
 **Score:** Luton 4 Crystal Palace U21 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**Goal signal:** no fresh reading for this game (newest 27 seconds old); the price says ? for the next 10 minutes.
-**Fair price v market:** Luton 100% v 99%, draw 0% v 0%, Crystal Palace U21 0% v 0%
+**Goal signal:** no fresh reading for this game (newest 12 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Luton 100% v ?, draw 0% v ?, Crystal Palace U21 0% v ?
 **Form:** the form book has no row for this game
 **Our expected goals:** Luton 2.83, Crystal Palace U21 0.81 (score 4-1; the market's prices summed to 3.36 and 1.17 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.14.
@@ -18,9 +18,14 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£8.54.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 89' 9% v ? (4-1); 90' ? v ? goal pending
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 4-1 (Betfair's settled goal lines and Correct Score); reading NAN (goal signal, 12 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:55 UK, minute 90)
+**Score:** Luton 4 Crystal Palace U21 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal:** no fresh reading for this game (newest 27 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Luton 100% v 99%, draw 0% v 0%, Crystal Palace U21 0% v 0%
 
 ### WHAT CHANGED: GOAL 5: Luton 4-0 Crystal Palace U21 (pending Betfair settlement) (20:49 UK, minute 88)
 **Score:** Luton 4 Crystal Palace U21 0 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
