@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-22 06:57 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-22 19:44 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **M765-FB1**: £0 a month at £50 a bet, £0 uncapped; 9 of 100 forward paper orders, too early to read. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -184,3 +184,5 @@ one real bet session ended 2026-11-30 14:48 exit 0
 904 07:38 UTC 22 Dec: Peter said yes to BUILDING the placer change (lay, fill-or-kill, £2): build and tests only, nothing switched on; session alive: 1 | REAL_MONEY_OFF present: yes | ON files: 0
 904 done: placer lay path (PLACE_LAG, £2 fill-or-kill lay under 5.0, worst £7.80) built and tested on fakes, nothing switched on; new placer hash 750de288… awaits Peter; tests 100/106 safe-path (6 old oneshot tape-lock fails, same as before) + 39/39 place-lag; today's dry run through the new path fills reports/placer_904.md at 17:15/19:15/21:15 UTC | REAL_MONEY_OFF present: yes
 903 done: 09:17 UTC 22 Dec: half-time whistle no longer read as a goal (24 trades hit since 13 Dec; on the counted book the fault saved £163.93 flat, corrected view beside the ledger); racing money each bet once (+£121 in 5 d, not a monthly rate, was +£1,081 a month); T1 replay: archive read ignored its filters, fixed, t5 x2 PASS, t6 right picks but slow (yes/no asked); reports/fix_903.md
+905 19:49 UTC 22 Dec: rehearsal test alert (one, about 20:10 UTC, Inter v Lazio only); dry intake row-write fault; t6 test day; session alive: 1 | REAL_MONEY_OFF present: yes
+905 done: test alert sent 20:10 UTC, Apple accepted (201), one only, nothing switched on; dry intake NaN row-write fault fixed (test a40, 40/40), stop lifted, restarted 19:54, replay 46 of 53 would place 0 stops 0 order calls; t6 moved to 11 Dec block, read-ahead PASS 0.99 s, known answer FAIL 13 v 14 live | REAL_MONEY_OFF present: yes
