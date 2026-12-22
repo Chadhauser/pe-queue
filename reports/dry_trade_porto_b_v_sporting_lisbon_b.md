@@ -4,13 +4,13 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:02 UK):** Porto B 1 Sporting Lisbon B 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.94-1.44, the market's 1.36-2.00. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.66, both ways -£18.91. Both ways now: no-goal side on. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 89% against the market's 2%; our fair price for the away is 7% against the market's 98%).
+**Bottom line (20:04 UK):** Porto B 1 Sporting Lisbon B 1 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.94-1.44, the market's 1.36-2.00. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.66, both ways -£18.91. Both ways now: no-goal side on. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 89% against the market's 3%; our fair price for the away is 7% against the market's 97%; Betfair's Correct Score has disagreed with our score for 87 seconds).
 
-### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 89% against the market's 2%; our fair price for the away is 7% against the market's 98% (20:02 UK, minute 90)
-**Score:** Porto B 1 Sporting Lisbon B 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 89% against the market's 2%; our fair price for the away is 7% against the market's 98%).
-**Goal signal, next 10 minutes:** total quiet 3% (the price says 6%); Porto B quiet 1% (price 2%); Sporting Lisbon B quiet 2% (price 3%). Reading 54 seconds old.
-**Fair price v market:** Porto B 5% v 1%, draw 89% v 2%, Sporting Lisbon B 7% v 98%; over 2.5 goals 12% v 6%
+### WHAT CHANGED: GOAL 3: Porto B 1-1 Sporting Lisbon B (pending Betfair settlement) (20:04 UK, minute 90)
+**Score:** Porto B 1 Sporting Lisbon B 1 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 89% against the market's 3%; our fair price for the away is 7% against the market's 97%; Betfair's Correct Score has disagreed with our score for 87 seconds).
+**Goal signal, next 10 minutes:** total quiet 2% (the price says 2%); Porto B normal 1% (price 1%); Sporting Lisbon B normal 1% (price 1%). Reading 61 seconds old.
+**Fair price v market:** Porto B 5% v 0%, draw 89% v 3%, Sporting Lisbon B 7% v 97%; over 3.5 goals 1% v 2%
 **Form:** the form book has no row for this game
 **Our expected goals:** Porto B 0.94, Sporting Lisbon B 1.44 (score 1-1; the market's prices summed to 1.36 and 2.00 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.05.
@@ -22,8 +22,13 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - the draw (back it / lay it): no goal paid +£2.11 a minute over the last 5 (25 ticks, 1.41 to 1.16); a goal would have cost -£46.38 (reopened price from our fair price). The goal side lost £2.00 a minute in drift; a goal would have paid +£45.53. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 31 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 13%; we say 15%. **NO-GOAL SIDE ON**
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 297 of 389 games agreed, strong). Facts: minute 90 (Betfair clock, now); reading QUIET (goal signal, 54 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
+- **WHAT TO WATCH NOW:** the market is SUSPENDED and the score is not confirmed: NO TRADE until Betfair settles what happened (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 89% against the market's 2%; our fair price for the away is 7% against the market's 98% (20:02 UK, minute 90)
+**Score:** Porto B 1 Sporting Lisbon B 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 89% against the market's 2%; our fair price for the away is 7% against the market's 98%).
+**Goal signal, next 10 minutes:** total quiet 3% (the price says 6%); Porto B quiet 1% (price 2%); Sporting Lisbon B quiet 2% (price 3%). Reading 54 seconds old.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:00 UK, minute 90)
 **Score:** Porto B 1 Sporting Lisbon B 1 (confirmed by Betfair's Correct Score and its goal-line markets)
