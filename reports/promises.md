@@ -1,6 +1,6 @@
 # Promises in the reports (22 Dec 2026, written by /root/pe-builder/promises/promise_tracker.py every 30 minutes)
 
-**168 overdue, 208 still in date, 0 moved with a reason, 54 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
+**168 overdue, 230 still in date, 0 moved with a reason, 54 met with evidence.** An overdue promise is the owner's to do first, or to move with a new date and the reason (`promise_tracker.py --set ID moved 'reason' YYYY-MM-DD`); the tag is then kept on the report line even when the report is rebuilt.
 
 | Status | File | Promised | Due | Evidence or reason | ID |
 |---|---|---|---|---|---|
@@ -273,9 +273,12 @@
 | open | desk_football.md | y cap. No result, so it moves to one day a night, out of the desk turn | 2026-12-23 | 1 days left | e26b7d5f94 |
 | open | desk_football.md | due: 23 Dec. The frozen quiet pocket is still judged once on 18-22 Dec | 2026-12-23 | 1 days left | 8e6148bb31 |
 | open | desk_football.md | (quiet lay-Over: too heavy for a desk turn; next: one day a night) -> | 2026-12-23 | 1 days left | 4863f72782 |
+| open | desk_football.md | STEP (g): keep live paper honest against the replay daily | 2026-12-23 | 1 days left | bbca9c3926 |
 | open | desk_greyhounds.md | rice shape (round trips, jumps, who is faster) on days before the lock | 2026-12-23 | 1 days left | cb1f1459e6 |
 | open | desk_greyhounds.md | ice shape (round trips, jumps, who is faster), on days before the lock | 2026-12-23 | 1 days left | dd08ab4b82 |
 | open | desk_greyhounds.md | g fills at the fair place price; next far-side offer for 60 s) -> next | 2026-12-23 | 1 days left | bb8ffe384a |
+| open | desk_racing.md | st its nightly replay, plus the daily check of live against the replay | 2026-12-23 | 1 days left | 35e9ed71c7 |
+| open | desk_racing.md | CARDS: RC-01, RC-02, RC-04, RC-09 -> next | 2026-12-23 | 1 days left | d990577be5 |
 | open | desk_smarkets.md | pend on a break of serve), and at 5-second Smarkets detail from 28 Dec | 2026-12-23 | 1 days left | 71ada27b16 |
 | open | desk_smarkets.md | air when Smarkets moves first, through the honest fill engine) -> next | 2026-12-23 | 1 days left | 99173cac40 |
 | open | desk_snooker.md | orm from a free public source) to the prices, with wrong pairs counted | 2026-12-23 | 1 days left | b4b833ff1b |
@@ -306,6 +309,7 @@
 | open | breaks.md | y rules (buy and sell) did not run at all on a half day, so a position | 2026-12-24 | 2 days left | ce2f704ed8 |
 | open | desk_basketball.md | counted (ESPN's free public play-by-play to the 5-9 Dec college games) | 2026-12-24 | 2 days left | 3a82e10ab0 |
 | open | desk_basketball.md | CARDS: RD-BASKETBALL, BB-02 (new: market lag) -> next | 2026-12-24 | 2 days left | 912385de72 |
+| open | desk_basketball.md | ring into the pairing-check table so wrong pairs are counted there too | 2026-12-24 | 2 days left | 5e8bd47a4e |
 | open | desk_cricket.md | e; next: build the reading from the price plus the over count) -> next | 2026-12-24 | 2 days left | 69e58ccd4d |
 | open | desk_darts.md | ed entry next, on World Championship 11-14 Dec as each day unlocks) -> | 2026-12-24 | 2 days left | 29b8e71250 |
 | open | desk_football.md | Nov-9 Dec), and the way to trade it is to rest offers, not take prices | 2026-12-24 | 2 days left | aa8c676336 |
@@ -315,6 +319,7 @@
 | open | desk_football.md | to it, down after two spreads; it became the resting-offer version) -> | 2026-12-24 | 2 days left | 15f7178d1d |
 | open | desk_football.md | ; it became a lay-only run after correcting our price's 4.6-point lean | 2026-12-24 | 2 days left | 4c0c5c5351 |
 | open | desk_football.md | ur model leans 4.6 pts; next: correct the lean, lay only, all days) -> | 2026-12-24 | 2 days left | 97dc0604a8 |
+| open | desk_football.md | 0 min, Under priced 1.5-2.0 pocket before 18-27 Dec leave the lock) -> | 2026-12-24 | 2 days left | 965844e33a |
 | open | desk_greyhounds.md | there (about £7 a bet), so the next try is resting our own place offer | 2026-12-24 | 2 days left | f9658473a7 |
 | open | desk_greyhounds.md | CARDS: GR-04 (new, two routes today) -> resting place offer | 2026-12-24 | 2 days left | 592f7179b9 |
 | open | desk_greyhounds.md | t is not yet clear of luck, so it gets a longer replay on 1 Nov-11 Dec | 2026-12-24 | 2 days left | 3a1d5838fc |
@@ -322,6 +327,7 @@
 | open | desk_ice_hockey.md | n offer inside the spread instead of taking, through the honest engine | 2026-12-24 | 2 days left | f14918b776 |
 | open | desk_ice_hockey.md | sh (c) with goal times lined up to the wall clock and the resting test | 2026-12-24 | 2 days left | 669e4b2046 |
 | open | desk_ice_hockey.md | RD-ICEHOCKEY, IH-01 (new), IH-02 (new); moved to ice_hockey.md -> next | 2026-12-24 | 2 days left | 8c609f9dc1 |
+| open | desk_matchbook.md | same script first thing next session, in the background from the start | 2026-12-24 | 2 days left | d3e61f2d30 |
 | open | desk_racing.md | once each; RC-10 next: a resting lay at fair placed before the signal | 2026-12-24 | 2 days left | 13c4a6968f |
 | open | desk_snooker.md | lled, and that sets the next route: rest one side only, with the drift | 2026-12-24 | 2 days left | 2604f2480d |
 | open | desk_snooker.md | RDS: SN-01 (one-sided fills found; next is one side with the drift) -> | 2026-12-24 | 2 days left | c40c4c56b9 |
@@ -345,40 +351,56 @@
 | open | desk_snooker.md | d, because snooker has neither yet. A frame-from-this-visit reading is | 2026-12-25 | 3 days left | 80f1b86c5d |
 | open | desk_snooker.md | nd handicap markets beside the stream) -> due: 23 Dec. Frame reading -> | 2026-12-25 | 3 days left | 3144d1fe48 |
 | open | portfolio.md | signal: golf has no live "what happens next" reading yet (card RD-GOLF | 2026-12-25 | 3 days left | e2aa45de6d |
+| open | trader.md | ec): 69 of the 100 needed so far, agreeing 94.2%; the 100 are expected | 2026-12-25 | 3 days left | 3de3b3828c |
 | open | backtest_ledger.md | ck history as a signal: ticks before 26 Nov were not kept; enough days | 2026-12-26 | 4 days left | 5659605d3f |
 | open | desk.md | 8, backed back at 4.14). The money behind them is informed. Next route | 2026-12-26 | 4 days left | 270491e38d |
 | open | desk_american_football.md | the page could see. Now it has a running recorder and two cards, both | 2026-12-26 | 4 days left | ddb347e1d2 |
 | open | desk_baseball.md | reading is now being built from free MLB play-by-play history instead | 2026-12-26 | 4 days left | d26ce1efda |
 | open | desk_baseball.md | 26 MLB play-by-play, fitted on 2024-25 and scored once on 2026 -> next | 2026-12-26 | 4 days left | 81239df589 |
+| open | desk_football.md | s too dear, 11 games; next: skip a stage when the reading is quiet) -> | 2026-12-26 | 4 days left | 72b2c45836 |
 | open | desk_racing.md | fore the signal, by: 24 Dec; RC-08 next: half stake on both tie markets | 2026-12-26 | 4 days left | bb59a7a112 |
+| open | desk_racing.md | 02: does the pull rate repeat by: market type, field size or price band | 2026-12-26 | 4 days left | 70644db023 |
 | open | desk_rugby.md | -12-25. New cards: one market lagging another (judge once on 19-24 Dec | 2026-12-26 | 4 days left | b62f31f725 |
 | open | desk_rugby.md | ig score (freeze, then judge once on 19-24 Dec through the fill engine | 2026-12-26 | 4 days left | fd7e138846 |
 | open | desk_tennis.md | xt: rest only in the 90-second change of ends, out when the gap closes | 2026-12-26 | 4 days left | 21e3bd30e9 |
 | open | desk_tennis.md | STEP (e): a trade that clears costs, built from the fair price | 2026-12-26 | 4 days left | 7cb9700d65 |
 | open | desk_tennis.md | ting tried both sides, picked off by: faster hands; change of ends next | 2026-12-26 | 4 days left | 0c75f8ba1b |
 | open | portfolio.md | reading is now being built from free MLB play-by-play history instead | 2026-12-26 | 4 days left | 582e2727e8 |
+| open | desk_basketball.md | n step (c), the feed's real delay against the price on 22-26 Dec games | 2026-12-27 | 5 days left | 4a54f45523 |
+| open | desk_basketball.md | CARDS: RD-BASKETBALL, BB-02 -> next | 2026-12-27 | 5 days left | 8b2fe0cb90 |
 | open | desk_boxing.md | d finishes, plus side-market lag at the real second on the 24 Dec card | 2026-12-27 | 5 days left | d4dc76f540 |
 | open | desk_boxing.md | CARDS: BX-01 (new, two routes recorded) -> next | 2026-12-27 | 5 days left | d3a7309fa6 |
 | open | desk_cricket.md | price's shape and the readings, judged once through the honest engine | 2026-12-27 | 5 days left | 6b3dd5a5c6 |
 | open | desk_cross_exchange.md | map; next: trade on Betfair when Smarkets or Matchbook moves first) -> | 2026-12-27 | 5 days left | 83c1490670 |
+| open | desk_cross_exchange.md | 2-26 Dec judged once, plus a resting Smarkets offer at Betfair's price | 2026-12-27 | 5 days left | 5d57d8725c |
+| open | desk_cross_exchange.md | due: 27 Dec; XX-02 (map updated: Smarkets racing £7 a day, not £132) -> | 2026-12-27 | 5 days left | d473a7925f |
 | open | desk_darts.md | STEP (b): pair outside data to darts prices | 2026-12-27 | 5 days left | 887578fd7a |
 | open | desk_darts.md | odds v set markets lag: freeze a rule, judge it once on 20-26 Dec) -> | 2026-12-27 | 5 days left | 412d0413f4 |
 | open | desk_ice_hockey.md | esting test, by: 2026-12-24; then (d), a goal reading against the price | 2026-12-27 | 5 days left | 095c37c2fa |
 | open | desk_matchbook.md | n 60 s, and if so trade them on Betfair through the honest fill engine | 2026-12-27 | 5 days left | 1c34a84bf1 |
+| open | desk_racing.md | Dec; RC-04: pre-off ticks from the database through the honest engine | 2026-12-27 | 5 days left | e4ad4f87be |
+| open | desk_smarkets.md | goes on the trader. The next try rests an offer rather than taking one | 2026-12-27 | 5 days left | 6db35009df |
+| open | desk_smarkets.md | eplay -£590 / -£681; next: rest a Betfair offer at Smarkets' new price | 2026-12-27 | 5 days left | 727e9a6adf |
+| open | desk_smarkets.md | next: rest a Betfair offer at Smarkets' new price, due: 27 Dec) -> next | 2026-12-27 | 5 days left | 7f1fc0ff0f |
 | open | improver.md | ibration.md rolls a day at a time from 28 Dec. The other sports follow | 2026-12-27 | 5 days left | 839ee01941 |
 | open | improver.md | s open yet; 18 Dec opens on 28 Dec. Other sports and break_goal follow | 2026-12-27 | 5 days left | 8baf2f2351 |
+| open | portfolio.md | goes on the trader. The next try rests an offer rather than taking one | 2026-12-27 | 5 days left | 08970bc9f3 |
 | open | stack_871.md | **Next attempts** (card FB-41 | 2026-12-27 | 5 days left | 43d79463cd |
 | open | desk.md | 100), so the one tick is the whole loss. Card stays OPEN. Next attempt | 2026-12-28 | 6 days left | eddf8ab8ad |
 | open | desk_esports.md | re, on the first January event (about 15 Jan 2027); before then, check | 2026-12-28 | 6 days left | 8c071ad4d5 |
 | open | desk_esports.md | check daily for map markets and record them beside the stream) -> next | 2026-12-28 | 6 days left | 9bdbeaba63 |
 | open | desk_golf.md | round trips at honest fills on our 2-second golf tape (18 Dec onward) | 2026-12-28 | 6 days left | a2efdd627c |
+| open | desk_smarkets.md | ), and resting rather than taking on Betfair when Smarkets moves first | 2026-12-28 | 6 days left | f7b56b1b4e |
+| open | desk_smarkets.md | 4.7%, Smarkets-first 133 same v 143 opposite; next basketball 8-12 Dec | 2026-12-28 | 6 days left | 58aaae99e8 |
 | open | desk_volleyball.md | about 1,800 matches); the Polish and Korean leagues are not. Pair them | 2026-12-28 | 6 days left | 703ecd6388 |
 | open | desk_volleyball.md | xchange. Next: list market types again once volleyball is listed. Both | 2026-12-28 | 6 days left | ded38ad640 |
 | open | refine_888.md | goal-risk minutes, never on a goal (lesson 888-3, card FB-51 attempt 4 | 2026-12-28 | 6 days left | 20cb5c1120 |
 | open | desk_cross_exchange.md | history before the lock, by: 19 Dec 2026; redone on the fine recording | 2026-12-29 | 7 days left | 606940f47b |
 | open | desk_cross_exchange.md | many seconds, on the 2 s Matchbook and 5 s Smarkets in-play recording | 2026-12-29 | 7 days left | 9c172f25ea |
+| open | desk_cross_exchange.md | Matchbook every 2 seconds and Smarkets every 5 seconds against Betfair | 2026-12-29 | 7 days left | 0c2077841e |
 | open | desk_matchbook.md | book against Betfair's 1 s stream after goals, using the 2 s recording | 2026-12-29 | 7 days left | 46b299a030 |
 | open | desk_matchbook.md | ho moves first and by: how many seconds, on the 2 s Matchbook recording | 2026-12-29 | 7 days left | c353c1d28c |
+| open | desk_matchbook.md | ves first and by: how many seconds, on the 2-second Matchbook recording | 2026-12-29 | 7 days left | 2ff558c03b |
 | open | desk_esports.md | 24 recorded matches by: 19 Dec 2026; pairing for the next event's pages | 2027-01-14 | 23 days left | a82420d2f1 |
 | met | test_798.md | ts ways on the rebuilt files and the clinic takes the failed families. | 2026-12-10 | done 12 Dec (chaser_job_promises.md): 6,888 ways with 300+ orders; with no edge about 200 would pass and the best reach t 4.3 (t 5.7 at 1 in 20); our 11 passers' best is t 2.72, so none clears; the league table header now shows this every run | f64f175821 |
 | met | gate_800.md | 26 minute history, so the gate can be judged on years rather than days | 2026-12-11 | done 12 Dec (chaser_job_promises.md): GATE-800 v1 judged on 62 months the signal never saw (Aug 2021-Sep 2026, 1.17m orders, 133k matches, v3's history half): it lifts goals lays +0.39 and goals backs +0.53 per £100, both halves, every exit, clear of the luck line (+0.04 / +0.34); gate stays as frozen. Map rules' exact second and market id also done 12 Dec: when765.py, golden 24 of 24, 729 stamps redone (old ones were 3-4 min late) | a79a727070 |

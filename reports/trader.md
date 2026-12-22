@@ -1,6 +1,6 @@
-# The trader (paper) - Tue 22 Dec 2026 06:31 UTC
+# The trader (paper) - Tue 22 Dec 2026 08:23 UTC
 
-Paper bank £1,123.94 (from £1,000 on 2026-12-16; today +£0.00; 268 ledger lines, each bet counted once; ledger bank/ledger.csv). Self-check: bank = start + sum of ledger: reconciled to the penny at 06:31 UTC.
+Paper bank £1,123.94 (from £1,000 on 2026-12-16; today +£0.00; 268 ledger lines, each bet counted once; ledger bank/ledger.csv). Self-check: bank = start + sum of ledger: reconciled to the penny at 08:23 UTC.
 
 Before the game shows anything: -£6.35 a game over 84 games (luck ±£5.10), 37% up, down and clear of luck | Waits for what the game does: +£1.73 a game over 202 games (luck ±£2.57), 69% up, up inside luck | Readings alone: no trades yet (judge rule never released; the 872 shadow on the dry-trade page) (counted trades since 13 Dec, each once; job 885)
 
