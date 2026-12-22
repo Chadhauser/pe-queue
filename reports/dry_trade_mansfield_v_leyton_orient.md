@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:30 UK):** Mansfield 1 Leyton Orient 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.48-1.08, the market's 1.82-1.48. The live trader: 4 positions on this game (1 counted, the rest watching only), -£82.56 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.42, both ways -£6.74. Both ways now: no-goal side on.
+**Bottom line (21:31 UK):** Mansfield 1 Leyton Orient 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.49-1.09, the market's 1.85-1.50. The live trader: 4 positions on this game (1 counted, the rest watching only), -£87.87 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.42, both ways -£6.74. Both ways now: no-goal side on.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of under 2.5 goals: in 1.37, out 1.30, +£2.64 (reading turned) (21:28 UK, minute 87)
 **Score:** Mansfield 1 Leyton Orient 1 (confirmed by Betfair's Correct Score and its goal-line markets)
