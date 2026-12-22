@@ -1,23 +1,23 @@
-**No work in 3+ days: American football (3 d), Baseball (3 d), Rugby (union and league) (3 d), Smarkets (exchange) (3 d).** **Idea cards past their date: FB-02 (Football), FB-05 (Football), FB-08 (Football), FB-09 (Football), FB-16 (Football), FB-17 (Football), FB-18 (Football), FB-27 (Football), FB-40 (Football), FB-42 (Football), FB-49 (Football), FB-50 (Football), TN-01 (Tennis), RD-TENNIS (Tennis).**
+**No work in 3+ days: American football (3 d), Baseball (3 d), Rugby (union and league) (3 d).** **Idea cards past their date: FB-02 (Football), FB-05 (Football), FB-08 (Football), FB-16 (Football), FB-17 (Football), FB-18 (Football), FB-27 (Football), FB-40 (Football), FB-42 (Football), FB-49 (Football), FB-50 (Football), TN-01 (Tennis), RD-TENNIS (Tennis).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Tue 22 Dec 2026 06:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Tue 22 Dec 2026 07:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,123.94 (from £1,000 on 2026-12-16), settled bets only, each once.
 
-Making money at honest fills (paper): Horse racing +£1,089 a month (218 bets in 6 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
+Making money at honest fills (paper): Horse racing +£1,081 a month (218 bets in 6 d). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
-**Football** · desk: MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
+**Football** · desk: Football, 22 Dec 2026: nothing live for real money (£0; paper -£2,371 a month at honest fills); today's two tests found no trade to freeze: the staged first-goal plan made its money only where our own price said the bet was too dear (11 games), and the quiet-games Under is up on later days in every match state, so the next try is one frozen 46-60 minute pocket judged on clean days from 28 Dec.
 - one-second days: 19 (from 2026-12-04)
 - outside data paired: 87%
 - fair price / signal: calibrated: goal signal beats 53/level 22/worse 1; fair price beats 1/level 58/worse 8
 - honest tests, last 7 days: 45
 - plans on paper: 32 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 69 of 30 on 5 days (Back Over 2.5 Early Trade First Goal)
-- pounds a month at honest fills: -£2,371 (333 bets in 6 d)
+- pounds a month at honest fills: -£2,354 (333 bets in 6 d)
 - days since anyone worked on it: 0 (2026-12-22, desk report)
-- ideas open: 73 (ideas/football.md)
-- next attempt due: 2026-12-20 (FB-09) **PAST ITS DATE: FB-02, FB-05, FB-08, FB-09, FB-16, FB-17, FB-18, FB-27, FB-40, FB-42, FB-49, FB-50**
+- ideas open: 74 (ideas/football.md)
+- next attempt due: 2026-12-20 (FB-17) **PAST ITS DATE: FB-02, FB-05, FB-08, FB-16, FB-17, FB-18, FB-27, FB-40, FB-42, FB-49, FB-50**
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-22
 
 **Horse racing** · desk: Horse racing, 22 Dec 2026: £0 real. The place lag is still THROUGH your gate on paper with 21 Dec counted: 159 live bets over 6 days (16-21 Dec), +£113.87, about £577 a month. It is waiting on your a, b or c on reports/case_place_lag.md. Fair price and signal: used, the plan's own fair price worked out from the win prices is the signal, unchanged; goal signal not used because racing has no goals. Not applied: form (must-have 3), because the rule is frozen. No lay was at 5.0 or longer (highest 4.80).
@@ -27,7 +27,7 @@ Making money at honest fills (paper): Horse racing +£1,089 a month (218 bets in
 - honest tests, last 7 days: 4
 - plans on paper: 4 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 159 of 30 on 6 days (Racing In-Running Place Lag)
-- pounds a month at honest fills: +£1,089 (218 bets in 6 d)
+- pounds a month at honest fills: +£1,081 (218 bets in 6 d)
 - days since anyone worked on it: 0 (2026-12-22, desk report)
 - ideas open: 19 (ideas/racing.md)
 - next attempt due: 2026-12-23 (RC-01)
@@ -61,7 +61,7 @@ Making money at honest fills (paper): Horse racing +£1,089 a month (218 bets in
 
 **Cricket** · desk: MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
 - one-second days: 0; 26 d at 2-3 s in play
-- outside data paired: 88%
+- outside data paired: 86%
 - fair price / signal: calibrated: cricket beats 1/level 21/worse 19
 - honest tests, last 7 days: 0
 - plans on paper: 0 frozen on the trader
@@ -215,7 +215,7 @@ Making money at honest fills (paper): Horse racing +£1,089 a month (218 bets in
 - next attempt due: 2026-12-28 (RD-ESPORTS)
 - next step: (d) what the readings (fair price, live signal, form) know that the price does not; date: 2026-12-23
 
-**Smarkets (exchange)** · desk: Smarkets desk, 19 Dec 2026: nothing live, £0 a month; on 265 in-play football games (5-9 Dec) Betfair moved first after 98% of goals and Smarkets pulled its prices rather than leave them stale, so the Smarkets-v-Betfair lag is worth about £60 a month (about £850 only if every brief cross filled) and taking it is against Smarkets' terms; it is not going on the trader.
+**Smarkets (exchange)** · desk: Smarkets desk, 22 Dec 2026: nothing live, £0 a month. In tennis, where Betfair does not suspend, Smarkets is almost never left at an old price (4.7% of looks in the first 10 seconds, about £125 a month only if every brief chance filled, and taking it breaks Smarkets' terms). When Smarkets moves first, Betfair does not follow it in either direction, so nothing goes on the trader. The next try rests an offer rather than taking one, due 27 Dec.
 - one-second days: 0; snapshots every 15-60 s, not one-second
 - outside data paired: n/a: exchange row (facts sit on the sport rows)
 - fair price / signal: no
@@ -223,9 +223,9 @@ Making money at honest fills (paper): Horse racing +£1,089 a month (218 bets in
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - pounds a month at honest fills: none: no counted paper trades
-- days since anyone worked on it: 3 (2026-12-19, desk report) **STALE**
+- days since anyone worked on it: 0 (2026-12-22, desk report)
 - ideas open: 2 (ideas/smarkets.md)
-- next attempt due: 2026-12-23 (RD-SMARKETS)
+- next attempt due: 2026-12-27 (SM-02)
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-22
 
 **Matchbook (exchange)** · desk: Matchbook: nothing live, £0 a month at honest fills; today's check of whether Matchbook lags Betfair on the same football match (164 matches, 4-10 Dec) says there is almost no money in it: 58 short-lived gaps worth £11.51 in 7 days, and none still there at the next reading.
