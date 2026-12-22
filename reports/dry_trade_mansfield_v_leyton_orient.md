@@ -4,48 +4,53 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:21 UK):** Mansfield 1 Leyton Orient 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.36-0.99, the market's 1.64-1.34. The live trader: 4 positions on this game (1 counted, the rest watching only), -£28.34 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.42, both ways -£9.90. Both ways now: no trade: the price is fair.
+**Bottom line (21:22 UK):** Mansfield 1 Leyton Orient 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.37-1.00, the market's 1.66-1.36. The live trader: 4 positions on this game (1 counted, the rest watching only), -£35.90 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.42, both ways -£9.38. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: shadow BOTH WAYS IN: backed under 2.5 goals at 1.75; BOTH WAYS no-goal side on -> no trade: the price is fair (21:21 UK, minute 80)
+### WHAT CHANGED: shadow BOTH WAYS OUT of under 2.5 goals: in 1.75, out 1.70, +£0.52 (reading turned) (21:21 UK, minute 80)
 **Score:** Mansfield 1 Leyton Orient 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total normal 23% (the price says 31%); Mansfield quiet 13% (price 18%); Leyton Orient quiet 10% (price 13%). Reading 4 seconds old.
+**Goal signal, next 10 minutes:** total normal 23% (the price says 31%); Mansfield quiet 13% (price 18%); Leyton Orient quiet 10% (price 13%). Reading 15 seconds old.
 **Fair price v market:** Mansfield 18% v 20%, draw 69% v 63%, Leyton Orient 13% v 16%; over 2.5 goals 33% v 41%
 **Form:** Mansfield 3 points from last 6, scoring 0.5 and conceding 1.2 a game; Leyton Orient 12 points, 1.8 and 0.8. Rating gap +83 to Mansfield. Rest 3 v 3 days.
 **Our expected goals:** Mansfield 1.36, Leyton Orient 0.99 (score 1-1; the market's prices summed to 1.64 and 1.34 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Mansfield 1.82, Leyton Orient 1.52, total 3.34 (ratings to 2026-12-21, 104+ games each); rest of game from minute 80: 0.58; chances so far 1.43-1.15 (on target 5-4, shots 10-13, Sofascore, 20 s old, its minute 80); running total 3.16. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.92.
-**What we did (the live trader's frozen plans, paper):** OPEN: Late Goal 78 on Over 2.5 Goals, in at 2.22; now -£2.25 if closed at the real price; OPEN: Back Over 2.5 At 65 When 1-1 on Over 2.5 Goals, in at 1.56; now -£18.03 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 2.5 Goals at 2.22 (Late Goal 78, card: watch, paper only); the instruction is 143 seconds old.**
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Mansfield 1.82, Leyton Orient 1.52, total 3.34 (ratings to 2026-12-21, 104+ games each); rest of game from minute 81: 0.54; chances so far 1.43-1.15 (on target 5-4, shots 10-13, Sofascore, 81 s old, its minute 80); running total 3.12. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.92.
+**What we did (the live trader's frozen plans, paper):** OPEN: Late Goal 78 on Over 2.5 Goals, in at 2.22; now -£2.62 if closed at the real price; OPEN: Back Over 2.5 At 65 When 1-1 on Over 2.5 Goals, in at 1.56; now -£18.55 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Over 2.5 Goals at 2.22 (Late Goal 78, card: watch, paper only); the instruction is 154 seconds old.**
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.42.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 2.5 goals at 1.75, £50.00; matched £18.24 backing under 2.5 goals at 1.75 (resting offer); open now +£0.53 at the real price. Game total -£9.90.
+**BOTH WAYS shadow trader (not counted):** matched £18.24 backing under 2.5 goals at 1.75 (resting offer); out of under 2.5 goals: in 1.75, out 1.70, +£0.52 (reading turned). Game total -£9.38.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - under 2.5 / over 2.5 goals: no goal paid +£1.67 a minute over the last 5 (29 ticks, 1.99 to 1.70); a goal would have cost -£50.00. The goal side lost £1.64 a minute in drift; a goal would have paid +£50.96. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 24 in 100.
 - under 3.5 / over 3.5 goals: no goal paid +£0.53 a minute over the last 5 (6 ticks, 1.17 to 1.11); a goal would have cost -£15.59. The goal side lost £3.91 a minute in drift; a goal would have paid +£91.57. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 30 in 100.
 - the draw (back it / lay it): no goal paid +£1.11 a minute over the last 5 (18 ticks, 1.77 to 1.59); a goal would have cost -£37.93 (reopened price from our fair price). The goal side lost £1.14 a minute in drift; a goal would have paid +£37.24. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 23 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 31%; we say 23%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 79' 24% v 31% (1-1)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 80 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 4 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 80' 23% v 31% (1-1)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 80 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 15 s old).
 - **WHY (Staged First Goal, +£5.27):** 0-0 early: back the first goal in three slices, out when it comes (63 of 121 games agreed, unclear). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
   - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 23 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 1 (current score): back/lay 1.68/1.70 now, 1.99/2.00 5 minutes ago; one quiet minute +£1.73 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £47 at our resting price, £2 to take; should be 1.70 from the busy markets (behind by 1 steps).
-  - Correct score 2 - 1 (Mansfield scores next): back/lay 5.70/6.00 now, 5.20/5.40 5 minutes ago; one quiet minute -£1.00 per £50 backed; a goal now +£50.25; gap 3 steps; money waiting £100 at our resting price, £19 to take; should be 5.86 from the busy markets (behind by 0 steps).
-  - Correct score 1 - 2 (Leyton Orient scores next): back/lay 7.00/7.20 now, 6.00/6.40 5 minutes ago; one quiet minute -£1.11 per £50 backed; a goal now +£39.81; gap 1 steps; money waiting £98 at our resting price, £3 to take; should be 7.10 from the busy markets (behind by 0 steps).
+  - Correct score 1 - 1 (current score): back/lay 1.68/1.70 now, 1.94/1.97 5 minutes ago; one quiet minute +£1.56 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £15 at our resting price, £2 to take; should be 1.69 from the busy markets (behind by 0 steps).
+  - Correct score 2 - 1 (Mansfield scores next): back/lay 5.70/6.00 now, 5.20/5.50 5 minutes ago; one quiet minute -£0.83 per £50 backed; a goal now +£50.57; gap 3 steps; money waiting £98 at our resting price, £17 to take; should be 5.90 from the busy markets (behind by 0 steps).
+  - Correct score 1 - 2 (Leyton Orient scores next): back/lay 6.80/7.20 now, 6.00/6.40 5 minutes ago; one quiet minute -£1.11 per £50 backed; a goal now +£40.09; gap 2 steps; money waiting £98 at our resting price, £1 to take; should be 7.09 from the busy markets (behind by 0 steps).
   - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 5 s. Offers rested at the true price inside the gap: 4 placed, 2 would have been taken.
   - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 100.00: +£3.80 on £6 (+63.4p per £1), quiet minute -, gap - steps, money £6, implied 60.00**
-    - **Goal Lines: back Over 4.5 at 85.00: +£1.46 on £4 (+38.9p per £1), quiet minute -, gap - steps, money £4, implied 60.00**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 10.50: +£1.07 on £50 (+2.1p per £1), quiet minute -£3.91, gap 2 steps, money £132, implied 10.09**
-    - **Correct Score: back 3 - 2 at 190.00: +£0.44 on £4 (+10.1p per £1), quiet minute -£6.00, gap 16 steps, money £4, implied 169.11**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 100.00: +£5.47 on £9 (+60.8p per £1), quiet minute -, gap - steps, money £9, implied 60.97**
+    - **Goal Lines: back Over 4.5 at 85.00: +£1.38 on £4 (+36.7p per £1), quiet minute -, gap - steps, money £4, implied 60.97**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 10.50: +£0.55 on £50 (+1.1p per £1), quiet minute -£3.74, gap 2 steps, money £135, implied 10.20**
+    - **Correct Score: back 3 - 2 at 190.00: +£0.36 on £4 (+8.2p per £1), quiet minute -£6.82, gap 25 steps, money £4, implied 172.18**
+    - Draw no Bet: back Mansfield at 1.78: -£0.02 on £2 (-1.0p per £1), quiet minute +£0.32, gap 6 steps, money £2, implied 1.81
     - Leyton Orient +2: back Leyton Orient +2 at 1.01: -£0.03 on £1 (-1.8p per £1), quiet minute +£0.09, gap 3 steps, money £1, implied 1.03
-    - Match Odds: lay The Draw at 1.59: -£0.06 on £6 (-1.0p per £1), quiet minute -£1.20, gap 1 steps, money £6, implied 1.59
-    - Asian Handicap: back Leyton Orient +0.5 at 1.25: -£0.10 on £10 (-1.0p per £1), quiet minute +£0.06, gap 34 steps, money £10, implied 1.26
-    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.39 on £50 (-0.8p per £1), quiet minute -, gap - steps, money £2,415, implied 1.00
+    - Over/Under 2.5 Goals: lay Over 2.5 Goals at 2.46: -£0.24 on £14 (-1.7p per £1), quiet minute +£1.69, gap 1 steps, money £14, implied 2.45
+    - Match Odds: back Mansfield at 4.90: -£0.26 on £12 (-2.1p per £1), quiet minute -£1.40, gap 1 steps, money £12, implied 4.93
+    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.40 on £50 (-0.8p per £1), quiet minute -, gap - steps, money £2,415, implied 1.00
+    - Asian Handicap: back Mansfield +0.5 at 1.19: -£0.46 on £50 (-0.9p per £1), quiet minute +£0.24, gap 3 steps, money £178, implied 1.20
     - Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.01: -£0.49 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £2,586, implied 1.00
     - Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.01: -£0.50 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £2,251, implied 1.00
-    - Over/Under 8.5 Goals: lay Under 8.5 Goals at 1.01: -£0.50 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £1,778, implied 1.00
-    - Over/Under 2.5 Goals: lay Under 2.5 Goals at 1.70: -£0.50 on £50 (-1.0p per £1), quiet minute -£1.72, gap 1 steps, money £94, implied 1.70
   - Break-even, back Under 3 (Goal Lines): pays if a goal comes less than 49 in 100; the market says 30 in 100; we say 23 in 100.
   - Break-even, back Under 2.75 (Goal Lines): pays if a goal comes less than 46 in 100; the market says 30 in 100; we say 23 in 100.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. in: back Under 2 (Goal Lines) at 2.03 £2, now no price; getting out: the side flipped; last trade: back Over 1.5 Goals (First Half Goals 1.5) 4.0 out 4.4 -£0.80 (the side flipped). Running total -£1.02 on 2 trades.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed under 2.5 goals at 1.75; BOTH WAYS no-goal side on -> no trade: the price is fair (21:21 UK, minute 80)
+**Score:** Mansfield 1 Leyton Orient 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 23% (the price says 31%); Mansfield quiet 13% (price 18%); Leyton Orient quiet 10% (price 13%). Reading 4 seconds old.
+**Fair price v market:** Mansfield 18% v 20%, draw 69% v 63%, Leyton Orient 13% v 16%; over 2.5 goals 33% v 41%
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (21:20 UK, minute 79)
 **Score:** Mansfield 1 Leyton Orient 1 (confirmed by Betfair's Correct Score and its goal-line markets)
