@@ -12,6 +12,7 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Sporting Lisbon 35% v 47%, draw 31% v 29%, Estoril Praia 34% v 24%; over 1.5 goals 82% v 90%
 **Form:** the form book has no row for this game
 **Our expected goals:** Sporting Lisbon 1.24, Estoril Praia 0.29 (score 0-1; the market's prices summed to 1.37 and 0.33 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Sporting Lisbon 2.28, Estoril Praia 0.85, total 3.13 (ratings to 2026-12-21, 214+ games each); rest of game from minute 45: 1.82; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.53.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£49.89.
