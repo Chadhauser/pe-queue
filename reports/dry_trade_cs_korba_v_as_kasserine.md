@@ -4,7 +4,46 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:57 UK):** CS Korba 1 AS Kasserine 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.95-0.71, the market's 1.02-0.86. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£110.93. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 15:04 UK)
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 1 times; the shadows stood aside each time.
+**Final:** CS Korba 1 AS Kasserine 0 (Betfair's Correct Score at the last look: 1-0). Goals at minutes: 79 CS Korba.
+**Our expected goals v the score v the market:** ours 0.95-0.71 (total 1.66), the market's 1.02-0.86 (total 1.87), real goals 1-0 (1). Ours was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 1.97.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- CS Korba v AS Kasserine, both ways, shadow: over 0.5 goals, in 1.77, out 1.87, 3.1 min, -£0.08 (not counted)
+- CS Korba v AS Kasserine, both ways, shadow: over 0.5 goals, in 2.02, out 2.06, 1.2 min, -£0.29 (not counted)
+- CS Korba v AS Kasserine, both ways, shadow: over 0.5 goals, in 2.46, out 2.58, 1.2 min, -£3.47 (not counted)
+- CS Korba v AS Kasserine, both ways, shadow: over 0.5 goals, in 2.8, out 2.96, 1.1 min, -£0.38 (not counted)
+- CS Korba v AS Kasserine, both ways, shadow: over 0.5 goals, in 3.35, out won, 5.0 min, +£115.15 (not counted)
+- the live trader made no trade on this game.
+**THE STACK, this game:** all plans +£0.00 on paper (0 positions): counted +£0.00 (0), watching +£0.00 (0, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,134, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 0 minutes, a goal followed within 10 minutes in 0; quiet in 26 minutes, it stayed quiet for the next 10 in 17. Average 10-minute chance: ours 17%, the price's 18%.
+**Both ways:** minutes with the no-goal side on 24, the goal side on 21, the price fair 38, no reading 10. Shadow profit: no-goal side +£0.00, goal side +£110.93.
+**Peter's question, this game:** money one way (the goal side): the no-goal side +£0.00 in 24 minutes on, the goal side +£110.93 in 21 minutes on. What stood in the way: nothing measurable in one game; the bet delay is inside the fills.
+**What lost, why, and what would have changed it:**
+- both ways, shadow over 0.5 goals: -£0.08; why: reading turned. The other side would have made about +£0.08 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.29; why: reading turned. The other side would have made about +£0.29 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£3.47; why: reading turned. The other side would have made about +£3.47 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.38; why: reading turned. The other side would have made about +£0.38 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT WATCH: the lost-state guard fired 1 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 3 shadow trade(s) were in and out inside 3 minutes and lost -£4.14: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 1.66, the market 1.87, the game had 1: ours was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 17 of 26 quiet minutes and the high reading was followed by a goal in 0 of 0; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 41% of the minutes; the shadows made +£0.00 (readings alone) and +£110.93 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 79': GOAL, CS Korba. Just before it: reading QUIET, goal in 10 minutes ours 17% v the price 14%.
+- 45': half-time at 0-0 (0-0). reading QUIET, goal in 10 minutes ours 5% v the price 18%. Then: a goal came at 79' (CS Korba). (lesson FB-L01: 39 of 62 games agreed, weaker)
+- 60': minute 60, level (0-0). reading NORMAL, goal in 10 minutes ours 19% v the price 19%. Then: no goal in the next 10 minutes.
+- 78': minute 78 (0-0). reading QUIET, goal in 10 minutes ours 17% v the price 14%. Then: a goal came at 79' (CS Korba). (lesson FB-L03: 146 of 239 games agreed, holding)
+- 61'-79': the longest quiet spell (19 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 297 of 389 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (15:04 UK):** CS Korba 1 AS Kasserine 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.95-0.71, the market's 1.02-0.86. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£110.93. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (14:57 UK, minute 98)
 **Score:** CS Korba 1 AS Kasserine 0 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +51,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** CS Korba 100% v ?, draw 0% v ?, AS Kasserine 0% v ?; over 1.5 goals 0% v ?
 **Form:** the form book has no row for this game
 **Our expected goals:** CS Korba 0.95, AS Kasserine 0.71 (score 1-0; the market's prices summed to 1.02 and 0.86 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 1.97.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£110.93.
