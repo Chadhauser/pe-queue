@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:20 UK):** Porto B 0 Sporting Lisbon B 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.53-0.75, the market's 0.79-1.15. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.39. Both ways now: no trade: the price is fair.
+**Bottom line (19:22 UK):** Porto B 0 Sporting Lisbon B 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.55-0.79, the market's 0.81-1.19. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.39. Both ways now: goal side on.
 
-### WHAT CHANGED: shadow BOTH WAYS OUT of over 0.5 goals: in 1.30, out 1.35, -£2.57 (reading turned) (19:20 UK, minute 51)
+### WHAT CHANGED: goal signal 26% crossed above the no-goal side's break-even (25%); goal signal 26% crossed below the goal side's break-even (28%) (19:21 UK, minute 52)
 **Score:** Porto B 0 Sporting Lisbon B 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total normal 26% (the price says 28%); Porto B normal 9% (price 12%); Sporting Lisbon B normal 16% (price 17%). Reading 22 seconds old.
-**Fair price v market:** Porto B 23% v 18%, draw 39% v 39%, Sporting Lisbon B 38% v 43%; over 0.5 goals 74% v 74%
+**Goal signal, next 10 minutes:** total normal 26% (the price says 29%); Porto B normal 10% (price 12%); Sporting Lisbon B normal 16% (price 17%). Reading 23 seconds old.
+**Fair price v market:** Porto B 23% v 18%, draw 39% v 39%, Sporting Lisbon B 38% v 43%; over 0.5 goals 73% v 74%
 **Form:** the form book has no row for this game
-**Our expected goals:** Porto B 0.53, Sporting Lisbon B 0.75 (score 0-0; the market's prices summed to 0.79 and 1.15 over the same minutes)
+**Our expected goals:** Porto B 0.54, Sporting Lisbon B 0.77 (score 0-0; the market's prices summed to 0.80 and 1.17 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.05.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** out of over 0.5 goals: in 1.30, out 1.35, -£2.57 (reading turned). Game total -£3.39.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.76 a minute over the last 5 (8 ticks, 4.60 to 3.90); a goal would have cost -£50.00. The goal side lost £0.44 a minute in drift; a goal would have paid +£14.21. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.90 a minute over the last 5 (15 ticks, 1.79 to 1.64); a goal would have cost -£27.05. The goal side lost £1.22 a minute in drift; a goal would have paid +£34.48. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 26 in 100.
-- the draw (back it / lay it): no goal paid +£0.37 a minute over the last 5 (5 ticks, 2.72 to 2.62); a goal would have cost -£21.46 (reopened price from our fair price). The goal side lost £0.38 a minute in drift; a goal would have paid +£21.24. Break-even: the no-goal side if a goal comes less than 15 in 100 in 10 minutes, the goal side if more than 15 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 29%; we say 26%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 51' 26% v 29% (0-0)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 51 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 22 s old).
+- under 0.5 / over 0.5 goals: no goal paid +£1.70 a minute over the last 5 (9 ticks, 4.40 to 3.75); a goal would have cost -£50.00. The goal side lost £0.58 a minute in drift; a goal would have paid +£14.70. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 28 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.92 a minute over the last 5 (15 ticks, 1.75 to 1.60); a goal would have cost -£26.67. The goal side lost £1.19 a minute in drift; a goal would have paid +£34.80. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- the draw (back it / lay it): no goal paid +£0.61 a minute over the last 5 (8 ticks, 2.72 to 2.56); a goal would have cost -£21.53 (reopened price from our fair price). The goal side lost £0.63 a minute in drift; a goal would have paid +£21.31. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 28%; we say 26%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 52' 26% v 28% (0-0)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 52 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 23 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 0.5 goals: in 1.30, out 1.35, -£2.57 (reading turned) (19:20 UK, minute 51)
+**Score:** Porto B 0 Sporting Lisbon B 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 26% (the price says 28%); Porto B normal 9% (price 12%); Sporting Lisbon B normal 16% (price 17%). Reading 22 seconds old.
+**Fair price v market:** Porto B 23% v 18%, draw 39% v 39%, Sporting Lisbon B 38% v 43%; over 0.5 goals 74% v 74%
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair; goal signal 26% crossed below the no-goal side's break-even (26%) (19:20 UK, minute 51)
 **Score:** Porto B 0 Sporting Lisbon B 0 (confirmed by Betfair's Correct Score and its goal-line markets)
