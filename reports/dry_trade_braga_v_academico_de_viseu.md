@@ -4,12 +4,13 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:18 UK):** Braga 1 Academico de Viseu 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.74-0.64, the market's 2.03-0.89. The live trader: 4 positions on this game (1 counted, the rest watching only), -£69.13 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.23, both ways -£6.03. Both ways now: no trade: the price is fair.
+**Bottom line (20:18 UK):** Braga 1 Academico de Viseu 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.74-0.64, the market's 2.03-0.89. The live trader: 4 positions on this game (1 counted, the rest watching only), -£156.39 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.23, both ways -£6.03. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 31% against the market's 88%).
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:18 UK, minute 75)
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 31% against the market's 88% (20:18 UK, minute 75)
 **Score:** Braga 1 Academico de Viseu 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**Goal signal, next 10 minutes:** total normal 31% (the price says 36%); Braga normal 24% (price 26%); Academico de Viseu quiet 7% (price 10%). Reading 36 seconds old.
-**Fair price v market:** Braga 31% v 42%, draw 59% v 49%, Academico de Viseu 11% v 10%; over 2.5 goals 46% v 56%
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 31% against the market's 88%).
+**Goal signal, next 10 minutes:** total normal 31% (the price says 35%); Braga normal 24% (price 25%); Academico de Viseu quiet 7% (price 10%). Reading 55 seconds old.
+**Fair price v market:** Braga 31% v 88%, draw 59% v 49%, Academico de Viseu 11% v 10%; over 2.5 goals 46% v 56%
 **Form:** the form book has no row for this game
 **Our expected goals:** Braga 1.74, Academico de Viseu 0.64 (score 1-1; the market's prices summed to 2.03 and 0.89 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Braga 1.75, Academico de Viseu 0.84, total 2.60 (ratings to 2026-12-16, 10+ games each); rest of game from minute 75: 0.60; chances so far 1.72-0.57 (on target 6-2, shots 16-5, Sofascore, 100 s old, its minute 74); running total 2.89. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.19.
@@ -18,11 +19,16 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£6.03.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 71' 29% v 33% (1-1); 72' 30% v 33%; 73' 31% v 34%; 74' 31% v 34% goal pending; 75' 31% v 36% goal pending
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
-  - Recording: all 23 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 23 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed) (rule 38).
+  - Recording: all 23 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 20 open, 3 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back 1 - 0 (Half Time Score) 1.06 out 1.05 +£0.04 (the side flipped). Running total -£0.22 on 5 trades.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:18 UK, minute 75)
+**Score:** Braga 1 Academico de Viseu 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total normal 31% (the price says 36%); Braga normal 24% (price 26%); Academico de Viseu quiet 7% (price 10%). Reading 36 seconds old.
+**Fair price v market:** Braga 31% v 42%, draw 59% v 49%, Academico de Viseu 11% v 10%; over 2.5 goals 46% v 56%
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 2 to Academico de Viseu: Braga 1-1 Academico de Viseu (20:13 UK, minute 70)
 **Score:** Braga 1 Academico de Viseu 1 (confirmed by Betfair's Correct Score and its goal-line markets)
