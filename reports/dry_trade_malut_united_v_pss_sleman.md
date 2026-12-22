@@ -4,7 +4,52 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (10:27 UK):** Malut United 3 PSS Sleman 3 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes)). Our expected goals 1.36-0.54, the market's 2.35-1.05. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.01, both ways -£51.80. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 4-1 (+1 side unknown), it is 3-3; SCORE WAS WRONG HERE: readings and shadow trades from minute 88 to 90 are void.
+## FULL-TIME REVIEW (written by the program from its own log, 10:35 UK)
+**WHAT WAS WRONG:** the score on this page was wrong from minute 84 to minute 90 (10:13 to 10:19 UK, 6 minutes): we showed 3-2, Betfair's Correct Score said 4-1. Readings in that stretch are void (the goal-line shadows read only the goal count and the goal signal's own score, which were right: their trades stand, job 884). Cause: the goal-line markets settle before the match odds move is measured, so the side was taken one goal late or not at all; fixed in job 882.
+**WHAT WAS WRONG:** the score on this page was wrong from minute 88 to minute 90 (10:16 to 10:19 UK, 3 minutes): we showed 4-1 (+1 side unknown), Betfair's Correct Score said 3-3. Readings in that stretch are void (the goal-line shadows read only the goal count and the goal signal's own score, which were right: their trades stand, job 884). Cause: the goal-line markets settle before the match odds move is measured, so the side was taken one goal late or not at all; fixed in job 882.
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 5 times; the shadows stood aside each time.
+**Final:** Malut United 3 PSS Sleman 3 (Betfair's Correct Score at the last look: 3-3). Goals at minutes: 2 PSS Sleman, 32 Malut United, 80 Malut United, 84 Malut United, 88 PSS Sleman, 90 PSS Sleman.
+**Our expected goals v the score v the market:** ours 1.36-0.54 (total 1.90), the market's 2.35-1.05 (total 3.40), real goals 3-3 (6). The market was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.48.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Malut United v Pss Sleman, readings alone, shadow: under 2.5 goals, in 2.16, out 2.14, 1.1 min, +£0.01 (not counted)
+- Malut United v Pss Sleman, both ways, shadow: under 1.5 goals, in 19.5, out 19.5, 2.2 min, +£-0.00 (not counted)
+- Malut United v Pss Sleman, both ways, shadow: over 2.5 goals, in 1.23, out 1.28, 5.2 min, -£1.80 (not counted)
+- Malut United v Pss Sleman, both ways, shadow: under 2.5 goals, in 2.56, out lost, 11.0 min, -£50.00 (not counted)
+- the live trader made no trade on this game.
+**THE STACK, this game:** all plans +£0.00 on paper (0 positions): counted +£0.00 (0), watching +£0.00 (0, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,124, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 2 minutes, a goal followed within 10 minutes in 0; quiet in 47 minutes, it stayed quiet for the next 10 in 28. Average 10-minute chance: ours 19%, the price's 32%.
+**Both ways:** minutes with the no-goal side on 49, the goal side on 5, the price fair 15, no reading 9. Shadow profit: no-goal side -£50.00, goal side -£1.80.
+**Peter's question, this game:** no money either way: the no-goal side -£50.00 in 49 minutes on, the goal side -£1.80 in 5 minutes on. What stood in the way: the gap between back and lay plus commission put the no-goal break-even under the market's own chance.
+**What lost, why, and what would have changed it:**
+- both ways, shadow over 2.5 goals: -£1.80; why: reading turned. The other side would have made about +£1.80 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 2.5 goals: -£50.00; why: settled by Betfair. The other side would have made about +£50.00 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT (fixed by job 882): the score was wrong from minute 84 to 90 (we showed 3-2, it was 4-1).
+- FAULT (fixed by job 882): the score was wrong from minute 88 to 90 (we showed 4-1 (+1 side unknown), it was 3-3).
+- FAULT WATCH: the lost-state guard fired 5 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 1 under(s) backed above 10.0, +£0.00: does a quiet minute pay for the goal that loses the stake, over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 1.90, the market 3.40, the game had 6: the market was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 28 of 47 quiet minutes and the high reading was followed by a goal in 0 of 2; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 19% of the minutes; the shadows made +£0.01 (readings alone) and -£51.80 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 2': GOAL, PSS Sleman. Just before it: reading no band.
+- 32': GOAL, Malut United. Just before it: reading NORMAL, goal in 10 minutes ours 22% v the price 32%.
+- 80': GOAL, Malut United. Just before it: reading QUIET, goal in 10 minutes ours 18% v the price 33%.
+- 84': GOAL, Malut United. Just before it: reading NORMAL, goal in 10 minutes ours 19% v the price 31%.
+- 88': GOAL, PSS Sleman. Just before it: reading QUIET, goal in 10 minutes ours 18% v the price 29%.
+- 90': GOAL, PSS Sleman. Just before it: reading QUIET.
+- 65': minute 65 at 1-1 (1-1). reading QUIET, goal in 10 minutes ours 20% v the price 33%. Then: no goal in the next 10 minutes. (lesson FB-L07: 26 of 72 games agreed, unclear)
+- 60': minute 60, level (1-1). reading QUIET, goal in 10 minutes ours 19% v the price 32%. Then: no goal in the next 10 minutes.
+- 78': minute 78 (1-1). reading QUIET, goal in 10 minutes ours 18% v the price 34%. Then: a goal came at 80' (Malut United). (lesson FB-L03: 146 of 239 games agreed, holding)
+- 45'-82': the longest quiet spell (38 minutes). A watcher sees little happening; the readings said QUIET. Then: a goal came at 84' (Malut United). (lesson FB-L05: 297 of 389 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (10:35 UK):** Malut United 3 PSS Sleman 3 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes)). Our expected goals 1.36-0.54, the market's 2.35-1.05. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.01, both ways -£51.80. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 4-1 (+1 side unknown), it is 3-3; SCORE WAS WRONG HERE: readings and shadow trades from minute 88 to 90 are void.
 
 ### WHAT CHANGED: FULL-TIME Malut United 3-3 PSS Sleman (10:25 UK, minute 90)
 **Score:** Malut United 3 PSS Sleman 3 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
@@ -12,7 +57,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Malut United 9% v ?, draw 87% v ?, PSS Sleman 4% v ?
 **Form:** the form book has no row for this game
 **Our expected goals:** Malut United 1.36, PSS Sleman 0.54 (score 3-3; the market's prices summed to 2.35 and 1.05 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.48.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.01.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£51.80.
