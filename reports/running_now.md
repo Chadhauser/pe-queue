@@ -177,3 +177,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 900 04:48 UTC 22 Dec: fixing the 3 red checks from the nightly email (recorder check ERR; two memory peaks from the safety tests); session alive: 1
 901 05:04 UTC 22 Dec: nightly email only when trading is stopped; Friday email is the one weekly summary; session alive: 1
 901 done: nightly email only when trading stops; weekly Friday summary
+900 done: 3 of 3 clear at source (audit re-run 05:24 UTC: 1 of 3; the 2 memory rows are 21 Dec's record and stay in that day's audit); recorders all writing; new finding: t5_replay_known_answers now runs to the end and FAILS its known answers, reports/red_900.md
