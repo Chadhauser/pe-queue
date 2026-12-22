@@ -4,12 +4,11 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:17 UK):** Persijap Jepara 0 Persija Jakarta 1 (goal lines only: Betfair's Correct Score not read). Our expected goals 0.00-0.00, the market's 0.53-1.78. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 63 seconds).
+**Bottom line (13:18 UK):** Persijap Jepara 0 Persija Jakarta 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.55-1.83. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: Betfair's Correct Score has disagreed with our score for 63 seconds (13:17 UK, minute 62)
-**Score:** Persijap Jepara 0 Persija Jakarta 1 (goal lines only: Betfair's Correct Score not read)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 63 seconds).
-**Goal signal:** no fresh reading for this game (newest 65 seconds old); the price says 45% for the next 10 minutes.
+### WHAT CHANGED: the state of the game is back: readings and shadows resume (13:17 UK, minute 63)
+**Score:** Persijap Jepara 0 Persija Jakarta 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 78 seconds old); the price says 45% for the next 10 minutes.
 **Fair price v market:** Persijap Jepara 1% v 2%, draw 10% v 10%, Persija Jakarta 89% v 87%; over 1.5 goals 63% v 84%
 **Form:** the form book has no row for this game
 **Our expected goals:** Persijap Jepara 0.00, Persija Jakarta 0.00 (score 0-1; the market's prices summed to 0.53 and 1.78 over the same minutes)
@@ -20,11 +19,16 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - under 1.5 / over 1.5 goals: no goal paid -£9.87 a minute over the last 5 (-109 ticks, 5.40 to 430.00); a goal would have cost -£50.00. The goal side lost £0.31 a minute in drift; a goal would have paid +£12.74. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 19 in 100.
 - In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 45%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 58' ? v 38% (0-1) goal pending; 59' ? v 43%; 60' ? v 44%; 61' ? v 45%; 62' ? v 45% goal pending
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (65 s old, must be under 180 s) (rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (78 s old, must be under 180 s) (rule 38).
   - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 30 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: Betfair's Correct Score has disagreed with our score for 63 seconds (13:17 UK, minute 62)
+**Score:** Persijap Jepara 0 Persija Jakarta 1 (goal lines only: Betfair's Correct Score not read)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 63 seconds).
+**Goal signal:** no fresh reading for this game (newest 65 seconds old); the price says 45% for the next 10 minutes.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:12 UK, minute 57)
 **Score:** Persijap Jepara 0 Persija Jakarta 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
