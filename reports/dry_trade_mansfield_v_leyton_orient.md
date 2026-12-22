@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:16 UK):** Mansfield 1 Leyton Orient 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.60-0.41, the market's 0.53-0.39. The live trader: 2 positions on this game (1 counted, the rest watching only), +£13.74 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.91. Both ways now: no trade: the price is fair.
+**Bottom line (20:17 UK):** Mansfield 1 Leyton Orient 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.61-0.42, the market's 0.55-0.41. The live trader: 2 positions on this game (1 counted, the rest watching only), +£13.39 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.91. Both ways now: no trade: the price is fair.
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair; less obvious market newly marked: back 1 - 0 (Half Time Score) (20:16 UK, minute 32)
 **Score:** Mansfield 1 Leyton Orient 0 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +12,7 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Mansfield 71% v 71%, draw 20% v 19%, Leyton Orient 10% v 10%; over 1.5 goals 84% v 89%
 **Form:** Mansfield 3 points from last 6, scoring 0.5 and conceding 1.2 a game; Leyton Orient 12 points, 1.8 and 0.8. Rating gap +83 to Mansfield. Rest 3 v 3 days.
 **Our expected goals:** Mansfield 0.60, Leyton Orient 0.41 (score 1-0; the market's prices summed to 0.53 and 0.39 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Mansfield 1.82, Leyton Orient 1.53, total 3.35 (ratings to 2026-12-16, 104+ games each); rest of game from minute 32: 2.38; chances so far 1.15-0.00 (on target 4-0, shots 7-2, Sofascore, 38 s old, its minute 31); running total 3.53. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.92.
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Mansfield 1.82, Leyton Orient 1.53, total 3.35 (ratings to 2026-12-16, 104+ games each); rest of game from minute 33: 2.35; chances so far 1.15-0.00 (on target 4-0, shots 7-2, Sofascore, 100 s old, its minute 31); running total 3.50. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.92.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.91.

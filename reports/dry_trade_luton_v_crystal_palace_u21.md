@@ -4,25 +4,35 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:16 UK):** Luton 2 Crystal Palace U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.86-0.52, the market's 2.21-0.66. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.34, both ways -£0.77. Both ways now: goal side on.
+**Bottom line (20:17 UK):** Luton 2 Crystal Palace U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.90-0.53, the market's 2.24-0.68. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.34, both ways -£2.42. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 2.5 goals: in 1.17, out 1.21, -£1.65 (reading turned) (20:17 UK, minute 56)
+**Score:** Luton 2 Crystal Palace U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 38% (the price says 39%); Luton normal 30% (price 27%); Crystal Palace U21 quiet 8% (price 12%). Reading 12 seconds old.
+**Fair price v market:** Luton 98% v 98%, draw 2% v 2%, Crystal Palace U21 0% v 0%; over 2.5 goals 66% v 83%
+**Form:** the form book has no row for this game
+**Our expected goals:** Luton 1.90, Crystal Palace U21 0.53 (score 2-0; the market's prices summed to 2.24 and 0.68 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.14.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£0.34.
+**BOTH WAYS shadow trader (not counted):** out of over 2.5 goals: in 1.17, out 1.21, -£1.65 (reading turned). Game total -£2.42.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£3.16 a minute over the last 5 (10 ticks, 8.20 to 6.20); a goal would have cost -£50.00. The goal side lost £0.50 a minute in drift; a goal would have paid +£7.35. Break-even: the no-goal side if a goal comes less than 39 in 100 in 10 minutes, the goal side if more than 40 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£2.24 a minute over the last 5 (24 ticks, 2.58 to 2.10); a goal would have cost -£29.19. The goal side lost £1.40 a minute in drift; a goal would have paid +£18.22. Break-even: the no-goal side if a goal comes less than 43 in 100 in 10 minutes, the goal side if more than 43 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 39 times in 100; the market says 39%; we say 38%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 56' 38% v 39% (2-0)
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 56 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 12 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair; goal signal 38% crossed below the no-goal side's break-even (39%); goal signal 38% crossed below the goal side's break-even (40%) (20:17 UK, minute 56)
+**Score:** Luton 2 Crystal Palace U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 38% (the price says 39%); Luton normal 30% (price 27%); Crystal Palace U21 quiet 8% (price 12%). Reading 6 seconds old.
+**Fair price v market:** Luton 98% v 98%, draw 2% v 2%, Crystal Palace U21 0% v 0%; over 2.5 goals 66% v 83%
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 2.5 goals at 1.17 (20:15 UK, minute 54)
 **Score:** Luton 2 Crystal Palace U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 38% (the price says 40%); Luton normal 29% (price 28%); Crystal Palace U21 quiet 9% (price 12%). Reading 8 seconds old.
 **Fair price v market:** Luton 98% v 97%, draw 2% v 2%, Crystal Palace U21 0% v 0%; over 2.5 goals 68% v 85%
-**Form:** the form book has no row for this game
-**Our expected goals:** Luton 1.82, Crystal Palace U21 0.51 (score 2-0; the market's prices summed to 2.17 and 0.65 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.14.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£0.34.
-**BOTH WAYS shadow trader (not counted):** matched £50.00 backing over 2.5 goals at 1.17 (resting offer); open now -£0.42 at the real price. Game total -£0.77.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£2.52 a minute over the last 5 (9 ticks, 8.80 to 7.00); a goal would have cost -£50.00. The goal side lost £0.34 a minute in drift; a goal would have paid +£6.86. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 33 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£1.72 a minute over the last 5 (20 ticks, 2.68 to 2.28); a goal would have cost -£30.86. The goal side lost £1.10 a minute in drift; a goal would have paid +£17.86. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 38 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 40%; we say 38%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 54 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 8 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (20:14 UK, minute 53)
 **Score:** Luton 2 Crystal Palace U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
