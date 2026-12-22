@@ -1,4 +1,4 @@
-# The judgement, live on paper (rule 832), 22 Dec 2026 18:43 UTC
+# The judgement, live on paper (rule 832), 22 Dec 2026 19:13 UTC
 ## The split (job 838, rule 801): what won and lost, not the total
 
 3995 settled bets over 10 day(s), £10 paper each (lays £10 stake). Per £100 = £ per £100 at risk (lay = liability). Won = share of bets that made money on the live exit. £/month at £50 = the same bets at Peter's £50 cap (back: up to the money shown). Opposite side = the other runner backed (goals) or the other side of the draw, at the same second, held to the result.
@@ -81,13 +81,13 @@
 
 | New book beside v1 (frozen 15 Dec 07:40 UTC, RULES_838.md) | Bets | Settled | Settled £ | Since |
 |---|---|---|---|---|
-| JUDGE-838A: exit only on a reason it entered for; one entry per match per market | 1039 | 1036 | £-558.80 | 15 Dec 08:45 |
-| JUDGE-838B: no entry against the live signal | 2477 | 2474 | £-783.47 | 15 Dec 08:45 |
+| JUDGE-838A: exit only on a reason it entered for; one entry per match per market | 1044 | 1036 | £-558.80 | 15 Dec 08:45 |
+| JUDGE-838B: no entry against the live signal | 2485 | 2474 | £-783.47 | 15 Dec 08:45 |
 
 ---
 
 Must-haves: all apply except 2 and 5 in part (this is a forward book from tonight: it uses no history and has no chooser/judge split; the readings were fixed from 827's years) and 6 (the back-test is 827's, rerunning on v7).
-**Bottom line: 104 ENTER, 274 HOLD and 190 OUT verdicts today on 49 live matches (4624 match-minutes read, 3048 with a clean gap reading); 3998 paper bets, 3995 settled, £-1,444.84 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
+**Bottom line: 111 ENTER, 310 HOLD and 195 OUT verdicts today on 56 live matches (4787 match-minutes read, 3178 with a clean gap reading); 4005 paper bets, 3995 settled, £-1,444.84 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
 £ a month if every day ran like the 10 day(s) so far: £-15,608.22 at the £50 cap, £-85,757.52 uncapped (stake = all the money shown). One evening is not a month.
 
 | Entry | Bets | Settled £ | Per £100 | Opposite side, same second |
