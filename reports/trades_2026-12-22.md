@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 17 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 19 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -32,13 +32,15 @@ Search book: 4 rules on paper, 17 settled today; 0 promoted to the shortlist so 
 | football | 19:30 | National Bank v Olympic El Qanal | Under 2.5 Goals | back | taken | 1.17 | £50.00 | lost | -£50.00 | 924 | bet | NORMAL 23% (2s) \| -0.3 \| - |
 | football | 19:34 | Ghazl El Mahallah v Al Mokawloon | Under 2.5 Goals | back | taken | 1.18 | £18.16 | won | +£3.20 | 924 | bet | NORMAL 19% (29s) \| - \| - |
 | football | 19:38 | Braga v Academico de Viseu | Under 1.5 Goals | back | taken | 5.30 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
-| football | 20:40 | Mansfield v Leyton Orient | Under 1.5 Goals | back | taken | 5.70 | £50.00 | open | - | 67483 | trade | not stamped yet |
+| football | 20:40 | Mansfield v Leyton Orient | Under 1.5 Goals | back | taken | 5.70 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
+| football | 20:58 | Inter v Lazio | Under 1.5 Goals | back | taken | 7.80 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
+| football | 21:14 | Falmouth Town FC v Bristol Manor Farm | Under 2.5 Goals | back | taken | 1.16 | £50.00 | open | - | 924 | bet | not stamped yet |
 
-Today's total: -£19.94 on 17 settled of 18 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£96.83, bank now £1,550.49, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£19.94 on 17 settled, £611 staked (-3.3 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,939.07 on 5,010 settled, £157,012 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£119.94 on 19 settled of 20 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£34.81, bank now £1,488.47, skipped 2,872.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£119.94 on 19 settled, £711 staked (-16.9 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,039.07 on 5,012 settled, £157,112 staked (-7.7 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£19.94 on 17 settled bets, each bet once.
+Search book day figure (body only, order 801): -£119.94 on 19 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
