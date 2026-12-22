@@ -1,4 +1,4 @@
-# Trades on the BEATS splits (rule 755, deliverable 3), 18 Dec 2026 04:25 UTC
+# Trades on the BEATS splits (rule 755, deliverable 3), 22 Dec 2026 04:11 UTC
 
 Paper only, historical replay on recorded prices, no order call. Decisions use only the 1-second book at the moment. Results are Betfair's own. 2% commission on winnings. Stake £10 back, or £10 liability on a lay; no lay at 5.0 or longer. TAKEN = the best price on offer, only if the money shown covers the stake. OFFERED = rest our price just inside fair value for 120 s. It fills only if a later recorded trade goes THROUGH our price and the traded money since posting covers the queue ahead plus our stake (bin/fill755.py, 7 hand-worked checks pass). Declared margin M = 0.03 (fair x price at least 1+M to back, at most 1-M to lay). 0.02 and 0.05 are shown beside it, not chosen after the fact.
 
@@ -196,12 +196,12 @@ Halves split at ALT: goal signal v3, offers rest 30 s: 2026-11-27; V1 (flawed: r
 
 ## Forward paper on the BEATS split (new days only, from 3 Dec)
 
-GV3-OU25-BACK: football in play, 0-2 goals in, back Over 2.5 at the best price on offer when goal signal v3 makes it 3% better than fair (£10, money shown at least £10). Frozen 3 Dec 21:00 UTC (bin/fwd_goal755.py); nothing is fitted on these days. The offered twin (30 s, fill755 rule) is shown beside it. Gate: 100 settled orders, profit overall and in each half, then Peter.
+GV3-OU25-BACK: football in play, 0-2 goals in, back Over 2.5 at the best price on offer when goal signal v3 makes it 3% better than fair (£10, money shown at least £10). Open days only (the ten-day lock; newer days are under "Under the ten-day lock" below). Frozen 3 Dec 21:00 UTC (bin/fwd_goal755.py); nothing is fitted on these days. The offered twin (30 s, fill755 rule) is shown beside it. Gate: 100 settled orders, profit overall and in each half, then Peter.
 
 | method | days | settled orders (of 100) | profit £ | per £100 | first half £ | second half £ |
 |---|---|---|---|---|---|---|
-| offered | 15 | 303 | -416.14 | -13.7 | -198.10 | -218.04 |
-| taken | 15 | 1694 | -1,391.68 | -8.2 | -1,339.88 | -51.80 |
+| offered | 10 | 211 | -389.35 | -18.5 | -175.85 | -213.50 |
+| taken | 10 | 1270 | -1,859.67 | -14.6 | -1,562.87 | -296.80 |
 
 ## GV32-OU25-BACK (new row 15 Dec): GV3's rule with goal signal v3.2
 
@@ -209,10 +209,8 @@ Same rule, price model and stake as GV3; the signal is v3.2 (weights pinned 14 D
 
 | period | method | days | settled orders | profit £ | per £100 | first half £ | second half £ |
 |---|---|---|---|---|---|---|---|
-| forward from 15 Dec | offered | 3 | 36 | -53.02 | -14.7 | -35.82 | -17.20 |
-| forward from 15 Dec | taken | 3 | 199 | +1.40 | +0.1 | -131.93 | +133.33 |
-| replay 9-14 Dec (v3.2 never saw these days) | offered | 6 | 95 | -218.68 | -23.0 | -209.14 | -9.54 |
-| replay 9-14 Dec (v3.2 never saw these days) | taken | 6 | 646 | -106.93 | -1.7 | -278.05 | +171.12 |
+| replay 9-14 Dec (v3.2 never saw these days) | offered | 4 | 60 | -247.81 | -41.3 | -69.14 | -178.67 |
+| replay 9-14 Dec (v3.2 never saw these days) | taken | 4 | 457 | -661.16 | -14.5 | -392.70 | -268.46 |
 
 ## Under the ten-day lock: days judged once by ticket (added 20 Dec 2026 by the improver)
 

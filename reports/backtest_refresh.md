@@ -1,6 +1,6 @@
 # Every paper rule re-tested last night
 
-**3 rules re-tested on 2026-12-21; 1 are clear of their luck line. Fell below it since the last re-test: none.** Could not be re-tested: league, map, racing, greyhounds, smarkets, cslock, watch1.
+**3 rules re-tested on 2026-12-22; 1 are clear of their luck line. Fell below it since the last re-test: none.** Could not be re-tested: league, map, racing, greyhounds, smarkets, cslock, watch1.
 
 Luck line = two standard errors, counted by day. "Before paper" leaves out the days the rule has been on paper, so it can be set against them. Golden check: UNVERIFIED here; each rule carries its own on the shortlist.
 

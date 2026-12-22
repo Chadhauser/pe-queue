@@ -1,7 +1,7 @@
-# What is still alive (21 Dec 2026 07:08 UTC)
+# What is still alive (22 Dec 2026 01:57 UTC)
 
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-21 06:26 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-22 03:41 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **M765-FB1**: £0 a month at £50 a bet, £0 uncapped; 9 of 100 forward paper orders, too early to read. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -25,13 +25,13 @@ Tier one. £0 real; paper, trial and dry only. Sorted by £ a day, rows with 30+
 | Fair price (frozen paper since 17 Nov): thin football markets priced from match odds and over/under 2.5, bet 2-5 min before on the real book, £2; per £100 at risk (a lay risks its liability) | 814 | 16 | +0.5 | +0.7 / +0.3 | £31 | 0 | forward |
 | Quoting everywhere: offer to lay at fair price minus 10 ticks (under 5.0, £5) in every football, racing and tennis market, 10 to 1 min before the off (three doors, forward replay; lead) | 289 | 9 | +14.0 | +16.2 / +10.3 | £25 | 1 | as measured: 20-30 Nov less 27/28, door3.md; worth only +1.6 against fair 1 min later |
 | Late under C: back the under, minutes 65-90, line two goals away, rated 80-97% (trial) | 1,359 | 10 | +0.4 | +2.7 / -1.7 | £25 | 0 | forward |
-| Fair price, Peter's rule (no lay at 5.0 or longer): the same paper without its long-priced lays (436 of 1,000 outsider backs; at 0 a day the gate is about 31 May) | 532 | 16 | +31.3 | +52.8 / +14.3 | £21 | 0 | forward |
+| Fair price, Peter's rule (no lay at 5.0 or longer): the same paper without its long-priced lays (436 of 1,000 outsider backs; at 0 a day the gate is about 01 Jun) | 532 | 16 | +31.3 | +52.8 / +14.3 | £21 | 0 | forward |
 | Over/under 2.5 at 80 min, back what is rated 80-85% (trial) | 61 | 11 | +4.9 | +5.8 / +3.6 | £11 | 44 | forward |
 | Thin both-teams-to-score: lay Yes two minutes before, £1-5k matched (forward replay) | 51 | 3 | +0.3 | -4.5 / +9.5 | £2 | 15 | forward |
 | Golf overnight leader: back the leader before rounds 3 and 4, hold (golf paper trial) **(too few to judge: under 30 orders)** | 3 | 2 | +149.6 | +245.0 / +101.9 | £90 | 198 | forward |
 | Over/under 2.5 at 90 min after the start, back what is rated 65-70% after a 7-20% drift (trial) **(too few to judge: under 30 orders)** | 21 | 8 | +21.8 | +45.6 / +13.9 | £19 | 107 | forward |
 
-- **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 29 scored days, after a LOW call goals came 7.6 points less often than normal (58,333 calls), after a HIGH +5.0 points (115,518), after a HIGH from minute 75 +12.7 points (15,227). A scorecard, not money: it earns only through the rules that read it.
+- **Goal signal (version 3, used by the late-under trial since 29 Nov):** over 31 scored days, after a LOW call goals came 7.6 points less often than normal (61,833 calls), after a HIGH +4.9 points (122,150), after a HIGH from minute 75 +12.5 points (15,946). A scorecard, not money: it earns only through the rules that read it.
 
 - **Improver, 21 Dec (rule 755, day 19; ten-day lock). 0 of 3 new tries kept (186 since 2 Dec).** Fixed: v3's 20 Dec day file was not built, because the scorecard loop had been restarted from a Claude session and the lock refused its children. Rebuilt it and restarted the loop clean. GV3's 20 Dec book was killed by the railway guard; re-run under a batch name, and the loop now sets one. Judged once on 20 Dec: v3.2 beats v3 on all calls (-3.4 thousandths, range -5.8 to -1.1, 135 matches; better on all 3 clean days). GV3 192 taken +£217.23, GV32 191 taken -£108.39 (golden 25/25 each). AU horse back-place at v2: lost on unseen 6-11 Dec (-8.7 per £100, 312 bets), not kept. Refine: weekend fill cell level/worse, not kept. Calibration chain made lock-aware (football and goal; identical output today, rolls from 28 Dec).
 - **Goal signal v3.1 forward from 2 Dec (16 days, 161,695 calls; points against v3's fixed normal):** v3.1 LOW +14.5 (34,169), HIGH +9.6 (69,290), late HIGH +11.3 (8,137); v3 on the same calls LOW +15.0 (33,688), HIGH +9.5 (60,051), late HIGH +10.7 (7,312).
