@@ -15,11 +15,12 @@ Search book: 4 rules on paper, 0 settled today; 0 promoted to the shortlist so f
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| football | 09:25 | Chonburi FC U21 v Port FC U21 | Under 1.5 Goals | back | taken | 5.10 | £34.36 | open | - | 67483 | trade | not stamped yet |
+| football | 09:25 | Chonburi FC U21 v Port FC U21 | Under 1.5 Goals | back | taken | 5.10 | £34.36 | open | - | 67483 | trade | none \| - \| - |
+| football | 09:31 | Kasem Bundit Uni U21 v Kanchanaburi Power FC U21 | Under 1.5 Goals | back | taken | 5.20 | £30.54 | open | - | 67483 | trade | none \| - \| - |
 
-Today's total: £0.00 on 0 settled of 1 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: £0.00 on 0 settled of 2 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today £0.00, bank now £1,453.66, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,919.13 on 4,993 settled, £156,401 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£11,919.13 on 4,993 settled, £156,401 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): £0.00 on 0 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-22; 223 since it started, 223 settled.
