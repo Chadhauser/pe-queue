@@ -1,0 +1,145 @@
+               total        used        free      shared  buff/cache   available
+Mem:              17           8           0           1          11           9
+cpus 6 load (10.34423828125, 9.53173828125, 8.4462890625)
+daily_all2 154
+daily_raw2 154
+local rows 64328 cols ['sym', 'date', 'open', 'high', 'low', 'close', 'volume']
+         n       first        last
+sym                               
+DBC   1496  2021-01-04  2026-12-16
+DIA   1496  2021-01-04  2026-12-16
+EEM   1496  2021-01-04  2026-12-16
+EFA   1496  2021-01-04  2026-12-16
+EWG   1496  2021-01-04  2026-12-16
+EWJ   1496  2021-01-04  2026-12-16
+EWU   1496  2021-01-04  2026-12-16
+EWZ   1496  2021-01-04  2026-12-16
+FXI   1496  2021-01-04  2026-12-16
+GDX   1496  2021-01-04  2026-12-16
+GLD   1496  2021-01-04  2026-12-16
+HYG   1496  2021-01-04  2026-12-16
+IBB   1496  2021-01-04  2026-12-16
+IEF   1496  2021-01-04  2026-12-16
+INDA  1496  2021-01-04  2026-12-16
+ITB   1496  2021-01-04  2026-12-16
+IWM   1496  2021-01-04  2026-12-16
+KRE   1496  2021-01-04  2026-12-16
+LQD   1496  2021-01-04  2026-12-16
+MDY   1496  2021-01-04  2026-12-16
+QQQ   1496  2021-01-04  2026-12-16
+SHY   1496  2021-01-04  2026-12-16
+SLV   1496  2021-01-04  2026-12-16
+SMH   1496  2021-01-04  2026-12-16
+SPY   1496  2021-01-04  2026-12-16
+TLT   1496  2021-01-04  2026-12-16
+UNG   1496  2021-01-04  2026-12-16
+USO   1496  2021-01-04  2026-12-16
+XBI   1496  2021-01-04  2026-12-16
+XHB   1496  2021-01-04  2026-12-16
+XLB   1496  2021-01-04  2026-12-16
+XLC   1496  2021-01-04  2026-12-16
+XLE   1496  2021-01-04  2026-12-16
+XLF   1496  2021-01-04  2026-12-16
+XLI   1496  2021-01-04  2026-12-16
+XLK   1496  2021-01-04  2026-12-16
+XLP   1496  2021-01-04  2026-12-16
+XLRE  1496  2021-01-04  2026-12-16
+XLU   1496  2021-01-04  2026-12-16
+XLV   1496  2021-01-04  2026-12-16
+XLY   1496  2021-01-04  2026-12-16
+XOP   1496  2021-01-04  2026-12-16
+XRT   1496  2021-01-04  2026-12-16
+missing []
+raw rows 64328
+yf rows 225233
+         n       first        last
+sym                               
+DBC   5249  2006-02-06  2026-12-16
+DIA   5524  2005-01-03  2026-12-16
+EEM   5524  2005-01-03  2026-12-16
+EFA   5524  2005-01-03  2026-12-16
+EWG   5524  2005-01-03  2026-12-16
+EWJ   5524  2005-01-03  2026-12-16
+EWU   5524  2005-01-03  2026-12-16
+EWZ   5524  2005-01-03  2026-12-16
+FXI   5524  2005-01-03  2026-12-16
+GDX   5176  2006-05-22  2026-12-16
+GLD   5524  2005-01-03  2026-12-16
+HYG   4954  2007-04-11  2026-12-16
+IBB   5524  2005-01-03  2026-12-16
+IEF   5524  2005-01-03  2026-12-16
+INDA  3739  2012-02-03  2026-12-16
+ITB   5187  2006-05-05  2026-12-16
+IWM   5524  2005-01-03  2026-12-16
+KRE   5154  2006-06-22  2026-12-16
+LQD   5524  2005-01-03  2026-12-16
+MDY   5524  2005-01-03  2026-12-16
+QQQ   5524  2005-01-03  2026-12-16
+SHY   5524  2005-01-03  2026-12-16
+SLV   5192  2006-04-28  2026-12-16
+SMH   5524  2005-01-03  2026-12-16
+SPY   5524  2005-01-03  2026-12-16
+TLT   5524  2005-01-03  2026-12-16
+UNG   4949  2007-04-18  2026-12-16
+USO   5205  2006-04-10  2026-12-16
+XBI   5249  2006-02-06  2026-12-16
+XHB   5249  2006-02-06  2026-12-16
+XLB   5524  2005-01-03  2026-12-16
+XLC   2136  2018-06-19  2026-12-16
+XLE   5524  2005-01-03  2026-12-16
+XLF   5524  2005-01-03  2026-12-16
+XLI   5524  2005-01-03  2026-12-16
+XLK   5524  2005-01-03  2026-12-16
+XLP   5524  2005-01-03  2026-12-16
+XLRE  2814  2015-10-08  2026-12-16
+XLU   5524  2005-01-03  2026-12-16
+XLV   5524  2005-01-03  2026-12-16
+XLY   5524  2005-01-03  2026-12-16
+XOP   5154  2006-06-22  2026-12-16
+XRT   5154  2006-06-22  2026-12-16
+overlap days 1496 local-only 0 yf-only in range 0
+SPY n 1495 corr 0.99997 maxabsdiff 0.001 days>0.5% 0 oc maxdiff 0.0009 totret local 1.037 yf 1.038
+QQQ n 1495 corr 0.99999 maxabsdiff 0.0018 days>0.5% 0 oc maxdiff 0.0003 totret local 1.14 yf 1.136
+IWM n 1495 corr 0.99993 maxabsdiff 0.0034 days>0.5% 0 oc maxdiff 0.0028 totret local 0.436 yf 0.436
+DIA n 1495 corr 0.99995 maxabsdiff 0.0022 days>0.5% 0 oc maxdiff 0.0021 totret local 0.753 yf 0.754
+MDY n 1495 corr 0.99998 maxabsdiff 0.0026 days>0.5% 0 oc maxdiff 0.0011 totret local 0.649 yf 0.644
+EFA n 1495 corr 0.99998 maxabsdiff 0.0006 days>0.5% 0 oc maxdiff 0.0005 totret local 0.557 yf 0.557
+EEM n 1495 corr 0.99995 maxabsdiff 0.0017 days>0.5% 0 oc maxdiff 0.0014 totret local 0.23 yf 0.23
+XLK n 1495 corr 0.99999 maxabsdiff 0.0008 days>0.5% 0 oc maxdiff 0.0008 totret local 1.555 yf 1.554
+XLF n 1495 corr 0.99992 maxabsdiff 0.0013 days>0.5% 0 oc maxdiff 0.0014 totret local 1.018 yf 1.018
+XLE n 1495 corr 0.99991 maxabsdiff 0.0032 days>0.5% 0 oc maxdiff 0.0035 totret local 2.711 yf 2.712
+XLV n 1495 corr 0.99997 maxabsdiff 0.0008 days>0.5% 0 oc maxdiff 0.0011 totret local 0.712 yf 0.712
+XLI n 1495 corr 0.99995 maxabsdiff 0.0027 days>0.5% 0 oc maxdiff 0.0025 totret local 1.016 yf 1.016
+XLY n 1495 corr 0.99999 maxabsdiff 0.0009 days>0.5% 0 oc maxdiff 0.0011 totret local 0.489 yf 0.489
+XLP n 1495 corr 0.99996 maxabsdiff 0.0007 days>0.5% 0 oc maxdiff 0.0007 totret local 0.528 yf 0.528
+XLU n 1495 corr 0.99993 maxabsdiff 0.0006 days>0.5% 0 oc maxdiff 0.0019 totret local 0.632 yf 0.632
+XLB n 1495 corr 0.99994 maxabsdiff 0.0017 days>0.5% 0 oc maxdiff 0.0037 totret local 0.497 yf 0.496
+XLRE n 1495 corr 0.99995 maxabsdiff 0.001 days>0.5% 0 oc maxdiff 0.0025 totret local 0.499 yf 0.499
+XLC n 1495 corr 0.99999 maxabsdiff 0.0003 days>0.5% 0 oc maxdiff 0.0009 totret local 0.735 yf 0.735
+SMH n 1495 corr 1.0 maxabsdiff 0.0001 days>0.5% 0 oc maxdiff 0.0019 totret local 3.071 yf 3.071
+XBI n 1495 corr 0.99997 maxabsdiff 0.0033 days>0.5% 0 oc maxdiff 0.0021 totret local 0.118 yf 0.118
+KRE n 1495 corr 0.99999 maxabsdiff 0.0013 days>0.5% 0 oc maxdiff 0.002 totret local 0.364 yf 0.364
+XHB n 1495 corr 0.99999 maxabsdiff 0.0011 days>0.5% 0 oc maxdiff 0.0044 totret local 0.767 yf 0.767
+XRT n 1495 corr 0.99999 maxabsdiff 0.0016 days>0.5% 0 oc maxdiff 0.0078 totret local 0.433 yf 0.433
+XOP n 1495 corr 0.99999 maxabsdiff 0.0022 days>0.5% 0 oc maxdiff 0.0032 totret local 1.953 yf 1.953
+GDX n 1495 corr 0.99999 maxabsdiff 0.001 days>0.5% 0 oc maxdiff 0.0019 totret local 1.109 yf 1.109
+ITB n 1495 corr 0.99998 maxabsdiff 0.0028 days>0.5% 0 oc maxdiff 0.0032 totret local 0.637 yf 0.637
+IBB n 1495 corr 1.0 maxabsdiff 0.0001 days>0.5% 0 oc maxdiff 0.0028 totret local 0.469 yf 0.469
+TLT n 1495 corr 0.99999 maxabsdiff 0.0001 days>0.5% 0 oc maxdiff 0.0002 totret local -0.368 yf -0.368
+IEF n 1495 corr 0.99995 maxabsdiff 0.0001 days>0.5% 0 oc maxdiff 0.0002 totret local -0.097 yf -0.097
+HYG n 1495 corr 0.99988 maxabsdiff 0.0005 days>0.5% 0 oc maxdiff 0.0004 totret local 0.207 yf 0.206
+LQD n 1495 corr 0.99996 maxabsdiff 0.0003 days>0.5% 0 oc maxdiff 0.0009 totret local -0.053 yf -0.053
+SHY n 1495 corr 0.99902 maxabsdiff 0.0002 days>0.5% 0 oc maxdiff 0.0002 totret local 0.102 yf 0.102
+GLD n 1495 corr 1.0 maxabsdiff 0.0005 days>0.5% 0 oc maxdiff 0.0006 totret local 0.838 yf 0.838
+SLV n 1495 corr 1.0 maxabsdiff 0.0013 days>0.5% 0 oc maxdiff 0.0013 totret local 0.509 yf 0.509
+USO n 1495 corr 1.0 maxabsdiff 0.0006 days>0.5% 0 oc maxdiff 0.0016 totret local 3.087 yf 3.087
+UNG n 1495 corr 1.0 maxabsdiff 0.0022 days>0.5% 0 oc maxdiff 0.0019 totret local -0.711 yf -0.711
+DBC n 1495 corr 0.99987 maxabsdiff 0.001 days>0.5% 0 oc maxdiff 0.0015 totret local 1.249 yf 1.249
+EWJ n 1495 corr 0.99997 maxabsdiff 0.0011 days>0.5% 0 oc maxdiff 0.0012 totret local 0.457 yf 0.458
+EWZ n 1495 corr 0.9999 maxabsdiff 0.0056 days>0.5% 1 oc maxdiff 0.0027 totret local 0.225 yf 0.22
+FXI n 1495 corr 0.99993 maxabsdiff 0.0052 days>0.5% 1 oc maxdiff 0.0019 totret local -0.253 yf -0.249
+EWG n 1495 corr 0.99994 maxabsdiff 0.0005 days>0.5% 0 oc maxdiff 0.0005 totret local 0.388 yf 0.388
+EWU n 1495 corr 0.99992 maxabsdiff 0.0008 days>0.5% 0 oc maxdiff 0.0007 totret local 0.864 yf 0.864
+INDA n 1495 corr 0.99986 maxabsdiff 0.0019 days>0.5% 0 oc maxdiff 0.0034 totret local 0.407 yf 0.407
+done secs 26
+exit=0 secs=31
