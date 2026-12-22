@@ -1,0 +1,32 @@
+funds 43 days 5524 search signal dates 2006-01-03 to 2025-12-17 split 2015-12-23 source yfinance adjusted
+{'seed': 1, 'n': 3, 'buy': 3, 'short': 0, 'tmax': 3.3329309246450562, 't3': 4, 'secs': 129}
+('real', 19896, 12, 140)
+{'seed': 2, 'n': 4, 'buy': 4, 'short': 0, 'tmax': 3.4045576407271287, 't3': 3, 'secs': 156}
+{'seed': 3, 'n': 2, 'buy': 2, 'short': 0, 'tmax': 3.2731283740340342, 't3': 3, 'secs': 104}
+{'seed': 4, 'n': 15, 'buy': 15, 'short': 0, 'tmax': 3.3431205126929715, 't3': 11, 'secs': 112}
+{'seed': 5, 'n': 11, 'buy': 11, 'short': 0, 'tmax': 3.231985162711312, 't3': 5, 'secs': 146}
+rules tested 19896 with 100+ trades 18932 FROZEN 12
+each test alone: n>=100 18932 pos both halves 1784 t>=2.5 70 beats hold 827
+side  hold
+buy   5       4
+      10      4
+      21      2
+      42      2
+single-signal frozen 0
+                a  ba            b  bb side  hold       n  days     mean        t       ex       m1       m2  pass
+15446       ma200   2   sectrank21   0  buy    21   491.0   471  0.00940  3.05354  0.00100  0.00938  0.00941  True
+11749      ret126   0          dom   3  buy    10   888.0   238  0.01667  3.01456  0.01436  0.01453  0.01879  True
+9819        ret63   0          dom   3  buy     5  1190.0   294  0.01255  2.93627  0.01134  0.01018  0.01484  True
+17650  sectrank21   0  sectrank126   4  buy    42   120.0   120  0.01948  2.88637  0.00112  0.00236  0.02837  True
+9869        ret63   0          dom   3  buy    10  1190.0   294  0.01441  2.86593  0.01174  0.00782  0.02079  True
+11699      ret126   0          dom   3  buy     5   888.0   238  0.01437  2.86451  0.01333  0.01610  0.01265  True
+12740      ret252   2   sectrank21   4  buy    42   169.0   167  0.01915  2.83636  0.00161  0.00563  0.02405  True
+16139       ma200   0          dom   3  buy     5   987.0   251  0.01270  2.64480  0.01163  0.01302  0.01237  True
+19842         dom   3       spy200   0  buy    10  2395.0    60  0.01197  2.53591  0.00888  0.00848  0.01665  True
+14525        ma50   3     relspy21   4  buy    10  3715.0  2467  0.00329  2.51761  0.00024  0.00194  0.00458  True
+2177         ret5   0   sectrank21   1  buy     5   722.0   606  0.00414  2.51532  0.00224  0.00452  0.00375  True
+17801  sectrank21   1     relspy21   0  buy    21   280.0   263  0.01075  2.50750  0.00202  0.01019  0.01115  True
+frozen by signal a: {'ret63': 2, 'ret126': 2, 'ma200': 2, 'sectrank21': 2, 'ret5': 1, 'ret252': 1, 'ma50': 1, 'dom': 1}
+frozen by signal b: {'dom': 5, 'sectrank21': 3, 'relspy21': 2, 'sectrank126': 1, 'spy200': 1}
+done secs 303
+exit=0 secs=305
