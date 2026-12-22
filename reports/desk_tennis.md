@@ -1,15 +1,16 @@
-Tennis, 20 Dec 2026: nothing live, worth £0 (1 frozen plan waiting, 0 of 30 live paper bets); resting the back instead of taking it on our fair price signal tried 12 ways and lost 5-6 per £100 both ways round, so the next try rests only at the change of ends, when nobody can see a point first.
+Tennis, 22 Dec 2026: nothing live, £0 a month at honest fills (1 frozen plan waiting, 0 of 30 live paper bets); the goal signal is football's and does not apply to tennis, so its tennis equivalent, the first "break in the next game" reading was built and scored on 5,576 games, and the match price already knows what it knows, with one lead (women's ITF servers are broken more than the price says), which is tested next by 28 Dec.
 
-1. Who is on the other side and why are they wrong: whoever fills our resting order in play has usually seen the point first (courtside or a faster feed). Today they were right on most fills.
-2. What is live: nothing. 1 frozen plan waiting (back the player broken back), 0 live paper bets.
-3. What it is worth: £0 a month at honest fills.
-4. The signal: tennis has no goal signal; its own signal is the serve-model fair price on the live score, used here. It knows where the favourite's price goes: 2.2 points in 5 minutes against 0.4-0.8 otherwise (18 Dec).
-5. The trade: none passes yet. Taken it cost 1.6 per £100 (18 Dec, tried), rested 5.4-6.5 (today, tried both sides and two exits).
-6. Next: rest only in the 90-second change of ends, out when the gap closes, by 26 Dec.
-Done today (PLAN line 3 "resting not taking", card TN-02): when the fair price said the favourite was 4, 6 or 8 points too long, we rested a back at the far side of the gap; out when the gap closed (rested or taken), stop 4 ticks, 10 minutes at most. Trader's own fill engine, 4-9 Dec (outside the lock). Gap 6 points: 964 trades in 132 matches, £34,459 matched, -£2,189, minus 6.4 per £100, luck line ±0.65; down all 6 days and every price band (tried 6 versions).
-Opposite side tried (rest a lay instead, same 6 versions): minus 5.4 to 6.5 per £100 (gap 6: 1,003 trades, -£1,799). It became the finding: a resting order in play is picked off whichever way it faces.
-Where the idea was right: when the gap did close (22% of trades) the back made +3.7 per £100. The signal is real.
-Where it was wrong: 78% of backs hit the stop (minus 9.0 per £100 tried that way): a resting back fills only when the price drifts through it, so the fill means the favourite just lost a point. Changed: the next try rests only when no point can be played, with no tick stop. Nothing judged on locked days, as nothing passed.
-STEP (e): a trade that clears costs, built from the fair price, by 26 Dec 2026.
-CARDS: TN-02 worked (resting tried both sides, picked off by faster hands; change of ends next, due 26 Dec) -> next due 21 Dec (TN-01, break-of-serve signal).
+1. Entry and exit from the live reading: today built the reading itself (break next game, from the live score at that second); no trade yet, so nothing was fitted to a rule.
+2. Real prices at the real second, on history owned: yes, one-second tape and live score 4-12 Dec (SEEN days, outside the lock), chosen on 4-8 Dec, judged on 9-12 Dec.
+3. In and out with target and stop: not yet: the reading did not beat the price, so no trade was built on it.
+4. Other side and other routes: the change-of-ends window (the other overdue card) was measured today; the women's ITF lead is the next route.
+5. Closer to money than this morning: yes, by a little: one lead with a size (43.9% breaks v 39.4% priced on 1,079 women's ITF games) in place of no reading at all.
+6. Peter's idea that a next-event reading exists in tennis as in football: the data says NO for the server's record in the match so far, and MAYBE for women's ITF.
+Who is on the other side: in-play tennis backers and layers who watch the court; on the match so far they are right, as the price already counts every hold and break.
+Done today (PLAN line 3, card RD-TENNIS): 5,576 service games in 451 matches; breaks 30.0% against 22.9% read from the price, but most of that gap was our own price-to-break translation (it assumes men's serve strength). Allowing each tour's own level, adding the reading made the 9-12 Dec forecast worse (score 0.6043 v 0.6013, lower is better). Server already broken in half their service games: 41.6% broken v 37.5% priced (551 games, inside luck for the cells looked at).
+Card TN-01: the change of ends is quieter, not still: the price moved a tick or more in 49% of 2,425 change-of-ends windows v 88% of 2,824 ordinary ones (2.2 v 8.1 ticks).
+Where the idea was right: women's ITF service games break more than even a tour-adjusted price says (z +3.2). Where it was wrong: a server's breaks earlier in the match tell us nothing new; and a resting order at the change of ends would still be moved past half the time.
+No loss today: no bets were placed or replayed. Nothing judged on locked days. Caveat: our live score runs 30-60 s late, so the price at "the start of the game" may already have seen a point.
+STEP (e): a trade that clears costs, built from the fair price or the women's ITF break lead, by 28 Dec 2026.
+CARDS: RD-TENNIS, TN-01 worked (reading built and scored; change of ends measured) -> next due 23 Dec (TN-03 replay of the waiting plan, TN-SIG877).
 What I need from you: nothing.
