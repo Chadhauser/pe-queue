@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (22:36 UK):** Sporting Lisbon 3 Estoril Praia 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 2.33-0.59, the market's 3.36-0.84. The live trader: 3 positions on this game (1 counted, the rest watching only), +£20.54 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£50.00, both ways -£102.17. Both ways now: goal side on.
+**Bottom line (22:37 UK):** Sporting Lisbon 3 Estoril Praia 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 2.36-0.60, the market's 3.40-0.85. The live trader: 3 positions on this game (1 counted, the rest watching only), +£20.54 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£50.00, both ways -£102.17. Both ways now: goal side on.
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 4.5 goals at 2.06 (22:36 UK, minute 80)
 **Score:** Sporting Lisbon 3 Estoril Praia 1 (confirmed by Betfair's Correct Score and its goal-line markets)
