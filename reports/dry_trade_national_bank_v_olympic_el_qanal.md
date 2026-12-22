@@ -4,24 +4,28 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:40 UK):** National Bank 2 Olympic El Qanal 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.10-0.76, the market's 1.43-0.86. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.79, both ways -£12.41. Both ways now: no trade: the price is fair.
+**Bottom line (19:41 UK):** National Bank 2 Olympic El Qanal 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.11-0.77, the market's 1.45-0.88. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.79, both ways -£12.41. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:41 UK, minute 81)
+**Score:** National Bank 2 Olympic El Qanal 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 25% (the price says 29%); National Bank normal 14% (price 16%); Olympic El Qanal normal 11% (price 13%). Reading 21 seconds old.
+**Fair price v market:** National Bank 100% v 99%, draw 0% v 2%, Olympic El Qanal 0% v 0%; over 2.5 goals 18% v 37%
+**Form:** the form book has no row for this game
+**Our expected goals:** National Bank 1.11, Olympic El Qanal 0.77 (score 2-0; the market's prices summed to 1.45 and 0.88 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.33.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£2.79.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£12.41.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 77' 28% v 27% (2-0); 78' 25% v 32%; 79' 26% v 34%; 80' 22% v 38%; 81' 25% v 30%
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 81 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 22 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: GOAL 2 to National Bank: National Bank 2-0 Olympic El Qanal (19:36 UK, minute 76)
 **Score:** National Bank 2 Olympic El Qanal 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 21% (the price says 27%); National Bank quiet 12% (price 15%); Olympic El Qanal normal 10% (price 12%). Reading 20 seconds old.
 **Fair price v market:** National Bank 99% v 98%, draw 1% v 2%, Olympic El Qanal 0% v 3%; over 2.5 goals 25% v 43%
-**Form:** the form book has no row for this game
-**Our expected goals:** National Bank 1.04, Olympic El Qanal 0.70 (score 2-0; the market's prices summed to 1.34 and 0.79 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.33.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£2.79.
-**BOTH WAYS shadow trader (not counted):** out of over 1.5 goals: in 1.80, out 2.02, -£0.40 (reading turned). Game total -£12.41.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid -£3.41 a minute over the last 5 (-61 ticks, 1.18 to 1.79); a goal would have cost ?. The goal side made £20.10 a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 32%; we say 21%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 73' 23% v 28% (1-0) goal pending; 74' 24% v 29% goal pending; 76' 21% v 32% goal pending
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 76 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 20 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.80, out 2.02, -£0.40 (reading turned) (19:32 UK, minute 72)
 **Score:** National Bank 1 Olympic El Qanal 0 (confirmed by Betfair's Correct Score and its goal-line markets)
