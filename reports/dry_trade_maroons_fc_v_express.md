@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:44 UK):** Maroons FC 1 Express 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.34-0.56, the market's 0.31-0.50. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.04, both ways -£0.18. Both ways now: no-goal side on.
+**Bottom line (13:44 UK):** Maroons FC 1 Express 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.35-0.56, the market's 0.35-0.57. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.04, both ways -£0.18. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed under 2.5 goals at 3.25 (13:44 UK, minute 44)
+**Score:** Maroons FC 1 Express 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 7% (the price says 25%); Maroons FC quiet 3% (price 10%); Express quiet 4% (price 16%). Reading 12 seconds old.
+**Fair price v market:** Maroons FC 19% v 21%, draw 45% v 45%, Express 36% v 34%; over 2.5 goals 65% v 67%
+**Form:** the form book has no row for this game
+**Our expected goals:** Maroons FC 0.35, Express 0.56 (score 1-1; the market's prices summed to 0.35 and 0.57 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.31.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** matched £20.02 backing under 2.5 goals at 3.25 (resting offer); open now +£0.62 at the real price. Game total -£0.04.
+**BOTH WAYS shadow trader (not counted):** matched £20.02 backing under 2.5 goals at 3.25 (resting offer); open now +£0.62 at the real price. Game total -£0.18.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£1.09 a minute over the last 5 (7 ticks, 3.50 to 3.15); a goal would have cost -£50.00. The goal side lost £0.53 a minute in drift; a goal would have paid +£21.07. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 20 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£0.65 a minute over the last 5 (10 ticks, 1.60 to 1.50); a goal would have cost -£24.60. The goal side lost £1.14 a minute in drift; a goal would have paid +£44.46. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 20 in 100.
+- the draw (back it / lay it): no goal paid +£0.43 a minute over the last 5 (5 ticks, 2.38 to 2.28); a goal would have cost -£29.39 (reopened price from our fair price). The goal side lost £0.55 a minute in drift; a goal would have paid +£29.48. Break-even: the no-goal side if a goal comes less than 13 in 100 in 10 minutes, the goal side if more than 16 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 18 times in 100; the market says 25%; we say 7%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 297 of 389 games agreed, strong). Facts: minute 44 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 12 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: shadow READINGS ALONE (rule 872) IN: backed under 2.5 goals at 3.25 (13:44 UK, minute 43)
 **Score:** Maroons FC 1 Express 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 8% (the price says 25%); Maroons FC quiet 3% (price 9%); Express quiet 5% (price 15%). Reading 32 seconds old.
 **Fair price v market:** Maroons FC 20% v 21%, draw 44% v 44%, Express 36% v 35%; over 2.5 goals 66% v 68%
-**Form:** the form book has no row for this game
-**Our expected goals:** Maroons FC 0.34, Express 0.56 (score 1-1; the market's prices summed to 0.31 and 0.50 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.31.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 2.5 goals at 3.25, £50.00; matched £20.02 backing under 2.5 goals at 3.25 (resting offer); open now +£0.31 at the real price. Game total -£0.04.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 2.5 goals at 3.40 (reading changed), nothing matched; rested an offer to back under 2.5 goals at 3.25, £50.00. Game total -£0.18.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£1.06 a minute over the last 5 (7 ticks, 3.60 to 3.25); a goal would have cost -£50.00. The goal side lost £0.47 a minute in drift; a goal would have paid +£20.58. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 19 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£0.57 a minute over the last 5 (9 ticks, 1.63 to 1.54); a goal would have cost -£24.92. The goal side lost £1.11 a minute in drift; a goal would have paid +£43.08. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 21 in 100.
-- the draw (back it / lay it): no goal paid +£0.42 a minute over the last 5 (5 ticks, 2.42 to 2.32); a goal would have cost -£28.98 (reopened price from our fair price). The goal side lost £0.54 a minute in drift; a goal would have paid +£29.08. Break-even: the no-goal side if a goal comes less than 13 in 100 in 10 minutes, the goal side if more than 16 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 17 times in 100; the market says 25%; we say 8%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 43' 8% v 25% (1-1)
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 297 of 389 games agreed, strong). Facts: minute 43 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 32 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:42 UK, minute 43)
 **Score:** Maroons FC 1 Express 1 (confirmed by Betfair's Correct Score and its goal-line markets)

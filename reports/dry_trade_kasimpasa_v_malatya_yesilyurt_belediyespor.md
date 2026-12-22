@@ -4,24 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:43 UK):** Kasimpasa 1 Malatya Yesilyurt Belediyespor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.43-0.09, the market's 0.38-0.09. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (13:44 UK):** Kasimpasa 1 Malatya Yesilyurt Belediyespor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.46-0.10, the market's 0.41-0.10. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no-goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (13:44 UK, minute 14)
+**Score:** Kasimpasa 1 Malatya Yesilyurt Belediyespor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 36% (the price says 35%); Kasimpasa normal 30% (price 28%); Malatya Yesilyurt Belediyespor normal 6% (price 7%). Reading 10 seconds old.
+**Fair price v market:** Kasimpasa 93% v 96%, draw 5% v 3%, Malatya Yesilyurt Belediyespor 2% v 1%; over 1.5 goals 96% v 98%
+**Form:** the form book has no row for this game
+**Our expected goals:** Kasimpasa 0.46, Malatya Yesilyurt Belediyespor 0.10 (score 1-0; the market's prices summed to 0.41 and 0.10 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.17.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 1.5 goals at 50.00, £50.00. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£11.76 a minute over the last 5 (11 ticks, 110.00 to 50.00); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£1.47. Break-even: the no-goal side if a goal comes less than 70 in 100 in 10 minutes, the goal side if more than always.
+- under 2.5 / over 2.5 goals: no goal paid +£10.11 a minute over the last 5 (21 ticks, 19.50 to 9.60); a goal would have cost -£30.50. The goal side made £4.94 a minute in drift; a goal would have paid +£31.87. Break-even: the no-goal side if a goal comes less than 77 in 100 in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than 70 times in 100; the market says 35%; we say 36%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 10' 34% v 33% (1-0); 11' 35% v 34%; 12' 36% v 34%; 13' 37% v 35%
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 14 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 10 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: GOAL 1: Kasimpasa 0-0 Malatya Yesilyurt Belediyespor (pending Betfair settlement) (13:40 UK, minute 9)
 **Score:** Kasimpasa 0 Malatya Yesilyurt Belediyespor 0 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **Goal signal, next 10 minutes:** total high 37% (the price says 34%); Kasimpasa normal 32% (price 28%); Malatya Yesilyurt Belediyespor quiet 5% (price 6%). Reading 28 seconds old.
 **Fair price v market:** Kasimpasa 82% v 96%, draw 12% v 5%, Malatya Yesilyurt Belediyespor 6% v 1%; over 1.5 goals 85% v 98%
-**Form:** the form book has no row for this game
-**Our expected goals:** Kasimpasa 0.28, Malatya Yesilyurt Belediyespor 0.07 (score 0-0; the market's prices summed to 0.25 and 0.05 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.17.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£8.53 a minute over the last 5 (-43 ticks, 11.00 to 75.00); a goal would have cost ?. The goal side made £0.76 a minute in drift; a goal would have paid +£4.32. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 36%; we say 37%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 6' 37% v 35% (0-0); 7' 32% v 35%; 8' 38% v 36%; 9' 37% v 36% goal pending
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 9 (Betfair clock, now); reading HIGH (goal signal, 28 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (13:36 UK, minute 5)
 **Score:** Kasimpasa 0 Malatya Yesilyurt Belediyespor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
