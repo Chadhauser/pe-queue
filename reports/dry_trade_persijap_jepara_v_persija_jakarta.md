@@ -4,26 +4,50 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:22 UK):** Persijap Jepara 0 Persija Jakarta 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.61-2.03. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (13:23 UK):** Persijap Jepara 0 Persija Jakarta 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.63-2.08. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: the state of the game is back: readings and shadows resume (13:17 UK, minute 63)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:22 UK, minute 68)
 **Score:** Persijap Jepara 0 Persija Jakarta 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 78 seconds old); the price says 45% for the next 10 minutes.
-**Fair price v market:** Persijap Jepara 1% v 2%, draw 10% v 10%, Persija Jakarta 89% v 87%; over 1.5 goals 63% v 84%
+**Goal signal:** no fresh reading for this game (newest 19 seconds old); the price says 48% for the next 10 minutes.
+**Fair price v market:** Persijap Jepara 1% v 2%, draw 10% v 10%, Persija Jakarta 89% v 87%; over 1.5 goals 56% v 82%
 **Form:** the form book has no row for this game
-**Our expected goals:** Persijap Jepara 0.00, Persija Jakarta 0.00 (score 0-1; the market's prices summed to 0.53 and 1.78 over the same minutes)
+**Our expected goals:** Persijap Jepara 0.00, Persija Jakarta 0.00 (score 0-1; the market's prices summed to 0.61 and 2.03 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.32.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£9.87 a minute over the last 5 (-109 ticks, 5.40 to 430.00); a goal would have cost -£50.00. The goal side lost £0.31 a minute in drift; a goal would have paid +£12.74. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 19 in 100.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 45%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (78 s old, must be under 180 s) (rule 38).
+- under 1.5 / over 1.5 goals: no goal paid +£692.53 a minute over the last 5 (103 ticks, 430.00 to 6.00); a goal would have cost -£50.00. The goal side made £0.56 a minute in drift; a goal would have paid +£14.70. Break-even: the no-goal side if a goal comes less than 99 in 100 in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than 99 times in 100; the market says 49%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 63' ? v 45% (0-1); 64' ? v 46%; 65' ? v 47%; 66' ? v 48%; 67' ? v 49%
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (19 s old, must be under 180 s) (rule 38).
   - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 30 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  - Correct score 0 - 1 (current score): back/lay 5.20/5.60 now, 5.90/6.40 5 minutes ago; one quiet minute +£1.40 per £50 backed; a goal now -£50.00; gap 4 steps; money waiting £7 at our resting price, £128 to take; should be 5.59 from the busy markets (behind by 2 steps).
+  - Correct score 1 - 1 (Persijap Jepara scores next): back/lay 13.50/14.00 now, 13.00/14.50 5 minutes ago; one quiet minute +£0.35 per £50 backed; a goal now +£12.35; gap 1 steps; money waiting £20 at our resting price, £7 to take; should be 13.05 from the busy markets (behind by 1 steps).
+  - Correct score 0 - 2 (Persija Jakarta scores next): back/lay 4.30/4.60 now, 4.60/4.90 5 minutes ago; one quiet minute +£0.64 per £50 backed; a goal now -£29.43; gap 3 steps; money waiting £148 at our resting price, £149 to take; should be 4.32 from the busy markets (behind by 1 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 22 s. Offers rested at the true price inside the gap: 2 placed, 0 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Correct Score: back Any Other Away Win at 7.80: +£4.08 on £50 (+8.2p per £1), quiet minute -£1.40, gap 4 steps, money £89, implied 7.09**
+    - **First Half Goals 1.5: back Under 1.5 Goals at 1.07: +£3.43 on £50 (+6.9p per £1), quiet minute +£72.99, gap 9 steps, money £73, implied 1.00**
+    - **Half Time: back Persija Jakarta at 1.02: +£0.98 on £50 (+2.0p per £1), quiet minute +£1,088.48, gap 14 steps, money £77, implied 1.00**
+    - **Half Time Score: back 0 - 1 at 1.08: +£0.19 on £2 (+7.8p per £1), quiet minute +£228.92, gap 160 steps, money £2, implied 1.00**
+    - **Asian Handicap: back Persija Jakarta -1.5 at 1.73: +£0.17 on £50 (+0.3p per £1), quiet minute +£0.10, gap 17 steps, money £155, implied 1.71**
+    - Double Chance: back Draw or Away at 1.01: -£0.02 on £1 (-1.3p per £1), quiet minute +£0.00, gap 4 steps, money £1, implied 1.02
+    - Draw no Bet: lay Persija Jakarta at 1.04: -£0.03 on £2 (-1.3p per £1), quiet minute +£0.10, gap 2 steps, money £2, implied 1.03
+    - Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.01: -£0.08 on £50 (-0.2p per £1), quiet minute -, gap - steps, money £502, implied 1.01
+    - Goal Lines: lay Under 6.5 at 1.01: -£0.08 on £50 (-0.2p per £1), quiet minute -, gap - steps, money £395, implied 1.01
+    - Both teams to Score?: back Yes at 2.66: -£0.08 on £1 (-8.5p per £1), quiet minute -£1.13, gap 17 steps, money £1, implied 2.87
+    - Over/Under 2.5 Goals: lay Under 2.5 Goals at 2.14: -£0.09 on £2 (-5.2p per £1), quiet minute -£0.82, gap 11 steps, money £2, implied 2.05
+    - Match Odds: back Persijap Jepara at 42.00: -£0.10 on £1 (-6.8p per £1), quiet minute +£2.94, gap 4 steps, money £1, implied 44.16
+  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
+  - Break-even, back Under 1.5 Goals (First Half Goals 1.5): pays if a goal comes less than 94 in 100; the market says 30 in 100; we say -.
+  - Break-even, lay Under 1.5 Goals (First Half Goals 1.5): pays if a goal comes more than -; the market says 30 in 100; we say -.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume (13:17 UK, minute 63)
+**Score:** Persijap Jepara 0 Persija Jakarta 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 78 seconds old); the price says 45% for the next 10 minutes.
+**Fair price v market:** Persijap Jepara 1% v 2%, draw 10% v 10%, Persija Jakarta 89% v 87%; over 1.5 goals 63% v 84%
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: Betfair's Correct Score has disagreed with our score for 63 seconds (13:17 UK, minute 62)
 **Score:** Persijap Jepara 0 Persija Jakarta 1 (goal lines only: Betfair's Correct Score not read)
