@@ -854,3 +854,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-22T03:40 BREAK: memory: research loop over 3 GB on 2026-12-21: snapshot-bash-1797876383657-fs5dte.sh 4.5 GB at 19:16Z (test_safe_path.py); snapshot-bash-1797842436510-5s4lax.sh 3.6 GB at 08:55Z (test_safe_path.py) (order 741 nightly check)
 2026-12-22T03:43 BREAK: research session over the 3 GB memory line on 2026-12-21 (snapshot-bash-1797842436510-5s4lax.sh, 3.61 GB): research must work in blocks under 2.5 GB (nightly email, 795)
 2026-12-22T04:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1232: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
+
+- 2026-12-22T09:40 fin standing search: index and sector funds held for weeks: 19,896 ways, 12 frozen (about 8 expected by luck), 2 cleared the held-back year, 0 survived the gauntlet. Logged in fin/reports/search_log.md. Next ground: results-announcement drift.
