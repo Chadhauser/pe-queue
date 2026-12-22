@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:20 UK):** Adana 1954 FK 1 Amed Sportif Faaliyetler 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.65-2.20. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (16:21 UK):** Adana 1954 FK 1 Amed Sportif Faaliyetler 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.66-2.24. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:16 UK, minute 62)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:21 UK, minute 67)
 **Score:** Adana 1954 FK 1 Amed Sportif Faaliyetler 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 46 seconds old); the price says 38% for the next 10 minutes.
-**Fair price v market:** Adana 1954 FK 12% v 9%, draw 39% v 31%, Amed Sportif Faaliyetler 49% v 59%; over 2.5 goals 69% v 78%
+**Fair price v market:** Adana 1954 FK 11% v 10%, draw 44% v 37%, Amed Sportif Faaliyetler 44% v 53%; over 2.5 goals 63% v 72%
 **Form:** the form book has no row for this game
-**Our expected goals:** Adana 1954 FK 0.00, Amed Sportif Faaliyetler 0.00 (score 1-1; the market's prices summed to 0.59 and 2.01 over the same minutes)
+**Our expected goals:** Adana 1954 FK 0.00, Amed Sportif Faaliyetler 0.00 (score 1-1; the market's prices summed to 0.65 and 2.20 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.38.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£2.25 a minute over the last 5 (11 ticks, 5.90 to 4.80); a goal would have cost -£50.00. The goal side lost £0.55 a minute in drift; a goal would have paid +£10.29. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 35 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£1.68 a minute over the last 5 (25 ticks, 2.12 to 1.81); a goal would have cost -£27.92. The goal side lost £1.58 a minute in drift; a goal would have paid +£24.50. Break-even: the no-goal side if a goal comes less than 38 in 100 in 10 minutes, the goal side if more than 39 in 100.
-- the draw (back it / lay it): no goal paid +£2.08 a minute over the last 5 (14 ticks, 4.00 to 3.30); a goal would have cost +£14.79 (reopened price from our fair price). The goal side lost £2.15 a minute in drift; a goal would have paid -£14.27. Break-even: the no-goal side if a goal comes less than always in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 39%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 57' ? v 39% (1-1); 58' ? v 40%; 59' ? v 39%; 60' ? v 39%; 61' ? v 39%
+- under 2.5 / over 2.5 goals: no goal paid +£3.09 a minute over the last 5 (15 ticks, 4.80 to 3.65); a goal would have cost -£50.00. The goal side lost £0.79 a minute in drift; a goal would have paid +£13.72. Break-even: the no-goal side if a goal comes less than 38 in 100 in 10 minutes, the goal side if more than 37 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£1.50 a minute over the last 5 (24 ticks, 1.81 to 1.57); a goal would have cost -£25.21. The goal side lost £2.08 a minute in drift; a goal would have paid +£31.37. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 40 in 100.
+- the draw (back it / lay it): no goal paid +£1.83 a minute over the last 5 (17 ticks, 3.30 to 2.78); a goal would have cost +£3.22 (reopened price from our fair price). The goal side lost £1.86 a minute in drift; a goal would have paid -£2.48. Break-even: the no-goal side if a goal comes less than always in 10 minutes, the goal side if more than never.
+- In plain words: the no-goal side pays if a goal comes less than 38 times in 100; the market says 38%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 62' ? v 39% (1-1); 63' ? v 39%; 64' ? v 39%; 65' ? v 38%; 66' ? v 38%
 - **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (47 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:16 UK, minute 62)
+**Score:** Adana 1954 FK 1 Amed Sportif Faaliyetler 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 46 seconds old); the price says 38% for the next 10 minutes.
+**Fair price v market:** Adana 1954 FK 12% v 9%, draw 39% v 31%, Amed Sportif Faaliyetler 49% v 59%; over 2.5 goals 69% v 78%
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (16:11 UK, minute 57)
 **Score:** Adana 1954 FK 1 Amed Sportif Faaliyetler 1 (confirmed by Betfair's Correct Score and its goal-line markets)
