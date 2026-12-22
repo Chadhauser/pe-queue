@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:15 UK):** Asyut Petroleum 0 ENPPI 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.34-0.81, the market's 0.39-0.98. The live trader: 1 positions on this game (1 counted, the rest watching only), -£5.41 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.67, both ways +£0.14. Both ways now: no-goal side on.
+**Bottom line (16:16 UK):** Asyut Petroleum 0 ENPPI 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.35-0.83, the market's 0.40-1.00. The live trader: 1 positions on this game (1 counted, the rest watching only), -£6.25 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.67, both ways +£0.14. Both ways now: no-goal side on.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (16:15 UK, minute 55)
 **Score:** Asyut Petroleum 0 ENPPI 0 (confirmed by Betfair's Correct Score and its goal-line markets)
