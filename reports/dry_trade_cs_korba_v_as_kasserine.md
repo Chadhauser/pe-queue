@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:25 UK):** CS Korba 0 AS Kasserine 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.71-0.54, the market's 0.77-0.62. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.37. Both ways now: no trade: the price is fair.
+**Bottom line (14:26 UK):** CS Korba 0 AS Kasserine 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.72-0.54, the market's 0.78-0.63. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.37. Both ways now: goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (14:26 UK, minute 68)
+**Score:** CS Korba 0 AS Kasserine 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 18% (the price says 19%); CS Korba normal 11% (price 11%); AS Kasserine quiet 7% (price 9%). Reading 16 seconds old.
+**Fair price v market:** CS Korba 20% v 25%, draw 64% v 63%, AS Kasserine 16% v 13%; over 0.5 goals 39% v 41%
+**Form:** the form book has no row for this game
+**Our expected goals:** CS Korba 0.72, AS Kasserine 0.54 (score 0-0; the market's prices summed to 0.78 and 0.63 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 1.97.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back over 0.5 goals at 2.46, £50.00. Game total -£0.37.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£0.92 a minute over the last 5 (16 ticks, 1.87 to 1.71); a goal would have cost -£50.00. The goal side lost £0.98 a minute in drift; a goal would have paid +£59.78. Break-even: the no-goal side if a goal comes less than 15 in 100 in 10 minutes, the goal side if more than 14 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.17 a minute over the last 5 (2 ticks, 1.14 to 1.12); a goal would have cost -£16.67. The goal side lost £2.19 a minute in drift; a goal would have paid +£114.33. Break-even: the no-goal side if a goal comes less than 10 in 100 in 10 minutes, the goal side if more than 16 in 100.
+- the draw (back it / lay it): no goal paid +£0.49 a minute over the last 5 (8 ticks, 1.67 to 1.59); a goal would have cost -£36.41 (reopened price from our fair price). The goal side lost £0.44 a minute in drift; a goal would have paid +£35.84. Break-even: the no-goal side if a goal comes less than 12 in 100 in 10 minutes, the goal side if more than 11 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 15 times in 100; the market says 19%; we say 18%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 67' 18% v 19% (0-0); 68' 18% v 19%
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 297 of 389 games agreed, strong). Facts: minute 68 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 16 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: goal signal 18% crossed above the goal side's break-even (17%) (14:25 UK, minute 67)
 **Score:** CS Korba 0 AS Kasserine 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 18% (the price says 19%); CS Korba normal 12% (price 10%); AS Kasserine quiet 6% (price 8%). Reading 10 seconds old.
 **Fair price v market:** CS Korba 20% v 22%, draw 63% v 63%, AS Kasserine 16% v 13%; over 0.5 goals 41% v 41%
-**Form:** the form book has no row for this game
-**Our expected goals:** CS Korba 0.71, AS Kasserine 0.54 (score 0-0; the market's prices summed to 0.77 and 0.62 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 1.97.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.37.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.02 a minute over the last 5 (18 ticks, 1.91 to 1.73); a goal would have cost -£50.00. The goal side lost £1.15 a minute in drift; a goal would have paid +£56.84. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 17 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.35 a minute over the last 5 (4 ticks, 1.16 to 1.12); a goal would have cost -£16.47. The goal side lost £2.76 a minute in drift; a goal would have paid +£103.62. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 21 in 100.
-- the draw (back it / lay it): no goal paid +£0.68 a minute over the last 5 (11 ticks, 1.69 to 1.58); a goal would have cost -£35.93 (reopened price from our fair price). The goal side lost £0.70 a minute in drift; a goal would have paid +£35.30. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than 17 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 17 times in 100; the market says 19%; we say 18%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 65' 19% v 18% (0-0); 66' 19% v 18%
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 297 of 389 games agreed, strong). Facts: minute 67 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 10 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: goal signal 19% crossed below the goal side's break-even (19%) (14:23 UK, minute 65)
 **Score:** CS Korba 0 AS Kasserine 0 (confirmed by Betfair's Correct Score and its goal-line markets)
