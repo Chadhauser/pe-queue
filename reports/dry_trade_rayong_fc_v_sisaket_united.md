@@ -4,25 +4,40 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (11:18 UK):** Rayong FC 1 Sisaket United 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.30-0.27, the market's 0.27-0.22. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on.
+**Bottom line (11:19 UK):** Rayong FC 1 Sisaket United 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.31-0.28, the market's 0.28-0.24. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.01. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.10, out 1.11, -£0.01 (side flipped) (11:19 UK, minute 20)
+**Score:** Rayong FC 1 Sisaket United 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 28% (the price says 25%); Rayong FC normal 15% (price 14%); Sisaket United normal 13% (price 12%). Reading 18 seconds old.
+**Fair price v market:** Rayong FC 69% v 66%, draw 20% v 21%, Sisaket United 11% v 13%; over 1.5 goals 87% v 90%
+**Form:** the form book has no row for this game
+**Our expected goals:** Rayong FC 0.31, Sisaket United 0.28 (score 1-0; the market's prices summed to 0.28 and 0.24 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.81.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** matched £1.00 backing over 1.5 goals at 1.10 (resting offer); out of over 1.5 goals: in 1.10, out 1.11, -£0.01 (side flipped); rested an offer to back under 1.5 goals at 11.00, £50.00. Game total -£0.01.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.67 a minute over the last 5 (6 ticks, 14.00 to 11.00); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£4.41. Break-even: the no-goal side if a goal comes less than 35 in 100 in 10 minutes, the goal side if more than 29 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£2.21 a minute over the last 5 (14 ticks, 3.80 to 3.10); a goal would have cost -£32.73. The goal side lost £0.60 a minute in drift; a goal would have paid +£13.24. Break-even: the no-goal side if a goal comes less than 40 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 35 times in 100; the market says 25%; we say 28%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 20' 28% v 25% (1-0)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 20 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 18 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.10; BOTH WAYS goal side on -> no-goal side on; goal signal 28% crossed below the goal side's break-even (29%) (11:19 UK, minute 20)
+**Score:** Rayong FC 1 Sisaket United 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 28% (the price says 25%); Rayong FC normal 15% (price 14%); Sisaket United normal 13% (price 12%). Reading 7 seconds old.
+**Fair price v market:** Rayong FC 69% v 66%, draw 20% v 21%, Sisaket United 11% v 13%; over 1.5 goals 87% v 90%
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> goal side on; goal signal 28% crossed above the goal side's break-even (17%) (11:18 UK, minute 19)
+**Score:** Rayong FC 1 Sisaket United 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 28% (the price says 26%); Rayong FC normal 15% (price 14%); Sisaket United normal 13% (price 12%). Reading 23 seconds old.
+**Fair price v market:** Rayong FC 69% v 66%, draw 20% v 21%, Sisaket United 11% v 13%; over 1.5 goals 88% v 91%
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on; goal signal 28% crossed below the no-goal side's break-even (37%); goal signal 28% crossed below the goal side's break-even (29%) (11:17 UK, minute 18)
 **Score:** Rayong FC 1 Sisaket United 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 28% (the price says 26%); Rayong FC normal 15% (price 14%); Sisaket United normal 13% (price 12%). Reading 18 seconds old.
 **Fair price v market:** Rayong FC 69% v 67%, draw 20% v 20%, Sisaket United 11% v 13%; over 1.5 goals 88% v 91%
-**Form:** the form book has no row for this game
-**Our expected goals:** Rayong FC 0.28, Sisaket United 0.25 (score 1-0; the market's prices summed to 0.25 and 0.21 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.81.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on over 1.5 goals at 1.10 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 11.50, £50.00. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.98 a minute over the last 5 (7 ticks, 15.00 to 11.50); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£4.41. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.93 a minute over the last 5 (13 ticks, 3.95 to 3.30); a goal would have cost -£32.83. The goal side lost £0.48 a minute in drift; a goal would have paid +£12.36. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 28 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 37 times in 100; the market says 25%; we say 28%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 18' 28% v 25% (1-0)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 18 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 18 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (11:16 UK, minute 17)
 **Score:** Rayong FC 1 Sisaket United 0 (confirmed by Betfair's Correct Score and its goal-line markets)
