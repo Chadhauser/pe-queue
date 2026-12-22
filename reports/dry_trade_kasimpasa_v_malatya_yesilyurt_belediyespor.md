@@ -4,23 +4,28 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:01 UK):** Kasimpasa 4 Malatya Yesilyurt Belediyespor 0 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 2.58-0.47, the market's 2.88-0.83. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£50.59, both ways -£53.77. Both ways now: no trade: the price is fair.
+**Bottom line (15:02 UK):** Kasimpasa 4 Malatya Yesilyurt Belediyespor 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes)). Our expected goals 2.61-0.49, the market's 2.88-0.83. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£50.59, both ways -£53.77. Both ways now: no reading.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (15:02 UK, minute 73)
+**Score:** Kasimpasa 4 Malatya Yesilyurt Belediyespor 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
+**Goal signal, next 10 minutes:** total high 40% (the price says ?); Kasimpasa no reading 22% (price ?); Malatya Yesilyurt Belediyespor no reading 18% (price ?). Reading 18 seconds old.
+**Fair price v market:** Kasimpasa 100% v 99%, draw 0% v 0%, Malatya Yesilyurt Belediyespor 0% v 0%
+**Form:** the form book has no row for this game
+**Our expected goals:** Kasimpasa 2.61, Malatya Yesilyurt Belediyespor 0.49 (score 4-1; the market's prices summed to 2.88 and 0.83 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.17.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£50.59.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£53.77.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- needs 5 minutes of prices in play first
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 73 (Betfair clock, now); score 4-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 18 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: GOAL 5: Kasimpasa 4-0 Malatya Yesilyurt Belediyespor (pending Betfair settlement) (15:01 UK, minute 72)
 **Score:** Kasimpasa 4 Malatya Yesilyurt Belediyespor 0 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **Goal signal, next 10 minutes:** total high 34% (the price says ?); Kasimpasa no reading 31% (price ?); Malatya Yesilyurt Belediyespor no reading 4% (price ?). Reading 9 seconds old.
 **Fair price v market:** Kasimpasa 100% v 99%, draw 0% v 0%, Malatya Yesilyurt Belediyespor 0% v 0%
-**Form:** the form book has no row for this game
-**Our expected goals:** Kasimpasa 2.58, Malatya Yesilyurt Belediyespor 0.47 (score 4-0; the market's prices summed to 2.88 and 0.83 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.17.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** out of under 3.5 goals: in 3.85, out lost, -£50.00 (reading turned, settled by Betfair). Game total -£50.59.
-**BOTH WAYS shadow trader (not counted):** out of under 3.5 goals: in 3.80, out lost, -£50.00 (reading turned, settled by Betfair). Game total -£53.77.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 71' 34% v 39% (4-0); 72' 34% v 40%
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 72 (Betfair clock, now); reading HIGH (goal signal, 9 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: shadow READINGS ALONE (rule 872) OUT of under 3.5 goals: in 3.85, out lost, -£50.00 (reading turned, settled by Betfair); shadow BOTH WAYS OUT of under 3.5 goals: in 3.80, out lost, -£50.00 (reading turned, settled by Betfair); GOAL 4 to Kasimpasa: Kasimpasa 4-0 Malatya Yesilyurt Bele… (14:59 UK, minute 70)
 **Score:** Kasimpasa 4 Malatya Yesilyurt Belediyespor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
