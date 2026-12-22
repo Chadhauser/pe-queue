@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (08:59 UK):** Dewa United FC 0 Bali Utd Pusam 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.69-0.36, the market's 0.63-0.32. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no-goal side on.
+**Bottom line (09:01 UK):** Dewa United FC 0 Bali Utd Pusam 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.74-0.38, the market's 0.67-0.34. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed under 0.5 goals at 11.50; BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 27% crossed above the no-goal side's break-even (26%) (09:01 UK, minute 32)
+**Score:** Dewa United FC 0 Bali Utd Pusam 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 27% (the price says 29%); Dewa United FC normal 18% (price 19%); Bali Utd Pusam normal 9% (price 10%). Reading 5 seconds old.
+**Fair price v market:** Dewa United FC 53% v 56%, draw 28% v 25%, Bali Utd Pusam 19% v 18%; over 0.5 goals 87% v 90%
+**Form:** the form book has no row for this game
+**Our expected goals:** Dewa United FC 0.74, Bali Utd Pusam 0.38 (score 0-0; the market's prices summed to 0.67 and 0.34 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.39.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 11.50, £50.00; matched £0.01 backing under 0.5 goals at 11.50 (resting offer); open now +£0.00 at the real price. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.78 a minute over the last 5 (4 ticks, 13.00 to 11.00); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£4.41. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 29 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£1.40 a minute over the last 5 (9 ticks, 3.60 to 3.15); a goal would have cost -£33.64. The goal side lost £0.54 a minute in drift; a goal would have paid +£13.24. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 29 in 100.
+- the draw (back it / lay it): no goal paid +£0.37 a minute over the last 5 (2 ticks, 4.10 to 3.95); a goal would have cost -£18.87 (reopened price from our fair price). The goal side lost £0.26 a minute in drift; a goal would have paid +£19.24. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than 12 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 29%; we say 27%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 30' 29% v 29% (0-0)
+- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 63 of 121 games agreed, unclear). Facts: minute 32 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 6 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 29% crossed below the no-goal side's break-even (37%) (08:59 UK, minute 30)
 **Score:** Dewa United FC 0 Bali Utd Pusam 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 29% (the price says 29%); Dewa United FC normal 19% (price 19%); Bali Utd Pusam normal 10% (price 10%). Reading 3 seconds old.
 **Fair price v market:** Dewa United FC 53% v 57%, draw 27% v 25%, Bali Utd Pusam 19% v 18%; over 0.5 goals 88% v 91%
-**Form:** the form book has no row for this game
-**Our expected goals:** Dewa United FC 0.69, Bali Utd Pusam 0.36 (score 0-0; the market's prices summed to 0.63 and 0.32 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.39.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on over 0.5 goals at 1.10 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 11.50, £50.00. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£2.98 a minute over the last 5 (7 ticks, 15.00 to 11.50); a goal would have cost -£50.00. The goal side lost £0.27 a minute in drift; a goal would have paid +£3.92. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 41 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.63 a minute over the last 5 (11 ticks, 3.85 to 3.30); a goal would have cost -£33.26. The goal side lost £0.55 a minute in drift; a goal would have paid +£11.92. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- the draw (back it / lay it): no goal paid +£0.98 a minute over the last 5 (4 ticks, 4.40 to 4.00); a goal would have cost -£16.81 (reopened price from our fair price). The goal side lost £1.03 a minute in drift; a goal would have paid +£17.21. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 37 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 37 times in 100; the market says 29%; we say 29%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 28' 31% v 29% (0-0)
-- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 63 of 121 games agreed, unclear). Facts: minute 30 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 3 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair; goal signal 31% crossed below the goal side's break-even (32%) (08:58 UK, minute 28)
 **Score:** Dewa United FC 0 Bali Utd Pusam 0 (confirmed by Betfair's Correct Score and its goal-line markets)
