@@ -4,24 +4,28 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:05 UK):** Ghazl El Mahallah 1 Al Mokawloon 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.78-0.91, the market's 0.92-1.27. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£40.43. Both ways now: no trade: the price is fair.
+**Bottom line (20:08 UK):** Ghazl El Mahallah 1 Al Mokawloon 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.78-0.91, the market's 0.92-1.27. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£40.43. Both ways now: no reading.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (20:08 UK, minute 98)
+**Score:** Ghazl El Mahallah 1 Al Mokawloon 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 182 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Ghazl El Mahallah 0% v ?, draw 100% v ?, Al Mokawloon 0% v ?; over 2.5 goals 0% v ?
+**Form:** the form book has no row for this game
+**Our expected goals:** Ghazl El Mahallah 0.78, Al Mokawloon 0.91 (score 1-1; the market's prices summed to 0.92 and 1.27 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 1.92.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£40.43.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 297 of 389 games agreed, strong). Facts: minute 98 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 182 s old). NO TRADE: missing the goal reading (182 s old, must be under 180 s).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: FULL-TIME Ghazl El Mahallah 1-1 Al Mokawloon (20:05 UK, minute 90)
 **Score:** Ghazl El Mahallah 1 Al Mokawloon 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 2% (the price says ?); Ghazl El Mahallah no reading 1% (price ?); Al Mokawloon no reading 1% (price ?). Reading 47 seconds old.
 **Fair price v market:** Ghazl El Mahallah 3% v ?, draw 93% v ?, Al Mokawloon 5% v ?; over 2.5 goals 8% v ?
-**Form:** the form book has no row for this game
-**Our expected goals:** Ghazl El Mahallah 0.78, Al Mokawloon 0.91 (score 1-1; the market's prices summed to 0.92 and 1.27 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 1.92.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£40.43.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- the draw (back it / lay it): no goal paid +£0.84 a minute over the last 5 (10 ticks, 1.26 to 1.16); a goal would have cost -£46.78 (reopened price from our fair price). The goal side lost £0.87 a minute in drift; a goal would have paid +£45.87. Break-even: the no-goal side if a goal comes less than 15 in 100 in 10 minutes, the goal side if more than 16 in 100.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 15%; we say 11%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 47 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:04 UK, minute 90)
 **Score:** Ghazl El Mahallah 1 Al Mokawloon 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
