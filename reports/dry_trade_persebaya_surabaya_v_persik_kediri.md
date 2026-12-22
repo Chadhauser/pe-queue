@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (12:11 UK):** Persebaya Surabaya 0 Persik Kediri 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.19-0.12, the market's 0.15-0.09. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.29. Both ways now: no-goal side on.
+**Bottom line (12:12 UK):** Persebaya Surabaya 0 Persik Kediri 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.22-0.14, the market's 0.18-0.11. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.29. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (12:12 UK, minute 13)
+**Score:** Persebaya Surabaya 0 Persik Kediri 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 25% (the price says 24%); Persebaya Surabaya normal 15% (price 14%); Persik Kediri normal 10% (price 9%). Reading 19 seconds old.
+**Fair price v market:** Persebaya Surabaya 47% v 46%, draw 29% v 29%, Persik Kediri 24% v 24%; over 0.5 goals 88% v 90%
+**Form:** the form book has no row for this game
+**Our expected goals:** Persebaya Surabaya 0.22, Persik Kediri 0.14 (score 0-0; the market's prices summed to 0.18 and 0.11 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.70.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of over 0.5 goals: in 1.09, out 1.11, -£0.29 (side flipped); rested an offer to back under 0.5 goals at 11.00, £50.00; pulled the offer on under 0.5 goals at 11.00 (reading changed), nothing matched. Game total -£0.29.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.78 a minute over the last 5 (4 ticks, 13.00 to 11.00); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£4.41. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 29 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£1.21 a minute over the last 5 (8 ticks, 3.65 to 3.25); a goal would have cost -£33.41. The goal side lost £0.48 a minute in drift; a goal would have paid +£12.80. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- the draw (back it / lay it): no goal paid +£0.56 a minute over the last 5 (4 ticks, 3.70 to 3.50); a goal would have cost -£17.35 (reopened price from our fair price). The goal side lost £0.74 a minute in drift; a goal would have paid +£17.44. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 24%; we say 25%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 13' 25% v 24% (0-0)
+- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 63 of 121 games agreed, unclear). Facts: minute 13 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 19 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 0.5 goals: in 1.09, out 1.11, -£0.29 (side flipped) (12:11 UK, minute 11)
 **Score:** Persebaya Surabaya 0 Persik Kediri 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 25% (the price says 23%); Persebaya Surabaya normal 15% (price 14%); Persik Kediri normal 10% (price 9%). Reading 17 seconds old.
 **Fair price v market:** Persebaya Surabaya 48% v 47%, draw 29% v 29%, Persik Kediri 24% v 24%; over 0.5 goals 88% v 90%
-**Form:** the form book has no row for this game
-**Our expected goals:** Persebaya Surabaya 0.19, Persik Kediri 0.12 (score 0-0; the market's prices summed to 0.15 and 0.09 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.70.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 0.5 goals: in 1.09, out 1.11, -£0.29 (side flipped); rested an offer to back under 0.5 goals at 11.00, £50.00. Game total -£0.29.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£2.23 a minute over the last 5 (5 ticks, 13.50 to 11.00); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£4.41. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.17 a minute over the last 5 (8 ticks, 3.75 to 3.35); a goal would have cost -£32.95. The goal side lost £0.55 a minute in drift; a goal would have paid +£11.92. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- the draw (back it / lay it): no goal paid +£0.56 a minute over the last 5 (4 ticks, 3.70 to 3.50); a goal would have cost -£17.49 (reopened price from our fair price). The goal side lost £0.74 a minute in drift; a goal would have paid +£17.57. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 30 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 23%; we say 25%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 11' 25% v 23% (0-0)
-- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 63 of 121 games agreed, unclear). Facts: minute 11 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 17 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on; goal signal 25% crossed below the no-goal side's break-even (31%); goal signal 25% crossed below the goal side's break-even (29%) (12:11 UK, minute 11)
 **Score:** Persebaya Surabaya 0 Persik Kediri 0 (confirmed by Betfair's Correct Score and its goal-line markets)
