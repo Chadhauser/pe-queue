@@ -4,24 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:36 UK):** Luton 4 Crystal Palace U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 2.50-0.71, the market's 2.91-0.97. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.34, both ways +£12.11. Both ways now: no-goal side on.
+**Bottom line (20:37 UK):** Luton 4 Crystal Palace U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 2.53-0.72, the market's 2.94-0.99. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.34, both ways +£8.54. Both ways now: no-goal side on.
 
-### WHAT CHANGED: shadow BOTH WAYS IN: backed over 4.5 goals at 1.60; BOTH WAYS goal side on -> no-goal side on; goal signal 32% crossed below the no-goal side's break-even (38%); goal signal 32% crossed below the goal side's break-even (37%) (20:36 UK, minute 75)
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 4.5 goals: in 1.60, out 1.70, -£3.57 (side flipped) (20:37 UK, minute 75)
 **Score:** Luton 4 Crystal Palace U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 32% (the price says 38%); Luton normal 26% (price 26%); Crystal Palace U21 quiet 6% (price 12%). Reading 11 seconds old.
-**Fair price v market:** Luton 100% v 99%, draw 0% v 0%, Crystal Palace U21 0% v 0%; over 4.5 goals 40% v 59%
+**Goal signal, next 10 minutes:** total high 32% (the price says 37%); Luton normal 26% (price 26%); Crystal Palace U21 quiet 6% (price 11%). Reading 40 seconds old.
+**Fair price v market:** Luton 100% v 99%, draw 0% v 0%, Crystal Palace U21 0% v 0%; over 4.5 goals 40% v 58%
 **Form:** the form book has no row for this game
 **Our expected goals:** Luton 2.50, Crystal Palace U21 0.71 (score 4-0; the market's prices summed to 2.91 and 0.97 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.14.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 4.5 goals at 2.48, £50.00. Game total -£0.34.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back over 4.5 goals at 1.60, £50.00; matched £36.19 backing over 4.5 goals at 1.60 (resting offer); open now -£2.13 at the real price. Game total +£12.11.
+**BOTH WAYS shadow trader (not counted):** matched £36.19 backing over 4.5 goals at 1.60 (resting offer); out of over 4.5 goals: in 1.60, out 1.70, -£3.57 (side flipped); rested an offer to back under 4.5 goals at 2.46, £50.00. Game total +£8.54.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - under 4.5 / over 4.5 goals: no goal paid +£3.04 a minute over the last 5 (31 ticks, 3.25 to 2.48); a goal would have cost -£50.00. The goal side lost £1.35 a minute in drift; a goal would have paid +£23.03. Break-even: the no-goal side if a goal comes less than 38 in 100 in 10 minutes, the goal side if more than 37 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 38 times in 100; the market says 38%; we say 32%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 74' 33% v 40% (4-0)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 75 (Betfair clock, now); score 4-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 11 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 75' 32% v 38% (4-0)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 75 (Betfair clock, now); score 4-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 40 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 4.5 goals at 1.60; BOTH WAYS goal side on -> no-goal side on; goal signal 32% crossed below the no-goal side's break-even (38%); goal signal 32% crossed below the goal side's break-even (37%) (20:36 UK, minute 75)
+**Score:** Luton 4 Crystal Palace U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 38%); Luton normal 26% (price 26%); Crystal Palace U21 quiet 6% (price 12%). Reading 11 seconds old.
+**Fair price v market:** Luton 100% v 99%, draw 0% v 0%, Crystal Palace U21 0% v 0%; over 4.5 goals 40% v 59%
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; goal signal 33% crossed above the goal side's break-even (28%) (20:35 UK, minute 74)
 **Score:** Luton 4 Crystal Palace U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
