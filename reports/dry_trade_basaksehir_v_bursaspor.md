@@ -4,48 +4,58 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:57 UK):** Basaksehir 0 Bursaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.61-0.34, the market's 0.51-0.29. The live trader: 2 positions on this game (1 counted, the rest watching only), -£9.07 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.80. Both ways now: no-goal side on.
+**Bottom line (15:58 UK):** Basaksehir 0 Bursaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.63-0.35, the market's 0.53-0.30. The live trader: 2 positions on this game (1 counted, the rest watching only), -£10.71 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.80. Both ways now: no-goal side on.
+
+### WHAT CHANGED: less obvious market newly marked: back Under 1 (Goal Lines); less obvious market newly marked: back Under 2.25 (Goal Lines); less obvious market newly marked: back Under 2.75 (Goal Lines) (15:58 UK, minute 29)
+**Score:** Basaksehir 0 Bursaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 27% (the price says 26%); Basaksehir normal 16% (price 16%); Bursaspor normal 10% (price 9%). Reading 23 seconds old.
+**Fair price v market:** Basaksehir 50% v 47%, draw 28% v 31%, Bursaspor 21% v 22%; over 0.5 goals 88% v 88%
+**Form:** the form book has no row for this game
+**Our expected goals:** Basaksehir 0.63, Bursaspor 0.35 (score 0-0; the market's prices summed to 0.53 and 0.30 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.26.
+**What we did (the live trader's frozen plans, paper):** OPEN: Staged First Goal on Over 1.5 Goals, in at 1.55; now -£0.52 if closed at the real price; OPEN: Back Favourite Out At 60 on Basaksehir, in at 1.72; now -£10.19 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Over 1.5 Goals at 1.55 (Staged First Goal, on the card as trade); the instruction is 121 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** pulled the offer on under 0.5 goals at 8.60 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 8.40, £50.00. Game total -£0.80.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£3.62 a minute over the last 5 (11 ticks, 11.50 to 8.40); a goal would have cost -£50.00. The goal side lost £0.26 a minute in drift; a goal would have paid +£5.39. Break-even: the no-goal side if a goal comes less than 42 in 100 in 10 minutes, the goal side if more than 33 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£1.91 a minute over the last 5 (19 ticks, 3.25 to 2.72); a goal would have cost -£30.65. The goal side lost £0.88 a minute in drift; a goal would have paid +£13.75. Break-even: the no-goal side if a goal comes less than 38 in 100 in 10 minutes, the goal side if more than 39 in 100.
+- the draw (back it / lay it): no goal paid +£0.74 a minute over the last 5 (5 ticks, 3.55 to 3.30); a goal would have cost -£20.87 (reopened price from our fair price). The goal side lost £0.94 a minute in drift; a goal would have paid +£20.85. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 42 times in 100; the market says 26%; we say 27%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 29' 27% v 26% (0-0)
+- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 63 of 121 games agreed, unclear). Facts: minute 29 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 24 s old).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 33 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 0 (current score): back/lay 8.00/8.40 now, 10.00/11.50 5 minutes ago; one quiet minute +£3.62 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £7 at our resting price, £15 to take; should be 8.01 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 0 (Basaksehir scores next): back/lay 6.20/6.60 now, 6.80/7.60 5 minutes ago; one quiet minute +£1.48 per £50 backed; a goal now -£24.55; gap 2 steps; money waiting £9 at our resting price, £7 to take; should be 6.27 from the busy markets (behind by 1 steps).
+  - Correct score 0 - 1 (Bursaspor scores next): back/lay 11.00/11.50 now, 12.00/14.50 5 minutes ago; one quiet minute +£2.56 per £50 backed; a goal now -£22.59; gap 1 steps; money waiting £394 at our resting price, £75 to take; should be 9.98 from the busy markets (behind by 3 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 5 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 8 placed, 1 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **First Half Goals 1.5: back Over 1.5 Goals at 9.80: +£10.53 on £50 (+21.1p per £1), quiet minute -£4.00, gap 3 steps, money £89, implied 7.95**
+    - **Half Time Score: back 2 - 0 at 34.00: +£7.36 on £27 (+27.6p per £1), quiet minute -£3.95, gap 2 steps, money £27, implied 26.13**
+    - **Correct Score: back 0 - 1 at 11.00: +£4.14 on £50 (+8.3p per £1), quiet minute +£2.56, gap 1 steps, money £75, implied 9.98**
+    - **First Half Goals 0.5: lay Under 0.5 Goals at 1.72: +£2.63 on £45 (+5.8p per £1), quiet minute -£2.16, gap 1 steps, money £45, implied 1.84**
+    - **Match Odds: lay The Draw at 3.25: +£2.20 on £50 (+4.4p per £1), quiet minute -£0.94, gap 1 steps, money £73, implied 3.45**
+    - **First Half Goals 2.5: back Over 2.5 Goals at 60.00: +£1.90 on £4 (+42.9p per £1), quiet minute -£6.67, gap 6 steps, money £4, implied 41.16**
+    - **Half Time: back Bursaspor at 7.00: +£1.85 on £50 (+3.7p per £1), quiet minute -£1.08, gap 2 steps, money £63, implied 6.64**
+    - **Over/Under 1.5 Goals: back Under 1.5 Goals at 2.70: +£1.15 on £46 (+2.5p per £1), quiet minute +£1.91, gap 1 steps, money £46, implied 2.60**
+    - **Both teams to Score?: back No at 1.70: +£0.72 on £50 (+1.4p per £1), quiet minute +£0.95, gap 6 steps, money £284, implied 1.66**
+    - **Goal Lines: back Under 1.5 at 2.66: +£0.50 on £50 (+1.0p per £1), quiet minute +£1.82, gap 4 steps, money £152, implied 2.60**
+    - Over/Under 0.5 Goals: lay Over 0.5 Goals at 1.14: -£0.01 on £50 (-0.0p per £1), quiet minute +£0.26, gap 1 steps, money £73, implied 1.14
+    - Asian Handicap: lay Basaksehir +1.5 at 1.09: -£0.01 on £1 (-1.2p per £1), quiet minute -£0.09, gap 3 steps, money £1, implied 1.08
+  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
+  - Break-even, back Under 1 (Goal Lines): pays if a goal comes less than 73 in 100; the market says 27 in 100; we say 27 in 100.
+  - Break-even, back Under 6.5 (Goal Lines): pays if a goal comes less than 66 in 100; the market says 27 in 100; we say 27 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay Under 1.5 Goals (First Half Goals 1.5) 1.73 out 1.71 -£0.22 (the side flipped). Running total -£0.22 on 1 trades.
+
+### WHAT CHANGED: goal signal 26% crossed below the goal side's break-even (33%) (15:57 UK, minute 28)
+**Score:** Basaksehir 0 Bursaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 26% (the price says 26%); Basaksehir normal 16% (price 16%); Bursaspor normal 10% (price 9%). Reading 22 seconds old.
+**Fair price v market:** Basaksehir 50% v 48%, draw 28% v 30%, Bursaspor 21% v 22%; over 0.5 goals 88% v 88%
 
 ### WHAT CHANGED: Staged First Goal IN: BACK Over 1.5 Goals at 1.55; less obvious market newly marked: lay Under 1.75 (Goal Lines); less obvious market newly marked: back Under 2.25 (Goal Lines); BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 27% crossed below the no-goal side's … (15:56 UK, minute 27)
 **Score:** Basaksehir 0 Bursaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 27% (the price says 26%); Basaksehir normal 17% (price 17%); Bursaspor normal 10% (price 9%). Reading 19 seconds old.
 **Fair price v market:** Basaksehir 51% v 48%, draw 28% v 30%, Bursaspor 21% v 22%; over 0.5 goals 88% v 89%
-**Form:** the form book has no row for this game
-**Our expected goals:** Basaksehir 0.59, Bursaspor 0.33 (score 0-0; the market's prices summed to 0.49 and 0.28 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.26.
-**What we did (the live trader's frozen plans, paper):** 15:56 Staged First Goal: entry, Over 1.5 Goals, BACK, asked the best price on offer, got 1.55, stake £16.67, target none, stop none; why: filled 16.67 at 1.55; OPEN: Staged First Goal on Over 1.5 Goals, in at 1.55; now -£0.21 if closed at the real price; OPEN: Back Favourite Out At 60 on Basaksehir, in at 1.72; now -£9.05 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 1.5 Goals at 1.55 (Staged First Goal, on the card as trade); the instruction is -3 seconds old.**
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 9.20, £50.00. Game total -£0.80.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£2.45 a minute over the last 5 (7 ticks, 11.50 to 9.20); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£5.39. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.59 a minute over the last 5 (14 ticks, 3.30 to 2.84); a goal would have cost -£32.07. The goal side lost £0.77 a minute in drift; a goal would have paid +£13.44. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 36 in 100.
-- the draw (back it / lay it): no goal paid +£0.59 a minute over the last 5 (4 ticks, 3.55 to 3.35); a goal would have cost -£21.04 (reopened price from our fair price). The goal side lost £0.61 a minute in drift; a goal would have paid +£21.02. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 22 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 33 times in 100; the market says 26%; we say 27%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 27' 27% v 26% (0-0)
-- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 63 of 121 games agreed, unclear). Facts: minute 27 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 19 s old).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 33 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 0 (current score): back/lay 8.60/9.00 now, 10.50/11.50 5 minutes ago; one quiet minute +£2.72 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £74 at our resting price, £2 to take; should be 8.58 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 0 (Basaksehir scores next): back/lay 6.80/7.00 now, 7.00/7.80 5 minutes ago; one quiet minute +£1.12 per £50 backed; a goal now -£24.25; gap 1 steps; money waiting £680 at our resting price, £6 to take; should be 6.45 from the busy markets (behind by 2 steps).
-  - Correct score 0 - 1 (Bursaspor scores next): back/lay 11.00/12.00 now, 12.50/13.50 5 minutes ago; one quiet minute +£1.23 per £50 backed; a goal now -£24.21; gap 2 steps; money waiting £374 at our resting price, £134 to take; should be 10.48 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 8 placed, 1 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 1.5: back Over 1.5 Goals at 8.40: +£10.46 on £50 (+20.9p per £1), quiet minute -£3.33, gap 3 steps, money £50, implied 6.82**
-    - **First Half Goals 2.5: back Over 2.5 Goals at 44.00: +£8.84 on £26 (+33.6p per £1), quiet minute -£5.33, gap 5 steps, money £26, implied 32.30**
-    - **Half Time Score: back 2 - 0 at 28.00: +£6.49 on £30 (+21.6p per £1), quiet minute -£2.67, gap 2 steps, money £30, implied 22.58**
-    - **First Half Goals 0.5: lay Under 0.5 Goals at 1.83: +£2.57 on £45 (+5.7p per £1), quiet minute -£1.93, gap 2 steps, money £45, implied 1.96**
-    - **Match Odds: lay The Draw at 3.35: +£1.94 on £50 (+3.9p per £1), quiet minute -£0.61, gap 1 steps, money £236, implied 3.54**
-    - **Correct Score: back 0 - 1 at 11.00: +£1.54 on £50 (+3.1p per £1), quiet minute +£1.23, gap 2 steps, money £134, implied 10.48**
-    - **Half Time: lay The Draw at 1.70: +£1.45 on £50 (+2.9p per £1), quiet minute -£1.14, gap 3 steps, money £230, implied 1.77**
-    - Both teams to Score?: lay Yes at 2.36: +£0.02 on £1 (+1.8p per £1), quiet minute +£0.87, gap 5 steps, money £1, implied 2.43
-    - **Goal Lines: back Under 1.5 at 2.76: +£0.01 on £50 (+0.0p per £1), quiet minute +£1.59, gap 4 steps, money £152, implied 2.72**
-    - **Over/Under 1.5 Goals: back Under 1.5 Goals at 2.76: +£0.00 on £22 (+0.0p per £1), quiet minute +£1.58, gap 2 steps, money £22, implied 2.72**
-    - Asian Handicap: lay Basaksehir +1.5 at 1.09: -£0.01 on £1 (-1.2p per £1), quiet minute -£0.09, gap 3 steps, money £1, implied 1.08
-    - Over/Under 0.5 Goals: lay Over 0.5 Goals at 1.13: -£0.03 on £50 (-0.1p per £1), quiet minute +£0.18, gap 1 steps, money £64, implied 1.13
-  - Caution: 4 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  - Break-even, back Under 6.5 (Goal Lines): pays if a goal comes less than 60 in 100; the market says 27 in 100; we say 27 in 100.
-  - Break-even, back Under 2.25 (Goal Lines): pays if a goal comes less than 59 in 100; the market says 27 in 100; we say 27 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 2.25 (Goal Lines) at 1.84 for £20, £17 queued ahead, £0 matched; last trade: lay Under 1.5 Goals (First Half Goals 1.5) 1.73 out 1.71 -£0.22 (the side flipped). Running total -£0.22 on 1 trades.
 
 ### WHAT CHANGED: less obvious market newly marked: back Over 3 (Goal Lines) (15:55 UK, minute 26)
 **Score:** Basaksehir 0 Bursaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
