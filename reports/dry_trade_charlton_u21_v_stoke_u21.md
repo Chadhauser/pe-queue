@@ -4,25 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:31 UK):** Charlton U21 0 Stoke U21 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.91-1.26, the market's 2.23-1.41. The live trader: 1 positions on this game (1 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£12.24. Both ways now: goal side on.
+**Bottom line (20:33 UK):** Charlton U21 0 Stoke U21 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.94-1.28, the market's 2.28-1.43. The live trader: 1 positions on this game (1 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£12.24. Both ways now: goal side on.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:33 UK, minute 76)
+**Score:** Charlton U21 0 Stoke U21 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 35% (the price says 45%); Charlton U21 quiet 22% (price 30%); Stoke U21 normal 13% (price 15%). Reading 34 seconds old.
+**Fair price v market:** Charlton U21 7% v 10%, draw 25% v 28%, Stoke U21 68% v 61%; over 1.5 goals 52% v 65%
+**Form:** the form book has no row for this game
+**Our expected goals:** Charlton U21 1.94, Stoke U21 1.28 (score 0-1; the market's prices summed to 2.28 and 1.43 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.07.
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.10; now no price if closed at the real price
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** matched £50.00 backing over 1.5 goals at 1.39 (resting offer); open now -£5.45 at the real price. Game total +£12.24.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.25 a minute over the last 5 (14 ticks, 3.75 to 3.05); a goal would have cost -£50.00. The goal side lost £0.73 a minute in drift; a goal would have paid +£19.60. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.43 a minute over the last 5 (20 ticks, 1.57 to 1.37); a goal would have cost -£24.26. The goal side lost £2.05 a minute in drift; a goal would have paid +£47.70. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 46%; we say 35%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 72' 35% v 44% (0-1); 73' 34% v 45%; 74' 36% v 45%; 75' 34% v 46%; 76' 35% v 46%
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 76 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 34 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.39 (20:28 UK, minute 71)
 **Score:** Charlton U21 0 Stoke U21 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 35% (the price says 43%); Charlton U21 quiet 22% (price 29%); Stoke U21 normal 13% (price 14%). Reading 31 seconds old.
 **Fair price v market:** Charlton U21 11% v 13%, draw 27% v 29%, Stoke U21 62% v 57%; over 1.5 goals 62% v 72%
-**Form:** the form book has no row for this game
-**Our expected goals:** Charlton U21 1.80, Stoke U21 1.20 (score 0-1; the market's prices summed to 2.07 and 1.33 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.07.
-**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.10; now no price if closed at the real price
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back over 1.5 goals at 1.39, £50.00; matched £50.00 backing over 1.5 goals at 1.39 (resting offer); open now -£0.71 at the real price. Game total +£12.24.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.22 a minute over the last 5 (11 ticks, 4.60 to 3.75); a goal would have cost -£50.00. The goal side lost £0.65 a minute in drift; a goal would have paid +£14.70. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.12 a minute over the last 5 (18 ticks, 1.75 to 1.57); a goal would have cost -£26.67. The goal side lost £1.79 a minute in drift; a goal would have paid +£34.90. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 34 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 44%; we say 35%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 71' 35% v 44% (0-1)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 71 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 31 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; goal signal 35% crossed above the goal side's break-even (31%) (20:27 UK, minute 71)
 **Score:** Charlton U21 0 Stoke U21 1 (confirmed by Betfair's Correct Score and its goal-line markets)
