@@ -4,15 +4,14 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:19 UK):** Barnet 0 Leicester 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.24-0.41, the market's 0.20-0.36. The live trader: 1 positions on this game (0 counted, the rest watching only), +£4.30 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 53% against the market's 75%).
+**Bottom line (19:19 UK):** Barnet 0 Leicester 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.25-0.43, the market's 0.22-0.38. The live trader: 1 positions on this game (0 counted, the rest watching only), +£4.45 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (19:19 UK, minute 19)
-**Score:** Barnet 0 Leicester 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 53% against the market's 75%).
-**Goal signal, next 10 minutes:** total high 29% (the price says 30%); Barnet normal 11% (price 11%); Leicester normal 19% (price 19%). Reading 51 seconds old.
-**Fair price v market:** Barnet 21% v 8%, draw 26% v 16%, Leicester 53% v 75%; over 0.5 goals 91% v 95%
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Leicester: Barnet 0-1 Leicester (19:19 UK, minute 19)
+**Score:** Barnet 0 Leicester 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 29% (the price says 28%); Barnet normal 11% (price 11%); Leicester normal 19% (price 17%). Reading 62 seconds old.
+**Fair price v market:** Barnet 9% v 9%, draw 16% v 15%, Leicester 75% v 76%; over 1.5 goals 91% v 93%
 **Form:** the form book has no row for this game
-**Our expected goals:** Barnet 0.24, Leicester 0.41 (score 0-0; the market's prices summed to 0.20 and 0.36 over the same minutes)
+**Our expected goals:** Barnet 0.24, Leicester 0.41 (score 0-1; the market's prices summed to 0.20 and 0.36 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: the two sides are not in the same rated division. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.35.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
@@ -21,11 +20,16 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 1.5 / over 1.5 goals: no goal paid -£8.71 a minute over the last 5 (-65 ticks, 4.90 to 38.00); a goal would have cost ?. The goal side made £1.72 a minute in drift; a goal would have paid +£8.62. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
 - the draw (back it / lay it): no goal paid -£4.38 a minute over the last 5 (-25 ticks, 4.50 to 8.00); a goal would have cost -£14.20 (reopened price from our fair price). The goal side made £2.49 a minute in drift; a goal would have paid +£14.70. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
 - In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 30%; we say 29%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 19' 29% v 30% (0-0) goal pending
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 19 (Betfair clock, now); reading HIGH (goal signal, 51 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 19 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 62 s old).
   - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 29 open, 4 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay The Draw (Half Time) 2.66 out 2.58 -£0.28 (the side flipped). Running total -£0.28 on 1 trades.
+
+### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (19:19 UK, minute 19)
+**Score:** Barnet 0 Leicester 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 53% against the market's 75%).
+**Goal signal, next 10 minutes:** total high 29% (the price says 30%); Barnet normal 11% (price 11%); Leicester normal 19% (price 19%). Reading 51 seconds old.
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 53% against the market's 78%; Staged Over 2.5 At 10-20-30 OUT: LAY Over 2.5 Goals at 1.47 (watching only) (19:18 UK, minute 18)
 **Score:** Barnet 0 Leicester 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
