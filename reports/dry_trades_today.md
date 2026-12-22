@@ -1,26 +1,26 @@
 # Dry trades today, 2026-12-22 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 12:34 UK: PLANS -£1.61 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.01.** At the £50 cap, a month of days like this so far: plans counted -£48.30, readings alone +£0.30 (one day: not a monthly rate). Games: 7 live, 0 about to start, 4 finished, 50 still to come.
+**Day's paper total, 12:35 UK: PLANS -£2.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.01.** At the £50 cap, a month of days like this so far: plans counted -£60.00, readings alone +£0.30 (one day: not a monthly rate). Games: 7 live, 0 about to start, 4 finished, 50 still to come.
 
 Trader's own record today (football, settled, each trade once, 0 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,123.94 from £1,000 on 2026-12-16.
 
-**Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: -£1.61 (1 trades, 1 games) | Readings alone: +£0.01 (1 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: -£2.00 (1 trades, 1 games) | Readings alone: +£0.01 (1 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **Rayong FC 4-1 Sisaket United**, 72'. Expected goals ours 2.21 v market 2.42 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_rayong_fc_v_sisaket_united.md)
+- **Rayong FC 4-1 Sisaket United**, 74'. Expected goals ours 2.28 v market 2.42 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_rayong_fc_v_sisaket_united.md)
 
-- **Bengaluru FC 0-0 Punjab FC**, 46'. Expected goals ours 1.17 v market 1.43 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_bengaluru_fc_v_punjab_fc.md)
+- **Bengaluru FC 0-0 Punjab FC**, 47'. Expected goals ours 1.20 v market 1.46 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_bengaluru_fc_v_punjab_fc.md)
 
-- **Konyaspor 1-1 Umraniyespor**, 49'. Expected goals ours 1.53 v market 1.76 v goals 2. Open: Half-Time 1-1 Home Favourite Over 2.5 (10k floor) (Over 2.5 Goals, -£1.61); readings alone flat. Game: plans -£1.61 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£1.61). Stats xG (ours, 897): 2.97 pre-match, 1.60 still to come. [page](dry_trade_konyaspor_v_umraniyespor.md)
+- **Konyaspor 1-1 Umraniyespor**, 50'. Expected goals ours 1.56 v market 1.80 v goals 2. Open: Half-Time 1-1 Home Favourite Over 2.5 (10k floor) (Over 2.5 Goals, -£2.00); readings alone flat. Game: plans -£2.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£2.00). Stats xG (ours, 897): 2.97 pre-match, 1.53 still to come. [page](dry_trade_konyaspor_v_umraniyespor.md)
 
-- **Persebaya Surabaya 0-0 Persik Kediri (goal pending)**, 34'. Expected goals ours 0.97 v market 0.87 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_persebaya_surabaya_v_persik_kediri.md)
+- **Persebaya Surabaya 0-1 Persik Kediri**, 35'. Expected goals ours 1.00 v market 0.90 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_persebaya_surabaya_v_persik_kediri.md)
 
-- **Persijap Jepara 0-1 Persija Jakarta**, 34'. Expected goals ours 0.00 v market 1.03 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_persijap_jepara_v_persija_jakarta.md)
+- **Persijap Jepara 0-1 Persija Jakarta**, 35'. Expected goals ours 0.00 v market 1.07 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_persijap_jepara_v_persija_jakarta.md)
 
-- **Al-Zulfi SC 2-0 Al-Akhdoud**, 19'. Expected goals ours 0.60 v market 0.52 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_zulfi_sc_v_al_akhdoud.md)
+- **Al-Zulfi SC 2-0 Al-Akhdoud**, 20'. Expected goals ours 0.63 v market 0.55 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_zulfi_sc_v_al_akhdoud.md)
 
-- **Al-Raed (KSA) 1-0 Al-Jndal**, 18'. Expected goals ours 0.53 v market 0.41 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_raed_ksa_v_al_jndal.md)
+- **Al-Raed (KSA) 1-0 Al-Jndal**, 20'. Expected goals ours 0.59 v market 0.46 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_raed_ksa_v_al_jndal.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -38,4 +38,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: SV Estrella v SV Racing Club Aruba (only £943 matched at kick-off (floor £2,000)); Arnett Gardens FC v Racing United FC (only £1,356 matched at kick-off (floor £2,000)); Dhaka Abahani v Rahmatganj MFS (only £1,221 matched at kick-off (floor £2,000)); Kasem Bundit Uni U21 v Kanchanaburi Power FC U21 (only £1,036 matched at kick-off (floor £2,000)); Brothers Union v Fortis FC Limited (only £463 matched at kick-off (floor £2,000)); Chonburi FC U21 v Port FC U21 (only £399 matched at kick-off (floor £2,000)); GC Mascara U20 v MB Ain Hadjar U20 (only £1,718 matched at kick-off (floor £2,000)); Sululta Ketema v Dire Dawa Kenema (only £67 matched at kick-off (floor £2,000)); Ninh Binh v Viettel FC (only £1,711 matched at kick-off (floor £2,000)); Farense U23 v Penafiel U23 (only £916 matched at kick-off (floor £2,000)); Sporting Braga U23 v Estrela U23 (only £228 matched at kick-off (floor £2,000)); Portimonense SC U23 v Leixoes U23 (only £281 matched at kick-off (floor £2,000)); Bangkok Utd v Chiangrai Utd (only £605 matched at kick-off (floor £2,000))
 
-_Rebuilt 12:34:43 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 12:35:46 UK on a change in any game. Plans and readings alone are kept apart and never added._
