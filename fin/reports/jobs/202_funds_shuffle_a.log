@@ -1,0 +1,11 @@
+funds 43 days 5524 search signal dates 2006-01-03 to 2025-12-17 split 2015-12-23 source yfinance adjusted
+{'seed': 7, 'n': 4, 'buy': 4, 'short': 0, 'tmax': 3.4547675938859577, 't3': 8, 'secs': 313}
+{'seed': 8, 'n': 2, 'buy': 2, 'short': 0, 'tmax': 3.1596632542022927, 't3': 1, 'secs': 343}
+{'seed': 6, 'n': 7, 'buy': 7, 'short': 0, 'tmax': 3.5633617650270453, 't3': 2, 'secs': 343}
+{'seed': 9, 'n': 14, 'buy': 14, 'short': 0, 'tmax': 3.784292922155854, 't3': 6, 'secs': 99}
+{'seed': 10, 'n': 5, 'buy': 5, 'short': 0, 'tmax': 3.819104875883918, 't3': 4, 'secs': 122}
+{'seed': 11, 'n': 11, 'buy': 11, 'short': 0, 'tmax': 3.9528613744805576, 't3': 6, 'secs': 139}
+{'seed': 12, 'n': 16, 'buy': 16, 'short': 0, 'tmax': 3.7877017663058403, 't3': 12, 'secs': 89}
+{'seed': 13, 'n': 4, 'buy': 4, 'short': 0, 'tmax': 3.054864051447433, 't3': 3, 'secs': 73}
+done secs 540
+exit=0 secs=541
