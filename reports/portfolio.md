@@ -1,7 +1,7 @@
-**No work in 3+ days: American football (3 d), Baseball (3 d), Rugby (union and league) (3 d).** **Idea cards past their date: FB-02 (Football), FB-05 (Football), FB-08 (Football), FB-16 (Football), FB-17 (Football), FB-18 (Football), FB-27 (Football), FB-40 (Football), FB-42 (Football), FB-49 (Football), FB-50 (Football), TN-01 (Tennis), RD-TENNIS (Tennis).**
+**No work in 3+ days: American football (3 d), Baseball (3 d), Rugby (union and league) (3 d).** **Idea cards past their date: FB-02 (Football), FB-05 (Football), FB-08 (Football), FB-16 (Football), FB-17 (Football), FB-18 (Football), FB-27 (Football), FB-40 (Football), FB-42 (Football), FB-49 (Football), FB-50 (Football).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Tue 22 Dec 2026 09:13 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Tue 22 Dec 2026 10:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,123.94 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -46,17 +46,17 @@ Making money at honest fills (paper): Horse racing +£121 in 5 d (161 bets, each
 - next attempt due: 2026-12-23 (GR-01)
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-23
 
-**Tennis** · desk: Tennis, 20 Dec 2026: nothing live, worth £0 (1 frozen plan waiting, 0 of 30 live paper bets); resting the back instead of taking it on our fair price signal tried 12 ways and lost 5-6 per £100 both ways round, so the next try rests only at the change of ends, when nobody can see a point first.
+**Tennis** · desk: Tennis, 22 Dec 2026: nothing live, £0 a month at honest fills (1 frozen plan waiting, 0 of 30 live paper bets); the goal signal is football's and does not apply to tennis, so its tennis equivalent, the first "break in the next game" reading was built and scored on 5,576 games, and the match price already knows what it knows, with one lead (women's ITF servers are broken more than the price says), which is tested next by 28 Dec.
 - one-second days: 19 (from 2026-12-04)
-- outside data paired: singles 96%, doubles 33%
+- outside data paired: singles 95%, doubles 33%
 - fair price / signal: calibrated: tennis beats 1/level 68/worse 7
 - honest tests, last 7 days: 0
 - plans on paper: 1 frozen on the trader (1 waiting: engine not built)
 - live honest paper bets: 0 of 30
 - money at honest fills (paper, flat, each bet once): none: no counted paper trades
-- days since anyone worked on it: 2 (2026-12-20, desk report)
+- days since anyone worked on it: 0 (2026-12-22, desk report)
 - ideas open: 6 (ideas/tennis.md)
-- next attempt due: 2026-12-21 (TN-01) **PAST ITS DATE: TN-01, RD-TENNIS**
+- next attempt due: 2026-12-23 (TN-03)
 - next step: (e) the trade built from that: in and out, honest fills, chosen on older days and judged once on newer; date: 2026-12-22
 
 **Cricket** · desk: MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
@@ -138,7 +138,7 @@ Making money at honest fills (paper): Horse racing +£121 in 5 d (161 bets, each
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-22
 
 **Snooker** · desk: Snooker (20 Dec 2026): nothing live, worth £0 a month at honest fills (no plan on paper). Snooker match odds are taped tick by tick since 3 Dec. Today's test found which side of a resting offer gets filled, and that sets the next route: rest one side only, with the drift (due 24 Dec).
-- one-second days: 0; fixtures only (276 in 30 d), no prices
+- one-second days: 0; fixtures only (269 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
@@ -163,7 +163,7 @@ Making money at honest fills (paper): Horse racing +£121 in 5 d (161 bets, each
 - next attempt due: 2026-12-25 (RD-RUGBY)
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-23
 
-**Ice hockey** · desk: Ice hockey: nothing live, worth £0; the other three hockey markets (puck line, total goals, 60-minute) are now recorded beside the money line, and NHL goals move the money line by a median 11 points inside a spread wide enough to rest our own offers in, which is the next test (due 24 Dec).
+**Ice hockey** · desk: Ice hockey: nothing live, worth £0; resting our own offer after a hockey price jump was tested at honest fills today and loses (about £20 per £100 on the side that gives back) because a quarter of jumps keep running past the 5-second bet delay, so the next test rests the offer beyond the jump instead (due 26 Dec).
 - one-second days: 0; fixtures only (352 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
@@ -171,9 +171,9 @@ Making money at honest fills (paper): Horse racing +£121 in 5 d (161 bets, each
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - money at honest fills (paper, flat, each bet once): none: no counted paper trades
-- days since anyone worked on it: 0 (2026-12-22, session desk_ice_hockey)
+- days since anyone worked on it: 0 (2026-12-22, desk report)
 - ideas open: 3 (ideas/ice_hockey.md)
-- next attempt due: 2026-12-24 (IH-01)
+- next attempt due: 2026-12-25 (RD-ICEHOCKEY)
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-22
 
 **Boxing and MMA** · desk: Boxing and MMA, 21 Dec 2026: nothing live, £0 a month. Today I mapped where one fight market lags another. Betfair's 2024-26 history shows the method-of-victory market trailing the fight-result price. At real prices on 30 fights (1-11 Dec) it crossed only twice usably (£80, likely a stale quote). A new 2-second recorder for all four fight markets starts on the 24 Dec card.
