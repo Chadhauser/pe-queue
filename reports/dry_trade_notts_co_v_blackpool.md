@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:33 UK):** Notts Co 1 Blackpool 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.54-0.44, the market's 0.50-0.38. The live trader: 2 positions on this game (1 counted, the rest watching only), +£6.38 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£5.92. Both ways now: no trade: the price is fair.
+**Bottom line (19:35 UK):** Notts Co 1 Blackpool 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.57-0.47, the market's 0.54-0.41. The live trader: 2 positions on this game (1 counted, the rest watching only), +£5.32 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£5.92. Both ways now: no trade: the price is fair.
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; shadow BOTH WAYS OUT of over 0.5 goals: in 1.15, out won, +£7.35 (settled by Betfair); GOAL 1 to Notts Co: Notts Co 1-0 Blackpool (19:33 UK, minute 32)
 **Score:** Notts Co 1 Blackpool 0 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +12,7 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Notts Co 70% v 66%, draw 20% v 23%, Blackpool 10% v 11%; over 1.5 goals 84% v 86%
 **Form:** the form book has no row for this game
 **Our expected goals:** Notts Co 0.52, Blackpool 0.43 (score 1-0; the market's prices summed to 0.49 and 0.37 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Notts Co 1.77, Blackpool 1.04, total 2.81 (ratings to 2026-12-16, 12+ games each); rest of game from minute 33: 1.97; chances so far 0.29-0.57 (on target 1-2, shots 3-4, Sofascore, 72 s old, its minute 32); running total 2.83. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.91.
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Notts Co 1.77, Blackpool 1.04, total 2.81 (ratings to 2026-12-16, 12+ games each); rest of game from minute 35: 1.91; chances so far 0.57-0.57 (on target 2-2, shots 4-4, Sofascore, 61 s old, its minute 34); running total 3.06. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.91.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** out of over 0.5 goals: in 1.15, out won, +£7.35 (settled by Betfair). Game total +£5.92.
