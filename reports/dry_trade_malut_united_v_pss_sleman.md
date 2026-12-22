@@ -4,25 +4,35 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (08:51 UK):** Malut United 0 PSS Sleman 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.44-0.16, the market's 0.54-0.22. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no-goal side on.
+**Bottom line (08:53 UK):** Malut United 0 PSS Sleman 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.46-0.17, the market's 0.56-0.23. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of under 1.5 goals: in 19.50, out 19.50, +£-0.00 (reading turned) (08:53 UK, minute 23)
+**Score:** Malut United 0 PSS Sleman 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 24% (the price says 30%); Malut United normal 18% (price 22%); PSS Sleman quiet 6% (price 9%). Reading 17 seconds old.
+**Fair price v market:** Malut United 37% v 41%, draw 26% v 26%, PSS Sleman 37% v 33%; over 1.5 goals 92% v 94%
+**Form:** the form book has no row for this game
+**Our expected goals:** Malut United 0.46, PSS Sleman 0.17 (score 0-1; the market's prices summed to 0.56 and 0.23 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.48.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** matched £0.84 backing under 1.5 goals at 19.50 (resting offer); out of under 1.5 goals: in 19.50, out 19.50, -£0.00 (reading turned). Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.76 a minute over the last 5 (4 ticks, 23.00 to 19.50); a goal would have cost -£50.00. The goal side lost £0.19 a minute in drift; a goal would have paid +£2.45. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 43 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.56 a minute over the last 5 (7 ticks, 5.10 to 4.40); a goal would have cost -£36.92. The goal side lost £0.45 a minute in drift; a goal would have paid +£8.70. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 34 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 30%; we say 24%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 23' 24% v 30% (0-1)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 23 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 17 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed under 1.5 goals at 19.50; BOTH WAYS no-goal side on -> no trade: the price is fair (08:53 UK, minute 23)
+**Score:** Malut United 0 PSS Sleman 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 24% (the price says 30%); Malut United normal 18% (price 22%); PSS Sleman quiet 6% (price 9%). Reading 6 seconds old.
+**Fair price v market:** Malut United 37% v 41%, draw 26% v 26%, PSS Sleman 37% v 33%; over 1.5 goals 92% v 94%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (08:50 UK, minute 20)
 **Score:** Malut United 0 PSS Sleman 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 25% (the price says 31%); Malut United normal 19% (price 22%); PSS Sleman quiet 7% (price 9%). Reading 18 seconds old.
 **Fair price v market:** Malut United 39% v 43%, draw 25% v 26%, PSS Sleman 36% v 31%; over 1.5 goals 93% v 95%
-**Form:** the form book has no row for this game
-**Our expected goals:** Malut United 0.40, PSS Sleman 0.14 (score 0-1; the market's prices summed to 0.48 and 0.20 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.48.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 1.5 goals at 25.00 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 23.00, £50.00; pulled the offer on under 1.5 goals at 23.00 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 20.00, £50.00; pulled the offer on under 1.5 goals at 20.00 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 19.50, £50.00. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£3.77 a minute over the last 5 (8 ticks, 27.00 to 19.50); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£2.45. Break-even: the no-goal side if a goal comes less than 43 in 100 in 10 minutes, the goal side if more than 28 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£2.98 a minute over the last 5 (14 ticks, 6.00 to 4.60); a goal would have cost -£34.62. The goal side lost £0.54 a minute in drift; a goal would have paid +£7.40. Break-even: the no-goal side if a goal comes less than 46 in 100 in 10 minutes, the goal side if more than 42 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 43 times in 100; the market says 31%; we say 25%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 16' 24% v 31% (0-1); 17' 24% v 31%; 18' 25% v 32%; 19' 26% v 30%; 20' 25% v 31%
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 20 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 18 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (08:45 UK, minute 15)
 **Score:** Malut United 0 PSS Sleman 1 (confirmed by Betfair's Correct Score and its goal-line markets)
