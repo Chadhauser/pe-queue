@@ -4,24 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:23 UK):** Wycombe 1 Arsenal U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.62-0.32, the market's 0.54-0.27. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no-goal side on.
+**Bottom line (19:24 UK):** Wycombe 1 Arsenal U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.65-0.34, the market's 0.56-0.28. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on.
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> goal side on; goal signal 36% crossed above the no-goal side's break-even (31%) (19:24 UK, minute 24)
+**Score:** Wycombe 1 Arsenal U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 36% (the price says 33%); Wycombe normal 23% (price 21%); Arsenal U21 normal 13% (price 12%). Reading 6 seconds old.
+**Fair price v market:** Wycombe 80% v 78%, draw 14% v 14%, Arsenal U21 7% v 8%; over 1.5 goals 93% v 95%
+**Form:** the form book has no row for this game
+**Our expected goals:** Wycombe 0.65, Arsenal U21 0.34 (score 1-0; the market's prices summed to 0.56 and 0.28 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.88.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 1.5 goals at 23.00, £50.00; pulled the offer on under 1.5 goals at 23.00 (reading changed), nothing matched; rested an offer to back over 1.5 goals at 1.06, £50.00. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.23 a minute over the last 5 (5 ticks, 27.00 to 22.00); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£2.45. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 28 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.88 a minute over the last 5 (9 ticks, 6.20 to 5.20); a goal would have cost -£35.91. The goal side lost £0.40 a minute in drift; a goal would have paid +£6.93. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 36 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 33%; we say 36%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 23' 34% v 33% (1-0)
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 24 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 6 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (19:23 UK, minute 23)
 **Score:** Wycombe 1 Arsenal U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 33%); Wycombe normal 22% (price 22%); Arsenal U21 normal 12% (price 12%). Reading 6 seconds old.
 **Fair price v market:** Wycombe 80% v 78%, draw 13% v 14%, Arsenal U21 7% v 8%; over 1.5 goals 93% v 96%
-**Form:** the form book has no row for this game
-**Our expected goals:** Wycombe 0.62, Arsenal U21 0.32 (score 1-0; the market's prices summed to 0.54 and 0.27 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.88.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 1.5 goals at 23.00, £50.00. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£24.29 a minute over the last 5 (23 ticks, 80.00 to 23.00); a goal would have cost -£50.00. The goal side made £0.47 a minute in drift; a goal would have paid +£4.90. Break-even: the no-goal side if a goal comes less than 83 in 100 in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than 83 times in 100; the market says 33%; we say 34%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 19' 33% v 32% (1-0); 20' 36% v 32%; 21' 35% v 33%; 22' 35% v 33%
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 23 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 6 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Wycombe: Wycombe 1-0 Arsenal U21 (19:19 UK, minute 18)
 **Score:** Wycombe 1 Arsenal U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
