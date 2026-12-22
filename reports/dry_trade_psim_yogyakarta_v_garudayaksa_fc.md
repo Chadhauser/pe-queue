@@ -4,26 +4,36 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (09:42 UK):** Psim Yogyakarta 1 Garudayaksa FC 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.91-0.58, the market's 1.09-0.67. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.19. Both ways now: no trade: the price is fair.
+**Bottom line (09:43 UK):** Psim Yogyakarta 1 Garudayaksa FC 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.93-0.59, the market's 1.11-0.68. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.18. Both ways now: goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 2.5 goals: in 1.35, out 1.38, -£2.99 (reading turned) (09:43 UK, minute 54)
+**Score:** Psim Yogyakarta 1 Garudayaksa FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 28% (the price says 28%); Psim Yogyakarta normal 18% (price 18%); Garudayaksa FC normal 10% (price 11%). Reading 24 seconds old.
+**Fair price v market:** Psim Yogyakarta 40% v 40%, draw 40% v 41%, Garudayaksa FC 20% v 19%; over 2.5 goals 71% v 71%
+**Form:** the form book has no row for this game
+**Our expected goals:** Psim Yogyakarta 0.93, Garudayaksa FC 0.59 (score 1-1; the market's prices summed to 1.11 and 0.68 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.93.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of over 2.5 goals: in 1.35, out 1.38, -£2.99 (reading turned); rested an offer to back over 2.5 goals at 1.42, £50.00. Game total -£3.18.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£1.59 a minute over the last 5 (9 ticks, 4.30 to 3.70); a goal would have cost -£50.00. The goal side lost £0.43 a minute in drift; a goal would have paid +£15.68. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 22 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£0.86 a minute over the last 5 (14 ticks, 1.73 to 1.59); a goal would have cost -£26.62. The goal side lost £1.54 a minute in drift; a goal would have paid +£36.93. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 29 in 100.
+- the draw (back it / lay it): no goal paid +£0.86 a minute over the last 5 (11 ticks, 2.72 to 2.50); a goal would have cost -£23.88 (reopened price from our fair price). The goal side lost £0.89 a minute in drift; a goal would have paid +£23.78. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 24 times in 100; the market says 29%; we say 28%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 54 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 24 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; goal signal 28% crossed above the no-goal side's break-even (24%); goal signal 28% crossed above the goal side's break-even (22%) (09:43 UK, minute 54)
+**Score:** Psim Yogyakarta 1 Garudayaksa FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 28% (the price says 29%); Psim Yogyakarta normal 18% (price 18%); Garudayaksa FC normal 10% (price 11%). Reading 18 seconds old.
+**Fair price v market:** Psim Yogyakarta 40% v 40%, draw 40% v 41%, Garudayaksa FC 20% v 19%; over 2.5 goals 71% v 73%
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair; goal signal 28% crossed below the no-goal side's break-even (28%); goal signal 28% crossed below the goal side's break-even (28%) (09:42 UK, minute 53)
 **Score:** Psim Yogyakarta 1 Garudayaksa FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 28% (the price says 29%); Psim Yogyakarta normal 18% (price 18%); Garudayaksa FC normal 9% (price 11%). Reading 13 seconds old.
 **Fair price v market:** Psim Yogyakarta 40% v 41%, draw 40% v 40%, Garudayaksa FC 20% v 19%; over 2.5 goals 72% v 73%
-**Form:** the form book has no row for this game
-**Our expected goals:** Psim Yogyakarta 0.91, Garudayaksa FC 0.58 (score 1-1; the market's prices summed to 1.09 and 0.67 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.93.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** matched £50.00 backing over 2.5 goals at 1.35 (resting offer); open now -£1.09 at the real price. Game total -£0.19.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£1.96 a minute over the last 5 (10 ticks, 4.50 to 3.75); a goal would have cost -£50.00. The goal side lost £0.58 a minute in drift; a goal would have paid +£14.70. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 28 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£0.91 a minute over the last 5 (15 ticks, 1.76 to 1.61); a goal would have cost -£26.53. The goal side lost £1.40 a minute in drift; a goal would have paid +£34.09. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- the draw (back it / lay it): no goal paid +£1.01 a minute over the last 5 (13 ticks, 2.78 to 2.52); a goal would have cost -£23.21 (reopened price from our fair price). The goal side lost £0.96 a minute in drift; a goal would have paid +£23.12. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 28 times in 100; the market says 29%; we say 28%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 53' 28% v 29% (1-1)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 53 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 13 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 2.5 goals at 1.35 (09:41 UK, minute 52)
 **Score:** Psim Yogyakarta 1 Garudayaksa FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
