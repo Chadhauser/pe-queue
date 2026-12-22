@@ -4,23 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:54 UK):** Asyut Petroleum 1 ENPPI 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.60-1.32, the market's 0.75-1.70. The live trader: 1 positions on this game (1 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.36, both ways -£3.66. Both ways now: no trade: the price is fair.
+**Bottom line (16:58 UK):** Asyut Petroleum 1 ENPPI 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.60-1.32, the market's 0.75-1.70. The live trader: 1 positions on this game (1 counted, the rest watching only), +£55.37 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.36, both ways -£3.66. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: FULL-TIME Asyut Petroleum 1-2 ENPPI (16:58 UK, minute 90)
+**Score:** Asyut Petroleum 1 ENPPI 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 3% (the price says ?); Asyut Petroleum no reading 2% (price ?); ENPPI no reading 1% (price ?). Reading 44 seconds old.
+**Fair price v market:** Asyut Petroleum 0% v ?, draw 3% v ?, ENPPI 97% v ?; over 3.5 goals 8% v ?
+**Form:** the form book has no row for this game
+**Our expected goals:** Asyut Petroleum 0.60, ENPPI 1.32 (score 1-2; the market's prices summed to 0.75 and 1.70 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.18.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£1.36.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£3.66.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 1-2 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 44 s old).
+- **WHY (Half-Time 0-0 Over 0.5 and 1.5 (10k floor), +£55.37):** half-time 0-0 in a busy game: a second-half goal is under-priced (39 of 62 games agreed, weaker). At the break, back Over 0.5 goals (half the stake) and Over 1.5 goals (the other half). The frozen plan holds to the end; by hand you can come out of Over 0.5 when the first goal goes in.
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:54 UK, minute 90)
 **Score:** Asyut Petroleum 1 ENPPI 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 8% (the price says 12%); Asyut Petroleum normal 4% (price 4%); ENPPI quiet 4% (price 8%). Reading 35 seconds old.
 **Fair price v market:** Asyut Petroleum 0% v 0%, draw 3% v 5%, ENPPI 97% v 95%; over 3.5 goals 8% v 12%
-**Form:** the form book has no row for this game
-**Our expected goals:** Asyut Petroleum 0.60, ENPPI 1.32 (score 1-2; the market's prices summed to 0.75 and 1.70 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.18.
-**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.40; now no price if closed at the real price
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£1.36.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£3.66.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 89' 12% v 18% (1-2); 90' 11% v 19%
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 1-2 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 35 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (16:49 UK, minute 88)
 **Score:** Asyut Petroleum 1 ENPPI 2 (confirmed by Betfair's Correct Score and its goal-line markets)
