@@ -4,46 +4,61 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:31 UK):** Inter 0 Lazio 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.52-0.90, the market's 2.02-1.05. The live trader: 2 positions on this game (1 counted, the rest watching only), -£44.60 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£1.61. Both ways now: goal side on.
+**Bottom line (21:33 UK):** Inter 0 Lazio 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.55-0.91, the market's 2.05-1.06. The live trader: 2 positions on this game (1 counted, the rest watching only), -£44.91 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£1.61. Both ways now: goal side on.
+
+### WHAT CHANGED: less obvious markets shadow trade closed: lay Lazio/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals) 3.4 out 2.8 -£0.70 (the side flipped); less obvious market newly marked: back Under 2.25 (Goal Lines) (21:32 UK, minute 71)
+**Score:** Inter 0 Lazio 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 39%); Inter quiet 21% (price 28%); Lazio normal 11% (price 11%). Reading 25 seconds old.
+**Fair price v market:** Inter 1% v 2%, draw 5% v 10%, Lazio 94% v 88%; over 2.5 goals 46% v 67%
+**Form:** the form book has no row for this game
+**Our expected goals:** Inter 1.55, Lazio 0.91 (score 0-2; the market's prices summed to 2.05 and 1.06 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Inter 2.25, Lazio 1.27, total 3.52 (ratings to 2026-12-21, 618+ games each); rest of game from minute 71: 0.97; chances so far 0.29-1.72 (on target 1-6, shots 9-14, Sofascore, 94 s old, its minute 70); running total 2.98. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.38.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now -£1.33 at the real price. Game total +£1.61.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£2.12 a minute over the last 5 (13 ticks, 3.65 to 3.00); a goal would have cost -£50.00. The goal side lost £0.79 a minute in drift; a goal would have paid +£19.11. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 29 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£1.13 a minute over the last 5 (16 ticks, 1.55 to 1.39); a goal would have cost -£24.17. The goal side lost £2.11 a minute in drift; a goal would have paid +£43.16. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 33 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 39%; we say 32%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 71 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 25 s old).
+- **WHY (Staged First Goal, +£3.06):** 0-0 early: back the first goal in three slices, out when it comes (63 of 121 games agreed, unclear). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
+  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 13 suspended now). Not recordable in play (12, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 2 (current score): back/lay 3.00/3.05 now, 3.65/3.70 5 minutes ago; one quiet minute +£2.09 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £4 at our resting price, £622 to take; should be 3.02 from the busy markets (behind by 0 steps).
+  - Correct score 1 - 2 (Inter scores next): back/lay 4.00/4.20 now, 4.10/4.20 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£4.81; gap 2 steps; money waiting £4 at our resting price, £435 to take; should be 4.23 from the busy markets (behind by 1 steps).
+  - Correct score 0 - 3 (Lazio scores next): back/lay 6.40/6.80 now, 7.60/8.00 5 minutes ago; one quiet minute +£1.73 per £50 backed; a goal now -£10.71; gap 2 steps; money waiting £18 at our resting price, £325 to take; should be 7.72 from the busy markets (behind by 6 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s. Offers rested at the true price inside the gap: 22 placed, 19 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 12.50: +£11.89 on £50 (+23.8p per £1), quiet minute -£3.69, gap 1 steps, money £61, implied 9.91**
+    - **Goal Lines: back Over 4.5 at 11.50: +£6.95 on £50 (+13.9p per £1), quiet minute -£3.78, gap 4 steps, money £95, implied 9.91**
+    - **Match Odds: back Inter at 44.00: +£4.55 on £38 (+12.1p per £1), quiet minute -£5.00, gap 1 steps, money £38, implied 38.50**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 55.00: +£4.55 on £11 (+41.4p per £1), quiet minute -£5.50, gap 5 steps, money £11, implied 38.14**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 3.60: +£3.81 on £50 (+7.6p per £1), quiet minute -£2.27, gap 1 steps, money £103, implied 3.30**
+    - **Correct Score: back 1 - 3 at 11.50: +£0.88 on £19 (+4.5p per £1), quiet minute -£1.60, gap 2 steps, money £19, implied 10.80**
+    - **Match Odds and Both teams to Score: back Inter/Yes at 40.00: +£0.67 on £36 (+1.9p per £1), quiet minute -£3.75, gap 4 steps, money £36, implied 38.50**
+    - **Half Time/Full Time: back Lazio/Lazio at 1.14: +£0.12 on £50 (+0.2p per £1), quiet minute +£0.42, gap 2 steps, money £82, implied 1.13**
+    - Lazio +3: lay Lazio +3 at 1.01: -£0.02 on £2 (-0.9p per £1), quiet minute -, gap - steps, money £2, implied 1.00
+    - Draw no Bet: lay Lazio at 1.03: -£0.05 on £50 (-0.1p per £1), quiet minute -£0.20, gap 1 steps, money £447, implied 1.03
+    - Inter +1: back Lazio -1 at 1.60: -£0.06 on £2 (-3.1p per £1), quiet minute +£1.51, gap 9 steps, money £2, implied 1.64
+    - Lazio +1: back Lazio +1 at 1.01: -£0.06 on £4 (-1.6p per £1), quiet minute +£0.19, gap 2 steps, money £4, implied 1.03
+  - Break-even, back Under 2.25 (Goal Lines): pays if a goal comes less than 64 in 100; the market says 37 in 100; we say 32 in 100.
+  - Break-even, lay Under 4.25 (Goal Lines): pays if a goal comes more than 18 in 100; the market says 37 in 100; we say 32 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Under 2.25 (Goal Lines) at 6.04 for £50, £250 queued ahead, £0 matched; last trade: lay Lazio/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals) 3.4 out 2.8 -£0.70 (the side flipped). Running total -£3.00 on 7 trades.
+
+### WHAT CHANGED: less obvious markets shadow trade closed: lay 0 - 2 (Correct Score) 3.15 out 3.0 -£0.50 (the side flipped); less obvious market newly marked: lay 0 - 2 (Correct Score); less obvious market newly marked: lay Lazio/Under 2.5 Goals (Match Odds and Over/Under 2.5 Goals) (21:32 UK, minute 71)
+**Score:** Inter 0 Lazio 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 39%); Inter quiet 21% (price 28%); Lazio normal 11% (price 11%). Reading 8 seconds old.
+**Fair price v market:** Inter 1% v 2%, draw 5% v 11%, Lazio 94% v 87%; over 2.5 goals 46% v 67%
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 2.5 goals at 1.46; less obvious market newly marked: back Over 3.5 (Goal Lines) (21:32 UK, minute 70)
+**Score:** Inter 0 Lazio 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 39%); Inter quiet 21% (price 28%); Lazio normal 11% (price 11%). Reading 46 seconds old.
+**Fair price v market:** Inter 1% v 3%, draw 6% v 12%, Lazio 93% v 86%; over 2.5 goals 47% v 68%
 
 ### WHAT CHANGED: less obvious market newly marked: lay Under 5.5 (Goal Lines); BOTH WAYS no trade: the price is fair -> goal side on; goal signal 32% crossed above the no-goal side's break-even (25%); goal signal 32% crossed above the goal side's break-even (25%) (21:31 UK, minute 70)
 **Score:** Inter 0 Lazio 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 40%); Inter quiet 21% (price 28%); Lazio normal 11% (price 11%). Reading 13 seconds old.
 **Fair price v market:** Inter 1% v 3%, draw 6% v 12%, Lazio 93% v 85%; over 2.5 goals 47% v 69%
-**Form:** the form book has no row for this game
-**Our expected goals:** Inter 1.52, Lazio 0.90 (score 0-2; the market's prices summed to 2.02 and 1.05 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Inter 2.25, Lazio 1.27, total 3.52 (ratings to 2026-12-21, 618+ games each); rest of game from minute 70: 1.01; chances so far 0.29-1.72 (on target 1-6, shots 9-14, Sofascore, 22 s old, its minute 70); running total 3.02. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.38.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back over 2.5 goals at 1.46, £50.00. Game total +£1.61.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£1.66 a minute over the last 5 (11 ticks, 3.80 to 3.25); a goal would have cost -£50.00. The goal side lost £0.62 a minute in drift; a goal would have paid +£18.13. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£1.02 a minute over the last 5 (15 ticks, 1.59 to 1.44); a goal would have cost -£25.54. The goal side lost £1.88 a minute in drift; a goal would have paid +£42.29. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 39%; we say 32%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 70' 32% v 39% (0-2)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 170 of 437 games agreed, weaker). Facts: minute 70 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 13 s old).
-- **WHY (Staged First Goal, +£3.06):** 0-0 early: back the first goal in three slices, out when it comes (63 of 121 games agreed, unclear). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
-  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 13 suspended now). Not recordable in play (12, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 2 (current score): back/lay 2.92/3.30 now, 3.75/3.80 5 minutes ago; one quiet minute +£1.48 per £50 backed; a goal now -£50.00; gap 10 steps; money waiting £601 at our resting price, £8 to take; should be 3.25 from the busy markets (behind by 3 steps).
-  - Correct score 1 - 2 (Inter scores next): back/lay 3.55/3.95 now, 4.30/4.50 5 minutes ago; one quiet minute +£1.36 per £50 backed; a goal now -£9.97; gap 8 steps; money waiting £12 at our resting price, £513 to take; should be 4.01 from the busy markets (behind by 5 steps).
-  - Correct score 0 - 3 (Lazio scores next): back/lay 7.00/10.00 now, 7.20/7.40 5 minutes ago; one quiet minute -£2.60 per £50 backed; a goal now +£2.50; gap 15 steps; money waiting £182 at our resting price, £6 to take; should be 8.83 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s. Offers rested at the true price inside the gap: 21 placed, 18 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Goal Lines: back Over 4.5 at 11.00: +£12.55 on £50 (+25.1p per £1), quiet minute -£6.00, gap 18 steps, money £102, implied 8.63**
-    - **Match Odds: back Inter at 34.00: +£10.59 on £50 (+21.2p per £1), quiet minute -£3.16, gap 2 steps, money £300, implied 27.51**
-    - **Correct Score: back 2 - 3 at 32.00: +£8.34 on £50 (+16.7p per £1), quiet minute -£9.73, gap 104 steps, money £59, implied 26.89**
-    - **Asian Handicap: back Inter -0.5 at 32.00: +£7.02 on £50 (+14.0p per £1), quiet minute -£3.00, gap 4 steps, money £70, implied 27.51**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 11.50: +£3.74 on £12 (+30.8p per £1), quiet minute -, gap - steps, money £12, implied 8.63**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 3.25: +£2.80 on £50 (+5.6p per £1), quiet minute -£1.70, gap 1 steps, money £77, implied 3.03**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 42.00: +£2.20 on £7 (+31.4p per £1), quiet minute -£7.00, gap 14 steps, money £7, implied 31.33**
-    - **Half Time/Full Time: back Lazio/Inter at 32.00: +£0.28 on £2 (+14.0p per £1), quiet minute -, gap - steps, money £2, implied 27.51**
-    - Over/Under 2.5 Goals: back Over 2.5 Goals at 1.45: -£0.01 on £3 (-0.3p per £1), quiet minute -£0.62, gap 1 steps, money £3, implied 1.44
-    - Lazio +3: lay Lazio +3 at 1.01: -£0.02 on £2 (-0.9p per £1), quiet minute -, gap - steps, money £2, implied 1.00
-    - Both teams to Score?: back No at 2.10: -£0.08 on £1 (-7.6p per £1), quiet minute +£0.52, gap 7 steps, money £1, implied 2.25
-    - Over/Under 6.5 Goals: back Over 6.5 Goals at 130.00: -£0.10 on £1 (-8.3p per £1), quiet minute -£0.20, gap 86 steps, money £1, implied 138.98
-  - Break-even, lay Lazio/Yes (Match Odds and Both teams to Score): pays if a goal comes less than 43 in 100; the market says 38 in 100; we say 32 in 100.
-  - Break-even, back Over 3.5 (Goal Lines): pays if a goal comes more than 23 in 100; the market says 38 in 100; we say 32 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: lay Lazio/Yes (Match Odds and Both teams to Score) at 2.42 for £50, £618 queued ahead, £0 matched; last trade: back Over 3 (Goal Lines) 2.03 out 2.1 -£1.67 (the side flipped). Running total -£1.80 on 5 trades.
 
 ### WHAT CHANGED: goal signal 32% crossed below the no-goal side's break-even (34%); goal signal 32% crossed below the goal side's break-even (33%) (21:30 UK, minute 69)
 **Score:** Inter 0 Lazio 2 (confirmed by Betfair's Correct Score and its goal-line markets)
