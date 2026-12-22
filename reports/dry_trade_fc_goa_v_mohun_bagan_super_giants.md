@@ -4,25 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:47 UK):** FC Goa 1 Mohun Bagan Super Giants 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.57-0.91, the market's 0.62-1.05. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.35. Both ways now: no-goal side on.
+**Bottom line (14:49 UK):** FC Goa 1 Mohun Bagan Super Giants 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.57-0.91, the market's 0.62-1.05. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.35. Both ways now: no-goal side on. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 56% against the market's 78%).
 
-### WHAT CHANGED: HALF-TIME FC Goa 1-0 Mohun Bagan Super Giants (14:47 UK, minute 45)
-**Score:** FC Goa 1 Mohun Bagan Super Giants 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total quiet 6% (the price says 32%); FC Goa quiet 2% (price 12%); Mohun Bagan Super Giants quiet 3% (price 20%). Reading 3 seconds old.
-**Fair price v market:** FC Goa 56% v 55%, draw 27% v 26%, Mohun Bagan Super Giants 17% v 19%; over 1.5 goals 79% v 85%
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 56% against the market's 78% (14:49 UK, minute 45)
+**Score:** FC Goa 1 Mohun Bagan Super Giants 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 56% against the market's 78%).
+**Goal signal, next 10 minutes:** total quiet 6% (the price says 32%); FC Goa quiet 2% (price 12%); Mohun Bagan Super Giants quiet 3% (price 20%). Reading 31 seconds old.
+**Fair price v market:** FC Goa 56% v 78%, draw 27% v 26%, Mohun Bagan Super Giants 17% v 20%; over 1.5 goals 79% v 85%
 **Form:** the form book has no row for this game
 **Our expected goals:** FC Goa 0.57, Mohun Bagan Super Giants 0.91 (score 1-0; the market's prices summed to 0.62 and 1.05 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.18.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** matched £50.00 backing under 1.5 goals at 8.00 (resting offer); open now +£8.65 at the real price. Game total -£1.35.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£1.35.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - under 1.5 / over 1.5 goals: no goal paid +£4.65 a minute over the last 5 (14 ticks, 11.50 to 7.80); a goal would have cost -£50.00. The goal side lost £0.26 a minute in drift; a goal would have paid +£5.88. Break-even: the no-goal side if a goal comes less than 48 in 100 in 10 minutes, the goal side if more than 31 in 100.
 - under 2.5 / over 2.5 goals: no goal paid +£2.65 a minute over the last 5 (30 ticks, 3.10 to 2.44); a goal would have cost -£30.13. The goal side lost £0.82 a minute in drift; a goal would have paid +£17.47. Break-even: the no-goal side if a goal comes less than 47 in 100 in 10 minutes, the goal side if more than 32 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 48 times in 100; the market says 34%; we say 6%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' 6% v 34% (1-0)
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 297 of 389 games agreed, strong). Facts: minute 45 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 3 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 297 of 389 games agreed, strong). Facts: minute 45 (Betfair clock, now); reading QUIET (goal signal, 31 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: HALF-TIME FC Goa 1-0 Mohun Bagan Super Giants (14:47 UK, minute 45)
+**Score:** FC Goa 1 Mohun Bagan Super Giants 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 6% (the price says 32%); FC Goa quiet 2% (price 12%); Mohun Bagan Super Giants quiet 3% (price 20%). Reading 3 seconds old.
+**Fair price v market:** FC Goa 56% v 55%, draw 27% v 26%, Mohun Bagan Super Giants 17% v 19%; over 1.5 goals 79% v 85%
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed under 1.5 goals at 8.00 (14:45 UK, minute 44)
 **Score:** FC Goa 1 Mohun Bagan Super Giants 0 (confirmed by Betfair's Correct Score and its goal-line markets)
