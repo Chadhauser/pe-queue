@@ -4,7 +4,45 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:01 UK):** Rayong FC 4 Sisaket United 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes)). Our expected goals 1.44-1.22, the market's 1.25-1.17. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.18. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 3-1, it is 4-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 44 to 62 are void.
+## FULL-TIME REVIEW (written by the program from its own log, 13:08 UK)
+**WHAT WAS WRONG:** the score on this page was wrong from minute 44 to minute 62 (11:44 to 12:24 UK, 40 minutes): we showed 3-1, Betfair's Correct Score said 4-0. Readings in that stretch are void (the goal-line shadows read only the goal count and the goal signal's own score, which were right: their trades stand, job 884). Cause: the goal-line markets settle before the match odds move is measured, so the side was taken one goal late or not at all; fixed in job 882.
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 2 times; the shadows stood aside each time.
+**Final:** Rayong FC 4 Sisaket United 1 (Betfair's Correct Score at the last look: 4-1). Goals at minutes: 4 Rayong FC, 35 Rayong FC, 37 Rayong FC, 44 Rayong FC, 64 Sisaket United.
+**Our expected goals v the score v the market:** ours 1.44-1.22 (total 2.66), the market's 1.25-1.17 (total 2.42), real goals 4-1 (5). Ours was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.81.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Rayong FC v Sisaket United, both ways, shadow: over 1.5 goals, in 1.1, out 1.11, 1.3 min, -£0.01 (not counted)
+- ~~Rayong FC v Sisaket United, both ways, shadow: over 4.5 goals, in 1.21, out 1.25, 3.1 min, -£1.68~~ VOID: made on a wrong score
+- ~~Rayong FC v Sisaket United, both ways, shadow: over 4.5 goals, in 1.3, out 1.34, 2.6 min, -£1.49~~ VOID: made on a wrong score
+- the live trader made no trade on this game.
+**THE STACK, this game:** all plans +£0.00 on paper (0 positions): counted +£0.00 (0), watching +£0.00 (0, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,126, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 43 minutes, a goal followed within 10 minutes in 13; quiet in 3 minutes, it stayed quiet for the next 10 in 1. Average 10-minute chance: ours 26%, the price's 29%.
+**Both ways:** minutes with the no-goal side on 17, the goal side on 18, the price fair 17, no reading 32. Shadow profit: no-goal side +£0.00, goal side -£0.01.
+**Peter's question, this game:** no money either way: the no-goal side +£0.00 in 17 minutes on, the goal side -£0.01 in 18 minutes on. What stood in the way: the gap between back and lay plus commission put the no-goal break-even under the market's own chance.
+**What lost, why, and what would have changed it:**
+- both ways, shadow over 1.5 goals: -£0.01; why: side flipped. The other side would have made about +£0.01 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT (fixed by job 882): the score was wrong from minute 44 to 62 (we showed 3-1, it was 4-0).
+- FAULT WATCH: the lost-state guard fired 2 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 2 shadow trade(s) were in and out inside 3 minutes and lost -£1.50: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 2.66, the market 2.42, the game had 5: ours was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 1 of 3 quiet minutes and the high reading was followed by a goal in 13 of 43; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 20% of the minutes; the shadows made +£0.00 (readings alone) and -£0.01 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 4': GOAL, Rayong FC. Just before it: reading HIGH, goal in 10 minutes ours 28% v the price 23%.
+- 35': GOAL, Rayong FC. Just before it: reading NORMAL, goal in 10 minutes ours 25% v the price 27%.
+- 37': GOAL, Rayong FC. Just before it: reading HIGH, goal in 10 minutes ours 26% v the price 35%.
+- 44': GOAL, Rayong FC. Just before it: reading QUIET, goal in 10 minutes ours 13% v the price 38%.
+- 64': GOAL, Sisaket United. Just before it: reading HIGH, goal in 10 minutes ours 30% v the price 32%.
+- 78': minute 78 (4-1). reading HIGH. Then: no goal in the next 10 minutes. (lesson FB-L03: 146 of 239 games agreed, holding)
+- 43'-45': the longest quiet spell (3 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 297 of 389 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (13:08 UK):** Rayong FC 4 Sisaket United 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes)). Our expected goals 1.44-1.22, the market's 1.25-1.17. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.18. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 3-1, it is 4-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 44 to 62 are void.
 
 ### WHAT CHANGED: FULL-TIME Rayong FC 4-1 Sisaket United (12:57 UK, minute 90)
 **Score:** Rayong FC 4 Sisaket United 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
@@ -12,7 +50,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Rayong FC 100% v ?, draw 0% v ?, Sisaket United 0% v ?
 **Form:** the form book has no row for this game
 **Our expected goals:** Rayong FC 1.44, Sisaket United 1.22 (score 4-1; the market's prices summed to 1.25 and 1.17 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.81.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£3.18.
