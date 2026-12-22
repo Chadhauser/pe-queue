@@ -1,6 +1,6 @@
 BROKEN NOW: season810 (last output 3 days ago (limit 1800 min))
-As of 22 Dec 01:09 UK. The asker checks 123 things every 5 min, plus 67 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 10.6 GB at 00:40Z; biggest process 1.6 GB (fb_book.py) at 00:40Z; kills: 0 server-wide, 0 inside a capped box; swap 3.5 GB. Research is capped at 10 GB (order 741).
+As of 22 Dec 01:29 UK. The asker checks 123 things every 5 min, plus 67 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 10.6 GB at 00:40Z; biggest process 1.6 GB (fb_book.py) at 00:40Z; kills: 0 server-wide, 0 inside a capped box; swap 3.7 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 7 breakdowns (0 critical, 7 minor; 4 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 3, Smarkets 0, Matchbook 0, order book 4, live events 2, ESPN facts 0. Slowest fix: judge832 5 h 56 min. Missed target: judge832 (noticed after 352.8 min (target 30); fixed after 356.6 min (target 60)); goalneed837 (fixed after 63.5 min (target 60)); lineups_out (noticed after 58.8 min (target 30); fixed after 190.1 min (target 60)). Fire drill: 3 freezes on purpose (0 missed a target); their minutes are inside the lost counts.
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): backtest_idea, backtest_target, brain_stats, espn, lineups_out, v3_recorder, xgstats.
 Daily (the last line of each day; today updates every pass):
@@ -26,7 +26,7 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- xx_race_fast_py [first seen 22 Dec 00:58, new]: last output 2 h 10 min ago (limit 120 min while events are on). Tried: nothing yet. Next: handed to the watchman's repair slot (rule 770 ledger).
+- xx_race_fast_py [first seen 22 Dec 00:58, new]: last output 2 h 30 min ago (limit 120 min while events are on). Tried: nothing yet. Next: handed to the watchman's repair slot (rule 770 ledger).
 - 1 escalated earlier and asked once (not repeated): see watch.failures (python3 /root/pe-watchman/ledger.py show)
 
 NEXT 3 HOURS
@@ -47,5 +47,5 @@ FIRE DRILL 2026-W52 (three things frozen on purpose; targets critical: noticed 5
 - bookrec (critical): frozen 05:09:22, noticed +2.5 min, first fix +2.7 min, fixed +3.5 min: PASS
 - mbvol (minor): frozen 05:09:22, noticed +15.8 min, first fix +16.0 min, fixed +19.8 min: PASS
 
-Checks: database 72/100 connections, up since 12 Dec 05:32; disk 392 GB free; memory 13.2 GB free; clock synced yes (+1.0 s v Betfair); Betfair login 00:58.
-Watchman/breaks lines read this pass: 4; checked; checked; checked; checked
+Checks: database 71/100 connections, up since 12 Dec 05:32; disk 389 GB free; memory 13.4 GB free; clock synced yes (+1.0 s v Betfair); Betfair login 00:58.
+Watchman/breaks lines read this pass: 6; checked; checked; checked; checked; ack; ack
