@@ -4,23 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (10:16 UK):** Psim Yogyakarta 3 Garudayaksa FC 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.50-0.96, the market's 1.72-1.16. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£19.79. Both ways now: no trade: the price is fair. Score corrected from Betfair's Correct Score: we showed 2-1 (+1 side unknown), it is 3-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 84 to 86 are void.
+**Bottom line (10:17 UK):** Psim Yogyakarta 3 Garudayaksa FC 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.51-0.97, the market's 1.74-1.17. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£19.79. Both ways now: no-goal side on. Score corrected from Betfair's Correct Score: we showed 2-1 (+1 side unknown), it is 3-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 84 to 86 are void.
 
-### WHAT CHANGED: the state of the game is back: readings and shadows resume; SCORE CORRECTED from Betfair's Correct Score: Psim Yogyakarta 3-1 Garudayaksa FC (we showed 2-1 (+1 side unknown)); SCORE WAS WRONG HERE: readings and shadow trades from minute 84 to 86 are void (10:15 UK, minute 86)
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (10:17 UK, minute 88)
 **Score:** Psim Yogyakarta 3 Garudayaksa FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total normal 13% (the price says 6%); Psim Yogyakarta high 7% (price 3%); Garudayaksa FC high 6% (price 3%). Reading 30 seconds old.
-**Fair price v market:** Psim Yogyakarta 100% v 98%, draw 0% v 13%, Garudayaksa FC 0% v 0%; over 4.5 goals 15% v 6%
+**Goal signal, next 10 minutes:** total normal 17% (the price says 22%); Psim Yogyakarta normal 10% (price 11%); Garudayaksa FC quiet 8% (price 10%). Reading 3 seconds old.
+**Fair price v market:** Psim Yogyakarta 100% v 99%, draw 0% v 1%, Garudayaksa FC 0% v 0%; over 4.5 goals 12% v 22%
 **Form:** the form book has no row for this game
-**Our expected goals:** Psim Yogyakarta 1.48, Garudayaksa FC 0.95 (score 3-1; the market's prices summed to 1.70 and 1.14 over the same minutes)
+**Our expected goals:** Psim Yogyakarta 1.51, Garudayaksa FC 0.97 (score 3-1; the market's prices summed to 1.74 and 1.17 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.93.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£19.79.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 86' 13% v 6% (2-1) goal pending
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 86 (Betfair clock, now); score 3-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 31 s old).
+- under 4.5 / over 4.5 goals: no goal paid +£1.33 a minute over the last 5 (17 ticks, 1.42 to 1.25); a goal would have cost -£50.00. The goal side lost £2.84 a minute in drift; a goal would have paid +£129.85. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 18 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 21 times in 100; the market says 22%; we say 17%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 87' 19% v 24% (3-1)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 88 (Betfair clock, now); score 3-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 3 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; SCORE CORRECTED from Betfair's Correct Score: Psim Yogyakarta 3-1 Garudayaksa FC (we showed 2-1 (+1 side unknown)); SCORE WAS WRONG HERE: readings and shadow trades from minute 84 to 86 are void (10:15 UK, minute 86)
+**Score:** Psim Yogyakarta 3 Garudayaksa FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 13% (the price says 6%); Psim Yogyakarta high 7% (price 3%); Garudayaksa FC high 6% (price 3%). Reading 30 seconds old.
+**Fair price v market:** Psim Yogyakarta 100% v 98%, draw 0% v 13%, Garudayaksa FC 0% v 0%; over 4.5 goals 15% v 6%
 
 **SCORE WAS WRONG HERE: readings and shadow trades from minute 84 to 86 are void** (we showed 2-1 (+1 side unknown); Betfair's Correct Score says 3-1)
 ### WHAT CHANGED: GOAL 4: Psim Yogyakarta 2-1 Garudayaksa FC (pending Betfair settlement) (10:13 UK, minute 84)
