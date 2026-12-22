@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (3 d), Baseball (3 d), Rugby (union and league) (3 d).** **Idea cards past their date: FB-02 (Football), FB-05 (Football), FB-08 (Football), FB-16 (Football), FB-17 (Football), FB-18 (Football), FB-27 (Football), FB-40 (Football), FB-42 (Football), FB-49 (Football), FB-50 (Football).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Tue 22 Dec 2026 11:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Tue 22 Dec 2026 12:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,123.94 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -21,7 +21,7 @@ Making money at honest fills (paper): Horse racing +£121 in 5 d (161 bets, each
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-22
 
 **Horse racing** · desk: Horse racing, 22 Dec 2026: £0 real. The place lag is still THROUGH your gate on paper with 21 Dec counted: 159 live bets over 6 days (16-21 Dec), +£113.87, about £577 a month (not a monthly rate: under 20 days of record). It is waiting on your a, b or c on reports/case_place_lag.md. Fair price and signal: used, the plan's own fair price worked out from the win prices is the signal, unchanged; goal signal not used because racing has no goals. Not applied: form (must-have 3), because the rule is frozen. No lay was at 5.0 or longer (highest 4.80).
-- one-second days: 18 (from 2026-12-04)
+- one-second days: 19 (from 2026-12-04)
 - outside data paired: GB/IE 100%, overseas 100%
 - fair price / signal: calibrated: horse racing beats 0/level 55/worse 74
 - honest tests, last 7 days: 4
