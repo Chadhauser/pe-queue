@@ -4,25 +4,28 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:45 UK):** Al-Raed (KSA) 1 Al-Jndal 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.90-0.78, the market's 1.15-0.81. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.72. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 80% against the market's 34%; our fair price for the draw is 17% against the market's 50%; our fair price for the away is 3% against the market's 50%; Betfair's Correct Score has disagreed with our score for 182 seconds).
+**Bottom line (13:47 UK):** Al-Raed (KSA) 1 Al-Jndal 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.91-0.80, the market's 1.17-0.82. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.72. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 79% against the market's 33%; our fair price for the draw is 17% against the market's 50%; our fair price for the away is 3% against the market's 23% (13:43 UK, minute 62)
-**Score:** Al-Raed (KSA) 1 Al-Jndal 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 79% against the market's 33%; our fair price for the draw is 17% against the market's 50%; our fair price for the away is 3% against the market's 23%).
-**Goal signal, next 10 minutes:** total normal 24% (the price says 25%); Al-Raed (KSA) normal 12% (price 14%); Al-Jndal normal 12% (price 11%). Reading 36 seconds old.
-**Fair price v market:** Al-Raed (KSA) 79% v 33%, draw 17% v 50%, Al-Jndal 3% v 23%; over 1.5 goals 56% v 59%
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 2 to Al-Jndal: Al-Raed (KSA) 1-1 Al-Jndal (13:47 UK, minute 66)
+**Score:** Al-Raed (KSA) 1 Al-Jndal 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 23% (the price says 23%); Al-Raed (KSA) normal 12% (price 15%); Al-Jndal high 11% (price 9%). Reading 42 seconds old.
+**Fair price v market:** Al-Raed (KSA) 30% v 25%, draw 54% v 54%, Al-Jndal 16% v 20%; over 2.5 goals 52% v 51%
 **Form:** the form book has no row for this game
-**Our expected goals:** Al-Raed (KSA) 0.86, Al-Jndal 0.75 (score 1-0; the market's prices summed to 1.10 and 0.76 over the same minutes)
+**Our expected goals:** Al-Raed (KSA) 0.91, Al-Jndal 0.80 (score 1-1; the market's prices summed to 1.17 and 0.82 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.62.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.72.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid -£4.73 a minute over the last 5 (-93 ticks, 1.37 to 2.60); a goal would have cost ?. The goal side made £10.46 a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 25%; we say 24%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 62' 24% v 25% (1-0) goal pending
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed) (rule 38).
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 63' 13% v 26% (1-0) goal pending; 64' 25% v 27% goal pending; 65' 24% v 27% goal pending; 66' 23% v 28% goal pending
+- **WHAT TO WATCH NOW:** 1-1 around minute 65: do NOT hold an Over 2.5 back to the end; a goalless 25 minutes costs the stake (lesson FB-L07: 26 of 72 games agreed, unclear). Facts: minute 66 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 42 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 79% against the market's 33%; our fair price for the draw is 17% against the market's 50%; our fair price for the away is 3% against the market's 23% (13:43 UK, minute 62)
+**Score:** Al-Raed (KSA) 1 Al-Jndal 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 79% against the market's 33%; our fair price for the draw is 17% against the market's 50%; our fair price for the away is 3% against the market's 23%).
+**Goal signal, next 10 minutes:** total normal 24% (the price says 25%); Al-Raed (KSA) normal 12% (price 14%); Al-Jndal normal 12% (price 11%). Reading 36 seconds old.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 24% crossed above the no-goal side's break-even (20%); goal signal 24% crossed below the goal side's break-even (24%) (13:42 UK, minute 61)
 **Score:** Al-Raed (KSA) 1 Al-Jndal 0 (confirmed by Betfair's Correct Score and its goal-line markets)
