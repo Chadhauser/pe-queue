@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-22 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 08:32 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 3 live, 0 about to start, 0 finished, 69 still to come.
+**Day's paper total, 08:33 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 3 live, 0 about to start, 0 finished, 69 still to come.
 
 Trader's own record today (football, settled, each trade once, 0 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,123.94 from £1,000 on 2026-12-16.
 
@@ -8,11 +8,11 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **Dewa United FC 0-0 Bali Utd Pusam**, 2'. Expected goals ours 0.04 v market 0.03 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_dewa_united_fc_v_bali_utd_pusam.md)
+- **Dewa United FC 0-0 Bali Utd Pusam**, 3'. Expected goals ours 0.07 v market 0.05 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_dewa_united_fc_v_bali_utd_pusam.md)
 
-- **Malut United 0-0 PSS Sleman (goal pending)**, 2'. Expected goals ours 0.02 v market 0.03 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_malut_united_v_pss_sleman.md)
+- **Malut United 0-1 PSS Sleman**, 3'. Expected goals ours 0.04 v market 0.05 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_malut_united_v_pss_sleman.md)
 
-- **Psim Yogyakarta 0-0 Garudayaksa FC**, 2'. Expected goals ours 0.03 v market 0.02 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_psim_yogyakarta_v_garudayaksa_fc.md)
+- **Psim Yogyakarta 0-0 Garudayaksa FC**, 3'. Expected goals ours 0.07 v market 0.04 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_psim_yogyakarta_v_garudayaksa_fc.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -20,4 +20,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: SV Estrella v SV Racing Club Aruba (only £943 matched at kick-off (floor £2,000)); Arnett Gardens FC v Racing United FC (only £1,356 matched at kick-off (floor £2,000))
 
-_Rebuilt 08:32:06 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 08:33:38 UK on a change in any game. Plans and readings alone are kept apart and never added._
