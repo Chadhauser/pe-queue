@@ -8,11 +8,11 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **Dewa United FC 0-0 Bali Utd Pusam**, 15'. Expected goals ours 0.53 v market 0.44 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_dewa_united_fc_v_bali_utd_pusam.md)
+- **Dewa United FC 0-0 Bali Utd Pusam**, 16'. Expected goals ours 0.57 v market 0.47 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_dewa_united_fc_v_bali_utd_pusam.md)
 
-- **Malut United 0-1 PSS Sleman**, 15'. Expected goals ours 0.40 v market 0.49 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_malut_united_v_pss_sleman.md)
+- **Malut United 0-1 PSS Sleman**, 16'. Expected goals ours 0.43 v market 0.53 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_malut_united_v_pss_sleman.md)
 
-- **Psim Yogyakarta 1-0 Garudayaksa FC**, 15'. Expected goals ours 0.44 v market 0.38 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_psim_yogyakarta_v_garudayaksa_fc.md)
+- **Psim Yogyakarta 1-0 Garudayaksa FC**, 16'. Expected goals ours 0.48 v market 0.41 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_psim_yogyakarta_v_garudayaksa_fc.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -20,4 +20,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: SV Estrella v SV Racing Club Aruba (only £943 matched at kick-off (floor £2,000)); Arnett Gardens FC v Racing United FC (only £1,356 matched at kick-off (floor £2,000)); Dhaka Abahani v Rahmatganj MFS (only £1,221 matched at kick-off (floor £2,000)); Kasem Bundit Uni U21 v Kanchanaburi Power FC U21 (only £1,036 matched at kick-off (floor £2,000)); Brothers Union v Fortis FC Limited (only £463 matched at kick-off (floor £2,000)); Chonburi FC U21 v Port FC U21 (only £399 matched at kick-off (floor £2,000))
 
-_Rebuilt 08:46:07 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 08:46:39 UK on a change in any game. Plans and readings alone are kept apart and never added._
