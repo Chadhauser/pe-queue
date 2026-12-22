@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:09 UK):** Bengaluru FC 0 Punjab FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.41-0.72, the market's 1.71-0.88. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£23.27. Both ways now: no trade: the price is fair.
+**Bottom line (13:10 UK):** Bengaluru FC 0 Punjab FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.43-0.72, the market's 1.73-0.89. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£23.27. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: shadow BOTH WAYS OUT of over 0.5 goals: in 2.18, out 2.64, -£13.36 (reading turned) (13:09 UK, minute 81)
+### WHAT CHANGED: goal signal 25% crossed below the no-goal side's break-even (25%); goal signal 25% crossed below the goal side's break-even (30%) (13:10 UK, minute 82)
 **Score:** Bengaluru FC 0 Punjab FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total normal 23% (the price says 28%); Bengaluru FC normal 16% (price 19%); Punjab FC quiet 8% (price 10%). Reading 20 seconds old.
-**Fair price v market:** Bengaluru FC 19% v 25%, draw 72% v 66%, Punjab FC 9% v 9%; over 0.5 goals 30% v 36%
+**Goal signal, next 10 minutes:** total normal 25% (the price says 28%); Bengaluru FC normal 17% (price 18%); Punjab FC normal 8% (price 9%). Reading 23 seconds old.
+**Fair price v market:** Bengaluru FC 18% v 23%, draw 74% v 68%, Punjab FC 9% v 9%; over 0.5 goals 28% v 34%
 **Form:** the form book has no row for this game
-**Our expected goals:** Bengaluru FC 1.41, Punjab FC 0.72 (score 0-0; the market's prices summed to 1.71 and 0.88 over the same minutes)
+**Our expected goals:** Bengaluru FC 1.43, Punjab FC 0.72 (score 0-0; the market's prices summed to 1.73 and 0.89 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.78.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** out of over 0.5 goals: in 2.18, out 2.64, -£13.36 (reading turned). Game total -£23.27.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.39 a minute over the last 5 (23 ticks, 1.85 to 1.62); a goal would have cost -£50.00. The goal side lost £1.74 a minute in drift; a goal would have paid +£57.82. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 23 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.36 a minute over the last 5 (4 ticks, 1.13 to 1.09); a goal would have cost -£15.12. The goal side lost £4.06 a minute in drift; a goal would have paid +£121.76. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- the draw (back it / lay it): no goal paid +£1.02 a minute over the last 5 (16 ticks, 1.70 to 1.54); a goal would have cost -£41.41 (reopened price from our fair price). The goal side lost £0.92 a minute in drift; a goal would have paid +£40.73. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 18 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 22 times in 100; the market says 30%; we say 23%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 81' 23% v 30% (0-0)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 81 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 20 s old).
+- under 0.5 / over 0.5 goals: no goal paid +£1.71 a minute over the last 5 (27 ticks, 1.82 to 1.55); a goal would have cost -£50.00. The goal side lost £2.60 a minute in drift; a goal would have paid +£59.78. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.55 a minute over the last 5 (6 ticks, 1.13 to 1.07); a goal would have cost -£13.55. The goal side lost £5.24 a minute in drift; a goal would have paid +£114.33. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- the draw (back it / lay it): no goal paid +£1.48 a minute over the last 5 (22 ticks, 1.68 to 1.46); a goal would have cost -£41.98 (reopened price from our fair price). The goal side lost £1.38 a minute in drift; a goal would have paid +£41.28. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 25 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 28%; we say 25%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 82' 25% v 28% (0-0)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 82 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 23 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 0.5 goals: in 2.18, out 2.64, -£13.36 (reading turned) (13:09 UK, minute 81)
+**Score:** Bengaluru FC 0 Punjab FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 23% (the price says 28%); Bengaluru FC normal 16% (price 19%); Punjab FC quiet 8% (price 10%). Reading 20 seconds old.
+**Fair price v market:** Bengaluru FC 19% v 25%, draw 72% v 66%, Punjab FC 9% v 9%; over 0.5 goals 30% v 36%
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (13:09 UK, minute 81)
 **Score:** Bengaluru FC 0 Punjab FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
