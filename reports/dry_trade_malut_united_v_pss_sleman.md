@@ -4,44 +4,58 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (10:19 UK):** Malut United 3 PSS Sleman 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.36-0.54, the market's 2.35-1.05. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.01, both ways -£51.80. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 5% against the market's 78%).
+**Bottom line (10:19 UK):** Malut United 3 PSS Sleman 3 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes)). Our expected goals 1.36-0.54, the market's 2.35-1.05. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.01, both ways -£51.80. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 4-1 (+1 side unknown), it is 3-3; SCORE WAS WRONG HERE: readings and shadow trades from minute 88 to 90 are void.
 
-### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 5% against the market's 78% (10:19 UK, minute 90)
-**Score:** Malut United 3 PSS Sleman 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 5% against the market's 78%).
-**Goal signal, next 10 minutes:** total quiet 2% (the price says ?); Malut United no reading 1% (price ?); PSS Sleman no reading 1% (price ?). Reading 33 seconds old.
-**Fair price v market:** Malut United 95% v 91%, draw 5% v 78%, PSS Sleman 0% v 1%
+### WHAT CHANGED: the state of the game is back: readings and shadows resume (10:19 UK, minute 90)
+**Score:** Malut United 3 PSS Sleman 3 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
+**Goal signal, next 10 minutes:** total quiet 2% (the price says ?); Malut United no reading 1% (price ?); PSS Sleman no reading 1% (price ?). Reading 60 seconds old.
+**Fair price v market:** Malut United 9% v 11%, draw 87% v 81%, PSS Sleman 4% v 8%
 **Form:** the form book has no row for this game
-**Our expected goals:** Malut United 1.36, PSS Sleman 0.54 (score 3-2; the market's prices summed to 2.35 and 1.05 over the same minutes)
+**Our expected goals:** Malut United 1.36, PSS Sleman 0.54 (score 3-3; the market's prices summed to 2.35 and 1.05 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.48.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.01.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£51.80.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 90' 2% v ? (3-2)
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 297 of 389 games agreed, strong). Facts: minute 90 (Betfair clock, now); reading QUIET (goal signal, 33 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 146 of 239 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 3-3 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 60 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
+### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Malut United 3-3 PSS Sleman (we showed 4-1 (+1 side unknown)); SCORE WAS WRONG HERE: readings and shadow trades from minute 88 to 90 are void; GOAL 6 to PSS Sleman: Malut United 3-3 PSS Sleman (10:19 UK, minute 90)
+**Score:** Malut United 3 PSS Sleman 3 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 9% against the market's 91%).
+**Goal signal, next 10 minutes:** total quiet 2% (the price says ?); Malut United no reading 1% (price ?); PSS Sleman no reading 1% (price ?). Reading 55 seconds old.
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 84 to 90 are void** (we showed 3-2; Betfair's Correct Score says 4-1)
+### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Malut United 4-1 PSS Sleman (we showed 3-2); SCORE WAS WRONG HERE: readings and shadow trades from minute 84 to 90 are void (10:19 UK, minute 90)
+**Score:** Malut United 4 PSS Sleman 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 0% against the market's 79%).
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 84 to 90 are void** (we showed 3-2; Betfair's Correct Score says 4-1)
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 5% against the market's 78% (10:19 UK, minute 90)
+**Score:** Malut United 3 PSS Sleman 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 5% against the market's 78%).
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 84 to 90 are void** (we showed 3-2; Betfair's Correct Score says 4-1)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (10:18 UK, minute 89)
 **Score:** Malut United 3 PSS Sleman 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 5% (the price says ?); Malut United no reading 3% (price ?); PSS Sleman no reading 2% (price ?). Reading 27 seconds old.
-**Fair price v market:** Malut United 94% v 92%, draw 5% v 8%, PSS Sleman 0% v 0%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 84 to 90 are void** (we showed 3-2; Betfair's Correct Score says 4-1)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 5 to Malut United: Malut United 3-2 PSS Sleman (10:16 UK, minute 88)
 **Score:** Malut United 3 PSS Sleman 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 5% (the price says ?); Malut United no reading 3% (price ?); PSS Sleman no reading 2% (price ?). Reading 22 seconds old.
-**Fair price v market:** Malut United 94% v 89%, draw 6% v 10%, PSS Sleman 0% v 1%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 84 to 90 are void** (we showed 3-2; Betfair's Correct Score says 4-1)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 16% against the market's 93% (10:15 UK, minute 86)
 **Score:** Malut United 2 PSS Sleman 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 16% against the market's 93%).
-**Goal signal, next 10 minutes:** total quiet 19% (the price says 29%); Malut United quiet 14% (price 20%); PSS Sleman quiet 5% (price 9%). Reading 56 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 84 to 90 are void** (we showed 3-2; Betfair's Correct Score says 4-1)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 4 to PSS Sleman: Malut United 2-2 PSS Sleman (10:13 UK, minute 84)
 **Score:** Malut United 2 PSS Sleman 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 19% (the price says 25%); Malut United quiet 12% (price 17%); PSS Sleman normal 6% (price 8%). Reading 51 seconds old.
-**Fair price v market:** Malut United 19% v 21%, draw 73% v 72%, PSS Sleman 8% v 8%; over 4.5 goals 29% v 29%
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 10% against the market's 68% (10:12 UK, minute 83)
 **Score:** Malut United 2 PSS Sleman 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
