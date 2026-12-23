@@ -1,0 +1,95 @@
+{
+ "from": "910 (23 Dec 2026): goal signal every second + other-markets reading. Candidates for the 908 tape search to test as states on every game. NOT plans; nothing frozen onto the paper book from 910.",
+ "how_to_read": "Each state is computed every second from data at that second only (rule 38). Per-second values for every unlocked game 10 Nov - 13 Dec are in /root/pe-builder/sig910/out/feat_<day>.parquet (other markets, every second) and r1_<day>.parquet (goal signal, every 5th second on the days listed in summary910.json). Firings (one per game per 5 min) with outcomes: out/fires_<day>.parquet. Rules and thresholds: /root/pe-builder/sig910/rules910.json (frozen before judging). Chosen on 14-19 Nov; judged 20 Nov - 13 Dec.",
+ "states": [
+  {
+   "id": "S910-gs1s",
+   "state": "goal signal v3 computed every second from the stream rose >= 3 points in 60 s and is at or above the honest price of a goal in 10 min",
+   "columns": "r1_<day>: p3; feat: near_p (price)",
+   "side": "back next Over (goal coming); test lay too",
+   "horizons_s": [
+    60,
+    180,
+    300,
+    600
+   ]
+  },
+  {
+   "id": "S910-far2",
+   "state": "far Over line (>= 2 goals above the score) back price shortened >= 2 ticks in the last 120 s",
+   "columns": "feat_<day>: far_mv120, far_line",
+   "side": "back next Over; test lay",
+   "horizons_s": [
+    60,
+    180,
+    300
+   ]
+  },
+  {
+   "id": "S910-sign909",
+   "state": "far line shortened >= 2 ticks in 120 s, near line not 2 ticks, money in 5 min >= 1.5x the game's own average (the 909 Lazio sign as written)",
+   "columns": "far_mv120, near_mv120, r300",
+   "note": "fires almost never: the near line nearly always moves too",
+   "horizons_s": [
+    60,
+    180,
+    300
+   ]
+  },
+  {
+   "id": "S910-om910",
+   "state": "Other Markets 910 fitted chance of a goal in 5 min >= 1.25x the honest price",
+   "columns": "frozen_om910.json applied to feat columns",
+   "horizons_s": [
+    60,
+    180,
+    300
+   ]
+  },
+  {
+   "id": "S910-money2x",
+   "state": "money matched on the game's stream markets in the last 60 s >= 2x the game's own in-play average",
+   "columns": "r60",
+   "horizons_s": [
+    60,
+    180,
+    300
+   ]
+  },
+  {
+   "id": "S910-csdrift",
+   "state": "correct-score price of the current score lengthened >= 2 ticks in 120 s",
+   "columns": "cs_mv120 (correct score on the stream from late Nov, thin)",
+   "horizons_s": [
+    60,
+    180,
+    300
+   ]
+  },
+  {
+   "id": "S910-om910-late",
+   "state": "om910 firing (fitted other-markets chance >= 1.25x honest price) after match minute 75",
+   "columns": "fires_<day>: rule==om910 & minute>75",
+   "side": "back the next Over line (late goals); lay lost",
+   "note": "found AFTER freezing, on the judge days 20 Nov-13 Dec: 887 firings, goal in 5 min (10 s margin) 10.6% v 6.5% priced, z 5.0; back at \u00a350 cap +14.8/\u00a3100 on 216 bets but rests on 5 long-price wins. Needs unseen days (14 Dec on) to count.",
+   "horizons_s": [
+    60,
+    180,
+    300,
+    600
+   ]
+  },
+  {
+   "id": "S910-gap",
+   "state": "goal signal v3 computed every second (p3) is 3+ points above the honest price of a goal in 10 min (fair price FOR us)",
+   "columns": "r1_<day>: p3 v pc10 (pop_<day> every 10th second)",
+   "side": "back the next Over, hold 10 min or to settlement; test as a resting offer",
+   "note": "judge days, 6 goal-signal days, 740 games: goal in 10 min 26.5% v 22.3% priced, lift 1.19, z 4.3 (10 s margin). Never trade-tested by 910.",
+   "horizons_s": [
+    300,
+    600
+   ]
+  }
+ ],
+ "results": "see /root/pe-queue/reports/sig_910.md and /root/pe-builder/sig910/out/summary910.json, pocket910.json"
+}
