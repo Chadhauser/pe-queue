@@ -1,9 +1,11 @@
 # Dry trade: Ajman Club v Al Wasl, UAE Arabian Gulf League, kick-off 15:35 UK Wed 23 Dec 2026
 PAPER ONLY: nothing here places a bet. Betfair event 36445002; Betfair lists Ajman Club first (home); Betfair's listing gives no venue.
 How our expected goals is built (first version): every minute the goal signal gives the chance of a goal in the next 10 minutes and which side is likelier to score it; we turn that into goals per minute and add it up per team since kick-off. The market's figure is the same sum from the next goal line's price, spread over the minutes by the usual timing of goals. Not yet scored against real goals.
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.74.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.74.
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
+
+**Bottom line (15:36 UK):** Ajman Club 0 Al Wasl 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.00-0.00. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
 ### 15:20 UK, PRE-MATCH PAGE (kick-off 15:35)
 **Market:** Ajman Club back 6.80 / lay 7.40; The Draw back 5.90 / lay 6.20; Al Wasl back 1.43 / lay 1.45. Money matched on match odds £3,839; over 2.5 goals back 1.38 / lay 1.39, under 3.55 / 3.70, £1,079 matched.
