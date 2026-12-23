@@ -4,25 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:37 UK):** Aris 3 Niki Volou 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.00-0.00, the market's 2.10-0.30. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 2-0 (+1 side unknown), it is 3-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 45 to 45 are void. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 1777 seconds).
+**Bottom line (14:38 UK):** Aris 3 Niki Volou 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.00-0.00, the market's 2.11-0.30. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 2-0 (+1 side unknown), it is 3-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 45 to 45 are void. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 1886 seconds).
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:33 UK, minute 77)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:38 UK, minute 82)
 **Score:** Aris 3 Niki Volou 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 1584 seconds).
-**Goal signal:** no fresh reading for this game (newest 728 seconds old); the price says 26% for the next 10 minutes.
-**Fair price v market:** Aris 100% v 99%, draw 0% v 2%, Niki Volou 0% v 0%; over 3.5 goals 27% v 41%
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 1886 seconds).
+**Goal signal:** no fresh reading for this game (newest 1028 seconds old); the price says 10% for the next 10 minutes.
+**Fair price v market:** Aris 100% v 99%, draw 0% v 2%, Niki Volou 0% v 0%; over 3.5 goals 20% v 14%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Aris 0.00, Niki Volou 0.00 (score 3-0; the market's prices summed to 1.98 and 0.28 over the same minutes)
+**Our expected goals:** Aris 0.00, Niki Volou 0.00 (score 3-0; the market's prices summed to 2.11 and 0.30 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.89.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 72' ? v 22% (3-0) goal pending; 73' ? v 23% goal pending; 74' ? v 24% goal pending; 75' ? v 25% goal pending; 76' ? v 26% goal pending
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and the score is not confirmed: NO TRADE until Betfair settles what happened (rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 77' ? v 27% (3-0) goal pending; 78' ? v 28% goal pending; 79' ? v 30% goal pending; 80' ? v 31% goal pending; 81' ? v 11% goal pending
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (1028 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (no score feed for this match).
+- 910 READINGS: no reading (last one 20 s old, limit 15 s).
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:33 UK, minute 77)
+**Score:** Aris 3 Niki Volou 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 1584 seconds).
+**Goal signal:** no fresh reading for this game (newest 728 seconds old); the price says 26% for the next 10 minutes.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:28 UK, minute 72)
 **Score:** Aris 3 Niki Volou 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
