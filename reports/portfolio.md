@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (4 d), Baseball (4 d), Rugby (union and league) (4 d).** **Idea cards past their date: FB-02 (Football), FB-03 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-14 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-21 (Football), FB-27 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Wed 23 Dec 2026 09:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Wed 23 Dec 2026 10:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,140.99 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -35,7 +35,7 @@ Making money at honest fills (paper): Horse racing +£120 in 6 d (182 bets, each
 
 **Greyhounds** · desk: MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
 - one-second days: 8 (from 2026-12-15)
-- outside data paired: GB/IE 100%, overseas 93%
+- outside data paired: GB/IE 100%, overseas 94%
 - fair price / signal: calibrated: greyhounds beats 0/level 35/worse 54
 - honest tests, last 7 days: 2
 - plans on paper: 0 frozen on the trader; 2 older paper rules
@@ -48,7 +48,7 @@ Making money at honest fills (paper): Horse racing +£120 in 6 d (182 bets, each
 
 **Tennis** · desk: Tennis, 22 Dec 2026: nothing live, £0 a month at honest fills (1 frozen plan waiting, 0 of 30 live paper bets); the goal signal is football's and does not apply to tennis, so its tennis equivalent, the first "break in the next game" reading was built and scored on 5,576 games, and the match price already knows what it knows, with one lead (women's ITF servers are broken more than the price says), which is tested next by 28 Dec.
 - one-second days: 20 (from 2026-12-04)
-- outside data paired: singles 93%, doubles 33%
+- outside data paired: singles 92%, doubles 33%
 - fair price / signal: calibrated: tennis beats 1/level 68/worse 7
 - honest tests, last 7 days: 0
 - plans on paper: 1 frozen on the trader (1 waiting: engine not built)
@@ -61,7 +61,7 @@ Making money at honest fills (paper): Horse racing +£120 in 6 d (182 bets, each
 
 **Cricket** · desk: Cricket, 23 Dec 2026: nothing live, £0 a month. Cricket now has its first measured "what happens next" reading. After a bad patch, the batting side's chance bounces back 1.6 points in the next over, on both older and newer days. Its first trade was judged once on the locked days and is not a plan yet (results and the loss below). Must-have 6 (nightly re-test) does not apply: no cricket plan is live.
 - one-second days: 0; 27 d at 2-3 s in play
-- outside data paired: 85%
+- outside data paired: 86%
 - fair price / signal: calibrated: cricket beats 1/level 21/worse 19
 - honest tests, last 7 days: 0
 - plans on paper: 0 frozen on the trader
@@ -138,7 +138,7 @@ Making money at honest fills (paper): Horse racing +£120 in 6 d (182 bets, each
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-23
 
 **Snooker** · desk: Snooker (23 Dec 2026): nothing live, worth £0 a month at honest fills; snooker is on its Christmas break (no matches listed until about 2 Jan 2027), so today I built the recorder for the second market of the lag pair and for the live frame score, and it is running and on the mechanic's list. Must-have 3 (the match state at that second) could not be tested today because no match is being played.
-- one-second days: 0; fixtures only (254 in 30 d), no prices
+- one-second days: 0; fixtures only (247 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
