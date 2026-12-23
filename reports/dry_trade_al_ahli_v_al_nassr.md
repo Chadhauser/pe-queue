@@ -4,7 +4,59 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:59 UK):** Al Ahli 1 Al Nassr 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.36-1.23, the market's 1.79-1.79. The live trader: 2 positions on this game (0 counted, the rest watching only), -£0.52 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£43.76, both ways -£49.19. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 1-1 (+2 side unknown), it is 1-3; SCORE WAS WRONG HERE: readings and shadow trades from minute 76 to 88 are void.
+## FULL-TIME REVIEW (written by the program from its own log, 18:06 UK)
+**WHAT WAS WRONG:** the score on this page was wrong from minute 76 to minute 88 (17:31 to 17:47 UK, 16 minutes): we showed 1-1 (+2 side unknown), Betfair's Correct Score said 1-3. Readings in that stretch are void (the goal-line shadows read only the goal count and the goal signal's own score, which were right: their trades stand, job 884). Cause: the goal-line markets settle before the match odds move is measured, so the side was taken one goal late or not at all; fixed in job 882.
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 3 times; the shadows stood aside each time.
+**Final:** Al Ahli 1 Al Nassr 3 (Betfair's Correct Score at the last look: 1-3). Goals at minutes: 8 Al Nassr, 64 Al Ahli, 76 Al Nassr, 88 Al Nassr.
+**Our expected goals v the score v the market:** ours 1.36-1.23 (total 2.59), the market's 1.79-1.79 (total 3.58), real goals 1-3 (4). The market was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.38.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Al Ahli v Al Nassr, Reading Led 872 (goal-line score), in 1.93, out 1.94, 0.9 min, -£0.26, market would take £396 (watching only, not counted)
+- Al Ahli v Al Nassr, Reading Led 872, in 1.93, out 1.94, 0.9 min, -£0.26, market would take £396 (watching only, not counted)
+- Al Ahli v Al Nassr, readings alone, shadow: under 1.5 goals, in 4.8, out lost, 5.4 min, -£43.76 (not counted)
+- Al Ahli v Al Nassr, both ways, shadow: over 1.5 goals, in 1.06, out 1.07, 1.4 min, -£0.47 (not counted)
+- Al Ahli v Al Nassr, both ways, shadow: under 1.5 goals, in 16.0, out 17.0, 4.4 min, -£1.06 (not counted)
+- Al Ahli v Al Nassr, both ways, shadow: over 1.5 goals, in 1.09, out 1.1, 1.5 min, -£0.08 (not counted)
+- Al Ahli v Al Nassr, both ways, shadow: under 1.5 goals, in 6.6, out 6.8, 15.7 min, -£1.47 (not counted)
+- Al Ahli v Al Nassr, both ways, shadow: over 1.5 goals, in 1.19, out 1.2, 2.3 min, -£0.42 (not counted)
+- Al Ahli v Al Nassr, both ways, shadow: under 1.5 goals, in 5.1, out lost, 6.0 min, -£50.00 (not counted)
+- Al Ahli v Al Nassr, both ways, shadow: under 2.5 goals, in 2.72, out 2.5, 2.7 min, +£4.31 (not counted)
+**THE STACK, this game:** all plans -£0.52 on paper (2 positions): counted +£0.00 (0), watching -£0.52 (2, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,154, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 41 minutes, a goal followed within 10 minutes in 19; quiet in 4 minutes, it stayed quiet for the next 10 in 4. Average 10-minute chance: ours 29%, the price's 32%.
+**Both ways:** minutes with the no-goal side on 21, the goal side on 12, the price fair 28, no reading 15. Shadow profit: no-goal side -£48.22, goal side -£0.97.
+**Peter's question, this game:** no money either way: the no-goal side -£48.22 in 21 minutes on, the goal side -£0.97 in 12 minutes on. What stood in the way: nothing measurable in one game; the bet delay is inside the fills.
+**What lost, why, and what would have changed it:**
+- Reading Led 872 (goal-line score) : -£0.26; why: 1.94. The other side would have made about +£0.26 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Reading Led 872 : -£0.26; why: 1.94. The other side would have made about +£0.26 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- readings alone, shadow under 1.5 goals: -£43.76; why: settled by Betfair. The other side would have made about +£43.76 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 1.5 goals: -£0.47; why: reading turned. The other side would have made about +£0.47 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 1.5 goals: -£1.06; why: reading turned. The other side would have made about +£1.06 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 1.5 goals: -£0.08; why: reading turned. The other side would have made about +£0.08 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 1.5 goals: -£1.47; why: reading turned. The other side would have made about +£1.47 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 1.5 goals: -£0.42; why: reading turned. The other side would have made about +£0.42 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 1.5 goals: -£50.00; why: settled by Betfair. The other side would have made about +£50.00 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT (fixed by job 882): the score was wrong from minute 76 to 88 (we showed 1-1 (+2 side unknown), it was 1-3).
+- FAULT WATCH: the lost-state guard fired 3 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 3 shadow trade(s) were in and out inside 3 minutes and lost -£0.97: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+- IDEA TO TEST (873, by 22 Dec 2026): 1 under(s) backed above 10.0, -£1.06: does a quiet minute pay for the goal that loses the stake, over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 2.59, the market 3.58, the game had 4: the market was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 4 of 4 quiet minutes and the high reading was followed by a goal in 19 of 41; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 37% of the minutes; the shadows made -£43.76 (readings alone) and -£49.19 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 8': GOAL, Al Nassr. Just before it: reading HIGH, goal in 10 minutes ours 31% v the price 28%.
+- 64': GOAL, Al Ahli. Just before it: reading no band.
+- 76': GOAL, Al Nassr. Just before it: reading no band.
+- 88': GOAL, Al Nassr. Just before it: reading HIGH, goal in 10 minutes ours 30% v the price 36%.
+- 65': minute 65 at 1-1 (1-1). reading NORMAL, goal in 10 minutes ours 27% v the price 30%. Then: no goal in the next 10 minutes. (lesson FB-L07: 27 of 74 games agreed, unclear)
+- 44'-45': the longest quiet spell (2 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 330 of 436 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (18:06 UK):** Al Ahli 1 Al Nassr 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.36-1.23, the market's 1.79-1.79. The live trader: 2 positions on this game (0 counted, the rest watching only), -£0.52 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£43.76, both ways -£49.19. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 1-1 (+2 side unknown), it is 1-3; SCORE WAS WRONG HERE: readings and shadow trades from minute 76 to 88 are void.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (17:59 UK, minute 98)
 **Score:** Al Ahli 1 Al Nassr 3 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +64,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Al Ahli 0% v ?, draw 0% v ?, Al Nassr 100% v ?; over 4.5 goals 0% v ?
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Al Ahli 1.36, Al Nassr 1.23 (score 1-3; the market's prices summed to 1.79 and 1.79 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.38.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£43.76.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£49.19.
