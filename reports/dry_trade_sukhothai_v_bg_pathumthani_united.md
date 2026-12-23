@@ -4,9 +4,9 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (12:17 UK):** Sukhothai 0 BG Pathumthani United 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.57-0.71. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (12:22 UK):** Sukhothai 0 BG Pathumthani United 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.57-0.71. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: HALF-TIME Sukhothai 0-1 BG Pathumthani United (12:17 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (12:22 UK, minute 45)
 **Score:** Sukhothai 0 BG Pathumthani United 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest none yet); the price says 26% for the next 10 minutes.
 **Fair price v market:** Sukhothai 7% v 9%, draw 20% v 22%, BG Pathumthani United 73% v 69%; over 1.5 goals 72% v 77%
@@ -20,11 +20,15 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 1.5 / over 1.5 goals: no goal paid +£2.23 a minute over the last 5 (10 ticks, 5.40 to 4.40); a goal would have cost -£50.00. The goal side lost £0.15 a minute in drift; a goal would have paid +£14.21. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 10 in 100.
 - under 2.5 / over 2.5 goals: no goal paid +£1.40 a minute over the last 5 (25 ticks, 2.00 to 1.75); a goal would have cost -£27.27. The goal side made £0.16 a minute in drift; a goal would have paid +£42.27. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than always.
 - In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 26%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 43' ? v 33% (0-1); 44' ? v 34%; 45' ? v 27%; 46' ? v 27%
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' ? v 26% (0-1)
 - **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (none, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): the one-second stream for this game is 161 s old: no per-second reading (the minute signal still stands).
-- OTHER MARKETS (910): no reading (it needs the one-second stream).
+- 910 READINGS: no reading (last one 20 s old, limit 15 s).
+
+### WHAT CHANGED: HALF-TIME Sukhothai 0-1 BG Pathumthani United (12:17 UK, minute 45)
+**Score:** Sukhothai 0 BG Pathumthani United 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest none yet); the price says 26% for the next 10 minutes.
+**Fair price v market:** Sukhothai 7% v 9%, draw 20% v 22%, BG Pathumthani United 73% v 69%; over 1.5 goals 72% v 77%
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to BG Pathumthani United: Sukhothai 0-1 BG Pathumthani United (12:12 UK, minute 43)
 **Score:** Sukhothai 0 BG Pathumthani United 1 (confirmed by Betfair's Correct Score and its goal-line markets)
