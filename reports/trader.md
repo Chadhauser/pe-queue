@@ -1,56 +1,15 @@
-# The trader (paper) - Wed 23 Dec 2026 05:07 UTC
+# The trader (paper) - Wed 23 Dec 2026 06:31 UTC
 
-Paper bank £1,140.99 (from £1,000 on 2026-12-16; today +£0.00; 297 ledger lines, each bet counted once; ledger bank/ledger.csv). Self-check: bank = start + sum of ledger: reconciled to the penny at 05:07 UTC.
+Paper bank £1,140.99 (from £1,000 on 2026-12-16; today +£0.00; 297 ledger lines, each bet counted once; ledger bank/ledger.csv). Self-check: bank = start + sum of ledger: reconciled to the penny at 06:31 UTC.
 
 Before the game shows anything: -£6.35 a game over 84 games (luck ±£5.10), 37% up, down and clear of luck | Waits for what the game does: +£2.10 a game over 224 games (luck ±£2.38), 69% up, up inside luck | Readings alone: no trades yet (judge rule never released; the 872 shadow on the dry-trade page) (counted trades since 13 Dec, each once; job 885)
 
 Caps (rule 39): worst trade £11.41 (1% of the £1,140.99 bank), game £22.82, day £34.23; day so far +£0.00 of -£34.23. Plans moved to watch last night: none.
 
-moved last night (2026-12-22 05:51 UTC):
+moved last night (2026-12-23 05:51 UTC):
 - none
 
-Nightly Trading email: last night's went (2026-12-22 03:43 UTC, confirmed in Sent).
-
-## Evening edition, Tue 22 Dec 17:45 UTC: today's counted trades so far (game | plan | in | out | held | profit at the plan's measuring stake | stake the market would have taken | bank money)
-- Konyaspor v Umraniyespor | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.20 | out held to the result (plan rule) | to the final whistle | +£9.80 | market would have taken £327 | bank: stake £11.23, +£2.20
-- Sedgefield 13:15 (place, runner 77352429) | Racing In-Running Place Lag | in 2.50 | out held to the result | to the result | +£2.94 | market would have taken £3 | bank: stake £3.00, +£2.94
-- Sedgefield 22nd Dec 13:15 (place, runner 77352429) | Racing In-Running Place Lag, real speed | in 2.50 | out held to the result | to the result | +£2.94 | market would have taken £3 | bank: not staked (same bet as Racing In-Running Place Lag (each bet counted once))
-- Sedgefield 22nd Dec 13:45 (place, runner 59662) | Racing In-Running Place Lag, real speed | in 3.00 | out held to the result | to the result | +£14.70 | market would have taken £15 | bank: stake £5.65, +£5.53
-- Sedgefield 22nd Dec 13:45 (other place, runner 69174813) | Racing In-Running Place Lag, real speed | in 1.96 | out held to the result | to the result | +£1.96 | market would have taken £2 | bank: stake £2.00, +£1.96
-- Sedgefield 22nd Dec 13:45 (other place, runner 827902) | Racing In-Running Place Lag, real speed | in 2.14 | out held to the result | to the result | +£1.64 | market would have taken £2 | bank: stake £1.67, +£1.64
-- Sedgefield 22nd Dec 13:45 (other place, runner 59662) | Racing In-Running Place Lag | in 3.00 | out held to the result | to the result | +£1.64 | market would have taken £2 | bank: stake £1.67, +£1.64
-- Sedgefield 22nd Dec 13:45 (other place, runner 69174813) | Racing In-Running Place Lag | in 1.96 | out held to the result | to the result | +£1.96 | market would have taken £2 | bank: not staked (same bet as Racing In-Running Place Lag, real speed (each bet counted once))
-- Sedgefield 22nd Dec 13:45 (other place, runner 827902) | Racing In-Running Place Lag | in 2.14 | out held to the result | to the result | +£1.64 | market would have taken £2 | bank: not staked (same bet as Racing In-Running Place Lag, real speed (each bet counted once))
-- Lingfield 22nd Dec 14:00 (other place, runner 42080618) | Racing In-Running Place Lag, real speed | in 4.00 | out held to the result | to the result | +£7.84 | market would have taken £8 | bank: stake £3.76, +£3.69
-- Lingfield 22nd Dec 14:00 (other place, runner 7556726) | Racing In-Running Place Lag, real speed | in 3.00 | out held to the result | to the result | -£8.02 | market would have taken £4 | bank: stake £4.01, -£8.02
-- Lingfield 14:00 (other place, runner 42080618) | Racing In-Running Place Lag | in 4.00 | out held to the result | to the result | +£7.84 | market would have taken £8 | bank: not staked (same bet as Racing In-Running Place Lag, real speed (each bet counted once))
-- Lingfield 14:00 (other place, runner 7556726) | Racing In-Running Place Lag | in 3.00 | out held to the result | to the result | -£8.02 | market would have taken £4 | bank: not staked (same bet as Racing In-Running Place Lag, real speed (each bet counted once))
-- Lingfield 22nd Dec 14:30 (place, runner 76678361) | Racing In-Running Place Lag, real speed | in 2.92 | out held to the result | to the result | -£1.92 | market would have taken £1 | bank: stake £1.00, -£1.92
-- Lingfield 14:30 (place, runner 76678361) | Racing In-Running Place Lag | in 2.92 | out held to the result | to the result | -£1.92 | market would have taken £1 | bank: not staked (same bet as Racing In-Running Place Lag, real speed (each bet counted once))
-- Lingfield 15:00 (other place, runner 35882693) | Racing In-Running Place Lag | in 3.25 | out held to the result | to the result | -£7.70 | market would have taken £3 | bank: stake £3.42, -£7.70
-- Lingfield 22nd Dec 15:00 (other place, runner 35882693) | Racing In-Running Place Lag, real speed | in 3.25 | out held to the result | to the result | -£7.70 | market would have taken £3 | bank: not staked (same bet as Racing In-Running Place Lag (each bet counted once))
-- Sedgefield 15:15 (place, runner 37041942) | Racing In-Running Place Lag | in 4.60 | out held to the result | to the result | -£11.52 | market would have taken £3 | bank: stake £3.15, -£11.34
-- Sedgefield 15:15 (place, runner 106484420) | Racing In-Running Place Lag | in 4.00 | out held to the result | to the result | +£5.00 | market would have taken £5 | bank: not staked (rule 39c: 2% of the bank already at risk on this game)
-- Sedgefield 22nd Dec 15:15 (other place, runner 106484421) | Racing In-Running Place Lag, real speed | in 2.70 | out held to the result | to the result | -£10.20 | market would have taken £6 | bank: stake £6.00, -£10.20
-- Sedgefield 22nd Dec 15:15 (place, runner 37041942) | Racing In-Running Place Lag, real speed | in 4.60 | out held to the result | to the result | -£11.52 | market would have taken £3 | bank: not staked (same bet as Racing In-Running Place Lag (each bet counted once))
-- Sedgefield 22nd Dec 15:15 (place, runner 106484420) | Racing In-Running Place Lag, real speed | in 4.00 | out held to the result | to the result | +£4.00 | market would have taken £4 | bank: not staked (rule 39c: 2% of the bank already at risk on this game)
-- Sedgefield 22nd Dec 15:15 (place, runner 98322012) | Racing In-Running Place Lag, real speed | in 3.00 | out held to the result | to the result | +£3.56 | market would have taken £4 | bank: not staked (rule 39c: 2% of the bank already at risk on this game)
-- Lingfield 15:30 (place, runner 96728973) | Racing In-Running Place Lag | in 3.85 | out held to the result | to the result | +£5.45 | market would have taken £6 | bank: stake £3.95, +£3.87
-- Lingfield 22nd Dec 15:30 (place, runner 96728973) | Racing In-Running Place Lag, real speed | in 3.85 | out held to the result | to the result | +£5.45 | market would have taken £6 | bank: not staked (same bet as Racing In-Running Place Lag (each bet counted once))
-- Basaksehir v Bursaspor | Staged First Goal | in 1.55 | out 1.61 | 4 min | -£0.56 | market would have taken £225 | exit retried: +£0.16 against the price just before the suspension | bank: stake £11.08, -£0.37
-- Asyut Petroleum v ENPPI | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 2.13 | out held to the result (plan rule) | to the final whistle | +£55.37 | market would have taken £164 | bank: stake £11.04, +£12.23
-- Wolverhampton 22nd Dec 17:00 (place, runner 37598182) | Racing In-Running Place Lag | in 2.64 | out held to the result | to the result | +£0.98 | market would have taken £1 | bank: stake £1.00, +£0.98
-- Wolverhampton 22nd Dec 17:00 (place, runner 78354497) | Racing In-Running Place Lag | in 4.70 | out held to the result | to the result | +£1.96 | market would have taken £2 | bank: stake £2.00, +£1.96
-- Wolverhampton 22nd Dec 17:00 (other place, runner 59965) | Racing In-Running Place Lag | in 3.50 | out held to the result | to the result | +£2.94 | market would have taken £3 | bank: stake £3.00, +£2.94
-- Wolverhampton 22nd Dec 17:00 (place, runner 37598182) | Racing In-Running Place Lag, real speed | in 2.64 | out held to the result | to the result | +£0.98 | market would have taken £1 | bank: not staked (same bet as Racing In-Running Place Lag (each bet counted once))
-- Wolverhampton 22nd Dec 17:00 (other place, runner 59965) | Racing In-Running Place Lag, real speed | in 3.50 | out held to the result | to the result | +£2.94 | market would have taken £3 | bank: not staked (same bet as Racing In-Running Place Lag (each bet counted once))
-Today in the bank: 18 bets, +£2.03 (each bet once, settled by Betfair, after commission; the bank's day +£2.03).
-At the plans' measuring stakes (not money; both racing copies listed): 32 counted trades, +£74.45, 22 won, worst -£11.52.
-- Half-Time 0-0 Over 0.5 and 1.5 (10k floor): 1 today, +£55.37 at its measuring stake
-- Half-Time 1-1 Home Favourite Over 2.5 (10k floor): 1 today, +£9.80 at its measuring stake
-- Racing In-Running Place Lag, real speed: 15 today, +£6.65 at its measuring stake
-- Racing In-Running Place Lag: 14 today, +£3.19 at its measuring stake
-- Staged First Goal: 1 today, -£0.56 at its measuring stake
+Nightly Trading email: none needed last night (2026-12-23 03:40 UTC, trading not stopped).
 
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
 - Konyaspor v Umraniyespor | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.20 | out held to the result (plan rule) | to the final whistle | +£9.80 | market would have taken £327 | bank: stake £11.23, +£2.20
@@ -134,9 +93,9 @@ Plans (trades of 100 | profit per game | win rate | worst loss):
 - Lay Under 2.5 Out At 60: 11 of 100 | -£2.26 a game | 45% | worst -£32.14 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 11 of 30, days 5 of 5; no clear honest replay, so it still needs the full 100: 11 of 100
 - Racing In-Running Place Lag: 100 of 100 | +£0.77 a game | 65% | worst -£49.98 | new gate (33): honest past replay: clear; live honest paper: 178 of 30, days 7 of 5; **Ready for Peter's decision**
 - Racing In-Running Place Lag, real speed: 79 of 100 | +£1.24 a game | 65% | worst -£49.99 | new gate (33): honest past replay: none; live honest paper: 79 of 30, days 3 of 5; no clear honest replay, so it still needs the full 100: 79 of 100
-- WATCHING, needs every goal with its side: Home Gains, Serie A Home Lay 4.0-4.9, Back Favourite Out At 60, Back Over 2.5 At 30 When 1-0 (waits for the game), Lay The Draw At 25 When 0-0 With A Favourite (waits for the game), Back The Home Favourite When It Leads 1-0 At 30 (waits for the game), Back Over 2.5 At 65 When 1-1, Lay Over 3.5 At 65 When Away Leads 2-1, Second-Half Goal Over 0.5 At 60 From 1.48, Back The Away Outsider At 15 When 0-0 Home Favourite (that reading agrees 94.2% of 69 new-subscription games, needs above 95%)
-- WATCHING, needs every goal with its side and goals so far at a minute: Second-Half Goal Over 0.5 At 60, Late Goal 80 Next Line, Back The Draw At 80 When 2-2 (that reading agrees 94.2% of 69 new-subscription games, needs above 95%)
-- WATCHING, needs goals so far at a minute: Late Goal 78 (that reading rule 39 book: own return -10.6 per £100, rolling -12.1)
+- WATCHING, needs every goal with its side: Home Gains, Serie A Home Lay 4.0-4.9, Back Favourite Out At 60, Back Over 2.5 At 30 When 1-0 (waits for the game), Lay The Draw At 25 When 0-0 With A Favourite (waits for the game), Back The Home Favourite When It Leads 1-0 At 30 (waits for the game), Back Over 2.5 At 65 When 1-1, Lay Over 3.5 At 65 When Away Leads 2-1, Second-Half Goal Over 0.5 At 60 From 1.48, Back The Away Outsider At 15 When 0-0 Home Favourite (that reading agrees 94.8% of 77 new-subscription games, needs above 95%)
+- WATCHING, needs every goal with its side and goals so far at a minute: Second-Half Goal Over 0.5 At 60, Late Goal 80 Next Line, Back The Draw At 80 When 2-2 (that reading agrees 94.8% of 77 new-subscription games, needs above 95%)
+- WATCHING, needs goals so far at a minute: Late Goal 78 (that reading rule 39 book: own return -11.1 per £100, rolling -15.1)
 - WATCHING, needs the first goal: Lay Correct Score 0-0 (that reading rule 39 book: no forward record yet)
 - WATCHING, needs the half-time score with sides and goals so far at a minute: Second-Half Goals After 55 (that reading rule 39 book: own return -44.2 per £100)
 - WAITING, engine not built: Racing Pre-Off Scalp, Racing Back-To-Lay Front-Runner, Tennis Back The Break-Down Server, Live Judgement Fixed Rule
@@ -184,30 +143,32 @@ Trades a week, date to 30 (new gate) and date to 100 (forward once a plan has 7 
 Each plan, forward since 13 Dec (each trade once; flat £50 measuring stake; the money book is capped by rule 39):
 - Back The Away Outsider At 15 When 0-0 Home Favourite [COUNTED]: wins 1, losses 4; won £321.59, lost £139.64; needs 10%, running at 20%
 - Half-Time 0-0 Over 0.5 and 1.5 [COUNTED]: wins 13, losses 9; won £324.87, lost £186.75; needs 45%, running at 59%
-- Half-Time 0-0 Over 0.5 and 1.5 (10k floor) [COUNTED]: wins 27, losses 15; won £432.54, lost £311.85; needs 56%, running at 64%
-- Half-Time 1-1 Home Favourite Over 2.5 (10k floor) [COUNTED]: wins 9, losses 1; won £97.02, lost £50.00; needs 82%, running at 90%
-- Racing In-Running Place Lag [COUNTED]: wins 105, losses 55; won £559.65, lost £444.95; needs 60%, running at 66%
-- Racing In-Running Place Lag, real speed [COUNTED]: wins 39, losses 20; won £245.31, lost £155.80; needs 55%, running at 66%
-- Staged First Goal [COUNTED]: wins 43, losses 33; won £270.47, lost £158.40; needs 43%, running at 57%
+- Half-Time 0-0 Over 0.5 and 1.5 (10k floor) [COUNTED]: wins 29, losses 15; won £501.41, lost £311.85; needs 55%, running at 66%
+- Half-Time 1-1 Home Favourite Over 2.5 (10k floor) [COUNTED]: wins 10, losses 1; won £106.80, lost £50.00; needs 82%, running at 91%
+- Racing In-Running Place Lag [COUNTED]: wins 117, losses 62; won £602.55, lost £482.98; needs 60%, running at 65%
+- Racing In-Running Place Lag, real speed [COUNTED]: wins 51, losses 28; won £302.43, lost £204.40; needs 55%, running at 65%
+- Staged First Goal [COUNTED]: wins 48, losses 34; won £300.00, lost £159.12; needs 43%, running at 59%
 - Under 1.5 Time Decay Scalp [COUNTED]: wins 8, losses 2; won £72.96, lost £67.92; needs 79%, running at 80%
-- Back Favourite Out At 60 [WATCH]: wins 9, losses 14; won £106.20, lost £161.14; needs 49%, running at 39%
+- Back Favourite Out At 60 [WATCH]: wins 9, losses 16; won £106.20, lost £196.48; needs 51%, running at 36%
 - Back Favourite Trade First Goal [WATCH]: wins 14, losses 32; won £150.08, lost £461.44; needs 57%, running at 30%
-- Back Over 2.5 At 65 When 1-1 [WATCH]: wins 4, losses 7; won £96.04, lost £350.00; needs 68%, running at 36%
-- Back Over 2.5 Early Trade First Goal [WATCH]: wins 39, losses 42; won £424.71, lost £551.04; needs 55%, running at 48%
+- Back Over 2.5 At 65 When 1-1 [WATCH]: wins 5, losses 8; won £124.45, lost £400.00; needs 67%, running at 38%
+- Back Over 2.5 Early Trade First Goal [WATCH]: wins 39, losses 44; won £424.71, lost £573.32; needs 54%, running at 46%
 - Half-Time 0-2 Home Favourite Over 3.5 [WATCH]: wins 0, losses 2; won £0.00, lost £100.00; needs 100%, running at 0%
 - Half-Time 0-2 Home Favourite Over 3.5 (10k floor) [WATCH]: wins 0, losses 2; won £0.00, lost £100.00; needs 100%, running at 0%
 - Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time) [WATCH]: wins 0, losses 2; won £0.00, lost £100.00; needs 100%, running at 0%
 - Half-Time 1-1 Home Favourite Over 2.5 [WATCH]: wins 4, losses 1; won £41.16, lost £50.00; needs 83%, running at 80%
 - Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) [WATCH]: wins 4, losses 1; won £41.16, lost £50.00; needs 83%, running at 80%
 - Home Gains [WATCH]: wins 7, losses 13; won £85.26, lost £242.06; needs 60%, running at 35%
-- Late Goal 78 [WATCH]: wins 25, losses 43; won £982.50, lost £1,308.49; needs 44%, running at 37%
-- Late Goal 80 Next Line [WATCH]: wins 15, losses 28; won £904.05, lost £1,088.64; needs 39%, running at 35%
-- Lay Over 3.5 At 65 When Away Leads 2-1 [WATCH]: wins 1, losses 0; won £49.00, lost £0.00; needs 0%, running at 100%
+- Late Goal 78 [WATCH]: wins 26, losses 45; won £1,016.60, lost £1,358.55; needs 44%, running at 37%
+- Late Goal 80 Next Line [WATCH]: wins 15, losses 29; won £904.05, lost £1,105.77; needs 39%, running at 34%
+- Lay Over 3.5 At 65 When Away Leads 2-1 [WATCH]: wins 1, losses 1; won £49.00, lost £25.50; needs 34%, running at 50%
+- Lay The Draw At 25 When 0-0 With A Favourite (waits for the game) [WATCH]: wins 1, losses 0; won £19.34, lost £0.00; needs 0%, running at 100%
 - Lay The Draw Out On Favourite Goal [WATCH]: wins 6, losses 26; won £79.32, lost £335.66; needs 49%, running at 19%
-- Lay Under 2.5 Out At 60 [WATCH]: wins 5, losses 7; won £67.25, lost £117.25; needs 55%, running at 42%
-- Second-Half Goal Over 0.5 At 60 [WATCH]: wins 10, losses 9; won £210.70, lost £198.81; needs 51%, running at 53%
+- Lay Under 2.5 Out At 60 [WATCH]: wins 6, losses 7; won £76.80, lost £117.25; needs 57%, running at 46%
+- Second-Half Goal Over 0.5 At 60 [WATCH]: wins 10, losses 10; won £210.70, lost £201.10; needs 49%, running at 50%
+- Second-Half Goal Over 0.5 At 60 From 1.48 [WATCH]: wins 0, losses 1; won £0.00, lost £2.26; needs 100%, running at 0%
 - Second-Half Goals After 55 [WATCH]: wins 2, losses 7; won £74.48, lost £228.69; needs 47%, running at 22%
-- Staged Over 2.5 At 10-20-30 [WATCH]: wins 14, losses 12; won £41.44, lost £49.80; needs 58%, running at 54%
+- Staged Over 2.5 At 10-20-30 [WATCH]: wins 16, losses 13; won £46.40, lost £52.39; needs 58%, running at 55%
 
 BANK 2026-12-23, at the start of the day: £1,140.99 (yesterday +£17.05), high-water £1,140.99, worst drawdown £76.82 (7.6%); trading: Home Gains 1.0%, Staged First Goal 2.0%, Half-Time 0-2 Home Favourite Over 3.5 1.0%, Half-Time 1-1 Home Favourite Over 2.5 1.0%, Serie A Home Lay 4.0-4.9 1.0%, Half-Time 0-0 Over 0.5 and 1.5 1.0%, Back Favourite Out At 60 1.0%, Second-Half Goals After 55 1.0%, Late Goal 78 1.0%, Half-Time 0-2 Home Favourite Over 3.5 (10k floor) 1.0%, Half-Time 1-1 Home Favourite Over 2.5 (10k floor) 1.0%, Half-Time 0-0 Over 0.5 and 1.5 (10k floor) 1.5%, Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) 1.0%, Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time) 1.0%, Back Over 2.5 Early Trade First Goal 1.0%, Under 1.5 Time Decay Scalp 1.0%, Staged Over 2.5 At 10-20-30 1.0%, Lay Under 2.5 Out At 60 1.0%, Racing In-Running Place Lag 2.0%, Racing In-Running Place Lag, real speed 1.0%, Second-Half Goal Over 0.5 At 60 1.0%, Back Over 2.5 At 30 When 1-0 (waits for the game) 1.0%, Late Goal 80 Next Line 1.0%, Lay The Draw At 25 When 0-0 With A Favourite (waits for the game) 1.0%, Back The Home Favourite When It Leads 1-0 At 30 (waits for the game) 1.0%, Back The Draw At 80 When 2-2 1.0%, Back Over 2.5 At 65 When 1-1 1.0%, Lay Over 3.5 At 65 When Away Leads 2-1 1.0%, Second-Half Goal Over 0.5 At 60 From 1.48 1.0%, Lay Correct Score 0-0 1.0%, Back The Away Outsider At 15 When 0-0 Home Favourite 1.0%; resting: none; stepped up: Staged First Goal x2, Half-Time 0-0 Over 0.5 and 1.5 (10k floor) x1, Racing In-Running Place Lag x2
 TRAINING GROUND (replay, never counts toward the 100): 25 plans replayed, tape 41 days (2026-11-02 to 2026-12-13); history 93 months. Best three waiting plans by replay: Second-Half Goal Over 0.5 At 60 93 trades +£3.31 a trade (one-second tape); Back Over 2.5 At 30 When 1-0 (waits for the game) 43 trades +£2.57 a trade (one-second tape); Late Goal 80 Next Line 97 trades +£0.03 a trade (one-second tape). Table: gym/out/table.md.
@@ -216,22 +177,22 @@ Proposed: nothing (tonight's lesson is about the exit, not a market, and any new
 
 ---
 
-Goal detector (836: Betfair's own settlements first): the gate counts qualifying games (£20,000+ matched) recorded under the new subscriptions (from 14 Dec): 69 of the 100 needed so far, agreeing 94.2%; the 100 are expected by 2026-12-25 at about 19.3 a day, but the same kind of game on the tape before (lines recorded) agrees 88.4% of 233, so at today's accuracy the gate stays shut. In-play plans that need every goal: WATCHING, NOT TRADING until above 95% (the half-time-only plans have their own gate, see the top).
-Beside it (not the gate): every recorded match 72.5% of 7,602 (2026-11-02 to 2026-12-21; before 836 69.1%); matches with the goals lines' own definitions recorded 85.2% of 2,386; correct score alone 74.7%.
-Where it disagrees (every match): missed goal(s) 1085; goal given to wrong side 620; extra goal(s) 320; settlement inconsistent 60; half-time split wrong 8.
+Goal detector (836: Betfair's own settlements first): the gate counts qualifying games (£20,000+ matched) recorded under the new subscriptions (from 14 Dec): 77 of the 100 needed so far, agreeing 94.8%; the 100 are expected by 2026-12-25 at about 21.9 a day, but the same kind of game on the tape before (lines recorded) agrees 88.4% of 233, so at today's accuracy the gate stays shut. In-play plans that need every goal: WATCHING, NOT TRADING until above 95% (the half-time-only plans have their own gate, see the top).
+Beside it (not the gate): every recorded match 72.7% of 7,676 (2026-11-02 to 2026-12-22; before 836 69.2%); matches with the goals lines' own definitions recorded 85.5% of 2,459; correct score alone 75.0%.
+Where it disagrees (every match): missed goal(s) 1086; goal given to wrong side 623; extra goal(s) 320; settlement inconsistent 60; half-time split wrong 8.
 During play (replayed second by second as the trader sees it, 2026-12-09 to 2026-12-13 (12-12 tape missing)): a goal shown CONFIRMED that was not there in 5 of 40 games; a real goal is shown CONFIRMED a median 26 s after Betfair suspends (PENDING from the first second).
 
-Goal gate by what each plan needs (837, measured 2026-12-22 05:47 UTC, days 2026-12-03 to 2026-12-21; the gate itself is unchanged: no in-play plan trades until (d) is above 95% on 100+ new-subscription qualifying games):
+Goal gate by what each plan needs (837, measured 2026-12-23 05:37 UTC, days 2026-12-03 to 2026-12-22; the gate itself is unchanged: no in-play plan trades until (d) is above 95% on 100+ new-subscription qualifying games):
 
 | reading, against Betfair settlement | all lines | £20k+ | new-sub | new-sub £20k+ |
 |---|---|---|---|---|
-| (a) number of goals | 95.0% of 1740 | 95.3% of 233 | 98.8% of 645 | 98.6% of 69 |
-| (a) number + each goal in the right 15-min band | 91.4% of 1740 | 93.6% of 233 | 98.0% of 645 | 98.6% of 69 |
-| (b) first goal seen (within 2 min of Betfair) | 93.8% of 1617 | 95.5% of 223 | 98.2% of 595 | 100.0% of 67 |
-| (b) shown as CONFIRMED, seconds after Betfair suspends (median / 90%) | 22.9 / 103.5 | 22.6 / 106.9 | 22.6 / 60.0 | 22.4 / 28.6 |
-| (b) false first goal (shown, not there) | 98 of 1740 | 10 of 233 | 9 of 645 | 0 of 69 |
-| (c) half-time score with sides | 97.9% of 1735 | 99.6% of 231 | 99.8% of 645 | 100.0% of 69 |
-| (d) full score with sides, every goal by half (the gate) | 82.8% of 1740 | 88.4% of 233 | 92.1% of 645 | 94.2% of 69 |
+| (a) number of goals | 95.0% of 1740 | 95.3% of 233 | 98.9% of 718 | 98.7% of 77 |
+| (a) number + each goal in the right 15-min band | 91.4% of 1740 | 93.6% of 233 | 98.1% of 718 | 98.7% of 77 |
+| (b) first goal seen (within 2 min of Betfair) | 93.8% of 1617 | 95.5% of 223 | 98.3% of 663 | 100.0% of 75 |
+| (b) shown as CONFIRMED, seconds after Betfair suspends (median / 90%) | 22.9 / 103.5 | 22.6 / 106.9 | 22.6 / 60.0 | 22.4 / 28.2 |
+| (b) false first goal (shown, not there) | 98 of 1740 | 10 of 233 | 9 of 718 | 0 of 77 |
+| (c) half-time score with sides | 97.9% of 1735 | 99.6% of 231 | 99.9% of 718 | 100.0% of 77 |
+| (d) full score with sides, every goal by half (the gate) | 82.8% of 1740 | 88.4% of 233 | 92.5% of 718 | 94.8% of 77 |
 
 | plan | entry needs | exit needs | depends on | that reading, £20k+ games |
 |---|---|---|---|---|
