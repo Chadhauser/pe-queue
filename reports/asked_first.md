@@ -1,6 +1,6 @@
 BROKEN NOW: season810 (last output 5 days ago (limit 1800 min))
-As of 23 Dec 09:10 UK. The asker checks 123 things every 5 min, plus 68 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 1.8 GB at 09:03Z; biggest process 3.8 GB (python3, killed) at 08:34Z; kills: 0 server-wide, 11 inside a capped box (last 08:52Z python3 2.2 GB in its box); swap 3.8 GB. Research is capped at 10 GB (order 741).
+As of 23 Dec 09:29 UK. The asker checks 123 things every 5 min, plus 68 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 1.8 GB at 09:03Z; biggest process 3.8 GB (python3, killed) at 08:34Z; kills: 0 server-wide, 11 inside a capped box (last 08:52Z python3 2.2 GB in its box); swap 4.0 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 4 breakdowns (0 critical, 4 minor; 4 false alarms closed as idle). Minutes of data lost: Betfair stream ?, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book ?, live events 1, ESPN facts 0. Slowest fix: judge832 3 h 13 min. Missed target: judge832 (noticed after 192.5 min (target 30); fixed after 193.8 min (target 60)).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): backtest_idea, backtest_target, brain_stats, espn, gs2b, lineups_out, xgstats.
 Daily (the last line of each day; today updates every pass):
@@ -23,17 +23,16 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- input:9e23f5a526 [first seen 22 Dec 08:09, new]: breaks.md 2026-12-22T07:59: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba). Tried: nothing yet. Next: the money path: escalated once to Peter (rule 770), never touched.
 - input:95161e2935 [first seen 23 Dec 08:19, new]: breaks.md 2026-12-23T08:10: ONE-PLACER CHECK FAILED - order-sending call in /tmp/old906/placer.py (line 54: Betfair operation in a URL). Tried: nothing yet. Next: the money path: escalated once to Peter (rule 770), never touched.
 - input:90b5af3c93 [first seen 23 Dec 08:19, new]: breaks.md 2026-12-23T08:10: order-sending call in /tmp/planted906_placer.py (line 54: Betfair operation in a URL). Tried: nothing yet. Next: the money path: escalated once to Peter (rule 770), never touched.
 - input:35e20d3227 [first seen 23 Dec 08:19, new]: breaks.md 2026-12-23T08:10: /root/pe-real/placer.py changed since it was approved (sha256 208795a80b93 vs 6106b13067ba). Tried: nothing yet. Next: the money path: escalated once to Peter (rule 770), never touched.
 - 1 escalated earlier and asked once (not repeated): see watch.failures (python3 /root/pe-watchman/ledger.py show)
 
 NEXT 3 HOURS
-- football: 18 events start (first 09:30). Recorded now, of those inside each feed's window: fast stream 14/14; order book 15/15; extra market types 9/9
-- tennis: 33 events start (first 09:12). Recorded now, of those inside each feed's window: tennis prices 33/33
-- In play now (football match odds): fast stream 6/6; order book 6/6
-- For information (they do not list every match): Smarkets 0/18; Matchbook 5/18; live facts 9/9
+- football: 21 events start (first 09:30). Recorded now, of those inside each feed's window: fast stream 14/14; order book 18/18; extra market types 9/9
+- tennis: 27 events start (first 09:32). Recorded now, of those inside each feed's window: tennis prices 27/27
+- In play now (football match odds): fast stream 5/5; order book 5/5
+- For information (they do not list every match): Smarkets 0/21; Matchbook 8/21; live facts 10/10
 - Kick-offs in the last 3 h: 8 of 8 football matches had a stream price at the off (7 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
@@ -41,7 +40,7 @@ DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 
 - 20 Dec: 165 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 21 Dec: 86 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 22 Dec: 75 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
-- 23 Dec: 10 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 23 Dec: 13 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - The asker may restart the dry runner only while it is proved dry: yes (switch off, supervisor runs only t1_live.py, which locks itself to dry; every placer call in it is dry).
 
 FIRE DRILL 2026-W52 (three things frozen on purpose; targets critical: noticed 5, first fix 10 min; minor: noticed 30, fixed 60)
@@ -49,5 +48,5 @@ FIRE DRILL 2026-W52 (three things frozen on purpose; targets critical: noticed 5
 - bookrec (critical): frozen 05:09:22, noticed +2.5 min, first fix +2.7 min, fixed +3.5 min: PASS
 - mbvol (minor): frozen 05:09:22, noticed +15.8 min, first fix +16.0 min, fixed +19.8 min: PASS
 
-Checks: database 84/100 connections, up since 22 Dec 05:50; disk 390 GB free; memory 3.5 GB free; clock synced yes (+0.7 s v Betfair); Betfair login 07:38.
-Watchman/breaks lines read this pass: 4; open; open; open; open
+Checks: database 78/100 connections, up since 22 Dec 05:50; disk 386 GB free; memory 4.7 GB free; clock synced yes (+0.7 s v Betfair); Betfair login 07:38.
+Watchman/breaks lines read this pass: 6; open; open; open; open; open; open
