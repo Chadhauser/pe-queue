@@ -6,22 +6,27 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 
 **Bottom line (14:26 UK):** Al Jabalain 1 Al-Adalh 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 3.81-2.64. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 1-0 (+1 side unknown), it is 1-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 90 to 90 are void.
 
-### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading; BOTH WAYS no reading -> no trade: the price is fair (14:25 UK, minute 90)
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (14:26 UK, minute 98)
 **Score:** Al Jabalain 1 Al-Adalh 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total quiet 2% (the price says ?); Al Jabalain no reading 1% (price ?); Al-Adalh no reading 1% (price ?). Reading 157 seconds old.
-**Fair price v market:** Al Jabalain 8% v ?, draw 89% v ?, Al-Adalh 3% v ?; over 2.5 goals 12% v ?
+**Goal signal:** no fresh reading for this game (newest 222 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Al Jabalain 0% v ?, draw 100% v ?, Al-Adalh 0% v ?; over 2.5 goals 0% v ?
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Al Jabalain 0.00, Al-Adalh 0.00 (score 1-1; the market's prices summed to 3.81 and 2.64 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.96.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.96.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 98' ? v ? (1-1); 90' 2% v ?
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 157 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 98' ? v ? (1-1)
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 330 of 436 games agreed, strong). Facts: minute 98 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 222 s old). NO TRADE: missing the goal reading (222 s old, must be under 180 s).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 21 s old, limit 15 s).
+- 910 READINGS: no reading (score feed stale (227 s)).
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading; BOTH WAYS no reading -> no trade: the price is fair (14:25 UK, minute 90)
+**Score:** Al Jabalain 1 Al-Adalh 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 2% (the price says ?); Al Jabalain no reading 1% (price ?); Al-Adalh no reading 1% (price ?). Reading 157 seconds old.
+**Fair price v market:** Al Jabalain 8% v ?, draw 89% v ?, Al-Adalh 3% v ?; over 2.5 goals 12% v ?
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; SCORE CORRECTED from Betfair's Correct Score: Al Jabalain 1-1 Al-Adalh (we showed 1-0 (+1 side unknown)); SCORE WAS WRONG HERE: readings and shadow trades from minute 90 to 90 are void (14:24 UK, minute 90)
 **Score:** Al Jabalain 1 Al-Adalh 1 (confirmed by Betfair's Correct Score and its goal-line markets)
