@@ -4,13 +4,13 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:35 UK):** Stranraer 4 Annan 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes)). Our expected goals 0.66-0.35, the market's 0.47-0.21. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 2-3, it is 4-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 18 to 42 are void. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 99% against the market's 10%; our fair price for the draw is 0% against the market's 18%; our fair price for the away is 0% against the market's 72%).
+**Bottom line (20:40 UK):** Stranraer 4 Annan 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes)). Our expected goals 0.66-0.35, the market's 0.47-0.21. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 2-3, it is 4-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 18 to 42 are void. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 99% against the market's 10%; our fair price for the draw is 0% against the market's 19%; our fair price for the away is 0% against the market's 71%).
 
-### WHAT CHANGED: HALF-TIME Stranraer 4-1 Annan (20:35 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:40 UK, minute 45)
 **Score:** Stranraer 4 Annan 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 99% against the market's 10%; our fair price for the draw is 0% against the market's 18%; our fair price for the away is 0% against the market's 72%).
-**Goal signal:** no fresh reading for this game (newest 76 seconds old); the price says ? for the next 10 minutes.
-**Fair price v market:** Stranraer 99% v 10%, draw 0% v 18%, Annan 0% v 72%
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 99% against the market's 10%; our fair price for the draw is 0% against the market's 19%; our fair price for the away is 0% against the market's 71%).
+**Goal signal:** no fresh reading for this game (newest 111 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Stranraer 99% v 10%, draw 0% v 19%, Annan 0% v 71%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Stranraer 0.66, Annan 0.35 (score 4-1; the market's prices summed to 0.47 and 0.21 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.02.
@@ -19,10 +19,15 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 43' 14% v ? (4-1); 45' ? v ?
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (76 s old, must be under 180 s) (rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (111 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (half time or finished).
+
+### WHAT CHANGED: HALF-TIME Stranraer 4-1 Annan (20:35 UK, minute 45)
+**Score:** Stranraer 4 Annan 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 99% against the market's 10%; our fair price for the draw is 0% against the market's 18%; our fair price for the away is 0% against the market's 72%).
+**Goal signal:** no fresh reading for this game (newest 76 seconds old); the price says ? for the next 10 minutes.
 
 ### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Stranraer 4-1 Annan (we showed 2-3); SCORE WAS WRONG HERE: readings and shadow trades from minute 18 to 42 are void (20:31 UK, minute 42)
 **Score:** Stranraer 4 Annan 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
