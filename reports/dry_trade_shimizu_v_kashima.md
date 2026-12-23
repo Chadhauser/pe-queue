@@ -4,26 +4,42 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (10:30 UK):** Shimizu 0 Kashima 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.01-0.02, the market's 0.24-0.43. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.44. Both ways now: no reading.
+**Bottom line (10:34 UK):** Shimizu 0 Kashima 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.01-0.02, the market's 0.30-0.55. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.44. Both ways now: no-goal side on.
+
+### WHAT CHANGED: BOTH WAYS no reading -> no-goal side on (10:34 UK, minute 31)
+**Score:** Shimizu 0 Kashima 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 16% (the price says 23%); Shimizu quiet 5% (price 8%); Kashima quiet 11% (price 15%). Reading 180 seconds old.
+**Fair price v market:** Shimizu 20% v 14%, draw 33% v 30%, Kashima 47% v 56%; over 0.5 goals 81% v 84%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Shimizu 0.01, Kashima 0.02 (score 0-0; the market's prices summed to 0.30 and 0.55 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.72.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 6.40, £50.00. Game total -£0.44.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£2.45 a minute over the last 5 (8 ticks, 8.00 to 6.40); a goal would have cost -£50.00. The goal side lost £0.33 a minute in drift; a goal would have paid +£7.84. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£1.51 a minute over the last 5 (17 ticks, 2.54 to 2.20); a goal would have cost -£30.16. The goal side lost £1.03 a minute in drift; a goal would have paid +£18.78. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- the draw (back it / lay it): no goal paid +£0.59 a minute over the last 5 (4 ticks, 3.55 to 3.35); a goal would have cost -£20.93 (reopened price from our fair price). The goal side lost £0.77 a minute in drift; a goal would have paid +£20.92. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 33 times in 100; the market says 23%; we say 16%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 33' ? v 24% (0-0); 34' ? v 24%
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (180 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 174 s old, limit 15 s).
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (10:32 UK, minute 32)
+**Score:** Shimizu 0 Kashima 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 221 seconds old); the price says 25% for the next 10 minutes.
+**Fair price v market:** Shimizu 20% v 14%, draw 33% v 29%, Kashima 47% v 57%; over 0.5 goals 81% v 85%
+
+### WHAT CHANGED: BOTH WAYS no reading -> no-goal side on (10:31 UK, minute 29)
+**Score:** Shimizu 0 Kashima 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 17% (the price says 25%); Shimizu quiet 5% (price 9%); Kashima quiet 12% (price 16%). Reading 162 seconds old.
+**Fair price v market:** Shimizu 20% v 14%, draw 32% v 29%, Kashima 48% v 57%; over 0.5 goals 82% v 87%
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (10:29 UK, minute 30)
 **Score:** Shimizu 0 Kashima 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 194 seconds old); the price says 25% for the next 10 minutes.
 **Fair price v market:** Shimizu 20% v 15%, draw 32% v 29%, Kashima 48% v 56%; over 0.5 goals 82% v 87%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Shimizu 0.01, Kashima 0.02 (score 0-0; the market's prices summed to 0.23 and 0.42 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.72.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 0.5 goals at 8.60 (reading changed), nothing matched. Game total -£0.44.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.76 a minute over the last 5 (7 ticks, 9.20 to 7.80); a goal would have cost -£50.00. The goal side lost £0.26 a minute in drift; a goal would have paid +£6.37. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.09 a minute over the last 5 (14 ticks, 2.80 to 2.52); a goal would have cost -£32.05. The goal side lost £0.65 a minute in drift; a goal would have paid +£17.32. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- the draw (back it / lay it): no goal paid +£0.55 a minute over the last 5 (4 ticks, 3.75 to 3.55); a goal would have cost +£2.68 (reopened price from our fair price). The goal side lost £0.57 a minute in drift; a goal would have paid -£2.03. Break-even: the no-goal side if a goal comes less than always in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 25%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 29' ? v 25% (0-0)
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (194 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no reading -> no-goal side on (10:28 UK, minute 26)
 **Score:** Shimizu 0 Kashima 0 (confirmed by Betfair's Correct Score and its goal-line markets)
