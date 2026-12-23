@@ -1,9 +1,11 @@
 # Dry trade: CF America (W) v Monterrey (W), Mexican Liga MX Femenil, kick-off 02:00 UK Wed 23 Dec 2026
 PAPER ONLY: nothing here places a bet. Betfair event 36463600; Betfair lists CF America (W) first (home); Betfair's listing gives no venue.
 How our expected goals is built (first version): every minute the goal signal gives the chance of a goal in the next 10 minutes and which side is likelier to score it; we turn that into goals per minute and add it up per team since kick-off. The market's figure is the same sum from the next goal line's price, spread over the minutes by the usual timing of goals. Not yet scored against real goals.
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.67.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.67.
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
+
+**Bottom line (02:08 UK):** CF America (W) 0 Monterrey (W) 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.00-0.00. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
 ### 01:58 UK, PRE-MATCH PAGE (kick-off 02:00)
 **Market:** CF America (W) back 1.52 / lay 1.54; The Draw back 5.20 / lay 5.40; Monterrey (W) back 6.00 / lay 6.60. Money matched on match odds £2,050; over 2.5 goals back 1.40 / lay 1.41, under 3.40 / 3.60, £280 matched.
