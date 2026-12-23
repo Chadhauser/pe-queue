@@ -4,46 +4,63 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:05 UK):** Olympiakos 1 AEK Athens 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.45-0.28, the market's 0.85-0.57. The live trader: 3 positions on this game (0 counted, the rest watching only), -£19.27 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£1.02. Both ways now: no reading.
+**Bottom line (19:07 UK):** Olympiakos 1 AEK Athens 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.47-0.30, the market's 0.87-0.58. The live trader: 3 positions on this game (0 counted, the rest watching only), -£22.86 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£1.02. Both ways now: goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.26 (19:07 UK, minute 47)
+**Score:** Olympiakos 1 AEK Athens 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 28% (the price says 30%); Olympiakos normal 16% (price 16%); AEK Athens normal 12% (price 13%). Reading 47 seconds old.
+**Fair price v market:** Olympiakos 74% v 73%, draw 20% v 20%, AEK Athens 7% v 7%; over 1.5 goals 74% v 79%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Olympiakos 0.47, AEK Athens 0.30 (score 1-0; the market's prices summed to 0.87 and 0.58 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.82.
+**What we did (the live trader's frozen plans, paper):** OPEN: Back The Home Favourite When It Leads 1-0 At 30 (waits for the game) on Olympiakos, in at 1.39; now +£0.36 if closed at the real price; OPEN: Back Over 2.5 At 30 When 1-0 (waits for the game) on Over 2.5 Goals, in at 1.59; now -£14.51 if closed at the real price
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** matched £50.00 backing over 1.5 goals at 1.26 (resting offer); open now -£0.39 at the real price. Game total +£1.02.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£0.20 a minute over the last 5 (1 ticks, 5.10 to 5.00); a goal would have cost -£50.00. The goal side lost £0.08 a minute in drift; a goal would have paid +£12.25. Break-even: the no-goal side if a goal comes less than 4 in 100 in 10 minutes, the goal side if more than 6 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.16 a minute over the last 5 (3 ticks, 1.88 to 1.85); a goal would have cost -£31.20. The goal side lost £0.09 a minute in drift; a goal would have paid +£35.78. Break-even: the no-goal side if a goal comes less than 5 in 100 in 10 minutes, the goal side if more than 2 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 4 times in 100; the market says 30%; we say 28%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 47 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 47 s old).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 0 (current score): back/lay 4.90/5.00 now, 5.10/5.20 5 minutes ago; one quiet minute +£0.39 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £35 at our resting price, £3 to take; should be 4.90 from the busy markets (behind by 0 steps).
+  - Correct score 2 - 0 (Olympiakos scores next): back/lay 5.10/5.30 now, 5.30/5.50 5 minutes ago; one quiet minute +£0.37 per £50 backed; a goal now -£19.11; gap 2 steps; money waiting £11 at our resting price, £18 to take; should be 5.48 from the busy markets (behind by 3 steps).
+  - Correct score 1 - 1 (AEK Athens scores next): back/lay 6.40/6.80 now, 6.20/6.60 5 minutes ago; one quiet minute -£0.29 per £50 backed; a goal now -£20.20; gap 2 steps; money waiting £46 at our resting price, £177 to take; should be 7.05 from the busy markets (behind by 2 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 18 placed, 13 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 16.50: +£11.72 on £47 (+25.1p per £1), quiet minute -£1.11, gap 3 steps, money £47, implied 12.94**
+    - **Goal Lines: back Over 4.5 at 16.00: +£6.34 on £30 (+21.3p per £1), quiet minute -£0.97, gap 4 steps, money £30, implied 12.94**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 5.30: +£5.71 on £50 (+11.4p per £1), quiet minute -£0.36, gap 2 steps, money £159, implied 4.68**
+    - **Correct Score: back Any Other Home Win at 21.00: +£5.66 on £21 (+26.9p per £1), quiet minute -£0.87, gap 2 steps, money £21, implied 16.24**
+    - **Asian Handicap: back Olympiakos -2.5 at 7.86: +£1.91 on £40 (+4.7p per £1), quiet minute -£0.45, gap 6 steps, money £40, implied 7.37**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.22: +£1.75 on £50 (+3.5p per £1), quiet minute -£0.45, gap 1 steps, money £173, implied 2.12**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 60.00: +£1.07 on £3 (+35.6p per £1), quiet minute +£0.00, gap 2 steps, money £3, implied 43.37**
+    - **AEK Athens +3: lay AEK Athens +3 at 1.14: +£0.59 on £50 (+1.2p per £1), quiet minute +£0.00, gap 4 steps, money £503, implied 1.16**
+    - **Match Odds: back AEK Athens at 13.50: +£0.46 on £50 (+0.9p per £1), quiet minute +£0.00, gap 1 steps, money £56, implied 13.13**
+    - Both teams to Score?: lay Yes at 2.00: -£0.03 on £2 (-1.1p per £1), quiet minute +£0.34, gap 1 steps, money £2, implied 2.00
+    - Olympiakos +2: lay Olympiakos +2 at 1.02: -£0.21 on £50 (-0.4p per £1), quiet minute +£0.00, gap 1 steps, money £1,000, implied 1.02
+    - Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.01: -£0.21 on £50 (-0.4p per £1), quiet minute -, gap - steps, money £1,944, implied 1.01
+  - Break-even, back Over 3.75 (Goal Lines): pays if a goal comes more than 2 in 100; the market says 28 in 100; we say 28 in 100.
+  - Break-even, back Over 2.75 (Goal Lines): pays if a goal comes more than 3 in 100; the market says 28 in 100; we say 28 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Over 3.75 (Goal Lines) at 8.92 for £50, £250 queued ahead, £0 matched; last trade: back Over 1.5 Goals (First Half Goals 1.5) 5.2 out 7.6 -£3.26 (the side flipped). Running total -£3.34 on 2 trades.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 28%, level with the honest price's 29% (score feed 23 s old, stream 0 s old).
+- OTHER MARKETS (910): goal in 5 min 16% v the price's 16%; Over 4.5 drifted 3 ticks in 2 min; near line Over 1.5 -3 ticks; correct score 1-0 -2 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: less obvious market newly marked: back Over 3.75 (Goal Lines) (19:07 UK, minute 47)
+**Score:** Olympiakos 1 AEK Athens 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 28% (the price says 30%); Olympiakos normal 16% (price 17%); AEK Athens normal 12% (price 13%). Reading 40 seconds old.
+**Fair price v market:** Olympiakos 74% v 73%, draw 20% v 20%, AEK Athens 7% v 7%; over 1.5 goals 74% v 80%
+
+### WHAT CHANGED: BOTH WAYS no reading -> goal side on (19:06 UK, minute 46)
+**Score:** Olympiakos 1 AEK Athens 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 28% (the price says 29%); Olympiakos normal 16% (price 16%); AEK Athens normal 12% (price 13%). Reading 42 seconds old.
+**Fair price v market:** Olympiakos 74% v 73%, draw 20% v 20%, AEK Athens 7% v 7%; over 1.5 goals 74% v 80%
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (19:02 UK, minute 47)
 **Score:** Olympiakos 1 AEK Athens 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 46 seconds old); the price says 31% for the next 10 minutes.
 **Fair price v market:** Olympiakos 74% v 73%, draw 20% v 20%, AEK Athens 7% v 7%; over 1.5 goals 74% v 80%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Olympiakos 0.45, AEK Athens 0.28 (score 1-0; the market's prices summed to 0.79 and 0.52 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.82.
-**What we did (the live trader's frozen plans, paper):** OPEN: Back The Home Favourite When It Leads 1-0 At 30 (waits for the game) on Olympiakos, in at 1.39; now +£0.36 if closed at the real price; OPEN: Back Over 2.5 At 30 When 1-0 (waits for the game) on Over 2.5 Goals, in at 1.59; now -£12.85 if closed at the real price
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 1.5 goals at 5.90 (reading changed), nothing matched. Game total +£1.02.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£0.00 a minute over the last 5 (0 ticks, 5.20 to 5.20); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£12.25. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 2.5 / over 2.5 goals: no goal paid -£0.16 a minute over the last 5 (-3 ticks, 1.87 to 1.90); a goal would have cost -£32.02. The goal side made £0.18 a minute in drift; a goal would have paid +£36.46. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 31%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (47 s old, must be under 180 s) (rule 38).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 5.10/5.20 now, 5.10/5.30 5 minutes ago; one quiet minute +£0.19 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £61 at our resting price, £26 to take; should be 5.13 from the busy markets (behind by 0 steps).
-  - Correct score 2 - 0 (Olympiakos scores next): back/lay 5.30/5.50 now, 5.30/5.50 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£23.17; gap 2 steps; money waiting £152 at our resting price, £44 to take; should be 5.61 from the busy markets (behind by 2 steps).
-  - Correct score 1 - 1 (AEK Athens scores next): back/lay 6.20/6.60 now, 6.20/6.60 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£17.81; gap 2 steps; money waiting £18 at our resting price, £143 to take; should be 7.11 from the busy markets (behind by 4 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 50 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 17 placed, 13 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Goal Lines: back Over 4.5 at 14.50: +£5.81 on £31 (+19.0p per £1), quiet minute -£0.16, gap 4 steps, money £31, implied 11.96**
-    - **Correct Score: back Any Other Home Win at 20.00: +£3.07 on £11 (+27.0p per £1), quiet minute -£0.48, gap 1 steps, money £11, implied 15.45**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 15.00: +£2.97 on £13 (+23.1p per £1), quiet minute +£0.00, gap 2 steps, money £13, implied 11.96**
-    - **Asian Handicap: back Olympiakos -2.5 at 7.88: +£2.49 on £38 (+6.6p per £1), quiet minute +£0.00, gap 4 steps, money £38, implied 7.26**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 55.00: +£2.29 on £6 (+38.1p per £1), quiet minute +£1.40, gap 3 steps, money £6, implied 39.03**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 5.00: +£2.25 on £21 (+11.0p per £1), quiet minute -£0.19, gap 3 steps, money £21, implied 4.43**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 180.00: +£1.18 on £7 (+17.6p per £1), quiet minute +£0.00, gap 81 steps, money £7, implied 150.00**
-    - **Match Odds: back AEK Athens at 13.00: +£1.04 on £50 (+2.1p per £1), quiet minute -£0.36, gap 2 steps, money £119, implied 12.50**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.12: +£0.98 on £50 (+2.0p per £1), quiet minute +£0.18, gap 1 steps, money £54, implied 2.06**
-    - **AEK Athens +3: lay AEK Athens +3 at 1.15: +£0.28 on £50 (+0.6p per £1), quiet minute -£0.09, gap 5 steps, money £1,000, implied 1.16**
-    - Both teams to Score?: lay No at 2.08: -£0.02 on £1 (-2.2p per £1), quiet minute +£0.10, gap 1 steps, money £1, implied 2.06
-    - Double Chance: back Home or Away at 1.24: -£0.12 on £50 (-0.2p per £1), quiet minute +£0.00, gap 4 steps, money £145, implied 1.24
-  - Break-even, back Over 0.75 (Goal Lines): pays if a goal comes more than -; the market says 28 in 100; we say -.
-  - Break-even, back Over 1 (Goal Lines): pays if a goal comes more than -; the market says 28 in 100; we say -.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 1.5 Goals (First Half Goals 1.5) 5.2 out 7.6 -£3.26 (the side flipped). Running total -£3.34 on 2 trades.
-- 910 READINGS: no reading (half time or finished).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:58 UK, minute 45)
 **Score:** Olympiakos 1 AEK Athens 0 (confirmed by Betfair's Correct Score and its goal-line markets)

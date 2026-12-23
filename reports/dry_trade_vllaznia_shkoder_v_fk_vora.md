@@ -4,27 +4,32 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:05 UK):** Vllaznia Shkoder 2 FK Vora 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.18-0.73, the market's 1.13-1.13. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£5.85. Both ways now: goal side on.
+**Bottom line (19:06 UK):** Vllaznia Shkoder 2 FK Vora 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.21-0.76, the market's 1.16-1.16. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£5.85. Both ways now: goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 2.5 goals at 2.56 (19:05 UK, minute 78)
+**Score:** Vllaznia Shkoder 2 FK Vora 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 24% (the price says 26%); Vllaznia Shkoder normal 14% (price 13%); FK Vora quiet 10% (price 13%). Reading 35 seconds old.
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Vllaznia Shkoder 1.19, FK Vora 0.74 (score 2-0; the market's prices summed to 1.15 and 1.15 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back over 2.5 goals at 2.56, £50.00; matched £0.44 backing over 2.5 goals at 2.56 (resting offer); open now -£0.01 at the real price. Game total -£5.85.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£0.59 a minute over the last 5 (10 ticks, 1.75 to 1.65); a goal would have cost -£50.00. The goal side lost £0.69 a minute in drift; a goal would have paid +£69.58. Break-even: the no-goal side if a goal comes less than 11 in 100 in 10 minutes, the goal side if more than 9 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£0.36 a minute over the last 5 (4 ticks, 1.13 to 1.09); a goal would have cost -£15.76. The goal side lost £2.14 a minute in drift; a goal would have paid +£158.31. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 12 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 11 times in 100; the market says 26%; we say 24%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 77' 26% v 26% (2-0)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 78 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 36 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 25%, BELOW the honest price's 29% (score feed 38 s old, stream 2 s old).
+- OTHER MARKETS (910): goal in 5 min 15% v the price's 16%; Over 4.5 drifted 8 ticks in 2 min; near line Over 2.5 -6 ticks; money 1.7x this game's normal over 5 min; correct score 2-0 -6 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (19:05 UK, minute 77)
 **Score:** Vllaznia Shkoder 2 FK Vora 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 26% (the price says 26%); Vllaznia Shkoder high 17% (price 13%); FK Vora quiet 9% (price 13%). Reading 62 seconds old.
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Vllaznia Shkoder 1.18, FK Vora 0.73 (score 2-0; the market's prices summed to 1.13 and 1.13 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back over 2.5 goals at 2.56, £50.00. Game total -£5.85.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£0.59 a minute over the last 5 (10 ticks, 1.77 to 1.67); a goal would have cost -£50.00. The goal side lost £0.62 a minute in drift; a goal would have paid +£68.60. Break-even: the no-goal side if a goal comes less than 11 in 100 in 10 minutes, the goal side if more than 8 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£0.45 a minute over the last 5 (5 ticks, 1.14 to 1.09); a goal would have cost -£15.87. The goal side lost £1.20 a minute in drift; a goal would have paid +£161.55. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 7 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 11 times in 100; the market says 26%; we say 26%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 74' 22% v 25% (2-0); 75' 30% v 26%; 76' 27% v 25%
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 77 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 62 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 26%, level with the honest price's 28% (score feed 2 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 15% v the price's 16%; Over 4.5 drifted 1 ticks in 2 min; near line Over 2.5 -4 ticks; money 1.6x this game's normal over 5 min; correct score 2-0 -5 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 2 to Vllaznia Shkoder: Vllaznia Shkoder 2-0 FK Vora (19:01 UK, minute 72)
 **Score:** Vllaznia Shkoder 2 FK Vora 0 (confirmed by Betfair's Correct Score and its goal-line markets)
