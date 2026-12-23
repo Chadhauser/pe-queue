@@ -1,6 +1,6 @@
 BROKEN NOW: season810 (last output 4 days ago (limit 1800 min))
-As of 23 Dec 01:49 UK. The asker checks 123 things every 5 min, plus 67 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 10.3 GB at 00:04Z; biggest process 1.6 GB (league.py) at 00:04Z; kills: 0 server-wide, 0 inside a capped box; swap 3.3 GB. Research is capped at 10 GB (order 741).
+As of 23 Dec 01:59 UK. The asker checks 123 things every 5 min, plus 67 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 10.3 GB at 00:04Z; biggest process 1.6 GB (league.py) at 00:04Z; kills: 0 server-wide, 0 inside a capped box; swap 3.2 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 7 breakdowns (0 critical, 7 minor; 4 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 1, live events 1, ESPN facts 0. Slowest fix: lineups_out 114 min. Missed target: slow_mb_ticks (fixed after 60.0 min (target 60)); lineups_out (fixed after 115.0 min (target 60)).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): afevents, backtest_idea, backtest_target, brain_stats, espn, gs2b, v3_recorder, xgstats.
 Daily (the last line of each day; today updates every pass):
@@ -16,7 +16,6 @@ FIXED WITHOUT YOU (last 24 h)
 - WATCH-1: the machine watches every in-play football game wit [minor]: broke 05:50, noticed 05:55, first fix 05:55, fixed 06:10 by a restart. On target.
 - Golf prices and leaderboards [minor]: broke 05:55, noticed 05:58, first fix 05:59, fixed 06:00 by a restart. On target.
 - Asian handicap recorder that keeps the line [minor]: broke 02:54, noticed 03:05, first fix 03:05, fixed 03:10 by a restart. On target.
-- Rule 755 results reader: Betfair settled winners for greyhou [minor]: broke 01:20, noticed 01:48, first fix 01:49, fixed 01:50 by a restart. On target.
 - 4 alarms were a recorder with nothing to record (idle), closed with no action and no data lost (not listed).
 - Before the asker: coherence_paper, v3_recorder and desk wrote nothing 27 Nov 05:47 to 28 Nov 14:12 (32 h, the database restart). Fixed 14:12-14:16 by session 730. Lost: 32 h of their paper rows.
 - 762 (05 Dec): desk was shown broken 37 h. It was running (heartbeat fresh); its only live rule, FADE, was stopped on 3 Dec by rule 755.
@@ -39,10 +38,10 @@ NEXT 3 HOURS
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
-- 20 Dec: 180 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 20 Dec: 179 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 21 Dec: 86 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - 22 Dec: 75 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
-- 23 Dec: 1 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
+- 23 Dec: 2 on time, 0 late, 0 MISSED (0 of them T1 picks); worst start +0.0 s past due; stops and restarts 0
 - The asker may restart the dry runner only while it is proved dry: yes (switch off, supervisor runs only t1_live.py, which locks itself to dry; every placer call in it is dry).
 
 FIRE DRILL 2026-W52 (three things frozen on purpose; targets critical: noticed 5, first fix 10 min; minor: noticed 30, fixed 60)
@@ -50,5 +49,5 @@ FIRE DRILL 2026-W52 (three things frozen on purpose; targets critical: noticed 5
 - bookrec (critical): frozen 05:09:22, noticed +2.5 min, first fix +2.7 min, fixed +3.5 min: PASS
 - mbvol (minor): frozen 05:09:22, noticed +15.8 min, first fix +16.0 min, fixed +19.8 min: PASS
 
-Checks: database 71/100 connections, up since 22 Dec 05:50; disk 396 GB free; memory 13.2 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 01:29.
+Checks: database 75/100 connections, up since 22 Dec 05:50; disk 396 GB free; memory 12.6 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 01:29.
 Watchman/breaks lines read this pass: 3; open; open; ack
