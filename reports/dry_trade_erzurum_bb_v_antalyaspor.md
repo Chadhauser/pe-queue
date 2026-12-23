@@ -4,26 +4,33 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:20 UK):** Erzurum BB 3 Antalyaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 2.51-0.46. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (14:23 UK):** Erzurum BB 3 Antalyaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 2.60-0.48. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no-goal side on.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:22 UK, minute 68)
+**Score:** Erzurum BB 3 Antalyaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 234 seconds old); the price says 41% for the next 10 minutes.
+**Fair price v market:** Erzurum BB 100% v 99%, draw 0% v 0%, Antalyaspor 0% v 1%; over 3.5 goals 50% v 75%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Erzurum BB 0.00, Antalyaspor 0.00 (score 3-0; the market's prices summed to 2.56 and 0.47 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Erzurum BB 1.61, Antalyaspor 1.06, total 2.67 (ratings to 2026-12-21, 74+ games each); rest of game from minute 65: 0.91; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.20.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid +£1.63 a minute over the last 5 (7 ticks, 4.90 to 4.20); a goal would have cost -£50.00. The goal side lost £0.45 a minute in drift; a goal would have paid +£13.23. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 25 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£0.75 a minute over the last 5 (13 ticks, 1.84 to 1.71); a goal would have cost -£28.10. The goal side lost £1.05 a minute in drift; a goal would have paid +£32.79. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 24 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 42%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 63' ? v 40% (3-0); 64' ? v 41%; 65' ? v 42%; 66' ? v 42%; 67' ? v 42%
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 68 (Betfair clock, now); score 3-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 234 s old). NO TRADE: missing the goal reading (234 s old, must be under 180 s).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 23%, BELOW the honest price's 29% (score feed 41 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 15% v the price's 16%; near line Over 3.5 -4 ticks; money 2.0x this game's normal over 5 min; correct score 3-0 -4 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:17 UK, minute 62)
 **Score:** Erzurum BB 3 Antalyaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 712 seconds old); the price says 40% for the next 10 minutes.
 **Fair price v market:** Erzurum BB 100% v 99%, draw 0% v 0%, Antalyaspor 0% v 1%; over 3.5 goals 57% v 79%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Erzurum BB 0.00, Antalyaspor 0.00 (score 3-0; the market's prices summed to 2.34 and 0.41 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Erzurum BB 1.61, Antalyaspor 1.06, total 2.67 (ratings to 2026-12-21, 74+ games each); rest of game from minute 65: 0.91; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.20.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid +£3.80 a minute over the last 5 (15 ticks, 6.80 to 4.90); a goal would have cost -£50.00. The goal side lost £0.71 a minute in drift; a goal would have paid +£8.82. Break-even: the no-goal side if a goal comes less than 43 in 100 in 10 minutes, the goal side if more than 45 in 100.
-- under 4.5 / over 4.5 goals: no goal paid +£2.24 a minute over the last 5 (29 ticks, 2.26 to 1.84); a goal would have cost -£26.94. The goal side lost £1.89 a minute in drift; a goal would have paid +£20.45. Break-even: the no-goal side if a goal comes less than 45 in 100 in 10 minutes, the goal side if more than 48 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 43 times in 100; the market says 40%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 58' ? v 41% (3-0); 59' ? v 41%; 60' ? v 41%; 61' ? v 40%; 62' ? v 40%
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 62 (Betfair clock, now); score 3-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 712 s old). NO TRADE: missing the goal reading (712 s old, must be under 180 s).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 16 s old, limit 15 s).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:12 UK, minute 57)
 **Score:** Erzurum BB 3 Antalyaspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
