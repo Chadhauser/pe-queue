@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 25 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 26 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -40,12 +40,15 @@ Search book: 4 rules on paper, 25 settled today; 0 promoted to the shortlist so 
 | football | 19:30 | Portimonense v Lusitania Futebol Clube | Under 2.5 Goals | back | taken | 1.17 | £50.00 | won | +£8.33 | 924 | bet | NORMAL 24% (43s) \| - \| - |
 | football | 19:30 | Zamalek v El Geish | Under 2.5 Goals | back | taken | 1.19 | £50.00 | won | +£9.31 | 924 | bet | NORMAL 20% (29s) \| +1.3 \| - |
 | football | 19:44 | Botafogo PB v Quinho FC | Under 2.5 Goals | back | taken | 1.12 | £12.67 | lost | -£12.67 | 924 | bet | none \| - \| - |
+| football | 21:14 | Alloa v East Fife | Under 2.5 Goals | back | taken | 1.13 | £50.00 | won | +£6.37 | 924 | bet | not stamped yet |
+| football | 21:29 | FAR Rabat v US Amal Tiznit | Under 2.5 Goals | back | taken | 1.19 | £50.00 | open | - | 924 | bet | not stamped yet |
+| football | 21:31 | Portmore Utd v Cavalier | Under 2.5 Goals | back | taken | 1.14 | £50.00 | open | - | 924 | bet | not stamped yet |
 
-Today's total: +£43.95 on 25 settled of 25 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£50.32 on 26 settled of 28 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£0.09, bank now £1,467.77, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£43.95 on 25 settled, £833 staked (+5.3 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,008.07 on 5,039 settled, £158,016 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£50.32 on 26 settled, £883 staked (+5.7 per £100), 2 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,001.70 on 5,040 settled, £158,066 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£43.95 on 25 settled bets, each bet once.
+Search book day figure (body only, order 801): +£50.32 on 26 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
