@@ -4,87 +4,93 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:42 UK):** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.34-0.56, the market's 0.43-0.78. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-0 (+4 side unknown), it is 1-3; SCORE WAS WRONG HERE: readings and shadow trades from minute 19 to 29 are void.
+**Bottom line (15:44 UK):** Fatih Karagumruk Istanbul 1 Rizespor 4 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes)). Our expected goals 0.35-0.58, the market's 0.43-0.78. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 2-3, it is 1-4; SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:39 UK, minute 81)
-**Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total normal 16% (the price says ?); Fatih Karagumruk Istanbul no reading 6% (price ?); Rizespor no reading 10% (price ?). Reading 70 seconds old.
-**Fair price v market:** Fatih Karagumruk Istanbul 1% v 1%, draw 12% v 13%, Rizespor 87% v 85%
+### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Fatih Karagumruk Istanbul 1-4 Rizespor (we showed 2-3); SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void (15:44 UK, minute 86)
+**Score:** Fatih Karagumruk Istanbul 1 Rizespor 4 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
+**Goal signal, next 10 minutes:** total normal 11% (the price says ?); Fatih Karagumruk Istanbul no reading 4% (price ?); Rizespor no reading 7% (price ?). Reading 62 seconds old.
+**Fair price v market:** Fatih Karagumruk Istanbul 0% v 0%, draw 0% v 11%, Rizespor 100% v 99%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Fatih Karagumruk Istanbul 0.32, Rizespor 0.53 (score 2-3; the market's prices summed to 0.43 and 0.78 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Fatih Karagumruk Istanbul 1.44, Rizespor 1.42, total 2.87 (ratings to 2026-12-21, 184+ games each); rest of game from minute 82: 0.43; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.12.
+**Our expected goals:** Fatih Karagumruk Istanbul 0.35, Rizespor 0.58 (score 1-4; the market's prices summed to 0.43 and 0.78 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Fatih Karagumruk Istanbul 1.44, Rizespor 1.42, total 2.87 (ratings to 2026-12-21, 184+ games each); rest of game from minute 86: 0.30; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.12.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 77' 20% v ? (2-3); 78' 20% v ?; 79' 18% v ?; 80' 16% v ?; 81' 16% v ?
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 81 (Betfair clock, now); score 2-3 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 70 s old).
-- The less obvious markets feed is late (2089 s old): not shown, do nothing on it.
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 20 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 82' 16% v ? (2-3); 84' 16% v ?; 86' 11% v ?
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 86 (Betfair clock, now); score 1-4 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 62 s old).
+  - Recording: all 28 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 21 open, 6 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 - GOAL SIGNAL EVERY SECOND (910): no reading (no near goals line on the stream).
-- OTHER MARKETS (910): the price says - for a goal in 5 min; money 2.1x this game's normal over 5 min; correct score 2-3 -17 ticks.
+- OTHER MARKETS (910): the price says - for a goal in 5 min; money 0.8x this game's normal over 5 min.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void** (we showed 2-3; Betfair's Correct Score says 1-4)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:39 UK, minute 81)
+**Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 16% (the price says ?); Fatih Karagumruk Istanbul no reading 6% (price ?); Rizespor no reading 10% (price ?). Reading 70 seconds old.
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void** (we showed 2-3; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:34 UK, minute 76)
 **Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 21% (the price says ?); Fatih Karagumruk Istanbul no reading 8% (price ?); Rizespor no reading 13% (price ?). Reading 67 seconds old.
-**Fair price v market:** Fatih Karagumruk Istanbul 2% v 2%, draw 14% v 14%, Rizespor 84% v 83%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void** (we showed 2-3; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:29 UK, minute 71)
 **Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 23% (the price says ?); Fatih Karagumruk Istanbul no reading 9% (price ?); Rizespor no reading 15% (price ?). Reading 67 seconds old.
-**Fair price v market:** Fatih Karagumruk Istanbul 3% v 3%, draw 16% v 15%, Rizespor 81% v 82%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void** (we showed 2-3; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:24 UK, minute 65)
 **Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 25% (the price says ?); Fatih Karagumruk Istanbul no reading 9% (price ?); Rizespor no reading 16% (price ?). Reading 142 seconds old.
-**Fair price v market:** Fatih Karagumruk Istanbul 4% v 3%, draw 18% v 15%, Rizespor 78% v 82%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void** (we showed 2-3; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:19 UK, minute 61)
 **Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 25% (the price says ?); Fatih Karagumruk Istanbul no reading 9% (price ?); Rizespor no reading 15% (price ?). Reading 76 seconds old.
-**Fair price v market:** Fatih Karagumruk Istanbul 5% v 5%, draw 18% v 19%, Rizespor 77% v 76%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void** (we showed 2-3; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:14 UK, minute 56)
 **Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 27% (the price says ?); Fatih Karagumruk Istanbul no reading 9% (price ?); Rizespor no reading 17% (price ?). Reading 76 seconds old.
-**Fair price v market:** Fatih Karagumruk Istanbul 6% v 4%, draw 19% v 16%, Rizespor 76% v 80%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void** (we showed 2-3; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:09 UK, minute 51)
 **Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 28% (the price says ?); Fatih Karagumruk Istanbul no reading 10% (price ?); Rizespor no reading 17% (price ?). Reading 22 seconds old.
-**Fair price v market:** Fatih Karagumruk Istanbul 7% v 5%, draw 19% v 15%, Rizespor 74% v 80%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void** (we showed 2-3; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:04 UK, minute 47)
 **Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 83 seconds old); the price says ? for the next 10 minutes.
-**Fair price v market:** Fatih Karagumruk Istanbul 7% v 7%, draw 19% v 17%, Rizespor 74% v 76%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void** (we showed 2-3; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:59 UK, minute 45)
 **Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 79 seconds old); the price says ? for the next 10 minutes.
-**Fair price v market:** Fatih Karagumruk Istanbul 6% v 7%, draw 17% v 17%, Rizespor 77% v 75%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void** (we showed 2-3; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:54 UK, minute 45)
 **Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 763 seconds old); the price says ? for the next 10 minutes.
-**Fair price v market:** Fatih Karagumruk Istanbul 6% v 7%, draw 17% v 17%, Rizespor 77% v 76%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void** (we showed 2-3; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: HALF-TIME Fatih Karagumruk Istanbul 2-3 Rizespor (14:49 UK, minute 45)
 **Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 2990 seconds old); the price says ? for the next 10 minutes.
-**Fair price v market:** Fatih Karagumruk Istanbul 6% v 7%, draw 17% v 17%, Rizespor 77% v 76%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void** (we showed 2-3; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:46 UK, minute 44)
 **Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 2797 seconds old); the price says ? for the next 10 minutes.
-**Fair price v market:** Fatih Karagumruk Istanbul 6% v 7%, draw 17% v 17%, Rizespor 77% v 76%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 39 to 86 are void** (we showed 2-3; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 5 to Fatih Karagumruk Istanbul: Fatih Karagumruk Istanbul 2-3 Rizespor (14:41 UK, minute 39)
 **Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 2492 seconds old); the price says ? for the next 10 minutes.
-**Fair price v market:** Fatih Karagumruk Istanbul 7% v 7%, draw 17% v 17%, Rizespor 76% v 76%
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 94% against the market's 78% (14:40 UK, minute 38)
 **Score:** Fatih Karagumruk Istanbul 1 Rizespor 3 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
@@ -96,10 +102,10 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Goal signal:** no fresh reading for this game (newest 2200 seconds old); the price says 31% for the next 10 minutes.
 **Fair price v market:** Fatih Karagumruk Istanbul 2% v 2%, draw 5% v 7%, Rizespor 94% v 91%; over 4.5 goals 95% v 91%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 19 to 29 are void** (we showed 0-0 (+4 side unknown); Betfair's Correct Score says 1-3)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; SCORE CORRECTED from Betfair's Correct Score: Fatih Karagumruk Istanbul 1-3 Rizespor (we showed 0-0 (+4 side unknown)); SCORE WAS WRONG HERE: readings and shadow trades from minute 19 to 29 are void (14:31 UK, minute 29)
 **Score:** Fatih Karagumruk Istanbul 1 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 1895 seconds old); the price says 30% for the next 10 minutes.
-**Fair price v market:** Fatih Karagumruk Istanbul 2% v 1%, draw 5% v 6%, Rizespor 94% v 92%; over 4.5 goals 96% v 92%
 
 **SCORE WAS WRONG HERE: readings and shadow trades from minute 19 to 29 are void** (we showed 0-0 (+4 side unknown); Betfair's Correct Score says 1-3)
 ### WHAT CHANGED: GOAL 4: Fatih Karagumruk Istanbul 0-0 Rizespor (pending Betfair settlement) (14:31 UK, minute 29)
