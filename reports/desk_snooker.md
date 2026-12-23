@@ -1,17 +1,18 @@
-Snooker (20 Dec 2026): nothing live, worth £0 a month at honest fills (no plan on paper). Snooker match odds are taped tick by tick since 3 Dec. Today's test found which side of a resting offer gets filled, and that sets the next route: rest one side only, with the drift (due 24 Dec).
-Fair price and goal-signal equivalent: none used, because snooker has neither yet. A frame-from-this-visit reading is due 25 Dec, and it needs the outside facts paired first (step b).
-1. Data to trade or rule to data: the entry comes from the book at that second (a quiet book and a gap of 3+ ticks). There is no snooker reading (frame from this visit) yet, so it is still the price alone.
-2. Real prices, honest fills, history owned: yes. The trader's fill engine at the real second (bet delay, queue place, dead on suspension, 2% commission) on 3-10 Dec. All days SEEN; 11 Dec on is locked and was not read.
-3. In and out: yes. Both offers live 60 seconds, then any open bet is closed at the real price. No bet is left to the result.
-4. Loss turned over: 12 versions tried (quiet 30/60/120 s, gap 3/5 ticks, 60/180 s held); all lost on 3-6 Dec. By fill: both sides filled 6 times (+£0.17 each), one side only 31 times (-£0.37 each). That one-sided fill is the loss.
-5. Closer to money: yes. The real cause is now known (which side fills, not the gap), and the next route goes at it. Step (a) is shown to be already done, so the page's "no prices" is out of date.
-6. Where the idea was right / where it was wrong: right that snooker sits quiet with a wide gap (both-sides trips earn). Wrong that resting on both sides collects that gap: the side that fills is the side the price is leaving.
-Today: chosen version (quiet 60 s, gap 3+, 60 s) on 3-6 Dec: 27 trips, -£2.82 (-1.04 per £100). Judged once on 9-10 Dec: 10 trips, -£7.83 (-7.83 per £100, luck line ±£9.78, so inside luck). Winners from the settled results table. No lay at 5.0 or longer. File: pe-sports/desk_snooker/sn01.py and sn01_result.json.
-The loss: favourite-only two-sided offers, filled one side as the price moved. Changed: the next attempt rests one side only, with the 10-minute drift.
-Recording: the live stream recorder tapes snooker match odds every tick, in play (192 markets to 19 Dec). It is running and on the mechanic's watch list. Only 2-4 snooker markets a day, and only match odds.
-Lagging pairs (plan line 2): none measurable yet. Snooker has only match odds on our tape, and the Betfair history files we hold have no snooker.
-Not done today: the 20 golden orders checked against the tape; no plan was frozen, so none was needed.
-Who is on the other side: faster traders who see the frame end or a big break before our delay ends. They take our resting price just before the price moves.
-STEP (b): pair the outside facts (draw, frame scores and form from a free public source) to the prices, with wrong pairs counted, by 23 Dec 2026. Step (a) is done (see Recording).
-CARDS: SN-01 (one-sided fills found; next is one side with the drift) -> due 24 Dec. SN-02 new (record the frame and handicap markets beside the stream) -> due 23 Dec. Frame reading -> due 25 Dec.
+MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down)
+
+Snooker (23 Dec 2026): nothing live, worth £0 a month at honest fills; snooker is on its Christmas break (no matches listed until about 2 Jan 2027), so today I built the recorder for the second market of the lag pair and for the live frame score, and it is running and on the mechanic's list. Must-have 3 (the match state at that second) could not be tested today because no match is being played.
+Goal signal and fair price: neither was used, because snooker has neither yet. The snooker version of the goal signal (frame won from this visit) is due 25 Dec, and it needs the frame score that starts recording today. The trade was judged on the price at that second against the real result.
+1. Data to trade or rule to data: still the price alone. The live frame score, the first outside reading for snooker, starts recording today, so the next trade can come from the state of the frame.
+2. Real prices, honest fills, history owned: yes. The trader's fill engine at the real second on 3-6 Dec (choosing) and 9-10 Dec (judged once), all days SEEN. Nothing from 14 Dec on was read.
+3. In and out: yes. Target +2 ticks, stop by time (forced exit at 60 s). No bet was left to the result.
+4. Loss turned over: yes. 6 versions, plus the opposite side, every one of them down (see below). The cause is the 60-second forced exits.
+5. Closer to money: yes, by data rather than by pounds. The frame, handicap and total-frames markets and the frame score were not recorded this morning. They are recorded now, so the lag pair can be measured from the first match day.
+6. Where the idea was right / where it was wrong: right that the price does move 2 ticks our way often: 8 of 14 judged trips hit the target, for +£2.99. Wrong that a 60-second time stop caps the loss: the 6 trips still open when the frame ended lost £43.65.
+Today, in two parts. Lag pair: new recorder for every market on a snooker event at the same second, plus the frame score every 3 s (pe-sports/desk_snooker/frames_recorder.py; tables snk.link, snk.ticks, snk.score; 335 rows by 05:27 UTC). Today Betfair lists only the Masters and World Championship outright markets; the last match on our tape started 22 Dec 18:59 UTC.
+Resting one side with the 10-minute drift (sn01b.py, sn01b_result.json): chosen version on 3-6 Dec, 89 trips, -£35.01. Judged once on 9-10 Dec: 14 trips, -£40.79 (luck line ±£51.87, so inside luck). The opposite side lost too: -£21.67, then -£23.65.
+The loss: £10 one-sided trips on the favourite. They lost because snooker prices jump when a frame ends, and a 60-second stop cannot get out ahead of the jump. Changed: the card is now RESTING after three different routes, and it reopens once the frame score lets a trade be flat before the next break-off.
+Who is on the other side: traders watching the table who see the frame ball go down before the price moves. We cannot see the table, but the frame score now lets us step aside before that moment.
+Own initiative: I added the frame-score capture to the recorder, which nobody asked for, because without it neither the card nor step (b) can move. Next obvious thing: measure the lag pair on the first match day. I disagree with nothing in today's instructions.
+STEP (b): pair the frame score (now recorded) to the prices, with wrong pairs counted, by 6 Jan 2027 (the first match days are about 2 Jan).
+CARDS: SN-02 (recorder running; 0 pairs measured because no matches) -> due 30 Dec. SN-01 RESTING (three routes; reopens on 3 match days of frame score). Frame-from-this-visit reading -> due 25 Dec.
 What I need from you: nothing.
