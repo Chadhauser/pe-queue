@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (11:06 UK):** Rasi Salai United FC 0 Prachuap 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.05-0.09. The live trader: 1 positions on this game (0 counted, the rest watching only), -£2.37 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (11:08 UK):** Rasi Salai United FC 0 Prachuap 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.07-0.13. The live trader: 1 positions on this game (0 counted, the rest watching only), -£4.78 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
 ### WHAT CHANGED: Back Over 2.5 Early Trade First Goal OUT: LAY Over 2.5 Goals at 1.66 (watching only) (11:04 UK, minute 4)
 **Score:** Rasi Salai United FC 0 Prachuap 0 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +12,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Rasi Salai United FC 19% v 16%, draw 23% v 21%, Prachuap 58% v 64%; over 0.5 goals 94% v 96%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Rasi Salai United FC 0.00, Prachuap 0.00 (score 0-0; the market's prices summed to 0.03 and 0.05 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.21.
 **What we did (the live trader's frozen plans, paper):** 11:04 Back Over 2.5 Early Trade First Goal: exit, Over 2.5 Goals, LAY, asked the best price on offer, got 1.66, stake £48.20, target none, stop minute 30; why: try 1: lay 48.20: filled; (watching only: not counted)
 **If you were trading this by hand, this is the moment and the price: GET OUT, LAY Over 2.5 Goals at 1.66 or better (Back Over 2.5 Early Trade First Goal, card: watch, paper only; why: try 1: lay 48.20: filled;); the instruction is 8 seconds old.**
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
