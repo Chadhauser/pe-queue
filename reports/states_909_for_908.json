@@ -1,0 +1,70 @@
+{
+ "from": "909 Peter's order: single-game review, Inter v Lazio 22 Dec 2026 (ticket T202612230818066a024b). ONE GAME: candidates for the 908 tape search to test across every game. NOT a plan; nothing frozen or tuned from this.",
+ "states": [
+  {
+   "id": "S909-1",
+   "state": "next Over line (goals+0.5) matched money in last 60 s >= 2x that market's own in-play average",
+   "side": "back Over (goal coming); also test lay (opposite)",
+   "horizons_s": [
+    60,
+    180,
+    300
+   ],
+   "this_game": "present in the 5 min before all 3 goals; also fired on ~10 minutes with no goal"
+  },
+  {
+   "id": "S909-2",
+   "state": "Over 4.5 (a far line) back price shortened >= 2 ticks in last 60 s while the next Over line has not moved 2 ticks",
+   "side": "back next Over line",
+   "horizons_s": [
+    60,
+    180,
+    300
+   ],
+   "this_game": "before all 3 goals (85 s, 235 s, 135 s before); also fired with no goal at 9' and 39'"
+  },
+  {
+   "id": "S909-3",
+   "state": "traded selection already moved >= 2 ticks the same way in last 60 s (momentum into a move)",
+   "side": "follow",
+   "horizons_s": [
+    30,
+    60,
+    300
+   ],
+   "this_game": "only before the 75' goal"
+  },
+  {
+   "id": "S909-4",
+   "state": "goal signal BELOW the price's own 10-min chance by 3-8 points while money and far-line moves say goal",
+   "side": "back next Over line",
+   "horizons_s": [
+    300,
+    600
+   ],
+   "this_game": "all 3 goals came with the signal under the price (30 v 31, 33 v 39, 36 v 40): test whether the signal's 'quiet' is wrong when the sister markets disagree"
+  }
+ ],
+ "one_game_result_of_acting_on_S909_1_to_3_every_time": {
+  "flat": {
+   "trades": 16,
+   "pnl": -68.04,
+   "goals_caught": 2
+  },
+  "r39": {
+   "trades": 16,
+   "pnl": -17.78,
+   "goals_caught": 2
+  },
+  "flat_opposite": {
+   "trades": 15,
+   "pnl": 22.35,
+   "goals_caught": 2
+  },
+  "r39_opposite": {
+   "trades": 15,
+   "pnl": -10.72,
+   "goals_caught": 2
+  }
+ }
+}
