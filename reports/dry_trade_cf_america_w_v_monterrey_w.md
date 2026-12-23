@@ -4,24 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (03:45 UK):** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.70-1.04, the market's 2.48-1.02. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£4.09. Both ways now: no trade: the price is fair.
+**Bottom line (03:46 UK):** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.72-1.05, the market's 2.52-1.03. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£4.09. Both ways now: goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (03:46 UK, minute 77)
+**Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 35%); CF America (W) quiet 21% (price 27%); Monterrey (W) high 11% (price 8%). Reading 4 seconds old.
+**Fair price v market:** CF America (W) 1% v 1%, draw 5% v 5%, Monterrey (W) 95% v 94%; over 4.5 goals 40% v 51%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** CF America (W) 1.72, Monterrey (W) 1.05 (score 1-3; the market's prices summed to 2.52 and 1.03 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.67.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 4.5 goals at 2.12, £50.00. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back over 4.5 goals at 1.98, £50.00. Game total -£4.09.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 4.5 / over 4.5 goals: no goal paid +£3.14 a minute over the last 5 (34 ticks, 2.80 to 2.12); a goal would have cost -£50.00. The goal side lost £1.16 a minute in drift; a goal would have paid +£36.75. Break-even: the no-goal side if a goal comes less than 39 in 100 in 10 minutes, the goal side if more than 24 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 39 times in 100; the market says 35%; we say 32%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 76' 34% v 36% (1-3)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 77 (Betfair clock, now); score 1-3 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 4 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (03:45 UK, minute 75)
 **Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 35%); CF America (W) normal 22% (price 27%); Monterrey (W) high 12% (price 8%). Reading 37 seconds old.
 **Fair price v market:** CF America (W) 1% v 1%, draw 6% v 6%, Monterrey (W) 94% v 94%; over 4.5 goals 44% v 55%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** CF America (W) 1.67, Monterrey (W) 1.02 (score 1-3; the market's prices summed to 2.45 and 1.00 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.67.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 4.5 goals at 2.24, £50.00; pulled the offer on under 4.5 goals at 2.24 (reading changed), nothing matched. Game total -£4.09.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 4.5 / over 4.5 goals: no goal paid -£3.81 a minute over the last 5 (-74 ticks, 1.35 to 2.18); a goal would have cost -£50.00. The goal side made £13.78 a minute in drift; a goal would have paid +£171.50. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 35%; we say 34%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 75' 34% v 35% (1-3)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 75 (Betfair clock, now); score 1-3 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 37 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on; goal signal 34% crossed below the no-goal side's break-even (38%) (03:44 UK, minute 74)
 **Score:** CF America (W) 1 Monterrey (W) 3 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
