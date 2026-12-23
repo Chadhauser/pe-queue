@@ -4,26 +4,32 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:15 UK):** Al Ahli 0 Al Nassr 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.93-0.85, the market's 1.22-1.17. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.50. Both ways now: no trade: the price is fair.
+**Bottom line (17:18 UK):** Al Ahli 0 Al Nassr 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.93-0.85, the market's 1.22-1.17. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.50. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 8% against the market's 31%; our fair price for the draw is 23% against the market's 42%; our fair price for the away is 70% against the market's 26%).
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 10% against the market's 34%; our fair price for the away is 67% against the market's 27% (17:17 UK, minute 57)
+**Score:** Al Ahli 0 Al Nassr 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 10% against the market's 34%; our fair price for the away is 67% against the market's 27%).
+**Goal signal, next 10 minutes:** total high 33% (the price says 37%); Al Ahli normal 17% (price 20%); Al Nassr normal 15% (price 17%). Reading 142 seconds old.
+**Fair price v market:** Al Ahli 10% v 34%, draw 24% v 27%, Al Nassr 67% v 27%; over 1.5 goals 72% v 80%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Al Ahli 0.93, Al Nassr 0.85 (score 0-1; the market's prices summed to 1.22 and 1.17 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.38.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£3.50.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 56' 32% v 35% (0-1) goal pending; 57' 33% v 36% goal pending
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 57 (Betfair clock, now); reading HIGH (goal signal, 142 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 30%, level with the honest price's 29% (score feed 35 s old, stream 2 s old).
+- OTHER MARKETS (910): goal in 5 min 25% v the price's 23%; money 0.3x this game's normal over 5 min.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (17:14 UK, minute 56)
 **Score:** Al Ahli 0 Al Nassr 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **Goal signal, next 10 minutes:** total high 32% (the price says 35%); Al Ahli normal 17% (price 19%); Al Nassr normal 15% (price 16%). Reading 39 seconds old.
 **Fair price v market:** Al Ahli 10% v 15%, draw 24% v 27%, Al Nassr 66% v 58%; over 1.5 goals 73% v 79%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Al Ahli 0.91, Al Nassr 0.83 (score 0-1; the market's prices summed to 1.19 and 1.14 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.38.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 1.5 goals at 4.80, £50.00; matched £43.76 backing under 1.5 goals at 4.80 before the offer was pulled (markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles)); open now -£1.75 at the real price. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** matched £50.00 backing under 1.5 goals at 5.10 (resting offer); open now +£0.98 at the real price. Game total -£3.50.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): no reading (match odds suspended).
-- OTHER MARKETS (910): the price says - for a goal in 5 min; money 1.2x this game's normal over 5 min.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed under 1.5 goals at 5.10 (17:12 UK, minute 54)
 **Score:** Al Ahli 0 Al Nassr 1 (confirmed by Betfair's Correct Score and its goal-line markets)
