@@ -4,46 +4,51 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:25 UK):** Sivasspor 0 Samsunspor 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.24-2.45. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (13:26 UK):** Sivasspor 0 Samsunspor 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.25-2.48. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:26 UK, minute 71)
+**Score:** Sivasspor 0 Samsunspor 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 956 seconds old); the price says 31% for the next 10 minutes.
+**Fair price v market:** Sivasspor 0% v 0%, draw 4% v 6%, Samsunspor 96% v 94%; over 1.5 goals 57% v 56%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Sivasspor 0.00, Samsunspor 0.00 (score 0-1; the market's prices summed to 0.24 and 2.45 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Sivasspor 1.60, Samsunspor 1.21, total 2.82 (ratings to 2026-12-21, 118+ games each); rest of game from minute 71: 0.77; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.31.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.22 a minute over the last 5 (26 ticks, 2.82 to 2.30); a goal would have cost -£50.00. The goal side lost £1.28 a minute in drift; a goal would have paid +£27.44. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 32 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.94 a minute over the last 5 (12 ticks, 1.37 to 1.25); a goal would have cost -£20.22. The goal side lost £2.60 a minute in drift; a goal would have paid +£56.39. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 32 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 31%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 67' ? v 31% (0-1); 68' ? v 32%; 69' ? v 32%; 70' ? v 33%; 71' ? v 31%
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (957 s old, must be under 180 s) (rule 38).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 1 (current score): back/lay 2.24/2.30 now, 2.70/2.76 5 minutes ago; one quiet minute +£1.96 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £18 at our resting price, £23 to take; should be 2.29 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 1 (Sivasspor scores next): back/lay 17.50/180.00 now, 17.00/18.00 5 minutes ago; one quiet minute -£9.00 per £50 backed; a goal now +£1,879.70; gap 43 steps; money waiting £1 at our resting price, £15 to take; should be 18.37 from the busy markets (behind by 33 steps).
+  - Correct score 0 - 2 (Samsunspor scores next): back/lay 3.10/3.20 now, 3.05/3.15 5 minutes ago; one quiet minute -£0.16 per £50 backed; a goal now -£15.01; gap 2 steps; money waiting £27 at our resting price, £73 to take; should be 3.25 from the busy markets (behind by 2 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 10 s. Offers rested at the true price inside the gap: 40 placed, 21 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Correct Score: lay 0 - 2 at 3.20: +£0.08 on £27 (+0.3p per £1), quiet minute +£0.16, gap 2 steps, money £27, implied 3.25**
+    - **Goal Lines: back Over 3.5 at 20.00: +£0.05 on £6 (+0.8p per £1), quiet minute -£3.91, gap 3 steps, money £6, implied 19.46**
+    - **Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.01: +£0.00 on £50 (+0.0p per £1), quiet minute -, gap - steps, money £554, implied 1.01**
+    - Over/Under 3.5 Goals: back Over 3.5 Goals at 19.50: -£0.07 on £4 (-1.7p per £1), quiet minute -£3.91, gap 4 steps, money £4, implied 19.46
+    - Double Chance: lay Draw or Away at 1.01: -£0.07 on £11 (-0.6p per £1), quiet minute -, gap - steps, money £11, implied 1.00
+    - Over/Under 1.5 Goals: back Under 1.5 Goals at 2.28: -£0.14 on £10 (-1.4p per £1), quiet minute +£1.87, gap 1 steps, money £10, implied 2.29
+    - Over/Under 2.5 Goals: lay Under 2.5 Goals at 1.25: -£0.14 on £50 (-0.3p per £1), quiet minute -£0.89, gap 1 steps, money £319, implied 1.25
+    - Match Odds: back The Draw at 17.50: -£0.25 on £10 (-2.4p per £1), quiet minute -£0.81, gap 2 steps, money £10, implied 17.59
+    - Asian Handicap: back Sivasspor +3 at 1.03: -£0.29 on £50 (-0.6p per £1), quiet minute +£0.92, gap 4 steps, money £87, implied 1.04
+    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.42 on £50 (-0.8p per £1), quiet minute -, gap - steps, money £3,044, implied 1.00
+    - Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.01: -£0.49 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £1,319, implied 1.00
+    - Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.01: -£0.50 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £1,591, implied 1.00
+  - Break-even, back 0 - 1 (Correct Score): pays if a goal comes less than 28 in 100; the market says 15 in 100; we say -.
+  - Break-even, lay 0 - 1 (Correct Score): pays if a goal comes more than 30 in 100; the market says 15 in 100; we say -.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+- 910 READINGS: no reading (last one 424 s old, limit 15 s).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:20 UK, minute 66)
 **Score:** Sivasspor 0 Samsunspor 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 647 seconds old); the price says 31% for the next 10 minutes.
 **Fair price v market:** Sivasspor 0% v 0%, draw 4% v 6%, Samsunspor 95% v 94%; over 1.5 goals 65% v 63%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Sivasspor 0.00, Samsunspor 0.00 (score 0-1; the market's prices summed to 0.22 and 2.27 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Sivasspor 1.60, Samsunspor 1.21, total 2.82 (ratings to 2026-12-21, 118+ games each); rest of game from minute 70: 0.80; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.31.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.71 a minute over the last 5 (21 ticks, 3.60 to 2.82); a goal would have cost -£50.00. The goal side lost £1.03 a minute in drift; a goal would have paid +£19.60. Break-even: the no-goal side if a goal comes less than 35 in 100 in 10 minutes, the goal side if more than 34 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.22 a minute over the last 5 (17 ticks, 1.54 to 1.37); a goal would have cost -£22.70. The goal side lost £2.52 a minute in drift; a goal would have paid +£41.46. Break-even: the no-goal side if a goal comes less than 35 in 100 in 10 minutes, the goal side if more than 38 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 35 times in 100; the market says 32%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 62' ? v 33% (0-1); 63' ? v 33%; 64' ? v 32%; 65' ? v 31%; 66' ? v 32%
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (648 s old, must be under 180 s) (rule 38).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 1 (current score): back/lay 2.70/2.76 now, 3.55/3.65 5 minutes ago; one quiet minute +£3.16 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £40 at our resting price, £44 to take; should be 2.73 from the busy markets (behind by 0 steps).
-  - Correct score 1 - 1 (Sivasspor scores next): back/lay 17.00/18.00 now, 17.50/18.00 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now +£112.36; gap 2 steps; money waiting £7 at our resting price, £7 to take; should be 18.23 from the busy markets (behind by 2 steps).
-  - Correct score 0 - 2 (Samsunspor scores next): back/lay 3.05/3.15 now, 3.20/3.30 5 minutes ago; one quiet minute +£0.47 per £50 backed; a goal now -£21.19; gap 2 steps; money waiting £30 at our resting price, £3 to take; should be 3.19 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 10 s. Offers rested at the true price inside the gap: 36 placed, 18 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 13.00: +£0.71 on £19 (+3.7p per £1), quiet minute -£4.43, gap 2 steps, money £19, implied 12.30**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 55.00: +£0.18 on £4 (+4.2p per £1), quiet minute -, gap - steps, money £4, implied 51.75**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 3.85: +£0.10 on £10 (+1.0p per £1), quiet minute -£2.62, gap 1 steps, money £10, implied 3.76**
-    - **Correct Score: back Any Other Away Win at 18.50: +£0.07 on £6 (+1.2p per £1), quiet minute -£3.85, gap 2 steps, money £6, implied 17.94**
-    - **Sivasspor +1: lay Samsunspor -1 at 1.89: +£0.01 on £4 (+0.3p per £1), quiet minute +£1.40, gap 21 steps, money £4, implied 1.91**
-    - Goal Lines: back Over 3.5 at 12.50: -£0.03 on £12 (-0.2p per £1), quiet minute -£4.29, gap 3 steps, money £12, implied 12.30
-    - Both teams to Score?: back Yes at 7.20: -£0.06 on £4 (-1.5p per £1), quiet minute -£1.58, gap 2 steps, money £4, implied 7.18
-    - Double Chance: lay Draw or Away at 1.01: -£0.06 on £11 (-0.6p per £1), quiet minute -, gap - steps, money £11, implied 1.00
-    - Match Odds: lay Samsunspor at 1.07: -£0.19 on £50 (-0.4p per £1), quiet minute -£0.09, gap 1 steps, money £130, implied 1.07
-    - Asian Handicap: lay Sivasspor +3.25 at 1.06: -£0.22 on £50 (-0.4p per £1), quiet minute -, gap - steps, money £96, implied 1.06
-    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.31 on £50 (-0.6p per £1), quiet minute -, gap - steps, money £3,088, implied 1.00
-    - Match Odds and Both teams to Score: back Samsunspor/Yes at 13.00: -£0.42 on £16 (-2.7p per £1), quiet minute -£2.41, gap 3 steps, money £16, implied 13.11
-  - Break-even, back 0 - 1 (Correct Score): pays if a goal comes less than 39 in 100; the market says 18 in 100; we say -.
-  - Break-even, lay 0 - 1 (Correct Score): pays if a goal comes more than 39 in 100; the market says 18 in 100; we say -.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
-- 910 READINGS: no reading (last one 114 s old, limit 15 s).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:15 UK, minute 61)
 **Score:** Sivasspor 0 Samsunspor 1 (confirmed by Betfair's Correct Score and its goal-line markets)
