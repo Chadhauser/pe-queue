@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-23 07:22 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-23 09:55 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **M765-FB1**: £0 a month at £50 a bet, £0 uncapped; 9 of 100 forward paper orders, too early to read. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -192,3 +192,9 @@ one real bet session ended 2026-11-30 14:48 exit 0
 908 08:16 UTC 23 Dec: the tape chooses the trades: machine search of every second-state -> price move -> in-and-out on honest fills; survivors onto the paper book by themselves; session alive: 1
 909 08:18 UTC 23 Dec: Inter v Lazio with every call right v the warnings the data gave v what we did; session alive: 1
 909 done: every call right £3,052 (flat £50) / £765 (1%) on 499/559 trades (£394 at 1% inside rule 39(c)); on the warnings the data gave £0 (acting on every sign 16 trades -£68 flat; goal signal under the price before all 3 goals); we made +£3.06 counted. States for 908: reports/states_909_for_908.json. 08:27 UTC 23 Dec
+910 10:06 UTC 23 Dec: goal signal every second + a second reading from the game's other markets and money; tested on every unlocked game; session alive: 1
+911 10:11 UTC 23 Dec: each game read against its own behaviour v one fixed scale, tested on every unlocked game; waiting or alive: 1
+912 10:13 UTC 23 Dec: every game in the database (tape + price-by-price files + 62,001-game minute record): patterns and what we need to trade them; added to 911's brief before it started; eco911 waiting or alive: 1 all912: 0
+913 10:27 UTC 23 Dec: triggers in combination (fair price, goal signal, xG, money, sister markets), any event the price moves on, small and many as one book; added to 911/912 brief (not started yet); sessions running: 5
+914 10:31 UTC 23 Dec: today made the full live dry day on the final code (last racing day before 26 Dec); session alive: 1 | 906B alive: 4 | REAL_MONEY_OFF present: yes | ON files: 0
+914 10:34 UTC 23 Dec: full live dry day (racing place lag £2 lay, DRY ONLY): intake pid 2826168 up since 22 Dec 19:54 UTC on the a40 code, tripwire on; first UK/IE race 11:35 UTC; switch waits on 906B; session alive: 1 | REAL_MONEY_OFF present: yes
