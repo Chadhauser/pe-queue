@@ -4,7 +4,55 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:58 UK):** Al Hussein 1 Shabab Al Ordon 4 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes)). Our expected goals 1.72-0.94, the market's 2.51-0.97. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.14 (void and left out, made on a wrong score: ~~readings alone +£1.13, both ways +£0.00~~). Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 1-3, it is 0-4; SCORE WAS WRONG HERE: readings and shadow trades from minute 34 to 90 are void.
+## FULL-TIME REVIEW (written by the program from its own log, 18:05 UK)
+**WHAT WAS WRONG:** the score on this page was wrong from minute 34 to minute 90 (16:36 to 17:51 UK, 76 minutes): we showed 1-3, Betfair's Correct Score said 0-4. Readings in that stretch are void (the goal-line shadows read only the goal count and the goal signal's own score, which were right: their trades stand, job 884). Cause: the goal-line markets settle before the match odds move is measured, so the side was taken one goal late or not at all; fixed in job 882.
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 4 times; the shadows stood aside each time.
+**Final:** Al Hussein 1 Shabab Al Ordon 4 (Betfair's Correct Score at the last look: 1-4). Goals at minutes: 34 Shabab Al Ordon, 51 Shabab Al Ordon, 67 Shabab Al Ordon, 81 Shabab Al Ordon, 90 Al Hussein.
+**Our expected goals v the score v the market:** ours 1.72-0.94 (total 2.66), the market's 2.51-0.97 (total 3.48), real goals 1-4 (5). The market was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.08.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- ~~Al Hussein v Shabab Al Ordon, readings alone, shadow: under 3.5 goals, in 2.74, out 2.62, 1.4 min, +£1.13~~ VOID: made on a wrong score
+- Al Hussein v Shabab Al Ordon, both ways, shadow: over 0.5 goals, in 1.07, out 1.07, 1.0 min, +£0.00 (not counted)
+- Al Hussein v Shabab Al Ordon, both ways, shadow: over 0.5 goals, in 1.09, out 1.1, 1.0 min, -£0.21 (not counted)
+- Al Hussein v Shabab Al Ordon, both ways, shadow: over 0.5 goals, in 1.1, out 1.11, 1.4 min, -£0.05 (not counted)
+- Al Hussein v Shabab Al Ordon, both ways, shadow: under 0.5 goals, in 10.5, out 10.5, 2.2 min, +£-0.00 (not counted)
+- ~~Al Hussein v Shabab Al Ordon, both ways, shadow: over 1.5 goals, in 1.25, out won, 3.4 min, +£3.92~~ VOID: made on a wrong score
+- ~~Al Hussein v Shabab Al Ordon, both ways, shadow: over 3.5 goals, in 1.63, out 1.74, 1.6 min, -£3.16~~ VOID: made on a wrong score
+- ~~Al Hussein v Shabab Al Ordon, both ways, shadow: over 3.5 goals, in 1.71, out 1.89, 1.8 min, -£0.24~~ VOID: made on a wrong score
+- ~~Al Hussein v Shabab Al Ordon, both ways, shadow: over 3.5 goals, in 2.04, out 2.14, 1.1 min, -£0.12~~ VOID: made on a wrong score
+- ~~Al Hussein v Shabab Al Ordon, both ways, shadow: under 3.5 goals, in 1.92, out lost, 1.9 min, +£-0.00~~ VOID: made on a wrong score
+- the live trader made no trade on this game.
+**THE STACK, this game:** all plans +£0.00 on paper (0 positions): counted +£0.00 (0), watching +£0.00 (0, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,154, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 61 minutes, a goal followed within 10 minutes in 33; quiet in 4 minutes, it stayed quiet for the next 10 in 4. Average 10-minute chance: ours 28%, the price's 31%.
+**Both ways:** minutes with the no-goal side on 13, the goal side on 16, the price fair 35, no reading 12. Shadow profit: no-goal side +£0.00, goal side -£0.26.
+**Peter's question, this game:** no money either way: the no-goal side +£0.00 in 13 minutes on, the goal side -£0.26 in 16 minutes on. What stood in the way: nothing measurable in one game; the bet delay is inside the fills.
+**What lost, why, and what would have changed it:**
+- both ways, shadow over 0.5 goals: -£0.21; why: reading turned. The other side would have made about +£0.21 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.05; why: reading turned. The other side would have made about +£0.05 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT (fixed by job 882): the score was wrong from minute 34 to 90 (we showed 1-3, it was 0-4).
+- FAULT WATCH: the lost-state guard fired 4 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 5 shadow trade(s) were in and out inside 3 minutes and lost -£3.78: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+- IDEA TO TEST (873, by 22 Dec 2026): 1 under(s) backed above 10.0, +£0.00: does a quiet minute pay for the goal that loses the stake, over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 2.66, the market 3.48, the game had 5: the market was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 4 of 4 quiet minutes and the high reading was followed by a goal in 33 of 61; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 46% of the minutes; the shadows made +£0.00 (readings alone) and -£0.26 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 34': GOAL, Shabab Al Ordon. Just before it: reading HIGH, goal in 10 minutes ours 27% v the price 28%.
+- 51': GOAL, Shabab Al Ordon. Just before it: reading HIGH, goal in 10 minutes ours 30% v the price 32%.
+- 67': GOAL, Shabab Al Ordon. Just before it: reading no band.
+- 81': GOAL, Shabab Al Ordon. Just before it: reading HIGH, goal in 10 minutes ours 29% v the price 37%.
+- 90': GOAL, Al Hussein. Just before it: reading HIGH, goal in 10 minutes ours 24% v the price 29%.
+- 60': minute 60, level (1-1). reading HIGH, goal in 10 minutes ours 30% v the price 27%. Then: a goal came at 67' (Shabab Al Ordon).
+- 78': minute 78 (1-2). reading HIGH, goal in 10 minutes ours 29% v the price 35%. Then: a goal came at 81' (Shabab Al Ordon). (lesson FB-L03: 149 of 243 games agreed, holding)
+- 44'-45': the longest quiet spell (2 minutes). A watcher sees little happening; the readings said QUIET. Then: a goal came at 51' (Shabab Al Ordon). (lesson FB-L05: 330 of 436 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (18:05 UK):** Al Hussein 1 Shabab Al Ordon 4 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes)). Our expected goals 1.72-0.94, the market's 2.51-0.97. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.14 (void and left out, made on a wrong score: ~~readings alone +£1.13, both ways +£0.00~~). Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 1-3, it is 0-4; SCORE WAS WRONG HERE: readings and shadow trades from minute 34 to 90 are void.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (17:58 UK, minute 98)
 **Score:** Al Hussein 1 Shabab Al Ordon 4 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
@@ -12,7 +60,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Al Hussein 0% v ?, draw 0% v ?, Shabab Al Ordon 100% v ?
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Al Hussein 1.72, Shabab Al Ordon 0.94 (score 1-4; the market's prices summed to 2.51 and 0.97 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.08.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.14.

@@ -4,7 +4,56 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:57 UK):** Alanyaspor 3 1461 Trabzon 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 2.58-0.65, the market's 2.59-0.66. The live trader: 2 positions on this game (0 counted, the rest watching only), -£100.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£3.20. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 18:04 UK)
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 3 times; the shadows stood aside each time.
+**Final:** Alanyaspor 3 1461 Trabzon 2 (Betfair's Correct Score at the last look: 3-2). Goals at minutes: 28 1461 Trabzon, 49 Alanyaspor, 58 Alanyaspor, 61 Alanyaspor, 68 1461 Trabzon.
+**Our expected goals v the score v the market:** ours 2.58-0.65 (total 3.23), the market's 2.59-0.66 (total 3.26), real goals 3-2 (5). The market was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.71.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Alanyaspor v 1461 Trabzon, Reading Led 872 (goal-line score), in 3.65, out held to the result (plan rule), 1.5 min, -£50.00, market would take £174 (watching only, not counted)
+- Alanyaspor v 1461 Trabzon, Reading Led 872, in 3.65, out held to the result (plan rule), 1.5 min, -£50.00, market would take £174 (watching only, not counted)
+- Alanyaspor v 1461 Trabzon, readings alone, shadow: under 4.5 goals, in 3.6, out lost, 0.9 min, +£-0.00 (not counted)
+- Alanyaspor v 1461 Trabzon, both ways, shadow: over 1.5 goals, in 1.06, out 1.07, 0.9 min, -£0.47 (not counted)
+- Alanyaspor v 1461 Trabzon, both ways, shadow: under 1.5 goals, in 16.5, out 17.0, 1.8 min, -£0.40 (not counted)
+- Alanyaspor v 1461 Trabzon, both ways, shadow: under 1.5 goals, in 11.0, out 11.5, 15.3 min, -£2.21 (not counted)
+- Alanyaspor v 1461 Trabzon, both ways, shadow: over 2.5 goals, in 1.18, out won, 3.5 min, +£8.82 (not counted)
+- Alanyaspor v 1461 Trabzon, both ways, shadow: over 4.5 goals, in 1.31, out 1.38, 1.0 min, -£2.54 (not counted)
+- Alanyaspor v 1461 Trabzon, both ways, shadow: under 4.5 goals, in 3.6, out lost, 0.9 min, +£-0.00 (not counted)
+**THE STACK, this game:** all plans -£100.00 on paper (2 positions): counted +£0.00 (0), watching -£100.00 (2, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,154, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 60 minutes, a goal followed within 10 minutes in 25; quiet in 4 minutes, it stayed quiet for the next 10 in 4. Average 10-minute chance: ours 32%, the price's 38%.
+**Both ways:** minutes with the no-goal side on 12, the goal side on 7, the price fair 33, no reading 30. Shadow profit: no-goal side -£2.61, goal side +£5.81.
+**Peter's question, this game:** money one way (the goal side): the no-goal side -£2.61 in 12 minutes on, the goal side +£5.81 in 7 minutes on. What stood in the way: our reading was not below the no-goal break-even, so it was no better than the price; the gap between back and lay plus commission put the no-goal break-even under the market's own chance.
+**What lost, why, and what would have changed it:**
+- Reading Led 872 (goal-line score) : -£50.00; why: held to the result (plan rule). The other side would have made about +£50.00 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Reading Led 872 : -£50.00; why: held to the result (plan rule). The other side would have made about +£50.00 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- both ways, shadow over 1.5 goals: -£0.47; why: side flipped. The other side would have made about +£0.47 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 1.5 goals: -£0.40; why: side flipped. The other side would have made about +£0.40 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 1.5 goals: -£2.21; why: reading turned. The other side would have made about +£2.21 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 4.5 goals: -£2.54; why: side flipped. The other side would have made about +£2.54 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT WATCH: the lost-state guard fired 3 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 3 shadow trade(s) were in and out inside 3 minutes and lost -£3.41: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+- IDEA TO TEST (873, by 22 Dec 2026): 2 under(s) backed above 10.0, -£2.61: does a quiet minute pay for the goal that loses the stake, over every recorded game?
+- IDEA TO TEST (873, by 22 Dec 2026): Reading Led 872 (goal-line score) lost -£50.00 held to the result; the plan is frozen: would its target and stop have cut it, over every game it traded?
+- IDEA TO TEST (873, by 22 Dec 2026): Reading Led 872 lost -£50.00 held to the result; the plan is frozen: would its target and stop have cut it, over every game it traded?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 3.23, the market 3.26, the game had 5: the market was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 4 of 4 quiet minutes and the high reading was followed by a goal in 25 of 60; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 40% of the minutes; the shadows made +£0.00 (readings alone) and +£3.20 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 28': GOAL, 1461 Trabzon. Just before it: reading HIGH, goal in 10 minutes ours 34% v the price 35%.
+- 49': GOAL, Alanyaspor. Just before it: reading no band.
+- 58': GOAL, Alanyaspor. Just before it: reading HIGH, goal in 10 minutes ours 35% v the price 41%.
+- 61': GOAL, Alanyaspor. Just before it: reading NORMAL, goal in 10 minutes ours 29% v the price 40%.
+- 68': GOAL, 1461 Trabzon. Just before it: reading HIGH, goal in 10 minutes ours 36% v the price 40%.
+- 78': minute 78 (3-2). reading HIGH. Then: no goal in the next 10 minutes. (lesson FB-L03: 149 of 243 games agreed, holding)
+- 43'-45': the longest quiet spell (3 minutes). A watcher sees little happening; the readings said QUIET. Then: a goal came at 49' (Alanyaspor). (lesson FB-L05: 330 of 436 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (18:05 UK):** Alanyaspor 3 1461 Trabzon 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 2.58-0.65, the market's 2.59-0.66. The live trader: 2 positions on this game (0 counted, the rest watching only), -£100.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£3.20. Both ways now: no reading.
 
 ### WHAT CHANGED: FULL-TIME Alanyaspor 3-2 1461 Trabzon (17:54 UK, minute 90)
 **Score:** Alanyaspor 3 1461 Trabzon 2 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +61,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Alanyaspor 97% v ?, draw 3% v ?, 1461 Trabzon 0% v ?
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Alanyaspor 2.58, 1461 Trabzon 0.65 (score 3-2; the market's prices summed to 2.59 and 0.66 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.71.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£3.20.
