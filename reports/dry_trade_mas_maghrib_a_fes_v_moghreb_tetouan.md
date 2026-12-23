@@ -4,15 +4,15 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:48 UK):** Mas Maghrib A Fes 1 Moghreb Tetouan 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.72-0.22, the market's 0.92-0.18. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.04. Both ways now: no reading.
+**Bottom line (18:53 UK):** Mas Maghrib A Fes 1 Moghreb Tetouan 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.72-0.22, the market's 0.92-0.18. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.04. Both ways now: no reading.
 
-### WHAT CHANGED: HALF-TIME Mas Maghrib A Fes 1-0 Moghreb Tetouan; BOTH WAYS no-goal side on -> no reading (18:48 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:53 UK, minute 45)
 **Score:** Mas Maghrib A Fes 1 Moghreb Tetouan 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 187 seconds old); the price says 22% for the next 10 minutes.
-**Fair price v market:** Mas Maghrib A Fes 93% v 91%, draw 7% v 8%, Moghreb Tetouan 1% v 1%; over 1.5 goals 70% v 71%
+**Goal signal:** no fresh reading for this game (newest 77 seconds old); the price says 23% for the next 10 minutes.
+**Fair price v market:** Mas Maghrib A Fes 93% v 90%, draw 7% v 9%, Moghreb Tetouan 1% v 1%; over 1.5 goals 70% v 72%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Mas Maghrib A Fes 0.72, Moghreb Tetouan 0.22 (score 1-0; the market's prices summed to 0.92 and 0.18 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.53.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.53.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** pulled the offer on under 1.5 goals at 3.75 (reading changed), nothing matched. Game total +£0.04.
@@ -20,12 +20,15 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 1.5 / over 1.5 goals: no goal paid +£1.91 a minute over the last 5 (11 ticks, 4.30 to 3.60); a goal would have cost -£50.00. The goal side lost £0.63 a minute in drift; a goal would have paid +£16.17. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 28 in 100.
 - under 2.5 / over 2.5 goals: no goal paid +£0.86 a minute over the last 5 (14 ticks, 1.74 to 1.60); a goal would have cost -£25.83. The goal side lost £1.18 a minute in drift; a goal would have paid +£33.82. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 26 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 28 times in 100; the market says 22%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 330 of 436 games agreed, strong). Facts: minute 45 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 187 s old). NO TRADE: missing the goal reading (187 s old, must be under 180 s).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' ? v 22% (1-0)
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (77 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 4%, level with the honest price's 5% (score feed 27 s old, stream 2 s old).
-- OTHER MARKETS (910): goal in 5 min 7% v the price's 5%; Over 4.5 still 0 ticks in 2 min; near line Over 1.5 -3 ticks; money 0.8x this game's normal over 5 min; correct score 1-0 -2 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
+- 910 READINGS: no reading (half time or finished).
+
+### WHAT CHANGED: HALF-TIME Mas Maghrib A Fes 1-0 Moghreb Tetouan; BOTH WAYS no-goal side on -> no reading (18:48 UK, minute 45)
+**Score:** Mas Maghrib A Fes 1 Moghreb Tetouan 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 187 seconds old); the price says 22% for the next 10 minutes.
+**Fair price v market:** Mas Maghrib A Fes 93% v 91%, draw 7% v 8%, Moghreb Tetouan 1% v 1%; over 1.5 goals 70% v 71%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:48 UK, minute 44)
 **Score:** Mas Maghrib A Fes 1 Moghreb Tetouan 0 (confirmed by Betfair's Correct Score and its goal-line markets)
