@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:34 UK):** PAOK 1 Athlitiki Enosi Larissa 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.95-0.17. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (17:35 UK):** PAOK 1 Athlitiki Enosi Larissa 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.98-0.17. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (17:29 UK, minute 27)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (17:34 UK, minute 32)
 **Score:** PAOK 1 Athlitiki Enosi Larissa 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 133 seconds old); the price says 32% for the next 10 minutes.
-**Fair price v market:** PAOK 94% v 89%, draw 5% v 6%, Athlitiki Enosi Larissa 1% v 1%; over 1.5 goals 91% v 94%
+**Goal signal:** no fresh reading for this game (newest 75 seconds old); the price says 35% for the next 10 minutes.
+**Fair price v market:** PAOK 94% v 99%, draw 5% v 6%, Athlitiki Enosi Larissa 1% v 0%; over 1.5 goals 89% v 95%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** PAOK 0.00, Athlitiki Enosi Larissa 0.00 (score 1-0; the market's prices summed to 0.75 and 0.13 over the same minutes)
+**Our expected goals:** PAOK 0.00, Athlitiki Enosi Larissa 0.00 (score 1-0; the market's prices summed to 0.95 and 0.17 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.47.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£4.26 a minute over the last 5 (-13 ticks, 19.50 to 34.00); a goal would have cost -£50.00. The goal side lost £0.19 a minute in drift; a goal would have paid +£2.94. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 39 in 100.
-- under 2.5 / over 2.5 goals: no goal paid -£5.30 a minute over the last 5 (-33 ticks, 4.70 to 10.00); a goal would have cost -£43.09. The goal side lost £0.66 a minute in drift; a goal would have paid +£9.07. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 42 in 100.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 32%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 22' ? v 30% (1-0); 23' ? v 30%; 24' ? v 30% goal pending; 25' ? v 31%; 26' ? v 32%
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (133 s old, must be under 180 s) (rule 38).
+- under 1.5 / over 1.5 goals: no goal paid +£6.07 a minute over the last 5 (11 ticks, 34.00 to 21.00); a goal would have cost -£50.00. The goal side made £0.18 a minute in drift; a goal would have paid +£3.92. Break-even: the no-goal side if a goal comes less than 55 in 100 in 10 minutes, the goal side if more than always.
+- under 2.5 / over 2.5 goals: no goal paid +£8.69 a minute over the last 5 (27 ticks, 10.00 to 5.30); a goal would have cost -£26.19. The goal side made £1.03 a minute in drift; a goal would have paid +£14.33. Break-even: the no-goal side if a goal comes less than 77 in 100 in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than 55 times in 100; the market says 35%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 27' ? v 33% (1-0); 28' ? v 39%; 29' ? v 41%; 30' ? v 38%; 31' ? v 35%
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (75 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (no score feed for this match).
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (17:29 UK, minute 27)
+**Score:** PAOK 1 Athlitiki Enosi Larissa 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 133 seconds old); the price says 32% for the next 10 minutes.
+**Fair price v market:** PAOK 94% v 89%, draw 5% v 6%, Athlitiki Enosi Larissa 1% v 1%; over 1.5 goals 91% v 94%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (17:24 UK, minute 22)
 **Score:** PAOK 1 Athlitiki Enosi Larissa 0 (confirmed by Betfair's Correct Score and its goal-line markets)
