@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (4 d), Baseball (4 d), Rugby (union and league) (4 d).** **Idea cards past their date: FB-02 (Football), FB-03 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-14 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-21 (Football), FB-27 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Wed 23 Dec 2026 15:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Wed 23 Dec 2026 16:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,153.91 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -210,9 +210,9 @@ Making money at honest fills (paper): Horse racing +£120 in 7 d (182 bets, each
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - money at honest fills (paper, flat, each bet once): none: no counted paper trades
-- days since anyone worked on it: 2 (2026-12-21, desk report)
+- days since anyone worked on it: 0 (2026-12-23, session desk_esports)
 - ideas open: 2 (ideas/esports.md)
-- next attempt due: 2026-12-28 (RD-ESPORTS)
+- next attempt due: 2026-12-29 (RD-ESPORTS)
 - next step: (d) what the readings (fair price, live signal, form) know that the price does not; date: 2026-12-23
 
 **Smarkets (exchange)** · desk: Smarkets desk, 22 Dec 2026: nothing live, £0 a month. In tennis, where Betfair does not suspend, Smarkets is almost never left at an old price (4.7% of looks in the first 10 seconds, about £125 a month only if every brief chance filled, and taking it breaks Smarkets' terms). When Smarkets moves first, Betfair does not follow it in either direction, so nothing goes on the trader. The next try rests an offer rather than taking one, due 27 Dec.
