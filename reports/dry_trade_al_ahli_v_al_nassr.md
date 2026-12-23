@@ -4,28 +4,34 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:36 UK):** Al Ahli 1 Al Nassr 1 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read). Our expected goals 1.18-1.07, the market's 1.51-1.50. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£43.76, both ways -£49.19. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 62% against the market's 23%; our fair price for the away is 20% against the market's 73%; a goal's side has been unknown for 291 seconds).
+**Bottom line (17:37 UK):** Al Ahli 1 Al Nassr 1 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read). Our expected goals 1.20-1.09, the market's 1.53-1.52. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£43.76, both ways -£49.19. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 63% against the market's 21%; our fair price for the away is 20% against the market's 75%; a goal's side has been unknown for 345 seconds).
 
-### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (17:32 UK, minute 73)
+### WHAT CHANGED: goal signal 30% crossed above the goal side's break-even (28%) (17:37 UK, minute 78)
 **Score:** Al Ahli 1 Al Nassr 1 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 20% against the market's 5%; our fair price for the draw is 56% against the market's 24%; our fair price for the away is 24% against the market's 71%; a goal's side has been unknown for 62 seconds).
-**Goal signal, next 10 minutes:** total high 29% (the price says 34%); Al Ahli normal 17% (price 16%); Al Nassr quiet 12% (price 18%). Reading 48 seconds old.
-**Fair price v market:** Al Ahli 20% v 5%, draw 56% v 24%, Al Nassr 24% v 71%; over 3.5 goals 15% v 58%
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 63% against the market's 21%; our fair price for the away is 20% against the market's 75%; a goal's side has been unknown for 345 seconds).
+**Goal signal, next 10 minutes:** total high 30% (the price says 35%); Al Ahli normal 18% (price 17%); Al Nassr quiet 12% (price 19%). Reading 30 seconds old.
+**Fair price v market:** Al Ahli 17% v 4%, draw 63% v 21%, Al Nassr 20% v 75%; over 3.5 goals 10% v 50%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Al Ahli 1.09, Al Nassr 1.00 (score 1-1; the market's prices summed to 1.43 and 1.41 over the same minutes)
+**Our expected goals:** Al Ahli 1.20, Al Nassr 1.09 (score 1-1; the market's prices summed to 1.53 and 1.52 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.38.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£43.76.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£49.19.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid -£4.63 a minute over the last 5 (-91 ticks, 1.31 to 2.44); a goal would have cost -£50.00. The goal side made £23.44 a minute in drift; a goal would have paid +£235.20. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 35%; we say 29%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 72' 20% v 33% (1-1); 73' 29% v 35%
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 73 (Betfair clock, now); reading HIGH (goal signal, 48 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
+- under 3.5 / over 3.5 goals: no goal paid +£1.94 a minute over the last 5 (20 ticks, 2.42 to 2.02); a goal would have cost -£50.00. The goal side lost £1.40 a minute in drift; a goal would have paid +£35.28. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 28 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£0.77 a minute over the last 5 (9 ticks, 1.24 to 1.15); a goal would have cost -£19.31. The goal side lost £3.45 a minute in drift; a goal would have paid +£85.75. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 29 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 28 times in 100; the market says 35%; we say 30%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 74' 32% v 36% (1-1); 75' 31% v 35%; 76' 35% v 33%; 77' 31% v 33%
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 78 (Betfair clock, now); reading HIGH (goal signal, 31 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 31%, level with the honest price's 29% (score feed 33 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 14% v the price's 16%; near line Over 3.5 +3 ticks; money 1.2x this game's normal over 5 min; correct score 1-2 +90 ticks.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 30%, level with the honest price's 29% (score feed 18 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 14% v the price's 16%; near line Over 3.5 -10 ticks; money 2.2x this game's normal over 5 min; correct score 1-2 -9 ticks.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (17:32 UK, minute 73)
+**Score:** Al Ahli 1 Al Nassr 1 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 20% against the market's 5%; our fair price for the draw is 56% against the market's 24%; our fair price for the away is 24% against the market's 71%; a goal's side has been unknown for 62 seconds).
+**Goal signal, next 10 minutes:** total high 29% (the price says 34%); Al Ahli normal 17% (price 16%); Al Nassr quiet 12% (price 18%). Reading 48 seconds old.
 
 ### WHAT CHANGED: GOAL 3: Al Ahli 1-1 Al Nassr (17:31 UK, minute 76)
 **Score:** Al Ahli 1 Al Nassr 1 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read)
