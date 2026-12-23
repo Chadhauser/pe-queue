@@ -4,25 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:54 UK):** Al Salt 2 Doqarah FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.03-0.01, the market's 1.52-1.52. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (14:55 UK):** Al Salt 2 Doqarah FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.03-0.01, the market's 1.56-1.56. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:54 UK, minute 96)
+### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (14:55 UK, minute 90)
 **Score:** Al Salt 2 Doqarah FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 754 seconds old); the price says 13% for the next 10 minutes.
+**Goal signal, next 10 minutes:** total quiet 5% (the price says 8%); Al Salt quiet 1% (price 4%); Doqarah FC normal 4% (price 4%). Reading 74 seconds old.
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Al Salt 0.03, Doqarah FC 0.01 (score 2-0; the market's prices summed to 1.52 and 1.52 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**Our expected goals:** Al Salt 0.03, Doqarah FC 0.01 (score 2-0; the market's prices summed to 1.56 and 1.56 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 92' ? v 19% (2-0); 93' ? v 17%; 94' ? v 13%; 95' ? v 12%; 96' ? v 13%
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (754 s old, must be under 180 s) (rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 97' ? v 8% (2-0)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 74 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 5%, level with the honest price's 5% (score feed 5 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 6% v the price's 5%; Over 4.5 drifted 2 ticks in 2 min; near line Over 2.5 -16 ticks; money 1.7x this game's normal over 5 min; correct score 2-0 -6 ticks.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 4%, level with the honest price's 5% (score feed 19 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 5% v the price's 5%; Over 4.5 drifted 8 ticks in 2 min; near line Over 2.5 -30 ticks; money 1.9x this game's normal over 5 min; correct score 2-0 -6 ticks.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:54 UK, minute 96)
+**Score:** Al Salt 2 Doqarah FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 754 seconds old); the price says 13% for the next 10 minutes.
+**Form:** form book unreadable (AttributeError)
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:49 UK, minute 91)
 **Score:** Al Salt 2 Doqarah FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
