@@ -4,29 +4,34 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:22 UK):** Alanyaspor 0 1461 Trabzon 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.60-0.15, the market's 0.57-0.14. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no-goal side on.
+**Bottom line (16:23 UK):** Alanyaspor 0 1461 Trabzon 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.64-0.16, the market's 0.60-0.15. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 33% crossed above the no-goal side's break-even (30%) (16:23 UK, minute 22)
+**Score:** Alanyaspor 0 1461 Trabzon 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 33% (the price says 34%); Alanyaspor normal 27% (price 27%); 1461 Trabzon normal 7% (price 7%). Reading 60 seconds old.
+**Fair price v market:** Alanyaspor 74% v 79%, draw 18% v 14%, 1461 Trabzon 8% v 7%; over 0.5 goals 93% v 96%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Alanyaspor 0.64, 1461 Trabzon 0.16 (score 0-0; the market's prices summed to 0.60 and 0.15 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.71.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 28.00, £50.00; pulled the offer on under 0.5 goals at 28.00 (reading changed), nothing matched. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£2.10 a minute over the last 5 (4 ticks, 34.00 to 28.00); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£1.96. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than always.
+- under 1.5 / over 1.5 goals: no goal paid +£1.58 a minute over the last 5 (5 ticks, 7.20 to 6.20); a goal would have cost -£37.14. The goal side lost £0.33 a minute in drift; a goal would have paid +£6.12. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- the draw (back it / lay it): no goal paid +£0.82 a minute over the last 5 (3 ticks, 7.80 to 7.20); a goal would have cost -£21.64 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than never.
+- In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 35%; we say 33%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 21' 34% v 35% (0-0); 22' 33% v 35%
+- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 68 of 127 games agreed, unclear). Facts: minute 22 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 60 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 32%, ABOVE the honest price's 29% (score feed 14 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 15% v the price's 16%; Over 4.5 drifted 4 ticks in 2 min; near line Over 0.5 +0 ticks; money 1.1x this game's normal over 5 min; correct score 0-0 -1 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 34% crossed below the no-goal side's break-even (41%) (16:22 UK, minute 21)
 **Score:** Alanyaspor 0 1461 Trabzon 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 35%); Alanyaspor normal 28% (price 28%); 1461 Trabzon normal 7% (price 7%). Reading 66 seconds old.
 **Fair price v market:** Alanyaspor 74% v 80%, draw 18% v 13%, 1461 Trabzon 8% v 6%; over 0.5 goals 93% v 97%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Alanyaspor 0.60, 1461 Trabzon 0.15 (score 0-0; the market's prices summed to 0.57 and 0.14 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.71.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 28.00, £50.00. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£3.50 a minute over the last 5 (6 ticks, 38.00 to 28.00); a goal would have cost -£50.00. The goal side lost £0.10 a minute in drift; a goal would have paid +£1.47. Break-even: the no-goal side if a goal comes less than 41 in 100 in 10 minutes, the goal side if more than 40 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.58 a minute over the last 5 (5 ticks, 7.20 to 6.20); a goal would have cost -£37.14. The goal side lost £0.25 a minute in drift; a goal would have paid +£6.12. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- the draw (back it / lay it): no goal paid -£0.26 a minute over the last 5 (-1 ticks, 7.60 to 7.80); a goal would have cost -£22.58 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than 41 times in 100; the market says 35%; we say 34%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 68 of 127 games agreed, unclear). Facts: minute 21 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 66 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 33%, ABOVE the honest price's 29% (score feed 26 s old, stream 0 s old).
-- OTHER MARKETS (910): goal in 5 min 15% v the price's 16%; Over 4.5 drifted 4 ticks in 2 min; near line Over 0.5 +0 ticks; money 1.6x this game's normal over 5 min; correct score 0-0 +0 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 34% crossed above the no-goal side's break-even (26%) (16:20 UK, minute 19)
 **Score:** Alanyaspor 0 1461 Trabzon 0 (confirmed by Betfair's Correct Score and its goal-line markets)

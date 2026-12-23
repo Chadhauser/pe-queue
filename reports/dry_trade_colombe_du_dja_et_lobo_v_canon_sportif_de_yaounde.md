@@ -4,25 +4,29 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:23 UK):** Colombe du Dja et Lobo 4 Canon Sportif De Yaounde 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 2.63-1.92. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (16:24 UK):** Colombe du Dja et Lobo 4 Canon Sportif De Yaounde 0 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.00-0.00, the market's 2.63-1.99. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:21 UK, minute 96)
-**Score:** Colombe du Dja et Lobo 4 Canon Sportif De Yaounde 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**Goal signal:** no fresh reading for this game (newest 95 seconds old); the price says 23% for the next 10 minutes.
-**Fair price v market:** Colombe du Dja et Lobo 100% v 99%, draw 0% v 8%, Canon Sportif De Yaounde 0% v 1%; over 4.5 goals 0% v 23%
+### WHAT CHANGED: GOAL 5: Colombe du Dja et Lobo 4-0 Canon Sportif De Yaounde (pending Betfair settlement) (16:24 UK, minute 98)
+**Score:** Colombe du Dja et Lobo 4 Canon Sportif De Yaounde 0 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal:** no fresh reading for this game (newest 175 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Colombe du Dja et Lobo 100% v 99%, draw 0% v 8%, Canon Sportif De Yaounde 0% v 1%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Colombe du Dja et Lobo 0.00, Canon Sportif De Yaounde 0.00 (score 4-0; the market's prices summed to 2.63 and 1.58 over the same minutes)
+**Our expected goals:** Colombe du Dja et Lobo 0.00, Canon Sportif De Yaounde 0.00 (score 4-0; the market's prices summed to 2.63 and 1.99 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.55.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 4.5 / over 4.5 goals: no goal paid +£3.06 a minute over the last 5 (40 ticks, 1.68 to 1.28); a goal would have cost -£50.00. The goal side lost £7.57 a minute in drift; a goal would have paid +£88.20. Break-even: the no-goal side if a goal comes less than 38 in 100 in 10 minutes, the goal side if more than 46 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 38 times in 100; the market says 23%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 91' ? v 31% (4-0); 92' ? v 26%; 93' ? v 31%; 94' ? v 26%; 95' ? v 23%
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 96' ? v 23% (4-0) goal pending; 97' ? v 9%; 98' ? v 6%
+- **WHAT TO WATCH NOW:** the market is SUSPENDED and the score is not confirmed: NO TRADE until Betfair settles what happened (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (no score feed for this match).
+- 910 READINGS: no reading (last one 15 s old, limit 15 s).
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:21 UK, minute 96)
+**Score:** Colombe du Dja et Lobo 4 Canon Sportif De Yaounde 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal:** no fresh reading for this game (newest 95 seconds old); the price says 23% for the next 10 minutes.
+**Fair price v market:** Colombe du Dja et Lobo 100% v 99%, draw 0% v 8%, Canon Sportif De Yaounde 0% v 1%; over 4.5 goals 0% v 23%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:16 UK, minute 91)
 **Score:** Colombe du Dja et Lobo 4 Canon Sportif De Yaounde 0 (confirmed by Betfair's Correct Score and its goal-line markets)
