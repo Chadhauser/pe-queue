@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (4 d), Baseball (4 d), Rugby (union and league) (4 d).** **Idea cards past their date: FB-02 (Football), FB-03 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-14 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-21 (Football), FB-27 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Wed 23 Dec 2026 07:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Wed 23 Dec 2026 08:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,140.99 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -9,7 +9,7 @@ Making money at honest fills (paper): Horse racing +£120 in 6 d (182 bets, each
 
 **Football** · desk: Football, 23 Dec 2026: nothing live for real money (£0; paper -£1,633 a month (not a monthly rate: under 20 days of record) at honest fills); a fair-price stop on the lay-the-draw plan made it worse (-£2.72 a trade v -£1.87 on the same 94 games), because the 6-point gap is the goal arriving, not a warning before it, so the next try lets our price pick the game instead.
 - one-second days: 20 (from 2026-12-04)
-- outside data paired: 87%
+- outside data paired: 86%
 - fair price / signal: calibrated: goal signal beats 53/level 22/worse 1; fair price beats 1/level 58/worse 8
 - honest tests, last 7 days: 45
 - plans on paper: 32 frozen on the trader (1 waiting: engine not built); 17 older paper rules
@@ -33,7 +33,7 @@ Making money at honest fills (paper): Horse racing +£120 in 6 d (182 bets, each
 - next attempt due: 2026-12-23 (RC-05)
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-23
 
-**Greyhounds** · desk: Greyhounds, 21 Dec 2026: nothing live, £0 a month; resting our own back offer 20-60 s before the off, instead of taking the price, turned the same 361 dog bets from +2.7 to +11.6 per £100 (+£327 on £2,809). That is not yet clear of luck, so it gets a longer replay on 1 Nov-11 Dec by 24 Dec.
+**Greyhounds** · desk: MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
 - one-second days: 8 (from 2026-12-15)
 - outside data paired: GB/IE 100%, overseas 93%
 - fair price / signal: calibrated: greyhounds beats 0/level 35/worse 54
@@ -41,14 +41,14 @@ Making money at honest fills (paper): Horse racing +£120 in 6 d (182 bets, each
 - plans on paper: 0 frozen on the trader; 2 older paper rules
 - live honest paper bets: 0 of 30
 - money at honest fills (paper, flat, each bet once): none: no counted paper trades
-- days since anyone worked on it: 2 (2026-12-21, desk report)
+- days since anyone worked on it: 0 (2026-12-23, desk report)
 - ideas open: 5 (ideas/greyhounds.md)
-- next attempt due: 2026-12-23 (GR-01)
+- next attempt due: 2026-12-23 (RD-GREYHOUNDS)
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-23
 
 **Tennis** · desk: Tennis, 22 Dec 2026: nothing live, £0 a month at honest fills (1 frozen plan waiting, 0 of 30 live paper bets); the goal signal is football's and does not apply to tennis, so its tennis equivalent, the first "break in the next game" reading was built and scored on 5,576 games, and the match price already knows what it knows, with one lead (women's ITF servers are broken more than the price says), which is tested next by 28 Dec.
 - one-second days: 20 (from 2026-12-04)
-- outside data paired: singles 96%, doubles 33%
+- outside data paired: singles 92%, doubles 33%
 - fair price / signal: calibrated: tennis beats 1/level 68/worse 7
 - honest tests, last 7 days: 0
 - plans on paper: 1 frozen on the trader (1 waiting: engine not built)
@@ -59,17 +59,17 @@ Making money at honest fills (paper): Horse racing +£120 in 6 d (182 bets, each
 - next attempt due: 2026-12-23 (TN-03)
 - next step: (e) the trade built from that: in and out, honest fills, chosen on older days and judged once on newer; date: 2026-12-25
 
-**Cricket** · desk: MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
+**Cricket** · desk: Cricket, 23 Dec 2026: nothing live, £0 a month. Cricket now has its first measured "what happens next" reading. After a bad patch, the batting side's chance bounces back 1.6 points in the next over, on both older and newer days. Its first trade was judged once on the locked days and is not a plan yet (results and the loss below). Must-have 6 (nightly re-test) does not apply: no cricket plan is live.
 - one-second days: 0; 27 d at 2-3 s in play
-- outside data paired: 86%
+- outside data paired: 85%
 - fair price / signal: calibrated: cricket beats 1/level 21/worse 19
 - honest tests, last 7 days: 0
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - money at honest fills (paper, flat, each bet once): none: no counted paper trades
-- days since anyone worked on it: 2 (2026-12-21, desk report)
+- days since anyone worked on it: 0 (2026-12-23, desk report)
 - ideas open: 3 (ideas/cricket.md)
-- next attempt due: 2026-12-24 (CR-SIG877)
+- next attempt due: 2026-12-27 (CR-01)
 - next step: (e) the trade built from that: in and out, honest fills, chosen on older days and judged once on newer; date: 2026-12-23
 
 **Golf** · desk: Golf, 21 Dec 2026: nothing live, £0 a month at honest fills (no plan yet). No goal signal: golf has no live "what happens next" reading yet (card RD-GOLF, due 25 Dec). Six years of Betfair golf history show the winner market makes about 1.1 two-tick round trips an hour per leading player (675 tournaments, Jan 2020-Apr 2026), enough to be worth pricing at honest fills on our own tape when it unlocks on 28 Dec.
