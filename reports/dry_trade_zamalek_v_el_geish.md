@@ -4,29 +4,34 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:10 UK):** Zamalek 1 El Geish 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.36-0.22, the market's 0.88-0.47. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.12. Both ways now: goal side on. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 80% against the market's 56%).
+**Bottom line (19:12 UK):** Zamalek 1 El Geish 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.38-0.26, the market's 0.92-0.49. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.12. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 80% against the market's 56%).
 
-### WHAT CHANGED: BOTH WAYS no reading -> goal side on (19:09 UK, minute 47)
+### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair; goal signal 22% crossed below the goal side's break-even (24%) (19:12 UK, minute 50)
 **Score:** Zamalek 1 El Geish 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 80% against the market's 55%).
-**Goal signal, next 10 minutes:** total normal 22% (the price says 24%); Zamalek quiet 5% (price 14%); El Geish high 16% (price 9%). Reading 15 seconds old.
-**Fair price v market:** Zamalek 80% v 55%, draw 16% v 31%, El Geish 4% v 14%; over 1.5 goals 64% v 70%
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 80% against the market's 56%).
+**Goal signal, next 10 minutes:** total normal 22% (the price says 24%); Zamalek quiet 5% (price 15%); El Geish high 16% (price 10%). Reading 25 seconds old.
+**Fair price v market:** Zamalek 80% v 56%, draw 16% v 31%, El Geish 3% v 13%; over 1.5 goals 61% v 68%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Zamalek 0.36, El Geish 0.20 (score 1-0; the market's prices summed to 0.87 and 0.46 over the same minutes)
+**Our expected goals:** Zamalek 0.38, El Geish 0.26 (score 1-0; the market's prices summed to 0.92 and 0.49 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.16.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£1.12.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£0.28 a minute over the last 5 (2 ticks, 3.55 to 3.45); a goal would have cost -£50.00. The goal side lost £0.14 a minute in drift; a goal would have paid +£20.09. Break-even: the no-goal side if a goal comes less than 5 in 100 in 10 minutes, the goal side if more than 7 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.07 a minute over the last 5 (1 ticks, 1.50 to 1.49); a goal would have cost -£28.26. The goal side lost £0.16 a minute in drift; a goal would have paid +£55.51. Break-even: the no-goal side if a goal comes less than 2 in 100 in 10 minutes, the goal side if more than 3 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 5 times in 100; the market says 24%; we say 22%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 52' ? v 28% (1-0); 53' ? v 28%
+- under 1.5 / over 1.5 goals: no goal paid +£1.23 a minute over the last 5 (8 ticks, 3.60 to 3.20); a goal would have cost -£50.00. The goal side lost £0.60 a minute in drift; a goal would have paid +£19.60. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 24 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.48 a minute over the last 5 (7 ticks, 1.50 to 1.43); a goal would have cost -£26.56. The goal side lost £1.29 a minute in drift; a goal would have paid +£51.30. Break-even: the no-goal side if a goal comes less than 15 in 100 in 10 minutes, the goal side if more than 20 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 20 times in 100; the market says 24%; we say 22%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 47' 22% v 24% (1-0); 48' 22% v 24%
 - **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 22%, level with the honest price's 22% (score feed 16 s old, stream 0 s old).
-- OTHER MARKETS (910): goal in 5 min 9% v the price's 12%; Over 4.5 still 0 ticks in 2 min; near line Over 1.5 -2 ticks; correct score 1-0 -1 ticks.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 22%, level with the honest price's 22% (score feed 29 s old, stream 4 s old).
+- OTHER MARKETS (910): goal in 5 min 13% v the price's 12%; Over 4.5 drifted 3 ticks in 2 min; near line Over 1.5 -1 ticks; correct score 1-0 -1 ticks.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: BOTH WAYS no reading -> goal side on (19:09 UK, minute 47)
+**Score:** Zamalek 1 El Geish 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 80% against the market's 55%).
+**Goal signal, next 10 minutes:** total normal 22% (the price says 24%); Zamalek quiet 5% (price 14%); El Geish high 16% (price 9%). Reading 15 seconds old.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:08 UK, minute 52)
 **Score:** Zamalek 1 El Geish 0 (confirmed by Betfair's Correct Score and its goal-line markets)
