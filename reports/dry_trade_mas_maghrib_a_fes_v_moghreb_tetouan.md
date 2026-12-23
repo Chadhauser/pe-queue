@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:06 UK):** Mas Maghrib A Fes 1 Moghreb Tetouan 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.72-0.22, the market's 1.03-0.21. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.04. Both ways now: goal side on.
+**Bottom line (19:07 UK):** Mas Maghrib A Fes 1 Moghreb Tetouan 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.75-0.23, the market's 1.05-0.21. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.04. Both ways now: goal side on.
 
 ### WHAT CHANGED: BOTH WAYS no reading -> goal side on (19:06 UK, minute 46)
 **Score:** Mas Maghrib A Fes 1 Moghreb Tetouan 0 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +12,7 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Mas Maghrib A Fes 91% v 90%, draw 8% v 9%, Moghreb Tetouan 1% v 1%; over 1.5 goals 70% v 71%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Mas Maghrib A Fes 0.72, Moghreb Tetouan 0.22 (score 1-0; the market's prices summed to 1.03 and 0.21 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.53.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.53.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** rested an offer to back over 1.5 goals at 1.42, £50.00. Game total +£0.04.
