@@ -4,11 +4,11 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:53 UK):** Al Hussein 1 Shabab Al Ordon 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.93-0.37, the market's 1.17-0.50. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.26. Both ways now: no-goal side on.
+**Bottom line (16:58 UK):** Al Hussein 1 Shabab Al Ordon 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.93-0.37, the market's 1.17-0.50. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.26. Both ways now: no-goal side on.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:53 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:58 UK, minute 45)
 **Score:** Al Hussein 1 Shabab Al Ordon 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 42 seconds old); the price says 30% for the next 10 minutes.
+**Goal signal:** no fresh reading for this game (newest 47 seconds old); the price says 30% for the next 10 minutes.
 **Fair price v market:** Al Hussein 83% v 82%, draw 13% v 14%, Shabab Al Ordon 3% v 4%; over 1.5 goals 76% v 83%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Al Hussein 0.93, Shabab Al Ordon 0.37 (score 1-0; the market's prices summed to 1.17 and 0.50 over the same minutes)
@@ -21,9 +21,14 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 2.5 / over 2.5 goals: no goal paid +£0.41 a minute over the last 5 (5 ticks, 2.50 to 2.40); a goal would have cost -£31.62. The goal side lost £1.22 a minute in drift; a goal would have paid +£20.08. Break-even: the no-goal side if a goal comes less than 11 in 100 in 10 minutes, the goal side if more than 38 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 31%; we say 6%. **NO-GOAL SIDE ON**
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (43 s old, must be under 180 s) (rule 38).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (47 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (half time or finished).
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:53 UK, minute 45)
+**Score:** Al Hussein 1 Shabab Al Ordon 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 42 seconds old); the price says 30% for the next 10 minutes.
+**Fair price v market:** Al Hussein 83% v 82%, draw 13% v 14%, Shabab Al Ordon 3% v 4%; over 1.5 goals 76% v 83%
 
 ### WHAT CHANGED: HALF-TIME Al Hussein 1-0 Shabab Al Ordon (16:48 UK, minute 45)
 **Score:** Al Hussein 1 Shabab Al Ordon 0 (confirmed by Betfair's Correct Score and its goal-line markets)
