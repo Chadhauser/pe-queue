@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-23 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 11:30 UK: PLANS -£10.79 counted, -£18.80 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted -£323.70, readings alone +£0.00 (one day: not a monthly rate). Games: 4 live, 1 about to start, 3 finished, 64 still to come.
+**Day's paper total, 11:31 UK: PLANS -£11.71 counted, -£19.96 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted -£351.30, readings alone +£0.00 (one day: not a monthly rate). Games: 5 live, 0 about to start, 3 finished, 64 still to come.
 
 Trader's own record today (football, settled, each trade once, 0 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,140.99 from £1,000 on 2026-12-16.
 
@@ -8,17 +8,15 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **Yokohama FC 1-1 Yokohama FM (goal pending)**, 69'. Expected goals ours 0.00 v market 2.37 v goals 2. Open: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) (Over 1.5 Goals, +£0.00); readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_yokohama_fc_v_yokohama_fm.md)
+- **Yokohama FC 2-1 Yokohama FM**, 71'. Expected goals ours 0.00 v market 2.46 v goals 3. Open: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) (Over 1.5 Goals, +£0.00); readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_yokohama_fc_v_yokohama_fm.md)
 
-- **Shimizu 0-1 Kashima**, 75'. Expected goals ours 0.03 v market 2.23 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_shimizu_v_kashima.md)
+- **Shimizu 0-1 Kashima**, 76'. Expected goals ours 0.03 v market 2.26 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_shimizu_v_kashima.md)
 
-- **Bandirmaspor 0-0 Genclerbirligi**, 75'. Expected goals ours 0.03 v market 2.16 v goals 0. Open: no plan open; readings alone flat. Game: plans -£10.79 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£10.79). [page](dry_trade_bandirmaspor_v_genclerbirligi.md)
+- **Bandirmaspor 0-0 Genclerbirligi**, 77'. Expected goals ours 0.03 v market 2.25 v goals 0. Open: no plan open; readings alone flat. Game: plans -£11.71 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£11.71). [page](dry_trade_bandirmaspor_v_genclerbirligi.md)
 
-- **Rasi Salai United FC 0-0 Prachuap**, 30'. Expected goals ours 0.00 v market 0.95 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, -£18.80 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£18.80). [page](dry_trade_rasi_salai_united_fc_v_prachuap.md)
+- **Rasi Salai United FC 0-0 Prachuap**, 31'. Expected goals ours 0.00 v market 0.98 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, -£19.96 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£19.96). [page](dry_trade_rasi_salai_united_fc_v_prachuap.md)
 
-## Starting
-
-- Sukhothai v BG Pathumthani United, kick-off 11:30, match odds £3,070 matched. [page](dry_trade_sukhothai_v_bg_pathumthani_united.md)
+- **Sukhothai 0-0 BG Pathumthani United**, 1'. Expected goals ours 0.00 v market 0.00 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_sukhothai_v_bg_pathumthani_united.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -34,4 +32,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Deportiva Alajuelense (W) v Sporting CR (W) (only £522 matched at kick-off (floor £2,000)); Dong Nai U19 v TP Ho Chi Minh FC U19 (only £22 matched at kick-off (floor £2,000)); PVF U19 v Song Lam Nghe An U19 (only £50 matched at kick-off (floor £2,000)); Khonkaen United U21 v Chainat Hornbill U21 (only £420 matched at kick-off (floor £2,000)); Pattaya United U21 v Nong Bua Pitchaya FC U21 (only £329 matched at kick-off (floor £2,000)); Fatih Vatan Spor (W) v Fenerbahce (W) (only £105 matched at kick-off (floor £2,000)); Beyoglu YC U19 v Erokspor U19 (only £27 matched at kick-off (floor £2,000)); Rayong FC U21 v Bangkok United U21 (only £3 matched at kick-off (floor £2,000)); Indian Air Force v Garhwal FC (only £12 matched at kick-off (floor £2,000)); Trabzonspor (W) v Kayseri KFK (W) (only £351 matched at kick-off (floor £2,000)); PAOK U19 v Kifisia FC U19 (only £116 matched at kick-off (floor £2,000)); 1207 Antalyaspor (W) v Yuksekova Belediyespor (W) (only £14 matched at kick-off (floor £2,000)); Southern District U22 v HK Rangers U22 (only £330 matched at kick-off (floor £2,000)); Shatin SA U22 v Tai Po U22 (only £900 matched at kick-off (floor £2,000)); Fenerbahce U19 v Goztepe U19 (only £92 matched at kick-off (floor £2,000)); Angkor Tiger FC v Siem Reap (only £19 matched at kick-off (floor £2,000))
 
-_Rebuilt 11:30:24 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 11:31:55 UK on a change in any game. Plans and readings alone are kept apart and never added._
