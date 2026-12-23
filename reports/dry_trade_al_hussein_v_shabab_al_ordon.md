@@ -4,28 +4,33 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:04 UK):** Al Hussein 1 Shabab Al Ordon 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.96-0.39, the market's 1.26-0.55. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.26. Both ways now: goal side on.
+**Bottom line (17:06 UK):** Al Hussein 1 Shabab Al Ordon 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.01-0.41, the market's 1.31-0.58. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.26. Both ways now: goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.25 (17:06 UK, minute 49)
+**Score:** Al Hussein 1 Shabab Al Ordon 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 32%); Al Hussein normal 22% (price 21%); Shabab Al Ordon normal 10% (price 11%). Reading 13 seconds old.
+**Fair price v market:** Al Hussein 80% v 83%, draw 15% v 14%, Shabab Al Ordon 4% v 4%; over 1.5 goals 75% v 80%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Al Hussein 1.01, Shabab Al Ordon 0.41 (score 1-0; the market's prices summed to 1.31 and 0.58 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.08.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back over 1.5 goals at 1.24, £50.00; pulled the offer on over 1.5 goals at 1.24 (reading changed), nothing matched; rested an offer to back over 1.5 goals at 1.25, £50.00; pulled the offer on over 1.5 goals at 1.25 (reading changed), nothing matched; rested an offer to back over 1.5 goals at 1.25, £50.00; matched £16.00 backing over 1.5 goals at 1.25 (resting offer); open now -£0.13 at the real price. Game total -£0.26.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.54 a minute over the last 5 (8 ticks, 5.90 to 5.10); a goal would have cost -£50.00. The goal side lost £0.32 a minute in drift; a goal would have paid +£10.78. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.15 a minute over the last 5 (17 ticks, 2.10 to 1.88); a goal would have cost -£29.41. The goal side lost £0.97 a minute in drift; a goal would have paid +£26.83. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 24 times in 100; the market says 32%; we say 32%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 46' 31% v 31% (1-0); 47' 32% v 31%; 48' 31% v 32%
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 49 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 13 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 30%, level with the honest price's 29% (score feed 48 s old, stream 0 s old).
+- OTHER MARKETS (910): goal in 5 min 16% v the price's 16%; Over 4.5 drifted 4 ticks in 2 min; near line Over 1.5 -2 ticks; correct score 1-0 -3 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no reading -> goal side on (17:03 UK, minute 46)
 **Score:** Al Hussein 1 Shabab Al Ordon 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 31% (the price says 31%); Al Hussein normal 22% (price 20%); Shabab Al Ordon normal 9% (price 11%). Reading 7 seconds old.
 **Fair price v market:** Al Hussein 80% v 83%, draw 15% v 14%, Shabab Al Ordon 4% v 4%; over 1.5 goals 77% v 81%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Al Hussein 0.93, Shabab Al Ordon 0.37 (score 1-0; the market's prices summed to 1.24 and 0.54 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.08.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 1.5 goals at 6.80 (reading changed), nothing matched; rested an offer to back over 1.5 goals at 1.24, £50.00. Game total -£0.26.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£0.34 a minute over the last 5 (2 ticks, 5.90 to 5.70); a goal would have cost -£50.00. The goal side lost £0.16 a minute in drift; a goal would have paid +£10.78. Break-even: the no-goal side if a goal comes less than 6 in 100 in 10 minutes, the goal side if more than 13 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.29 a minute over the last 5 (3 ticks, 2.10 to 2.04); a goal would have cost -£31.58. The goal side lost £0.44 a minute in drift; a goal would have paid +£28.06. Break-even: the no-goal side if a goal comes less than 8 in 100 in 10 minutes, the goal side if more than 14 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 6 times in 100; the market says 31%; we say 31%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 47' ? v 32% (1-0); 48' ? v 33%
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 46 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 7 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 31%, level with the honest price's 29% (score feed 41 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 11% v the price's 16%; Over 4.5 drifted 1 ticks in 2 min; near line Over 1.5 -1 ticks; correct score 1-0 -3 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (17:02 UK, minute 47)
 **Score:** Al Hussein 1 Shabab Al Ordon 0 (confirmed by Betfair's Correct Score and its goal-line markets)
