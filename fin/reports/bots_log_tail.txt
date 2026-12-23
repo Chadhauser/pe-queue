@@ -1,4 +1,3 @@
-2026-12-18 15:52:56 K7 exit STOK
 2026-12-18 15:52:56 K7 new []
 2026-12-18 15:58:02 GET /positions/QQQ -> 404 {'code': 40410000, 'message': 'position does not exist'}
 2026-12-18 15:58:03 GET /positions/SPY -> 404 {'code': 40410000, 'message': 'position does not exist'}
@@ -58,3 +57,4 @@
 2026-12-23 15:51:40 K4 exit BHFAN
 2026-12-23 15:51:42 K4 exit CLDT
 2026-12-23 15:51:46 K4 exit HPK
+2026-12-23 15:54:16 K7 new []
