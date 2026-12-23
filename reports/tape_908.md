@@ -1,7 +1,7 @@
 **Live: £0 real (money off). Built and running: the standing tape search (nightly from tonight 03:30 UTC). It adds £0 a month today: nothing survived the check, so the paper book gets nothing new tonight.**
 Must-haves that apply only in part: **2** (all history) — this search needs prices and offers every second, and only the 1 s tape holds them (from 2 Nov). The 2019-2026 files have one traded price a minute and no offers, so a 30 s to 10 min round trip can't be judged on them. **11/12** (league, form, line-ups) — not in the states yet; added 28 Dec. **6** — the nightly re-test is built and registered; the first test-against-forward comparison is after the first survivor trades. Everything else applies.
 
-# The tape chooses the trades (908), Wed 23 Dec 2026. Final 14:40 UTC
+# The tape chooses the trades (908), Wed 23 Dec 2026. Final 14:20 UTC
 
 ## Bottom line
 **The machine looked at 142,337 states (1,409,181 tests) on 4,017 games. 0 pay on days it never saw.** 15 cleared the luck line on the choosing days. None held on the check days.
