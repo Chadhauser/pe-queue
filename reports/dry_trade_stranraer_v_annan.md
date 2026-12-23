@@ -4,28 +4,32 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:06 UK):** Stranraer 2 Annan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.07-0.06, the market's 0.25-0.11. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 81% against the market's 54%).
+**Bottom line (20:07 UK):** Stranraer 2 Annan 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.09-0.07, the market's 0.27-0.12. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 4 to Annan: Stranraer 2-2 Annan; BOTH WAYS no reading -> no trade: the price is fair (20:06 UK, minute 18)
+**Score:** Stranraer 2 Annan 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 29% (the price says 25%); Stranraer normal 18% (price 18%); Annan high 10% (price 8%). Reading 139 seconds old.
+**Fair price v market:** Stranraer 58% v 54%, draw 26% v 26%, Annan 16% v 19%; over 4.5 goals 88% v 91%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Stranraer 0.07, Annan 0.06 (score 2-2; the market's prices summed to 0.25 and 0.11 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.02.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 4.5 / over 4.5 goals: no goal paid -£8.46 a minute over the last 5 (-65 ticks, 4.30 to 28.00); a goal would have cost ?. The goal side made £1.91 a minute in drift; a goal would have paid -£9.82. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 66 in 100.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 27%; we say 29%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 19' ? v 27% (2-1) goal pending; 18' 29% v 27% goal pending
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 18 (Betfair clock, now); score 2-2 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 139 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 23%, level with the honest price's 22% (score feed 8 s old, stream 2 s old).
+- OTHER MARKETS (910): goal in 5 min 15% v the price's 12%; near line Over 4.5 +27 ticks; money 0.8x this game's normal over 5 min; correct score 2-2 -10 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 81% against the market's 56% (20:06 UK, minute 19)
 **Score:** Stranraer 2 Annan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 81% against the market's 56%).
 **Goal signal:** no fresh reading for this game (newest 368 seconds old); the price says 27% for the next 10 minutes.
-**Fair price v market:** Stranraer 81% v 56%, draw 13% v 15%, Annan 5% v 8%; over 3.5 goals 89% v 93%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Stranraer 0.07, Annan 0.06 (score 2-1; the market's prices summed to 0.25 and 0.11 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.02.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 4.5 / over 4.5 goals: no goal paid -£8.40 a minute over the last 5 (-62 ticks, 4.80 to 30.00); a goal would have cost ?. The goal side made £1.91 a minute in drift; a goal would have paid -£9.82. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 66 in 100.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 27%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 15' ? v 27% (2-1); 16' ? v 28%; 17' ? v 27%; 18' ? v 28%
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 19 (Betfair clock, now); reading HIGH (goal signal, 368 s old). NO TRADE: missing the score (a goal's side not yet confirmed), the goal reading (368 s old, must be under 180 s).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 20%, BELOW the honest price's 29% (score feed 13 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 18% v the price's 16%; near line Over 4.5 +30 ticks; money 0.9x this game's normal over 5 min; correct score 2-1 -209 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (20:01 UK, minute 15)
 **Score:** Stranraer 2 Annan 1 (confirmed by Betfair's Correct Score and its goal-line markets)
