@@ -4,12 +4,12 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:38 UK):** Erzurum BB 4 Antalyaspor 0 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read). Our expected goals 0.07-0.01, the market's 2.81-0.53. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.63, both ways +£1.63. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (a goal's side has been unknown for 332 seconds).
+**Bottom line (14:39 UK):** Erzurum BB 4 Antalyaspor 0 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read). Our expected goals 0.07-0.01, the market's 2.81-0.53. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.63, both ways +£1.63. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (a goal's side has been unknown for 393 seconds).
 
-### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: a goal's side has been unknown for 62 seconds (14:34 UK, minute 80)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:39 UK, minute 85)
 **Score:** Erzurum BB 4 Antalyaspor 0 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (a goal's side has been unknown for 62 seconds).
-**Goal signal:** no fresh reading for this game (newest 331 seconds old); the price says ? for the next 10 minutes.
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (a goal's side has been unknown for 368 seconds).
+**Goal signal:** no fresh reading for this game (newest 636 seconds old); the price says ? for the next 10 minutes.
 **Fair price v market:** Erzurum BB 100% v 99%, draw 0% v 0%, Antalyaspor 0% v 1%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Erzurum BB 0.07, Antalyaspor 0.01 (score 4-0; the market's prices summed to 2.81 and 0.53 over the same minutes)
@@ -19,10 +19,15 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£1.63.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 79' ? v ? (4-0)
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (331 s old, must be under 180 s) (rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 80' ? v ? (4-0); 81' ? v ?; 82' ? v ?; 83' ? v ?; 84' ? v ?
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (636 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 24 s old, limit 15 s).
+- 910 READINGS: no reading (last one 18 s old, limit 15 s).
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: a goal's side has been unknown for 62 seconds (14:34 UK, minute 80)
+**Score:** Erzurum BB 4 Antalyaspor 0 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (a goal's side has been unknown for 62 seconds).
+**Goal signal:** no fresh reading for this game (newest 331 seconds old); the price says ? for the next 10 minutes.
 
 ### WHAT CHANGED: GOAL 5: Erzurum BB 4-0 Antalyaspor (14:33 UK, minute 78)
 **Score:** Erzurum BB 4 Antalyaspor 0 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read)
