@@ -1,0 +1,18 @@
+shuffle_a.json
+1 2 buy 2 short 0 events 24779 {'1': 0, '3': 0, '5': 0, '10': 0, '21': 1, '42': 1}
+2 2 buy 2 short 0 events 24779 {'1': 0, '3': 0, '5': 0, '10': 0, '21': 2, '42': 0}
+3 1 buy 1 short 0 events 24779 {'1': 0, '3': 0, '5': 0, '10': 1, '21': 0, '42': 0}
+4 2 buy 2 short 0 events 24779 {'1': 0, '3': 0, '5': 0, '10': 0, '21': 0, '42': 2}
+5 3 buy 3 short 0 events 24779 {'1': 0, '3': 0, '5': 0, '10': 0, '21': 1, '42': 2}
+6 4 buy 4 short 0 events 24779 {'1': 0, '3': 0, '5': 0, '10': 0, '21': 0, '42': 4}
+shuffle_b.json
+11 1 buy 1 short 0 events 24779 {'1': 0, '3': 0, '5': 0, '10': 0, '21': 0, '42': 1}
+12 15 buy 14 short 1 events 24779 {'1': 0, '3': 1, '5': 2, '10': 2, '21': 3, '42': 7}
+13 8 buy 8 short 0 events 24779 {'1': 0, '3': 0, '5': 0, '10': 1, '21': 5, '42': 2}
+14 2 buy 2 short 0 events 24779 {'1': 0, '3': 1, '5': 1, '10': 0, '21': 0, '42': 0}
+15 0 buy 0 short 0 events 24779 {'1': 0, '3': 0, '5': 0, '10': 0, '21': 0, '42': 0}
+shuffle_fast.json
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: 'shuffle_fast.json'
+exit=0 secs=2
