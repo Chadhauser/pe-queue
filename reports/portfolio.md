@@ -1,15 +1,15 @@
 **No work in 3+ days: American football (4 d), Baseball (4 d), Rugby (union and league) (4 d).** **Idea cards past their date: FB-02 (Football), FB-03 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-14 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-21 (Football), FB-27 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Wed 23 Dec 2026 13:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Wed 23 Dec 2026 14:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,140.99 (from £1,000 on 2026-12-16), settled bets only, each once.
 
-Making money at honest fills (paper): Horse racing +£120 in 6 d (182 bets, each once; not a monthly rate: under 20 days). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
+Making money at honest fills (paper): Horse racing +£120 in 7 d (182 bets, each once; not a monthly rate: under 20 days). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
 **Football** · desk: Football, 23 Dec 2026: nothing live for real money (£0; paper -£1,633 a month (not a monthly rate: under 20 days of record) at honest fills); a fair-price stop on the lay-the-draw plan made it worse (-£2.72 a trade v -£1.87 on the same 94 games), because the 6-point gap is the goal arriving, not a warning before it, so the next try lets our price pick the game instead.
 - one-second days: 20 (from 2026-12-04)
-- outside data paired: 86%
+- outside data paired: 85%
 - fair price / signal: calibrated: goal signal beats 53/level 22/worse 1; fair price beats 1/level 58/worse 8
 - honest tests, last 7 days: 45
 - plans on paper: 34 frozen on the trader (1 waiting: engine not built); 17 older paper rules
@@ -27,7 +27,7 @@ Making money at honest fills (paper): Horse racing +£120 in 6 d (182 bets, each
 - honest tests, last 7 days: 4
 - plans on paper: 4 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 178 of 30 on 7 days (Racing In-Running Place Lag)
-- money at honest fills (paper, flat, each bet once): +£120 in 6 d (182 bets, each once; not a monthly rate: under 20 days)
+- money at honest fills (paper, flat, each bet once): +£120 in 7 d (182 bets, each once; not a monthly rate: under 20 days)
 - days since anyone worked on it: 0 (2026-12-23, desk report)
 - ideas open: 19 (ideas/racing.md)
 - next attempt due: 2026-12-23 (RC-05)
@@ -61,7 +61,7 @@ Making money at honest fills (paper): Horse racing +£120 in 6 d (182 bets, each
 
 **Cricket** · desk: Cricket, 23 Dec 2026: nothing live, £0 a month. Cricket now has its first measured "what happens next" reading. After a bad patch, the batting side's chance bounces back 1.6 points in the next over, on both older and newer days. Its first trade was judged once on the locked days and is not a plan yet (results and the loss below). Must-have 6 (nightly re-test) does not apply: no cricket plan is live.
 - one-second days: 0; 27 d at 2-3 s in play
-- outside data paired: 86%
+- outside data paired: 85%
 - fair price / signal: calibrated: cricket beats 1/level 21/worse 19
 - honest tests, last 7 days: 0
 - plans on paper: 0 frozen on the trader
@@ -203,7 +203,7 @@ Making money at honest fills (paper): Horse racing +£120 in 6 d (182 bets, each
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-23
 
 **Esports** · desk: Esports: nothing live, £0 a month. Today's best lead: after a CS2 map ends, the map winner went on to win 17 of 20 matches when the price said 13.3. Backing the map winner and holding made +27 per £100 on £559 at honest fills, but that is inside luck and can't be traded live until we have a live map score. Season resumes about 15 Jan 2027. (No goal signal: esports has no goals, the map score plays that part. No fair price used: none built yet, so today's test is measured against the market's own price; Valve's free team standings are still the planned source. No lay at 5.0+, no nightly re-test: nothing is live to act on.)
-- one-second days: 0; fixtures only (112 in 30 d), no prices
+- one-second days: 0; fixtures only (111 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
