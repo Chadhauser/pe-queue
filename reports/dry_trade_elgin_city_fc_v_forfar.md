@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:32 UK):** Elgin City FC 0 Forfar 4 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.54-0.61, the market's 1.61-1.61. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.47. Both ways now: no-goal side on.
+**Bottom line (21:33 UK):** Elgin City FC 0 Forfar 4 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.54-0.61, the market's 1.61-1.61. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.47. Both ways now: no-goal side on.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (21:32 UK, minute 90)
-**Score:** Elgin City FC 0 Forfar 4 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**Goal signal, next 10 minutes:** total quiet 11% (the price says 17%); Elgin City FC normal 7% (price 8%); Forfar quiet 4% (price 8%). Reading 24 seconds old.
+### WHAT CHANGED: FULL-TIME Elgin City FC 0-4 Forfar (21:33 UK, minute 90)
+**Score:** Elgin City FC 0 Forfar 4 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 11% (the price says ?); Elgin City FC no reading 7% (price ?); Forfar no reading 4% (price ?). Reading 50 seconds old.
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Elgin City FC 1.54, Forfar 0.61 (score 0-4; the market's prices summed to 1.61 and 1.61 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 4.5 goals at 1.36, £50.00; pulled the offer on under 4.5 goals at 1.36 (reading changed), nothing matched. Game total -£3.47.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£3.47.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - under 4.5 / over 4.5 goals: no goal paid +£1.86 a minute over the last 5 (23 ticks, 1.44 to 1.21); a goal would have cost -£50.00. The goal side lost £7.11 a minute in drift; a goal would have paid +£142.10. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 33 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 27 times in 100; the market says 17%; we say 12%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 86' 22% v 27% (0-4); 87' 20% v 25%; 88' 19% v 20%; 89' 14% v 14%; 90' 12% v 17%
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 0-4 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 50 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - GOAL SIGNAL EVERY SECOND (910): no reading (match odds suspended).
 - OTHER MARKETS (910): the price says - for a goal in 5 min; money 0.9x this game's normal over 5 min.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (21:32 UK, minute 90)
+**Score:** Elgin City FC 0 Forfar 4 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total quiet 11% (the price says 17%); Elgin City FC normal 7% (price 8%); Forfar quiet 4% (price 8%). Reading 24 seconds old.
+**Form:** form book unreadable (AttributeError)
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 22% crossed below the no-goal side's break-even (26%) (21:27 UK, minute 86)
 **Score:** Elgin City FC 0 Forfar 4 (confirmed by Betfair's Correct Score and its goal-line markets)
