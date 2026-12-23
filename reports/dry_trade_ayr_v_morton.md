@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:27 UK):** Ayr 1 Morton 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.63-0.28, the market's 2.03-1.07. The live trader: 2 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£50.45. Both ways now: no trade: the price is fair.
+**Bottom line (21:27 UK):** Ayr 1 Morton 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.68-0.29, the market's 2.08-1.10. The live trader: 2 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£50.45. Both ways now: no trade: the price is fair.
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; shadow BOTH WAYS OUT of under 0.5 goals: in 1.65, out lost, -£50.00 (settled by Betfair); GOAL 1 to Ayr: Ayr 1-0 Morton (21:27 UK, minute 83)
 **Score:** Ayr 1 Morton 0 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +12,7 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Ayr 90% v 94%, draw 9% v 6%, Morton 1% v 0%; over 1.5 goals 25% v 29%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Ayr 1.63, Morton 0.28 (score 1-0; the market's prices summed to 2.03 and 1.07 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Ayr 1.36, Morton 0.92, total 2.28 (ratings to 2026-12-21, 282+ games each); rest of game from minute 82: 0.34; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.74.
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Ayr 1.36, Morton 0.92, total 2.28 (ratings to 2026-12-21, 282+ games each); rest of game from minute 85: 0.26; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.74.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** out of under 0.5 goals: in 1.65, out lost, -£50.00 (settled by Betfair). Game total -£50.45.

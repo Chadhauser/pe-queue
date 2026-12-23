@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:26 UK):** Stranraer 1 Annan 4 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.69-0.67, the market's 0.47-0.21. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 4-1, it is 1-4; SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void.
+**Bottom line (21:27 UK):** Stranraer 1 Annan 4 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.70-0.69, the market's 0.47-0.21. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 4-1, it is 1-4; SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void.
 
-### WHAT CHANGED: the state of the game is back: readings and shadows resume; SCORE CORRECTED from Betfair's Correct Score: Stranraer 1-4 Annan (we showed 4-1); SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void (21:22 UK, minute 79)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (21:27 UK, minute 85)
 **Score:** Stranraer 1 Annan 4 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**Goal signal, next 10 minutes:** total high 29% (the price says ?); Stranraer no reading 22% (price ?); Annan no reading 7% (price ?). Reading 75 seconds old.
-**Fair price v market:** Stranraer 0% v 0%, draw 0% v 5%, Annan 100% v 95%
+**Goal signal, next 10 minutes:** total high 24% (the price says ?); Stranraer no reading 7% (price ?); Annan no reading 17% (price ?). Reading 20 seconds old.
+**Fair price v market:** Stranraer 0% v 0%, draw 0% v 2%, Annan 100% v 98%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Stranraer 1.59, Annan 0.60 (score 1-4; the market's prices summed to 0.47 and 0.21 over the same minutes)
+**Our expected goals:** Stranraer 1.70, Annan 0.69 (score 1-4; the market's prices summed to 0.47 and 0.21 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.02.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 79' 29% v ? (4-1) goal pending
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 79 (Betfair clock, now); score 1-4 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 75 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 80' 32% v ? (1-4) goal pending; 81' 32% v ? goal pending; 82' 28% v ? goal pending; 83' 29% v ? goal pending; 84' 25% v ? goal pending
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 85 (Betfair clock, now); score 1-4 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 20 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - GOAL SIGNAL EVERY SECOND (910): no reading (no near goals line on the stream).
-- OTHER MARKETS (910): the price says - for a goal in 5 min; money 0.9x this game's normal over 5 min.
+- OTHER MARKETS (910): the price says - for a goal in 5 min; money 0.5x this game's normal over 5 min.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; SCORE CORRECTED from Betfair's Correct Score: Stranraer 1-4 Annan (we showed 4-1); SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void (21:22 UK, minute 79)
+**Score:** Stranraer 1 Annan 4 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total high 29% (the price says ?); Stranraer no reading 22% (price ?); Annan no reading 7% (price ?). Reading 75 seconds old.
+**Fair price v market:** Stranraer 0% v 0%, draw 0% v 5%, Annan 100% v 95%
 
 **SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (21:20 UK, minute 77)
