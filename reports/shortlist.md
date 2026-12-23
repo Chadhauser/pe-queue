@@ -10,7 +10,7 @@ Golden check: UNVERIFIED (rule 799a: map765: code changed since the check (fwd_7
 
 **Form book (826):** 693 teams, 44,726 horses, 9,549 dogs, 2,713 tennis players, 1,686 cricket sides; minute-scale ideas tested on 7.7 years (Jan 2019-Sep 2026): 39 run, 4 clear on the years, 3 of them agree with the 40-day tape and are on forward paper from 13 Dec (G2, G3, G1: lay/back over-under 2.5 while 0-0 at 10/20/30): 91 forward bets, £-42 at £50 (reports/form_book.md)
 
-**Head trader: commissioned 0 today (rule 839); protocol 20 Dec (minute 60 level) FAILED once, no plan: 69.1% v 69.6% on 314 games; data map (04:12 UTC): football A 0 min / B 2 h, joined 86%; racing 0 / 18 min, 100%; greyhounds 0 / 31 min, 96% (GB/IE 100%); tennis 0 / 0 min, 98%; cricket 0 / 30 min, 86%; golf 2 / 13 min, 0% (1 event); basketball A 0 min, no set B.**
+**Head trader: commissioned 0 today (rule 839); protocol 20 Dec (minute 60 level) FAILED once, no plan: 69.1% v 69.6% on 307 games; data map (04:12 UTC): football A 0 min / B 2 h, joined 86%; racing 0 / 18 min, 100%; greyhounds 0 / 31 min, 96% (GB/IE 100%); tennis 0 / 0 min, 98%; cricket 0 / 30 min, 86%; golf 2 / 13 min, 0% (1 event); basketball A 0 min, no set B.**
 
 Outside data (812): used by 0 of 28 rules; missing: racing: headgear, sectional times, non-runner times, cards and results 6-11 Dec (lost); greyhounds: sectionals and early pace, cards for about 6 of 10 British meetings a day; tennis: point-by-point, ITF results, rankings after Sep 2026; cricket: weather; golf: strokes gained by category, weather, full tee-time draw; other sports: everything. Detail: reports/outside_812.md.
 

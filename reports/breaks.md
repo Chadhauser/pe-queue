@@ -897,3 +897,4 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-23T03:40 BREAK: memory: research loop over 3 GB on 2026-12-22: snapshot-bash-1797914776941-kgbi3x.sh 4.4 GB at 05:03Z (test_safe_path.py) (order 741 nightly check)
 2026-12-23T03:40 BREAK: research session over the 3 GB memory line on 2026-12-22 (snapshot-bash-1797914776941-kgbi3x.sh, 4.39 GB): research must work in blocks under 2.5 GB (nightly email, 795)
 2026-12-23T04:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-23T05:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
