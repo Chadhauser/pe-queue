@@ -9,6 +9,11 @@ Status at 08:55 UTC: BUILDING. The bottom line goes here once the first pass has
 - **Fault found and fixed before any result was used:** my first settlement read "line passed" from the tape. It was wrong on 12 to 20% of Over/Under markets: the recorder often writes no CLOSED row, so a goal read as "Over lost". That made late lays of Over look like +20 to +50 per £100. Settlement now comes only from Betfair's own result (rule 40): 617 of 617 agree on 3 Nov. Every day is being rebuilt.
 - 6 Nov is left out: the recovered file has no market list (8 of 305 markets can be named), so its games can't be put together.
 
+Status at 09:55 UTC:
+- **First full screen ran** (41 days): 242,204 states, 2,422,040 tests, 6 minutes. It "found" 7,828. I checked them before believing them. Almost all were **first-half goal lines priced after the half had ended**: the recorder stops sending rows for a finished market, so its last price looks live for an hour. That's not a trade anyone could make.
+- **Fixed, with tests:** (1) no entry or exit unless the market has updated within 60 s (rule 38: the price and its age); (2) first-half lines only before minute 44. Tests 26 of 26 pass. Every day is being rebuilt; the pass reruns after that.
+- Added a screen on the check days (its own luck line over the candidates) before the slower honest fills.
+
 ## The plan, written before any data was read
 - **Unlocked tape:** 2 Nov to 13 Dec (42 days; 6 Nov is a partial file). **Locked (rule 35):** 14 to 23 Dec, read once only, with a ticket.
 - **Choose on:** 2 to 29 Nov, the oldest two-thirds. **Check on:** 30 Nov to 13 Dec, the newest third. **Judge once:** the locked days.
