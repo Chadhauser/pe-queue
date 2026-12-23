@@ -4,28 +4,32 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (12:12 UK):** Sukhothai 0 BG Pathumthani United 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.00-0.00, the market's 0.46-0.59. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 26% against the market's 8%; our fair price for the away is 37% against the market's 68%).
+**Bottom line (12:13 UK):** Sukhothai 0 BG Pathumthani United 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.47-0.61. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 37% against the market's 66% (12:11 UK, minute 41)
-**Score:** Sukhothai 0 BG Pathumthani United 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 37% against the market's 66%).
-**Goal signal:** no fresh reading for this game (newest none yet); the price says 31% for the next 10 minutes.
-**Fair price v market:** Sukhothai 26% v 27%, draw 37% v 37%, BG Pathumthani United 37% v 66%; over 0.5 goals 76% v 79%
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to BG Pathumthani United: Sukhothai 0-1 BG Pathumthani United (12:12 UK, minute 43)
+**Score:** Sukhothai 0 BG Pathumthani United 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest none yet); the price says 32% for the next 10 minutes.
+**Fair price v market:** Sukhothai 8% v 10%, draw 20% v 23%, BG Pathumthani United 71% v 68%; over 1.5 goals 77% v 80%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Sukhothai 0.00, BG Pathumthani United 0.00 (score 0-0; the market's prices summed to 0.45 and 0.58 over the same minutes)
+**Our expected goals:** Sukhothai 0.00, BG Pathumthani United 0.00 (score 0-1; the market's prices summed to 0.46 and 0.59 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.78.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.20 a minute over the last 5 (6 ticks, 5.50 to 4.90); a goal would have cost -£50.00. The goal side lost £0.31 a minute in drift; a goal would have paid +£11.76. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 21 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.61 a minute over the last 5 (10 ticks, 2.04 to 1.92); a goal would have cost -£29.18. The goal side lost £0.56 a minute in drift; a goal would have paid +£28.33. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 17 in 100.
-- the draw (back it / lay it): no goal paid +£0.37 a minute over the last 5 (5 ticks, 2.76 to 2.66); a goal would have cost -£14.38 (reopened price from our fair price). The goal side lost £0.38 a minute in drift; a goal would have paid +£14.60. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 21 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 19 times in 100; the market says 31%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 41' ? v 31% (0-0)
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (none, must be under 180 s) (rule 38).
+- under 1.5 / over 1.5 goals: no goal paid -£6.26 a minute over the last 5 (-83 ticks, 2.02 to 5.40); a goal would have cost ?. The goal side made £5.70 a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than never.
+- the draw (back it / lay it): no goal paid -£4.09 a minute over the last 5 (-40 ticks, 2.72 to 4.60); a goal would have cost -£14.89 (reopened price from our fair price). The goal side made £3.18 a minute in drift; a goal would have paid +£14.85. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 32%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 42' ? v 32% (0-0) goal pending
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (none, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 234 s old, limit 15 s).
+- GOAL SIGNAL EVERY SECOND (910): the one-second stream for this game is 94 s old: no per-second reading (the minute signal still stands).
+- OTHER MARKETS (910): no reading (it needs the one-second stream).
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 37% against the market's 66% (12:11 UK, minute 41)
+**Score:** Sukhothai 0 BG Pathumthani United 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 37% against the market's 66%).
+**Goal signal:** no fresh reading for this game (newest none yet); the price says 31% for the next 10 minutes.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (12:10 UK, minute 41)
 **Score:** Sukhothai 0 BG Pathumthani United 0 (confirmed by Betfair's Correct Score and its goal-line markets)
