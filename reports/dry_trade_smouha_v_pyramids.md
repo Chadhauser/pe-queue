@@ -4,12 +4,12 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:57 UK):** Smouha 0 Pyramids 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.38-1.03, the market's 0.58-2.48. The live trader: 8 positions on this game (0 counted, the rest watching only), +£263.17 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.46, both ways -£22.90. Both ways now: no-goal side on.
+**Bottom line (20:00 UK):** Smouha 0 Pyramids 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.38-1.03, the market's 0.58-2.48. The live trader: 8 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.46, both ways -£22.90. Both ways now: no-goal side on.
 
-### WHAT CHANGED: BOTH WAYS no reading -> no-goal side on (19:57 UK, minute 90)
+### WHAT CHANGED: FULL-TIME Smouha 0-0 Pyramids (20:00 UK, minute 90)
 **Score:** Smouha 0 Pyramids 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total quiet 10% (the price says 10%); Smouha high 5% (price 2%); Pyramids quiet 5% (price 8%). Reading 126 seconds old.
-**Fair price v market:** Smouha 2% v 4%, draw 92% v 90%, Pyramids 6% v 5%; over 0.5 goals 8% v 10%
+**Goal signal, next 10 minutes:** total quiet 5% (the price says ?); Smouha no reading 3% (price ?); Pyramids no reading 2% (price ?). Reading 111 seconds old.
+**Fair price v market:** Smouha 2% v ?, draw 92% v ?, Pyramids 6% v ?; over 0.5 goals 8% v ?
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Smouha 0.38, Pyramids 1.03 (score 0-0; the market's prices summed to 0.58 and 2.48 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.11.
@@ -20,10 +20,15 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 0.5 / over 0.5 goals: no goal paid +£1.49 a minute over the last 5 (17 ticks, 1.29 to 1.12); a goal would have cost -£50.00. The goal side lost £4.38 a minute in drift; a goal would have paid +£240.10. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 15 in 100.
 - the draw (back it / lay it): no goal paid +£0.84 a minute over the last 5 (10 ticks, 1.26 to 1.16); a goal would have cost -£48.60 (reopened price from our fair price). The goal side lost £1.26 a minute in drift; a goal would have paid +£47.64. Break-even: the no-goal side if a goal comes less than 15 in 100 in 10 minutes, the goal side if more than 21 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 10%; we say 10%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 98' ? v 11% (0-0); 90' 10% v 10%
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 126 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 111 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 21 s old, limit 15 s).
+- 910 READINGS: no reading (last one 16 s old, limit 15 s).
+
+### WHAT CHANGED: BOTH WAYS no reading -> no-goal side on (19:57 UK, minute 90)
+**Score:** Smouha 0 Pyramids 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 10% (the price says 10%); Smouha high 5% (price 2%); Pyramids quiet 5% (price 8%). Reading 126 seconds old.
+**Fair price v market:** Smouha 2% v 4%, draw 92% v 90%, Pyramids 6% v 5%; over 0.5 goals 8% v 10%
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (19:56 UK, minute 98)
 **Score:** Smouha 0 Pyramids 0 (confirmed by Betfair's Correct Score and its goal-line markets)
