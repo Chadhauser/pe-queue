@@ -4,27 +4,32 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:34 UK):** Persib Bandung 0 Bhayangkara FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.83-0.87. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (13:36 UK):** Persib Bandung 0 Bhayangkara FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.91-0.90. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 20% against the market's 38%; our fair price for the draw is 71% against the market's 53%).
 
-### WHAT CHANGED: the state of the game is back: readings and shadows resume (13:34 UK, minute 80)
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 22% against the market's 37%; our fair price for the draw is 69% against the market's 53% (13:35 UK, minute 80)
 **Score:** Persib Bandung 0 Bhayangkara FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 982 seconds old); the price says 37% for the next 10 minutes.
-**Fair price v market:** Persib Bandung 23% v 36%, draw 67% v 53%, Bhayangkara FC 10% v 10%; over 0.5 goals 35% v 51%
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 22% against the market's 37%; our fair price for the draw is 69% against the market's 53%).
+**Goal signal:** no fresh reading for this game (newest 1001 seconds old); the price says 38% for the next 10 minutes.
+**Fair price v market:** Persib Bandung 22% v 37%, draw 69% v 53%, Bhayangkara FC 9% v 11%; over 0.5 goals 33% v 50%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Persib Bandung 0.00, Bhayangkara FC 0.00 (score 0-0; the market's prices summed to 1.83 and 0.87 over the same minutes)
+**Our expected goals:** Persib Bandung 0.00, Bhayangkara FC 0.00 (score 0-0; the market's prices summed to 1.87 and 0.89 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.01.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.24 a minute over the last 5 (13 ticks, 2.32 to 2.06); a goal would have cost -£50.00. The goal side lost £1.16 a minute in drift; a goal would have paid +£37.24. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.59 a minute over the last 5 (7 ticks, 1.23 to 1.16); a goal would have cost -£20.15. The goal side lost £2.76 a minute in drift; a goal would have paid +£86.43. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- the draw (back it / lay it): no goal paid +£0.67 a minute over the last 5 (11 ticks, 2.04 to 1.91); a goal would have cost -£38.81 (reopened price from our fair price). The goal side lost £0.74 a minute in drift; a goal would have paid +£38.14. Break-even: the no-goal side if a goal comes less than 15 in 100 in 10 minutes, the goal side if more than 16 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 20 times in 100; the market says 37%; we say ?. **NO READING**
+- under 0.5 / over 0.5 goals: no goal paid +£1.06 a minute over the last 5 (11 ticks, 2.26 to 2.04); a goal would have cost -£50.00. The goal side lost £1.00 a minute in drift; a goal would have paid +£39.20. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 20 in 100.
+- the draw (back it / lay it): no goal paid +£0.46 a minute over the last 5 (9 ticks, 1.99 to 1.90); a goal would have cost -£39.58 (reopened price from our fair price). The goal side lost £0.48 a minute in drift; a goal would have paid +£38.89. Break-even: the no-goal side if a goal comes less than 10 in 100 in 10 minutes, the goal side if more than 11 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 17 times in 100; the market says 38%; we say ?. **NO READING**
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (983 s old, must be under 180 s) (rule 38).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (1001 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 940 s old, limit 15 s).
+- 910 READINGS: no reading (last one 959 s old, limit 15 s).
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume (13:34 UK, minute 80)
+**Score:** Persib Bandung 0 Bhayangkara FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 982 seconds old); the price says 37% for the next 10 minutes.
+**Fair price v market:** Persib Bandung 23% v 36%, draw 67% v 53%, Bhayangkara FC 10% v 10%; over 0.5 goals 35% v 51%
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 23% against the market's 38% (13:34 UK, minute 80)
 **Score:** Persib Bandung 0 Bhayangkara FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
