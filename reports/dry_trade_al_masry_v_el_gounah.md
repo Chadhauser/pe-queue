@@ -4,29 +4,39 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:14 UK):** Al-Masry 0 El Gounah 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.18-0.07, the market's 0.20-0.08. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.43. Both ways now: goal side on.
+**Bottom line (15:16 UK):** Al-Masry 0 El Gounah 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.21-0.08, the market's 0.23-0.09. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£2.12. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 0.5 goals: in 1.14, out 1.18, -£1.69 (reading turned) (15:16 UK, minute 15)
+**Score:** Al-Masry 0 El Gounah 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 21% (the price says 20%); Al-Masry normal 16% (price 14%); El Gounah normal 6% (price 6%). Reading 63 seconds old.
+**Fair price v market:** Al-Masry 55% v 59%, draw 30% v 29%, El Gounah 15% v 12%; over 0.5 goals 82% v 85%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Al-Masry 0.20, El Gounah 0.07 (score 0-0; the market's prices summed to 0.21 and 0.08 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.32.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of over 0.5 goals: in 1.14, out 1.18, -£1.69 (reading turned). Game total -£2.12.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.03 a minute over the last 5 (4 ticks, 8.40 to 7.60); a goal would have cost -£50.00. The goal side lost £0.34 a minute in drift; a goal would have paid +£6.86. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 33 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£2.03 a minute over the last 5 (24 ticks, 2.80 to 2.32); a goal would have cost -£31.58. The goal side lost £1.04 a minute in drift; a goal would have paid +£18.69. Break-even: the no-goal side if a goal comes less than 39 in 100 in 10 minutes, the goal side if more than 36 in 100.
+- the draw (back it / lay it): no goal paid +£0.69 a minute over the last 5 (5 ticks, 3.80 to 3.55); a goal would have cost -£25.65 (reopened price from our fair price). The goal side lost £0.72 a minute in drift; a goal would have paid +£25.76. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 22 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 17 times in 100; the market says 20%; we say 21%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 15' 21% v 20% (0-0)
+- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 68 of 127 games agreed, unclear). Facts: minute 15 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 63 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 23%, level with the honest price's 21% (score feed 27 s old, stream 5 s old).
+- OTHER MARKETS (910): goal in 5 min 11% v the price's 11%; Over 4.5 drifted 4 ticks in 2 min; near line Over 0.5 -2 ticks; money 1.0x this game's normal over 5 min; correct score 0-0 -4 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair; goal signal 21% crossed below the goal side's break-even (33%) (15:16 UK, minute 15)
+**Score:** Al-Masry 0 El Gounah 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 21% (the price says 20%); Al-Masry normal 16% (price 15%); El Gounah normal 6% (price 6%). Reading 51 seconds old.
+**Fair price v market:** Al-Masry 55% v 59%, draw 30% v 29%, El Gounah 15% v 12%; over 0.5 goals 82% v 85%
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 0.5 goals at 1.14 (15:14 UK, minute 14)
 **Score:** Al-Masry 0 El Gounah 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 22% (the price says 21%); Al-Masry normal 16% (price 15%); El Gounah normal 6% (price 6%). Reading 30 seconds old.
 **Fair price v market:** Al-Masry 56% v 62%, draw 30% v 27%, El Gounah 15% v 11%; over 0.5 goals 83% v 87%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Al-Masry 0.18, El Gounah 0.07 (score 0-0; the market's prices summed to 0.20 and 0.08 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.32.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 0.5 goals: in 1.14, out 1.15, -£0.43 (reading turned); rested an offer to back over 0.5 goals at 1.14, £50.00; matched £50.00 backing over 0.5 goals at 1.14 (resting offer); open now -£0.86 at the real price. Game total -£0.43.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£0.70 a minute over the last 5 (3 ticks, 9.00 to 8.40); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£7.35. Break-even: the no-goal side if a goal comes less than 12 in 100 in 10 minutes, the goal side if more than 10 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.52 a minute over the last 5 (7 ticks, 2.80 to 2.66); a goal would have cost -£33.33. The goal side lost £1.02 a minute in drift; a goal would have paid +£17.74. Break-even: the no-goal side if a goal comes less than 13 in 100 in 10 minutes, the goal side if more than 37 in 100.
-- the draw (back it / lay it): no goal paid +£0.26 a minute over the last 5 (2 ticks, 3.85 to 3.75); a goal would have cost -£25.38 (reopened price from our fair price). The goal side lost £0.27 a minute in drift; a goal would have paid +£25.50. Break-even: the no-goal side if a goal comes less than 9 in 100 in 10 minutes, the goal side if more than 10 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 12 times in 100; the market says 21%; we say 22%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 13' 22% v 22% (0-0)
-- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 68 of 127 games agreed, unclear). Facts: minute 14 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 30 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 22%, level with the honest price's 21% (score feed 55 s old, stream 0 s old).
-- OTHER MARKETS (910): goal in 5 min 11% v the price's 11%; Over 4.5 drifted 4 ticks in 2 min; near line Over 0.5 +0 ticks; money 1.2x this game's normal over 5 min; correct score 0-0 -3 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 0.5 goals: in 1.14, out 1.15, -£0.43 (reading turned); BOTH WAYS no trade: the price is fair -> goal side on (15:13 UK, minute 13)
 **Score:** Al-Masry 0 El Gounah 0 (confirmed by Betfair's Correct Score and its goal-line markets)
