@@ -4,11 +4,11 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:49 UK):** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.43-0.78. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-0 (+4 side unknown), it is 1-3; SCORE WAS WRONG HERE: readings and shadow trades from minute 19 to 29 are void.
+**Bottom line (14:54 UK):** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.43-0.78. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-0 (+4 side unknown), it is 1-3; SCORE WAS WRONG HERE: readings and shadow trades from minute 19 to 29 are void.
 
-### WHAT CHANGED: HALF-TIME Fatih Karagumruk Istanbul 2-3 Rizespor (14:49 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:54 UK, minute 45)
 **Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 2990 seconds old); the price says ? for the next 10 minutes.
+**Goal signal:** no fresh reading for this game (newest 763 seconds old); the price says ? for the next 10 minutes.
 **Fair price v market:** Fatih Karagumruk Istanbul 6% v 7%, draw 17% v 17%, Rizespor 77% v 76%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Fatih Karagumruk Istanbul 0.00, Rizespor 0.00 (score 2-3; the market's prices summed to 0.43 and 0.78 over the same minutes)
@@ -18,30 +18,35 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 44' ? v ? (2-3); 45' ? v ?; 46' ? v ?
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2990 s old, must be under 180 s) (rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' ? v ? (2-3)
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 330 of 436 games agreed, strong). Facts: minute 45 (Betfair clock, now); score 2-3 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 763 s old). NO TRADE: missing the goal reading (763 s old, must be under 180 s).
   - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 20 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 2 - 3 (current score): back/lay 7.00/7.60 now, 8.40/9.40 5 minutes ago; one quiet minute +£2.32 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £9 at our resting price, £249 to take; should be 7.19 from the busy markets (behind by 1 steps).
-  - Correct score 3 - 3 (Fatih Karagumruk Istanbul scores next): back/lay 8.20/9.00 now, 8.60/10.00 5 minutes ago; one quiet minute +£1.09 per £50 backed; a goal now -£18.70; gap 4 steps; money waiting £55 at our resting price, £1 to take; should be 9.28 from the busy markets (behind by 3 steps).
+  - Correct score 2 - 3 (current score): back/lay 7.00/7.40 now, 7.00/7.60 5 minutes ago; one quiet minute +£0.26 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £1 at our resting price, £249 to take; should be 7.30 from the busy markets (behind by 0 steps).
+  - Correct score 3 - 3 (Fatih Karagumruk Istanbul scores next): back/lay 8.20/9.20 now, 8.20/9.00 5 minutes ago; one quiet minute -£0.22 per £50 backed; a goal now -£18.48; gap 5 steps; money waiting £534 at our resting price, £1 to take; should be 9.40 from the busy markets (behind by 4 steps).
   - Correct score 2 - 4 (Rizespor scores next): no live price.
   - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 21 s, 24 s. Offers rested at the true price inside the gap: 1 placed, 0 would have been taken.
   - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 7.5 Goals: back Over 7.5 Goals at 3.40: +£2.94 on £50 (+5.9p per £1), quiet minute -£1.29, gap 2 steps, money £57, implied 3.17**
-    - **Match Odds: back Fatih Karagumruk Istanbul at 14.50: +£1.46 on £43 (+3.4p per £1), quiet minute +£0.00, gap 1 steps, money £43, implied 13.76**
-    - **Over/Under 8.5 Goals: lay Under 8.5 Goals at 1.13: +£1.16 on £50 (+2.3p per £1), quiet minute -£0.36, gap 1 steps, money £165, implied 1.16**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 1.75: +£0.71 on £40 (+1.8p per £1), quiet minute -£0.56, gap 2 steps, money £40, implied 1.70**
-    - **Goal Lines: lay Under 6.5 at 2.36: +£0.62 on £50 (+1.2p per £1), quiet minute -£0.96, gap 4 steps, money £131, implied 2.42**
-    - Correct Score: back Any Other Home Win at 14.00: -£0.00 on £1 (-0.2p per £1), quiet minute +£0.65, gap 2 steps, money £1, implied 13.76
-    - Asian Handicap: lay Fatih Karagumruk Istanbul +3.5 at 1.08: -£0.01 on £1 (-0.7p per £1), quiet minute +£0.00, gap 3 steps, money £1, implied 1.07
-    - Total Goals Odd/Even: lay Odd at 2.00: -£0.03 on £1 (-2.9p per £1), quiet minute -£0.05, gap 8 steps, money £1, implied 1.96
+    - **Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.42: +£1.39 on £50 (+2.8p per £1), quiet minute +£0.00, gap 1 steps, money £627, implied 1.47**
+    - **Over/Under 8.5 Goals: lay Under 8.5 Goals at 1.14: +£0.87 on £50 (+1.7p per £1), quiet minute +£0.09, gap 1 steps, money £765, implied 1.16**
+    - **Match Odds: back Fatih Karagumruk Istanbul at 14.50: +£0.42 on £16 (+2.7p per £1), quiet minute +£0.00, gap 1 steps, money £16, implied 13.86**
+    - **Over/Under 6.5 Goals: lay Under 6.5 Goals at 2.40: +£0.28 on £50 (+0.6p per £1), quiet minute +£0.17, gap 4 steps, money £97, implied 2.44**
+    - **Goal Lines: back Over 6.5 at 1.71: +£0.08 on £50 (+0.2p per £1), quiet minute +£0.17, gap 3 steps, money £177, implied 1.69**
+    - Asian Handicap: lay Fatih Karagumruk Istanbul +3.5 at 1.08: -£0.01 on £1 (-0.6p per £1), quiet minute +£0.00, gap 3 steps, money £1, implied 1.08
+    - Correct Score: back Any Other Home Win at 14.00: -£0.01 on £1 (-0.9p per £1), quiet minute -£0.32, gap 3 steps, money £1, implied 13.86
+    - Total Goals Odd/Even: lay Odd at 2.00: -£0.03 on £1 (-2.9p per £1), quiet minute +£0.00, gap 8 steps, money £1, implied 1.96
+    - Over/Under 5.5 Goals: lay Over 5.5 Goals at 1.16: -£0.04 on £12 (-0.4p per £1), quiet minute +£0.00, gap 1 steps, money £12, implied 1.16
     - Rizespor +2: lay Rizespor +2 at 1.02: -£0.18 on £50 (-0.4p per £1), quiet minute -, gap - steps, money £1,000, implied 1.02
-    - Draw no Bet: lay Rizespor at 1.10: -£0.25 on £50 (-0.5p per £1), quiet minute +£0.00, gap 2 steps, money £196, implied 1.10
-    - Over/Under 5.5 Goals: back Under 5.5 Goals at 7.00: -£0.37 on £9 (-4.3p per £1), quiet minute +£2.38, gap 2 steps, money £9, implied 7.19
-    - Match Odds and Both teams to Score: back Rizespor/Yes at 1.30: -£0.75 on £50 (-1.5p per £1), quiet minute +£0.07, gap 4 steps, money £3,612, implied 1.31
-  - Break-even, back 2 - 3 (Correct Score): pays if a goal comes less than 32 in 100; the market says 33 in 100; we say -.
+    - Draw no Bet: lay Rizespor at 1.10: -£0.28 on £50 (-0.6p per £1), quiet minute +£0.00, gap 2 steps, money £194, implied 1.09
+    - Match Odds and Both teams to Score: back Rizespor/Yes at 1.30: -£0.63 on £50 (-1.3p per £1), quiet minute +£0.00, gap 4 steps, money £3,607, implied 1.31
+  - Break-even, back 2 - 3 (Correct Score): pays if a goal comes less than 5 in 100; the market says 33 in 100; we say -.
   - Break-even, back Over 4.75 (Goal Lines): pays if a goal comes more than -; the market says 33 in 100; we say -.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 - 910 READINGS: no reading (half time or finished).
+
+### WHAT CHANGED: HALF-TIME Fatih Karagumruk Istanbul 2-3 Rizespor (14:49 UK, minute 45)
+**Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 2990 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Fatih Karagumruk Istanbul 6% v 7%, draw 17% v 17%, Rizespor 77% v 76%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:46 UK, minute 44)
 **Score:** Fatih Karagumruk Istanbul 2 Rizespor 3 (confirmed by Betfair's Correct Score and its goal-line markets)
