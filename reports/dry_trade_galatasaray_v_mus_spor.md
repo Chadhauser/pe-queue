@@ -4,28 +4,33 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:46 UK):** Galatasaray 4 Mus Spor 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.83-0.34, the market's 3.01-0.60. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.06. Both ways now: no trade: the price is fair.
+**Bottom line (18:48 UK):** Galatasaray 4 Mus Spor 0 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read). Our expected goals 1.83-0.34, the market's 3.01-0.60. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.06. Both ways now: no reading.
 
-### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (18:46 UK, minute 54)
-**Score:** Galatasaray 4 Mus Spor 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**Goal signal, next 10 minutes:** total high 39% (the price says 47%); Galatasaray normal 32% (price 37%); Mus Spor quiet 7% (price 10%). Reading 102 seconds old.
-**Fair price v market:** Galatasaray 100% v 99%, draw 0% v 0%, Mus Spor 0% v 0%; over 4.5 goals 71% v 90%
+### WHAT CHANGED: GOAL 5: Galatasaray 4-0 Mus Spor (18:48 UK, minute 54)
+**Score:** Galatasaray 4 Mus Spor 0 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read)
+**Goal signal, next 10 minutes:** total high 39% (the price says ?); Galatasaray no reading 32% (price ?); Mus Spor no reading 7% (price ?). Reading 176 seconds old.
+**Fair price v market:** Galatasaray 100% v 99%, draw 0% v 0%, Mus Spor 0% v 0%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Galatasaray 1.83, Mus Spor 0.34 (score 4-0; the market's prices summed to 3.01 and 0.60 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 5.00.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 4.5 goals at 12.00 (reading changed), nothing matched; rested an offer to back under 4.5 goals at 11.00, £50.00; pulled the offer on under 4.5 goals: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles). Game total -£0.06.
+**BOTH WAYS shadow trader (not counted):** pulled the offer on under 4.5 goals: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles). Game total -£0.06.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 53' 39% v 46% (4-0)
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
-  - Recording: all 32 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 22 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 54' 39% v 47% (4-0) goal pending
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 54 (Betfair clock, now); reading HIGH (goal signal, 176 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
+  - Recording: all 32 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 21 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 40%, ABOVE the honest price's 29% (score feed 2 s old, stream 2 s old).
-- OTHER MARKETS (910): goal in 5 min 17% v the price's 18%; near line Over 4.5 +0 ticks; money 0.5x this game's normal over 5 min.
+- GOAL SIGNAL EVERY SECOND (910): no reading (no near goals line on the stream).
+- OTHER MARKETS (910): the price says - for a goal in 5 min; money 0.5x this game's normal over 5 min.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (18:46 UK, minute 54)
+**Score:** Galatasaray 4 Mus Spor 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total high 39% (the price says 47%); Galatasaray normal 32% (price 37%); Mus Spor quiet 7% (price 10%). Reading 102 seconds old.
+**Fair price v market:** Galatasaray 100% v 99%, draw 0% v 0%, Mus Spor 0% v 0%; over 4.5 goals 71% v 90%
 
 ### WHAT CHANGED: goal signal 39% crossed below the goal side's break-even (44%) (18:44 UK, minute 52)
 **Score:** Galatasaray 4 Mus Spor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
