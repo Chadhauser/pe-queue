@@ -6,27 +6,30 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 
 **Bottom line (20:19 UK):** Ross Co 0 Montrose 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.70-0.08, the market's 1.03-0.13. The live trader: 1 positions on this game (1 counted, the rest watching only), -£2.10 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.47. Both ways now: no-goal side on.
 
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (20:19 UK, minute 34)
+**Score:** Ross Co 0 Montrose 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 33% (the price says 34%); Ross Co normal 30% (price 31%); Montrose normal 3% (price 4%). Reading 60 seconds old.
+**Fair price v market:** Ross Co 81% v 87%, draw 15% v 11%, Montrose 4% v 2%; over 0.5 goals 91% v 94%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Ross Co 0.70, Montrose 0.08 (score 0-0; the market's prices summed to 1.03 and 0.13 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.04.
+**What we did (the live trader's frozen plans, paper):** OPEN: Staged First Goal on Over 1.5 Goals, in at 1.18; now -£2.10 if closed at the real price
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of over 0.5 goals: in 1.06, out 1.07, -£0.47 (reading turned); rested an offer to back under 0.5 goals at 17.00, £50.00. Game total -£0.47.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£2.88 a minute over the last 5 (8 ticks, 22.00 to 17.00); a goal would have cost -£50.00. The goal side lost £0.19 a minute in drift; a goal would have paid +£2.45. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 43 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£2.51 a minute over the last 5 (11 ticks, 4.90 to 3.90); a goal would have cost -£35.59. The goal side lost £0.52 a minute in drift; a goal would have paid +£9.62. Break-even: the no-goal side if a goal comes less than 41 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- the draw (back it / lay it): no goal paid +£1.94 a minute over the last 5 (5 ticks, 11.50 to 9.60); a goal would have cost -£28.73 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than 40 in 100 in 10 minutes, the goal side if more than never.
+- In plain words: the no-goal side pays if a goal comes less than 37 times in 100; the market says 34%; we say 33%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 34' 33% v 34% (0-0)
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 34 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 60 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 17 s old, limit 15 s).
+
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 0.5 goals: in 1.06, out 1.07, -£0.47 (reading turned); BOTH WAYS goal side on -> no trade: the price is fair; goal signal 33% crossed below the no-goal side's break-even (34%); goal signal 33% crossed below the goal side's break-even (43%) (20:18 UK, minute 33)
 **Score:** Ross Co 0 Montrose 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 33% (the price says 34%); Ross Co normal 30% (price 30%); Montrose normal 3% (price 4%). Reading 53 seconds old.
 **Fair price v market:** Ross Co 82% v 88%, draw 15% v 10%, Montrose 4% v 2%; over 0.5 goals 91% v 94%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Ross Co 0.67, Montrose 0.08 (score 0-0; the market's prices summed to 0.99 and 0.12 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.04.
-**What we did (the live trader's frozen plans, paper):** OPEN: Staged First Goal on Over 1.5 Goals, in at 1.18; now -£1.77 if closed at the real price
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** matched £50.00 backing over 0.5 goals at 1.06 (resting offer); out of over 0.5 goals: in 1.06, out 1.07, -£0.47 (reading turned). Game total -£0.47.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£2.52 a minute over the last 5 (7 ticks, 22.00 to 17.50); a goal would have cost -£50.00. The goal side lost £0.19 a minute in drift; a goal would have paid +£2.45. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 43 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.40 a minute over the last 5 (6 ticks, 4.80 to 4.20); a goal would have cost -£36.29. The goal side lost £0.30 a minute in drift; a goal would have paid +£9.62. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- the draw (back it / lay it): no goal paid +£0.98 a minute over the last 5 (2 ticks, 11.00 to 10.00); a goal would have cost -£29.90 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 34%; we say 33%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 33' 33% v 34% (0-0)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 33 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 53 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 31%, level with the honest price's 29% (score feed 6 s old, stream 0 s old).
-- OTHER MARKETS (910): goal in 5 min 15% v the price's 16%; Over 4.5 drifted 5 ticks in 2 min; near line Over 0.5 -1 ticks; money 1.6x this game's normal over 5 min; correct score 0-0 -4 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 0.5 goals at 1.06 (20:17 UK, minute 32)
 **Score:** Ross Co 0 Montrose 0 (confirmed by Betfair's Correct Score and its goal-line markets)
