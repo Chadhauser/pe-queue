@@ -4,27 +4,33 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:03 UK):** Al Jabalain 0 Al-Adalh 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.83-0.36. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 52% against the market's 74%).
+**Bottom line (13:04 UK):** Al Jabalain 0 Al-Adalh 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.86-0.38. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 51% against the market's 74%).
 
-### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (12:59 UK, minute 34)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:04 UK, minute 39)
 **Score:** Al Jabalain 0 Al-Adalh 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 53% against the market's 77%).
-**Goal signal:** no fresh reading for this game (newest none yet); the price says 31% for the next 10 minutes.
-**Fair price v market:** Al Jabalain 53% v 77%, draw 30% v 17%, Al-Adalh 16% v 5%; over 0.5 goals 83% v 91%
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 52% against the market's 74%).
+**Goal signal:** no fresh reading for this game (newest 505 seconds old); the price says 40% for the next 10 minutes.
+**Fair price v market:** Al Jabalain 52% v 74%, draw 32% v 20%, Al-Adalh 16% v 6%; over 0.5 goals 80% v 90%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Al Jabalain 0.00, Al-Adalh 0.00 (score 0-0; the market's prices summed to 0.72 and 0.31 over the same minutes)
+**Our expected goals:** Al Jabalain 0.00, Al-Adalh 0.00 (score 0-0; the market's prices summed to 0.83 and 0.36 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.96.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£5.31 a minute over the last 5 (13 ticks, 18.50 to 12.00); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£4.41. Break-even: the no-goal side if a goal comes less than 51 in 100 in 10 minutes, the goal side if more than 17 in 100.
-- the draw (back it / lay it): no goal paid +£1.49 a minute over the last 5 (5 ticks, 6.80 to 5.90); a goal would have cost -£2.64 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than 85 in 100 in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than 51 times in 100; the market says 31%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 28' ? v 31% (0-0); 29' ? v 31%; 30' ? v 31%; 31' ? v 30%; 32' ? v 31%
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (none, must be under 180 s) (rule 38).
+- under 0.5 / over 0.5 goals: no goal paid +£0.43 a minute over the last 5 (1 ticks, 12.00 to 11.50); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£4.90. Break-even: the no-goal side if a goal comes less than 8 in 100 in 10 minutes, the goal side if more than 16 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.79 a minute over the last 5 (5 ticks, 3.35 to 3.10); a goal would have cost -£35.43. The goal side lost £0.64 a minute in drift; a goal would have paid +£15.45. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 29 in 100.
+- the draw (back it / lay it): no goal paid +£1.32 a minute over the last 5 (7 ticks, 5.90 to 5.20); a goal would have cost -£8.51 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than 61 in 100 in 10 minutes, the goal side if more than never.
+- In plain words: the no-goal side pays if a goal comes less than 8 times in 100; the market says 41%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 34' ? v 31% (0-0); 34' ? v 31%; 35' ? v 42%; 36' ? v 42%; 37' ? v 40%; 38' ? v 41%
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 39 (Betfair clock, now); reading HIGH (goal signal, 505 s old). NO TRADE: missing the score (a goal's side not yet confirmed), the goal reading (505 s old, must be under 180 s).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 80 s old, limit 15 s).
+- 910 READINGS: no reading (last one 63 s old, limit 15 s).
+
+### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (12:59 UK, minute 34)
+**Score:** Al Jabalain 0 Al-Adalh 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 53% against the market's 77%).
+**Goal signal:** no fresh reading for this game (newest none yet); the price says 31% for the next 10 minutes.
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 55% against the market's 81% (12:53 UK, minute 28)
 **Score:** Al Jabalain 0 Al-Adalh 0 (confirmed by Betfair's Correct Score and its goal-line markets)
