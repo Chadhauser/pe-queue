@@ -1,6 +1,6 @@
 BROKEN NOW: season810 (last output 5 days ago (limit 1800 min))
-As of 23 Dec 05:29 UK. The asker checks 123 things every 5 min, plus 68 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 7.0 GB at 05:25Z; biggest process 2.4 GB (python3, killed) at 05:12Z; kills: 0 server-wide, 3 inside a capped box (last 05:12Z python3 2.4 GB in its box); swap 4.0 GB. Research is capped at 10 GB (order 741).
+As of 23 Dec 05:49 UK. The asker checks 123 things every 5 min, plus 68 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 7.0 GB at 05:25Z; biggest process 2.4 GB (python3, killed) at 05:12Z; kills: 0 server-wide, 4 inside a capped box (last 05:34Z python3 2.4 GB in its box); swap 3.8 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 7 breakdowns (0 critical, 7 minor; 4 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 1, live events 0, ESPN facts 0. Slowest fix: judge832 3 h 13 min. Missed target: slow_mb_ticks (fixed after 60.0 min (target 60)); lineups_out (fixed after 115.0 min (target 60)); judge832 (noticed after 192.5 min (target 30); fixed after 193.8 min (target 60)).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): afevents, backtest_idea, backtest_target, espn.
 Daily (the last line of each day; today updates every pass):
@@ -26,15 +26,13 @@ FIXED WITHOUT YOU (last 24 h)
 
 COULD NOT FIX
 - input:9e23f5a526 [first seen 22 Dec 08:09, new]: breaks.md 2026-12-22T07:59: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba). Tried: nothing yet. Next: the money path: escalated once to Peter (rule 770), never touched.
-- input:cd5e5aad54 [first seen 23 Dec 03:49, new]: breaks.md 2026-12-23T03:40: research session over the 3 GB memory line on 2026-12-22 (snapshot-bash-1797914776941-kgbi3x.sh, 4.39 GB): research must w. Tried: session_started: minor repair session started (pid 3750322, 60 min, brief /root/pe-asker/sessions / session_ended: repair session ended NOT FIXED; its changes were put back from changed.txt / session_started: minor repair session started (pid 3768951, 60 min, brief /root/pe-asker/sessions / session_ended: repair session ended NOT FIXED; its changes were put back from changed.txt. Next: two repairs failed today: escalated once to Peter (rule 770).
-- input:cd5e5aad54: a repair session could not fix it: its changes were put back from changed.txt
 - 1 escalated earlier and asked once (not repeated): see watch.failures (python3 /root/pe-watchman/ledger.py show)
 
 NEXT 3 HOURS
-- football: 2 events start (first 06:30). Recorded now, of those inside each feed's window: fast stream 1/1; order book 2/2
-- tennis: 20 events start (first 06:30). Recorded now, of those inside each feed's window: tennis prices 20/20
+- football: 3 events start (first 06:30). Recorded now, of those inside each feed's window: fast stream 2/2; order book 3/3; extra market types 1/1
+- tennis: 27 events start (first 06:30). Recorded now, of those inside each feed's window: tennis prices 27/27
 - cricket: 7 events start (first 06:30). Recorded now, of those inside each feed's window: cricket prices 7/7
-- For information (they do not list every match): Smarkets 0/2; Matchbook 0/2; live facts 1/1
+- For information (they do not list every match): Smarkets 0/3; Matchbook 0/3; live facts 1/1
 - Next 3 hours all covered on our feeds: yes
 
 DRY RUNNER (T1, places nothing): markets decided on time / late (acted within 5 s) / MISSED, per day
@@ -49,5 +47,5 @@ FIRE DRILL 2026-W52 (three things frozen on purpose; targets critical: noticed 5
 - bookrec (critical): frozen 05:09:22, noticed +2.5 min, first fix +2.7 min, fixed +3.5 min: PASS
 - mbvol (minor): frozen 05:09:22, noticed +15.8 min, first fix +16.0 min, fixed +19.8 min: PASS
 
-Checks: database 81/100 connections, up since 22 Dec 05:50; disk 396 GB free; memory 10.1 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 04:29.
-Watchman/breaks lines read this pass: 3; open; open; open
+Checks: database 72/100 connections, up since 22 Dec 05:50; disk 396 GB free; memory 12.6 GB free; clock synced yes (+0.8 s v Betfair); Betfair login 04:29.
+Watchman/breaks lines read this pass: 2; open; open
