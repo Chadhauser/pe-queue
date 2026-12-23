@@ -1,9 +1,9 @@
 **No work in 3+ days: American football (4 d), Baseball (4 d), Rugby (union and league) (4 d).** **Idea cards past their date: FB-02 (Football), FB-03 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-14 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-21 (Football), FB-27 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Wed 23 Dec 2026 14:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Wed 23 Dec 2026 15:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
-Paper bank: £1,140.99 (from £1,000 on 2026-12-16), settled bets only, each once.
+Paper bank: £1,153.91 (from £1,000 on 2026-12-16), settled bets only, each once.
 
 Making money at honest fills (paper): Horse racing +£120 in 7 d (182 bets, each once; not a monthly rate: under 20 days). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
@@ -14,7 +14,7 @@ Making money at honest fills (paper): Horse racing +£120 in 7 d (182 bets, each
 - honest tests, last 7 days: 45
 - plans on paper: 34 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 69 of 30 on 5 days (Back Over 2.5 Early Trade First Goal)
-- money at honest fills (paper, flat, each bet once): -£366 in 7 d (308 bets, each once; not a monthly rate: under 20 days)
+- money at honest fills (paper, flat, each bet once): -£335 in 7 d (311 bets, each once; not a monthly rate: under 20 days)
 - days since anyone worked on it: 0 (2026-12-23, desk report)
 - ideas open: 74 (ideas/football.md)
 - next attempt due: 2026-12-20 (FB-27) **PAST ITS DATE: FB-02, FB-03, FB-05, FB-06, FB-07, FB-08, FB-14, FB-16, FB-18, FB-19, FB-21, FB-27, FB-40, FB-42, FB-L874-BackFavouriteTradeFirstG, FB-L874-HomeGains, FB-49, FB-50**
@@ -138,7 +138,7 @@ Making money at honest fills (paper): Horse racing +£120 in 7 d (182 bets, each
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-23
 
 **Snooker** · desk: Snooker (23 Dec 2026): nothing live, worth £0 a month at honest fills; snooker is on its Christmas break (no matches listed until about 2 Jan 2027), so today I built the recorder for the second market of the lag pair and for the live frame score, and it is running and on the mechanic's list. Must-have 3 (the match state at that second) could not be tested today because no match is being played.
-- one-second days: 0; fixtures only (247 in 30 d), no prices
+- one-second days: 0; fixtures only (240 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
