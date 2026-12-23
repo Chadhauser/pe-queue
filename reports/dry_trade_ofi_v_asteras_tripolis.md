@@ -4,7 +4,54 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:55 UK):** OFI 0 Asteras Tripolis 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.22-0.83, the market's 1.81-0.88. The live trader: 2 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£7.26, both ways -£6.34. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 17:02 UK)
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 5 times; the shadows stood aside each time.
+**Final:** OFI 0 Asteras Tripolis 3 (Betfair's Correct Score at the last look: 0-3). Goals at minutes: 20 Asteras Tripolis, 50 Asteras Tripolis, 84 Asteras Tripolis.
+**Our expected goals v the score v the market:** ours 1.22-0.83 (total 2.06), the market's 1.81-0.88 (total 2.69), real goals 0-3 (3). The market was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: no sot numbers for this division. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.34.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- OFI v Asteras Tripolis, Reading Led 872 (goal-line score), in 3.3, out 3.25, 0.9 min, +£0.68, market would take £51.11 (watching only, not counted)
+- OFI v Asteras Tripolis, Reading Led 872, in 3.3, out 3.25, 0.9 min, +£0.68, market would take £51.11 (watching only, not counted)
+- OFI v Asteras Tripolis, readings alone, shadow: under 1.5 goals, in 4.9, out 4.8, 1.7 min, -£7.26 (not counted)
+- OFI v Asteras Tripolis, both ways, shadow: over 0.5 goals, in 1.15, out 1.17, 2.1 min, -£0.26 (not counted)
+- OFI v Asteras Tripolis, both ways, shadow: over 1.5 goals, in 1.18, out 1.17, 2.0 min, +£0.32 (not counted)
+- OFI v Asteras Tripolis, both ways, shadow: over 1.5 goals, in 1.19, out 1.2, 2.0 min, -£0.01 (not counted)
+- OFI v Asteras Tripolis, both ways, shadow: under 1.5 goals, in 5.6, out 4.8, 7.5 min, -£1.21 (not counted)
+- OFI v Asteras Tripolis, both ways, shadow: over 2.5 goals, in 1.45, out 1.47, 1.3 min, -£0.68 (not counted)
+- OFI v Asteras Tripolis, both ways, shadow: over 2.5 goals, in 1.5, out 1.59, 3.2 min, -£2.83 (not counted)
+- OFI v Asteras Tripolis, both ways, shadow: over 2.5 goals, in 1.88, out 1.97, 2.5 min, -£4.47 (not counted)
+- OFI v Asteras Tripolis, both ways, shadow: over 2.5 goals, in 3.0, out won, 2.0 min, +£2.80 (not counted)
+**THE STACK, this game:** all plans +£1.36 on paper (2 positions): counted +£0.00 (0), watching +£1.36 (2, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,154, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 29 minutes, a goal followed within 10 minutes in 9; quiet in 5 minutes, it stayed quiet for the next 10 in 5. Average 10-minute chance: ours 23%, the price's 26%.
+**Both ways:** minutes with the no-goal side on 16, the goal side on 14, the price fair 34, no reading 15. Shadow profit: no-goal side -£1.21, goal side -£5.13.
+**Peter's question, this game:** no money either way: the no-goal side -£1.21 in 16 minutes on, the goal side -£5.13 in 14 minutes on. What stood in the way: the gap between back and lay plus commission put the no-goal break-even under the market's own chance.
+**What lost, why, and what would have changed it:**
+- readings alone, shadow under 1.5 goals: -£7.26; why: reading turned. The other side would have made about +£7.26 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.26; why: side flipped. The other side would have made about +£0.26 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 1.5 goals: -£0.01; why: reading turned. The other side would have made about +£0.01 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 1.5 goals: -£1.21; why: reading turned. The other side would have made about +£1.21 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 2.5 goals: -£0.68; why: reading turned. The other side would have made about +£0.68 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 2.5 goals: -£2.83; why: reading turned. The other side would have made about +£2.83 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 2.5 goals: -£4.47; why: reading turned. The other side would have made about +£4.47 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT WATCH: the lost-state guard fired 5 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 5 shadow trade(s) were in and out inside 3 minutes and lost -£12.68: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 2.06, the market 2.69, the game had 3: the market was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 5 of 5 quiet minutes and the high reading was followed by a goal in 9 of 29; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 43% of the minutes; the shadows made -£7.26 (readings alone) and -£6.34 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 20': GOAL, Asteras Tripolis. Just before it: reading HIGH, goal in 10 minutes ours 23% v the price 21%.
+- 50': GOAL, Asteras Tripolis. Just before it: reading no band.
+- 84': GOAL, Asteras Tripolis. Just before it: reading HIGH, goal in 10 minutes ours 24% v the price 28%.
+- 78': minute 78 (0-2). reading HIGH, goal in 10 minutes ours 26% v the price 29%. Then: a goal came at 84' (Asteras Tripolis). (lesson FB-L03: 149 of 243 games agreed, holding)
+- 43'-45': the longest quiet spell (3 minutes). A watcher sees little happening; the readings said QUIET. Then: a goal came at 50' (Asteras Tripolis). (lesson FB-L05: 330 of 436 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (17:02 UK):** OFI 0 Asteras Tripolis 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.22-0.83, the market's 1.81-0.88. The live trader: 2 positions on this game (0 counted, the rest watching only), +£1.36 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£7.26, both ways -£6.34. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (16:55 UK, minute 98)
 **Score:** OFI 0 Asteras Tripolis 3 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +59,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** OFI 0% v ?, draw 0% v ?, Asteras Tripolis 100% v ?; over 3.5 goals 0% v ?
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** OFI 1.22, Asteras Tripolis 0.83 (score 0-3; the market's prices summed to 1.81 and 0.88 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: no sot numbers for this division. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.34.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£7.26.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£6.34.

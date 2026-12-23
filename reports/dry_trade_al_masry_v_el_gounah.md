@@ -4,12 +4,12 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:57 UK):** Al-Masry 4 El Gounah 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.18-0.59, the market's 1.29-0.63. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.18. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 3-2, it is 4-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 63 to 72 are void.
+**Bottom line (17:02 UK):** Al-Masry 4 El Gounah 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.18-0.59, the market's 1.29-0.63. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.18. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 3-2, it is 4-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 63 to 72 are void.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:57 UK, minute 90)
+### WHAT CHANGED: FULL-TIME Al-Masry 4-1 El Gounah (17:02 UK, minute 90)
 **Score:** Al-Masry 4 El Gounah 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**Goal signal:** no fresh reading for this game (newest 68 seconds old); the price says ? for the next 10 minutes.
-**Fair price v market:** Al-Masry 100% v 98%, draw 0% v 0%, El Gounah 0% v 0%
+**Goal signal:** no fresh reading for this game (newest 64 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Al-Masry 100% v ?, draw 0% v ?, El Gounah 0% v ?
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Al-Masry 1.18, El Gounah 0.59 (score 4-1; the market's prices summed to 1.29 and 0.63 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.32.
@@ -18,12 +18,17 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£3.18.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 88' ? v ? (4-1) goal pending; 89' ? v ? goal pending; 90' ? v ? goal pending
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 4-1 (Betfair's settled goal lines and Correct Score); reading NAN (goal signal, 68 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 4-1 (Betfair's settled goal lines and Correct Score); reading NAN (goal signal, 64 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): no reading (no near goals line on the stream).
+- GOAL SIGNAL EVERY SECOND (910): no reading (match odds suspended).
 - OTHER MARKETS (910): the price says - for a goal in 5 min; money 0.0x this game's normal over 5 min.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:57 UK, minute 90)
+**Score:** Al-Masry 4 El Gounah 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal:** no fresh reading for this game (newest 68 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Al-Masry 100% v 98%, draw 0% v 0%, El Gounah 0% v 0%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:52 UK, minute 87)
 **Score:** Al-Masry 4 El Gounah 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
