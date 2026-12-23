@@ -4,49 +4,35 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (11:32 UK):** Bandirmaspor 0 Genclerbirligi 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.01-0.02, the market's 0.68-1.61. The live trader: 1 positions on this game (1 counted, the rest watching only), -£11.85 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.60. Both ways now: no reading.
+**Bottom line (11:34 UK):** Bandirmaspor 0 Genclerbirligi 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.01-0.02, the market's 0.70-1.64. The live trader: 1 positions on this game (1 counted, the rest watching only), -£2.91 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.60. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 23% against the market's 90%).
 
-### WHAT CHANGED: less obvious market newly marked: back Under 0.75 (Goal Lines) (11:29 UK, minute 75)
-**Score:** Bandirmaspor 0 Genclerbirligi 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 283 seconds old); the price says 32% for the next 10 minutes.
-**Fair price v market:** Bandirmaspor 11% v 14%, draw 60% v 54%, Genclerbirligi 29% v 33%; over 0.5 goals 44% v 52%
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 23% against the market's 90% (11:34 UK, minute 80)
+**Score:** Bandirmaspor 0 Genclerbirligi 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 23% against the market's 90%).
+**Goal signal:** no fresh reading for this game (newest 574 seconds old); the price says 34% for the next 10 minutes.
+**Fair price v market:** Bandirmaspor 9% v 11%, draw 68% v 58%, Genclerbirligi 23% v 90%; over 0.5 goals 34% v 47%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Bandirmaspor 0.01, Genclerbirligi 0.02 (score 0-0; the market's prices summed to 0.63 and 1.49 over the same minutes)
+**Our expected goals:** Bandirmaspor 0.01, Genclerbirligi 0.02 (score 0-0; the market's prices summed to 0.70 and 1.64 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.85.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.60.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.77 a minute over the last 5 (19 ticks, 2.48 to 2.10); a goal would have cost -£50.00. The goal side lost £1.15 a minute in drift; a goal would have paid +£33.81. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.64 a minute over the last 5 (8 ticks, 1.30 to 1.22); a goal would have cost -£19.05. The goal side lost £2.37 a minute in drift; a goal would have paid +£66.45. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 26 in 100.
-- the draw (back it / lay it): no goal paid +£1.05 a minute over the last 5 (17 ticks, 2.06 to 1.86); a goal would have cost -£23.15 (reopened price from our fair price). The goal side lost £1.03 a minute in drift; a goal would have paid +£22.95. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 32%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 74' ? v 32% (0-0)
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 330 of 436 games agreed, strong). Facts: minute 75 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 283 s old). NO TRADE: missing the goal reading (283 s old, must be under 180 s).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 28 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 0 (current score): back/lay 2.08/2.12 now, 2.44/2.50 5 minutes ago; one quiet minute +£1.76 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £63 at our resting price, £12 to take; should be 2.09 from the busy markets (behind by 0 steps).
-  - Correct score 1 - 0 (Bandirmaspor scores next): back/lay 8.40/9.00 now, 7.40/8.60 5 minutes ago; one quiet minute -£0.44 per £50 backed; a goal now +£56.50; gap 3 steps; money waiting £11 at our resting price, £7 to take; should be 8.38 from the busy markets (behind by 2 steps).
-  - Correct score 0 - 1 (Genclerbirligi scores next): back/lay 4.10/4.20 now, 3.95/4.30 5 minutes ago; one quiet minute +£0.23 per £50 backed; a goal now +£0.23; gap 1 steps; money waiting £9 at our resting price, £6 to take; should be 4.28 from the busy markets (behind by 1 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 36 placed, 8 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 200.00: +£9.11 on £26 (+34.8p per £1), quiet minute -, gap - steps, money £26, implied 145.47**
-    - **Correct Score: back 0 - 3 at 130.00: +£0.61 on £3 (+18.0p per £1), quiet minute -, gap 6 steps, money £3, implied 107.98**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 28.00: +£0.26 on £4 (+6.6p per £1), quiet minute -£4.12, gap 4 steps, money £4, implied 25.76**
-    - Goal Lines: lay Under 2.5 at 1.04: -£0.02 on £50 (-0.0p per £1), quiet minute -£0.19, gap 1 steps, money £372, implied 1.04
-    - Asian Handicap: back Genclerbirligi +0 at 1.45: -£0.02 on £7 (-0.3p per £1), quiet minute +£0.00, gap 3 steps, money £7, implied 1.45
-    - Match Odds: lay The Draw at 1.86: -£0.04 on £4 (-1.1p per £1), quiet minute -£0.92, gap 1 steps, money £4, implied 1.86
-    - Over/Under 0.5 Goals: back Over 0.5 Goals at 1.90: -£0.09 on £5 (-1.8p per £1), quiet minute -£1.34, gap 4 steps, money £5, implied 1.92
-    - Both teams to Score?: back Yes at 10.00: -£0.16 on £1 (-16.3p per £1), quiet minute -£1.82, gap 2 steps, money £1, implied 11.74
-    - Over/Under 1.5 Goals: back Under 1.5 Goals at 1.20: -£0.21 on £35 (-0.6p per £1), quiet minute +£0.65, gap 1 steps, money £35, implied 1.20
-    - Draw no Bet: back Genclerbirligi at 1.43: -£0.40 on £42 (-0.9p per £1), quiet minute +£0.40, gap 5 steps, money £42, implied 1.45
-    - Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.01: -£0.45 on £50 (-0.9p per £1), quiet minute -, gap - steps, money £2,689, implied 1.00
-    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.49 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £1,240, implied 1.00
-  - Break-even, back No (Both teams to Score?): pays if a goal comes less than 28 in 100; the market says 14 in 100; we say -.
-  - Break-even, lay No (Both teams to Score?): pays if a goal comes more than 19 in 100; the market says 14 in 100; we say -.
+- under 0.5 / over 0.5 goals: no goal paid +£1.25 a minute over the last 5 (18 ticks, 2.12 to 1.88); a goal would have cost -£50.00. The goal side lost £1.06 a minute in drift; a goal would have paid +£45.57. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 19 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.51 a minute over the last 5 (6 ticks, 1.22 to 1.16); a goal would have cost -£17.55. The goal side lost £2.87 a minute in drift; a goal would have paid +£80.31. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- the draw (back it / lay it): no goal paid +£0.92 a minute over the last 5 (16 ticks, 1.87 to 1.71); a goal would have cost -£29.20 (reopened price from our fair price). The goal side lost £0.94 a minute in drift; a goal would have paid +£28.72. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 25 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 20 times in 100; the market says 34%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 75' ? v 33% (0-0); 76' ? v 33%; 77' ? v 34%; 78' ? v 34%; 79' ? v 34%
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 330 of 436 games agreed, strong). Facts: minute 80 (Betfair clock, now); reading QUIET (goal signal, 574 s old). NO TRADE: missing the score (a goal's side not yet confirmed), the goal reading (574 s old, must be under 180 s).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 25 open, 3 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Over 1.5 Goals (First Half Goals 1.5) 3.1 out 3.5 -£1.36 (the side flipped). Running total -£1.36 on 1 trades.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 16%, BELOW the honest price's 29% (score feed 50 s old, stream 34 s old).
-- OTHER MARKETS (910): goal in 5 min 17% v the price's 15%; Over 4.5 drifted 66 ticks in 2 min; near line Over 0.5 -14 ticks; money 1.9x this game's normal over 5 min; correct score 0-0 -8 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
+- 910 READINGS: no reading (last one 68 s old, limit 15 s).
+
+### WHAT CHANGED: less obvious market newly marked: back Under 0.75 (Goal Lines) (11:29 UK, minute 75)
+**Score:** Bandirmaspor 0 Genclerbirligi 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 283 seconds old); the price says 32% for the next 10 minutes.
+**Fair price v market:** Bandirmaspor 11% v 14%, draw 60% v 54%, Genclerbirligi 29% v 33%; over 0.5 goals 44% v 52%
 
 ### WHAT CHANGED: less obvious market newly marked: back Under 1.25 (Goal Lines); BOTH WAYS no-goal side on -> no reading; less obvious market newly marked: back Under 1.5 (Goal Lines) (11:28 UK, minute 74)
 **Score:** Bandirmaspor 0 Genclerbirligi 0 (confirmed by Betfair's Correct Score and its goal-line markets)
