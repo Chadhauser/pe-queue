@@ -1,6 +1,6 @@
 # fin drift: shared loaders for the post-results search. Research only, read-only on data, no orders.
 import glob, os, json, re, numpy as np, pandas as pd
-D='/root/pe-data/crumbs'; ST='/root/pe-finq/state/drift'
+D='/root/pe-data/crumbs'; ST=os.environ.get('DRIFT_ST','/root/pe-finq/state/drift'); IGF=os.environ.get('DRIFT_IG','/root/pe-finq/state/research/ig/ig_us.json')
 os.makedirs(ST,exist_ok=True)
 BAD=re.compile(r'\b(etf|etn|fund|funds|warrant|warrants|unit|units|right|rights|index|portfolio|proshares|ishares|direxion|spdr|invesco|vanguard|wisdomtree|preferred|notes due|debentures|trust series|2x|3x|bull|bear|leveraged|inverse|daily|graniteshares|yieldmax|strategy shares|acquisition corp|acquisition co)\b',re.I)
 def is_company(sym,name):
