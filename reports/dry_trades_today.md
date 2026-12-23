@@ -8,9 +8,9 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **Hiroshima 0-1 G-Osaka**, 12'. Expected goals ours 0.00 v market 0.31 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_hiroshima_v_g_osaka.md)
+- **Hiroshima 0-1 G-Osaka**, 13'. Expected goals ours 0.00 v market 0.35 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_hiroshima_v_g_osaka.md)
 
-- **FC Machida 0-2 Kashiwa**, 15'. Expected goals ours 0.00 v market 0.34 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_fc_machida_v_kashiwa.md)
+- **FC Machida 0-2 Kashiwa**, 16'. Expected goals ours 0.00 v market 0.37 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_fc_machida_v_kashiwa.md)
 
 ## Starting
 
@@ -30,4 +30,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Deportiva Alajuelense (W) v Sporting CR (W) (only £522 matched at kick-off (floor £2,000)); Dong Nai U19 v TP Ho Chi Minh FC U19 (only £22 matched at kick-off (floor £2,000)); PVF U19 v Song Lam Nghe An U19 (only £50 matched at kick-off (floor £2,000)); Khonkaen United U21 v Chainat Hornbill U21 (only £420 matched at kick-off (floor £2,000)); Pattaya United U21 v Nong Bua Pitchaya FC U21 (only £329 matched at kick-off (floor £2,000)); Fatih Vatan Spor (W) v Fenerbahce (W) (only £105 matched at kick-off (floor £2,000)); Beyoglu YC U19 v Erokspor U19 (only £27 matched at kick-off (floor £2,000)); Rayong FC U21 v Bangkok United U21 (only £3 matched at kick-off (floor £2,000)); Indian Air Force v Garhwal FC (only £12 matched at kick-off (floor £2,000))
 
-_Rebuilt 09:46:09 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 09:46:26 UK on a change in any game. Plans and readings alone are kept apart and never added._
