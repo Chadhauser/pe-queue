@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:37 UK):** Kifisia 0 Kalamata 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.15-0.74, the market's 1.44-0.84. The live trader: 4 positions on this game (0 counted, the rest watching only), -£45.54 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.83, both ways -£11.46. Both ways now: no-goal side on.
+**Bottom line (16:38 UK):** Kifisia 0 Kalamata 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.16-0.76, the market's 1.46-0.85. The live trader: 4 positions on this game (0 counted, the rest watching only), -£47.70 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.83, both ways -£11.46. Both ways now: no-goal side on.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 23% crossed below the no-goal side's break-even (26%); goal signal 23% crossed below the goal side's break-even (26%) (16:36 UK, minute 75)
 **Score:** Kifisia 0 Kalamata 0 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +12,7 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Kifisia 24% v 14%, draw 62% v 62%, Kalamata 13% v 24%; over 0.5 goals 42% v 42%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Kifisia 1.14, Kalamata 0.73 (score 0-0; the market's prices summed to 1.42 and 0.83 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Kifisia 1.95, Kalamata 1.06, total 3.02 (ratings to 2026-12-21, 9+ games each); rest of game from minute 75: 0.69; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.90.
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Kifisia 1.95, Kalamata 1.06, total 3.02 (ratings to 2026-12-21, 9+ games each); rest of game from minute 77: 0.63; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.90.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£0.83.
 **BOTH WAYS shadow trader (not counted):** out of over 0.5 goals: in 2.12, out 2.20, -£4.59 (reading turned); rested an offer to back under 0.5 goals at 1.74, £50.00. Game total -£11.46.
