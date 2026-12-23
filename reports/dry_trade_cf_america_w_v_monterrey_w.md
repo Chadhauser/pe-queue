@@ -4,23 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (02:12 UK):** CF America (W) 0 Monterrey (W) 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.07-0.04, the market's 0.05-0.03. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (02:13 UK):** CF America (W) 0 Monterrey (W) 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.10-0.05, the market's 0.07-0.04. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (02:12 UK, minute 4)
+### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (02:13 UK, minute 5)
 **Score:** CF America (W) 0 Monterrey (W) 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 32% (the price says 28%); CF America (W) normal 21% (price 19%); Monterrey (W) normal 11% (price 9%). Reading 32 seconds old.
-**Fair price v market:** CF America (W) 63% v 58%, draw 20% v 21%, Monterrey (W) 17% v 20%; over 0.5 goals 96% v 97%
+**Goal signal, next 10 minutes:** total high 32% (the price says 29%); CF America (W) normal 21% (price 19%); Monterrey (W) high 12% (price 9%). Reading 33 seconds old.
+**Fair price v market:** CF America (W) 62% v 60%, draw 20% v 21%, Monterrey (W) 17% v 19%; over 0.5 goals 96% v 97%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** CF America (W) 0.07, Monterrey (W) 0.04 (score 0-0; the market's prices summed to 0.05 and 0.03 over the same minutes)
+**Our expected goals:** CF America (W) 0.10, Monterrey (W) 0.05 (score 0-0; the market's prices summed to 0.07 and 0.04 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.67.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 0' ? v 22% (0-0); 1' ? v 26%; 2' 33% v 26%; 3' 33% v 27%; 4' 32% v 28%
-- **WHAT TO WATCH NOW:** 0-0 early: backing a side before the first goal has lost; wait for a goal and read the game after it (lesson FB-L04: 266 of 485 games agreed, weaker). Facts: minute 4 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 32 s old).
+- under 0.5 / over 0.5 goals: no goal paid +£2.31 a minute over the last 5 (4 ticks, 42.00 to 34.00); a goal would have cost -£50.00. The goal side lost £0.10 a minute in drift; a goal would have paid +£1.47. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 40 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£3.92 a minute over the last 5 (14 ticks, 9.80 to 7.00); a goal would have cost -£35.59. The goal side lost £0.17 a minute in drift; a goal would have paid +£5.65. Break-even: the no-goal side if a goal comes less than 52 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- the draw (back it / lay it): no goal paid +£1.63 a minute over the last 5 (8 ticks, 5.60 to 4.80); a goal would have cost -£14.72 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than 53 in 100 in 10 minutes, the goal side if more than never.
+- In plain words: the no-goal side pays if a goal comes less than 32 times in 100; the market says 29%; we say 32%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 5' 32% v 29% (0-0)
+- **WHAT TO WATCH NOW:** 0-0 early: backing a side before the first goal has lost; wait for a goal and read the game after it (lesson FB-L04: 266 of 485 games agreed, weaker). Facts: minute 5 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 33 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (02:12 UK, minute 4)
+**Score:** CF America (W) 0 Monterrey (W) 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 28%); CF America (W) normal 21% (price 19%); Monterrey (W) normal 11% (price 9%). Reading 32 seconds old.
+**Fair price v market:** CF America (W) 63% v 58%, draw 20% v 21%, Monterrey (W) 17% v 20%; over 0.5 goals 96% v 97%
 
 ### 01:58 UK, PRE-MATCH PAGE (kick-off 02:00)
 **Market:** CF America (W) back 1.52 / lay 1.54; The Draw back 5.20 / lay 5.40; Monterrey (W) back 6.00 / lay 6.60. Money matched on match odds £2,050; over 2.5 goals back 1.40 / lay 1.41, under 3.40 / 3.60, £280 matched.
