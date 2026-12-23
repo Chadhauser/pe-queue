@@ -4,28 +4,33 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:59 UK):** Alloa 0 East Fife 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.55-0.47, the market's 0.85-0.61. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.46. Both ways now: no trade: the price is fair.
+**Bottom line (21:01 UK):** Alloa 0 East Fife 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.58-0.49, the market's 0.89-0.63. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.46. Both ways now: no-goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 24% crossed below the no-goal side's break-even (30%); goal signal 24% crossed below the goal side's break-even (27%) (21:01 UK, minute 60)
+**Score:** Alloa 0 East Fife 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 24% (the price says 26%); Alloa quiet 13% (price 16%); East Fife normal 11% (price 10%). Reading 52 seconds old.
+**Fair price v market:** Alloa 9% v 5%, draw 25% v 23%, East Fife 66% v 71%; over 1.5 goals 61% v 62%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Alloa 0.56, East Fife 0.48 (score 0-1; the market's prices summed to 0.87 and 0.62 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.63.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 1.5 goals at 2.70, £50.00. Game total -£1.46.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.18 a minute over the last 5 (21 ticks, 3.30 to 2.70); a goal would have cost -£50.00. The goal side lost £0.87 a minute in drift; a goal would have paid +£23.03. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.81 a minute over the last 5 (11 ticks, 1.44 to 1.33); a goal would have cost -£23.33. The goal side lost £1.82 a minute in drift; a goal would have paid +£60.57. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 26%; we say 24%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 58' 24% v 26% (0-1); 59' 24% v 26%
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 60 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 52 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 23%, level with the honest price's 23% (score feed 46 s old, stream 2 s old).
+- OTHER MARKETS (910): goal in 5 min 14% v the price's 14%; Over 4.5 drifted 2 ticks in 2 min; near line Over 1.5 -6 ticks; money 0.8x this game's normal over 5 min; correct score 0-1 -12 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: goal signal 24% crossed above the goal side's break-even (23%) (20:59 UK, minute 58)
 **Score:** Alloa 0 East Fife 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 24% (the price says 26%); Alloa quiet 13% (price 16%); East Fife normal 11% (price 10%). Reading 46 seconds old.
 **Fair price v market:** Alloa 10% v 6%, draw 26% v 24%, East Fife 65% v 69%; over 1.5 goals 63% v 64%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Alloa 0.53, East Fife 0.46 (score 0-1; the market's prices summed to 0.83 and 0.60 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.63.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£1.46.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.34 a minute over the last 5 (12 ticks, 3.25 to 2.86); a goal would have cost -£50.00. The goal side lost £0.70 a minute in drift; a goal would have paid +£23.03. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 23 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.72 a minute over the last 5 (10 ticks, 1.46 to 1.36); a goal would have cost -£24.48. The goal side lost £1.62 a minute in drift; a goal would have paid +£54.89. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 23 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 21 times in 100; the market says 26%; we say 24%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 57' 25% v 26% (0-1)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 58 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 46 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 24%, level with the honest price's 23% (score feed 26 s old, stream 0 s old).
-- OTHER MARKETS (910): goal in 5 min 12% v the price's 12%; Over 4.5 drifted 1 ticks in 2 min; near line Over 1.5 -4 ticks; money 0.9x this game's normal over 5 min; correct score 0-1 -6 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (20:57 UK, minute 57)
 **Score:** Alloa 0 East Fife 1 (confirmed by Betfair's Correct Score and its goal-line markets)
