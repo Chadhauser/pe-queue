@@ -4,29 +4,39 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:41 UK):** Kifisia 0 Kalamata 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.19-0.82, the market's 1.53-0.90. The live trader: 4 positions on this game (0 counted, the rest watching only), -£57.12 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.83, both ways -£11.46. Both ways now: no-goal side on.
+**Bottom line (16:43 UK):** Kifisia 0 Kalamata 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.20-0.84, the market's 1.55-0.91. The live trader: 4 positions on this game (0 counted, the rest watching only), -£63.22 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.83, both ways -£11.21. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of under 0.5 goals: in 1.50, out 1.46, +£0.25 (reading turned) (16:43 UK, minute 82)
+**Score:** Kifisia 0 Kalamata 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 19% (the price says 23%); Kifisia quiet 6% (price 14%); Kalamata high 13% (price 8%). Reading 44 seconds old.
+**Fair price v market:** Kifisia 17% v 9%, draw 73% v 74%, Kalamata 10% v 17%; over 0.5 goals 28% v 28%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Kifisia 1.20, Kalamata 0.84 (score 0-0; the market's prices summed to 1.55 and 0.91 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Kifisia 1.95, Kalamata 1.06, total 3.02 (ratings to 2026-12-21, 9+ games each); rest of game from minute 82: 0.45; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.90.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£0.83.
+**BOTH WAYS shadow trader (not counted):** out of under 0.5 goals: in 1.50, out 1.46, +£0.25 (reading turned). Game total -£11.21.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.28 a minute over the last 5 (19 ticks, 1.65 to 1.46); a goal would have cost -£50.00. The goal side lost £2.46 a minute in drift; a goal would have paid +£78.40. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 24 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.37 a minute over the last 5 (4 ticks, 1.10 to 1.06); a goal would have cost -£12.33. The goal side lost £5.56 a minute in drift; a goal would have paid +£121.43. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- the draw (back it / lay it): no goal paid +£1.13 a minute over the last 5 (16 ticks, 1.55 to 1.39); a goal would have cost -£36.46 (reopened price from our fair price). The goal side lost £1.24 a minute in drift; a goal would have paid +£35.82. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 20 times in 100; the market says 24%; we say 19%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 82' 19% v 24% (0-0)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 82 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 44 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 23%, level with the honest price's 21% (score feed 31 s old, stream 3 s old).
+- OTHER MARKETS (910): goal in 5 min 12% v the price's 16%; Over 4.5 shortened 24 ticks in 2 min; near line Over 0.5 -4 ticks; money 1.5x this game's normal over 5 min; correct score 0-0 -6 ticks. FAR LINE SIGN ON (Over shortened 2+ ticks in 2 min: on 14-19 Nov a goal came in 5 min 18% v 13.5% priced).
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (16:43 UK, minute 82)
+**Score:** Kifisia 0 Kalamata 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 19% (the price says 24%); Kifisia quiet 6% (price 15%); Kalamata high 13% (price 9%). Reading 37 seconds old.
+**Fair price v market:** Kifisia 17% v 9%, draw 73% v 72%, Kalamata 10% v 19%; over 0.5 goals 28% v 30%
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (16:40 UK, minute 79)
 **Score:** Kifisia 0 Kalamata 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 23% (the price says 25%); Kifisia quiet 8% (price 16%); Kalamata high 15% (price 9%). Reading 36 seconds old.
 **Fair price v market:** Kifisia 20% v 11%, draw 68% v 68%, Kalamata 11% v 22%; over 0.5 goals 34% v 35%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Kifisia 1.18, Kalamata 0.79 (score 0-0; the market's prices summed to 1.50 and 0.87 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Kifisia 1.95, Kalamata 1.06, total 3.02 (ratings to 2026-12-21, 9+ games each); rest of game from minute 79: 0.56; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.90.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£0.83.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 0.5 goals: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles); rested an offer to back under 0.5 goals at 1.56, £50.00. Game total -£11.46.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.95 a minute over the last 5 (31 ticks, 1.87 to 1.56); a goal would have cost -£50.00. The goal side lost £2.36 a minute in drift; a goal would have paid +£58.80. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.64 a minute over the last 5 (7 ticks, 1.15 to 1.08); a goal would have cost -£13.14. The goal side lost £4.29 a minute in drift; a goal would have paid +£87.11. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 33 in 100.
-- the draw (back it / lay it): no goal paid +£1.25 a minute over the last 5 (19 ticks, 1.68 to 1.49); a goal would have cost -£32.99 (reopened price from our fair price). The goal side lost £1.28 a minute in drift; a goal would have paid +£32.43. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 28 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 28 times in 100; the market says 25%; we say 23%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 78' 22% v 24% (0-0) goal pending; 79' 23% v 25%
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 79 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 36 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 23%, level with the honest price's 23% (score feed 22 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 11% v the price's 15%; Over 4.5 still 0 ticks in 2 min; near line Over 0.5 -15 ticks; money 1.4x this game's normal over 5 min; correct score 0-0 -12 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (16:39 UK, minute 78)
 **Score:** Kifisia 0 Kalamata 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
