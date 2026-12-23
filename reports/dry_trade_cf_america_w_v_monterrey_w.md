@@ -4,349 +4,358 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (03:55 UK):** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.95-1.17, the market's 2.81-1.11. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£17.83. Both ways now: no trade: the price is fair.
+**Bottom line (03:56 UK):** CF America (W) 0 Monterrey (W) 4 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.96-1.18, the market's 2.85-1.13. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£17.83. Both ways now: no trade: the price is fair. Score corrected from Betfair's Correct Score: we showed 1-3, it is 0-4; SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void.
 
-### WHAT CHANGED: shadow BOTH WAYS OUT of over 4.5 goals: in 2.96, out 3.30, -£7.70 (reading turned) (03:55 UK, minute 86)
-**Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 26% (the price says 29%); CF America (W) quiet 14% (price 23%); Monterrey (W) high 12% (price 7%). Reading 23 seconds old.
-**Fair price v market:** CF America (W) 0% v 0%, draw 1% v 2%, Monterrey (W) 99% v 99%; over 4.5 goals 21% v 29%
+### WHAT CHANGED: the state of the game is back: readings and shadows resume (03:56 UK, minute 87)
+**Score:** CF America (W) 0 Monterrey (W) 4 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total high 27% (the price says 30%); CF America (W) quiet 13% (price 23%); Monterrey (W) high 14% (price 7%). Reading 12 seconds old.
+**Fair price v market:** CF America (W) 0% v 0%, draw 0% v 2%, Monterrey (W) 100% v 86%; over 4.5 goals 19% v 30%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** CF America (W) 1.95, Monterrey (W) 1.17 (score 1-3; the market's prices summed to 2.81 and 1.11 over the same minutes)
+**Our expected goals:** CF America (W) 1.96, Monterrey (W) 1.18 (score 0-4; the market's prices summed to 2.85 and 1.13 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.67.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 4.5 goals: in 2.96, out 3.30, -£7.70 (reading turned). Game total -£17.83.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£17.83.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 4.5 / over 4.5 goals: no goal paid +£1.75 a minute over the last 5 (26 ticks, 1.72 to 1.46); a goal would have cost -£50.00. The goal side lost £2.36 a minute in drift; a goal would have paid +£74.48. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 31%; we say 26%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 86' 26% v 31% (1-3)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 86 (Betfair clock, now); score 1-3 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 23 s old).
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 87' 27% v 30% (0-4)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 87 (Betfair clock, now); score 0-4 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 12 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 100% against the market's 84%; SCORE CORRECTED from Betfair's Correct Score: CF America (W) 0-4 Monterrey (W) (we showed 1-3); SCORE WAS WRONG HERE: readings and shadow trades fr… (03:56 UK, minute 86)
+**Score:** CF America (W) 0 Monterrey (W) 4 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 100% against the market's 84%).
+**Goal signal, next 10 minutes:** total high 26% (the price says 30%); CF America (W) quiet 14% (price 23%); Monterrey (W) high 12% (price 7%). Reading 56 seconds old.
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 4.5 goals: in 2.96, out 3.30, -£7.70 (reading turned) (03:55 UK, minute 86)
+**Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 26% (the price says 29%); CF America (W) quiet 14% (price 23%); Monterrey (W) high 12% (price 7%). Reading 23 seconds old.
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (03:55 UK, minute 86)
 **Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 26% (the price says 31%); CF America (W) quiet 14% (price 24%); Monterrey (W) high 12% (price 7%). Reading 1 seconds old.
-**Fair price v market:** CF America (W) 0% v 0%, draw 1% v 2%, Monterrey (W) 99% v 99%; over 4.5 goals 21% v 31%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 4.5 goals at 2.96 (03:54 UK, minute 85)
 **Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 32%); CF America (W) quiet 20% (price 24%); Monterrey (W) high 13% (price 7%). Reading 1 seconds old.
-**Fair price v market:** CF America (W) 0% v 0%, draw 2% v 2%, Monterrey (W) 98% v 98%; over 4.5 goals 23% v 32%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; goal signal 33% crossed above the no-goal side's break-even (27%); goal signal 33% crossed above the goal side's break-even (28%) (03:53 UK, minute 84)
 **Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 33% (the price says 30%); CF America (W) normal 20% (price 23%); Monterrey (W) high 13% (price 7%). Reading 7 seconds old.
-**Fair price v market:** CF America (W) 0% v 0%, draw 2% v 2%, Monterrey (W) 98% v 97%; over 4.5 goals 26% v 34%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (03:52 UK, minute 83)
 **Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 30% (the price says 33%); CF America (W) quiet 17% (price 25%); Monterrey (W) high 13% (price 8%). Reading 2 seconds old.
-**Fair price v market:** CF America (W) 0% v 0%, draw 2% v 2%, Monterrey (W) 98% v 97%; over 4.5 goals 28% v 38%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 32% crossed below the no-goal side's break-even (39%); goal signal 32% crossed below the goal side's break-even (38%) (03:50 UK, minute 81)
 **Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 32%); CF America (W) normal 26% (price 25%); Monterrey (W) normal 6% (price 7%). Reading 7 seconds old.
-**Fair price v market:** CF America (W) 0% v 0%, draw 3% v 3%, Monterrey (W) 97% v 97%; over 4.5 goals 32% v 41%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 34% crossed above the no-goal side's break-even (32%); goal signal 34% crossed above the goal side's break-even (32%) (03:49 UK, minute 80)
 **Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 32%); CF America (W) normal 24% (price 25%); Monterrey (W) high 10% (price 7%). Reading 2 seconds old.
-**Fair price v market:** CF America (W) 0% v 0%, draw 3% v 3%, Monterrey (W) 96% v 95%; over 4.5 goals 34% v 43%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 4.5 goals: in 1.98, out 2.04, -£6.04 (side flipped); BOTH WAYS goal side on -> no-goal side on; goal signal 32% crossed below the goal side's break-even (38%) (03:47 UK, minute 78)
 **Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 33%); CF America (W) quiet 20% (price 26%); Monterrey (W) high 12% (price 8%). Reading 14 seconds old.
-**Fair price v market:** CF America (W) 1% v 1%, draw 4% v 4%, Monterrey (W) 95% v 94%; over 4.5 goals 38% v 48%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 4.5 goals at 1.98 (03:47 UK, minute 77)
 **Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 35%); CF America (W) quiet 21% (price 27%); Monterrey (W) high 11% (price 8%). Reading 26 seconds old.
-**Fair price v market:** CF America (W) 1% v 1%, draw 5% v 5%, Monterrey (W) 95% v 95%; over 4.5 goals 40% v 51%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (03:46 UK, minute 77)
 **Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 35%); CF America (W) quiet 21% (price 27%); Monterrey (W) high 11% (price 8%). Reading 4 seconds old.
-**Fair price v market:** CF America (W) 1% v 1%, draw 5% v 5%, Monterrey (W) 95% v 94%; over 4.5 goals 40% v 51%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (03:45 UK, minute 75)
 **Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 35%); CF America (W) normal 22% (price 27%); Monterrey (W) high 12% (price 8%). Reading 37 seconds old.
-**Fair price v market:** CF America (W) 1% v 1%, draw 6% v 6%, Monterrey (W) 94% v 94%; over 4.5 goals 44% v 55%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on; goal signal 34% crossed below the no-goal side's break-even (38%) (03:44 UK, minute 74)
 **Score:** CF America (W) 1 Monterrey (W) 3 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **Goal signal, next 10 minutes:** total high 34% (the price says 34%); CF America (W) normal 22% (price 26%); Monterrey (W) high 12% (price 8%). Reading 32 seconds old.
-**Fair price v market:** CF America (W) 1% v 1%, draw 6% v 5%, Monterrey (W) 93% v 93%; over 4.5 goals 45% v 56%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (03:43 UK, minute 73)
 **Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 26% (the price says 35%); CF America (W) quiet 13% (price 27%); Monterrey (W) high 13% (price 8%). Reading 27 seconds old.
-**Fair price v market:** CF America (W) 1% v 8%, draw 6% v 7%, Monterrey (W) 92% v 92%; over 4.5 goals 47% v 59%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: GOAL 4 to Monterrey (W): CF America (W) 1-3 Monterrey (W); BOTH WAYS no trade: the price is fair -> goal side on (03:42 UK, minute 73)
 **Score:** CF America (W) 1 Monterrey (W) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 6% against the market's 24%).
-**Goal signal, next 10 minutes:** total high 26% (the price says 36%); CF America (W) quiet 13% (price 28%); Monterrey (W) high 13% (price 8%). Reading 5 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 60% against the market's 94%; BOTH WAYS no-goal side on -> no trade: the price is fair (03:41 UK, minute 72)
 **Score:** CF America (W) 1 Monterrey (W) 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 60% against the market's 94%).
-**Goal signal, next 10 minutes:** total high 34% (the price says 39%); CF America (W) quiet 20% (price 29%); Monterrey (W) high 14% (price 10%). Reading 5 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: goal signal 29% crossed above the goal side's break-even (26%) (03:40 UK, minute 71)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 29% (the price says 41%); CF America (W) quiet 16% (price 30%); Monterrey (W) normal 13% (price 11%). Reading 16 seconds old.
-**Fair price v market:** CF America (W) 12% v 7%, draw 29% v 24%, Monterrey (W) 59% v 69%; over 3.5 goals 59% v 69%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (03:39 UK, minute 70)
 **Score:** CF America (W) 1 Monterrey (W) 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **Goal signal, next 10 minutes:** total normal 23% (the price says 40%); CF America (W) quiet 12% (price 30%); Monterrey (W) normal 11% (price 11%). Reading 11 seconds old.
-**Fair price v market:** CF America (W) 13% v 9%, draw 30% v 26%, Monterrey (W) 58% v 66%; over 3.5 goals 61% v 70%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (03:39 UK, minute 70)
 **Score:** CF America (W) 1 Monterrey (W) 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 131 seconds).
-**Goal signal, next 10 minutes:** total normal 23% (the price says 40%); CF America (W) quiet 12% (price 30%); Monterrey (W) normal 11% (price 11%). Reading 6 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (03:38 UK, minute 68)
 **Score:** CF America (W) 1 Monterrey (W) 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 30% against the market's 48%; our fair price for the away is 56% against the market's 24%).
-**Goal signal, next 10 minutes:** total high 32% (the price says 38%); CF America (W) quiet 19% (price 28%); Monterrey (W) high 13% (price 10%). Reading 55 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 55% against the market's 25%; BOTH WAYS no trade: the price is fair -> goal side on; goal signal 33% crossed above the goal side's break-even (29%) (03:37 UK, minute 67)
 **Score:** CF America (W) 1 Monterrey (W) 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 55% against the market's 25%).
-**Goal signal, next 10 minutes:** total high 33% (the price says 37%); CF America (W) quiet 19% (price 27%); Monterrey (W) high 14% (price 10%). Reading 50 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 33% crossed above the no-goal side's break-even (22%); goal signal 33% crossed below the goal side's break-even (34%) (03:36 UK, minute 66)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 33% (the price says 36%); CF America (W) quiet 19% (price 27%); Monterrey (W) high 14% (price 9%). Reading 55 seconds old.
-**Fair price v market:** CF America (W) 16% v 9%, draw 30% v 25%, Monterrey (W) 54% v 66%; over 3.5 goals 67% v 70%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 3.5 goals: in 1.35, out 1.39, -£1.61 (side flipped) (03:35 UK, minute 65)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 36%); CF America (W) quiet 18% (price 27%); Monterrey (W) high 14% (price 9%). Reading 50 seconds old.
-**Fair price v market:** CF America (W) 17% v 9%, draw 31% v 26%, Monterrey (W) 53% v 64%; over 3.5 goals 69% v 72%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on; goal signal 32% crossed below the no-goal side's break-even (49%) (03:34 UK, minute 65)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 32% (the price says 37%); CF America (W) quiet 18% (price 27%); Monterrey (W) high 14% (price 10%). Reading 1 seconds old.
-**Fair price v market:** CF America (W) 17% v 10%, draw 31% v 25%, Monterrey (W) 53% v 65%; over 3.5 goals 69% v 72%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 3.5 goals at 1.35 (03:33 UK, minute 63)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 37%); CF America (W) quiet 20% (price 27%); Monterrey (W) high 13% (price 10%). Reading 50 seconds old.
-**Fair price v market:** CF America (W) 18% v 11%, draw 31% v 26%, Monterrey (W) 51% v 63%; over 3.5 goals 71% v 74%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; goal signal 34% crossed above the no-goal side's break-even (28%); goal signal 34% crossed above the goal side's break-even (27%) (03:32 UK, minute 63)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 37%); CF America (W) quiet 20% (price 28%); Monterrey (W) high 13% (price 10%). Reading 23 seconds old.
-**Fair price v market:** CF America (W) 18% v 11%, draw 31% v 26%, Monterrey (W) 51% v 62%; over 3.5 goals 71% v 75%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 34% crossed below the goal side's break-even (35%) (03:31 UK, minute 62)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 37%); CF America (W) quiet 20% (price 27%); Monterrey (W) high 14% (price 10%). Reading 22 seconds old.
-**Fair price v market:** CF America (W) 19% v 11%, draw 31% v 26%, Monterrey (W) 50% v 63%; over 3.5 goals 72% v 75%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 3.5 goals: in 1.31, out 1.31, +£-0.00 (side flipped) (03:30 UK, minute 61)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 37%); CF America (W) quiet 20% (price 27%); Monterrey (W) high 14% (price 10%). Reading 16 seconds old.
-**Fair price v market:** CF America (W) 20% v 12%, draw 31% v 25%, Monterrey (W) 49% v 63%; over 3.5 goals 73% v 77%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 3.5 goals at 1.31; BOTH WAYS goal side on -> no-goal side on; goal signal 34% crossed below the no-goal side's break-even (42%) (03:30 UK, minute 61)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 37%); CF America (W) quiet 20% (price 27%); Monterrey (W) high 14% (price 10%). Reading 5 seconds old.
-**Fair price v market:** CF America (W) 20% v 12%, draw 31% v 25%, Monterrey (W) 49% v 63%; over 3.5 goals 73% v 77%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (03:30 UK, minute 60)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 36%); CF America (W) quiet 20% (price 27%); Monterrey (W) high 14% (price 9%). Reading 38 seconds old.
-**Fair price v market:** CF America (W) 21% v 11%, draw 31% v 26%, Monterrey (W) 48% v 63%; over 3.5 goals 75% v 77%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 48% against the market's 63%; BOTH WAYS no-goal side on -> goal side on; goal signal 35% crossed above the no-goal side's break-even (31%); goal signal 35% crossed above the goal… (03:29 UK, minute 59)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 48% against the market's 63%).
-**Goal signal, next 10 minutes:** total high 35% (the price says 36%); CF America (W) quiet 21% (price 26%); Monterrey (W) high 14% (price 9%). Reading 33 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (03:28 UK, minute 58)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 37%); CF America (W) quiet 21% (price 27%); Monterrey (W) high 14% (price 10%). Reading 39 seconds old.
-**Fair price v market:** CF America (W) 23% v 13%, draw 31% v 26%, Monterrey (W) 47% v 61%; over 3.5 goals 77% v 79%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 47% against the market's 63% (03:28 UK, minute 58)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 47% against the market's 63%).
-**Goal signal, next 10 minutes:** total high 34% (the price says 38%); CF America (W) quiet 21% (price 28%); Monterrey (W) high 14% (price 10%). Reading 33 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 3.5 goals: in 1.24, out 1.28, -£0.07 (side flipped) (03:27 UK, minute 58)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 37%); CF America (W) quiet 21% (price 27%); Monterrey (W) high 14% (price 10%). Reading 12 seconds old.
-**Fair price v market:** CF America (W) 23% v 13%, draw 31% v 26%, Monterrey (W) 47% v 60%; over 3.5 goals 77% v 79%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on; goal signal 34% crossed below the no-goal side's break-even (46%); goal signal 34% crossed below the goal side's break-even (39%) (03:27 UK, minute 58)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 37%); CF America (W) quiet 21% (price 27%); Monterrey (W) high 14% (price 10%). Reading 6 seconds old.
-**Fair price v market:** CF America (W) 23% v 14%, draw 31% v 26%, Monterrey (W) 47% v 60%; over 3.5 goals 77% v 79%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 3.5 goals at 1.24; goal signal 36% crossed above the no-goal side's break-even (31%) (03:26 UK, minute 57)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 36% (the price says 38%); CF America (W) quiet 22% (price 28%); Monterrey (W) high 14% (price 10%). Reading 1 seconds old.
-**Fair price v market:** CF America (W) 23% v 14%, draw 31% v 26%, Monterrey (W) 46% v 59%; over 3.5 goals 78% v 81%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> goal side on; goal signal 36% crossed above the goal side's break-even (25%) (03:25 UK, minute 56)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 36% (the price says 37%); CF America (W) quiet 22% (price 28%); Monterrey (W) high 14% (price 10%). Reading 7 seconds old.
-**Fair price v market:** CF America (W) 24% v 15%, draw 30% v 27%, Monterrey (W) 45% v 58%; over 3.5 goals 79% v 81%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 35% crossed below the no-goal side's break-even (38%) (03:24 UK, minute 55)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 35% (the price says 37%); CF America (W) quiet 20% (price 27%); Monterrey (W) high 15% (price 10%). Reading 6 seconds old.
-**Fair price v market:** CF America (W) 25% v 14%, draw 30% v 26%, Monterrey (W) 45% v 59%; over 3.5 goals 80% v 81%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 44% against the market's 60% (03:24 UK, minute 54)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 44% against the market's 60%).
-**Goal signal, next 10 minutes:** total high 36% (the price says 38%); CF America (W) quiet 22% (price 28%); Monterrey (W) high 14% (price 10%). Reading 50 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; shadow BOTH WAYS OUT of over 3.5 goals: in 1.20, out 1.23, -£1.22 (reading turned) (03:24 UK, minute 54)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 36% (the price says 38%); CF America (W) quiet 22% (price 28%); Monterrey (W) high 14% (price 10%). Reading 28 seconds old.
-**Fair price v market:** CF America (W) 26% v 14%, draw 30% v 27%, Monterrey (W) 44% v 58%; over 3.5 goals 81% v 83%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 44% against the market's 59% (03:23 UK, minute 54)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 44% against the market's 59%).
-**Goal signal, next 10 minutes:** total high 36% (the price says 38%); CF America (W) quiet 22% (price 28%); Monterrey (W) high 14% (price 10%). Reading 17 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (03:23 UK, minute 54)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 36% (the price says 38%); CF America (W) quiet 22% (price 28%); Monterrey (W) high 14% (price 10%). Reading 11 seconds old.
-**Fair price v market:** CF America (W) 26% v 14%, draw 30% v 27%, Monterrey (W) 44% v 59%; over 3.5 goals 81% v 83%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 44% against the market's 59%; BOTH WAYS goal side on -> no trade: the price is fair; goal signal 36% crossed below the goal side's break-even (37%) (03:23 UK, minute 54)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 44% against the market's 59%).
-**Goal signal, next 10 minutes:** total high 36% (the price says 39%); CF America (W) quiet 22% (price 28%); Monterrey (W) high 14% (price 10%). Reading 5 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 3.5 goals at 1.20; BOTH WAYS no trade: the price is fair -> goal side on; goal signal 35% crossed above the goal side's break-even (23%) (03:22 UK, minute 53)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 35% (the price says 37%); CF America (W) quiet 22% (price 27%); Monterrey (W) high 14% (price 10%). Reading 16 seconds old.
-**Fair price v market:** CF America (W) 27% v 16%, draw 30% v 26%, Monterrey (W) 43% v 58%; over 3.5 goals 81% v 83%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: goal signal 36% crossed below the goal side's break-even (36%) (03:22 UK, minute 52)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 36% (the price says 38%); CF America (W) quiet 21% (price 28%); Monterrey (W) high 14% (price 10%). Reading 44 seconds old.
-**Fair price v market:** CF America (W) 27% v 17%, draw 30% v 27%, Monterrey (W) 43% v 56%; over 3.5 goals 82% v 85%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (03:21 UK, minute 51)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 37% (the price says 37%); CF America (W) normal 22% (price 27%); Monterrey (W) high 15% (price 10%). Reading 43 seconds old.
-**Fair price v market:** CF America (W) 28% v 16%, draw 30% v 26%, Monterrey (W) 42% v 57%; over 3.5 goals 83% v 84%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 42% against the market's 58% (03:21 UK, minute 51)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 42% against the market's 58%).
-**Goal signal, next 10 minutes:** total high 37% (the price says 38%); CF America (W) quiet 22% (price 28%); Monterrey (W) high 15% (price 10%). Reading 38 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 37% crossed above the no-goal side's break-even (32%) (03:20 UK, minute 51)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 37% (the price says 37%); CF America (W) normal 22% (price 27%); Monterrey (W) high 15% (price 10%). Reading 5 seconds old.
-**Fair price v market:** CF America (W) 28% v 17%, draw 30% v 26%, Monterrey (W) 42% v 57%; over 3.5 goals 83% v 84%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 41% against the market's 57% (03:20 UK, minute 50)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 41% against the market's 57%).
-**Goal signal, next 10 minutes:** total high 36% (the price says 38%); CF America (W) quiet 21% (price 28%); Monterrey (W) high 15% (price 10%). Reading 59 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 3.5 goals: in 1.15, out 1.17, -£0.59 (side flipped); BOTH WAYS goal side on -> no-goal side on; goal signal 36% crossed below the no-goal side's break-even (63%) (03:19 UK, minute 50)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 36% (the price says 37%); CF America (W) quiet 21% (price 28%); Monterrey (W) high 15% (price 10%). Reading 15 seconds old.
-**Fair price v market:** CF America (W) 29% v 18%, draw 30% v 26%, Monterrey (W) 41% v 56%; over 3.5 goals 84% v 85%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (03:19 UK, minute 49)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 36% (the price says 37%); CF America (W) normal 22% (price 27%); Monterrey (W) high 14% (price 10%). Reading 40 seconds old.
-**Fair price v market:** CF America (W) 30% v 18%, draw 29% v 26%, Monterrey (W) 41% v 56%; over 3.5 goals 84% v 85%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 41% against the market's 57% (03:18 UK, minute 49)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 41% against the market's 57%).
-**Goal signal, next 10 minutes:** total high 36% (the price says 38%); CF America (W) quiet 22% (price 28%); Monterrey (W) high 14% (price 10%). Reading 18 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (03:17 UK, minute 48)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 36% (the price says 37%); CF America (W) normal 22% (price 27%); Monterrey (W) high 14% (price 10%). Reading 2 seconds old.
-**Fair price v market:** CF America (W) 30% v 19%, draw 29% v 27%, Monterrey (W) 40% v 54%; over 3.5 goals 85% v 86%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 40% against the market's 55% (03:17 UK, minute 47)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 40% against the market's 55%).
-**Goal signal, next 10 minutes:** total high 36% (the price says 36%); CF America (W) normal 22% (price 26%); Monterrey (W) high 14% (price 9%). Reading 56 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no reading -> goal side on (03:15 UK, minute 46)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 37% (the price says 36%); CF America (W) normal 23% (price 27%); Monterrey (W) high 14% (price 9%). Reading 6 seconds old.
-**Fair price v market:** CF America (W) 32% v 19%, draw 29% v 27%, Monterrey (W) 39% v 52%; over 3.5 goals 86% v 87%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (03:14 UK, minute 52)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 34 seconds old); the price says 42% for the next 10 minutes.
-**Fair price v market:** CF America (W) 27% v 20%, draw 30% v 27%, Monterrey (W) 43% v 52%; over 3.5 goals 82% v 88%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (03:09 UK, minute 47)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 32 seconds old); the price says 38% for the next 10 minutes.
-**Fair price v market:** CF America (W) 31% v 20%, draw 29% v 27%, Monterrey (W) 40% v 52%; over 3.5 goals 86% v 88%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (03:04 UK, minute 45)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 13 seconds old); the price says 35% for the next 10 minutes.
-**Fair price v market:** CF America (W) 25% v 20%, draw 29% v 27%, Monterrey (W) 46% v 52%; over 3.5 goals 83% v 88%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (02:59 UK, minute 45)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 7 seconds old); the price says 35% for the next 10 minutes.
-**Fair price v market:** CF America (W) 25% v 20%, draw 29% v 27%, Monterrey (W) 46% v 53%; over 3.5 goals 83% v 88%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: HALF-TIME CF America (W) 1-2 Monterrey (W) (02:54 UK, minute 45)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 7% (the price says 36%); CF America (W) quiet 5% (price 25%); Monterrey (W) quiet 3% (price 11%). Reading 4 seconds old.
-**Fair price v market:** CF America (W) 25% v 21%, draw 29% v 27%, Monterrey (W) 46% v 52%; over 3.5 goals 83% v 88%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 3 to Monterrey (W): CF America (W) 1-2 Monterrey (W) (02:52 UK, minute 45)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 6% (the price says 37%); CF America (W) quiet 3% (price 26%); Monterrey (W) quiet 3% (price 11%). Reading 22 seconds old.
-**Fair price v market:** CF America (W) 25% v 25%, draw 29% v 27%, Monterrey (W) 46% v 45%; over 3.5 goals 83% v 90%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 18% against the market's 44% (02:52 UK, minute 44)
 **Score:** CF America (W) 1 Monterrey (W) 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 18% against the market's 44%).
-**Goal signal, next 10 minutes:** total quiet 9% (the price says 41%); CF America (W) quiet 5% (price 28%); Monterrey (W) quiet 3% (price 13%). Reading 39 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (02:52 UK, minute 44)
 **Score:** CF America (W) 1 Monterrey (W) 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **Goal signal, next 10 minutes:** total quiet 9% (the price says 41%); CF America (W) quiet 5% (price 28%); Monterrey (W) quiet 3% (price 13%). Reading 28 seconds old.
-**Fair price v market:** CF America (W) 52% v 50%, draw 30% v 30%, Monterrey (W) 18% v 21%; over 2.5 goals 84% v 87%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 18% against the market's 43% (02:51 UK, minute 44)
 **Score:** CF America (W) 1 Monterrey (W) 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 18% against the market's 43%).
-**Goal signal, next 10 minutes:** total quiet 9% (the price says 41%); CF America (W) quiet 5% (price 28%); Monterrey (W) quiet 3% (price 13%). Reading 22 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 2 to Monterrey (W): CF America (W) 1-1 Monterrey (W) (02:51 UK, minute 43)
 **Score:** CF America (W) 1 Monterrey (W) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 13% (the price says 40%); CF America (W) quiet 8% (price 27%); Monterrey (W) quiet 5% (price 13%). Reading 34 seconds old.
-**Fair price v market:** CF America (W) 53% v 49%, draw 30% v 29%, Monterrey (W) 18% v 21%; over 2.5 goals 85% v 87%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 80% against the market's 50% (02:50 UK, minute 42)
 **Score:** CF America (W) 1 Monterrey (W) 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 80% against the market's 50%).
-**Goal signal, next 10 minutes:** total normal 15% (the price says 41%); CF America (W) quiet 9% (price 27%); Monterrey (W) quiet 6% (price 15%). Reading 50 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 41 to 86 are void** (we showed 1-3; Betfair's Correct Score says 0-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to CF America (W): CF America (W) 1-0 Monterrey (W) (02:48 UK, minute 41)
 **Score:** CF America (W) 1 Monterrey (W) 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 12% (the price says 41%); CF America (W) quiet 3% (price 26%); Monterrey (W) quiet 9% (price 14%). Reading 13 seconds old.
-**Fair price v market:** CF America (W) 80% v 75%, draw 15% v 17%, Monterrey (W) 6% v 7%; over 1.5 goals 86% v 89%
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 54% against the market's 73%; BOTH WAYS no-goal side on -> no trade: the price is fair (02:47 UK, minute 40)
 **Score:** CF America (W) 0 Monterrey (W) 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
