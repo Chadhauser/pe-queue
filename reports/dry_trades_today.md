@@ -1,24 +1,25 @@
 # Dry trades today, 2026-12-23 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 11:12 UK: PLANS -£6.34 counted, -£4.52 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted -£190.20, readings alone +£0.00 (one day: not a monthly rate). Games: 6 live, 0 about to start, 1 finished, 65 still to come.
+**Day's paper total, 11:13 UK: PLANS -£6.68 counted, -£6.49 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted -£200.40, readings alone +£0.00 (one day: not a monthly rate). Games: 6 live, 0 about to start, 1 finished, 65 still to come.
 
 Trader's own record today (football, settled, each trade once, 0 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,140.99 from £1,000 on 2026-12-16.
 
-**Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: -£6.34 (2 trades, 2 games) | Readings alone: +£0.00 (0 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: -£1.65 (1 trades, 1 games) | Readings alone: +£0.00 (0 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **Hiroshima 0-1 G-Osaka**, 83'. Expected goals ours 0.00 v market 3.50 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_hiroshima_v_g_osaka.md)
+- **Hiroshima 0-1 G-Osaka**, 85'. Expected goals ours 0.00 v market 3.62 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_hiroshima_v_g_osaka.md)
 
-- **FC Machida 1-3 Kashiwa**, 86'. Expected goals ours 0.00 v market 3.31 v goals 4. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_fc_machida_v_kashiwa.md)
+- **FC Machida 0-4 Kashiwa**, 88'. Expected goals ours 0.00 v market 3.44 v goals 4. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_fc_machida_v_kashiwa.md)
 
-- **Yokohama FC 0-0 Yokohama FM**, 51'. Expected goals ours 0.00 v market 1.69 v goals 0. Open: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) (Over 1.5 Goals, -£1.46); readings alone flat. Game: plans -£1.46 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£1.46). [page](dry_trade_yokohama_fc_v_yokohama_fm.md)
+- **Yokohama FC 0-0 Yokohama FM (goal pending)**, 53'. Expected goals ours 0.00 v market 1.73 v goals 0. Open: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) (Over 1.5 Goals, -£1.65); readings alone flat. Game: plans -£1.65 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£1.65). [page](dry_trade_yokohama_fc_v_yokohama_fm.md)
 
-- **Shimizu 0-1 Kashima**, 56'. Expected goals ours 0.03 v market 1.64 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_shimizu_v_kashima.md)
+- **Shimizu 0-1 Kashima**, 58'. Expected goals ours 0.03 v market 1.71 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_shimizu_v_kashima.md)
 
-- **Bandirmaspor 0-0 Genclerbirligi**, 57'. Expected goals ours 0.03 v market 1.53 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£4.88); readings alone flat. Game: plans -£4.88 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£4.88). [page](dry_trade_bandirmaspor_v_genclerbirligi.md)
+- **Bandirmaspor 0-0 Genclerbirligi**, 58'. Expected goals ours 0.03 v market 1.56 v goals 0. Open: no plan open; readings alone flat. Game: plans -£5.03 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£5.03). [page](dry_trade_bandirmaspor_v_genclerbirligi.md)
+  **BY HAND NOW (55 s old): GET OUT: LAY Over 1.5 Goals at 2.92 (Staged First Goal)**
 
-- **Rasi Salai United FC 0-0 Prachuap**, 11'. Expected goals ours 0.00 v market 0.29 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, -£4.52 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£4.52). [page](dry_trade_rasi_salai_united_fc_v_prachuap.md)
+- **Rasi Salai United FC 0-0 Prachuap**, 13'. Expected goals ours 0.00 v market 0.35 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, -£6.49 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£6.49). [page](dry_trade_rasi_salai_united_fc_v_prachuap.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -30,4 +31,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Deportiva Alajuelense (W) v Sporting CR (W) (only £522 matched at kick-off (floor £2,000)); Dong Nai U19 v TP Ho Chi Minh FC U19 (only £22 matched at kick-off (floor £2,000)); PVF U19 v Song Lam Nghe An U19 (only £50 matched at kick-off (floor £2,000)); Khonkaen United U21 v Chainat Hornbill U21 (only £420 matched at kick-off (floor £2,000)); Pattaya United U21 v Nong Bua Pitchaya FC U21 (only £329 matched at kick-off (floor £2,000)); Fatih Vatan Spor (W) v Fenerbahce (W) (only £105 matched at kick-off (floor £2,000)); Beyoglu YC U19 v Erokspor U19 (only £27 matched at kick-off (floor £2,000)); Rayong FC U21 v Bangkok United U21 (only £3 matched at kick-off (floor £2,000)); Indian Air Force v Garhwal FC (only £12 matched at kick-off (floor £2,000)); Trabzonspor (W) v Kayseri KFK (W) (only £351 matched at kick-off (floor £2,000)); PAOK U19 v Kifisia FC U19 (only £116 matched at kick-off (floor £2,000)); 1207 Antalyaspor (W) v Yuksekova Belediyespor (W) (only £14 matched at kick-off (floor £2,000)); Southern District U22 v HK Rangers U22 (only £330 matched at kick-off (floor £2,000)); Shatin SA U22 v Tai Po U22 (only £900 matched at kick-off (floor £2,000)); Fenerbahce U19 v Goztepe U19 (only £92 matched at kick-off (floor £2,000)); Angkor Tiger FC v Siem Reap (only £19 matched at kick-off (floor £2,000))
 
-_Rebuilt 11:12:01 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 11:13:35 UK on a change in any game. Plans and readings alone are kept apart and never added._
