@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-23 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 12:47 UK: PLANS +£0.00 counted, -£33.90 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 8 live, 3 about to start, 6 finished, 48 still to come.
+**Day's paper total, 12:48 UK: PLANS +£0.00 counted, -£41.95 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 8 live, 3 about to start, 6 finished, 48 still to come.
 
 Trader's own record today (football, settled, each trade once, 0 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,140.99 from £1,000 on 2026-12-16.
 
@@ -8,9 +8,9 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **Rasi Salai United FC 2-0 Prachuap**, 92'. Expected goals ours 0.00 v market 3.97 v goals 2. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 0.5 Goals, +£0.00); readings alone flat. Game: plans +£0.00 counted, -£33.90 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£33.90). [page](dry_trade_rasi_salai_united_fc_v_prachuap.md)
+- **Rasi Salai United FC 2-0 Prachuap**, 93'. Expected goals ours 0.00 v market 4.03 v goals 2. Open: Half-Time 0-0 Over 0.5 and 1.5 (Over 0.5 Goals, +£0.00); readings alone flat. Game: plans +£0.00 counted, -£41.95 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£41.95). [page](dry_trade_rasi_salai_united_fc_v_prachuap.md)
 
-- **Sukhothai 0-1 BG Pathumthani United**, 62'. Expected goals ours 0.00 v market 1.89 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_sukhothai_v_bg_pathumthani_united.md)
+- **Sukhothai 0-1 BG Pathumthani United**, 63'. Expected goals ours 0.00 v market 1.92 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_sukhothai_v_bg_pathumthani_united.md)
 
 - **Persib Bandung 0-0 Bhayangkara FC**, 45'. Expected goals ours 0.00 v market 1.45 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_persib_bandung_v_bhayangkara_fc.md)
 
@@ -18,11 +18,11 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 - **Sivasspor 0-0 Samsunspor**, 45'. Expected goals ours 0.00 v market 1.69 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 2.82 pre-match, 1.63 still to come. [page](dry_trade_sivasspor_v_samsunspor.md)
 
-- **Johor Darul Ta'zim 2-0 Selangor FA**, 32'. Expected goals ours 0.00 v market 1.28 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_johor_darul_ta_zim_v_selangor_fa.md)
+- **Johor Darul Ta'zim 2-0 Selangor FA**, 33'. Expected goals ours 0.00 v market 1.33 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_johor_darul_ta_zim_v_selangor_fa.md)
 
-- **Al Najma Club 0-1 Al-Saqer FC**, 20'. Expected goals ours 0.00 v market 0.44 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_najma_club_v_al_saqer_fc.md)
+- **Al Najma Club 0-1 Al-Saqer FC**, 20'. Expected goals ours 0.00 v market 0.47 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_najma_club_v_al_saqer_fc.md)
 
-- **Al Jabalain 0-0 Al-Adalh**, 22'. Expected goals ours 0.00 v market 0.62 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_jabalain_v_al_adalh.md)
+- **Al Jabalain 0-0 Al-Adalh**, 23'. Expected goals ours 0.00 v market 0.66 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_jabalain_v_al_adalh.md)
 
 ## Starting
 
@@ -52,4 +52,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Deportiva Alajuelense (W) v Sporting CR (W) (only £522 matched at kick-off (floor £2,000)); Dong Nai U19 v TP Ho Chi Minh FC U19 (only £22 matched at kick-off (floor £2,000)); PVF U19 v Song Lam Nghe An U19 (only £50 matched at kick-off (floor £2,000)); Khonkaen United U21 v Chainat Hornbill U21 (only £420 matched at kick-off (floor £2,000)); Pattaya United U21 v Nong Bua Pitchaya FC U21 (only £329 matched at kick-off (floor £2,000)); Fatih Vatan Spor (W) v Fenerbahce (W) (only £105 matched at kick-off (floor £2,000)); Beyoglu YC U19 v Erokspor U19 (only £27 matched at kick-off (floor £2,000)); Rayong FC U21 v Bangkok United U21 (only £3 matched at kick-off (floor £2,000)); Indian Air Force v Garhwal FC (only £12 matched at kick-off (floor £2,000)); Trabzonspor (W) v Kayseri KFK (W) (only £351 matched at kick-off (floor £2,000)); PAOK U19 v Kifisia FC U19 (only £116 matched at kick-off (floor £2,000)); 1207 Antalyaspor (W) v Yuksekova Belediyespor (W) (only £14 matched at kick-off (floor £2,000)); Southern District U22 v HK Rangers U22 (only £330 matched at kick-off (floor £2,000)); Shatin SA U22 v Tai Po U22 (only £900 matched at kick-off (floor £2,000)); Fenerbahce U19 v Goztepe U19 (only £92 matched at kick-off (floor £2,000)); Angkor Tiger FC v Siem Reap (only £19 matched at kick-off (floor £2,000)); KF Laci v KS Skenderbeu Korce (only £1,324 matched at kick-off (floor £2,000)); Partizani Tirana v AF Elbasani (only £457 matched at kick-off (floor £2,000)); Raa SC v Diamond FC (only £245 matched at kick-off (floor £2,000)); Nabrouh v Samanod (only £193 matched at kick-off (floor £2,000)); Cascada SC v Levels FC (only £62 matched at kick-off (floor £2,000)); Nogoom El Mostakbal v Gomhoryet Shebin (only £44 matched at kick-off (floor £2,000)); North District U22 v Lee Man FC U22 (only £28 matched at kick-off (floor £2,000))
 
-_Rebuilt 12:47:49 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 12:48:34 UK on a change in any game. Plans and readings alone are kept apart and never added._
