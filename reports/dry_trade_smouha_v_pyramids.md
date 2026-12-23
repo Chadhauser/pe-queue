@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:37 UK):** Smouha 0 Pyramids 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.34-0.93, the market's 0.54-1.72. The live trader: 8 positions on this game (0 counted, the rest watching only), +£83.19 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£1.06, both ways -£16.17. Both ways now: no-goal side on.
+**Bottom line (19:38 UK):** Smouha 0 Pyramids 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.35-0.95, the market's 0.54-1.74. The live trader: 8 positions on this game (0 counted, the rest watching only), +£95.96 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£1.06, both ways -£16.17. Both ways now: no-goal side on.
 
 ### WHAT CHANGED: shadow READINGS ALONE (rule 872) IN: backed under 0.5 goals at 1.78; shadow BOTH WAYS IN: backed under 0.5 goals at 1.78 (19:37 UK, minute 73)
 **Score:** Smouha 0 Pyramids 0 (confirmed by Betfair's Correct Score and its goal-line markets)
