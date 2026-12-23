@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-23 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 15:56 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£5.63.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone -£168.90 (one day: not a monthly rate). Games: 5 live, 5 about to start, 19 finished, 26 still to come.
+**Day's paper total, 15:57 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£5.63.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone -£168.90 (one day: not a monthly rate). Games: 5 live, 5 about to start, 19 finished, 26 still to come.
 
 Trader's own record today (football, settled, each trade once, 3 games; this is the record that counts, the totals above are this page's games only): counted +£30.73, watching -£11.74. In the paper bank (settled bets only, each once): football +£12.92 on 3 bets; bank £1,153.91 from £1,000 on 2026-12-16.
 
@@ -8,7 +8,7 @@ Trader's own record today (football, settled, each trade once, 3 games; this is 
 
 ## Live
 
-- **Colombe du Dja et Lobo 1-0 Canon Sportif De Yaounde**, 70'. Expected goals ours 0.00 v market 2.37 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_colombe_du_dja_et_lobo_v_canon_sportif_de_yaounde.md)
+- **Colombe du Dja et Lobo 1-0 Canon Sportif De Yaounde**, 71'. Expected goals ours 0.00 v market 2.41 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_colombe_du_dja_et_lobo_v_canon_sportif_de_yaounde.md)
 
 - **Al-Masry 2-0 El Gounah**, 45'. Expected goals ours 0.81 v market 1.02 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_masry_v_el_gounah.md)
 
@@ -16,7 +16,7 @@ Trader's own record today (football, settled, each trade once, 3 games; this is 
 
 - **Kifisia 0-0 Kalamata**, 45'. Expected goals ours 1.06 v market 1.26 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 3.02 pre-match, 1.75 still to come. [page](dry_trade_kifisia_v_kalamata.md)
 
-- **Ajman Club 1-0 Al Wasl**, 20'. Expected goals ours 0.72 v market 0.66 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_ajman_club_v_al_wasl.md)
+- **Ajman Club 1-0 Al Wasl**, 21'. Expected goals ours 0.76 v market 0.70 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_ajman_club_v_al_wasl.md)
 
 ## Starting
 
@@ -76,4 +76,4 @@ Trader's own record today (football, settled, each trade once, 3 games; this is 
 
 Skipped at the start: Deportiva Alajuelense (W) v Sporting CR (W) (only £522 matched at kick-off (floor £2,000)); Dong Nai U19 v TP Ho Chi Minh FC U19 (only £22 matched at kick-off (floor £2,000)); PVF U19 v Song Lam Nghe An U19 (only £50 matched at kick-off (floor £2,000)); Khonkaen United U21 v Chainat Hornbill U21 (only £420 matched at kick-off (floor £2,000)); Pattaya United U21 v Nong Bua Pitchaya FC U21 (only £329 matched at kick-off (floor £2,000)); Fatih Vatan Spor (W) v Fenerbahce (W) (only £105 matched at kick-off (floor £2,000)); Beyoglu YC U19 v Erokspor U19 (only £27 matched at kick-off (floor £2,000)); Rayong FC U21 v Bangkok United U21 (only £3 matched at kick-off (floor £2,000)); Indian Air Force v Garhwal FC (only £12 matched at kick-off (floor £2,000)); Trabzonspor (W) v Kayseri KFK (W) (only £351 matched at kick-off (floor £2,000)); PAOK U19 v Kifisia FC U19 (only £116 matched at kick-off (floor £2,000)); 1207 Antalyaspor (W) v Yuksekova Belediyespor (W) (only £14 matched at kick-off (floor £2,000)); Southern District U22 v HK Rangers U22 (only £330 matched at kick-off (floor £2,000)); Shatin SA U22 v Tai Po U22 (only £900 matched at kick-off (floor £2,000)); Fenerbahce U19 v Goztepe U19 (only £92 matched at kick-off (floor £2,000)); Angkor Tiger FC v Siem Reap (only £19 matched at kick-off (floor £2,000)); KF Laci v KS Skenderbeu Korce (only £1,324 matched at kick-off (floor £2,000)); Partizani Tirana v AF Elbasani (only £457 matched at kick-off (floor £2,000)); Raa SC v Diamond FC (only £245 matched at kick-off (floor £2,000)); Nabrouh v Samanod (only £193 matched at kick-off (floor £2,000)); Cascada SC v Levels FC (only £62 matched at kick-off (floor £2,000)); Nogoom El Mostakbal v Gomhoryet Shebin (only £44 matched at kick-off (floor £2,000)); North District U22 v Lee Man FC U22 (only £28 matched at kick-off (floor £2,000)); Kitchee U22 v Kowloon City U22 (only £391 matched at kick-off (floor £2,000)); Hatta v United FC (only £319 matched at kick-off (floor £2,000)); Ntugasaze FC v UPDF FC (only £734 matched at kick-off (floor £2,000)); Terengganu v Kuching FA (only £622 matched at kick-off (floor £2,000)); Nkana v FC Konkola Blades (only £361 matched at kick-off (floor £2,000)); Cafe Sidama v Ethiopian Medhin (only £176 matched at kick-off (floor £2,000)); Kigezi Homeboys FC v Bukedea TC (only £100 matched at kick-off (floor £2,000)); Lugazi FC v Kataka FC (only £55 matched at kick-off (floor £2,000)); Hajer Club v Dhamk (only £768 matched at kick-off (floor £2,000)); Wiliete v Petro Luanda (only £733 matched at kick-off (floor £2,000))
 
-_Rebuilt 15:56:22 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 15:57:19 UK on a change in any game. Plans and readings alone are kept apart and never added._
