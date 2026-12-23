@@ -4,29 +4,37 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:36 UK):** Tondela 1 Benfica B 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.30-0.29, the market's 0.24-0.24. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.46. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 64% against the market's 35%; our fair price for the away is 14% against the market's 39%).
+**Bottom line (20:37 UK):** Tondela 1 Benfica B 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.31-0.30, the market's 0.26-0.26. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.46. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 2 to Benfica B: Tondela 1-1 Benfica B (20:37 UK, minute 20)
+**Score:** Tondela 1 Benfica B 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 26% (the price says 22%); Tondela normal 13% (price 11%); Benfica B normal 13% (price 11%). Reading 83 seconds old.
+**Fair price v market:** Tondela 36% v 33%, draw 31% v 31%, Benfica B 33% v 35%; over 2.5 goals 86% v 87%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Tondela 0.30, Benfica B 0.29 (score 1-1; the market's prices summed to 0.24 and 0.24 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.95.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.46.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid -£8.22 a minute over the last 5 (-76 ticks, 2.94 to 16.50); a goal would have cost ?. The goal side made £2.12 a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than never.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 24%; we say 26%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 20 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 83 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 27%, ABOVE the honest price's 22% (score feed 32 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 14% v the price's 11%; Over 4.5 shortened 61 ticks in 2 min; near line Over 2.5 +40 ticks; money 0.5x this game's normal over 5 min; correct score 1-1 +2 ticks. FAR LINE SIGN ON (Over shortened 2+ ticks in 2 min: on 14-19 Nov a goal came in 5 min 18% v 13.5% priced).
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (20:37 UK, minute 20)
+**Score:** Tondela 1 Benfica B 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 64% against the market's 34%; our fair price for the away is 14% against the market's 35%).
+**Goal signal, next 10 minutes:** total normal 26% (the price says 24%); Tondela normal 13% (price 12%); Benfica B normal 13% (price 12%). Reading 75 seconds old.
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 63% against the market's 36% (20:36 UK, minute 19)
 **Score:** Tondela 1 Benfica B 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 63% against the market's 36%).
 **Goal signal, next 10 minutes:** total normal 26% (the price says 24%); Tondela normal 12% (price 12%); Benfica B normal 14% (price 12%). Reading 82 seconds old.
-**Fair price v market:** Tondela 63% v 36%, draw 22% v 31%, Benfica B 15% v 18%; over 1.5 goals 88% v 89%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Tondela 0.28, Benfica B 0.27 (score 1-0; the market's prices summed to 0.23 and 0.23 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.95.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on over 1.5 goals at 1.12 (reading changed), nothing matched; rested an offer to back over 1.5 goals at 1.13, £50.00; pulled the offer on over 1.5 goals: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles). Game total -£0.46.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£0.92 a minute over the last 5 (3 ticks, 10.50 to 9.60); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£5.88. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than 13 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.13 a minute over the last 5 (2 ticks, 2.96 to 2.92); a goal would have cost -£34.58. The goal side lost £0.13 a minute in drift; a goal would have paid +£16.91. Break-even: the no-goal side if a goal comes less than 4 in 100 in 10 minutes, the goal side if more than 7 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 16 times in 100; the market says 24%; we say 26%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 19' 26% v 24% (1-0)
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): no reading (match odds suspended).
-- OTHER MARKETS (910): the price says - for a goal in 5 min; money 0.7x this game's normal over 5 min; correct score 1-0 -1 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; goal signal 26% crossed above the goal side's break-even (14%) (20:34 UK, minute 17)
 **Score:** Tondela 1 Benfica B 0 (confirmed by Betfair's Correct Score and its goal-line markets)
