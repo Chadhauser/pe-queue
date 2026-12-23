@@ -151,3 +151,4 @@
 - 2026-12-23T12:03Z stale: t1live - t1_live.heartbeat was 3 min old (limit 2): stopped [406040 ], restarted [513999 ]
 - 2026-12-23T12:03Z stale: pair814 - heartbeat was 144 min old (limit 45): stopped [466028 ], restarted [514493 ]
 - 2026-12-23T12:11Z stale: t1live - t1_live.heartbeat was 13 min old (limit 2): stopped [513999 ], restarted [528155 ]
+- 2026-12-23T12:22Z stale: t1live - t1_live.heartbeat was 23 min old (limit 2): stopped [528155 ], restarted [549963 ]
