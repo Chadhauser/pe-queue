@@ -1,0 +1,57 @@
+ABTS: No earnings dates found, symbol may be delisted
+ADVB: No earnings dates found, symbol may be delisted
+AEI: No earnings dates found, symbol may be delisted
+AGMH: No earnings dates found, symbol may be delisted
+AGLT: No earnings dates found, symbol may be delisted
+AIFF: No earnings dates found, symbol may be delisted
+AIIO: No earnings dates found, symbol may be delisted
+AIOK: No earnings dates found, symbol may be delisted
+AIXI: No earnings dates found, symbol may be delisted
+AMBR: No earnings dates found, symbol may be delisted
+ANNA: No earnings dates found, symbol may be delisted
+AURE: No earnings dates found, symbol may be delisted
+BMGL: No earnings dates found, symbol may be delisted
+BMR: No earnings dates found, symbol may be delisted
+BOT: No earnings dates found, symbol may be delisted
+CENN: No earnings dates found, symbol may be delisted
+CHAI: No earnings dates found, symbol may be delisted
+CRML: No earnings dates found, symbol may be delisted
+DBGI: No earnings dates found, symbol may be delisted
+DXYZ: No earnings dates found, symbol may be delisted
+EEIQ: No earnings dates found, symbol may be delisted
+FCUV: No earnings dates found, symbol may be delisted
+FXHO: No earnings dates found, symbol may be delisted
+GBR: No earnings dates found, symbol may be delisted
+GFAI: No earnings dates found, symbol may be delisted
+GLND: No earnings dates found, symbol may be delisted
+GRML: No earnings dates found, symbol may be delisted
+HOLO: No earnings dates found, symbol may be delisted
+ILAG: No earnings dates found, symbol may be delisted
+INHD: No earnings dates found, symbol may be delisted
+ITOC: No earnings dates found, symbol may be delisted
+JEM: No earnings dates found, symbol may be delisted
+JLHL: No earnings dates found, symbol may be delisted
+JZXN: No earnings dates found, symbol may be delisted
+KIDZ: No earnings dates found, symbol may be delisted
+LASE: No earnings dates found, symbol may be delisted
+LGHL: No earnings dates found, symbol may be delisted
+MDIA: No earnings dates found, symbol may be delisted
+MLGO: No earnings dates found, symbol may be delisted
+MSBT: No earnings dates found, symbol may be delisted
+MYSE: No earnings dates found, symbol may be delisted
+NIKI: No earnings dates found, symbol may be delisted
+OCG: No earnings dates found, symbol may be delisted
+OMSW: No earnings dates found, symbol may be delisted
+ORBS: No earnings dates found, symbol may be delisted
+OST: No earnings dates found, symbol may be delisted
+PBM: No earnings dates found, symbol may be delisted
+universe 2497 cached 0 todo 2497
+progress 900 {'ok': 878, 'empty': 22, 'fail': 0, 'consec': 0} secs 681
+progress 900 {'ok': 878, 'empty': 22, 'fail': 0, 'consec': 0} secs 681
+progress 1200 {'ok': 1167, 'empty': 33, 'fail': 0, 'consec': 0} secs 860
+progress 1200 {'ok': 1167, 'empty': 33, 'fail': 0, 'consec': 0} secs 861
+progress 1500 {'ok': 1459, 'empty': 41, 'fail': 0, 'consec': 0} secs 1217
+progress 1500 {'ok': 1459, 'empty': 41, 'fail': 0, 'consec': 0} secs 1218
+done {'ok': 1647, 'empty': 47, 'fail': 0, 'consec': 0} cached 1694 with dates 1647 empty 47 fail 0 rows 63911 secs 1452
+empty sample ['ABTS', 'ADVB', 'AEI', 'AGMH', 'AGLT', 'AIFF', 'AIIO', 'AIOK', 'AIXI', 'AMBR', 'ANNA', 'AURE', 'BMGL', 'BMR', 'BOT', 'CENN', 'CHAI', 'CRML', 'DBGI', 'DXYZ', 'EEIQ', 'FCUV', 'FXHO', 'GBR', 'GFAI', 'GLND', 'GRML', 'HOLO', 'ILAG', 'INHD', 'ITOC', 'JEM', 'JLHL', 'JZXN', 'KIDZ', 'LASE', 'LGHL', 'MDIA', 'MLGO', 'MSBT', 'MYSE', 'NIKI', 'OCG', 'OMSW', 'ORBS', 'OST', 'PBM']
+exit=0 secs=1462
