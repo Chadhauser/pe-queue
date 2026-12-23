@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:45 UK):** Erzurum BB 4 Antalyaspor 0 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read). Our expected goals 0.07-0.01, the market's 2.81-0.53. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.63, both ways +£1.63. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (a goal's side has been unknown for 754 seconds).
+**Bottom line (14:46 UK):** Erzurum BB 4 Antalyaspor 0 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read). Our expected goals 0.07-0.01, the market's 2.81-0.53. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.63, both ways +£1.63. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (a goal's side has been unknown for 813 seconds).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:44 UK, minute 90)
 **Score:** Erzurum BB 4 Antalyaspor 0 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read)
@@ -13,7 +13,7 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Erzurum BB 100% v 99%, draw 0% v 0%, Antalyaspor 0% v 1%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Erzurum BB 0.07, Antalyaspor 0.01 (score 4-0; the market's prices summed to 2.81 and 0.53 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Erzurum BB 1.61, Antalyaspor 1.06, total 2.67 (ratings to 2026-12-21, 74+ games each); rest of game from minute 91: 0.12; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.20.
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Erzurum BB 1.61, Antalyaspor 1.06, total 2.67 (ratings to 2026-12-21, 74+ games each); rest of game from minute 92: 0.09; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.20.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£1.63.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£1.63.
