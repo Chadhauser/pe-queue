@@ -4,26 +4,41 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (11:44 UK):** Yokohama FC 2 Yokohama FM 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.42-1.75. The live trader: 1 positions on this game (1 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.09. Both ways now: no reading.
+**Bottom line (11:46 UK):** Yokohama FC 2 Yokohama FM 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.48-1.84. The live trader: 1 positions on this game (1 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.09. Both ways now: no reading.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (11:40 UK, minute 80)
+### WHAT CHANGED: the state of the game is back: readings and shadows resume (11:46 UK, minute 86)
 **Score:** Yokohama FC 2 Yokohama FM 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 958 seconds old); the price says 41% for the next 10 minutes.
-**Fair price v market:** Yokohama FC 81% v 69%, draw 16% v 26%, Yokohama FM 2% v 6%; over 3.5 goals 32% v 53%
+**Goal signal:** no fresh reading for this game (newest 1327 seconds old); the price says 45% for the next 10 minutes.
+**Fair price v market:** Yokohama FC 88% v 74%, draw 11% v 23%, Yokohama FM 1% v 3%; over 3.5 goals 20% v 45%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Yokohama FC 0.00, Yokohama FM 0.00 (score 2-1; the market's prices summed to 1.32 and 1.60 over the same minutes)
+**Our expected goals:** Yokohama FC 0.00, Yokohama FM 0.00 (score 2-1; the market's prices summed to 1.48 and 1.84 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.80.
 **What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 1.5 Goals, in at 2.26; now no price if closed at the real price
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.09.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid +£1.17 a minute over the last 5 (13 ticks, 2.44 to 2.18); a goal would have cost -£50.00. The goal side lost £0.90 a minute in drift; a goal would have paid +£35.28. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 20 in 100.
-- under 4.5 / over 4.5 goals: no goal paid +£0.49 a minute over the last 5 (6 ticks, 1.25 to 1.19); a goal would have cost -£21.33. The goal side lost £2.27 a minute in drift; a goal would have paid +£83.22. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 21 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 19 times in 100; the market says 41%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 75' ? v 38% (2-1); 76' ? v 39%; 77' ? v 40%; 78' ? v 41%; 79' ? v 40%
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 330 of 436 games agreed, strong). Facts: minute 80 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 958 s old). NO TRADE: missing the goal reading (958 s old, must be under 180 s).
+- under 3.5 / over 3.5 goals: no goal paid +£1.60 a minute over the last 5 (23 ticks, 2.14 to 1.84); a goal would have cost -£50.00. The goal side lost £1.59 a minute in drift; a goal would have paid +£44.10. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£0.61 a minute over the last 5 (7 ticks, 1.19 to 1.12); a goal would have cost -£17.66. The goal side lost £3.52 a minute in drift; a goal would have paid +£98.43. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 24 times in 100; the market says 45%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 86' ? v 45% (2-1)
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 330 of 436 games agreed, strong). Facts: minute 86 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 1328 s old). NO TRADE: missing the goal reading (1328 s old, must be under 180 s).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 15 s old, limit 15 s).
+- 910 READINGS: no reading (last one 22 s old, limit 15 s).
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 88% against the market's 73% (11:46 UK, minute 86)
+**Score:** Yokohama FC 2 Yokohama FM 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 88% against the market's 73%).
+**Goal signal:** no fresh reading for this game (newest 1316 seconds old); the price says 45% for the next 10 minutes.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (11:45 UK, minute 85)
+**Score:** Yokohama FC 2 Yokohama FM 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 1264 seconds old); the price says 46% for the next 10 minutes.
+**Fair price v market:** Yokohama FC 87% v 73%, draw 12% v 23%, Yokohama FM 1% v 4%; over 3.5 goals 22% v 46%
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (11:40 UK, minute 80)
+**Score:** Yokohama FC 2 Yokohama FM 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 958 seconds old); the price says 41% for the next 10 minutes.
+**Fair price v market:** Yokohama FC 81% v 69%, draw 16% v 26%, Yokohama FM 2% v 6%; over 3.5 goals 32% v 53%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (11:35 UK, minute 75)
 **Score:** Yokohama FC 2 Yokohama FM 1 (confirmed by Betfair's Correct Score and its goal-line markets)
