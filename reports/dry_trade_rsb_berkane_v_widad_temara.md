@@ -4,29 +4,34 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:13 UK):** RSB Berkane 0 Widad Temara 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.25-0.07, the market's 0.19-0.05. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.55. Both ways now: no-goal side on.
+**Bottom line (16:14 UK):** RSB Berkane 0 Widad Temara 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.27-0.07, the market's 0.21-0.05. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.55. Both ways now: goal side on.
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> goal side on; goal signal 25% crossed above the no-goal side's break-even (20%); goal signal 25% crossed above the goal side's break-even (19%) (16:14 UK, minute 13)
+**Score:** RSB Berkane 0 Widad Temara 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 25% (the price says 20%); RSB Berkane normal 20% (price 16%); Widad Temara normal 5% (price 4%). Reading 68 seconds old.
+**Fair price v market:** RSB Berkane 64% v 64%, draw 27% v 25%, Widad Temara 9% v 9%; over 0.5 goals 83% v 87%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** RSB Berkane 0.27, Widad Temara 0.07 (score 0-0; the market's prices summed to 0.21 and 0.05 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.30.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 8.00, £50.00; pulled the offer on under 0.5 goals at 8.00 (reading changed), nothing matched; rested an offer to back over 0.5 goals at 1.17, £50.00. Game total -£0.55.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.26 a minute over the last 5 (5 ticks, 8.80 to 7.80); a goal would have cost -£50.00. The goal side lost £0.17 a minute in drift; a goal would have paid +£7.35. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 19 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.88 a minute over the last 5 (11 ticks, 2.66 to 2.44); a goal would have cost -£32.95. The goal side lost £0.52 a minute in drift; a goal would have paid +£20.10. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 20 in 100.
+- the draw (back it / lay it): no goal paid +£0.37 a minute over the last 5 (2 ticks, 4.10 to 3.95); a goal would have cost -£32.23 (reopened price from our fair price). The goal side lost £0.13 a minute in drift; a goal would have paid +£32.22. Break-even: the no-goal side if a goal comes less than 10 in 100 in 10 minutes, the goal side if more than 4 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 20 times in 100; the market says 20%; we say 25%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 12' 25% v 20% (0-0)
+- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 68 of 127 games agreed, unclear). Facts: minute 13 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 68 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 25%, ABOVE the honest price's 21% (score feed 19 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 11% v the price's 11%; Over 4.5 drifted 2 ticks in 2 min; near line Over 0.5 +0 ticks; money 0.9x this game's normal over 5 min; correct score 0-0 -2 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 25% crossed below the no-goal side's break-even (42%) (16:13 UK, minute 12)
 **Score:** RSB Berkane 0 Widad Temara 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 25% (the price says 20%); RSB Berkane normal 19% (price 16%); Widad Temara high 6% (price 4%). Reading 60 seconds old.
 **Fair price v market:** RSB Berkane 64% v 65%, draw 27% v 25%, Widad Temara 9% v 9%; over 0.5 goals 83% v 87%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** RSB Berkane 0.25, Widad Temara 0.07 (score 0-0; the market's prices summed to 0.19 and 0.05 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.30.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 0.5 goals at 8.40 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 8.00, £50.00. Game total -£0.55.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£3.67 a minute over the last 5 (12 ticks, 11.00 to 8.00); a goal would have cost -£50.00. The goal side lost £0.34 a minute in drift; a goal would have paid +£5.88. Break-even: the no-goal side if a goal comes less than 42 in 100 in 10 minutes, the goal side if more than 37 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£2.26 a minute over the last 5 (26 ticks, 3.10 to 2.52); a goal would have cost -£30.63. The goal side lost £0.53 a minute in drift; a goal would have paid +£18.59. Break-even: the no-goal side if a goal comes less than 42 in 100 in 10 minutes, the goal side if more than 22 in 100.
-- the draw (back it / lay it): no goal paid +£1.23 a minute over the last 5 (5 ticks, 4.50 to 4.00); a goal would have cost -£30.55 (reopened price from our fair price). The goal side lost £0.77 a minute in drift; a goal would have paid +£31.21. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 20 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 42 times in 100; the market says 20%; we say 25%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 10' 25% v 20% (0-0)
-- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 68 of 127 games agreed, unclear). Facts: minute 12 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 60 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 25%, ABOVE the honest price's 21% (score feed 73 s old, stream 0 s old).
-- OTHER MARKETS (910): goal in 5 min 11% v the price's 11%; Over 4.5 drifted 4 ticks in 2 min; near line Over 0.5 -2 ticks; money 0.3x this game's normal over 5 min; correct score 0-0 -2 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 25% crossed above the no-goal side's break-even (25%) (16:12 UK, minute 10)
 **Score:** RSB Berkane 0 Widad Temara 0 (confirmed by Betfair's Correct Score and its goal-line markets)
