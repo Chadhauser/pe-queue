@@ -194,3 +194,4 @@
 - 2026-12-23T21:55Z stale: replay873led - heartbeat_led was 5737 min old (limit 60): stopped [none], restarted [FAILED]
 - 2026-12-23T22:45Z stale: xg897 - heartbeat was 1563 min old (limit 1560): stopped [none], restarted [1813069 ]
 - 2026-12-23T22:55Z stale: replay873led - heartbeat_led was 5797 min old (limit 60): stopped [none], restarted [FAILED]
+- 2026-12-23T23:45Z stale: judge906 - keep906.heartbeat was 14 min old (limit 10): stopped [none], restarted [1925560 ]
