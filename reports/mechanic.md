@@ -162,3 +162,4 @@
 - 2026-12-23T13:06Z stale: trader833 - heartbeat was 44 min old (limit 2): stopped [624164 ], restarted [FAILED]
 - 2026-12-23T13:12Z stale: trader833 - heartbeat was 49 min old (limit 2): stopped [638953 ], restarted [FAILED]
 2026-12-23 13:19 UTC | trader833 | startup query loading market details (load_meta on book_snap) ran past the 60s database time limit on a busy box, so trader crashed on every start | trader.py backfill(): raised time limit to 300s around load_meta (same as existing backfill fix), backup trader.py.bak_mechanic | running now: yes (pid 653743 still in startup at 13:19 UTC, no new error yet; heartbeat stale since 12:20 UTC so 2-min stale check may still kill it, 143s seen all morning)
+- 2026-12-23T13:26Z stale: watch1 - heartbeat was 10 min old (limit 5): stopped [664128 ], restarted [674153 ]
