@@ -1,49 +1,50 @@
-# The trader (paper) - Wed 23 Dec 2026 06:31 UTC
+# The trader (paper) - Wed 23 Dec 2026 17:46 UTC
 
-Paper bank £1,140.99 (from £1,000 on 2026-12-16; today +£0.00; 297 ledger lines, each bet counted once; ledger bank/ledger.csv). Self-check: bank = start + sum of ledger: reconciled to the penny at 06:31 UTC.
+Paper bank £1,153.91 (from £1,000 on 2026-12-16; today +£12.92; 300 ledger lines, each bet counted once; ledger bank/ledger.csv). Self-check: bank = start + sum of ledger: reconciled to the penny at 17:46 UTC.
 
-Before the game shows anything: -£6.35 a game over 84 games (luck ±£5.10), 37% up, down and clear of luck | Waits for what the game does: +£2.10 a game over 224 games (luck ±£2.38), 69% up, up inside luck | Readings alone: no trades yet (judge rule never released; the 872 shadow on the dry-trade page) (counted trades since 13 Dec, each once; job 885)
+## Football, traded on the reading (rule 42: the reading-led book first; clock-and-score plans below it)
+The reading-led plan reads every game every second (goal signal, fair price v the market, the score from Betfair's own goal lines) and gets in and out on what the reading says at that second, both ways: Under when the game is quieter than the price allows, Over when busier. Out at +£2.50 on £50, when the reading turns, at minute 88, or the goal settles the line. Paper, on watch (its own record), rule 38 and 39 bind.
+- **Reading Led 872, score from the goal lines (the traded form)**: 6 settled trades since 23 Dec, -£53.67 at £50 flat (-£8.95 a trade), 17% won. Now: 51 games being read, 0 position(s) open; 31 goal pending or suspended, 18 reading: no trade (the price is fair or no reading), 2 standing aside: more than 4 goals: no line recorde.
+  Last 24 hours:
+  - Hajer Club v Dhamk | back under 1.5 goals at 59' (Z 15% v break-even 31%, fair 58% v market 64%) | in 2.8 | out settled | 5.0 min | -£2.94 at £3 flat | why out: goal: the line settled at the goal (no e; bank money -£11.53 on £11.53
+  - OFI v Asteras Tripolis | back under 2.5 goals at 55' (Z 24% v break-even 31%, fair 53% v market 69%) | in 3.3 | out 3.25 | 0.9 min | +£0.68 at £45 flat | why out: the reading turned; bank money +£0.18 on £11.53
+  - RSB Berkane v Widad Temara | back under 1.5 goals at 43' (Z 10% v break-even 18%, fair 72% v market 78%) | in 4.6 | out 4.6 | 1.0 min | +£0.00 at £2 flat | why out: the reading turned; bank money +£0.00 on £11.53
+  - Kifisia v Kalamata | back over 0.5 goals at 47' (Z 26% v break-even 4%, fair 76% v market 74%) | in 1.37 | out 1.37 | 0.4 min | +£0.00 at £1 flat | why out: the reading turned; bank money +£0.00 on £11.53
+  - Kifisia v Kalamata | back over 0.5 goals at 48' (Z 26% v break-even 12%, fair 75% v market 73%) | in 1.38 | out 1.42 | 2.5 min | -£1.41 at £50 flat | why out: the reading turned; bank money -£0.08 on £3.00
+  - Alanyaspor v 1461 Trabzon | back under 4.5 goals at 67' (Z 36% v break-even 45%, fair 49% v market 72%) | in 3.65 | out settled | 1.5 min | -£50.00 at £50 flat | why out: goal: the line settled at the goal (no e; bank money -£11.53 on £11.53
+- **Reading Led 872, Correct Score every second (the strict form)**: 7 settled trades since 23 Dec, -£52.60 at £50 flat (-£7.51 a trade), 29% won. Now: 51 games being read, 0 position(s) open; 31 goal pending or suspended, 10 Correct Score not on the stream, 9 reading: no trade (the price is fair or no reading), 1 standing aside: more than 4 goals: no line recorde.
+  Last 24 hours:
+  - Hajer Club v Dhamk | back under 1.5 goals at 59' (Z 15% v break-even 31%, fair 58% v market 64%) | in 2.8 | out settled | 5.0 min | -£2.94 at £3 flat | why out: goal: the line settled at the goal (no e; bank money -£11.53 on £11.53
+  - OFI v Asteras Tripolis | back under 2.5 goals at 55' (Z 24% v break-even 31%, fair 53% v market 69%) | in 3.3 | out 3.25 | 0.9 min | +£0.68 at £45 flat | why out: the reading turned; bank money +£0.18 on £11.53
+  - RSB Berkane v Widad Temara | back under 1.5 goals at 43' (Z 10% v break-even 18%, fair 72% v market 78%) | in 4.6 | out 4.6 | 1.0 min | +£0.00 at £2 flat | why out: the reading turned; bank money +£0.00 on £11.53
+  - Kifisia v Kalamata | back over 0.5 goals at 47' (Z 26% v break-even 4%, fair 76% v market 74%) | in 1.37 | out 1.37 | 0.4 min | +£0.00 at £1 flat | why out: the reading turned; bank money +£0.00 on £11.53
+  - Kifisia v Kalamata | back over 0.5 goals at 48' (Z 26% v break-even 12%, fair 75% v market 73%) | in 1.38 | out 1.42 | 2.5 min | -£1.41 at £50 flat | why out: the reading turned; bank money -£0.08 on £3.00
+  - Ajman Club v Al Wasl | back under 2.5 goals at 72' (Z 22% v break-even 82%, fair 56% v market 63%) | in 2.76 | out 2.7 | 0.8 min | +£1.07 at £50 flat | why out: target: worth +£2.62 after commission (r; bank money +£0.25 on £11.53
+  - Alanyaspor v 1461 Trabzon | back under 4.5 goals at 67' (Z 36% v break-even 45%, fair 49% v market 72%) | in 3.65 | out settled | 1.5 min | -£50.00 at £50 flat | why out: goal: the line settled at the goal (no e; bank money -£11.53 on £11.53
+- Honest replay (same code on our one-second tape, honest fills, 2% commission): replay on the 1-second tape, honest fills, the 60 busiest games (by money matched before kick-off) of 2026-11-28, 2026-12-11, 2026-12-13: 36 trades in 24 games, -12.53 at £50 offers (luck ±55.76); -125/month at £50 and -276 uncapped, on 20 such games a day
+- Clock-and-score plans are the comparison, not the method: they follow below.
 
-Caps (rule 39): worst trade £11.41 (1% of the £1,140.99 bank), game £22.82, day £34.23; day so far +£0.00 of -£34.23. Plans moved to watch last night: none.
+Before the game shows anything: -£6.35 a game over 84 games (luck ±£5.10), 37% up, down and clear of luck | Waits for what the game does: +£2.20 a game over 227 games (luck ±£2.36), 69% up, up inside luck | Readings alone: no counted trades yet (the reading-led plans went on the book on watch on 23 Dec 2026, job 907: see the block above) (counted trades since 13 Dec, each once; job 885)
+
+Caps (rule 39): worst trade £11.54 (1% of the £1,153.91 bank), game £23.08, day £34.23; day so far +£12.92 of -£34.23. Plans moved to watch last night: none.
 
 moved last night (2026-12-23 05:51 UTC):
 - none
 
 Nightly Trading email: none needed last night (2026-12-23 03:40 UTC, trading not stopped).
 
+## Evening edition, Wed 23 Dec 17:46 UTC: today's counted trades so far (game | plan | in | out | held | profit at the plan's measuring stake | stake the market would have taken | bank money)
+- Yokohama FC v Yokohama FM | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 2.26 | out held to the result (plan rule) | to the final whistle | +£30.87 | market would have taken £181 | bank: stake £11.40, +£14.08
+- Bandirmaspor v Genclerbirligi | Staged First Goal | in 2.08 | out 2.92 | 38 min | -£4.79 | market would have taken £215 | exit retried: +£0.08 against the price just before the suspension | bank: stake £11.40, -£3.28
+- Rasi Salai United FC v Prachuap | Half-Time 0-0 Over 0.5 and 1.5 | in 1.19 | out held to the result (plan rule) | to the final whistle | +£4.65 | market would have taken £909 | bank: stake £11.40, +£2.12
+- Rasi Salai United FC v Prachuap | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.19 | out held to the result (plan rule) | to the final whistle | +£4.65 | market would have taken £909 | bank: not staked (same bet as Half-Time 0-0 Over 0.5 and 1.5 (each bet counted once))
+Today in the bank: 3 bets, +£12.92 (each bet once, settled by Betfair, after commission; the bank's day +£12.92).
+At the plans' measuring stakes (not money; both racing copies listed): 4 counted trades, +£35.38, 3 won, worst -£4.79.
+- Half-Time 0-0 Over 0.5 and 1.5 (10k floor): 2 today, +£35.52 at its measuring stake
+- Half-Time 0-0 Over 0.5 and 1.5: 1 today, +£4.65 at its measuring stake
+- Staged First Goal: 1 today, -£4.79 at its measuring stake
+
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
-- Konyaspor v Umraniyespor | Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | in 1.20 | out held to the result (plan rule) | to the final whistle | +£9.80 | market would have taken £327 | bank: stake £11.23, +£2.20
-- Sedgefield 13:15 (place, runner 77352429) | Racing In-Running Place Lag | in 2.50 | out held to the result | to the result | +£2.94 | market would have taken £3 | bank: stake £3.00, +£2.94
-- Sedgefield 22nd Dec 13:15 (place, runner 77352429) | Racing In-Running Place Lag, real speed | in 2.50 | out held to the result | to the result | +£2.94 | market would have taken £3 | bank: not staked (same bet as Racing In-Running Place Lag (each bet counted once))
-- Sedgefield 22nd Dec 13:45 (place, runner 59662) | Racing In-Running Place Lag, real speed | in 3.00 | out held to the result | to the result | +£14.70 | market would have taken £15 | bank: stake £5.65, +£5.53
-- Sedgefield 22nd Dec 13:45 (other place, runner 69174813) | Racing In-Running Place Lag, real speed | in 1.96 | out held to the result | to the result | +£1.96 | market would have taken £2 | bank: stake £2.00, +£1.96
-- Sedgefield 22nd Dec 13:45 (other place, runner 827902) | Racing In-Running Place Lag, real speed | in 2.14 | out held to the result | to the result | +£1.64 | market would have taken £2 | bank: stake £1.67, +£1.64
-- Sedgefield 22nd Dec 13:45 (other place, runner 59662) | Racing In-Running Place Lag | in 3.00 | out held to the result | to the result | +£1.64 | market would have taken £2 | bank: stake £1.67, +£1.64
-- Sedgefield 22nd Dec 13:45 (other place, runner 69174813) | Racing In-Running Place Lag | in 1.96 | out held to the result | to the result | +£1.96 | market would have taken £2 | bank: not staked (same bet as Racing In-Running Place Lag, real speed (each bet counted once))
-- Sedgefield 22nd Dec 13:45 (other place, runner 827902) | Racing In-Running Place Lag | in 2.14 | out held to the result | to the result | +£1.64 | market would have taken £2 | bank: not staked (same bet as Racing In-Running Place Lag, real speed (each bet counted once))
-- Lingfield 22nd Dec 14:00 (other place, runner 42080618) | Racing In-Running Place Lag, real speed | in 4.00 | out held to the result | to the result | +£7.84 | market would have taken £8 | bank: stake £3.76, +£3.69
-- Lingfield 22nd Dec 14:00 (other place, runner 7556726) | Racing In-Running Place Lag, real speed | in 3.00 | out held to the result | to the result | -£8.02 | market would have taken £4 | bank: stake £4.01, -£8.02
-- Lingfield 14:00 (other place, runner 42080618) | Racing In-Running Place Lag | in 4.00 | out held to the result | to the result | +£7.84 | market would have taken £8 | bank: not staked (same bet as Racing In-Running Place Lag, real speed (each bet counted once))
-- Lingfield 14:00 (other place, runner 7556726) | Racing In-Running Place Lag | in 3.00 | out held to the result | to the result | -£8.02 | market would have taken £4 | bank: not staked (same bet as Racing In-Running Place Lag, real speed (each bet counted once))
-- Lingfield 22nd Dec 14:30 (place, runner 76678361) | Racing In-Running Place Lag, real speed | in 2.92 | out held to the result | to the result | -£1.92 | market would have taken £1 | bank: stake £1.00, -£1.92
-- Lingfield 14:30 (place, runner 76678361) | Racing In-Running Place Lag | in 2.92 | out held to the result | to the result | -£1.92 | market would have taken £1 | bank: not staked (same bet as Racing In-Running Place Lag, real speed (each bet counted once))
-- Lingfield 15:00 (other place, runner 35882693) | Racing In-Running Place Lag | in 3.25 | out held to the result | to the result | -£7.70 | market would have taken £3 | bank: stake £3.42, -£7.70
-- Lingfield 22nd Dec 15:00 (other place, runner 35882693) | Racing In-Running Place Lag, real speed | in 3.25 | out held to the result | to the result | -£7.70 | market would have taken £3 | bank: not staked (same bet as Racing In-Running Place Lag (each bet counted once))
-- Sedgefield 15:15 (place, runner 37041942) | Racing In-Running Place Lag | in 4.60 | out held to the result | to the result | -£11.52 | market would have taken £3 | bank: stake £3.15, -£11.34
-- Sedgefield 15:15 (place, runner 106484420) | Racing In-Running Place Lag | in 4.00 | out held to the result | to the result | +£5.00 | market would have taken £5 | bank: not staked (rule 39c: 2% of the bank already at risk on this game)
-- Sedgefield 22nd Dec 15:15 (other place, runner 106484421) | Racing In-Running Place Lag, real speed | in 2.70 | out held to the result | to the result | -£10.20 | market would have taken £6 | bank: stake £6.00, -£10.20
-- Sedgefield 22nd Dec 15:15 (place, runner 37041942) | Racing In-Running Place Lag, real speed | in 4.60 | out held to the result | to the result | -£11.52 | market would have taken £3 | bank: not staked (same bet as Racing In-Running Place Lag (each bet counted once))
-- Sedgefield 22nd Dec 15:15 (place, runner 106484420) | Racing In-Running Place Lag, real speed | in 4.00 | out held to the result | to the result | +£4.00 | market would have taken £4 | bank: not staked (rule 39c: 2% of the bank already at risk on this game)
-- Sedgefield 22nd Dec 15:15 (place, runner 98322012) | Racing In-Running Place Lag, real speed | in 3.00 | out held to the result | to the result | +£3.56 | market would have taken £4 | bank: not staked (rule 39c: 2% of the bank already at risk on this game)
-- Lingfield 15:30 (place, runner 96728973) | Racing In-Running Place Lag | in 3.85 | out held to the result | to the result | +£5.45 | market would have taken £6 | bank: stake £3.95, +£3.87
-- Lingfield 22nd Dec 15:30 (place, runner 96728973) | Racing In-Running Place Lag, real speed | in 3.85 | out held to the result | to the result | +£5.45 | market would have taken £6 | bank: not staked (same bet as Racing In-Running Place Lag (each bet counted once))
-- Basaksehir v Bursaspor | Staged First Goal | in 1.55 | out 1.61 | 4 min | -£0.56 | market would have taken £225 | exit retried: +£0.16 against the price just before the suspension | bank: stake £11.08, -£0.37
-- Asyut Petroleum v ENPPI | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 2.13 | out held to the result (plan rule) | to the final whistle | +£55.37 | market would have taken £164 | bank: stake £11.04, +£12.23
-- Wolverhampton 22nd Dec 17:00 (place, runner 37598182) | Racing In-Running Place Lag | in 2.64 | out held to the result | to the result | +£0.98 | market would have taken £1 | bank: stake £1.00, +£0.98
-- Wolverhampton 22nd Dec 17:00 (place, runner 78354497) | Racing In-Running Place Lag | in 4.70 | out held to the result | to the result | +£1.96 | market would have taken £2 | bank: stake £2.00, +£1.96
-- Wolverhampton 22nd Dec 17:00 (other place, runner 59965) | Racing In-Running Place Lag | in 3.50 | out held to the result | to the result | +£2.94 | market would have taken £3 | bank: stake £3.00, +£2.94
-- Wolverhampton 22nd Dec 17:00 (place, runner 37598182) | Racing In-Running Place Lag, real speed | in 2.64 | out held to the result | to the result | +£0.98 | market would have taken £1 | bank: not staked (same bet as Racing In-Running Place Lag (each bet counted once))
-- Wolverhampton 22nd Dec 17:00 (other place, runner 59965) | Racing In-Running Place Lag, real speed | in 3.50 | out held to the result | to the result | +£2.94 | market would have taken £3 | bank: not staked (same bet as Racing In-Running Place Lag (each bet counted once))
 - Wolverhampton 22nd Dec 18:30 (place, runner 70754962) | Racing In-Running Place Lag, real speed | in 1.97 | out held to the result | to the result | -£3.88 | market would have taken £4 | bank: not staked (same bet as Racing In-Running Place Lag (each bet counted once))
 - Wolverhampton 18:30 (place, runner 70754962) | Racing In-Running Place Lag | in 1.97 | out held to the result | to the result | -£3.88 | market would have taken £4 | bank: stake £4.00, -£3.88
 - Wolverhampton 22nd Dec 19:00 (other place, runner 26190046) | Racing In-Running Place Lag, real speed | in 3.25 | out held to the result | to the result | +£3.04 | market would have taken £3 | bank: stake £3.10, +£3.04
@@ -60,12 +61,12 @@ Last night's trades (game | plan | in | out | held | profit | stake the market w
 - Mansfield v Leyton Orient | Staged First Goal | in 1.43 | out 1.23 | 10 min | +£5.27 | market would have taken £139 | exit retried: +£7.35 against the price just before the suspension | bank: stake £11.31, +£1.79
 - Inter v Lazio | Staged First Goal | in 1.33 | out 1.12 | 2 min | +£3.06 | market would have taken £310 | exit retried: +£3.49 against the price just before the suspension | bank: stake £11.32, +£2.08
 - Sporting Lisbon v Estoril Praia | Staged First Goal | in 1.32 | out 1.13 | 15 min | +£8.38 | market would have taken £144 | exit retried: +£12.28 against the price just before the suspension | bank: stake £11.35, +£1.90
+- Yokohama FC v Yokohama FM | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 2.26 | out held to the result (plan rule) | to the final whistle | +£30.87 | market would have taken £181 | bank: stake £11.40, +£14.08
+- Bandirmaspor v Genclerbirligi | Staged First Goal | in 2.08 | out 2.92 | 38 min | -£4.79 | market would have taken £215 | exit retried: +£0.08 against the price just before the suspension | bank: stake £11.40, -£3.28
+- Rasi Salai United FC v Prachuap | Half-Time 0-0 Over 0.5 and 1.5 | in 1.19 | out held to the result (plan rule) | to the final whistle | +£4.65 | market would have taken £909 | bank: stake £11.40, +£2.12
+- Rasi Salai United FC v Prachuap | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.19 | out held to the result (plan rule) | to the final whistle | +£4.65 | market would have taken £909 | bank: not staked (same bet as Half-Time 0-0 Over 0.5 and 1.5 (each bet counted once))
 
 THE STACK, last 24 hours (per game: every plan's total, counted and watching apart; each trade once):
-- THE STACK, this game: Konyaspor v Umraniyespor (2026-12-22): all plans +£9.80 (1 position); counted +£9.80 (1); watching +£0.00 (0, not counted)
-- THE STACK, this game: Persijap Jepara v Persija Jakarta (2026-12-22): all plans -£25.50 (1 position); counted +£0.00 (0); watching -£25.50 (1, not counted)
-- THE STACK, this game: Asyut Petroleum v ENPPI (2026-12-22): all plans +£55.37 (1 position); counted +£55.37 (1); watching +£0.00 (0, not counted)
-- THE STACK, this game: Basaksehir v Bursaspor (2026-12-22): all plans -£37.20 (3 positions); counted -£0.56 (1); watching -£36.64 (2, not counted)
 - THE STACK, this game: Barnet v Leicester (2026-12-22): all plans +£2.33 (1 position); counted +£0.00 (0); watching +£2.33 (1, not counted)
 - THE STACK, this game: Braga v Academico de Viseu (2026-12-22): all plans +£8.14 (4 positions); counted +£9.47 (1); watching -£1.33 (3, not counted)
 - THE STACK, this game: Notts Co v Blackpool (2026-12-22): all plans +£59.58 (5 positions); counted +£3.40 (1); watching +£56.18 (4, not counted)
@@ -73,18 +74,27 @@ THE STACK, last 24 hours (per game: every plan's total, counted and watching apa
 - THE STACK, this game: Mansfield v Leyton Orient (2026-12-22): all plans -£69.73 (4 positions); counted +£5.27 (1); watching -£75.00 (3, not counted)
 - THE STACK, this game: Inter v Lazio (2026-12-22): all plans -£37.54 (3 positions); counted +£3.06 (1); watching -£40.60 (2, not counted)
 - THE STACK, this game: Sporting Lisbon v Estoril Praia (2026-12-22): all plans +£20.54 (3 positions); counted +£8.38 (1); watching +£12.16 (2, not counted)
-THE STACK (frozen book, six legs, record from 20 Dec 2026): 46 games on 3 days of 30 on 5 for the gate; counted +£146.01 over 44 games (+£3.32 a game, 73% up); with watching legs +£100.01 (+£2.17 a game); worst game -£51.29; bank version (0.5% a leg) +£24.01.
+- THE STACK, this game: Yokohama FC v Yokohama FM (2026-12-23): all plans +£30.87 (1 position); counted +£30.87 (1); watching +£0.00 (0, not counted)
+- THE STACK, this game: Bandirmaspor v Genclerbirligi (2026-12-23): all plans -£14.73 (2 positions); counted -£4.79 (1); watching -£9.94 (1, not counted)
+- THE STACK, this game: Rasi Salai United FC v Prachuap (2026-12-23): all plans +£2.85 (2 positions); counted +£4.65 (1); watching -£1.80 (1, not counted)
+- THE STACK, this game: Hajer Club v Dhamk (2026-12-23): all plans -£2.94 (1 position); counted +£0.00 (0); watching -£2.94 (1, not counted)
+- THE STACK, this game: OFI v Asteras Tripolis (2026-12-23): all plans +£0.68 (1 position); counted +£0.00 (0); watching +£0.68 (1, not counted)
+- THE STACK, this game: RSB Berkane v Widad Temara (2026-12-23): all plans +£0.00 (1 position); counted +£0.00 (0); watching +£0.00 (1, not counted)
+- THE STACK, this game: Kifisia v Kalamata (2026-12-23): all plans -£1.41 (2 positions); counted +£0.00 (0); watching -£1.41 (2, not counted)
+- THE STACK, this game: Ajman Club v Al Wasl (2026-12-23): all plans +£1.07 (1 position); counted +£0.00 (0); watching +£1.07 (1, not counted)
+- THE STACK, this game: Alanyaspor v 1461 Trabzon (2026-12-23): all plans -£50.00 (1 position); counted +£0.00 (0); watching -£50.00 (1, not counted)
+THE STACK (frozen book, six legs, record from 20 Dec 2026): 49 games on 4 days of 30 on 5 for the gate; counted +£176.74 over 47 games (+£3.76 a game, 72% up); with watching legs +£130.74 (+£2.67 a game); worst game -£51.29; bank version (0.5% a leg) +£30.47.
 
 LEARNING LOOP (874), Wed 23 Dec 04:45 UTC: 9 lessons, 2495 game-scores in all (0 new tonight); no new plan tonight (none cleared its luck line on unlocked games)
 
 Plans (trades of 100 | profit per game | win rate | worst loss):
-- Staged First Goal: 67 of 100 | +£1.78 a game | 58% | worst -£12.11 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 67 of 30, days 7 of 5; no clear honest replay, so it still needs the full 100: 67 of 100
+- Staged First Goal: 68 of 100 | +£1.69 a game | 57% | worst -£12.11 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 68 of 30, days 8 of 5; no clear honest replay, so it still needs the full 100: 68 of 100
 - Half-Time 0-2 Home Favourite Over 3.5: 1 of 100 | -£50.00 a game | 0% | worst -£50.00 | new gate (33): honest past replay: none; live honest paper: 1 of 30, days 1 of 5; no clear honest replay, so it still needs the full 100: 1 of 100
 - Half-Time 1-1 Home Favourite Over 2.5: 5 of 100 | -£1.77 a game | 80% | worst -£50.00 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 5 of 30, days 3 of 5; no clear honest replay, so it still needs the full 100: 5 of 100
-- Half-Time 0-0 Over 0.5 and 1.5: 22 of 100 | +£6.28 a game | 59% | worst -£25.00 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 22 of 30, days 5 of 5; no clear honest replay, so it still needs the full 100: 22 of 100
+- Half-Time 0-0 Over 0.5 and 1.5: 23 of 100 | +£6.21 a game | 61% | worst -£25.00 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 23 of 30, days 6 of 5; no clear honest replay, so it still needs the full 100: 23 of 100
 - Half-Time 0-2 Home Favourite Over 3.5 (10k floor): 1 of 100 | -£50.00 a game | 0% | worst -£50.00 | new gate (33): honest past replay: none; live honest paper: 1 of 30, days 1 of 5; no clear honest replay, so it still needs the full 100: 1 of 100
 - Half-Time 1-1 Home Favourite Over 2.5 (10k floor): 11 of 100 | +£5.17 a game | 91% | worst -£50.00 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 11 of 30, days 4 of 5; no clear honest replay, so it still needs the full 100: 11 of 100
-- Half-Time 0-0 Over 0.5 and 1.5 (10k floor): 44 of 100 | +£4.31 a game | 66% | worst -£25.00 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 44 of 30, days 6 of 5; no clear honest replay, so it still needs the full 100: 44 of 100
+- Half-Time 0-0 Over 0.5 and 1.5 (10k floor): 46 of 100 | +£4.89 a game | 67% | worst -£25.00 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 46 of 30, days 7 of 5; no clear honest replay, so it still needs the full 100: 46 of 100
 - Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time): 5 of 100 | -£1.77 a game | 80% | worst -£50.00 | new gate (33): honest past replay: none; live honest paper: 5 of 30, days 3 of 5; no clear honest replay, so it still needs the full 100: 5 of 100
 - Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time): 1 of 100 | -£50.00 a game | 0% | worst -£50.00 | new gate (33): honest past replay: none; live honest paper: 1 of 30, days 1 of 5; no clear honest replay, so it still needs the full 100: 1 of 100
 - Back Over 2.5 Early Trade First Goal: 69 of 100 | -£1.79 a game | 45% | worst -£26.25 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 69 of 30, days 5 of 5; no clear honest replay, so it still needs the full 100: 69 of 100
@@ -93,7 +103,7 @@ Plans (trades of 100 | profit per game | win rate | worst loss):
 - Lay Under 2.5 Out At 60: 11 of 100 | -£2.26 a game | 45% | worst -£32.14 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 11 of 30, days 5 of 5; no clear honest replay, so it still needs the full 100: 11 of 100
 - Racing In-Running Place Lag: 100 of 100 | +£0.77 a game | 65% | worst -£49.98 | new gate (33): honest past replay: clear; live honest paper: 178 of 30, days 7 of 5; **Ready for Peter's decision**
 - Racing In-Running Place Lag, real speed: 79 of 100 | +£1.24 a game | 65% | worst -£49.99 | new gate (33): honest past replay: none; live honest paper: 79 of 30, days 3 of 5; no clear honest replay, so it still needs the full 100: 79 of 100
-- WATCHING, needs every goal with its side: Home Gains, Serie A Home Lay 4.0-4.9, Back Favourite Out At 60, Back Over 2.5 At 30 When 1-0 (waits for the game), Lay The Draw At 25 When 0-0 With A Favourite (waits for the game), Back The Home Favourite When It Leads 1-0 At 30 (waits for the game), Back Over 2.5 At 65 When 1-1, Lay Over 3.5 At 65 When Away Leads 2-1, Second-Half Goal Over 0.5 At 60 From 1.48, Back The Away Outsider At 15 When 0-0 Home Favourite (that reading agrees 94.8% of 77 new-subscription games, needs above 95%)
+- WATCHING, needs every goal with its side: Home Gains, Serie A Home Lay 4.0-4.9, Back Favourite Out At 60, Back Over 2.5 At 30 When 1-0 (waits for the game), Lay The Draw At 25 When 0-0 With A Favourite (waits for the game), Back The Home Favourite When It Leads 1-0 At 30 (waits for the game), Back Over 2.5 At 65 When 1-1, Lay Over 3.5 At 65 When Away Leads 2-1, Second-Half Goal Over 0.5 At 60 From 1.48, Reading Led 872 (goal-line score), Reading Led 872, Back The Away Outsider At 15 When 0-0 Home Favourite (that reading agrees 94.8% of 77 new-subscription games, needs above 95%)
 - WATCHING, needs every goal with its side and goals so far at a minute: Second-Half Goal Over 0.5 At 60, Late Goal 80 Next Line, Back The Draw At 80 When 2-2 (that reading agrees 94.8% of 77 new-subscription games, needs above 95%)
 - WATCHING, needs goals so far at a minute: Late Goal 78 (that reading rule 39 book: own return -11.1 per £100, rolling -15.1)
 - WATCHING, needs the first goal: Lay Correct Score 0-0 (that reading rule 39 book: no forward record yet)
@@ -108,13 +118,13 @@ New paper proof gate (849; Peter, 18 Dec 2026 05:26): a plan reaches Peter when 
 Trades a week, date to 30 (new gate) and date to 100 (forward once a plan has 7 days of counted trades; replay before that, never counted):
 | plan | now | trades a week | from | honest past replay | date to 30 on 5 days | date to 100 |
 |---|---|---|---|---|---|---|
-| Half-Time 0-0 Over 0.5 and 1.5 | TRADING (22 counted) | 1.8 | tape replay 11 in 43 days | not clear | 23 Jan 2027 (counts only once a replay clears) | 24 Oct 2027 |
-| Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | TRADING (44 counted) | 2.9 | tape replay 18 in 43 days | not clear | reached (counts only once a replay clears) | 06 May 2027 |
-| Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | TRADING (11 counted) | 1.8 | tape replay 11 in 43 days | not clear | 07 Mar 2027 (counts only once a replay clears) | 06 Dec 2027 |
-| Racing In-Running Place Lag | TRADING (178 counted) | 166.5 | honest replay 333 in 14 days | clear | reached | reached |
+| Half-Time 0-0 Over 0.5 and 1.5 | TRADING (23 counted) | 22.1 | forward, 23 in 7 days | not clear | 25 Dec 2026 (counts only once a replay clears) | 17 Jan 2027 |
+| Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | TRADING (46 counted) | 44.2 | forward, 46 in 7 days | not clear | reached (counts only once a replay clears) | 01 Jan 2027 |
+| Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | TRADING (11 counted) | 1.8 | tape replay 11 in 43 days | not clear | 08 Mar 2027 (counts only once a replay clears) | 06 Dec 2027 |
+| Racing In-Running Place Lag | TRADING (178 counted) | 174.1 | forward, 178 in 7 days | clear | reached | reached |
 | Racing In-Running Place Lag, real speed | TRADING (79 counted) | - | no replay yet | none | no rate yet (counts only once a replay clears) | no rate yet |
-| Staged First Goal | TRADING (67 counted) | 10.8 | tape replay 63 in 41 days | not clear | reached (counts only once a replay clears) | 13 Jan 2027 |
-| Under 1.5 Time Decay Scalp | TRADING (9 counted) | 1.0 | tape replay 6 in 41 days | not clear | 15 May 2027 (counts only once a replay clears) | 05 Sep 2028 |
+| Staged First Goal | TRADING (68 counted) | 10.8 | tape replay 63 in 41 days | not clear | reached (counts only once a replay clears) | 13 Jan 2027 |
+| Under 1.5 Time Decay Scalp | TRADING (9 counted) | 1.0 | tape replay 6 in 41 days | not clear | 16 May 2027 (counts only once a replay clears) | 05 Sep 2028 |
 | Back Favourite Out At 60 | WATCHING | 24.9 | tape replay 146 in 41 days | not clear | never while watching | never while watching |
 | Back Over 2.5 At 30 When 1-0 (waits for the game) | WATCHING | 7.3 | tape replay 43 in 41 days | not clear | never while watching | never while watching |
 | Back Over 2.5 At 65 When 1-1 | WATCHING | 2.4 | tape replay 14 in 41 days | not clear | never while watching | never while watching |
@@ -134,6 +144,8 @@ Trades a week, date to 30 (new gate) and date to 100 (forward once a plan has 7 
 | Lay Over 3.5 At 65 When Away Leads 2-1 | WATCHING | 0.7 | tape replay 4 in 41 days | not clear | never while watching | never while watching |
 | Lay The Draw At 25 When 0-0 With A Favourite (waits for the game) | WATCHING | 9.2 | tape replay 54 in 41 days | not clear | never while watching | never while watching |
 | Lay Under 2.5 Out At 60 | WATCHING (11 counted) | 9.2 | tape replay 54 in 41 days | not clear | never while watching | never while watching |
+| Reading Led 872 | WATCHING | - | no replay yet | none | never while watching | never while watching |
+| Reading Led 872 (goal-line score) | WATCHING | - | no replay yet | none | never while watching | never while watching |
 | Second-Half Goal Over 0.5 At 60 | WATCHING | 15.9 | tape replay 93 in 41 days | not clear | never while watching | never while watching |
 | Second-Half Goal Over 0.5 At 60 From 1.48 | WATCHING | 3.1 | tape replay 18 in 41 days | not clear | never while watching | never while watching |
 | Second-Half Goals After 55 | WATCHING | - | no replay yet | none | never while watching | never while watching |
@@ -251,21 +263,21 @@ Chosen by builder, plans now TRADING (change any of these as a new plan):
 - Racing In-Running Place Lag, real speed, dead heats: settled as Betfair settles; the replay does not apply dead-heat reductions
 - Racing In-Running Place Lag, real speed, more than one horse per race: allowed (research did), one bet per horse
 
-Watching only, not counted (19 in the last 24 hours; 259 in all, -£1,236.29):
-- Braga v Academico de Viseu | Back Over 2.5 Early Trade First Goal | in 1.60 | out 2.50 | 30 min | -£18.00 | market would have taken £600
-- Braga v Academico de Viseu | Staged Over 2.5 At 10-20-30 | in 1.71 | out 2.04 | 34 min | -£2.67 | market would have taken £152 | exit retried: +£6.08 against the price just before the suspension
-- Braga v Academico de Viseu | Lay The Draw At 25 When 0-0 With A Favourite (waits for the game) | in 4.60 | out 7.60 | 19 min | +£19.34 | market would have taken £212 | exit retried: +£30.26 against the price just before the suspension
-- Notts Co v Blackpool | Late Goal 78 | in 2.40 | out held to the result (plan rule) | to the final whistle | +£34.30 | market would have taken £144
-- Notts Co v Blackpool | Back Over 2.5 Early Trade First Goal | in 1.79 | out 1.96 | 13 min | -£4.28 | market would have taken £443 | exit retried: +£4.66 against the price just before the suspension
-- Notts Co v Blackpool | Second-Half Goal Over 0.5 At 60 | in 1.48 | out 1.55 | 3 min | -£2.26 | market would have taken £835 | exit retried: -£0.31 against the price just before the suspension
-- Notts Co v Blackpool | Back Over 2.5 At 65 When 1-1 | in 1.58 | out held to the result (plan rule) | to the final whistle | +£28.42 | market would have taken £714
-- Notts Co v Blackpool | Second-Half Goal Over 0.5 At 60 From 1.48 | in 1.48 | out 1.55 | 3 min | -£2.26 | market would have taken £835 | exit retried: -£0.31 against the price just before the suspension
-- Mansfield v Leyton Orient | Late Goal 78 | in 2.22 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £111
-- Mansfield v Leyton Orient | Back Over 2.5 Early Trade First Goal | in 1.79 | out 1.79 | 5 min | +£0.00 | market would have taken £263 | exit retried: +£0.00 against the price just before the suspension
-- Mansfield v Leyton Orient | Back Over 2.5 At 65 When 1-1 | in 1.56 | out held to the result (plan rule) | to the final whistle | -£50.00 | market would have taken £2,255
-- Inter v Lazio | Back Favourite Out At 60 | in 1.87 | out 3.55 | 34 min | -£23.66 | market would have taken £4,198 | exit retried: -£15.78 against the price just before the suspension
-- Inter v Lazio | Late Goal 80 Next Line | in 1.92 | out 2.90 | 8 min | -£16.94 | market would have taken £236 | exit retried: -£1.22 against the price just before the suspension
-- Sporting Lisbon v Estoril Praia | Staged Over 2.5 At 10-20-30 | in 1.77 | out 1.54 | 15 min | +£2.57 | market would have taken £310 | exit retried: +£6.35 against the price just before the suspension
-- Sporting Lisbon v Estoril Praia | Lay Under 2.5 Out At 60 | in 2.30 | out 2.87 | 16 min | +£9.59 | market would have taken £499 | exit retried: +£24.40 against the price just before the suspension
+Watching only, not counted (31 in the last 24 hours; 274 in all, -£1,354.30):
+- Bandirmaspor v Genclerbirligi | Late Goal 80 Next Line | in 2.38 | out 2.97 | 5 min | -£9.94 | market would have taken £192 | exit retried: -£1.55 against the price just before the suspension
+- Rasi Salai United FC v Prachuap | Back Over 2.5 Early Trade First Goal | in 1.61 | out 1.66 | 6 min | -£1.80 | market would have taken £374 | exit retried: -£1.49 against the price just before the suspension
+- Hajer Club v Dhamk | Reading Led 872 (goal-line score) | in 2.80 | out held to the result (plan rule) | 5 min | -£2.94 | market would have taken £3
+- Hajer Club v Dhamk | Reading Led 872 | in 2.80 | out held to the result (plan rule) | 5 min | -£2.94 | market would have taken £3
+- OFI v Asteras Tripolis | Reading Led 872 (goal-line score) | in 3.30 | out 3.25 | 1 min | +£0.68 | market would have taken £51 | exit retried: +£0.00 against the price just before the suspension
+- OFI v Asteras Tripolis | Reading Led 872 | in 3.30 | out 3.25 | 1 min | +£0.68 | market would have taken £51 | exit retried: +£0.00 against the price just before the suspension
+- RSB Berkane v Widad Temara | Reading Led 872 (goal-line score) | in 4.60 | out 4.60 | 1 min | +£0.00 | market would have taken £2
+- RSB Berkane v Widad Temara | Reading Led 872 | in 4.60 | out 4.60 | 1 min | +£0.00 | market would have taken £2
+- Kifisia v Kalamata | Reading Led 872 (goal-line score) | in 1.37 | out 1.37 | 0 min | +£0.00 | market would have taken £10
+- Kifisia v Kalamata | Reading Led 872 | in 1.37 | out 1.37 | 0 min | +£0.00 | market would have taken £10
+- Kifisia v Kalamata | Reading Led 872 (goal-line score) | in 1.38 | out 1.42 | 2 min | -£1.41 | market would have taken £64
+- Kifisia v Kalamata | Reading Led 872 | in 1.38 | out 1.42 | 2 min | -£1.41 | market would have taken £64
+- Ajman Club v Al Wasl | Reading Led 872 | in 2.76 | out 2.70 | 1 min | +£1.07 | market would have taken £159 | exit retried: -£1.58 against the price just before the suspension
+- Alanyaspor v 1461 Trabzon | Reading Led 872 (goal-line score) | in 3.65 | out held to the result (plan rule) | 2 min | -£50.00 | market would have taken £174
+- Alanyaspor v 1461 Trabzon | Reading Led 872 | in 3.65 | out held to the result (plan rule) | 2 min | -£50.00 | market would have taken £174
 
 Back-test on the tape 2026-12-03 to 2026-12-13 (never counts toward the 100): Home Gains 20 trades +£7.58 a trade; Late Goal 78 121 trades -£7.95 a trade; Late Goal 80 Next Line 49 trades -£6.15 a trade; Staged Over 2.5 At 10-20-30 55 trades -£0.82 a trade; Back Favourite Out At 60 55 trades -£0.25 a trade; Second-Half Goal Over 0.5 At 60 44 trades -£0.06 a trade; Serie A Home Lay 4.0-4.9 1 trades -£75.74 a trade; Half-Time 1-1 Home Favourite Over 2.5 9 trades -£4.14 a trade; Lay Under 2.5 Out At 60 18 trades -£1.36 a trade; Staged First Goal 68 trades -£1.89 a trade; Under 1.5 Time Decay Scalp 5 trades +£4.82 a trade; Half-Time 0-0 Over 0.5 and 1.5 10 trades -£1.11 a trade.
