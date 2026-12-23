@@ -4,27 +4,32 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:11 UK):** Al-Ittihad Kalba 1 Bani Yas 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.14-1.00. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (14:13 UK):** Al-Ittihad Kalba 1 Bani Yas 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.18-1.03. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:07 UK, minute 62)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:12 UK, minute 68)
 **Score:** Al-Ittihad Kalba 1 Bani Yas 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 484 seconds old); the price says 33% for the next 10 minutes.
-**Fair price v market:** Al-Ittihad Kalba 26% v 35%, draw 51% v 41%, Bani Yas 24% v 24%; over 2.5 goals 57% v 71%
+**Goal signal:** no fresh reading for this game (newest 435 seconds old); the price says 32% for the next 10 minutes.
+**Fair price v market:** Al-Ittihad Kalba 23% v 31%, draw 55% v 46%, Bani Yas 21% v 23%; over 2.5 goals 51% v 64%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Al-Ittihad Kalba 0.00, Bani Yas 0.00 (score 1-1; the market's prices summed to 1.05 and 0.92 over the same minutes)
+**Our expected goals:** Al-Ittihad Kalba 0.00, Bani Yas 0.00 (score 1-1; the market's prices summed to 1.16 and 1.01 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.60.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£4.04 a minute over the last 5 (20 ticks, 4.80 to 3.40); a goal would have cost -£50.00. The goal side lost £0.77 a minute in drift; a goal would have paid +£15.68. Break-even: the no-goal side if a goal comes less than 45 in 100 in 10 minutes, the goal side if more than 33 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£1.38 a minute over the last 5 (21 ticks, 1.70 to 1.49); a goal would have cost -£25.00. The goal side lost £1.87 a minute in drift; a goal would have paid +£37.35. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 33 in 100.
-- the draw (back it / lay it): no goal paid +£0.65 a minute over the last 5 (8 ticks, 2.58 to 2.42); a goal would have cost -£21.46 (reopened price from our fair price). The goal side lost £0.67 a minute in drift; a goal would have paid +£21.24. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 45 times in 100; the market says 33%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 58' ? v 33% (1-1); 59' ? v 33%; 60' ? v 33%; 61' ? v 32%; 62' ? v 33%
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 330 of 436 games agreed, strong). Facts: minute 62 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 484 s old). NO TRADE: missing the goal reading (484 s old, must be under 180 s).
+- under 2.5 / over 2.5 goals: no goal paid +£2.19 a minute over the last 5 (19 ticks, 3.40 to 2.78); a goal would have cost -£50.00. The goal side lost £0.89 a minute in drift; a goal would have paid +£21.07. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£1.01 a minute over the last 5 (14 ticks, 1.50 to 1.36); a goal would have cost -£23.02. The goal side lost £2.05 a minute in drift; a goal would have paid +£47.75. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- the draw (back it / lay it): no goal paid +£0.89 a minute over the last 5 (10 ticks, 2.40 to 2.20); a goal would have cost -£25.15 (reopened price from our fair price). The goal side lost £0.83 a minute in drift; a goal would have paid +£25.06. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 25 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 32%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 63' ? v 34% (1-1); 64' ? v 32%; 65' ? v 32%; 66' ? v 33%; 67' ? v 32%
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 330 of 436 games agreed, strong). Facts: minute 68 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 435 s old). NO TRADE: missing the goal reading (435 s old, must be under 180 s).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 26 s old, limit 15 s).
+- 910 READINGS: no reading (last one 25 s old, limit 15 s).
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:07 UK, minute 62)
+**Score:** Al-Ittihad Kalba 1 Bani Yas 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 484 seconds old); the price says 33% for the next 10 minutes.
+**Fair price v market:** Al-Ittihad Kalba 26% v 35%, draw 51% v 41%, Bani Yas 24% v 24%; over 2.5 goals 57% v 71%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:02 UK, minute 57)
 **Score:** Al-Ittihad Kalba 1 Bani Yas 1 (confirmed by Betfair's Correct Score and its goal-line markets)
