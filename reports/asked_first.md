@@ -1,6 +1,6 @@
 BROKEN NOW: season810 (last output 5 days ago (limit 1800 min))
-As of 23 Dec 06:59 UK. The asker checks 123 things every 5 min, plus 68 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 7.0 GB at 05:25Z; biggest process 2.4 GB (python3, killed) at 05:12Z; kills: 0 server-wide, 4 inside a capped box (last 05:34Z python3 2.4 GB in its box); swap 4.0 GB. Research is capped at 10 GB (order 741).
+As of 23 Dec 07:09 UK. The asker checks 123 things every 5 min, plus 68 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 7.0 GB at 05:25Z; biggest process 2.4 GB (python3, killed) at 05:12Z; kills: 0 server-wide, 4 inside a capped box (last 05:34Z python3 2.4 GB in its box); swap 3.9 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 4 breakdowns (0 critical, 4 minor; 4 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 0, ESPN facts 0. Slowest fix: judge832 3 h 13 min. Missed target: slow_mb_ticks (fixed after 60.0 min (target 60)); lineups_out (fixed after 115.0 min (target 60)); judge832 (noticed after 192.5 min (target 30); fixed after 193.8 min (target 60)).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): afevents, backtest_idea, backtest_target, brain_stats, espn, gs2b, lineups_out, v3_recorder, xgstats.
 Daily (the last line of each day; today updates every pass):
@@ -23,15 +23,15 @@ FIXED WITHOUT YOU (last 24 h)
 
 COULD NOT FIX
 - input:9e23f5a526 [first seen 22 Dec 08:09, new]: breaks.md 2026-12-22T07:59: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba). Tried: nothing yet. Next: the money path: escalated once to Peter (rule 770), never touched.
-- Warnings, output still flowing (a repair session starts after 2 h): fwd737 repeat "Traceback (most recent call last):"; league_py repeat "#-# #:#:# #-#-#: # ways tested in #s, # fille"
+- Warnings, output still flowing (a repair session starts after 2 h): league_py repeat "#-# #:#:# #-#-#: # ways tested in #s, # fille"
 - 1 escalated earlier and asked once (not repeated): see watch.failures (python3 /root/pe-watchman/ledger.py show)
 
 NEXT 3 HOURS
-- football: 10 events start (first 07:30). Recorded now, of those inside each feed's window: fast stream 3/3; order book 10/10; extra market types 1/1
-- tennis: 36 events start (first 07:00). Recorded now, of those inside each feed's window: tennis prices 36/36
+- football: 16 events start (first 07:30). Recorded now, of those inside each feed's window: fast stream 7/7; order book 10/10; extra market types 2/2
+- tennis: 43 events start (first 07:38). Recorded now, of those inside each feed's window: tennis prices 43/43
 - cricket: 1 events start (first 08:15). Recorded now, of those inside each feed's window: cricket prices 1/1
 - In play now (football match odds): fast stream 1/1; order book 1/1
-- For information (they do not list every match): Smarkets 0/10; Matchbook 0/10; live facts 2/2
+- For information (they do not list every match): Smarkets 0/16; Matchbook 2/16; live facts 2/2
 - Kick-offs in the last 3 h: 1 of 1 football matches had a stream price at the off (1 with a tick in the last 30 s).
 - Next 3 hours all covered on our feeds: yes
 
