@@ -4,30 +4,38 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:25 UK):** Ayr 0 Morton 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.61-0.27, the market's 2.00-1.06. The live trader: 2 positions on this game (0 counted, the rest watching only), -£45.61 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.45. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 17% against the market's 92%; our fair price for the draw is 74% against the market's 9%).
+**Bottom line (21:27 UK):** Ayr 1 Morton 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.63-0.28, the market's 2.03-1.07. The live trader: 2 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£50.45. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; shadow BOTH WAYS OUT of under 0.5 goals: in 1.65, out lost, -£50.00 (settled by Betfair); GOAL 1 to Ayr: Ayr 1-0 Morton (21:27 UK, minute 83)
+**Score:** Ayr 1 Morton 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 28% (the price says 24%); Ayr high 20% (price 14%); Morton quiet 8% (price 10%). Reading 45 seconds old.
+**Fair price v market:** Ayr 90% v 94%, draw 9% v 6%, Morton 1% v 0%; over 1.5 goals 25% v 29%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Ayr 1.63, Morton 0.28 (score 1-0; the market's prices summed to 2.03 and 1.07 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Ayr 1.36, Morton 0.92, total 2.28 (ratings to 2026-12-21, 282+ games each); rest of game from minute 82: 0.34; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.74.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of under 0.5 goals: in 1.65, out lost, -£50.00 (settled by Betfair). Game total -£50.45.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid -£2.21 a minute over the last 5 (-32 ticks, 1.13 to 1.45); a goal would have cost -£40.09. The goal side made £15.60 a minute in drift; a goal would have paid +£65.13. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- the draw (back it / lay it): no goal paid -£9.15 a minute over the last 5 (-145 ticks, 1.87 to 22.00); a goal would have cost -£41.61 (reopened price from our fair price). The goal side made £8.84 a minute in drift; a goal would have paid +£40.82. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 34%; we say 28%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 83' 28% v 34% (0-0) goal pending
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 83 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 45 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 26%, ABOVE the honest price's 21% (score feed 34 s old, stream 7 s old).
+- OTHER MARKETS (910): goal in 5 min 21% v the price's 16%; Over 4.5 shortened 90 ticks in 2 min; near line Over 1.5 +62 ticks; money 3.1x this game's normal over 5 min; correct score 1-0 -114 ticks. FAR LINE SIGN ON (Over shortened 2+ ticks in 2 min: on 14-19 Nov a goal came in 5 min 18% v 13.5% priced).
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (21:26 UK, minute 82)
+**Score:** Ayr 0 Morton 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 17% against the market's 94%; our fair price for the draw is 74% against the market's 7%).
+**Goal signal, next 10 minutes:** total normal 26% (the price says 33%); Ayr normal 23% (price 22%); Morton quiet 2% (price 11%). Reading 58 seconds old.
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 18% against the market's 35% (21:25 UK, minute 81)
 **Score:** Ayr 0 Morton 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 18% against the market's 35%).
 **Goal signal, next 10 minutes:** total normal 25% (the price says 31%); Ayr normal 23% (price 20%); Morton quiet 2% (price 11%). Reading 54 seconds old.
-**Fair price v market:** Ayr 18% v 35%, draw 72% v 62%, Morton 9% v 4%; over 0.5 goals 30% v 40%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Ayr 1.58, Morton 0.27 (score 0-0; the market's prices summed to 1.98 and 1.04 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Ayr 1.36, Morton 0.92, total 2.28 (ratings to 2026-12-21, 282+ games each); rest of game from minute 81: 0.37; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.74.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 1.65, £50.00; matched £50.00 backing under 0.5 goals at 1.65 before the offer was pulled (we have lost the state of this game); open now -£0.89 at the real price. Game total -£0.45.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£2.18 a minute over the last 5 (32 ticks, 2.14 to 1.75); a goal would have cost -£50.00. The goal side lost £2.23 a minute in drift; a goal would have paid +£43.12. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 34 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.72 a minute over the last 5 (8 ticks, 1.17 to 1.09); a goal would have cost -£16.57. The goal side lost £4.90 a minute in drift; a goal would have paid +£100.83. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 33 in 100.
-- the draw (back it / lay it): no goal paid +£1.78 a minute over the last 5 (30 ticks, 2.02 to 1.71); a goal would have cost -£39.74 (reopened price from our fair price). The goal side lost £1.76 a minute in drift; a goal would have paid +£39.05. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 33%; we say 27%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 27%, level with the honest price's 29% (score feed 34 s old, stream 8 s old).
-- OTHER MARKETS (910): goal in 5 min 11% v the price's 16%; Over 4.5 still 0 ticks in 2 min; near line Over 0.5 -20 ticks; money 3.3x this game's normal over 5 min; correct score 0-0 -19 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (21:25 UK, minute 81)
 **Score:** Ayr 0 Morton 0 (confirmed by Betfair's Correct Score and its goal-line markets)
