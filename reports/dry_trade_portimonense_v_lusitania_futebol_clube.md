@@ -4,30 +4,35 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:35 UK):** Portimonense 1 Lusitania Futebol Clube 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.67-0.79, the market's 1.02-1.20. The live trader: 4 positions on this game (0 counted, the rest watching only), +£10.04 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.11, both ways +£17.09. Both ways now: goal side on.
+**Bottom line (19:37 UK):** Portimonense 1 Lusitania Futebol Clube 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.69-0.82, the market's 1.05-1.24. The live trader: 4 positions on this game (0 counted, the rest watching only), +£10.04 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.11, both ways +£13.83. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 2.30, out 2.46, -£3.26 (reading turned); BOTH WAYS goal side on -> no trade: the price is fair (19:36 UK, minute 78)
+**Score:** Portimonense 1 Lusitania Futebol Clube 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 24% (the price says 28%); Portimonense normal 11% (price 11%); Lusitania Futebol Clube normal 14% (price 17%). Reading 81 seconds old.
+**Fair price v market:** Portimonense 82% v 78%, draw 16% v 19%, Lusitania Futebol Clube 2% v 3%; over 1.5 goals 32% v 41%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Portimonense 0.68, Lusitania Futebol Clube 0.80 (score 1-0; the market's prices summed to 1.03 and 1.22 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.39.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£2.11.
+**BOTH WAYS shadow trader (not counted):** matched £50.00 backing over 1.5 goals at 2.30 (resting offer); out of over 1.5 goals: in 2.30, out 2.46, -£3.26 (reading turned). Game total +£13.83.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.45 a minute over the last 5 (25 ticks, 1.94 to 1.69); a goal would have cost -£50.00. The goal side lost £1.54 a minute in drift; a goal would have paid +£52.92. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.44 a minute over the last 5 (5 ticks, 1.16 to 1.11); a goal would have cost -£15.68. The goal side lost £3.39 a minute in drift; a goal would have paid +£102.38. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 25 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 22 times in 100; the market says 28%; we say 24%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 78' 24% v 28% (1-0)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 78 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 82 s old).
+- **WHY (Reading Led 872 (goal-line score), +£2.51):** this plan trades its own frozen rule reading; no lesson rests on it yet.
+- **WHY (Reading Led 872, +£2.51):** this plan trades its own frozen rule reading; no lesson rests on it yet.
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 24%, BELOW the honest price's 29% (score feed 44 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 14% v the price's 16%; Over 4.5 drifted 2 ticks in 2 min; near line Over 1.5 -8 ticks; money 1.0x this game's normal over 5 min; correct score 1-0 -9 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 2.30 (19:35 UK, minute 77)
 **Score:** Portimonense 1 Lusitania Futebol Clube 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 24% (the price says 27%); Portimonense normal 10% (price 11%); Lusitania Futebol Clube normal 13% (price 16%). Reading 82 seconds old.
 **Fair price v market:** Portimonense 81% v 78%, draw 17% v 19%, Lusitania Futebol Clube 2% v 3%; over 1.5 goals 34% v 41%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Portimonense 0.67, Lusitania Futebol Clube 0.79 (score 1-0; the market's prices summed to 1.02 and 1.20 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.39.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£2.11.
-**BOTH WAYS shadow trader (not counted):** out of under 1.5 goals: in 1.80, out 1.80, -£0.00 (side flipped); rested an offer to back over 1.5 goals at 2.30, £50.00; matched £50.00 backing over 1.5 goals at 2.30 (resting offer); open now -£2.48 at the real price. Game total +£17.09.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.31 a minute over the last 5 (22 ticks, 2.04 to 1.80); a goal would have cost -£50.00. The goal side lost £1.32 a minute in drift; a goal would have paid +£48.02. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 22 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.61 a minute over the last 5 (7 ticks, 1.19 to 1.12); a goal would have cost -£16.94. The goal side lost £3.52 a minute in drift; a goal would have paid +£97.14. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 21 times in 100; the market says 29%; we say 24%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 77 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 82 s old).
-- **WHY (Reading Led 872 (goal-line score), +£2.51):** this plan trades its own frozen rule reading; no lesson rests on it yet.
-- **WHY (Reading Led 872, +£2.51):** this plan trades its own frozen rule reading; no lesson rests on it yet.
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 25%, BELOW the honest price's 29% (score feed 58 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 15% v the price's 16%; Over 4.5 drifted 10 ticks in 2 min; near line Over 1.5 -10 ticks; money 0.9x this game's normal over 5 min; correct score 1-0 -10 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of under 1.5 goals: in 1.80, out 1.80, +£-0.00 (side flipped) (19:35 UK, minute 77)
 **Score:** Portimonense 1 Lusitania Futebol Clube 0 (confirmed by Betfair's Correct Score and its goal-line markets)
