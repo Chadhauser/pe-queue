@@ -4,7 +4,57 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (22:17 UK):** Tondela 2 Benfica B 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.13-1.19, the market's 1.53-1.51. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£20.18. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 22:24 UK)
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 5 times; the shadows stood aside each time.
+**Final:** Tondela 2 Benfica B 2 (Betfair's Correct Score at the last look: 2-2). Goals at minutes: 9 Tondela, 20 Benfica B, 75 Tondela, 87 Benfica B.
+**Our expected goals v the score v the market:** ours 1.13-1.19 (total 2.33), the market's 1.53-1.51 (total 3.04), real goals 2-2 (4). The market was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.95.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Tondela v Benfica B, readings alone, shadow: under 2.5 goals, in 4.5, out lost, 3.1 min, +£-0.00 (not counted)
+- Tondela v Benfica B, both ways, shadow: over 0.5 goals, in 1.09, out 1.1, 0.8 min, -£0.46 (not counted)
+- Tondela v Benfica B, both ways, shadow: over 2.5 goals, in 1.19, out 1.23, 5.2 min, -£0.08 (not counted)
+- Tondela v Benfica B, both ways, shadow: under 2.5 goals, in 4.5, out lost, 16.8 min, +£-0.00 (not counted)
+- Tondela v Benfica B, both ways, shadow: over 2.5 goals, in 1.32, out 1.41, 4.9 min, -£3.19 (not counted)
+- Tondela v Benfica B, both ways, shadow: under 2.5 goals, in 3.45, out 2.96, 3.7 min, +£1.79 (not counted)
+- Tondela v Benfica B, both ways, shadow: over 2.5 goals, in 1.48, out 1.66, 7.1 min, -£5.42 (not counted)
+- Tondela v Benfica B, both ways, shadow: under 2.5 goals, in 2.4, out 2.46, 1.3 min, -£1.22 (not counted)
+- Tondela v Benfica B, both ways, shadow: over 2.5 goals, in 1.74, out 1.98, 5.2 min, -£6.44 (not counted)
+- Tondela v Benfica B, both ways, shadow: over 3.5 goals, in 2.7, out 2.84, 2.4 min, -£5.16 (not counted)
+- the live trader made no trade on this game.
+**THE STACK, this game:** all plans +£0.00 on paper (0 positions): counted +£0.00 (0), watching +£0.00 (0, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,135, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 33 minutes, a goal followed within 10 minutes in 14; quiet in 11 minutes, it stayed quiet for the next 10 in 9. Average 10-minute chance: ours 24%, the price's 27%.
+**Both ways:** minutes with the no-goal side on 12, the goal side on 19, the price fair 22, no reading 13. Shadow profit: no-goal side +£0.57, goal side -£20.75.
+**Peter's question, this game:** money one way (the no-goal side): the no-goal side +£0.57 in 12 minutes on, the goal side -£20.75 in 19 minutes on. What stood in the way: our reading was not below the no-goal break-even, so it was no better than the price; the gap between back and lay plus commission put the no-goal break-even under the market's own chance.
+**What lost, why, and what would have changed it:**
+- both ways, shadow over 0.5 goals: -£0.46; why: side flipped. The other side would have made about +£0.46 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 2.5 goals: -£0.08; why: reading turned. The other side would have made about +£0.08 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 2.5 goals: -£3.19; why: side flipped. The other side would have made about +£3.19 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 2.5 goals: -£5.42; why: reading turned. The other side would have made about +£5.42 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 2.5 goals: -£1.22; why: side flipped. The other side would have made about +£1.22 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 2.5 goals: -£6.44; why: side flipped. The other side would have made about +£6.44 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 3.5 goals: -£5.16; why: reading turned. The other side would have made about +£5.16 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT WATCH: the lost-state guard fired 5 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 3 shadow trade(s) were in and out inside 3 minutes and lost -£6.84: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 2.33, the market 3.04, the game had 4: the market was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 9 of 11 quiet minutes and the high reading was followed by a goal in 14 of 33; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 33% of the minutes; the shadows made +£0.00 (readings alone) and -£20.18 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 9': GOAL, Tondela. Just before it: reading HIGH, goal in 10 minutes ours 26% v the price 23%.
+- 20': GOAL, Benfica B. Just before it: reading NORMAL, goal in 10 minutes ours 26% v the price 24%.
+- 75': GOAL, Tondela. Just before it: reading NORMAL, goal in 10 minutes ours 25% v the price 29%.
+- 87': GOAL, Benfica B. Just before it: reading NORMAL, goal in 10 minutes ours 22% v the price 30%.
+- 65': minute 65 at 1-1 (1-1). reading QUIET, goal in 10 minutes ours 25% v the price 28%. Then: a goal came at 75' (Tondela). (lesson FB-L07: 27 of 74 games agreed, unclear)
+- 60': minute 60, level (1-1). reading NORMAL, goal in 10 minutes ours 26% v the price 29%. Then: no goal in the next 10 minutes.
+- 78': minute 78 (2-1). reading HIGH, goal in 10 minutes ours 27% v the price 31%. Then: a goal came at 87' (Benfica B). (lesson FB-L03: 149 of 243 games agreed, holding)
+- 87'-90': the longest quiet spell (4 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 330 of 436 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (22:24 UK):** Tondela 2 Benfica B 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.13-1.19, the market's 1.53-1.51. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£20.18. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (22:17 UK, minute 98)
 **Score:** Tondela 2 Benfica B 2 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +62,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Tondela 0% v ?, draw 100% v ?, Benfica B 0% v ?; over 4.5 goals 0% v ?
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Tondela 1.13, Benfica B 1.19 (score 2-2; the market's prices summed to 1.53 and 1.51 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.95.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£20.18.
