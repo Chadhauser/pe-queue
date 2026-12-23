@@ -4,30 +4,33 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:09 UK):** Al Ahli 0 Al Nassr 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.12-0.13, the market's 0.11-0.13. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 33% against the market's 16%; our fair price for the away is 41% against the market's 62%).
+**Bottom line (16:10 UK):** Al Ahli 0 Al Nassr 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.14-0.14, the market's 0.13-0.14. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
 
-### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 41% against the market's 66% (16:08 UK, minute 7)
-**Score:** Al Ahli 0 Al Nassr 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 41% against the market's 66%).
-**Goal signal, next 10 minutes:** total high 31% (the price says 28%); Al Ahli normal 15% (price 13%); Al Nassr normal 16% (price 15%). Reading 126 seconds old.
-**Fair price v market:** Al Ahli 33% v 33%, draw 26% v 20%, Al Nassr 41% v 66%; over 0.5 goals 93% v 96%
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Al Nassr: Al Ahli 0-1 Al Nassr (16:10 UK, minute 8)
+**Score:** Al Ahli 0 Al Nassr 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 30% (the price says 27%); Al Ahli normal 15% (price 13%); Al Nassr normal 16% (price 13%). Reading 142 seconds old.
+**Fair price v market:** Al Ahli 17% v 16%, draw 20% v 23%, Al Nassr 62% v 61%; over 1.5 goals 94% v 95%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Al Ahli 0.10, Al Nassr 0.11 (score 0-0; the market's prices summed to 0.10 and 0.11 over the same minutes)
+**Our expected goals:** Al Ahli 0.12, Al Nassr 0.13 (score 0-1; the market's prices summed to 0.11 and 0.13 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.38.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.70 a minute over the last 5 (4 ticks, 27.00 to 23.00); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£2.45. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than always.
-- under 1.5 / over 1.5 goals: no goal paid +£0.68 a minute over the last 5 (3 ticks, 6.20 to 5.80); a goal would have cost -£36.52. The goal side lost £0.08 a minute in drift; a goal would have paid +£7.47. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than 10 in 100.
-- the draw (back it / lay it): no goal paid +£0.27 a minute over the last 5 (2 ticks, 3.75 to 3.65); a goal would have cost -£12.34 (reopened price from our fair price). The goal side lost £0.28 a minute in drift; a goal would have paid +£12.58. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 18 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 28%; we say 31%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 7' 31% v 28% (0-0)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 7 (Betfair clock, now); reading HIGH (goal signal, 126 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
+- under 1.5 / over 1.5 goals: no goal paid -£7.93 a minute over the last 5 (-50 ticks, 5.80 to 28.00); a goal would have cost ?. The goal side made £1.48 a minute in drift; a goal would have paid +£7.40. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- the draw (back it / lay it): no goal paid -£1.67 a minute over the last 5 (-10 ticks, 3.75 to 4.50); a goal would have cost -£12.24 (reopened price from our fair price). The goal side made £1.37 a minute in drift; a goal would have paid +£12.48. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 28%; we say 30%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 8' 30% v 28% (0-0) goal pending
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 8 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 142 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 30%, ABOVE the honest price's 23% (score feed 17 s old, stream 2 s old).
-- OTHER MARKETS (910): goal in 5 min 13% v the price's 14%; Over 4.5 shortened 1 ticks in 2 min; near line Over 0.5 -1 ticks; correct score 0-0 -2 ticks.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 30%, ABOVE the honest price's 25% (score feed 34 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 15% v the price's 15%; Over 4.5 shortened 40 ticks in 2 min; near line Over 1.5 +17 ticks; money 0.8x this game's normal over 5 min; correct score 0-1 +9 ticks. FAR LINE SIGN ON (Over shortened 2+ ticks in 2 min: on 14-19 Nov a goal came in 5 min 18% v 13.5% priced).
 - (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 41% against the market's 66% (16:08 UK, minute 7)
+**Score:** Al Ahli 0 Al Nassr 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 41% against the market's 66%).
+**Goal signal, next 10 minutes:** total high 31% (the price says 28%); Al Ahli normal 15% (price 13%); Al Nassr normal 16% (price 15%). Reading 126 seconds old.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 31% crossed above the no-goal side's break-even (25%) (16:07 UK, minute 6)
 **Score:** Al Ahli 0 Al Nassr 0 (confirmed by Betfair's Correct Score and its goal-line markets)
