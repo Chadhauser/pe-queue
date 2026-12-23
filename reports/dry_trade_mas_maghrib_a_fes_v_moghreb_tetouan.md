@@ -4,28 +4,33 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:10 UK):** Mas Maghrib A Fes 1 Moghreb Tetouan 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.20-0.04, the market's 0.09-0.02. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.09. Both ways now: no reading.
+**Bottom line (18:11 UK):** Mas Maghrib A Fes 1 Moghreb Tetouan 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.27-0.06, the market's 0.13-0.02. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.09. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (18:11 UK, minute 10)
+**Score:** Mas Maghrib A Fes 1 Moghreb Tetouan 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 38% (the price says 22%); Mas Maghrib A Fes high 28% (price 18%); Moghreb Tetouan high 9% (price 4%). Reading 36 seconds old.
+**Fair price v market:** Mas Maghrib A Fes 93% v 88%, draw 6% v 9%, Moghreb Tetouan 1% v 2%; over 1.5 goals 88% v 90%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Mas Maghrib A Fes 0.27, Moghreb Tetouan 0.06 (score 1-0; the market's prices summed to 0.13 and 0.02 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.53.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.09.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid -£6.33 a minute over the last 5 (-44 ticks, 3.85 to 10.50); a goal would have cost -£50.00. The goal side made £2.36 a minute in drift; a goal would have paid +£19.11. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- under 2.5 / over 2.5 goals: no goal paid -£3.55 a minute over the last 5 (-52 ticks, 2.00 to 3.10); a goal would have cost -£40.48. The goal side made £4.22 a minute in drift; a goal would have paid +£45.50. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 22%; we say 38%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 10' ? v 22% (1-0); 8' 38% v 22%; 10' 38% v 22%
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 10 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 36 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 27%, ABOVE the honest price's 22% (score feed 61 s old, stream 0 s old).
+- OTHER MARKETS (910): goal in 5 min 13% v the price's 11%; Over 4.5 drifted 7 ticks in 2 min; near line Over 1.5 -2 ticks; money 0.7x this game's normal over 5 min; correct score 1-0 -1 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (18:10 UK, minute 10)
 **Score:** Mas Maghrib A Fes 1 Moghreb Tetouan 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 181 seconds old); the price says 22% for the next 10 minutes.
 **Fair price v market:** Mas Maghrib A Fes 93% v 88%, draw 6% v 9%, Moghreb Tetouan 1% v 2%; over 1.5 goals 88% v 90%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Mas Maghrib A Fes 0.20, Moghreb Tetouan 0.04 (score 1-0; the market's prices summed to 0.09 and 0.02 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.53.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 0.5 goals: in 1.08, out won, +£0.09 (settled by Betfair). Game total +£0.09.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£6.48 a minute over the last 5 (-47 ticks, 3.70 to 10.50); a goal would have cost -£50.00. The goal side made £2.36 a minute in drift; a goal would have paid +£19.11. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 2.5 / over 2.5 goals: no goal paid -£3.81 a minute over the last 5 (-60 ticks, 1.92 to 3.10); a goal would have cost -£40.86. The goal side made £4.44 a minute in drift; a goal would have paid +£46.38. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 22%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 10 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 181 s old). NO TRADE: missing the goal reading (181 s old, must be under 180 s).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 29%, ABOVE the honest price's 22% (score feed 1 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 18% v the price's 11%; Over 4.5 drifted 35 ticks in 2 min; near line Over 1.5 -3 ticks; correct score 1-0 +203 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; shadow BOTH WAYS OUT of over 0.5 goals: in 1.08, out won, +£0.09 (settled by Betfair); GOAL 1 to Mas Maghrib A Fes: Mas Maghrib A Fes 1-0 Moghreb Tetouan (18:09 UK, minute 6)
 **Score:** Mas Maghrib A Fes 1 Moghreb Tetouan 0 (confirmed by Betfair's Correct Score and its goal-line markets)
