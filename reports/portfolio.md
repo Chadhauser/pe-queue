@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (4 d), Baseball (4 d), Rugby (union and league) (4 d).** **Idea cards past their date: FB-02 (Football), FB-03 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-14 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-21 (Football), FB-27 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Wed 23 Dec 2026 10:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Wed 23 Dec 2026 11:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,140.99 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -14,7 +14,7 @@ Making money at honest fills (paper): Horse racing +£120 in 6 d (182 bets, each
 - honest tests, last 7 days: 45
 - plans on paper: 34 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 69 of 30 on 5 days (Back Over 2.5 Early Trade First Goal)
-- money at honest fills (paper, flat, each bet once): -£366 in 6 d (308 bets, each once; not a monthly rate: under 20 days)
+- money at honest fills (paper, flat, each bet once): -£366 in 7 d (308 bets, each once; not a monthly rate: under 20 days)
 - days since anyone worked on it: 0 (2026-12-23, desk report)
 - ideas open: 74 (ideas/football.md)
 - next attempt due: 2026-12-20 (FB-27) **PAST ITS DATE: FB-02, FB-03, FB-05, FB-06, FB-07, FB-08, FB-14, FB-16, FB-18, FB-19, FB-21, FB-27, FB-40, FB-42, FB-L874-BackFavouriteTradeFirstG, FB-L874-HomeGains, FB-49, FB-50**
@@ -34,7 +34,7 @@ Making money at honest fills (paper): Horse racing +£120 in 6 d (182 bets, each
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-23
 
 **Greyhounds** · desk: MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
-- one-second days: 8 (from 2026-12-15)
+- one-second days: 9 (from 2026-12-15)
 - outside data paired: GB/IE 100%, overseas 94%
 - fair price / signal: calibrated: greyhounds beats 0/level 35/worse 54
 - honest tests, last 7 days: 2
