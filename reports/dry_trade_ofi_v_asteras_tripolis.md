@@ -4,28 +4,33 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:31 UK):** OFI 0 Asteras Tripolis 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.42-0.25, the market's 0.44-0.27. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.06. Both ways now: no trade: the price is fair.
+**Bottom line (15:33 UK):** OFI 0 Asteras Tripolis 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.43-0.26, the market's 0.46-0.28. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.06. Both ways now: goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (15:32 UK, minute 31)
+**Score:** OFI 0 Asteras Tripolis 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 23% (the price says 24%); OFI normal 15% (price 15%); Asteras Tripolis normal 8% (price 9%). Reading 78 seconds old.
+**Fair price v market:** OFI 17% v 19%, draw 27% v 29%, Asteras Tripolis 56% v 52%; over 1.5 goals 78% v 85%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** OFI 0.43, Asteras Tripolis 0.26 (score 0-1; the market's prices summed to 0.46 and 0.28 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: no sot numbers for this division. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.34.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of over 1.5 goals: in 1.18, out 1.17, +£0.32 (reading turned); rested an offer to back over 1.5 goals at 1.19, £50.00. Game total +£0.06.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.19 a minute over the last 5 (4 ticks, 7.40 to 6.60); a goal would have cost -£50.00. The goal side lost £0.17 a minute in drift; a goal would have paid +£8.33. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 17 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.64 a minute over the last 5 (7 ticks, 2.30 to 2.16); a goal would have cost -£32.58. The goal side lost £0.53 a minute in drift; a goal would have paid +£24.71. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than 18 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 19 times in 100; the market says 24%; we say 23%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 31' 23% v 24% (0-1)
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 31 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 79 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 25%, level with the honest price's 22% (score feed 12 s old, stream 0 s old).
+- OTHER MARKETS (910): goal in 5 min 12% v the price's 12%; Over 4.5 drifted 2 ticks in 2 min; near line Over 1.5 -1 ticks; money 0.8x this game's normal over 5 min; correct score 0-1 -1 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.18, out 1.17, +£0.32 (reading turned) (15:31 UK, minute 30)
 **Score:** OFI 0 Asteras Tripolis 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 23% (the price says 24%); OFI normal 15% (price 15%); Asteras Tripolis normal 8% (price 9%). Reading 77 seconds old.
 **Fair price v market:** OFI 17% v 22%, draw 27% v 31%, Asteras Tripolis 55% v 48%; over 1.5 goals 78% v 85%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** OFI 0.42, Asteras Tripolis 0.25 (score 0-1; the market's prices summed to 0.44 and 0.27 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: no sot numbers for this division. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.34.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** matched £42.41 backing over 1.5 goals at 1.18 (resting offer); out of over 1.5 goals: in 1.18, out 1.17, +£0.32 (reading turned). Game total +£0.06.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£0.53 a minute over the last 5 (2 ticks, 7.80 to 7.40); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£8.33. Break-even: the no-goal side if a goal comes less than 10 in 100 in 10 minutes, the goal side if more than always.
-- under 2.5 / over 2.5 goals: no goal paid +£0.26 a minute over the last 5 (3 ticks, 2.30 to 2.24); a goal would have cost -£34.46. The goal side lost £0.22 a minute in drift; a goal would have paid +£25.97. Break-even: the no-goal side if a goal comes less than 7 in 100 in 10 minutes, the goal side if more than 8 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 10 times in 100; the market says 24%; we say 23%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 30' 23% v 24% (0-1)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 30 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 77 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 23%, level with the honest price's 22% (score feed 23 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 12% v the price's 12%; Over 4.5 drifted 1 ticks in 2 min; near line Over 1.5 +1 ticks; money 1.5x this game's normal over 5 min; correct score 0-1 +0 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.18; BOTH WAYS goal side on -> no trade: the price is fair (15:31 UK, minute 30)
 **Score:** OFI 0 Asteras Tripolis 1 (confirmed by Betfair's Correct Score and its goal-line markets)
