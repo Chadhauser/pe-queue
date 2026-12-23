@@ -4,29 +4,39 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:14 UK):** Ajman Club 1 Al Wasl 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.79-1.93, the market's 1.06-2.63. The live trader: 1 positions on this game (0 counted, the rest watching only), +£13.04 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£4.12. Both ways now: goal side on.
+**Bottom line (17:15 UK):** Ajman Club 1 Al Wasl 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.81-1.96, the market's 1.08-2.66. The live trader: 1 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£4.12. Both ways now: no trade: the price is fair. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 27% against the market's 85%).
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 27% against the market's 85%; BOTH WAYS goal side on -> no trade: the price is fair (17:15 UK, minute 80)
+**Score:** Ajman Club 1 Al Wasl 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 27% against the market's 85%).
+**Goal signal, next 10 minutes:** total normal 32% (the price says 41%); Ajman Club normal 10% (price 12%); Al Wasl quiet 22% (price 28%). Reading 53 seconds old.
+**Fair price v market:** Ajman Club 10% v 12%, draw 63% v 53%, Al Wasl 27% v 85%; over 2.5 goals 41% v 53%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Ajman Club 0.81, Al Wasl 1.96 (score 1-1; the market's prices summed to 1.08 and 2.66 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.74.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** matched £50.00 backing over 2.5 goals at 1.85 (resting offer); open now -£3.75 at the real price. Game total -£4.12.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid -£4.01 a minute over the last 5 (-79 ticks, 1.27 to 2.12); a goal would have cost ?. The goal side made £10.45 a minute in drift; a goal would have paid +£73.50. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- the draw (back it / lay it): no goal paid -£8.10 a minute over the last 5 (-104 ticks, 2.18 to 11.50); a goal would have cost -£37.46 (reopened price from our fair price). The goal side made £6.49 a minute in drift; a goal would have paid +£36.82. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 41%; we say 32%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 31%, level with the honest price's 29% (score feed 62 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 14% v the price's 16%; Over 4.5 drifted 5 ticks in 2 min; near line Over 2.5 -11 ticks; money 3.2x this game's normal over 5 min; correct score 1-1 -4 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed over 2.5 goals at 1.85 (17:14 UK, minute 79)
+**Score:** Ajman Club 1 Al Wasl 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 34% (the price says 39%); Ajman Club normal 11% (price 12%); Al Wasl normal 23% (price 27%). Reading 55 seconds old.
+**Fair price v market:** Ajman Club 11% v 13%, draw 61% v 52%, Al Wasl 28% v 35%; over 2.5 goals 43% v 53%
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> goal side on; goal signal 34% crossed above the no-goal side's break-even (30%) (17:14 UK, minute 79)
 **Score:** Ajman Club 1 Al Wasl 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 34% (the price says 40%); Ajman Club normal 11% (price 12%); Al Wasl normal 23% (price 28%). Reading 41 seconds old.
 **Fair price v market:** Ajman Club 11% v 13%, draw 61% v 52%, Al Wasl 28% v 35%; over 2.5 goals 43% v 54%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Ajman Club 0.79, Al Wasl 1.93 (score 1-1; the market's prices summed to 1.06 and 2.63 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.74.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 2.5 goals at 2.38, £50.00; pulled the offer on under 2.5 goals at 2.38 (reading changed), nothing matched; rested an offer to back over 2.5 goals at 1.85, £50.00. Game total -£4.12.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£2.16 a minute over the last 5 (24 ticks, 2.66 to 2.18); a goal would have cost -£50.00. The goal side lost £1.30 a minute in drift; a goal would have paid +£29.89. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 30 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£0.82 a minute over the last 5 (10 ticks, 1.29 to 1.19); a goal would have cost -£20.41. The goal side lost £3.09 a minute in drift; a goal would have paid +£75.49. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- the draw (back it / lay it): no goal paid +£1.41 a minute over the last 5 (17 ticks, 2.22 to 1.94); a goal would have cost -£36.71 (reopened price from our fair price). The goal side lost £1.30 a minute in drift; a goal would have paid +£36.21. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 26 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 40%; we say 34%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 77' 29% v 40% (1-1)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 79 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 42 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 32%, level with the honest price's 29% (score feed 35 s old, stream 4 s old).
-- OTHER MARKETS (910): goal in 5 min 14% v the price's 16%; Over 4.5 drifted 8 ticks in 2 min; near line Over 2.5 -13 ticks; money 2.8x this game's normal over 5 min; correct score 1-1 -12 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (17:12 UK, minute 77)
 **Score:** Ajman Club 1 Al Wasl 1 (confirmed by Betfair's Correct Score and its goal-line markets)
