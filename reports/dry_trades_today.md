@@ -8,7 +8,7 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **CF America (W) 1-2 Monterrey (W) (goal pending)**, 67'. Expected goals ours 2.40 v market 3.07 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_cf_america_w_v_monterrey_w.md)
+- **CF America (W) 1-2 Monterrey (W) (goal pending)**, 68'. Expected goals ours 2.44 v market 3.11 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_cf_america_w_v_monterrey_w.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -16,4 +16,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Deportiva Alajuelense (W) v Sporting CR (W) (only £522 matched at kick-off (floor £2,000))
 
-_Rebuilt 03:37:28 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 03:37:40 UK on a change in any game. Plans and readings alone are kept apart and never added._
