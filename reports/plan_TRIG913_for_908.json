@@ -1,0 +1,44 @@
+{
+ "written": "23 Dec 2026, job 911/913",
+ "to": "908 forward book (fwd908) and 907 reading-led trader: PAPER, WATCH only, rule 39 caps",
+ "status": "NOT a 908 survivor (missed the check-day luck line, p 0.005 v ~0.001). Judged ONCE on locked 14-22 Dec: both versions up in both halves (8 trades each). Needs forward paper: 30 settled bets on 5+ days (rule 33).",
+ "rules": [
+  {
+   "name": "TRIG913-OU25-LAY-300",
+   "hash": "8c9b807e4c219e5dde83fd183ec3602af2ff04ec8035d4d55684becc6b483da5",
+   "ticket": "T20261223153652f08d5e",
+   "market": "Over/Under 2.5, Over selection",
+   "side": "LAY first, back out",
+   "time_limit_s": 300,
+   "stop": "5% of stake (908 states.STOP)",
+   "entry": "first second in a game (in play, match clock, 908 rules) when ALL: (1) money matched on Over 2.5 in the last 60 s > \u00a31,000 (908 vel level 2); (2) Over 2.5 mid price log move over 60 s is >= +2 sd of its OWN 60 s moves over the game's last 15 min (st911 om60 level 2: price DRIFTED unusually fast for this game); (3) pre-match favourite (shorter of home/away at the first in-play row) 1.5-2.2 (st911 fav level 1). No lay at 5.0+. Rule 38: every fact from data at that second.",
+   "locked_result": {
+    "trades": 8,
+    "per100": 13.48,
+    "t": 2.3,
+    "h1": 1.95,
+    "h2": 20.4
+   }
+  },
+  {
+   "name": "TRIG913-OU25-LAY-180",
+   "hash": "40c291e1a4a166f373022f1f2b84bf04077b18955acc4df156b1a843d48c5dfe",
+   "ticket": "T202612231536528cb853",
+   "market": "Over/Under 2.5, Over selection",
+   "side": "LAY first, back out",
+   "time_limit_s": 180,
+   "stop": "5% of stake (908 states.STOP)",
+   "entry": "first second in a game (in play, match clock, 908 rules) when ALL: (1) money matched on Over 2.5 in the last 60 s > \u00a31,000 (908 vel level 2); (2) Over 2.5 mid price log move over 60 s is >= +2 sd of its OWN 60 s moves over the game's last 15 min (st911 om60 level 2: price DRIFTED unusually fast for this game); (3) pre-match favourite (shorter of home/away at the first in-play row) 1.5-2.2 (st911 fav level 1). No lay at 5.0+. Rule 38: every fact from data at that second.",
+   "locked_result": {
+    "trades": 8,
+    "per100": 10.93,
+    "t": 5.5,
+    "h1": 9.21,
+    "h2": 11.96
+   }
+  }
+ ],
+ "code": "/root/pe-builder/eco911/st911.py (readings), judge913.py (rule + honest scoring), nightly913.py (nightly unseen record, cron 05:30, mechanic stale:eco913night)",
+ "rule39": "lay liability at ~2.4 is 1.4x stake: stake <= 1% bank / 1.4 (about \u00a38 on a \u00a31,139 bank)",
+ "capacity": "median \u00a364 on offer at entry; half of entries lost in the 5 s delay"
+}
