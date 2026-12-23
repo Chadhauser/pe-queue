@@ -1,4 +1,4 @@
-# The judgement, live on paper (rule 832), 23 Dec 2026 11:27 UTC
+# The judgement, live on paper (rule 832), 23 Dec 2026 11:58 UTC
 ## The split (job 838, rule 801): what won and lost, not the total
 
 4055 settled bets over 11 day(s), £10 paper each (lays £10 stake). Per £100 = £ per £100 at risk (lay = liability). Won = share of bets that made money on the live exit. £/month at £50 = the same bets at Peter's £50 cap (back: up to the money shown). Opposite side = the other runner backed (goals) or the other side of the draw, at the same second, held to the result.
