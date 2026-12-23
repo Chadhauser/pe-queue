@@ -4,33 +4,38 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:31 UK):** RSB Berkane 1 Widad Temara 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.22-0.31, the market's 1.68-0.41. The live trader: 4 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.50, both ways -£5.58. Both ways now: no-goal side on.
+**Bottom line (17:33 UK):** RSB Berkane 1 Widad Temara 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.27-0.32, the market's 1.73-0.42. The live trader: 6 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.50, both ways -£5.58. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow READINGS ALONE (rule 872) IN: backed under 2.5 goals at 2.18 (17:32 UK, minute 65)
+**Score:** RSB Berkane 1 Widad Temara 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 23% (the price says 24%); RSB Berkane normal 19% (price 19%); Widad Temara normal 4% (price 5%). Reading 83 seconds old.
+**Fair price v market:** RSB Berkane 37% v 42%, draw 55% v 51%, Widad Temara 8% v 6%; over 2.5 goals 49% v 54%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** RSB Berkane 1.25, Widad Temara 0.32 (score 1-1; the market's prices summed to 1.70 and 0.41 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.30.
+**What we did (the live trader's frozen plans, paper):** 17:30 Reading Led 872 (goal-line score): exit, Under 2.5 Goals, LAY, asked the best price on offer, got 2.36, stake £52.97, target {'pounds_after_commission': 2.5, 'per_stake': 50}, stop {"on": "the reading turns: Z back across; why: try 1: lay 52.97: filled; (watching only: not counted); 17:30 Reading Led 872: exit, Under 2.5 Goals, LAY, asked the best price on offer, got 2.36, stake £52.97, target {'pounds_after_commission': 2.5, 'per_stake': 50}, stop {"on": "the reading turns: Z back across; why: try 1: lay 52.97: filled; (watching only: not counted)
+**If you were trading this by hand, this is the moment and the price: GET OUT, LAY Under 2.5 Goals at 2.36 or better (Reading Led 872 (goal-line score), card: watch, paper only; why: try 1: lay 52.97: filled;); the instruction is 120 seconds old.**
+**If you were trading this by hand, this is the moment and the price: GET OUT, LAY Under 2.5 Goals at 2.36 or better (Reading Led 872, card: watch, paper only; why: try 1: lay 52.97: filled;); the instruction is 120 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 2.5 goals at 2.44, £50.00; pulled the offer on under 2.5 goals at 2.44 (reading changed), nothing matched; rested an offer to back under 2.5 goals at 2.30, £50.00; pulled the offer on under 2.5 goals at 2.30 (reading changed), nothing matched; rested an offer to back under 2.5 goals at 2.18, £50.00; matched £50.00 backing under 2.5 goals at 2.18 (resting offer); open now -£1.77 at the real price. Game total +£1.50.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now +£0.00 at the real price. Game total -£5.58.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£2.61 a minute over the last 5 (29 ticks, 2.76 to 2.18); a goal would have cost -£50.00. The goal side lost £1.41 a minute in drift; a goal would have paid +£28.91. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 33 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£0.95 a minute over the last 5 (12 ticks, 1.36 to 1.24); a goal would have cost -£18.81. The goal side lost £3.59 a minute in drift; a goal would have paid +£59.59. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 38 in 100.
+- the draw (back it / lay it): no goal paid +£1.52 a minute over the last 5 (16 ticks, 2.38 to 2.06); a goal would have cost -£39.65 (reopened price from our fair price). The goal side lost £1.72 a minute in drift; a goal would have paid +£39.12. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 24%; we say 23%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 63' 24% v 25% (1-1); 64' 23% v 25%; 65' 23% v 24%
+- **WHAT TO WATCH NOW:** 1-1 around minute 65: do NOT hold an Over 2.5 back to the end; a goalless 25 minutes costs the stake (lesson FB-L07: 27 of 74 games agreed, unclear). Facts: minute 65 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 83 s old).
+- **WHY (Reading Led 872 (goal-line score), +£0.00):** this plan trades its own frozen rule reading; no lesson rests on it yet.
+- **WHY (Reading Led 872, +£0.00):** this plan trades its own frozen rule reading; no lesson rests on it yet.
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 22%, level with the honest price's 22% (score feed 39 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 11% v the price's 12%; Over 4.5 drifted 6 ticks in 2 min; near line Over 2.5 -12 ticks; money 2.9x this game's normal over 5 min; correct score 1-1 -11 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: shadow READINGS ALONE (rule 872) OUT of under 2.5 goals: in 2.50, out 2.52, +£-0.00 (reading turned) (17:29 UK, minute 62)
 **Score:** RSB Berkane 1 Widad Temara 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 24% (the price says 26%); RSB Berkane normal 19% (price 21%); Widad Temara normal 4% (price 5%). Reading 66 seconds old.
 **Fair price v market:** RSB Berkane 40% v 48%, draw 52% v 45%, Widad Temara 8% v 6%; over 2.5 goals 52% v 60%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** RSB Berkane 1.18, Widad Temara 0.30 (score 1-1; the market's prices summed to 1.63 and 0.40 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.30.
-**What we did (the live trader's frozen plans, paper):** OPEN: Reading Led 872 (goal-line score) on Under 2.5 Goals, in at 2.50; now -£0.40 if closed at the real price; OPEN: Reading Led 872 on Under 2.5 Goals, in at 2.50; now -£0.40 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Under 2.5 Goals at 2.50 (Reading Led 872 (goal-line score), card: watch, paper only); the instruction is 9 seconds old.**
-**If you were trading this by hand, this is the moment and the price: BACK Under 2.5 Goals at 2.50 (Reading Led 872, card: watch, paper only); the instruction is 9 seconds old.**
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** matched £0.01 backing under 2.5 goals at 2.50 (resting offer); out of under 2.5 goals: in 2.50, out 2.52, -£0.00 (reading turned); rested an offer to back under 2.5 goals at 2.52, £50.00. Game total +£1.50.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now +£0.00 at the real price. Game total -£5.58.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£2.26 a minute over the last 5 (26 ticks, 3.10 to 2.52); a goal would have cost -£50.00. The goal side lost £1.02 a minute in drift; a goal would have paid +£24.50. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£0.75 a minute over the last 5 (10 ticks, 1.41 to 1.31); a goal would have cost -£22.02. The goal side lost £2.39 a minute in drift; a goal would have paid +£53.69. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- the draw (back it / lay it): no goal paid +£1.14 a minute over the last 5 (13 ticks, 2.50 to 2.24); a goal would have cost -£38.63 (reopened price from our fair price). The goal side lost £1.28 a minute in drift; a goal would have paid +£38.03. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 26%; we say 24%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** 1-1 around minute 65: do NOT hold an Over 2.5 back to the end; a goalless 25 minutes costs the stake (lesson FB-L07: 27 of 74 games agreed, unclear). Facts: minute 62 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 66 s old).
-- **WHY (Reading Led 872 (goal-line score), +£0.00):** this plan trades its own frozen rule reading; no lesson rests on it yet.
-- **WHY (Reading Led 872, +£0.00):** this plan trades its own frozen rule reading; no lesson rests on it yet.
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 24%, level with the honest price's 23% (score feed 20 s old, stream 2 s old).
-- OTHER MARKETS (910): goal in 5 min 12% v the price's 12%; Over 4.5 drifted 9 ticks in 2 min; near line Over 2.5 -10 ticks; money 4.6x this game's normal over 5 min; correct score 1-1 -12 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: shadow READINGS ALONE (rule 872) IN: backed under 2.5 goals at 2.50 (17:29 UK, minute 62)
 **Score:** RSB Berkane 1 Widad Temara 1 (confirmed by Betfair's Correct Score and its goal-line markets)
