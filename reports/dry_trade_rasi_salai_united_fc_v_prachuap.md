@@ -4,45 +4,32 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (12:40 UK):** Rasi Salai United FC 1 Prachuap 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.09-2.49. The live trader: 3 positions on this game (2 counted, the rest watching only), -£41.95 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (12:42 UK):** Rasi Salai United FC 2 Prachuap 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.11-2.54. The live trader: 3 positions on this game (2 counted, the rest watching only), -£21.65 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: the state of the game is back: readings and shadows resume (12:40 UK, minute 85)
-**Score:** Rasi Salai United FC 1 Prachuap 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 4540 seconds old); the price says 43% for the next 10 minutes.
-**Fair price v market:** Rasi Salai United FC 82% v 68%, draw 16% v 27%, Prachuap 2% v 6%; over 1.5 goals 26% v 43%
+### WHAT CHANGED: GOAL 2 to Rasi Salai United FC: Rasi Salai United FC 2-0 Prachuap (12:41 UK, minute 87)
+**Score:** Rasi Salai United FC 2 Prachuap 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 4631 seconds old); the price says 36% for the next 10 minutes.
+**Fair price v market:** Rasi Salai United FC 99% v 94%, draw 1% v 5%, Prachuap 0% v 1%; over 2.5 goals 19% v 36%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Rasi Salai United FC 0.00, Prachuap 0.00 (score 1-0; the market's prices summed to 1.09 and 2.49 over the same minutes)
+**Our expected goals:** Rasi Salai United FC 0.00, Prachuap 0.00 (score 2-0; the market's prices summed to 1.11 and 2.54 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.21.
 **What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.19; now no price if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.19; now no price if closed at the real price
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£7.26 a minute over the last 5 (83 ticks, 1.95 to 1.12); a goal would have cost +£3.79. The goal side lost £7.56 a minute in drift; a goal would have paid +£2.98. Break-even: the no-goal side if a goal comes less than always in 10 minutes, the goal side if more than 96 in 100.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 44%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 84' ? v 41% (1-0); 85' ? v 44%
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (4540 s old, must be under 180 s) (rule 38).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 1.78/1.81 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £229 at our resting price, £3 to take; should be 1.79 from the busy markets (behind by 1 steps).
-  - Correct score 2 - 0 (Rasi Salai United FC scores next): back/lay 11.00/17.00 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now +£184.22; gap 12 steps; money waiting £23 at our resting price, £41 to take; should be 14.56 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 1 (Prachuap scores next): back/lay 3.45/3.80 now, 1.01/2.00 5 minutes ago; one quiet minute -£4.74 per £50 backed; a goal now +£3.13; gap 7 steps; money waiting £3 at our resting price, £119 to take; should be 3.91 from the busy markets (behind by 6 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 28 placed, 11 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Goal Lines: back Over 2.5 at 9.40: +£1.66 on £26 (+6.5p per £1), quiet minute -, gap 4 steps, money £26, implied 8.67**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 9.60: +£0.78 on £9 (+8.7p per £1), quiet minute -£7.74, gap 2 steps, money £9, implied 8.67**
-    - **Correct Score: back 1 - 3 at 120.00: +£0.41 on £8 (+4.9p per £1), quiet minute +£20.86, gap 19 steps, money £8, implied 112.09**
-    - **Over/Under 3.5 Goals: lay Under 3.5 Goals at 1.02: +£0.06 on £50 (+0.1p per £1), quiet minute -£1.09, gap 1 steps, money £366, implied 1.02**
-    - Match Odds: back Prachuap at 14.50: -£0.02 on £4 (-0.7p per £1), quiet minute -£8.18, gap 4 steps, money £4, implied 14.32
-    - Match Odds and Over/Under 2.5 Goals: back Draw/Over 2.5 Goals at 140.00: -£0.02 on £4 (-0.6p per £1), quiet minute -, gap 35 steps, money £4, implied 137.99
-    - Both teams to Score?: lay Yes at 2.80: -£0.04 on £1 (-4.0p per £1), quiet minute -, gap 16 steps, money £1, implied 2.73
-    - Over/Under 1.5 Goals: back Over 1.5 Goals at 2.24: -£0.13 on £5 (-2.5p per £1), quiet minute -, gap 3 steps, money £5, implied 2.27
-    - Prachuap +2: back Prachuap +2 at 1.06: -£0.21 on £10 (-2.1p per £1), quiet minute +£8,652.70, gap 6 steps, money £10, implied 1.08
-    - Asian Handicap: back Rasi Salai United FC -1.5 at 10.35: -£0.24 on £1 (-23.7p per £1), quiet minute -, gap 33 steps, money £1, implied 13.32
-    - Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.01: -£0.35 on £50 (-0.7p per £1), quiet minute -, gap - steps, money £232, implied 1.00
-    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.48 on £50 (-1.0p per £1), quiet minute -, gap - steps, money £168, implied 1.00
-  - Break-even, back Draw (Prachuap +1): pays if a goal comes less than 100 in 100; the market says 11 in 100; we say -.
-  - Break-even, lay Draw (Prachuap +1): pays if a goal comes more than -; the market says 11 in 100; we say -.
+- under 2.5 / over 2.5 goals: no goal paid +£1.65 a minute over the last 5 (26 ticks, 1.80 to 1.54); a goal would have cost ?. The goal side made £22.33 a minute in drift; a goal would have paid +£147.00. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 43%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 86' ? v 43% (1-0) goal pending
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (4631 s old, must be under 180 s) (rule 38).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 24 open, 2 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
-- 910 READINGS: no reading (last one 30 s old, limit 15 s).
+- 910 READINGS: no reading (last one 22 s old, limit 15 s).
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume (12:40 UK, minute 85)
+**Score:** Rasi Salai United FC 1 Prachuap 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 4540 seconds old); the price says 43% for the next 10 minutes.
+**Fair price v market:** Rasi Salai United FC 82% v 68%, draw 16% v 27%, Prachuap 2% v 6%; over 1.5 goals 26% v 43%
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 79% against the market's 62% (12:39 UK, minute 84)
 **Score:** Rasi Salai United FC 1 Prachuap 0 (confirmed by Betfair's Correct Score and its goal-line markets)
