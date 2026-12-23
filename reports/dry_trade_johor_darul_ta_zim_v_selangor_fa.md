@@ -4,11 +4,11 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:02 UK):** Johor Darul Ta'zim 2 Selangor FA 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.77-0.42. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 1-0 (+1 side unknown), it is 2-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 28 to 29 are void.
+**Bottom line (13:07 UK):** Johor Darul Ta'zim 2 Selangor FA 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.77-0.42. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 1-0 (+1 side unknown), it is 2-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 28 to 29 are void.
 
-### WHAT CHANGED: HALF-TIME Johor Darul Ta'zim 2-0 Selangor FA (13:02 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:07 UK, minute 45)
 **Score:** Johor Darul Ta'zim 2 Selangor FA 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 388 seconds old); the price says 39% for the next 10 minutes.
+**Goal signal:** no fresh reading for this game (newest 284 seconds old); the price says 39% for the next 10 minutes.
 **Fair price v market:** Johor Darul Ta'zim 99% v 98%, draw 1% v 2%, Selangor FA 0% v 0%; over 2.5 goals 95% v 91%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Johor Darul Ta'zim 0.00, Selangor FA 0.00 (score 2-0; the market's prices summed to 1.77 and 0.42 over the same minutes)
@@ -20,10 +20,15 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 2.5 / over 2.5 goals: no goal paid +£2.13 a minute over the last 5 (5 ticks, 14.00 to 11.50); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£4.41. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 17 in 100.
 - under 3.5 / over 3.5 goals: no goal paid +£1.68 a minute over the last 5 (11 ticks, 3.75 to 3.20); a goal would have cost -£33.70. The goal side lost £0.67 a minute in drift; a goal would have paid +£12.92. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 34 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 39%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' ? v 48% (2-0); 45' ? v 39%; 46' ? v 41%
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (389 s old, must be under 180 s) (rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' ? v 39% (2-0)
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 330 of 436 games agreed, strong). Facts: minute 45 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 285 s old). NO TRADE: missing the goal reading (285 s old, must be under 180 s).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 99 s old, limit 15 s).
+- 910 READINGS: no reading (last one 30 s old, limit 15 s).
+
+### WHAT CHANGED: HALF-TIME Johor Darul Ta'zim 2-0 Selangor FA (13:02 UK, minute 45)
+**Score:** Johor Darul Ta'zim 2 Selangor FA 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 388 seconds old); the price says 39% for the next 10 minutes.
+**Fair price v market:** Johor Darul Ta'zim 99% v 98%, draw 1% v 2%, Selangor FA 0% v 0%; over 2.5 goals 95% v 91%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (12:59 UK, minute 45)
 **Score:** Johor Darul Ta'zim 2 Selangor FA 0 (confirmed by Betfair's Correct Score and its goal-line markets)
