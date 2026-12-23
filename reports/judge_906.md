@@ -32,7 +32,7 @@ Must-haves that do not apply: "back-test again every night" (a judge-once run ma
   - In real mode, a refused lay keeps its runner taken.
   - All of these are stricter only.
 - **Tests:**
-  - 8 new intake tests (a41-a48) all fail on the old code (39 passed, 9 failed) and pass on the new code (48/48).
+  - 8 new intake tests (a41-a48) all fail on the old code (39 passed, 9 failed) and pass on the new code (48/48 at lower load). At load 78 (13:50 UTC) 1-2 different tests fail each run: the intake refuses on its own 0.5 s rule because one step took 0.65-1.06 s on the overloaded box, a timing artefact, not the logic.
   - The new placer tests fail on the old code. All 42 placer t10 tests pass, including both side-by-side tests showing the back sender behaves the same, old against new.
   - 0 network calls in the tests.
 - **Hashes for you to approve:**
