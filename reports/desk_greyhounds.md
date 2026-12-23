@@ -1,5 +1,3 @@
-MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
-
 Greyhounds, 23 Dec 2026: nothing live, £0 a month; on 2,524 dog races (29 Nov-13 Dec) at real prices the bot money at second :00 moves the price about 2% and does NOT give it back, so fading it lost 6 per £100 on both halves (tried both sides and two burst sizes; it becomes a follow-the-burst test with resting offers by 28 Dec), and the win-leads-place trade only showed a profit because five winners never got out before the off.
 Must-haves: "in play" does not apply (British and Irish dog markets are never turned in play, so every test is in the last 10 minutes before the off); no lays at 5.0 or longer; exchanges only.
 1. Data to trade: partly. Both entries come from what the market itself did that second (a burst of money, a jump in the win price), not from a minute-and-price rule; form is not in either yet.
