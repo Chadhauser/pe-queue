@@ -1,4 +1,4 @@
-# Grid progress - Wednesday 23 December 2026, 03:07 UTC
+# Grid progress - Wednesday 23 December 2026, 04:07 UTC
 
 <!-- shortlist first: start -->
 **Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-23 03:06 UTC).
