@@ -4,11 +4,11 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:50 UK):** Portimonense 0 Lusitania Futebol Clube 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.28-0.35, the market's 0.58-0.63. The live trader: 2 positions on this game (0 counted, the rest watching only), +£4.78 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£2.56, both ways -£2.37. Both ways now: no-goal side on.
+**Bottom line (18:55 UK):** Portimonense 0 Lusitania Futebol Clube 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.28-0.35, the market's 0.58-0.63. The live trader: 2 positions on this game (0 counted, the rest watching only), +£4.78 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£2.56, both ways -£2.37. Both ways now: no-goal side on.
 
-### WHAT CHANGED: shadow READINGS ALONE (rule 872) OUT of under 0.5 goals: in 4.30, out 4.00, -£2.56 (target) (18:49 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:55 UK, minute 45)
 **Score:** Portimonense 0 Lusitania Futebol Clube 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 71 seconds old); the price says 24% for the next 10 minutes.
+**Goal signal:** no fresh reading for this game (newest 62 seconds old); the price says 25% for the next 10 minutes.
 **Fair price v market:** Portimonense 26% v 27%, draw 44% v 40%, Lusitania Futebol Clube 29% v 33%; over 0.5 goals 66% v 75%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Portimonense 0.28, Lusitania Futebol Clube 0.35 (score 0-0; the market's prices summed to 0.58 and 0.63 over the same minutes)
@@ -22,9 +22,14 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - the draw (back it / lay it): no goal paid +£0.40 a minute over the last 5 (5 ticks, 2.58 to 2.48); a goal would have cost -£21.90 (reopened price from our fair price). The goal side lost £0.41 a minute in drift; a goal would have paid +£21.67. Break-even: the no-goal side if a goal comes less than 15 in 100 in 10 minutes, the goal side if more than 16 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 16 times in 100; the market says 24%; we say 5%. **NO-GOAL SIDE ON**
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (71 s old, must be under 180 s) (rule 38).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (63 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (half time or finished).
+
+### WHAT CHANGED: shadow READINGS ALONE (rule 872) OUT of under 0.5 goals: in 4.30, out 4.00, -£2.56 (target) (18:49 UK, minute 45)
+**Score:** Portimonense 0 Lusitania Futebol Clube 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 71 seconds old); the price says 24% for the next 10 minutes.
+**Fair price v market:** Portimonense 26% v 27%, draw 44% v 40%, Lusitania Futebol Clube 29% v 33%; over 0.5 goals 66% v 75%
 
 ### WHAT CHANGED: HALF-TIME Portimonense 0-0 Lusitania Futebol Clube; Reading Led 872 (goal-line score) OUT (more fill): LAY Under 0.5 Goals at 4.10 (watching only); Reading Led 872 OUT (more fill): LAY Under 0.5 Goals at 4.10 (watching only) (18:48 UK, minute 45)
 **Score:** Portimonense 0 Lusitania Futebol Clube 0 (confirmed by Betfair's Correct Score and its goal-line markets)
