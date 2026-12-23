@@ -1,4 +1,4 @@
-# Racing place lag, measuring step: DRY. Tue 22 Dec 2026. Real money £0: nothing is sent (dry only; the switch is Peter's).
+# Racing place lag, measuring step: DRY. Wed 23 Dec 2026. Real money £0: nothing is sent (dry only; the switch is Peter's).
 
 Signals handed over: 0. Would place: 0. Refused: 0. Stops: 0. Publish to would-send: median nan ms, 90th nan ms, worst nan ms.
 
