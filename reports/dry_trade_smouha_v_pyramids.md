@@ -4,7 +4,69 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:01 UK):** Smouha 0 Pyramids 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.38-1.03, the market's 0.58-2.48. The live trader: 8 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.46, both ways -£22.90. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 20:10 UK)
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 4 times; the shadows stood aside each time.
+**Final:** Smouha 0 Pyramids 0 (Betfair's Correct Score at the last look: 0-0). Goals at minutes: none.
+**Our expected goals v the score v the market:** ours 0.38-1.03 (total 1.41), the market's 0.58-2.48 (total 3.07), real goals 0-0 (0). Ours was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.11.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Smouha v Pyramids, Reading Led 872 (goal-line score), in 3.95, out 3.65, 2.9 min, +£0.00, market would take £21.99 (watching only, not counted)
+- Smouha v Pyramids, Reading Led 872, in 3.95, out 3.65, 2.9 min, +£0.00, market would take £21.99 (watching only, not counted)
+- Smouha v Pyramids, Reading Led 872 (goal-line score), in 2.7, out 2.62, 0.7 min, +£0.00, market would take £8.24 (watching only, not counted)
+- Smouha v Pyramids, Reading Led 872, in 2.7, out 2.62, 0.7 min, +£0.00, market would take £8.24 (watching only, not counted)
+- Smouha v Pyramids, Reading Led 872 (goal-line score), in 2.36, out 2.4, 1.8 min, +£0.00, market would take £202 (watching only, not counted)
+- Smouha v Pyramids, Reading Led 872, in 2.36, out 2.4, 1.8 min, +£0.00, market would take £202 (watching only, not counted)
+- Smouha v Pyramids, Reading Led 872 (goal-line score), in 2.2, out 2.08, 1.7 min, +£0.00, market would take £186 (watching only, not counted)
+- Smouha v Pyramids, Reading Led 872, in 2.2, out 2.08, 1.7 min, +£0.00, market would take £186 (watching only, not counted)
+- Smouha v Pyramids, readings alone, shadow: under 0.5 goals, in 4.0, out 3.75, 4.3 min, +£0.18 (not counted)
+- Smouha v Pyramids, readings alone, shadow: under 0.5 goals, in 2.36, out 2.42, 1.8 min, -£1.24 (not counted)
+- Smouha v Pyramids, readings alone, shadow: under 0.5 goals, in 1.78, out 1.49, 6.9 min, +£2.52 (not counted)
+- Smouha v Pyramids, both ways, shadow: over 0.5 goals, in 1.24, out 1.25, 1.1 min, -£0.40 (not counted)
+- Smouha v Pyramids, both ways, shadow: under 0.5 goals, in 4.0, out 3.75, 4.3 min, +£0.18 (not counted)
+- Smouha v Pyramids, both ways, shadow: over 0.5 goals, in 1.44, out 1.53, 5.4 min, -£3.68 (not counted)
+- Smouha v Pyramids, both ways, shadow: under 0.5 goals, in 2.88, out 3.3, 1.5 min, -£2.13 (not counted)
+- Smouha v Pyramids, both ways, shadow: over 0.5 goals, in 1.53, out 1.59, 1.9 min, -£1.99 (not counted)
+- Smouha v Pyramids, both ways, shadow: under 0.5 goals, in 2.72, out 2.96, 1.2 min, -£0.07 (not counted)
+- Smouha v Pyramids, both ways, shadow: over 0.5 goals, in 1.63, out 1.75, 2.1 min, -£3.43 (not counted)
+- Smouha v Pyramids, both ways, shadow: under 0.5 goals, in 2.38, out 2.42, 1.2 min, -£0.14 (not counted)
+- Smouha v Pyramids, both ways, shadow: over 0.5 goals, in 2.02, out 2.22, 2.1 min, -£4.51 (not counted)
+- Smouha v Pyramids, both ways, shadow: under 0.5 goals, in 1.78, out 1.66, 3.1 min, +£0.96 (not counted)
+- Smouha v Pyramids, both ways, shadow: under 0.5 goals, in 1.49, out 1.48, 1.1 min, +£0.33 (not counted)
+- Smouha v Pyramids, both ways, shadow: over 0.5 goals, in 3.6, out 4.6, 1.2 min, -£11.69 (not counted)
+- Smouha v Pyramids, both ways, shadow: under 0.5 goals, in 1.29, out 1.2, 3.6 min, +£3.67 (not counted)
+**THE STACK, this game:** all plans +£0.00 on paper (8 positions): counted +£0.00 (0), watching +£0.00 (8, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,154, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 5 minutes, a goal followed within 10 minutes in 0; quiet in 22 minutes, it stayed quiet for the next 10 in 22. Average 10-minute chance: ours 20%, the price's 22%.
+**Both ways:** minutes with the no-goal side on 23, the goal side on 20, the price fair 13, no reading 40. Shadow profit: no-goal side +£2.80, goal side -£25.70.
+**Peter's question, this game:** money one way (the no-goal side): the no-goal side +£2.80 in 23 minutes on, the goal side -£25.70 in 20 minutes on. What stood in the way: our reading was not below the no-goal break-even, so it was no better than the price; the gap between back and lay plus commission put the no-goal break-even under the market's own chance.
+**What lost, why, and what would have changed it:**
+- readings alone, shadow under 0.5 goals: -£1.24; why: reading turned. The other side would have made about +£1.24 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.40; why: reading turned. The other side would have made about +£0.40 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£3.68; why: side flipped. The other side would have made about +£3.68 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 0.5 goals: -£2.13; why: side flipped. The other side would have made about +£2.13 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£1.99; why: side flipped. The other side would have made about +£1.99 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 0.5 goals: -£0.07; why: side flipped. The other side would have made about +£0.07 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£3.43; why: side flipped. The other side would have made about +£3.43 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 0.5 goals: -£0.14; why: reading turned. The other side would have made about +£0.14 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£4.51; why: reading turned. The other side would have made about +£4.51 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£11.69; why: side flipped. The other side would have made about +£11.69 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT WATCH: the lost-state guard fired 4 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 9 shadow trade(s) were in and out inside 3 minutes and lost -£25.60: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 1.41, the market 3.07, the game had 0: ours was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 22 of 22 quiet minutes and the high reading was followed by a goal in 0 of 5; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 14% of the minutes; the shadows made +£1.46 (readings alone) and -£22.90 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 45': half-time at 0-0 (0-0). reading no band. Then: no goal in the next 45 minutes. (lesson FB-L01: 41 of 64 games agreed, holding)
+- 60': minute 60, level (0-0). reading NORMAL, goal in 10 minutes ours 22% v the price 25%. Then: no goal in the next 10 minutes.
+- 78': minute 78 (0-0). reading QUIET, goal in 10 minutes ours 19% v the price 21%. Then: no goal in the next 10 minutes. (lesson FB-L03: 149 of 243 games agreed, holding)
+- 71'-77': the longest quiet spell (7 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 330 of 436 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (20:11 UK):** Smouha 0 Pyramids 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.38-1.03, the market's 0.58-2.48. The live trader: 8 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£1.46, both ways -£22.90. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (20:01 UK, minute 98)
 **Score:** Smouha 0 Pyramids 0 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +74,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Smouha 0% v ?, draw 100% v ?, Pyramids 0% v ?; over 0.5 goals 0% v ?
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Smouha 0.38, Pyramids 1.03 (score 0-0; the market's prices summed to 0.58 and 2.48 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.11.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£1.46.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£22.90.
