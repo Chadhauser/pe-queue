@@ -4,24 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:40 UK):** Al Najma Club 0 Al-Saqer FC 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.87-0.87. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (13:41 UK):** Al Najma Club 0 Al-Saqer FC 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.89-0.89. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: GOAL 3 to Al-Saqer FC: Al Najma Club 0-3 Al-Saqer FC (13:36 UK, minute 53)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:41 UK, minute 58)
 **Score:** Al Najma Club 0 Al-Saqer FC 3 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 1071 seconds old); the price says 29% for the next 10 minutes.
+**Goal signal:** no fresh reading for this game (newest 689 seconds old); the price says 29% for the next 10 minutes.
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Al Najma Club 0.00, Al-Saqer FC 0.00 (score 0-3; the market's prices summed to 0.80 and 0.80 over the same minutes)
+**Our expected goals:** Al Najma Club 0.00, Al-Saqer FC 0.00 (score 0-3; the market's prices summed to 0.89 and 0.89 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid -£5.60 a minute over the last 5 (-87 ticks, 1.85 to 4.20); a goal would have cost ?. The goal side made £6.56 a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 31%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 53' ? v 31% (0-2) goal pending
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1071 s old, must be under 180 s) (rule 38).
+- under 3.5 / over 3.5 goals: no goal paid +£2.49 a minute over the last 5 (15 ticks, 4.20 to 3.35); a goal would have cost -£50.00. The goal side lost £0.54 a minute in drift; a goal would have paid +£19.11. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 22 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£1.18 a minute over the last 5 (18 ticks, 1.67 to 1.49); a goal would have cost -£25.07. The goal side lost £1.52 a minute in drift; a goal would have paid +£44.33. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 25 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 33 times in 100; the market says 29%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 54' ? v 29% (0-3); 55' ? v 29%; 56' ? v 29%; 57' ? v 29%; 58' ? v 29%
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 330 of 436 games agreed, strong). Facts: minute 58 (Betfair clock, now); score 0-3 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 689 s old). NO TRADE: missing the goal reading (689 s old, must be under 180 s).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 1029 s old, limit 15 s).
+- 910 READINGS: no reading (last one 1340 s old, limit 15 s).
+
+### WHAT CHANGED: GOAL 3 to Al-Saqer FC: Al Najma Club 0-3 Al-Saqer FC (13:36 UK, minute 53)
+**Score:** Al Najma Club 0 Al-Saqer FC 3 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 1071 seconds old); the price says 29% for the next 10 minutes.
+**Form:** form book unreadable (AttributeError)
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:35 UK, minute 52)
 **Score:** Al Najma Club 0 Al-Saqer FC 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
