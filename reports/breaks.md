@@ -898,3 +898,21 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-23T03:40 BREAK: research session over the 3 GB memory line on 2026-12-22 (snapshot-bash-1797914776941-kgbi3x.sh, 4.39 GB): research must work in blocks under 2.5 GB (nightly email, 795)
 2026-12-23T04:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
 2026-12-23T05:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-23T06:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-23T07:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-23T08:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /tmp/old906/placer.py (line 54: Betfair operation in a URL); order-sending call in /tmp/planted906_placer.py (line 54: Betfair operation in a URL); /root/pe-real/placer.py changed since it was approved (sha256 208795a80b93 vs 6106b13067ba)
+2026-12-23T08:21 HEALED:  committed stray edits and pulled; pushed local commits;
+2026-12-23T09:01 BREAK: memory: only 1.9 GB free, under the 2 GB line (order 741 memory guard)
+2026-12-23T09:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /tmp/old906/placer.py (line 54: Betfair operation in a URL); order-sending call in /tmp/planted906_placer.py (line 54: Betfair operation in a URL); /root/pe-real/placer.py changed since it was approved (sha256 208795a80b93 vs 6106b13067ba)
+2026-12-23T09:21 HEALED:  pushed local commits;
+2026-12-23T10:02 BREAK: memory: only 1.1 GB free, under the 2 GB line (order 741 memory guard)
+2026-12-23T11:03 BREAK: memory: only 1.3 GB free, under the 2 GB line (order 741 memory guard)
+2026-12-23T12:03 BREAK: memory: only 1.7 GB free, under the 2 GB line (order 741 memory guard)
+2026-12-23T12:22 HEALED:  pushed local commits;
+2026-12-23T12:58 BREAK: placer (dry) stopped for the UK day 2026-12-23: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+2026-12-23T13:03 BREAK: memory: only 1.1 GB free, under the 2 GB line (order 741 memory guard)
+2026-12-23T13:23 HEALED:  pushed local commits;
+2026-12-23T14:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-23T15:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-23T16:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-23T16:22 BREAK: racing silent 6 hours on stream_ticks;
