@@ -4,29 +4,34 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:03 UK):** Arbroath 0 Inverness CT 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.54-0.80, the market's 0.72-1.17. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£18.98. Both ways now: no-goal side on.
+**Bottom line (21:03 UK):** Arbroath 0 Inverness CT 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.55-0.82, the market's 0.73-1.19. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£18.98. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of under 0.5 goals: in 1.81, out 1.81, +£0.00 (reading turned); BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 24% crossed above the no-goal side's break-even (24%) (21:03 UK, minute 77)
+**Score:** Arbroath 0 Inverness CT 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 24% (the price says 29%); Arbroath normal 11% (price 11%); Inverness CT quiet 13% (price 18%). Reading 22 seconds old.
+**Fair price v market:** Arbroath 13% v 14%, draw 66% v 61%, Inverness CT 21% v 24%; over 0.5 goals 37% v 44%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Arbroath 0.55, Inverness CT 0.82 (score 0-0; the market's prices summed to 0.73 and 1.19 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Arbroath 0.76, Inverness CT 1.13, total 1.88 (ratings to 2026-12-21, 210+ games each); rest of game from minute 76: 0.41; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.76.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** matched £50.00 backing under 0.5 goals at 1.81 (resting offer); out of under 0.5 goals: in 1.81, out 1.81, +£0.00 (reading turned). Game total -£18.98.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.57 a minute over the last 5 (24 ticks, 2.10 to 1.81); a goal would have cost -£50.00. The goal side lost £1.62 a minute in drift; a goal would have paid +£44.59. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.61 a minute over the last 5 (7 ticks, 1.19 to 1.12); a goal would have cost -£17.13. The goal side lost £3.40 a minute in drift; a goal would have paid +£92.84. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- the draw (back it / lay it): no goal paid +£1.00 a minute over the last 5 (17 ticks, 1.83 to 1.66); a goal would have cost -£37.73 (reopened price from our fair price). The goal side lost £1.03 a minute in drift; a goal would have paid +£37.04. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 22 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 24 times in 100; the market says 29%; we say 24%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 77' 24% v 29% (0-0)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 77 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 22 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 24%, BELOW the honest price's 29% (score feed 45 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 14% v the price's 16%; Over 3.5 drifted 5 ticks in 2 min; near line Over 0.5 -8 ticks; money 1.2x this game's normal over 5 min; correct score 0-0 -11 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed under 0.5 goals at 1.81 (21:03 UK, minute 76)
 **Score:** Arbroath 0 Inverness CT 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 24% (the price says 28%); Arbroath normal 11% (price 11%); Inverness CT quiet 13% (price 18%). Reading 49 seconds old.
 **Fair price v market:** Arbroath 13% v 15%, draw 65% v 60%, Inverness CT 22% v 24%; over 0.5 goals 39% v 45%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Arbroath 0.54, Inverness CT 0.80 (score 0-0; the market's prices summed to 0.72 and 1.17 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Arbroath 0.76, Inverness CT 1.13, total 1.88 (ratings to 2026-12-21, 210+ games each); rest of game from minute 76: 0.41; chances so far: no live stats feed for this game. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.76.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** pulled the offer on under 0.5 goals at 1.85 (reading changed), nothing matched. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 0.5 goals at 1.85 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 1.81, £50.00; matched £50.00 backing under 0.5 goals at 1.81 (resting offer); open now -£0.27 at the real price. Game total -£18.98.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.79 a minute over the last 5 (26 ticks, 2.14 to 1.81); a goal would have cost -£50.00. The goal side lost £1.59 a minute in drift; a goal would have paid +£44.10. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.70 a minute over the last 5 (8 ticks, 1.20 to 1.12); a goal would have cost -£16.85. The goal side lost £3.47 a minute in drift; a goal would have paid +£89.76. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 28 in 100.
-- the draw (back it / lay it): no goal paid +£0.99 a minute over the last 5 (17 ticks, 1.85 to 1.68); a goal would have cost -£37.14 (reopened price from our fair price). The goal side lost £1.02 a minute in drift; a goal would have paid +£36.54. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 22 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 28%; we say 24%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 76' 24% v 28% (0-0)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 76 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 49 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 25%, BELOW the honest price's 29% (score feed 11 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 13% v the price's 16%; Over 4.5 still 0 ticks in 2 min; near line Over 0.5 -8 ticks; money 1.1x this game's normal over 5 min; correct score 0-0 -11 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 25% crossed below the no-goal side's break-even (30%) (21:02 UK, minute 75)
 **Score:** Arbroath 0 Inverness CT 0 (confirmed by Betfair's Correct Score and its goal-line markets)
