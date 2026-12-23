@@ -4,28 +4,33 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:29 UK):** Uthai Thani 1 Buriram Utd 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.85-1.89. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (13:30 UK):** Uthai Thani 1 Buriram Utd 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.87-1.92. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:25 UK, minute 70)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:30 UK, minute 75)
 **Score:** Uthai Thani 1 Buriram Utd 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 928 seconds old); the price says 36% for the next 10 minutes.
-**Fair price v market:** Uthai Thani 14% v 14%, draw 53% v 43%, Buriram Utd 34% v 43%; over 2.5 goals 53% v 65%
+**Goal signal:** no fresh reading for this game (newest 743 seconds old); the price says 36% for the next 10 minutes.
+**Fair price v market:** Uthai Thani 12% v 13%, draw 59% v 49%, Buriram Utd 29% v 38%; over 2.5 goals 45% v 57%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Uthai Thani 0.00, Buriram Utd 0.00 (score 1-1; the market's prices summed to 0.80 and 1.77 over the same minutes)
+**Our expected goals:** Uthai Thani 0.00, Buriram Utd 0.00 (score 1-1; the market's prices summed to 0.87 and 1.92 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.09.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£1.71 a minute over the last 5 (11 ticks, 3.50 to 2.98); a goal would have cost -£50.00. The goal side lost £0.53 a minute in drift; a goal would have paid +£21.07. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 20 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£0.94 a minute over the last 5 (13 ticks, 1.49 to 1.36); a goal would have cost -£25.00. The goal side lost £1.75 a minute in drift; a goal would have paid +£58.09. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 23 in 100.
-- the draw (back it / lay it): no goal paid +£0.91 a minute over the last 5 (11 ticks, 2.60 to 2.38); a goal would have cost -£12.90 (reopened price from our fair price). The goal side lost £1.03 a minute in drift; a goal would have paid +£13.20. Break-even: the no-goal side if a goal comes less than 41 in 100 in 10 minutes, the goal side if more than 44 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 38%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 66' ? v 36% (1-1); 67' ? v 36%; 68' ? v 36%; 69' ? v 37%; 70' ? v 38%
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 330 of 436 games agreed, strong). Facts: minute 70 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 928 s old). NO TRADE: missing the goal reading (928 s old, must be under 180 s).
+- under 2.5 / over 2.5 goals: no goal paid +£2.47 a minute over the last 5 (30 ticks, 2.98 to 2.38); a goal would have cost -£50.00. The goal side lost £1.42 a minute in drift; a goal would have paid +£24.99. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 36 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£1.04 a minute over the last 5 (13 ticks, 1.36 to 1.23); a goal would have cost -£21.43. The goal side lost £3.31 a minute in drift; a goal would have paid +£60.97. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- the draw (back it / lay it): no goal paid +£1.41 a minute over the last 5 (15 ticks, 2.38 to 2.08); a goal would have cost -£19.04 (reopened price from our fair price). The goal side lost £1.36 a minute in drift; a goal would have paid +£19.17. Break-even: the no-goal side if a goal comes less than 43 in 100 in 10 minutes, the goal side if more than 41 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 33 times in 100; the market says 37%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 71' ? v 36% (1-1); 72' ? v 35%; 73' ? v 36%; 74' ? v 36%; 75' ? v 37%
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 330 of 436 games agreed, strong). Facts: minute 75 (Betfair clock, now); score 1-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 744 s old). NO TRADE: missing the goal reading (744 s old, must be under 180 s).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): the one-second stream for this game is 156 s old: no per-second reading (the minute signal still stands).
+- GOAL SIGNAL EVERY SECOND (910): the one-second stream for this game is 87 s old: no per-second reading (the minute signal still stands).
 - OTHER MARKETS (910): no reading (it needs the one-second stream).
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:25 UK, minute 70)
+**Score:** Uthai Thani 1 Buriram Utd 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 928 seconds old); the price says 36% for the next 10 minutes.
+**Fair price v market:** Uthai Thani 14% v 14%, draw 53% v 43%, Buriram Utd 34% v 43%; over 2.5 goals 53% v 65%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:20 UK, minute 65)
 **Score:** Uthai Thani 1 Buriram Utd 1 (confirmed by Betfair's Correct Score and its goal-line markets)
