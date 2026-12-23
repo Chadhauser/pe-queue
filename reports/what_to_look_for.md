@@ -1,4 +1,4 @@
-# What to look for in a football game (rebuilt Tue 22 Dec 2026 23:30 UTC, every night)
+# What to look for in a football game (rebuilt Wed 23 Dec 2026 04:45 UTC, every night)
 PAPER ONLY. Plain words, from what our own records measured; every number is counted, none typed in. The first version (19 Dec 2026) rests on the trader's forward record since 13 Dec, the whole-game replay of 50 games on 5-9 Dec (days SEEN before the lock) and reports led_847, know_853 and past_848. Each game is different: league and team figures are only the starting point; what matters is what THIS game is doing against it, minute by minute. A lesson here is a habit to test with your eyes, not a promise; each one says how many games it rests on.
 **Before any trade (rule 38):** you must SEE the score, the minute and the price yourself, now. If the market is suspended and no goal is shown, something has happened that we cannot see (a red card, a check): no trade until it reopens and the score is clear.
 
