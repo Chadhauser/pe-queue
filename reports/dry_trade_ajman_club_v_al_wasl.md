@@ -4,7 +4,55 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:35 UK):** Ajman Club 2 Al Wasl 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.94-2.11, the market's 1.23-2.93. The live trader: 1 positions on this game (0 counted, the rest watching only), +£1.07 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£37.53. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 1-2 (+1 side unknown), it is 2-2; SCORE WAS WRONG HERE: readings and shadow trades from minute 90 to 90 are void.
+## FULL-TIME REVIEW (written by the program from its own log, 17:43 UK)
+**WHAT WAS WRONG:** the score on this page was wrong from minute 90 to minute 90 (17:32 to 17:33 UK, 1 minutes): we showed 1-2 (+1 side unknown), Betfair's Correct Score said 2-2. Readings in that stretch are void (the goal-line shadows read only the goal count and the goal signal's own score, which were right: their trades stand, job 884). Cause: the goal-line markets settle before the match odds move is measured, so the side was taken one goal late or not at all; fixed in job 882.
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 7 times; the shadows stood aside each time.
+**Final:** Ajman Club 2 Al Wasl 2 (Betfair's Correct Score at the last look: 2-2). Goals at minutes: 18 Ajman Club, 47 Al Wasl, 81 Al Wasl, 90 Ajman Club.
+**Our expected goals v the score v the market:** ours 0.94-2.11 (total 3.06), the market's 1.23-2.93 (total 4.16), real goals 2-2 (4). The market was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.74.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Ajman Club v Al Wasl, Reading Led 872, in 2.76, out 2.7, 0.8 min, +£1.07, market would take £159 (watching only, not counted)
+- Ajman Club v Al Wasl, both ways, shadow: under 1.5 goals, in 18.5, out 18.5, 3.6 min, +£0.00 (not counted)
+- Ajman Club v Al Wasl, both ways, shadow: over 1.5 goals, in 1.07, out 1.09, 3.1 min, -£0.92 (not counted)
+- Ajman Club v Al Wasl, both ways, shadow: over 1.5 goals, in 1.1, out 1.1, 2.0 min, +£0.00 (not counted)
+- Ajman Club v Al Wasl, both ways, shadow: over 1.5 goals, in 1.13, out won, 2.5 min, +£6.37 (not counted)
+- Ajman Club v Al Wasl, both ways, shadow: under 2.5 goals, in 5.1, out 5.3, 1.4 min, -£0.53 (not counted)
+- Ajman Club v Al Wasl, both ways, shadow: over 2.5 goals, in 1.31, out 1.33, 1.2 min, -£0.75 (not counted)
+- Ajman Club v Al Wasl, both ways, shadow: over 2.5 goals, in 1.35, out 1.6, 11.2 min, -£8.29 (not counted)
+- Ajman Club v Al Wasl, both ways, shadow: over 2.5 goals, in 1.85, out won, 2.6 min, +£41.65 (not counted)
+**THE STACK, this game:** all plans +£1.07 on paper (1 positions): counted +£0.00 (0), watching +£1.07 (1, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,154, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 45 minutes, a goal followed within 10 minutes in 12; quiet in 5 minutes, it stayed quiet for the next 10 in 4. Average 10-minute chance: ours 30%, the price's 34%.
+**Both ways:** minutes with the no-goal side on 26, the goal side on 18, the price fair 25, no reading 10. Shadow profit: no-goal side -£0.53, goal side +£38.06.
+**Peter's question, this game:** money one way (the goal side): the no-goal side -£0.53 in 26 minutes on, the goal side +£38.06 in 18 minutes on. What stood in the way: our reading was not below the no-goal break-even, so it was no better than the price; the gap between back and lay plus commission put the no-goal break-even under the market's own chance.
+**What lost, why, and what would have changed it:**
+- both ways, shadow over 1.5 goals: -£0.92; why: side flipped. The other side would have made about +£0.92 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 2.5 goals: -£0.53; why: reading turned. The other side would have made about +£0.53 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 2.5 goals: -£0.75; why: side flipped. The other side would have made about +£0.75 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 2.5 goals: -£8.29; why: reading turned. The other side would have made about +£8.29 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT (fixed by job 882): the score was wrong from minute 90 to 90 (we showed 1-2 (+1 side unknown), it was 2-2).
+- FAULT WATCH: the lost-state guard fired 7 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 2 shadow trade(s) were in and out inside 3 minutes and lost -£1.28: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+- IDEA TO TEST (873, by 22 Dec 2026): 1 under(s) backed above 10.0, +£0.00: does a quiet minute pay for the goal that loses the stake, over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 3.06, the market 4.16, the game had 4: the market was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 4 of 5 quiet minutes and the high reading was followed by a goal in 12 of 45; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 32% of the minutes; the shadows made +£0.00 (readings alone) and +£37.53 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 18': GOAL, Ajman Club. Just before it: reading HIGH, goal in 10 minutes ours 31% v the price 33%.
+- 47': GOAL, Al Wasl. Just before it: reading HIGH, goal in 10 minutes ours 35% v the price 38%.
+- 81': GOAL, Al Wasl. Just before it: reading NORMAL, goal in 10 minutes ours 32% v the price 41%.
+- 90': GOAL, Ajman Club. Just before it: reading NORMAL, goal in 10 minutes ours 21% v the price 22%.
+- 65': minute 65 at 1-1 (1-1). reading NORMAL, goal in 10 minutes ours 33% v the price 36%. Then: no goal in the next 10 minutes. (lesson FB-L07: 27 of 74 games agreed, unclear)
+- 60': minute 60, level (1-1). reading HIGH, goal in 10 minutes ours 31% v the price 35%. Then: no goal in the next 10 minutes.
+- 78': minute 78 (1-1). reading NORMAL, goal in 10 minutes ours 29% v the price 40%. Then: a goal came at 81' (Al Wasl). (lesson FB-L03: 149 of 243 games agreed, holding)
+- 43'-45': the longest quiet spell (3 minutes). A watcher sees little happening; the readings said QUIET. Then: a goal came at 47' (Al Wasl). (lesson FB-L05: 330 of 436 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (17:43 UK):** Ajman Club 2 Al Wasl 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.94-2.11, the market's 1.23-2.93. The live trader: 1 positions on this game (0 counted, the rest watching only), +£1.07 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£37.53. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 1-2 (+1 side unknown), it is 2-2; SCORE WAS WRONG HERE: readings and shadow trades from minute 90 to 90 are void.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (17:35 UK, minute 98)
 **Score:** Ajman Club 2 Al Wasl 2 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +60,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Ajman Club 0% v ?, draw 100% v ?, Al Wasl 0% v ?; over 4.5 goals 0% v ?
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Ajman Club 0.94, Al Wasl 2.11 (score 2-2; the market's prices summed to 1.23 and 2.93 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.74.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£37.53.
