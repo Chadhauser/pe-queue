@@ -4,7 +4,61 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:38 UK):** Ross Co 0 Montrose 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 2.30-0.22, the market's 3.43-0.43. The live trader: 6 positions on this game (3 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£4.99, both ways -£1.81. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 21:45 UK)
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 1 times; the shadows stood aside each time.
+**Final:** Ross Co 0 Montrose 0 (Betfair's Correct Score at the last look: 0-0). Goals at minutes: none.
+**Our expected goals v the score v the market:** ours 2.30-0.22 (total 2.52), the market's 3.43-0.43 (total 3.86), real goals 0-0 (0). Ours was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.04.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Ross Co v Montrose, Staged First Goal, in 1.18, out 3.05, 80.3 min, -£10.07, market would take £398
+- Ross Co v Montrose, Half-Time 0-0 Over 0.5 and 1.5, in 1.11, out held to the result (plan rule), None min, -£50.00, market would take £137
+- Ross Co v Montrose, Late Goal 78, in 1.89, out held to the result (plan rule), None min, -£25.00, market would take £223 (watching only, not counted)
+- Ross Co v Montrose, Half-Time 0-0 Over 0.5 and 1.5 (10k floor), in 1.11, out held to the result (plan rule), None min, -£50.00, market would take £137
+- Ross Co v Montrose, Reading Led 872 (goal-line score), in 2.1, out 2.06, 1.2 min, +£0.95, market would take £104 (watching only, not counted)
+- Ross Co v Montrose, Reading Led 872, in 2.1, out 2.06, 1.2 min, +£0.95, market would take £104 (watching only, not counted)
+- Ross Co v Montrose, readings alone, shadow: under 0.5 goals, in 2.72, out 2.56, 1.5 min, +£3.06 (not counted)
+- Ross Co v Montrose, readings alone, shadow: under 0.5 goals, in 2.22, out 2.06, 2.7 min, +£1.93 (not counted)
+- Ross Co v Montrose, both ways, shadow: over 0.5 goals, in 1.06, out 1.07, 1.1 min, -£0.47 (not counted)
+- Ross Co v Montrose, both ways, shadow: under 0.5 goals, in 10.5, out 10.5, 14.8 min, +£-0.00 (not counted)
+- Ross Co v Montrose, both ways, shadow: over 0.5 goals, in 1.15, out 1.16, 0.8 min, -£0.43 (not counted)
+- Ross Co v Montrose, both ways, shadow: over 0.5 goals, in 1.27, out 1.35, 3.3 min, -£3.33 (not counted)
+- Ross Co v Montrose, both ways, shadow: under 0.5 goals, in 3.1, out 2.12, 7.4 min, +£14.75 (not counted)
+- Ross Co v Montrose, both ways, shadow: over 0.5 goals, in 2.22, out 2.46, 3.2 min, -£12.33 (not counted)
+**THE STACK, this game:** all plans -£133.17 on paper (6 positions): counted -£110.07 (3), watching -£23.10 (3, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** -£110.07; in the paper bank: -£18.50 on 2 settled bets (bank £1,135, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 32 minutes, a goal followed within 10 minutes in 0; quiet in 4 minutes, it stayed quiet for the next 10 in 4. Average 10-minute chance: ours 31%, the price's 36%.
+**Both ways:** minutes with the no-goal side on 31, the goal side on 8, the price fair 22, no reading 22. Shadow profit: no-goal side +£14.75, goal side -£16.56.
+**Peter's question, this game:** money one way (the no-goal side): the no-goal side +£14.75 in 31 minutes on, the goal side -£16.56 in 8 minutes on. What stood in the way: nothing measurable in one game; the bet delay is inside the fills.
+**What lost, why, and what would have changed it:**
+- Staged First Goal : -£10.07; why: 3.05. The other side would have made about +£10.07 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Half-Time 0-0 Over 0.5 and 1.5 : -£50.00; why: held to the result (plan rule). The other side would have made about +£50.00 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Late Goal 78 : -£25.00; why: held to the result (plan rule). The other side would have made about +£25.00 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- Half-Time 0-0 Over 0.5 and 1.5 (10k floor) : -£50.00; why: held to the result (plan rule). The other side would have made about +£50.00 before costs; the plan is frozen; the debrief can propose a new frozen copy if the readings pointed against this entry.
+- both ways, shadow over 0.5 goals: -£0.47; why: reading turned. The other side would have made about +£0.47 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.43; why: reading turned. The other side would have made about +£0.43 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£3.33; why: side flipped. The other side would have made about +£3.33 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£12.33; why: reading turned. The other side would have made about +£12.33 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT WATCH: the lost-state guard fired 1 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 2 shadow trade(s) were in and out inside 3 minutes and lost -£0.90: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+- IDEA TO TEST (873, by 22 Dec 2026): 1 under(s) backed above 10.0, +£0.00: does a quiet minute pay for the goal that loses the stake, over every recorded game?
+- IDEA TO TEST (873, by 22 Dec 2026): Half-Time 0-0 Over 0.5 and 1.5 lost -£50.00 held to the result; the plan is frozen: would its target and stop have cut it, over every game it traded?
+- IDEA TO TEST (873, by 22 Dec 2026): Late Goal 78 lost -£25.00 held to the result; the plan is frozen: would its target and stop have cut it, over every game it traded?
+- IDEA TO TEST (873, by 22 Dec 2026): Half-Time 0-0 Over 0.5 and 1.5 (10k floor) lost -£50.00 held to the result; the plan is frozen: would its target and stop have cut it, over every game it traded?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 2.52, the market 3.86, the game had 0: ours was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 4 of 4 quiet minutes and the high reading was followed by a goal in 0 of 32; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 27% of the minutes; the shadows made +£4.99 (readings alone) and -£1.81 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 45': half-time at 0-0 (0-0). reading QUIET, goal in 10 minutes ours 7% v the price 37%. Then: no goal in the next 45 minutes. (lesson FB-L01: 41 of 64 games agreed, holding)
+- 60': minute 60, level (0-0). reading HIGH, goal in 10 minutes ours 35% v the price 39%. Then: no goal in the next 10 minutes.
+- 78': minute 78 (0-0). reading NORMAL, goal in 10 minutes ours 29% v the price 37%. Then: no goal in the next 10 minutes. (lesson FB-L03: 149 of 243 games agreed, holding)
+- 44'-45': the longest quiet spell (2 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 330 of 436 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (21:45 UK):** Ross Co 0 Montrose 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 2.30-0.22, the market's 3.43-0.43. The live trader: 6 positions on this game (3 counted, the rest watching only), -£133.17 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£4.99, both ways -£1.81. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (21:38 UK, minute 98)
 **Score:** Ross Co 0 Montrose 0 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +66,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Ross Co 0% v ?, draw 100% v ?, Montrose 0% v ?; over 0.5 goals 0% v ?
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Ross Co 2.30, Montrose 0.22 (score 0-0; the market's prices summed to 3.43 and 0.43 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.04.
 **What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.11; now no price if closed at the real price; OPEN: Late Goal 78 on Over 0.5 Goals, in at 1.89; now no price if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.11; now no price if closed at the real price
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£4.99.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£1.81.
