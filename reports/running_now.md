@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-23 11:27 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-23 12:54 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **M765-FB1**: £0 a month at £50 a bet, £0 uncapped; 9 of 100 forward paper orders, too early to read. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -199,3 +199,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 914 10:31 UTC 23 Dec: today made the full live dry day on the final code (last racing day before 26 Dec); session alive: 1 | 906B alive: 4 | REAL_MONEY_OFF present: yes | ON files: 0
 914 10:34 UTC 23 Dec: full live dry day (racing place lag £2 lay, DRY ONLY): intake pid 2826168 up since 22 Dec 19:54 UTC on the a40 code, tripwire on; first UK/IE race 11:35 UTC; switch waits on 906B; session alive: 1 | REAL_MONEY_OFF present: yes
 914 12:45 UTC 23 Dec: no UK/IE race on Betfair's list by 12:41 UTC and the card service lists 0 for the day (likely no UK/IE racing today; watching for an evening card); intake ready on the a40 code, 0 signals, 0 stops, 0 order calls; 21+22 Dec re-run on 906B's code: 0 disagreements (old 16+6); waiting on 906B; session alive: 1 | REAL_MONEY_OFF present: yes
+906B done: 13:45 UTC 23 Dec: placer and intake agree (22 Dec 0 disagreements, old 6; today 0), placer a3b2995c awaits Peter, NOTHING SWITCHED ON; LATE902 judged once, still running under keeper (interim FAIL-bound, t -0.03 on 10 lays), final to judge_906_final.md | REAL_MONEY_OFF present: yes
