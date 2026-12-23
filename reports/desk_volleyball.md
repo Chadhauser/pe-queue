@@ -1,5 +1,3 @@
-MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down)
-
 Volleyball: nothing live, £0 a month. Today's test ran on real recorded prices for the first time: the comeback reading's chance came in only 2 of 19 matches, so there was almost nothing to trade. Betfair lists no volleyball today (23 Dec). No goal signal was used, because volleyball has no goals; its stand-in is the comeback reading. No fair price is built yet, so the reading was measured against the market's own price. With no bets, the nightly re-test and the rule against laying at 5.0 or longer had nothing to act on.
 Who is on the other side: almost nobody. Mid-match the book has a sensible gap between back and lay only 0-31% of the time, with about £30-£100 at the best price. A sharp price move meets an empty book, not a wrong punter.
 1. Data to the trade? Yes. The 21 Dec reading decides the entry, and the plan was written before the run (/root/pe-sports/desk_volleyball/d1223/PREREG.md).
