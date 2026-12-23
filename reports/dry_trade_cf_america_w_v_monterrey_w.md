@@ -4,25 +4,30 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (03:13 UK):** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.97-0.54, the market's 1.34-0.62. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.60. Both ways now: no reading.
+**Bottom line (03:14 UK):** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.97-0.54, the market's 1.38-0.64. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.60. Both ways now: no reading.
 
-### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (03:09 UK, minute 47)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (03:14 UK, minute 52)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 32 seconds old); the price says 38% for the next 10 minutes.
-**Fair price v market:** CF America (W) 31% v 20%, draw 29% v 27%, Monterrey (W) 40% v 52%; over 3.5 goals 86% v 88%
+**Goal signal:** no fresh reading for this game (newest 34 seconds old); the price says 42% for the next 10 minutes.
+**Fair price v market:** CF America (W) 27% v 20%, draw 30% v 27%, Monterrey (W) 43% v 52%; over 3.5 goals 82% v 88%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** CF America (W) 0.97, Monterrey (W) 0.54 (score 1-2; the market's prices summed to 1.19 and 0.57 over the same minutes)
+**Our expected goals:** CF America (W) 0.97, Monterrey (W) 0.54 (score 1-2; the market's prices summed to 1.38 and 0.64 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.67.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.60.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid -£0.23 a minute over the last 5 (-1 ticks, 8.40 to 8.60); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£6.86. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 4.5 / over 4.5 goals: no goal paid +£0.08 a minute over the last 5 (1 ticks, 2.50 to 2.48); a goal would have cost -£35.47. The goal side lost £0.17 a minute in drift; a goal would have paid +£23.64. Break-even: the no-goal side if a goal comes less than 2 in 100 in 10 minutes, the goal side if more than 7 in 100.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 38%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (32 s old, must be under 180 s) (rule 38).
+- under 3.5 / over 3.5 goals: no goal paid -£0.23 a minute over the last 5 (-1 ticks, 8.60 to 8.80); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£6.86. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- under 4.5 / over 4.5 goals: no goal paid -£0.16 a minute over the last 5 (-2 ticks, 2.48 to 2.52); a goal would have cost -£35.91. The goal side made £0.06 a minute in drift; a goal would have paid +£24.93. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 42%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 47' ? v 38% (1-2); 48' ? v 39%; 49' ? v 40%; 50' ? v 41%; 51' ? v 41%
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (34 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (03:09 UK, minute 47)
+**Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 32 seconds old); the price says 38% for the next 10 minutes.
+**Fair price v market:** CF America (W) 31% v 20%, draw 29% v 27%, Monterrey (W) 40% v 52%; over 3.5 goals 86% v 88%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (03:04 UK, minute 45)
 **Score:** CF America (W) 1 Monterrey (W) 2 (confirmed by Betfair's Correct Score and its goal-line markets)
