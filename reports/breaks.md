@@ -864,3 +864,29 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 >>>>>>> Stashed changes
 2026-12-22T09:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
 2026-12-22T09:20 BREAK: queue cannot pull (fatal: Exiting because of an unresolved conflict.);
+2026-12-22T10:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-22T11:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-22T12:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-22T12:28 BREAK: placer (dry) stopped for the UK day 2026-12-22: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+2026-12-22T13:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-22T13:20 HEALED:  pushed local commits;
+2026-12-22T13:48 BREAK: place-lag measuring step (dry) stopped for 2026-12-22: could not write the row (InvalidTextRepresentation)
+2026-12-22T14:08 BREAK: place-lag measuring step (dry) stopped for 2026-12-22: could not write the row (InvalidTextRepresentation)
+2026-12-22T14:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-22T15:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-22T15:17 BREAK: place-lag measuring step (dry) stopped for 2026-12-22: could not write the row (InvalidTextRepresentation)
+2026-12-22T16:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-22T17:01 BREAK: place-lag measuring step (dry) stopped for 2026-12-22: could not write the row (InvalidTextRepresentation)
+2026-12-22T17:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-22T18:00 BREAK: place-lag measuring step (dry) stopped for 2026-12-22: could not write the row (InvalidTextRepresentation)
+2026-12-22T18:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-22T19:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-22T19:31 BREAK: place-lag measuring step (dry) stopped for 2026-12-22: could not write the row (InvalidTextRepresentation)
+2026-12-22T19:31 BREAK: place-lag measuring step (dry) stopped for 2026-12-22: could not write the row (InvalidTextRepresentation)
+2026-12-22T20:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-22T21:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-22T22:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-22T23:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-23T00:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-23T01:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
+2026-12-23T01:20 BREAK: tennis silent 6 hours on stream_ticks;
