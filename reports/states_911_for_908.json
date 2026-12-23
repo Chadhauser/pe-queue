@@ -1,0 +1,148 @@
+{
+ "written": "23 Dec 2026 by job 911",
+ "for_": "908 nightly tape search (rule 43)",
+ "verdict_911": "own scale NOT better than fixed on goals (same) or money (worse on backs); hand over as readings to keep scoring, not as plans",
+ "code": "/root/pe-builder/eco911/st911.py (build st/s_DAY.parquet = 908 rows + these columns); pass911.py shows how to run 908 pass908 on them",
+ "rule38": "every value uses only rows at or before that second; own baseline = the selection's own rows in [t-900 s, t-10 s], prior from choose days fading to nothing after 300 s of own rows",
+ "states": {
+  "om60": "1-min log mid move as z v own last 15 min: own down <= -2 / flat / own up >= 2",
+  "om300": "5-min log mid move as z v own last 15 min: same cuts",
+  "odep": "log money at best prices, z v own: thin <= -1.5 / normal / thick >= 1.5",
+  "ogap": "back-lay gap ticks, z v own: narrow <= -1.5 / normal / wide >= 1.5",
+  "ovel": "log money matched last 60 s (from cumulative tv), z v own: quiet <= -1 / normal / busy >= 2",
+  "fav": "pre-match favourite price at first in-play row: <=1.5 / 1.5-2.2 / >2.2",
+  "gexp": "Over 2.5 price at first in-play row: <1.8 / 1.8-2.3 / >2.3",
+  "gtype": "k-means k=4 on minutes 0-15 market behaviour (mo/ou noise, gap, depth, money), known from minute 15; centres in gtype"
+ },
+ "prior": {
+  "d60": [
+   -0.0028971320102274384,
+   0.038811696203177724,
+   190585
+  ],
+  "d300": [
+   -0.012690452350192803,
+   0.15893623020688746,
+   164804
+  ],
+  "dep": [
+   5.417621863003127,
+   1.4870987366052797,
+   202764
+  ],
+  "gap": [
+   3.424084156950938,
+   3.2639580032854694,
+   202764
+  ],
+  "vel": [
+   2.4970395566608232,
+   2.5951874354613045,
+   202112
+  ],
+  "_from": "choose days (every 4th of 2-29 Nov), every 3rd row"
+ },
+ "gtype": {
+  "games": 3848,
+  "centres_z": [
+   {
+    "mo_noise": 1.22,
+    "mo_gap": 0.06,
+    "mo_dep": -0.26,
+    "ou_noise": -0.05,
+    "ou_gap": -0.25,
+    "ou_dep": 0.08,
+    "vel": -0.11
+   },
+   {
+    "mo_noise": 0.07,
+    "mo_gap": 1.53,
+    "mo_dep": -1.05,
+    "ou_noise": 0.31,
+    "ou_gap": 1.47,
+    "ou_dep": -1.21,
+    "vel": -0.83
+   },
+   {
+    "mo_noise": -0.71,
+    "mo_gap": -0.26,
+    "mo_dep": -0.02,
+    "ou_noise": -0.06,
+    "ou_gap": -0.11,
+    "ou_dep": -0.04,
+    "vel": -0.31
+   },
+   {
+    "mo_noise": -0.32,
+    "mo_gap": -0.96,
+    "mo_dep": 1.4,
+    "ou_noise": -0.1,
+    "ou_gap": -0.82,
+    "ou_dep": 1.07,
+    "vel": 1.62
+   }
+  ],
+  "mu": {
+   "mo_noise": 0.21539995985920904,
+   "mo_gap": 0.037237912760863544,
+   "mo_dep": 5.447387026433142,
+   "ou_noise": 0.02553043798309956,
+   "ou_gap": 0.03547395860632057,
+   "ou_dep": 5.32910486677828,
+   "vel": 2.1111334011748095
+  },
+  "sd": {
+   "mo_noise": 0.20718099880901644,
+   "mo_gap": 0.0265104951486583,
+   "mo_dep": 1.0258744201018184,
+   "ou_noise": 0.027897277383484343,
+   "ou_gap": 0.024022197640822963,
+   "ou_dep": 0.8771737896233086,
+   "vel": 1.6568396043190161
+  },
+  "centres": [
+   [
+    1.2182054172790462,
+    0.05746048451995973,
+    -0.25974005652504883,
+    -0.050165881356546003,
+    -0.2538951986233674,
+    0.08128194885867436,
+    -0.11354555802182219
+   ],
+   [
+    0.07292119254119821,
+    1.5262871625480552,
+    -1.0541945779424686,
+    0.3146371357533978,
+    1.4682680773365062,
+    -1.2070079053600362,
+    -0.8340449236354244
+   ],
+   [
+    -0.7086997730806448,
+    -0.26288016382179313,
+    -0.018236945221433373,
+    -0.06109674821524313,
+    -0.10871048029135146,
+    -0.036515048367087154,
+    -0.3090880539970876
+   ],
+   [
+    -0.3214289527647817,
+    -0.9582113175669511,
+    1.3966444844097103,
+    -0.10430404981096611,
+    -0.8244306390033533,
+    1.0745345714519228,
+    1.6215900677595598
+   ]
+  ],
+  "plain": [
+   "A jumpy match odds",
+   "B thin and wide (small games)",
+   "C calm, average",
+   "D deep and busy (big games)"
+  ]
+ }
+}
