@@ -916,3 +916,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-23T15:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
 2026-12-23T16:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
 2026-12-23T16:22 BREAK: racing silent 6 hours on stream_ticks;
+2026-12-23T17:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-23T17:22 BREAK: racing silent 6 hours on stream_ticks;
