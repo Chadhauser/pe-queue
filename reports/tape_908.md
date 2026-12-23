@@ -2,7 +2,12 @@
 
 # The tape chooses the trades (908), Wed 23 Dec 2026. Started 08:17 UTC
 
-Status: BUILDING. The bottom line goes here once the first pass has run.
+Status at 08:55 UTC: BUILDING. The bottom line goes here once the first pass has run.
+- Tape pull: 26 of 42 unlocked days done (about 3.5 min a day; the server is busy, load 21 on 6 cores).
+- Known-answer tests: 20 of 20 pass (round-trip arithmetic, stop, the gap on a goal, settlement, rule 38 no look-ahead, rule 7, the luck line, the lock).
+- Smoke test on 5 days, end to end: 46,470 states and 464,700 tests in 35 s.
+- **Fault found and fixed before any result was used:** my first settlement read "line passed" from the tape. It was wrong on 12 to 20% of Over/Under markets: the recorder often writes no CLOSED row, so a goal read as "Over lost". That made late lays of Over look like +20 to +50 per £100. Settlement now comes only from Betfair's own result (rule 40): 617 of 617 agree on 3 Nov. Every day is being rebuilt.
+- 6 Nov is left out: the recovered file has no market list (8 of 305 markets can be named), so its games can't be put together.
 
 ## The plan, written before any data was read
 - **Unlocked tape:** 2 Nov to 13 Dec (42 days; 6 Nov is a partial file). **Locked (rule 35):** 14 to 23 Dec, read once only, with a ticket.
