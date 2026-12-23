@@ -4,77 +4,81 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (21:20 UK):** Stranraer 4 Annan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.54-0.59, the market's 0.47-0.21. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 2-3, it is 4-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 18 to 42 are void. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 100% against the market's 1%; our fair price for the away is 0% against the market's 92%).
+**Bottom line (21:22 UK):** Stranraer 1 Annan 4 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.59-0.60, the market's 0.47-0.21. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 4-1, it is 1-4; SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (21:20 UK, minute 77)
-**Score:** Stranraer 4 Annan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 100% against the market's 1%; our fair price for the away is 0% against the market's 92%).
-**Goal signal, next 10 minutes:** total high 29% (the price says ?); Stranraer no reading 22% (price ?); Annan no reading 7% (price ?). Reading 78 seconds old.
-**Fair price v market:** Stranraer 100% v 1%, draw 0% v 6%, Annan 0% v 92%
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; SCORE CORRECTED from Betfair's Correct Score: Stranraer 1-4 Annan (we showed 4-1); SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void (21:22 UK, minute 79)
+**Score:** Stranraer 1 Annan 4 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total high 29% (the price says ?); Stranraer no reading 22% (price ?); Annan no reading 7% (price ?). Reading 75 seconds old.
+**Fair price v market:** Stranraer 0% v 0%, draw 0% v 5%, Annan 100% v 95%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Stranraer 1.54, Annan 0.59 (score 4-1; the market's prices summed to 0.47 and 0.21 over the same minutes)
+**Our expected goals:** Stranraer 1.59, Annan 0.60 (score 1-4; the market's prices summed to 0.47 and 0.21 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.02.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 73' 31% v ? (4-1) goal pending; 74' 32% v ? goal pending; 75' 29% v ? goal pending; 76' 31% v ? goal pending; 77' 29% v ? goal pending
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 190 of 488 games agreed, weaker). Facts: minute 77 (Betfair clock, now); reading HIGH (goal signal, 78 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 79' 29% v ? (4-1) goal pending
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 149 of 243 games agreed, holding). Facts: minute 79 (Betfair clock, now); score 1-4 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 75 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - GOAL SIGNAL EVERY SECOND (910): no reading (no near goals line on the stream).
-- OTHER MARKETS (910): the price says - for a goal in 5 min; money 0.8x this game's normal over 5 min.
+- OTHER MARKETS (910): the price says - for a goal in 5 min; money 0.9x this game's normal over 5 min.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (21:20 UK, minute 77)
+**Score:** Stranraer 4 Annan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 100% against the market's 1%; our fair price for the away is 0% against the market's 92%).
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (21:15 UK, minute 72)
 **Score:** Stranraer 4 Annan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 100% against the market's 2%; our fair price for the away is 0% against the market's 88%).
-**Goal signal, next 10 minutes:** total high 32% (the price says ?); Stranraer no reading 24% (price ?); Annan no reading 8% (price ?). Reading 86 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (21:10 UK, minute 67)
 **Score:** Stranraer 4 Annan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 100% against the market's 3%; our fair price for the away is 0% against the market's 85%).
-**Goal signal, next 10 minutes:** total high 33% (the price says ?); Stranraer no reading 25% (price ?); Annan no reading 8% (price ?). Reading 84 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (21:05 UK, minute 62)
 **Score:** Stranraer 4 Annan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 100% against the market's 5%; our fair price for the away is 0% against the market's 81%).
-**Goal signal, next 10 minutes:** total high 34% (the price says ?); Stranraer no reading 27% (price ?); Annan no reading 8% (price ?). Reading 82 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (21:00 UK, minute 57)
 **Score:** Stranraer 4 Annan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 100% against the market's 7%; our fair price for the away is 0% against the market's 78%).
-**Goal signal, next 10 minutes:** total high 37% (the price says ?); Stranraer no reading 30% (price ?); Annan no reading 7% (price ?). Reading 77 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:55 UK, minute 51)
 **Score:** Stranraer 4 Annan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 100% against the market's 8%; our fair price for the draw is 0% against the market's 16%; our fair price for the away is 0% against the market's 75%).
-**Goal signal, next 10 minutes:** total high 38% (the price says ?); Stranraer no reading 30% (price ?); Annan no reading 8% (price ?). Reading 139 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:50 UK, minute 46)
 **Score:** Stranraer 4 Annan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 99% against the market's 10%; our fair price for the draw is 0% against the market's 19%; our fair price for the away is 0% against the market's 71%).
-**Goal signal, next 10 minutes:** total high 37% (the price says ?); Stranraer no reading 30% (price ?); Annan no reading 7% (price ?). Reading 129 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:45 UK, minute 45)
 **Score:** Stranraer 4 Annan 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 99% against the market's 11%; our fair price for the draw is 0% against the market's 19%; our fair price for the away is 0% against the market's 70%).
-**Goal signal:** no fresh reading for this game (newest 81 seconds old); the price says ? for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:40 UK, minute 45)
 **Score:** Stranraer 4 Annan 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 99% against the market's 10%; our fair price for the draw is 0% against the market's 19%; our fair price for the away is 0% against the market's 71%).
-**Goal signal:** no fresh reading for this game (newest 111 seconds old); the price says ? for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: HALF-TIME Stranraer 4-1 Annan (20:35 UK, minute 45)
 **Score:** Stranraer 4 Annan 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 99% against the market's 10%; our fair price for the draw is 0% against the market's 18%; our fair price for the away is 0% against the market's 72%).
-**Goal signal:** no fresh reading for this game (newest 76 seconds old); the price says ? for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 18 to 42 are void** (we showed 2-3; Betfair's Correct Score says 4-1)
 ### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Stranraer 4-1 Annan (we showed 2-3); SCORE WAS WRONG HERE: readings and shadow trades from minute 18 to 42 are void (20:31 UK, minute 42)
 **Score:** Stranraer 4 Annan 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 99% against the market's 27%; our fair price for the draw is 1% against the market's 29%; our fair price for the away is 0% against the market's 70%).
-**Goal signal, next 10 minutes:** total quiet 18% (the price says ?); Stranraer no reading 12% (price ?); Annan no reading 6% (price ?). Reading 159 seconds old.
 
 **SCORE WAS WRONG HERE: readings and shadow trades from minute 18 to 42 are void** (we showed 2-3; Betfair's Correct Score says 4-1)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 46% against the market's 71% (20:31 UK, minute 42)
@@ -131,35 +135,35 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Score:** Stranraer 2 Annan 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 29% (the price says 25%); Stranraer normal 18% (price 18%); Annan high 10% (price 8%). Reading 139 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 81% against the market's 56% (20:06 UK, minute 19)
 **Score:** Stranraer 2 Annan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 81% against the market's 56%).
-**Goal signal:** no fresh reading for this game (newest 368 seconds old); the price says 27% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (20:01 UK, minute 15)
 **Score:** Stranraer 2 Annan 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 190 seconds old); the price says 27% for the next 10 minutes.
-**Fair price v market:** Stranraer 81% v 78%, draw 13% v 15%, Annan 5% v 7%; over 3.5 goals 90% v 93%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 3 to Annan: Stranraer 2-1 Annan (20:00 UK, minute 12)
 **Score:** Stranraer 2 Annan 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 30% (the price says 27%); Stranraer normal 20% (price 18%); Annan normal 11% (price 9%). Reading 78 seconds old.
-**Fair price v market:** Stranraer 81% v 78%, draw 13% v 15%, Annan 6% v 9%; over 3.5 goals 90% v 94%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 96% against the market's 75% (19:59 UK, minute 11)
 **Score:** Stranraer 2 Annan 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 96% against the market's 75%).
-**Goal signal, next 10 minutes:** total high 29% (the price says 27%); Stranraer normal 19% (price 20%); Annan high 11% (price 7%). Reading 107 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (19:57 UK, minute 8)
 **Score:** Stranraer 2 Annan 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 29% (the price says 27%); Stranraer normal 19% (price 19%); Annan high 10% (price 7%). Reading 147 seconds old.
-**Fair price v market:** Stranraer 96% v 91%, draw 3% v 6%, Annan 1% v 2%; over 2.5 goals 98% v 95%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 10 to 79 are void** (we showed 4-1; Betfair's Correct Score says 1-4)
 ### WHAT CHANGED: GOAL 2 to Stranraer: Stranraer 2-0 Annan (19:56 UK, minute 10)
 **Score:** Stranraer 2 Annan 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 206 seconds old); the price says 27% for the next 10 minutes.
-**Fair price v market:** Stranraer 96% v 92%, draw 3% v 11%, Annan 1% v 0%; over 2.5 goals 98% v 94%
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (19:56 UK, minute 9)
 **Score:** Stranraer 1 Annan 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
