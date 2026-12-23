@@ -1,0 +1,16 @@
+frozen rules 7 held-back announcements (eligible) 6216 from 2025-12-18 to 2026-12-16
+JUDGED 7 CLEARED 0 SURVIVED step 4 (before quote test) 0
+buy frozen 7 cleared 0 survived 0
+short frozen 0 cleared 0 survived 0
+held-back outcome of all frozen: positive after costs 0 of 7 | 30+ trades 7 | median held-back net -1.94%
+fail reasons among cleared []
+distinct conditions: frozen 3 cleared 0 survived 0
+N closeloc[..0.2) & pre21[..-0.1)                buy   e1 h21 | search n547   net  3.57% t 4.0 exc  0.92% | held n149  days66  net -1.04% exc -1.19%
+N intra[..-0.03) & pre21[..-0.1)                 buy   e1 h21 | search n716   net  3.15% t 3.3 exc  0.65% | held n221  days78  net -1.48% exc -0.79%
+N intra[..-0.03) & pre21[..-0.1)                 buy   e2 h21 | search n716   net  2.89% t 3.0 exc  0.55% | held n221  days78  net -1.94% exc -1.03%
+N closeloc[..0.2) & pre21[..-0.1)                buy   e2 h21 | search n547   net  2.77% t 2.7 exc  0.55% | held n148  days65  net -1.49% exc -1.25%
+N pre21[..-0.1) & pre126[0.3..)                  buy   e1 h42 | search n214   net  5.74% t 2.6 exc  2.96% | held n80   days43  net -2.72% exc -2.80%
+N closeloc[..0.2) & pre21[..-0.1)                buy   e1 h42 | search n547   net  3.64% t 2.5 exc  0.45% | held n110  days51  net -2.57% exc -3.24%
+N pre21[..-0.1) & pre126[0.3..)                  buy   e2 h42 | search n214   net  5.42% t 2.5 exc  2.64% | held n80   days43  net -3.35% exc -3.32%
+done secs 1181
+exit=0 secs=1335
