@@ -4,28 +4,33 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (11:45 UK):** Pattani FC 0 Chonburi 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.51-0.74, the market's 0.54-0.85. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.15. Both ways now: no-goal side on.
+**Bottom line (11:47 UK):** Pattani FC 0 Chonburi 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.51-0.74, the market's 0.54-0.85. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.15. Both ways now: no-goal side on.
+
+### WHAT CHANGED: HALF-TIME Pattani FC 0-1 Chonburi (11:47 UK, minute 45)
+**Score:** Pattani FC 0 Chonburi 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 4% (the price says 27%); Pattani FC quiet 2% (price 11%); Chonburi quiet 2% (price 16%). Reading 4 seconds old.
+**Fair price v market:** Pattani FC 5% v 6%, draw 17% v 19%, Chonburi 78% v 74%; over 1.5 goals 75% v 79%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Pattani FC 0.51, Chonburi 0.74 (score 0-1; the market's prices summed to 0.54 and 0.85 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.01.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 1.5 goals at 4.90, £50.00. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 1.5 goals at 5.40, £50.00; pulled the offer on under 1.5 goals at 5.40 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 5.10, £50.00. Game total -£0.15.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.50 a minute over the last 5 (11 ticks, 6.40 to 5.10); a goal would have cost -£50.00. The goal side lost £0.48 a minute in drift; a goal would have paid +£9.80. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 33 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.77 a minute over the last 5 (23 ticks, 2.22 to 1.88); a goal would have cost -£28.24. The goal side lost £1.09 a minute in drift; a goal would have paid +£27.22. Break-even: the no-goal side if a goal comes less than 39 in 100 in 10 minutes, the goal side if more than 29 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 33 times in 100; the market says 28%; we say 5%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 44' 8% v 35% (0-1); 45' 5% v 28%
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 388 of 510 games agreed, strong). Facts: minute 45 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 4 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 4%, level with the honest price's 5% (score feed 56 s old, stream 0 s old).
+- OTHER MARKETS (910): goal in 5 min 7% v the price's 5%; Over 4.5 drifted 2 ticks in 2 min; near line Over 1.5 -2 ticks; money 0.8x this game's normal over 5 min; correct score 0-1 -3 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 8% crossed below the no-goal side's break-even (27%) (11:44 UK, minute 44)
 **Score:** Pattani FC 0 Chonburi 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 8% (the price says 35%); Pattani FC quiet 4% (price 14%); Chonburi quiet 5% (price 21%). Reading 5 seconds old.
 **Fair price v market:** Pattani FC 6% v 7%, draw 17% v 19%, Chonburi 77% v 74%; over 1.5 goals 78% v 81%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Pattani FC 0.51, Chonburi 0.74 (score 0-1; the market's prices summed to 0.54 and 0.84 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.01.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on under 1.5 goals at 5.90 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 5.40, £50.00. Game total -£0.15.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.81 a minute over the last 5 (8 ticks, 6.40 to 5.40); a goal would have cost -£50.00. The goal side lost £0.32 a minute in drift; a goal would have paid +£9.80. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.20 a minute over the last 5 (14 ticks, 2.20 to 1.96); a goal would have cost -£29.63. The goal side lost £0.81 a minute in drift; a goal would have paid +£27.27. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 23 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 27 times in 100; the market says 35%; we say 8%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 43' 10% v 36% (0-1)
-- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 388 of 510 games agreed, strong). Facts: minute 44 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 5 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 6%, level with the honest price's 6% (score feed 44 s old, stream 0 s old).
-- OTHER MARKETS (910): goal in 5 min 7% v the price's 5%; Over 4.5 drifted 3 ticks in 2 min; near line Over 1.5 -2 ticks; money 0.5x this game's normal over 5 min; correct score 0-1 -6 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair; goal signal 10% crossed above the no-goal side's break-even (6%) (11:43 UK, minute 43)
 **Score:** Pattani FC 0 Chonburi 1 (confirmed by Betfair's Correct Score and its goal-line markets)
