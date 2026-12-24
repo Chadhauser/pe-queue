@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:19 UK):** Petrojet 0 Modern Sport FC 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.11-0.11, the market's 0.41-0.53. The live trader: 1 positions on this game (0 counted, the rest watching only), +£1.06 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£4.43, both ways +£0.00. Both ways now: no-goal side on.
+**Bottom line (19:21 UK):** Petrojet 0 Modern Sport FC 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.13-0.12, the market's 0.43-0.56. The live trader: 1 positions on this game (0 counted, the rest watching only), +£1.13 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£4.43, both ways +£0.00. Both ways now: no-goal side on.
 
 ### WHAT CHANGED: shadow READINGS ALONE (rule 872) IN: backed under 1.5 goals at 2.82 (19:19 UK, minute 53)
 **Score:** Petrojet 0 Modern Sport FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
