@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 8 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 10 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -23,10 +23,12 @@ Search book: 4 rules on paper, 8 settled today; 0 promoted to the shortlist so f
 | football | 14:06 | Tanta v Kahraba Ismailia | Under 2.5 Goals | back | taken | 1.22 | £50.00 | lost | -£50.00 | 924 | bet | none \| - \| - |
 | football | 14:57 | Ironi Ramat HaSharon v Hapoel Eran Hadera | Under 1.5 Goals | back | taken | 6.00 | £16.65 | won | +£20.80 | 67483 | trade | none \| - \| - |
 | football | 15:32 | Ironi Ramat HaSharon v Hapoel Eran Hadera | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | none \| - \| - |
+| football | 17:40 | Kuwait SC v Al Fahaheel FC | Under 1.5 Goals | back | taken | 6.80 | £40.63 | lost | -£40.63 | 67483 | trade | not stamped yet |
+| football | 17:55 | Hapoel Akko v Maccabi Ahi Nazareth | Under 1.5 Goals | back | taken | 4.80 | £8.20 | lost | -£8.20 | 67483 | trade | not stamped yet |
 
-Today's total: -£48.71 on 8 settled of 8 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£21.42, bank now £1,446.35, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£48.71 on 8 settled, £292 staked (-16.7 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,034.24 on 5,050 settled, £158,457 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£97.54 on 10 settled of 10 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£50.35, bank now £1,417.42, skipped 2,873.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£97.54 on 10 settled, £341 staked (-28.6 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,083.07 on 5,052 settled, £158,506 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£48.71 on 8 settled bets, each bet once.
+Search book day figure (body only, order 801): -£97.54 on 10 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-24; 223 since it started, 223 settled.
