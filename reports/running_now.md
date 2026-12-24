@@ -219,3 +219,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 922 13:02 UTC 24 Dec: old data first (rule 45): 921 trains on the 202,218-game minute record + stats as well as the tape; added to 921's brief before it started; sessions running: 3
 921 13:10 UTC 24 Dec: started best case for every game (stage 1 engine), report reports/best_921.md; session alive: 1
 921 13:50 UTC 24 Dec: stage 1 known answer PASS (Lazio £3,052.46 exact); best case running on all 43 unlocked days (7 done), training table building; session alive: 1
+920 done: every reading-led trade gone back over (997 trades, 150 games): losses from no-warning goals on Unders £1,552, drifting Overs £848, warned goals £400; fix 'Reading Led Hold 920' (Under from 60', no Overs, 10-min hold) handed to 919 (-£1.67 to ~£0 a trade, inside luck); nightly reports/review_games.md from tonight
