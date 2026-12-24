@@ -21,11 +21,12 @@ Search book: 4 rules on paper, 2 settled today; 0 promoted to the shortlist so f
 | football | 13:31 | Al-Jazeera v Al Arabi (JOR) | Under 2.5 Goals | back | taken | 1.21 | £50.00 | open | - | 924 | bet | none \| - \| - |
 | football | 14:04 | El Entag El Harby v FC Masar | Under 2.5 Goals | back | taken | 1.19 | £50.00 | open | - | 924 | bet | none \| - \| - |
 | football | 14:06 | Tanta v Kahraba Ismailia | Under 2.5 Goals | back | taken | 1.22 | £50.00 | open | - | 924 | bet | none \| - \| - |
-| football | 14:57 | Ironi Ramat HaSharon v Hapoel Eran Hadera | Under 1.5 Goals | back | taken | 6.00 | £16.65 | open | - | 67483 | trade | not stamped yet |
+| football | 14:57 | Ironi Ramat HaSharon v Hapoel Eran Hadera | Under 1.5 Goals | back | taken | 6.00 | £16.65 | closed at 2.32, waiting for the result | - | 67483 | trade | none \| - \| - |
+| football | 15:32 | Ironi Ramat HaSharon v Hapoel Eran Hadera | Under 2.5 Goals | back | taken | 1.20 | £50.00 | open | - | 924 | bet | not stamped yet |
 
-Today's total: -£19.23 on 2 settled of 7 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£19.23 on 2 settled of 8 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£15.85, bank now £1,451.91, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£19.23 on 2 settled, £42 staked (-45.3 per £100), 5 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,004.76 on 5,044 settled, £158,208 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£19.23 on 2 settled, £42 staked (-45.3 per £100), 6 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,004.76 on 5,044 settled, £158,208 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): -£19.23 on 2 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-24; 223 since it started, 223 settled.
