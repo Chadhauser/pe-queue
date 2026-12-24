@@ -4,26 +4,31 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:21 UK):** Al Nasr (UAE) 2 Al-Khaleej Khor Fakkan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.36-0.23, the market's 1.62-1.04. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (14:22 UK):** Al Nasr (UAE) 2 Al-Khaleej Khor Fakkan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.36-0.23, the market's 1.65-1.07. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (14:16 UK, minute 72)
-**Score:** Al Nasr (UAE) 2 Al-Khaleej Khor Fakkan 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 180 seconds old); the price says 36% for the next 10 minutes.
-**Fair price v market:** Al Nasr (UAE) 81% v 80%, draw 16% v 17%, Al-Khaleej Khor Fakkan 3% v 3%; over 3.5 goals 52% v 63%
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:21 UK, minute 77)
+**Score:** Al Nasr (UAE) 2 Al-Khaleej Khor Fakkan 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal:** no fresh reading for this game (newest 487 seconds old); the price says 41% for the next 10 minutes.
+**Fair price v market:** Al Nasr (UAE) 83% v 96%, draw 15% v 17%, Al-Khaleej Khor Fakkan 2% v 3%; over 3.5 goals 44% v 61%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Al Nasr (UAE) 0.36, Al-Khaleej Khor Fakkan 0.23 (score 2-1; the market's prices summed to 1.49 and 0.95 over the same minutes)
+**Our expected goals:** Al Nasr (UAE) 0.36, Al-Khaleej Khor Fakkan 0.23 (score 2-1; the market's prices summed to 1.62 and 1.04 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.35.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid +£0.32 a minute over the last 5 (2 ticks, 3.20 to 3.10); a goal would have cost -£50.00. The goal side lost £0.69 a minute in drift; a goal would have paid +£24.01. Break-even: the no-goal side if a goal comes less than 6 in 100 in 10 minutes, the goal side if more than 22 in 100.
-- under 4.5 / over 4.5 goals: no goal paid +£0.81 a minute over the last 5 (11 ticks, 1.44 to 1.33); a goal would have cost -£26.77. The goal side lost £1.86 a minute in drift; a goal would have paid +£58.19. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 6 times in 100; the market says 36%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 66' 29% v 32% (2-1)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 72 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 180 s old). NO TRADE: missing the goal reading (180 s old, must be under 180 s).
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 72' ? v 36% (2-1); 72' ? v 37%; 73' ? v 36%; 74' ? v 37%; 75' ? v 40% goal pending; 76' ? v 41% goal pending
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 77 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 487 s old). NO TRADE: missing the goal reading (487 s old, must be under 180 s).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 16 s old, limit 15 s).
+- GOAL SIGNAL EVERY SECOND (910): no reading (match odds suspended).
+- OTHER MARKETS (910): the price says - for a goal in 5 min; money 0.4x this game's normal over 5 min.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (14:16 UK, minute 72)
+**Score:** Al Nasr (UAE) 2 Al-Khaleej Khor Fakkan 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 180 seconds old); the price says 36% for the next 10 minutes.
+**Fair price v market:** Al Nasr (UAE) 81% v 80%, draw 16% v 17%, Al-Khaleej Khor Fakkan 3% v 3%; over 3.5 goals 52% v 63%
 
 ### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (14:15 UK, minute 66)
 **Score:** Al Nasr (UAE) 2 Al-Khaleej Khor Fakkan 1 (confirmed by Betfair's Correct Score and its goal-line markets)
