@@ -4,15 +4,14 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (20:05 UK):** Raja Casablanca 2 Wydad Casablanca 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.00-0.00, the market's 1.84-2.94. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 0% against the market's 90%; our fair price for the draw is 100% against the market's 8%; Betfair's Correct Score has disagreed with our score for 117 seconds).
+**Bottom line (20:07 UK):** Raja Casablanca 4 Wydad Casablanca 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.84-2.94. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 2-2, it is 4-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:05 UK, minute 98)
-**Score:** Raja Casablanca 2 Wydad Casablanca 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 0% against the market's 90%; our fair price for the draw is 100% against the market's 8%; Betfair's Correct Score has disagreed with our score for 117 seconds).
-**Goal signal:** no fresh reading for this game (newest 52 seconds old); the price says 26% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 0% v 90%, draw 100% v 8%, Wydad Casablanca 0% v 1%; over 4.5 goals 0% v 26%
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; SCORE CORRECTED from Betfair's Correct Score: Raja Casablanca 4-0 Wydad Casablanca (we showed 2-2); SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void (20:07 UK, minute 98)
+**Score:** Raja Casablanca 4 Wydad Casablanca 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 125 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Raja Casablanca 100% v 97%, draw 0% v 8%, Wydad Casablanca 0% v 1%; over 4.5 goals 0% v ?
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Raja Casablanca 0.00, Wydad Casablanca 0.00 (score 2-2; the market's prices summed to 1.84 and 2.94 over the same minutes)
+**Our expected goals:** Raja Casablanca 0.00, Wydad Casablanca 0.00 (score 4-0; the market's prices summed to 1.84 and 2.94 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.03.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
@@ -22,195 +21,200 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - the draw (back it / lay it): no goal paid +£0.44 a minute over the last 5 (6 ticks, 1.41 to 1.35); a goal would have cost ? (reopened price from our fair price). The goal side lost £0.45 a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than never.
 - In plain words: the no-goal side pays if a goal comes less than 5 times in 100; the market says 26%; we say ?. **NO READING**
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and the score is not confirmed: NO TRADE until Betfair settles what happened (rule 38).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (125 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (no score feed for this match).
 - GOAL SIGNAL v2 (921): no reading (no score feed for this match).
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:05 UK, minute 98)
+**Score:** Raja Casablanca 2 Wydad Casablanca 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 0% against the market's 90%; our fair price for the draw is 100% against the market's 8%; Betfair's Correct Score has disagreed with our score for 117 seconds).
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (20:00 UK, minute 98)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 100% against the market's 74%).
-**Goal signal:** no fresh reading for this game (newest 52 seconds old); the price says 28% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:55 UK, minute 93)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 96% against the market's 71%).
-**Goal signal:** no fresh reading for this game (newest 90 seconds old); the price says 28% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:50 UK, minute 88)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 89% against the market's 67%).
-**Goal signal:** no fresh reading for this game (newest 285 seconds old); the price says 36% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:45 UK, minute 83)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 82% against the market's 62%).
-**Goal signal:** no fresh reading for this game (newest 105 seconds old); the price says 37% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:40 UK, minute 78)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 75% against the market's 57%).
-**Goal signal:** no fresh reading for this game (newest 44 seconds old); the price says 35% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 69% against the market's 53% (19:35 UK, minute 73)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 69% against the market's 53%).
-**Goal signal:** no fresh reading for this game (newest 38 seconds old); the price says 31% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (19:34 UK, minute 73)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 18 seconds old); the price says 31% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 16% v 24%, draw 68% v 53%, Wydad Casablanca 16% v 23%; over 4.5 goals 35% v 54%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 65% against the market's 49% (19:31 UK, minute 69)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 65% against the market's 49%).
-**Goal signal:** no fresh reading for this game (newest 38 seconds old); the price says 31% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (19:31 UK, minute 69)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 25 seconds old); the price says 30% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 19% v 26%, draw 64% v 49%, Wydad Casablanca 18% v 24%; over 4.5 goals 40% v 60%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 64% against the market's 48% (19:30 UK, minute 68)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 64% against the market's 48%).
-**Goal signal:** no fresh reading for this game (newest 39 seconds old); the price says 31% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (19:29 UK, minute 68)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 11 seconds old); the price says 31% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 19% v 29%, draw 63% v 48%, Wydad Casablanca 18% v 24%; over 4.5 goals 41% v 62%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 62% against the market's 47% (19:28 UK, minute 66)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 62% against the market's 47%).
-**Goal signal:** no fresh reading for this game (newest 41 seconds old); the price says 32% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (19:27 UK, minute 66)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 68 seconds old); the price says 31% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 20% v 28%, draw 61% v 47%, Wydad Casablanca 19% v 25%; over 4.5 goals 44% v 65%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 60% against the market's 45% (19:27 UK, minute 65)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 60% against the market's 45%).
-**Goal signal:** no fresh reading for this game (newest 26 seconds old); the price says 31% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (19:26 UK, minute 65)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 19 seconds old); the price says 31% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 21% v 30%, draw 60% v 45%, Wydad Casablanca 19% v 25%; over 4.5 goals 45% v 66%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 60% against the market's 44% (19:26 UK, minute 64)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 60% against the market's 44%).
-**Goal signal:** no fresh reading for this game (newest 40 seconds old); the price says 32% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (19:25 UK, minute 64)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 74 seconds old); the price says 30% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 21% v 30%, draw 59% v 45%, Wydad Casablanca 20% v 25%; over 4.5 goals 46% v 66%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 59% against the market's 44% (19:25 UK, minute 64)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 59% against the market's 44%).
-**Goal signal:** no fresh reading for this game (newest 68 seconds old); the price says 30% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (19:25 UK, minute 63)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 61 seconds old); the price says 31% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 21% v 31%, draw 59% v 45%, Wydad Casablanca 20% v 25%; over 4.5 goals 46% v 67%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 59% against the market's 44% (19:25 UK, minute 63)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 59% against the market's 44%).
-**Goal signal:** no fresh reading for this game (newest 46 seconds old); the price says 31% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:24 UK, minute 63)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 66 seconds old); the price says 29% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 22% v 30%, draw 58% v 44%, Wydad Casablanca 20% v 26%; over 4.5 goals 47% v 65%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:19 UK, minute 57)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 61 seconds old); the price says 28% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 24% v 28%, draw 54% v 43%, Wydad Casablanca 22% v 29%; over 4.5 goals 53% v 68%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:14 UK, minute 52)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 56 seconds old); the price says 27% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 26% v 29%, draw 50% v 42%, Wydad Casablanca 24% v 29%; over 4.5 goals 58% v 71%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:09 UK, minute 47)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 88 seconds old); the price says 23% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 27% v 29%, draw 47% v 42%, Wydad Casablanca 25% v 29%; over 4.5 goals 62% v 70%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:04 UK, minute 45)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 81 seconds old); the price says 21% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 26% v 29%, draw 50% v 42%, Wydad Casablanca 24% v 29%; over 4.5 goals 59% v 69%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:59 UK, minute 45)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 82 seconds old); the price says 22% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 26% v 30%, draw 50% v 41%, Wydad Casablanca 24% v 29%; over 4.5 goals 59% v 70%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: HALF-TIME Raja Casablanca 2-2 Wydad Casablanca (18:54 UK, minute 45)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 87 seconds old); the price says 23% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 26% v 30%, draw 50% v 41%, Wydad Casablanca 24% v 29%; over 4.5 goals 59% v 72%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 4 to Raja Casablanca: Raja Casablanca 2-2 Wydad Casablanca (18:50 UK, minute 43)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 121 seconds old); the price says 27% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 28% v 31%, draw 46% v 41%, Wydad Casablanca 26% v 29%; over 4.5 goals 64% v 72%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 8% against the market's 32%; our fair price for the away is 69% against the market's 28% (18:48 UK, minute 42)
 **Score:** Raja Casablanca 1 Wydad Casablanca 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 8% against the market's 32%; our fair price for the away is 69% against the market's 28%).
-**Goal signal:** no fresh reading for this game (newest 239 seconds old); the price says 30% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:45 UK, minute 38)
 **Score:** Raja Casablanca 1 Wydad Casablanca 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **Goal signal:** no fresh reading for this game (newest 112 seconds old); the price says 29% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 8% v 14%, draw 23% v 27%, Wydad Casablanca 68% v 60%; over 3.5 goals 68% v 79%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:40 UK, minute 33)
 **Score:** Raja Casablanca 1 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 324 seconds old); the price says 22% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 9% v 14%, draw 23% v 28%, Wydad Casablanca 67% v 59%; over 3.5 goals 70% v 81%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:35 UK, minute 28)
 **Score:** Raja Casablanca 1 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 113 seconds old); the price says 22% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 10% v 14%, draw 24% v 27%, Wydad Casablanca 66% v 60%; over 3.5 goals 73% v 83%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (18:30 UK, minute 23)
 **Score:** Raja Casablanca 1 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 228 seconds old); the price says 20% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 11% v 11%, draw 24% v 24%, Wydad Casablanca 65% v 64%; over 3.5 goals 75% v 82%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: GOAL 3: Raja Casablanca 1-1 Wydad Casablanca (pending Betfair settlement) (18:30 UK, minute 23)
 **Score:** Raja Casablanca 1 Wydad Casablanca 1 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 31% against the market's 11%; our fair price for the draw is 39% against the market's 24%; our fair price for the away is 29% against the market's 64%).
-**Goal signal:** no fresh reading for this game (newest 222 seconds old); the price says 20% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 29% against the market's 60% (18:29 UK, minute 22)
 **Score:** Raja Casablanca 1 Wydad Casablanca 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 29% against the market's 60%).
-**Goal signal:** no fresh reading for this game (newest 167 seconds old); the price says 25% for the next 10 minutes.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:26 UK, minute 20)
 **Score:** Raja Casablanca 1 Wydad Casablanca 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **Goal signal:** no fresh reading for this game (newest 154 seconds old); the price says 19% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 32% v 28%, draw 38% v 36%, Wydad Casablanca 30% v 37%; over 2.5 goals 76% v 82%
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 98 are void** (we showed 2-2; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 2 to Wydad Casablanca: Raja Casablanca 1-1 Wydad Casablanca (18:21 UK, minute 15)
 **Score:** Raja Casablanca 1 Wydad Casablanca 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 175 seconds old); the price says 20% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 33% v 31%, draw 37% v 35%, Wydad Casablanca 30% v 35%; over 2.5 goals 78% v 85%
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 66% against the market's 30% (18:20 UK, minute 14)
 **Score:** Raja Casablanca 1 Wydad Casablanca 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
