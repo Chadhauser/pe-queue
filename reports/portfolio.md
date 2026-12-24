@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (5 d), Baseball (5 d), Rugby (union and league) (5 d).** **Idea cards past their date: FB-01 (Football), FB-02 (Football), FB-03 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-12 (Football), FB-14 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-28 (Football), FB-32 (Football), FB-33 (Football), FB-38 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Thu 24 Dec 2026 22:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Thu 24 Dec 2026 23:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,134.00 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -35,7 +35,7 @@ Making money at honest fills (paper): Horse racing +£120 in 8 d (182 bets, each
 
 **Greyhounds** · desk: Greyhounds, 24 Dec 2026: nothing live, £0 a month; three tests on 29 Nov-14 Dec and 2022-2026 history found no edge yet: the win-to-place lag has almost no money 90 s+ before the off (11 fills in 16 days), resting offers on every dog save the spread (2.4 per £100) but are about level on their own, and Australia's own dog model knows nothing the starting price does not (1.5m runners).
 - one-second days: 10 (from 2026-12-15)
-- outside data paired: GB/IE 100%, overseas 87%
+- outside data paired: GB/IE 100%, overseas 88%
 - fair price / signal: calibrated: greyhounds beats 0/level 35/worse 54
 - honest tests, last 7 days: 2
 - plans on paper: 0 frozen on the trader; 2 older paper rules
