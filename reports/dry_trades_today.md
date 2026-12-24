@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-24 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 12:18 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 4 live, 1 about to start, 4 finished, 43 still to come.
+**Day's paper total, 12:20 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 4 live, 1 about to start, 4 finished, 43 still to come.
 
 Trader's own record today (football, settled, each trade once, 0 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,135.41 from £1,000 on 2026-12-16.
 
@@ -8,13 +8,13 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **Pattani FC 0-1 Chonburi**, 60'. Expected goals ours 1.67 v market 2.05 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pattani_fc_v_chonburi.md)
+- **Pattani FC 0-1 Chonburi**, 61'. Expected goals ours 1.70 v market 2.09 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pattani_fc_v_chonburi.md)
 
-- **Lamphun Warrior 1-0 Ratchaburi**, 19'. Expected goals ours 0.55 v market 0.56 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_lamphun_warrior_v_ratchaburi.md)
+- **Lamphun Warrior 1-0 Ratchaburi**, 20'. Expected goals ours 0.58 v market 0.59 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_lamphun_warrior_v_ratchaburi.md)
 
-- **Keciorengucu 0-2 Kocaelispor**, 19'. Expected goals ours 0.62 v market 0.53 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_keciorengucu_v_kocaelispor.md)
+- **Keciorengucu 0-2 Kocaelispor**, 20'. Expected goals ours 0.65 v market 0.57 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_keciorengucu_v_kocaelispor.md)
 
-- **Al-Jazeera 0-1 Al Arabi (Jor)**, 17'. Expected goals ours 0.47 v market 0.39 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_jazeera_v_al_arabi_jor.md)
+- **Al-Jazeera 0-1 Al Arabi (Jor)**, 18'. Expected goals ours 0.50 v market 0.42 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_jazeera_v_al_arabi_jor.md)
 
 ## Starting
 
@@ -36,4 +36,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Venados FC v CF America (only £1,390 matched at kick-off (floor £2,000)); Union Bank v Mumbai Ultras FC (only £209 matched at kick-off (floor £2,000)); Rasi Salai United U21 v Suphanburi FC U21 (only £412 matched at kick-off (floor £2,000)); Garhwal FC v Noida City FC (only £53 matched at kick-off (floor £2,000)); Baku Sporting v Cebrayil FK (only £472 matched at kick-off (floor £2,000)); Kasetsart FC U21 v Prachuap U21 (only £186 matched at kick-off (floor £2,000)); Aurrera Ondarroa v Abanto (only £209 matched at kick-off (floor £2,000)); Al Taraji v Al Rayyan Ar Rawdah (only £293 matched at kick-off (floor £2,000))
 
-_Rebuilt 12:18:48 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 12:20:07 UK on a change in any game. Plans and readings alone are kept apart and never added._
