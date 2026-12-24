@@ -4,31 +4,36 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:48 UK):** Trabzonspor 3 Sebat Genclik Spor 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.56-0.15, the market's 4.29-1.14. The live trader: 4 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.28. Both ways now: no reading.
+**Bottom line (17:49 UK):** Trabzonspor 3 Sebat Genclik Spor 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.56-0.15, the market's 4.29-1.14. The live trader: 4 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.28. Both ways now: goal side on.
+
+### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (17:48 UK, minute 88)
+**Score:** Trabzonspor 3 Sebat Genclik Spor 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 5% (the price says 18%); Trabzonspor quiet 3% (price 14%); Sebat Genclik Spor quiet 2% (price 4%). Reading 145 seconds old.
+**Fair price v market:** Trabzonspor 100% v 99%, draw 0% v 0%, Sebat Genclik Spor 0% v 0%; over 4.5 goals 17% v 18%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Trabzonspor 0.56, Sebat Genclik Spor 0.15 (score 3-1; the market's prices summed to 4.29 and 1.14 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 5.09.
+**What we did (the live trader's frozen plans, paper):** OPEN: Late Goal 78 on Over 3.5 Goals, in at 1.64; now no price if closed at the real price
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£1.28.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 4.5 / over 4.5 goals: no goal paid -£1.14 a minute over the last 5 (-14 ticks, 1.09 to 1.23); a goal would have cost -£50.00. The goal side made £1.18 a minute in drift; a goal would have paid +£637.00. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 18%; we say 5%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 92' ? v 29% (3-1); 93' ? v 19%; 94' ? v 18%
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 166 of 269 games agreed, holding). Facts: minute 88 (Betfair clock, now); score 3-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 145 s old).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 21 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 16%, ABOVE the honest price's 5% (score feed 70 s old, stream 2 s old).
+- OTHER MARKETS (910): goal in 5 min 5% v the price's 5%; near line Over 4.5 -24 ticks; money 1.2x this game's normal over 5 min; correct score 3-1 -16 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+- GOAL SIGNAL v2 (921): goal in the next 10 min 12%, ABOVE the price's 5% (old signal 15%); next 5 min 12% v the price's 5%. ALARM: v2 is 5+ points over the price for a goal in 5 min (on unseen days 16% of these alarms were followed by a goal in 5 min). Inputs held 98/190, read 11 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: GOAL 4 to Sebat Genclik Spor: Trabzonspor 3-1 Sebat Genclik Spor (17:46 UK, minute 92)
 **Score:** Trabzonspor 3 Sebat Genclik Spor 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 339 seconds old); the price says 29% for the next 10 minutes.
 **Fair price v market:** Trabzonspor 100% v 99%, draw 0% v 0%, Sebat Genclik Spor 0% v 0%; over 4.5 goals 10% v 29%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Trabzonspor 0.56, Sebat Genclik Spor 0.15 (score 3-1; the market's prices summed to 4.02 and 1.05 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: away side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 5.09.
-**What we did (the live trader's frozen plans, paper):** OPEN: Late Goal 78 on Over 3.5 Goals, in at 1.64; now no price if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 4.5 Goals at 4.50 (Late Goal 78, card: watch, paper only); the instruction is 558 seconds old.**
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£1.28.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 89' ? v 43% (3-0); 90' ? v 37%; 91' ? v 36% goal pending
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 92 (Betfair clock, now); score 3-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 339 s old). NO TRADE: missing the goal reading (339 s old, must be under 180 s).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 21 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 17%, BELOW the honest price's 23% (score feed 29 s old, stream 13 s old).
-- OTHER MARKETS (910): goal in 5 min 19% v the price's 17%; near line Over 4.5 +62 ticks; money 1.2x this game's normal over 5 min; correct score 3-0 +159 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 29%, level with the price's 29% (old signal 18%); next 5 min 14% v the price's 18%. Inputs held 105/190, read 8 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (17:42 UK, minute 88)
 **Score:** Trabzonspor 3 Sebat Genclik Spor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
