@@ -6,27 +6,27 @@
 
 **Goal signal v2 v the old v the price on the locked days 15-23 Dec, judged once: v2 beats the price at 1, 3, 5 and 10 minutes (95% ranges clear of zero) and beats the old signal at every horizon (by 0.0006-0.0035; no range computed for that comparison).** It warns of 10.6% of goals against the old signal's 3.5% (84% of alarms false against 86%).
 
-**Trading it** (919's Reading Led Hold fed by v2, with 920's filters): +£3.35 a trade on 216 locked-day trades, both halves up. **But it is inside luck (t 2.21 against the 2.58 line)**, and 920's filters were chosen on days that overlap the test. Without the filters it loses (-£0.93).
+**Trading it** (919's Reading Led Hold fed by v2, with 920's filters): +£3.35 a trade on 216 locked-day trades, both halves up. **But it is inside luck (t 2.21 against the 2.58 line)**, and 920's filters were chosen on days that overlap the test. Without the filters it loses (-£0.93); tried mirrored (-£3.43) and filtered, it became +£3.35 -> ON PAPER (frozen today) on WATCH.
 
 So v2 is on the diary and the trading screen now. Its trader copy goes to 919 on WATCH, not counted.
 
 ## The numbers (unseen days only)
-Goal in N min, log-loss gain over the price (below 0 = better than the market; 95% range by day):
+Goal in N min: how much better than the market's own price, in log-loss (higher = better; 95% range by day):
 | | 1 min | 3 min | 5 min | 10 min |
 |---|---|---|---|---|
-| v2, locked 15-23 Dec (753 games) | -0.0018 (-0.0020/-0.0014) | -0.0036 | -0.0085 | -0.0110 (-0.0141/-0.0078) |
-| old signal, locked | -0.0011 | -0.0021 | -0.0063 | -0.0076 |
-| v2, check 5-14 Dec (1,322 games) | -0.0010 | -0.0021 | -0.0040 | -0.0074 |
-| v2 on today's live inputs, locked | -0.0012 | -0.0020 | -0.0051 | -0.0056 |
+| v2, locked 15-23 Dec (753 games) | 0.0018 (0.0014/0.0020) | 0.0036 | 0.0085 | 0.0110 (0.0078/0.0141) |
+| old signal, locked | 0.0011 | 0.0021 | 0.0063 | 0.0076 |
+| v2, check 5-14 Dec (1,322 games) | 0.0010 | 0.0021 | 0.0040 | 0.0074 |
+| v2 on today's live inputs, locked | 0.0012 | 0.0020 | 0.0051 | 0.0056 |
 
-The live-input version is no better than the old signal at 3-10 min. Live, v2 holds 124-157 of its 190 inputs; the stats feed covers about 56% of games.
+The live-input version is no better than the old signal at 3-10 min (tried in trading: lost on every version, -£1.71 to -£1.95 on check days; LEFT until live inputs match, fix 1 below). Live, v2 holds 124-157 of its 190 inputs; the stats feed covers about 56% of games.
 
 Trading in the Reading Led Hold shape: taken fills after the 5 s delay, 2% commission, £50 worst case:
 | version | check 5-14 Dec | locked 15-23 Dec |
 |---|---|---|
-| old signal (919 as run) | -£5.03 x 2,375 | -£4.77 x 1,858 |
-| old + 920's filters | -£0.39 x 708 | -£1.12 x 607 |
-| v2 + v2 fair, no filters | +£0.86 x 642 (t 1.0) | -£0.93 x 484 |
+| old signal (919 as run) | -£5.03 x 2,375 | -£4.77 x 1,858; tried 3 (mirror -£1.26, 920 filters -£1.12, v2 reading); became v2 + fair + filters +£3.35 x 216 (inside luck); LEFT as 919's own record |
+| old + 920's filters | -£0.39 x 708 | -£1.12 x 607; tried: v2 reading and fair price in place of the old; became +£3.35 x 216 -> ON PAPER (frozen today) as Reading Led Hold v2, WATCH |
+| v2 + v2 fair, no filters | +£0.86 x 642 (t 1.0) | -£0.93 x 484; tried 2 (mirror -£3.43, 920 filters); became +£3.35 x 216 with the filters -> ON PAPER (frozen today), WATCH |
 | **v2 + v2 fair + 920's filters** | **+£4.21 x 282 (t 3.06)** | **+£3.35 x 216 (t 2.21, 79% won, halves +3.68/+3.17)** |
 
 At the locked-day rate that is about £2,440 a month at £50 stakes, or about £490 a month at rule 39 (£10 worst case). It isn't money yet: it's inside luck, the filters are partly in-sample, and live inputs are short.
