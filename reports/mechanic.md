@@ -227,3 +227,4 @@
 - 2026-12-24T05:15Z stale: judge906 - keep906.heartbeat was 14 min old (limit 10): stopped [none], restarted [2568822 ]
 - 2026-12-24T05:30Z stale: judge906 - keep906.heartbeat was 14 min old (limit 10): stopped [none], restarted [2598980 ]
 - 2026-12-24T05:45Z stale: judge906 - keep906.heartbeat was 14 min old (limit 10): stopped [none], restarted [2628765 ]
+- 2026-12-24T05:50Z stale: hthub - hub.heartbeat was 399 min old (limit 130): stopped [2371983 ], restarted [2638029 ]
