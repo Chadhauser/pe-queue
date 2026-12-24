@@ -2,7 +2,9 @@
 
 **Money: £0 on the book from this job (research, plus a paper plan handed to 919). Who pays, if it works: Over backers and Under layers from minute 60, paying for a goal that doesn't come in the next ten minutes.**
 
-**Pass 2 (rule 45, started 23:30 UTC 24 Dec): the 202,218-game minute record (Dec 2018-Sep 2026) as the big teacher. Best case per game at minute prices (fills not judged); goal-in-N-minutes and price-forecast models trained on 2018-2023, checked on 2024-Sep 2026, then fed into v2 on the tape as 'v2m'. In progress; pass-1 figures below stand.**
+**Pass 2 (rule 45, started 22:30 UTC 24 Dec): the minute record (Dec 2018-Sep 2026) as the big teacher.**
+- Stage 1 done: best case for **226,598 games** at minute prices (fills not judged): median **£1,180 a game** at £50 (middle half £634-£1,780; £254 at rule 39). The same minute engine on the 6,715 tape games gives 1.47x the honest tape figure, so the honest equivalent is about **£800 a game**. Of the big moves (4.6 million): goals 57%, swings 21% (stoppages and cards can't be told apart at minute grain), half-time 17%, kick-off 4%. Steady every year 2019-2026 (median £1,096-£1,320). 16% of the total comes from single trades over £1,000 (long-price prints; the tape caps these by money on offer). Golden orders 20/20 (first try 6/20: a float32 ladder fault made fills 1 tick too kind; fixed and rerun).
+- Goal and price models on 39,160 games (2018-2023), checked on 20,143 games (2024-Sep 2026), then fed into v2 on the tape as 'v2m': running.
 
 **Bottom line.** Best case worked out for 6,715 games (all 43 unlocked days, 2 Nov-14 Dec; one game too big for the memory cap left out, Defensa y Justicia v Barracas Central 21 Nov): **£436 a game available with hindsight at £50 stakes (middle half £274-£689; £105 at rule 39's 1% stakes, £100 inside the 2-positions cap)**. 88% of it is in about 7 big moves a game: goals 45%, stoppages (penalty/VAR/injury) 31%, swings 10%.
 

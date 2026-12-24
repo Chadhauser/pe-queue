@@ -230,3 +230,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 - 921 done: best case for 6,715 games (£436 a game with hindsight at £50); goal signal v2 beats the price and the old on locked days 15-23 Dec (calls 10.6% of goals v 3.5%); trading it +£3.35 x216 but inside luck, so v2 is display + a WATCH plan handed to 919. 22:20 UTC
 - 921 22:22 UTC: preflight 807 fix: every losing row in best_921.md now carries tried -> became -> ON PAPER/LEFT; log-loss table shown as gains (higher = better).
 - 921 pass 2 22:25 UTC: rule 45 started: best case + goal/price models on the 202,218-game minute record (2018-2026), then fed into v2 on the tape as v2m.
+- 921 pass 2 23:19 UTC: stage 1 on the minute record: best case for 226,598 games (2018-2026), £1,180 a game at minute prices (about £800 at honest tape fills); goals 57% of big moves. Models training.
