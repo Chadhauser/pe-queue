@@ -4,28 +4,36 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (10:43 UK):** Gaziantep FK 3 Balikesirspor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.40-0.41, the market's 1.95-0.38. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.89. Both ways now: no-goal side on.
+**Bottom line (10:46 UK):** Gaziantep FK 3 Balikesirspor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.40-0.41, the market's 2.06-0.41. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.89. Both ways now: no reading.
+
+### WHAT CHANGED: HALF-TIME Gaziantep FK 3-0 Balikesirspor (10:46 UK, minute 45)
+**Score:** Gaziantep FK 3 Balikesirspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 24 seconds old); the price says 40% for the next 10 minutes.
+**Fair price v market:** Gaziantep FK 100% v 99%, draw 0% v 0%, Balikesirspor 0% v 0%; over 3.5 goals 95% v 92%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Gaziantep FK 1.40, Balikesirspor 0.41 (score 3-0; the market's prices summed to 2.06 and 0.41 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: no sot numbers for this division. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.00.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** pulled the offer on under 3.5 goals at 17.50 (reading changed), nothing matched. Game total -£0.89.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid +£4.52 a minute over the last 5 (12 ticks, 19.00 to 13.00); a goal would have cost -£50.00. The goal side lost £0.28 a minute in drift; a goal would have paid +£2.94. Break-even: the no-goal side if a goal comes less than 47 in 100 in 10 minutes, the goal side if more than 48 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£2.31 a minute over the last 5 (14 ticks, 4.20 to 3.40); a goal would have cost -£33.85. The goal side lost £0.77 a minute in drift; a goal would have paid +£10.34. Break-even: the no-goal side if a goal comes less than 41 in 100 in 10 minutes, the goal side if more than 43 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 47 times in 100; the market says 40%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 47' ? v 42% (3-0)
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (24 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (half time or finished).
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (10:46 UK, minute 47)
+**Score:** Gaziantep FK 3 Balikesirspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 6 seconds old); the price says 42% for the next 10 minutes.
+**Fair price v market:** Gaziantep FK 100% v 99%, draw 0% v 0%, Balikesirspor 0% v 0%; over 3.5 goals 73% v 92%
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (10:42 UK, minute 42)
 **Score:** Gaziantep FK 3 Balikesirspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 19% (the price says 51%); Gaziantep FK quiet 15% (price 43%); Balikesirspor quiet 4% (price 8%). Reading 6 seconds old.
 **Fair price v market:** Gaziantep FK 100% v 99%, draw 0% v 0%, Balikesirspor 0% v 0%; over 3.5 goals 97% v 94%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Gaziantep FK 1.38, Balikesirspor 0.40 (score 3-0; the market's prices summed to 1.50 and 0.29 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: no sot numbers for this division. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.00.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 3.5 goals at 19.00, £50.00. Game total -£0.89.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid +£1.55 a minute over the last 5 (4 ticks, 22.00 to 19.00); a goal would have cost -£50.00. The goal side made £0.09 a minute in drift; a goal would have paid +£3.92. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than always.
-- under 4.5 / over 4.5 goals: no goal paid +£2.10 a minute over the last 5 (9 ticks, 5.10 to 4.20); a goal would have cost -£36.58. The goal side lost £0.38 a minute in drift; a goal would have paid +£9.62. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 28 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 24 times in 100; the market says 51%; we say 19%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 39' 21% v 51% (3-0); 40' 28% v 50%; 41' 21% v 50%
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 42 (Betfair clock, now); score 3-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 6 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 16%, ABOVE the honest price's 12% (score feed 59 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 11% v the price's 10%; near line Over 3.5 +0 ticks; money 0.8x this game's normal over 5 min; correct score 3-0 -1 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: GOAL 3 to Gaziantep FK: Gaziantep FK 3-0 Balikesirspor (10:37 UK, minute 37)
 **Score:** Gaziantep FK 3 Balikesirspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
