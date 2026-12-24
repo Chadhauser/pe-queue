@@ -2,9 +2,9 @@
 
 **Money: £0 on the book from this job (research, plus a paper plan handed to 919). Who pays, if it works: Over backers and Under layers from minute 60, paying for a goal that doesn't come in the next ten minutes.**
 
-**Bottom line.** Best case worked out for 5,992 games (40 of 43 unlocked days; last 3 running): **£442 a game available with hindsight at £50 stakes (£107 at rule 39's 1% stakes)**. 88% of it is in about 7 big moves a game: goals 43%, stoppages (penalty/VAR/injury) 32%.
+**Bottom line.** Best case worked out for 6,715 games (all 43 unlocked days, 2 Nov-14 Dec; one game too big for the memory cap left out, Defensa y Justicia v Barracas Central 21 Nov): **£436 a game available with hindsight at £50 stakes (middle half £274-£689; £105 at rule 39's 1% stakes, £100 inside the 2-positions cap)**. 88% of it is in about 7 big moves a game: goals 45%, stoppages (penalty/VAR/injury) 31%, swings 10%.
 
-**Goal signal v2 v the old v the price on the locked days 15-23 Dec, judged once: v2 beats both at 1, 3, 5 and 10 minutes.** It warns of 10.6% of goals against the old signal's 3.5% (84% of alarms false against 86%).
+**Goal signal v2 v the old v the price on the locked days 15-23 Dec, judged once: v2 beats the price at 1, 3, 5 and 10 minutes (95% ranges clear of zero) and beats the old signal at every horizon (by 0.0006-0.0035; no range computed for that comparison).** It warns of 10.6% of goals against the old signal's 3.5% (84% of alarms false against 86%).
 
 **Trading it** (919's Reading Led Hold fed by v2, with 920's filters): +£3.35 a trade on 216 locked-day trades, both halves up. **But it is inside luck (t 2.21 against the 2.58 line)**, and 920's filters were chosen on days that overlap the test. Without the filters it loses (-£0.93).
 
@@ -31,24 +31,27 @@ Trading in the Reading Led Hold shape: taken fills after the 5 s delay, 2% commi
 
 At the locked-day rate that is about £2,440 a month at £50 stakes, or about £490 a month at rule 39 (£10 worst case). It isn't money yet: it's inside luck, the filters are partly in-sample, and live inputs are short.
 
-Losers turned over: the exact mirror of every trade (same moments, other side, real prices) is running on the check days; result in the next update.
+Losers turned over (exact mirror of every trade on the check days: same moments, other side, real prices after the delay): it loses too. Old signal mirrored -£1.26 a trade (3,192), v2 mirrored -£3.43 (760). The losses are the spread and the timing, not the wrong side.
+
+## What the tape showed before big moves (stage 2: 22,583 moves v 39,678 quiet moments, 14 Nov-14 Dec)
+Mostly WHERE, not WHEN. Big moves come at 0-0 or level (quiet moments: a goal already in) and early (minute 35 v 52), so the next goal line's Over is still short (1.16 v 1.32) and the xG so far is low; all of that is the clock and the score, not a warning. Non-goal moves follow a stoppage (median 4.6 min after one v 11 min) with the Over lines drifting less (far line -3 v -4 ticks in 2 min). Shots, corners and xG in the last 10 minutes barely separate them (AUC 0.48-0.51; 0.5 = no help). Caveat: quiet moments sit later in games, so clock and score were set aside before ranking. This is why most moves come with no warning.
 
 ## What went wrong and was fixed today
 - **Fair price, first build.** Its target was blank when a market closed at full time with no goal, but filled when a goal settled the line, so it said "Over +40-60 points" late in games. Fixed (blanks now 0-0.4% for goal and no-goal moments alike, were 0-84%), retrained, and judged with the fix. On the locked days the fixed fair price explains 7.2% of the 10-minute Over move beyond "price stays put". Match-odds forecasts show no skill.
 - **First locked-day ticket.** The 17:15 ticket was killed when the machine ran out of memory at 17:58, before it scored anything. It was replaced by one judgement of the fixed version (ticket T20261224191631bce947, 19:16), after a dry run on 14 Dec.
 - **Withdrawn claim.** An earlier line said the goal feed lags by a minute. That was wrong: it sits on Betfair's suspension, 94% within 5 s.
 
-## Gap: what nothing warns of (check days, £805,060 of big moves)
+## Gap: what nothing warns of (check days, £805,060 of big moves; counted before the 'stoppage, goal followed' relabel)
 90% of goal moves, and 73-80% of stoppage, swing and red-card moves, had no warning in either signal. What would close it, with dates:
-1. **Live inputs that match training** (stats-feed fields, the old signal's p2 inputs). The live log already shows which inputs are missing per game; the list goes to the 910 owner by 28 Dec. This is the one that decides whether v2 can trade live.
-2. **Quiet markets.** The recorder sends no row when nothing changes; the frame carries the last price forward since today. Done.
+1. **Live inputs that match training.** Tonight's only live game lacked 70 inputs: the stats feed (shots, corners, xG), the old signal's p2, the far goal line and match-odds moves. Started: the live service now keeps its own count of what it lacks (best921/live/missing_live.md, first numbers 25 Dec once games are on), and the nightly adds the day leaving the lock from 3 Jan. The next 921 run hands that list to the 910 and stats-feed owners by file. This is the one that decides whether v2 can trade live.
+2. **Quiet markets.** The recorder sends no row when nothing changes. The fair-price target now carries the last price forward (done today); the inputs still don't: that needs a frame change, not built yet (on the next 921 run's list).
 3. **Correct score in play** is recorded only briefly (0.5% of unwarned goals had it). This needs a recorder change; ask the recorder owner by 28 Dec.
 4. **Stats feed covers about 56% of games.** There is no fix without a second source, which costs money, so it isn't started.
 
 ## Running, registered with the mechanic
 - **pe-v2-921:** live v2 every 10 s, feeding the diary and the screen (fixed fair price on since 20:10 UTC).
 - **Nightly at 04:30 UTC:** each day leaving the lock gets its best case and v2 v old v price; Sunday retrain as v2.<n>, which never replaces v2 by itself.
-- **Golden checks:** 40/40 best-case orders and 20/20 v2 trades match the raw archive.
+- **Golden checks:** 40/40 best-case orders and 20/20 v2 trades (fixed fair price) match the raw archive.
 - **Must-haves that don't apply:** "uncapped" pounds a month is the £50 flat line above (taken fills can't honestly be uncapped). Nothing here is real money.
 
 What I need from you: nothing. 919 owns switching on "Reading Led Hold v2" (WATCH); the steps are in best921/handover/HANDOVER_919.md.
