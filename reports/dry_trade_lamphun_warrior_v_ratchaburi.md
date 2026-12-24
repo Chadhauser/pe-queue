@@ -4,27 +4,32 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (12:33 UK):** Lamphun Warrior 1 Ratchaburi 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.46-0.66, the market's 0.55-0.55. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on.
+**Bottom line (12:34 UK):** Lamphun Warrior 1 Ratchaburi 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.47-0.68, the market's 0.57-0.57. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on.
+
+### WHAT CHANGED: goal signal 29% crossed below the no-goal side's break-even (30%) (12:34 UK, minute 35)
+**Score:** Lamphun Warrior 1 Ratchaburi 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 29% (the price says 42%); Lamphun Warrior quiet 12% (price 21%); Ratchaburi normal 17% (price 21%). Reading 10 seconds old.
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Lamphun Warrior 0.47, Ratchaburi 0.68 (score 1-0; the market's prices summed to 0.57 and 0.57 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** pulled the offer on under 1.5 goals at 12.50 (reading changed), nothing matched; rested an offer to back over 1.5 goals at 1.10, £50.00; pulled the offer on over 1.5 goals at 1.10 (reading changed), nothing matched; rested an offer to back over 1.5 goals at 1.10, £50.00. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.13 a minute over the last 5 (5 ticks, 14.00 to 11.50); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£4.41. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 17 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.21 a minute over the last 5 (8 ticks, 3.65 to 3.25); a goal would have cost -£34.13. The goal side lost £0.54 a minute in drift; a goal would have paid +£13.81. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 28 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 42%; we say 29%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 34' 30% v 31% (1-0); 35' 29% v 42%
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 35 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 10 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 29%, level with the honest price's 29% (score feed 30 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 15% v the price's 16%; Over 4.5 drifted 4 ticks in 2 min; near line Over 1.5 -1 ticks; money 0.8x this game's normal over 5 min; correct score 1-0 -2 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> goal side on; goal signal 30% crossed above the no-goal side's break-even (25%); goal signal 30% crossed above the goal side's break-even (17%) (12:33 UK, minute 34)
 **Score:** Lamphun Warrior 1 Ratchaburi 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 30% (the price says 31%); Lamphun Warrior quiet 12% (price 15%); Ratchaburi normal 18% (price 15%). Reading 9 seconds old.
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Lamphun Warrior 0.46, Ratchaburi 0.66 (score 1-0; the market's prices summed to 0.55 and 0.55 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 1.5 goals at 14.00, £50.00; pulled the offer on under 1.5 goals at 14.00 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 12.50, £50.00; pulled the offer on under 1.5 goals at 12.50 (reading changed), nothing matched; rested an offer to back over 1.5 goals at 1.10, £50.00. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.63 a minute over the last 5 (4 ticks, 14.00 to 12.00); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£4.41. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 17 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.19 a minute over the last 5 (8 ticks, 3.70 to 3.30); a goal would have cost -£34.58. The goal side lost £0.48 a minute in drift; a goal would have paid +£13.36. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 26 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 31%; we say 30%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 30' 31% v 30% (1-0); 32' 31% v 31%
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 34 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 9 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 29%, level with the honest price's 29% (score feed 16 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 15% v the price's 16%; Over 4.5 drifted 3 ticks in 2 min; near line Over 1.5 -1 ticks; money 0.8x this game's normal over 5 min; correct score 1-0 -1 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 31% crossed below the no-goal side's break-even (36%) (12:29 UK, minute 30)
 **Score:** Lamphun Warrior 1 Ratchaburi 0 (confirmed by Betfair's Correct Score and its goal-line markets)
