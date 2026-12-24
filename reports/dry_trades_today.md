@@ -8,7 +8,7 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **Pusamania Borneo FC 0-0 Arema Cronus**, 45'. Expected goals ours 1.26 v market 1.43 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pusamania_borneo_fc_v_arema_cronus.md)
+- **Pusamania Borneo FC 0-0 Arema Cronus**, 47'. Expected goals ours 1.26 v market 1.50 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pusamania_borneo_fc_v_arema_cronus.md)
 
 ## Starting
 
@@ -24,4 +24,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Venados FC v CF America (only £1,390 matched at kick-off (floor £2,000)); Union Bank v Mumbai Ultras FC (only £209 matched at kick-off (floor £2,000)); Rasi Salai United U21 v Suphanburi FC U21 (only £412 matched at kick-off (floor £2,000))
 
-_Rebuilt 09:32:06 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 09:32:20 UK on a change in any game. Plans and readings alone are kept apart and never added._
