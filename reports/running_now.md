@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-24 16:22 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-24 18:50 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **M765-FB1**: £0 a month at £50 a bet, £0 uncapped; 9 of 100 forward paper orders, too early to read. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -223,3 +223,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 919 done: 14:17 UTC 24 Dec: Reading Led Hold frozen 13:03 + live on paper (WATCH), screen, diary, nightly; replay 59 games Hold -£1.67/trade v 872 -£0.36 (both inside luck, NOT YET, 3 Jan); trader.md + head trader now game by game | REAL_MONEY_OFF present: yes
 921 15:50 UTC 24 Dec: goal signal v2 beats the price and the old signal on unseen check days (goal in 10 min log-loss 0.5214 v old 0.5268 v price 0.5289; alarms 84% false v 88%); price forecasts training, trading test next; best case 18/43 days; session alive: 1
 - 921 17:25 UTC: v2 goal signal on diary + screen (display only); fair price found faulty (late-game target), rebuilding, due ~20:30; locked-day judge running; stage 1 28/43 days.
+- 921 19:17 UTC: fair price fixed (8% skill at 10 min); check days v2+fair+920 filters +£4.21/trade t 3.06 (filters partly in-sample), clean +£0.86; locked judge running (2nd ticket, 1st died OOM before scoring).
