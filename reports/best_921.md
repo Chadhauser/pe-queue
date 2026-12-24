@@ -4,6 +4,7 @@ Started 13:01 UTC. £0 a month on the book from this job so far (nothing traded 
 
 Plan: 1) best case with hindsight for every game on the one-second tape (2 Nov-14 Dec, unlocked); 2) what the tape showed before each big move and before quiet moments; 3) new goal signal and price forecast trained on that, old v new v the price on unseen days; 4) what is still unwarned and what data would close it; 5) v2 on the diary/screen/book if it beats the old.
 
-Stage 1: engine being built. Results follow here.
+**Stage 1 (running since 13:20 UTC):** best-case engine built (C kernel, same maths as 909). **Known answer PASSES:** on 909's Inter v Lazio tape it gives £3,052.46 on 499 trades at £50, £764.88 on 559 at 1% stakes, £393.69 on 115 inside the 2% game cap: the same as 909 to the penny (ticket T202612241305278ba7ed, code check only). All 43 unlocked days (2 Nov-14 Dec), every football market recorded, are being pulled and run now; about 2-3 hours on the shared machine.
+Found on the first day: the goal feed's clock runs about a minute behind Betfair's suspension, so goal times are taken from the suspension that began each goal (fixes 41 of 708 big moves on 2 Nov that looked like "stoppages").
 
 What I need from you: nothing.
