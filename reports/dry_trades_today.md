@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-24 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 02:29 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 1 live, 1 about to start, 0 finished, 56 still to come.
+**Day's paper total, 02:31 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 1 live, 1 about to start, 0 finished, 56 still to come.
 
 Trader's own record today (football, settled, each trade once, 0 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,135.41 from £1,000 on 2026-12-16.
 
@@ -8,7 +8,7 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **LD Alajuelense 0-0 CS Cartagines**, 30'. Expected goals ours 0.56 v market 0.52 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_ld_alajuelense_v_cs_cartagines.md)
+- **LD Alajuelense 0-0 CS Cartagines**, 31'. Expected goals ours 0.58 v market 0.54 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_ld_alajuelense_v_cs_cartagines.md)
 
 ## Starting
 
@@ -20,4 +20,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Venados FC v CF America (only £1,390 matched at kick-off (floor £2,000))
 
-_Rebuilt 02:29:34 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 02:31:32 UK on a change in any game. Plans and readings alone are kept apart and never added._
