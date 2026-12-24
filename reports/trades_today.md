@@ -25,7 +25,7 @@ Search book: 4 rules on paper, 11 settled today; 0 promoted to the shortlist so 
 | football | 15:32 | Ironi Ramat HaSharon v Hapoel Eran Hadera | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | none \| - \| - |
 | football | 17:40 | Kuwait SC v Al Fahaheel FC | Under 1.5 Goals | back | taken | 6.80 | £40.63 | lost | -£40.63 | 67483 | trade | none \| - \| - |
 | football | 17:55 | Hapoel Akko v Maccabi Ahi Nazareth | Under 1.5 Goals | back | taken | 4.80 | £8.20 | lost | -£8.20 | 67483 | trade | none \| - \| - |
-| football | 18:32 | Maccabi Yavne v Maccabi Herzliya | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | not stamped yet |
+| football | 18:32 | Maccabi Yavne v Maccabi Herzliya | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | NORMAL 26% (133s) \| - \| - |
 
 Today's total: -£87.74 on 11 settled of 11 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£50.35, bank now £1,417.42, skipped 2,873.
@@ -37,5 +37,5 @@ Search book day figure (body only, order 801): -£87.74 on 11 settled bets, each
 
 | What lost | Bets | Per £100 | Why (from the stamps at the second of each order) | What has been changed |
 |---|---|---|---|---|
-| goals lay, in play | 2 | -100.0 | not enough stamped bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
+| goals lay, in play | 3 | -39.5 | not enough stamped bets | standing signal gate (gate 800): no goals lay while the signal is HIGH; blocked orders logged with what they would have made |
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-24; 223 since it started, 223 settled.
