@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (5 d), Baseball (5 d), Rugby (union and league) (5 d).** **Idea cards past their date: FB-01 (Football), FB-02 (Football), FB-03 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-12 (Football), FB-14 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-28 (Football), FB-32 (Football), FB-33 (Football), FB-38 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Thu 24 Dec 2026 12:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Thu 24 Dec 2026 13:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,135.41 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -12,7 +12,7 @@ Making money at honest fills (paper): Horse racing +£120 in 7 d (182 bets, each
 - outside data paired: 85%
 - fair price / signal: calibrated: goal signal beats 53/level 22/worse 1; fair price beats 1/level 58/worse 8
 - honest tests, last 7 days: 28
-- plans on paper: 34 frozen on the trader (1 waiting: engine not built); 17 older paper rules
+- plans on paper: 35 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 69 of 30 on 8 days (Staged First Goal)
 - money at honest fills (paper, flat, each bet once): -£395 in 8 d (313 bets, each once; not a monthly rate: under 20 days)
 - days since anyone worked on it: 0 (2026-12-24, desk report)
@@ -48,7 +48,7 @@ Making money at honest fills (paper): Horse racing +£120 in 7 d (182 bets, each
 
 **Tennis** · desk: MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down); 1 loser(s) reported bare (what was tried, what it became)
 - one-second days: 21 (from 2026-12-04)
-- outside data paired: singles 91%, doubles 28%
+- outside data paired: singles 92%, doubles 28%
 - fair price / signal: calibrated: tennis beats 1/level 68/worse 7
 - honest tests, last 7 days: 0
 - plans on paper: 1 frozen on the trader (1 waiting: engine not built)
