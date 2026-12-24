@@ -948,3 +948,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-24T17:33 BREAK: memory: only 2.0 GB free, under the 2 GB line (order 741 memory guard)
 2026-12-24T17:14 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
 2026-12-24T18:22 BREAK: racing silent 6 hours on stream_ticks;
+2026-12-24T18:14 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-24T19:21 BREAK: racing silent 6 hours on stream_ticks;
