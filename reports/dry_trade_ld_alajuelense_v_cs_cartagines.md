@@ -6,24 +6,30 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 
 **Bottom line (02:42 UK):** LD Alajuelense 0 CS Cartagines 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.45-0.33, the market's 0.40-0.40. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£2.86. Both ways now: no-goal side on.
 
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (02:42 UK, minute 43)
+**Score:** LD Alajuelense 0 CS Cartagines 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 7% (the price says 26%); LD Alajuelense quiet 4% (price 13%); CS Cartagines quiet 3% (price 13%). Reading 11 seconds old.
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** LD Alajuelense 0.45, CS Cartagines 0.33 (score 0-0; the market's prices summed to 0.40 and 0.40 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** pulled the offer on under 0.5 goals at 3.90 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 3.75, £50.00; pulled the offer on under 0.5 goals at 3.75 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 3.65, £50.00; pulled the offer on under 0.5 goals at 3.65 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 3.45, £50.00. Game total -£2.86.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.42 a minute over the last 5 (10 ticks, 3.95 to 3.45); a goal would have cost -£50.00. The goal side lost £0.49 a minute in drift; a goal would have paid +£18.13. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 21 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.95 a minute over the last 5 (15 ticks, 1.69 to 1.54); a goal would have cost -£25.51. The goal side lost £1.30 a minute in drift; a goal would have paid +£37.43. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 22 times in 100; the market says 26%; we say 7%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 38' 17% v 26% (0-0); 40' 14% v 26%; 41' 11% v 26%; 43' 7% v 26%
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 382 of 503 games agreed, strong). Facts: minute 43 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 11 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 7%, level with the honest price's 8% (score feed 19 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 8% v the price's 6%; Over 4.5 drifted 3 ticks in 2 min; near line Over 0.5 -3 ticks; money 1.5x this game's normal over 5 min; correct score 0-0 -3 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 17% crossed below the no-goal side's break-even (20%); goal signal 17% crossed below the goal side's break-even (22%) (02:37 UK, minute 38)
 **Score:** LD Alajuelense 0 CS Cartagines 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 17% (the price says 26%); LD Alajuelense quiet 10% (price 13%); CS Cartagines quiet 7% (price 13%). Reading 9 seconds old.
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** LD Alajuelense 0.41, CS Cartagines 0.30 (score 0-0; the market's prices summed to 0.34 and 0.34 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back under 0.5 goals at 3.90, £50.00. Game total -£2.86.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.26 a minute over the last 5 (6 ticks, 4.40 to 3.90); a goal would have cost -£50.00. The goal side lost £0.44 a minute in drift; a goal would have paid +£15.19. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 22 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 20 times in 100; the market says 26%; we say 17%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 36' 18% v 26% (0-0)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 38 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 9 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 15%, level with the honest price's 14% (score feed 16 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 11% v the price's 11%; Over 4.5 drifted 1 ticks in 2 min; near line Over 0.5 -2 ticks; money 0.5x this game's normal over 5 min; correct score 0-0 -4 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: goal signal 18% crossed above the no-goal side's break-even (16%); goal signal 18% crossed above the goal side's break-even (16%) (02:35 UK, minute 36)
 **Score:** LD Alajuelense 0 CS Cartagines 0 (confirmed by Betfair's Correct Score and its goal-line markets)
