@@ -4,12 +4,12 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:59 UK):** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.57-0.52. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (19:04 UK):** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.57-0.52. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:59 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:04 UK, minute 45)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 82 seconds old); the price says 22% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 26% v 30%, draw 50% v 41%, Wydad Casablanca 24% v 29%; over 4.5 goals 59% v 70%
+**Goal signal:** no fresh reading for this game (newest 81 seconds old); the price says 21% for the next 10 minutes.
+**Fair price v market:** Raja Casablanca 26% v 29%, draw 50% v 42%, Wydad Casablanca 24% v 29%; over 4.5 goals 59% v 69%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Raja Casablanca 0.00, Wydad Casablanca 0.00 (score 2-2; the market's prices summed to 0.57 and 0.52 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.03.
@@ -20,11 +20,16 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 4.5 / over 4.5 goals: no goal paid +£2.22 a minute over the last 5 (11 ticks, 4.60 to 3.75); a goal would have cost -£50.00. The goal side made £0.14 a minute in drift; a goal would have paid +£20.09. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than always.
 - the draw (back it / lay it): no goal paid +£1.42 a minute over the last 5 (18 ticks, 2.84 to 2.48); a goal would have cost -£20.05 (reopened price from our fair price). The goal side made £0.16 a minute in drift; a goal would have paid +£24.40. Break-even: the no-goal side if a goal comes less than 42 in 100 in 10 minutes, the goal side if more than always.
 - In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 23%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' ? v 23% (2-2)
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (82 s old, must be under 180 s) (rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (81 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (no score feed for this match).
 - GOAL SIGNAL v2 (921): no reading (no score feed for this match).
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:59 UK, minute 45)
+**Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 82 seconds old); the price says 22% for the next 10 minutes.
+**Fair price v market:** Raja Casablanca 26% v 30%, draw 50% v 41%, Wydad Casablanca 24% v 29%; over 4.5 goals 59% v 70%
 
 ### WHAT CHANGED: HALF-TIME Raja Casablanca 2-2 Wydad Casablanca (18:54 UK, minute 45)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
