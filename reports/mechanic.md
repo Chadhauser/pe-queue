@@ -242,3 +242,4 @@
 - 2026-12-24T08:00Z stale: replay873led - heartbeat_led was 6342 min old (limit 60): stopped [none], restarted [FAILED]
 - 2026-12-24T09:05Z stale: replay873led - heartbeat_led was 6407 min old (limit 60): stopped [none], restarted [FAILED]
 - 2026-12-24T10:05Z stale: replay873led - heartbeat_led was 6467 min old (limit 60): stopped [none], restarted [FAILED]
+- 2026-12-24T10:10Z stale: hthub - hub.heartbeat was 659 min old (limit 130): stopped [2892007 ], restarted [3147391 ]
