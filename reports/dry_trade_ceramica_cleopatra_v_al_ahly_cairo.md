@@ -6,28 +6,33 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 
 **Bottom line (19:45 UK):** Ceramica Cleopatra 2 Al Ahly Cairo 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.34-0.88, the market's 0.94-1.93. The live trader: 6 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£2.67, both ways +£15.02. Both ways now: no-goal side on.
 
-### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 23% crossed below the no-goal side's break-even (29%) (19:45 UK, minute 82)
+### WHAT CHANGED: shadow BOTH WAYS IN: backed under 4.5 goals at 1.56 (19:45 UK, minute 82)
 **Score:** Ceramica Cleopatra 2 Al Ahly Cairo 2 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total quiet 23% (the price says 29%); Ceramica Cleopatra quiet 6% (price 10%); Al Ahly Cairo normal 17% (price 19%). Reading 62 seconds old.
-**Fair price v market:** Ceramica Cleopatra 8% v 7%, draw 76% v 66%, Al Ahly Cairo 16% v 27%; over 4.5 goals 25% v 36%
+**Goal signal, next 10 minutes:** total quiet 23% (the price says 30%); Ceramica Cleopatra quiet 6% (price 11%); Al Ahly Cairo normal 17% (price 20%). Reading 79 seconds old.
+**Fair price v market:** Ceramica Cleopatra 8% v 6%, draw 76% v 66%, Al Ahly Cairo 16% v 27%; over 4.5 goals 25% v 37%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Ceramica Cleopatra 0.34, Al Ahly Cairo 0.88 (score 2-2; the market's prices summed to 0.94 and 1.93 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.47.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£2.67.
-**BOTH WAYS shadow trader (not counted):** out of over 4.5 goals: in 2.12, out 2.44, -£7.15 (reading turned); rested an offer to back under 4.5 goals at 1.56, £50.00. Game total +£15.02.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 4.5 goals at 1.56, £50.00; matched £50.00 backing under 4.5 goals at 1.56 (resting offer); open now -£0.94 at the real price. Game total +£15.02.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - under 4.5 / over 4.5 goals: no goal paid +£2.07 a minute over the last 5 (33 ticks, 1.89 to 1.56); a goal would have cost -£50.00. The goal side lost £2.34 a minute in drift; a goal would have paid +£56.84. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 29 in 100.
 - the draw (back it / lay it): no goal paid +£1.61 a minute over the last 5 (25 ticks, 1.77 to 1.52); a goal would have cost -£42.17 (reopened price from our fair price). The goal side lost £1.73 a minute in drift; a goal would have paid +£41.37. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 30 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 29 times in 100; the market says 29%; we say 23%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 81' 24% v 30% (2-2)
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 166 of 269 games agreed, holding). Facts: minute 82 (Betfair clock, now); score 2-2 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 62 s old).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 82' 23% v 29% (2-2)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 166 of 269 games agreed, holding). Facts: minute 82 (Betfair clock, now); score 2-2 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 79 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 23%, level with the honest price's 22% (score feed 45 s old, stream 8 s old).
-- OTHER MARKETS (910): goal in 5 min 13% v the price's 16%; near line Over 4.5 -14 ticks; money 1.1x this game's normal over 5 min; correct score 2-2 -10 ticks.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 22%, level with the honest price's 22% (score feed 16 s old, stream 0 s old).
+- OTHER MARKETS (910): goal in 5 min 14% v the price's 16%; near line Over 4.5 -8 ticks; money 1.2x this game's normal over 5 min; correct score 2-2 -9 ticks.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 16%, BELOW the price's 22% (old signal 23%); next 5 min 10% v the price's 16%. Inputs held 159/190, read 5 s ago.
+- GOAL SIGNAL v2 (921): goal in the next 10 min 16%, BELOW the price's 22% (old signal 23%); next 5 min 9% v the price's 16%. Inputs held 159/190, read 12 s ago.
 - (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 23% crossed below the no-goal side's break-even (29%) (19:45 UK, minute 82)
+**Score:** Ceramica Cleopatra 2 Al Ahly Cairo 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 23% (the price says 29%); Ceramica Cleopatra quiet 6% (price 10%); Al Ahly Cairo normal 17% (price 19%). Reading 62 seconds old.
+**Fair price v market:** Ceramica Cleopatra 8% v 7%, draw 76% v 66%, Al Ahly Cairo 16% v 27%; over 4.5 goals 25% v 36%
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 4.5 goals: in 2.12, out 2.44, -£7.15 (reading turned) (19:43 UK, minute 80)
 **Score:** Ceramica Cleopatra 2 Al Ahly Cairo 2 (confirmed by Betfair's Correct Score and its goal-line markets)
