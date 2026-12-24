@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 12 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 14 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -27,12 +27,15 @@ Search book: 4 rules on paper, 12 settled today; 0 promoted to the shortlist so 
 | football | 17:55 | Hapoel Akko v Maccabi Ahi Nazareth | Under 1.5 Goals | back | taken | 4.80 | £8.20 | lost | -£8.20 | 67483 | trade | none \| - \| - |
 | football | 18:32 | Maccabi Yavne v Maccabi Herzliya | Under 2.5 Goals | back | taken | 1.20 | £50.00 | won | +£9.80 | 924 | bet | NORMAL 26% (133s) \| - \| - |
 | football | 19:31 | Petrojet v Modern Sport FC | Under 2.5 Goals | back | taken | 1.22 | £50.00 | won | +£10.78 | 924 | bet | LOW 14% (50s) \| - \| - |
+| football | 20:55 | Dunbeholden FC v Arnett Gardens FC | Under 1.5 Goals | back | taken | 5.60 | £3.73 | won | +£4.73 | 67483 | trade | not stamped yet |
+| football | 21:32 | Racing United FC v Mount Pleasant FC | Under 1.5 Goals | back | taken | 5.10 | £18.28 | lost | -£18.28 | 67483 | trade | not stamped yet |
+| football | 21:45 | Tru-Juice FC v Montego Bay United | Under 2.5 Goals | back | taken | 1.13 | £50.00 | open | - | 924 | bet | not stamped yet |
 
-Today's total: -£76.96 on 12 settled of 12 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£50.35, bank now £1,417.42, skipped 2,873.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£76.96 on 12 settled, £441 staked (-17.5 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,062.49 on 5,054 settled, £158,606 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: -£90.51 on 14 settled of 15 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£50.35, bank now £1,417.42, skipped 2,875.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£90.51 on 14 settled, £463 staked (-19.6 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,076.03 on 5,056 settled, £158,628 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£76.96 on 12 settled bets, each bet once.
+Search book day figure (body only, order 801): -£90.51 on 14 settled bets, each bet once.
 
 **What lost and why (order 801: no loss total in any headline; each bet counted once)**
 
