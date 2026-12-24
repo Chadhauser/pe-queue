@@ -4,12 +4,12 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (17:37 UK):** Kuwait SC 1 Al Fahaheel FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.06-0.02, the market's 1.14-0.43. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (17:42 UK):** Kuwait SC 1 Al Fahaheel FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.06-0.02, the market's 1.14-0.43. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (17:37 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (17:42 UK, minute 45)
 **Score:** Kuwait SC 1 Al Fahaheel FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 724 seconds old); the price says 33% for the next 10 minutes.
-**Fair price v market:** Kuwait SC 84% v 87%, draw 13% v 10%, Al Fahaheel FC 3% v 2%; over 1.5 goals 79% v 86%
+**Goal signal:** no fresh reading for this game (newest 471 seconds old); the price says 33% for the next 10 minutes.
+**Fair price v market:** Kuwait SC 84% v 88%, draw 13% v 10%, Al Fahaheel FC 3% v 2%; over 1.5 goals 79% v 86%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Kuwait SC 0.06, Al Fahaheel FC 0.02 (score 1-0; the market's prices summed to 1.14 and 0.43 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.46.
@@ -20,11 +20,16 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 1.5 / over 1.5 goals: no goal paid -£6.32 a minute over the last 5 (-61 ticks, 2.72 to 7.40); a goal would have cost -£50.00. The goal side made £3.85 a minute in drift; a goal would have paid +£30.87. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
 - under 2.5 / over 2.5 goals: no goal paid -£3.64 a minute over the last 5 (-67 ticks, 1.54 to 2.42); a goal would have cost -£39.59. The goal side made £6.70 a minute in drift; a goal would have paid +£75.80. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
 - In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 33%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' ? v 33% (1-0)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 45 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 724 s old). NO TRADE: missing the goal reading (724 s old, must be under 180 s).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (471 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (half time or finished).
 - GOAL SIGNAL v2 (921): no reading (no goal-signal input row from 910 this cycle: v2 shows 'no reading').
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (17:37 UK, minute 45)
+**Score:** Kuwait SC 1 Al Fahaheel FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 724 seconds old); the price says 33% for the next 10 minutes.
+**Fair price v market:** Kuwait SC 84% v 87%, draw 13% v 10%, Al Fahaheel FC 3% v 2%; over 1.5 goals 79% v 86%
 
 ### WHAT CHANGED: HALF-TIME Kuwait SC 1-0 Al Fahaheel FC (17:32 UK, minute 45)
 **Score:** Kuwait SC 1 Al Fahaheel FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
