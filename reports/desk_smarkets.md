@@ -1,5 +1,3 @@
-MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down); 2 loser(s) reported bare (what was tried, what it became)
-
 Smarkets desk, 24 Dec 2026: nothing live, £0 a month. Found today: in football Betfair follows a Smarkets move (406 times the same way v 291 the other way within 30 s); no version is past its luck line yet after the 5-second bet delay, so nothing goes on the trader. Next: time how much of that follow comes after the first 5 seconds, by 31 Dec.
 Goal signal and fair price: not used today. This measured which exchange moves first, and Betfair's own one-second price was the yardstick. The goal signal adds nothing here: the entries are moments with no goal and no suspension. The fair price comes in only once one exchange is shown to lead by more than the delay.
 Must-haves: 3 (form) does not apply: this tests which exchange moves first, not a bet on the match. 6 (nightly re-test) does not apply: there is no plan to re-test. 7 kept: lays at 5.0 or longer were skipped (464 in the main football run, 48 in tennis).
