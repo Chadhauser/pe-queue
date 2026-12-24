@@ -4,26 +4,37 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (10:01 UK):** Pusamania Borneo FC 2 Arema Cronus 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.54-0.62, the market's 1.71-0.91. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£7.14. Both ways now: no trade: the price is fair.
+**Bottom line (10:02 UK):** Pusamania Borneo FC 3 Arema Cronus 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.56-0.64, the market's 1.74-0.93. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£7.14. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 3 to Pusamania Borneo FC: Pusamania Borneo FC 3-0 Arema Cronus (10:02 UK, minute 74)
+**Score:** Pusamania Borneo FC 3 Arema Cronus 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 26% (the price says 31%); Pusamania Borneo FC normal 14% (price 17%); Arema Cronus normal 12% (price 14%). Reading 12 seconds old.
+**Fair price v market:** Pusamania Borneo FC 100% v 99%, draw 0% v 1%, Arema Cronus 0% v 0%; over 3.5 goals 36% v 52%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Pusamania Borneo FC 1.56, Arema Cronus 0.64 (score 3-0; the market's prices summed to 1.74 and 0.93 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.15.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£7.14.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid -£4.02 a minute over the last 5 (-79 ticks, 1.28 to 2.14); a goal would have cost ?. The goal side made £14.45 a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than never.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 35%; we say 26%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 74' 26% v 35% (2-0) goal pending
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 74 (Betfair clock, now); score 3-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 12 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 27%, level with the honest price's 29% (score feed 5 s old, stream 2 s old).
+- OTHER MARKETS (910): goal in 5 min 19% v the price's 16%; near line Over 3.5 +90 ticks; money 1.0x this game's normal over 5 min; correct score 3-0 -59 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: Betfair's Correct Score has disagreed with our score for 63 seconds (10:02 UK, minute 73)
+**Score:** Pusamania Borneo FC 2 Arema Cronus 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 63 seconds).
+**Goal signal, next 10 minutes:** total high 29% (the price says 34%); Pusamania Borneo FC normal 20% (price 19%); Arema Cronus quiet 9% (price 15%). Reading 60 seconds old.
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (10:01 UK, minute 73)
 **Score:** Pusamania Borneo FC 2 Arema Cronus 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **Goal signal, next 10 minutes:** total high 29% (the price says 34%); Pusamania Borneo FC normal 20% (price 19%); Arema Cronus quiet 9% (price 15%). Reading 9 seconds old.
 **Fair price v market:** Pusamania Borneo FC 99% v 99%, draw 1% v 1%, Arema Cronus 0% v 0%; over 2.5 goals 37% v 57%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Pusamania Borneo FC 1.54, Arema Cronus 0.62 (score 2-0; the market's prices summed to 1.71 and 0.91 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.15.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back over 2.5 goals at 1.81, £50.00; pulled the offer on over 2.5 goals: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles). Game total -£7.14.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 72' 26% v 32% (2-0); 73' 29% v 34% goal pending
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 73 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 9 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 29%, level with the honest price's 29% (score feed 17 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 27% v the price's 24%; Over 4.5 shortened 42 ticks in 2 min; near line Over 3.5 +96 ticks; money 1.2x this game's normal over 5 min; correct score 2-0 +14 ticks. FAR LINE SIGN ON (Over shortened 2+ ticks in 2 min: on 14-19 Nov a goal came in 5 min 18% v 13.5% priced).
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (10:00 UK, minute 72)
 **Score:** Pusamania Borneo FC 2 Arema Cronus 0 (confirmed by Betfair's Correct Score and its goal-line markets)
