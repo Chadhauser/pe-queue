@@ -4,47 +4,54 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:22 UK):** Goztepe 0 Corum Belediyespor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.69-0.74. The live trader: 4 positions on this game (1 counted, the rest watching only), -£52.76 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (15:24 UK):** Goztepe 0 Corum Belediyespor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.75-0.76. The live trader: 6 positions on this game (1 counted, the rest watching only), -£59.28 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+
+### WHAT CHANGED: Second-Half Goal Over 0.5 At 60 IN: BACK Over 0.5 Goals at 1.51 (watching only); Second-Half Goal Over 0.5 At 60 From 1.48 IN: BACK Over 0.5 Goals at 1.51 (watching only) (15:24 UK, minute 67)
+**Score:** Goztepe 0 Corum Belediyespor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 23 seconds old); the price says 33% for the next 10 minutes.
+**Fair price v market:** Goztepe 39% v 41%, draw 47% v 45%, Corum Belediyespor 14% v 14%; over 0.5 goals 61% v 66%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Goztepe 0.00, Corum Belediyespor 0.00 (score 0-0; the market's prices summed to 1.72 and 0.75 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Goztepe 2.23, Corum Belediyespor 1.24, total 3.47 (ratings to 2026-12-21, 10+ games each); rest of game from minute 66: 1.15; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.28.
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.18; now -£11.44 if closed at the real price; 15:24 Second-Half Goal Over 0.5 At 60: entry, Over 0.5 Goals, BACK, asked the best price on offer, got 1.51, stake £50.00, target none, stop none; why: filled 50.00 at 1.51 (watching only: not counted); OPEN: Second-Half Goal Over 0.5 At 60 on Over 0.5 Goals, in at 1.51; now -£0.65 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.18; now -£11.44 if closed at the real price; 15:24 Second-Half Goal Over 0.5 At 60 From 1.48: entry, Over 0.5 Goals, BACK, asked 1.48 to 1000, got 1.51, stake £50.00, target none, stop none; why: filled 50.00 at 1.51 (watching only: not counted); OPEN: Second-Half Goal Over 0.5 At 60 From 1.48 on Over 0.5 Goals, in at 1.51; now -£0.65 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Over 0.5 Goals at 1.51 (Second-Half Goal Over 0.5 At 60, card: watch, paper only); the instruction is 1 seconds old.**
+**If you were trading this by hand, this is the moment and the price: BACK Over 0.5 Goals at 1.51 (Second-Half Goal Over 0.5 At 60 From 1.48, card: watch, paper only); the instruction is 1 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£2.37 a minute over the last 5 (15 ticks, 3.85 to 3.10); a goal would have cost -£50.00. The goal side lost £0.87 a minute in drift; a goal would have paid +£17.64. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 33 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£1.57 a minute over the last 5 (23 ticks, 1.67 to 1.44); a goal would have cost -£23.06. The goal side lost £2.36 a minute in drift; a goal would have paid +£35.19. Break-even: the no-goal side if a goal comes less than 40 in 100 in 10 minutes, the goal side if more than 40 in 100.
+- the draw (back it / lay it): no goal paid +£1.38 a minute over the last 5 (16 ticks, 2.60 to 2.28); a goal would have cost -£30.67 (reopened price from our fair price). The goal side lost £1.33 a minute in drift; a goal would have paid +£30.35. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 32 times in 100; the market says 34%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 65' ? v 34% (0-0); 66' ? v 34%
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (23 s old, must be under 180 s) (rule 38).
+  - Recording: all 34 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 29 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 0 (current score): back/lay 2.92/2.96 now, 3.70/3.80 5 minutes ago; one quiet minute +£2.78 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £47 at our resting price, £19 to take; should be 2.91 from the busy markets (behind by 2 steps).
+  - Correct score 1 - 0 (Goztepe scores next): back/lay 3.80/3.95 now, 4.00/4.20 5 minutes ago; one quiet minute +£0.62 per £50 backed; a goal now -£16.07; gap 3 steps; money waiting £14 at our resting price, £58 to take; should be 3.95 from the busy markets (behind by 2 steps).
+  - Correct score 0 - 1 (Corum Belediyespor scores next): back/lay 9.00/9.60 now, 9.80/11.00 5 minutes ago; one quiet minute +£1.43 per £50 backed; a goal now +£31.82; gap 3 steps; money waiting £7 at our resting price, £85 to take; should be 8.77 from the busy markets (behind by 3 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 27 placed, 14 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Match Odds: lay The Draw at 2.26: +£0.52 on £50 (+1.0p per £1), quiet minute -£1.53, gap 2 steps, money £137, implied 2.31**
+    - **Goal Lines: back Over 3.5 at 46.00: +£0.45 on £8 (+5.8p per £1), quiet minute -£6.00, gap 4 steps, money £8, implied 42.63**
+    - **Correct Score: back 0 - 1 at 9.00: +£0.40 on £50 (+0.8p per £1), quiet minute +£1.43, gap 3 steps, money £85, implied 8.77**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 11.50: +£0.32 on £6 (+5.3p per £1), quiet minute -£4.33, gap 1 steps, money £6, implied 10.72**
+    - **Both teams to Score?: back No at 1.18: +£0.16 on £50 (+0.3p per £1), quiet minute +£0.74, gap 2 steps, money £380, implied 1.17**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 46.00: +£0.16 on £3 (+5.8p per £1), quiet minute -£5.64, gap 3 steps, money £3, implied 42.63**
+    - **Asian Handicap: lay Corum Belediyespor +1.75 at 1.09: +£0.00 on £50 (+0.0p per £1), quiet minute -£0.37, gap 2 steps, money £215, implied 1.09**
+    - Over/Under 0.5 Goals: back Under 0.5 Goals at 2.90: -£0.03 on £2 (-1.7p per £1), quiet minute +£2.70, gap 2 steps, money £2, implied 2.91
+    - Over/Under 4.5 Goals: lay Under 4.5 Goals at 1.01: -£0.26 on £50 (-0.5p per £1), quiet minute -, gap - steps, money £4,317, implied 1.00
+    - Match Odds and Over/Under 2.5 Goals: back Goztepe/Over 2.5 Goals at 14.50: -£0.37 on £33 (-1.1p per £1), quiet minute -£4.00, gap 6 steps, money £33, implied 14.39
+    - Over/Under 1.5 Goals: lay Under 1.5 Goals at 1.41: -£0.38 on £49 (-0.8p per £1), quiet minute -£1.71, gap 1 steps, money £49, implied 1.41
+    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.46 on £50 (-0.9p per £1), quiet minute -, gap - steps, money £1,389, implied 1.00
+  - Break-even, back Yes (Both teams to Score?): pays if a goal comes more than 24 in 100; the market says 19 in 100; we say -.
+  - Break-even, back No (Both teams to Score?): pays if a goal comes less than 34 in 100; the market says 19 in 100; we say -.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+- 910 READINGS: no reading (no score feed for this match).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:22 UK, minute 65)
 **Score:** Goztepe 0 Corum Belediyespor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 41 seconds old); the price says 34% for the next 10 minutes.
 **Fair price v market:** Goztepe 40% v 42%, draw 46% v 43%, Corum Belediyespor 14% v 15%; over 0.5 goals 62% v 69%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Goztepe 0.00, Corum Belediyespor 0.00 (score 0-0; the market's prices summed to 1.69 and 0.74 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Goztepe 2.23, Corum Belediyespor 1.24, total 3.47 (ratings to 2026-12-21, 10+ games each); rest of game from minute 65: 1.19; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.28.
-**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.18; now -£9.59 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.18; now -£9.59 if closed at the real price
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£2.97 a minute over the last 5 (17 ticks, 4.30 to 3.30); a goal would have cost -£50.00. The goal side lost £0.96 a minute in drift; a goal would have paid +£15.68. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 38 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.87 a minute over the last 5 (28 ticks, 1.75 to 1.47); a goal would have cost -£23.48. The goal side lost £2.63 a minute in drift; a goal would have paid +£30.21. Break-even: the no-goal side if a goal comes less than 44 in 100 in 10 minutes, the goal side if more than 46 in 100.
-- the draw (back it / lay it): no goal paid +£1.68 a minute over the last 5 (20 ticks, 2.74 to 2.34); a goal would have cost -£29.41 (reopened price from our fair price). The goal side lost £1.83 a minute in drift; a goal would have paid +£28.97. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 39 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 37 times in 100; the market says 34%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 60' ? v 36% (0-0); 61' ? v 35%; 62' ? v 35%; 63' ? v 35%; 64' ? v 34%
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (41 s old, must be under 180 s) (rule 38).
-  - Recording: all 34 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 29 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 0 (current score): back/lay 3.15/3.25 now, 4.20/4.30 5 minutes ago; one quiet minute +£3.17 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £200 at our resting price, £17 to take; should be 3.21 from the busy markets (behind by 0 steps).
-  - Correct score 1 - 0 (Goztepe scores next): back/lay 3.95/4.20 now, 4.20/4.40 5 minutes ago; one quiet minute +£0.47 per £50 backed; a goal now -£17.27; gap 3 steps; money waiting £145 at our resting price, £14 to take; should be 4.05 from the busy markets (behind by 0 steps).
-  - Correct score 0 - 1 (Corum Belediyespor scores next): back/lay 9.00/9.60 now, 9.40/9.80 5 minutes ago; one quiet minute +£0.20 per £50 backed; a goal now +£24.32; gap 3 steps; money waiting £5 at our resting price, £12 to take; should be 8.57 from the busy markets (behind by 4 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 27 placed, 14 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Correct Score: back Any Other Home Win at 150.00: +£1.87 on £7 (+28.5p per £1), quiet minute -£6.82, gap 7 steps, money £7, implied 114.43**
-    - **Corum Belediyespor +3: back Goztepe -3 at 180.00: +£0.47 on £4 (+12.3p per £1), quiet minute -£5.71, gap 10 steps, money £4, implied 157.06**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 38.00: +£0.43 on £3 (+15.0p per £1), quiet minute -£6.15, gap 5 steps, money £3, implied 32.40**
-    - **Match Odds: back Corum Belediyespor at 6.40: +£0.25 on £12 (+2.1p per £1), quiet minute -£0.59, gap 2 steps, money £12, implied 6.16**
-    - **Over/Under 2.5 Goals: lay Under 2.5 Goals at 1.12: +£0.22 on £50 (+0.4p per £1), quiet minute -£0.90, gap 1 steps, money £761, implied 1.13**
-    - **Over/Under 1.5 Goals: lay Under 1.5 Goals at 1.47: +£0.06 on £50 (+0.1p per £1), quiet minute -£1.99, gap 1 steps, money £122, implied 1.48**
-    - **Goal Lines: back Over 2.5 at 9.00: +£0.01 on £40 (+0.0p per £1), quiet minute -£4.38, gap 6 steps, money £40, implied 8.84**
-    - Both teams to Score?: back No at 1.21: -£0.00 on £4 (-0.0p per £1), quiet minute +£0.95, gap 3 steps, money £4, implied 1.21
-    - Draw no Bet: back Corum Belediyespor at 3.65: -£0.07 on £13 (-0.5p per £1), quiet minute -£0.24, gap 9 steps, money £13, implied 3.63
-    - Over/Under 4.5 Goals: back Over 4.5 Goals at 140.00: -£0.11 on £2 (-5.5p per £1), quiet minute -, gap - steps, money £2, implied 145.23
-    - Over/Under 0.5 Goals: lay Under 0.5 Goals at 3.30: -£0.26 on £6 (-4.3p per £1), quiet minute -£3.12, gap 2 steps, money £6, implied 3.21
-    - Corum Belediyespor +2: lay Corum Belediyespor +2 at 1.17: -£0.36 on £50 (-0.7p per £1), quiet minute -£0.72, gap 6 steps, money £684, implied 1.16
-  - Break-even, back Yes (Both teams to Score?): pays if a goal comes more than 27 in 100; the market says 21 in 100; we say -.
-  - Break-even, back No (Both teams to Score?): pays if a goal comes less than 39 in 100; the market says 21 in 100; we say -.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
-- 910 READINGS: no reading (no score feed for this match).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:17 UK, minute 60)
 **Score:** Goztepe 0 Corum Belediyespor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
