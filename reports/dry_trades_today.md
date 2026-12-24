@@ -20,4 +20,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Venados FC v CF America (only £1,390 matched at kick-off (floor £2,000))
 
-_Rebuilt 02:27:33 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 02:27:46 UK on a change in any game. Plans and readings alone are kept apart and never added._
