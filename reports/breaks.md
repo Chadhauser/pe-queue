@@ -938,3 +938,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-24T11:20 BREAK: racing silent 6 hours on stream_ticks;
 2026-12-24T12:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
 2026-12-24T12:20 BREAK: racing silent 6 hours on stream_ticks;
+2026-12-24T12:48 BREAK: placer (dry) stopped for the UK day 2026-12-24: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
+2026-12-24T13:22 BREAK: racing silent 6 hours on stream_ticks;
