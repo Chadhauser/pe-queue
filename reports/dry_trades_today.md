@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-24 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 10:16 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 3 live, 1 about to start, 1 finished, 49 still to come.
+**Day's paper total, 10:17 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 3 live, 1 about to start, 1 finished, 49 still to come.
 
 Trader's own record today (football, settled, each trade once, 0 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,135.41 from £1,000 on 2026-12-16.
 
@@ -8,11 +8,11 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **Pusamania Borneo FC 3-0 Arema Cronus (goal pending)**, 88'. Expected goals ours 2.62 v market 3.21 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pusamania_borneo_fc_v_arema_cronus.md)
+- **Pusamania Borneo FC 4-0 Arema Cronus**, 89'. Expected goals ours 2.63 v market 3.24 v goals 4. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pusamania_borneo_fc_v_arema_cronus.md)
 
 - **Gaziantep FK 1-0 Balikesirspor**, 17'. Expected goals ours 0.71 v market 0.65 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_gaziantep_fk_v_balikesirspor.md)
 
-- **Karvan Evlakh 2-0 Sabail**, 14'. Expected goals ours 0.40 v market 0.34 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_karvan_evlakh_v_sabail.md)
+- **Karvan Evlakh 2-0 Sabail**, 15'. Expected goals ours 0.43 v market 0.37 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_karvan_evlakh_v_sabail.md)
 
 ## Starting
 
@@ -28,4 +28,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Venados FC v CF America (only £1,390 matched at kick-off (floor £2,000)); Union Bank v Mumbai Ultras FC (only £209 matched at kick-off (floor £2,000)); Rasi Salai United U21 v Suphanburi FC U21 (only £412 matched at kick-off (floor £2,000)); Garhwal FC v Noida City FC (only £53 matched at kick-off (floor £2,000)); Baku Sporting v Cebrayil FK (only £472 matched at kick-off (floor £2,000)); Kasetsart FC U21 v Prachuap U21 (only £186 matched at kick-off (floor £2,000))
 
-_Rebuilt 10:16:49 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 10:17:38 UK on a change in any game. Plans and readings alone are kept apart and never added._
