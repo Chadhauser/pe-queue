@@ -1,17 +1,16 @@
-Football, 23 Dec 2026: nothing live for real money (£0; paper -£1,633 a month at honest fills); a fair-price stop on the lay-the-draw plan made it worse (-£2.72 a trade v -£1.87 on the same 94 games), because the 6-point gap is the goal arriving, not a warning before it, so the next try lets our price pick the game instead.
-Must-haves: 7 kept (no lay at 5.0+, the engine refuses it); 5 kept (one row per game per version); 6 is the nightly loop's job; 3 (form) not used: today's test used the fair price and the clock only. Data: the trader's state files were 1 minute old at 06:29 UTC.
-1. Data to the trade? The new exit, yes: out the second our fair draw sits 6+ points above the market. The entry is still the plan's fixed rule (draw 3.0-4.9, favourite under 2.0); the next try changes that.
-2. Honest fills, history we own? Yes, the trader's own engine, unchanged, 21 Nov-9 Dec, before the lock. Bet delay: real from 3 Dec; 21 Nov-2 Dec has none recorded, so 5 seconds was assumed and that half is reported apart. No locked day read.
-3. In and out? Yes: out at a goal, at minute 70, or at the fair-draw stop.
-4. Other ways tried? Two versions, each written and hashed before its run: stop at once (3f423189), and stop only if the gap holds 2 minutes (6c8b7639). The next way, entry chosen by our price, is on the card.
-5. Closer to money? Only by ruling out one exit. The plan's losses come from its goal exits (77 of 94 games), not from a missing stop.
-6. Data v the idea: the card's idea (847: our draw price leads the market) holds as a fact but does not give a stop. In 36 of the 40 games where it fired, a goal was arriving and the original went out at that goal anyway. Taking the move early cost money.
-Who is on the other side: draw backers pricing by the clock. Before a goal they are not wrong by 6 points; the gap opens as the goal goes in.
-Done: card FB-17, 94 games. As written -£175.75 (A -£225, B +£49). Stop at once -£255.52 (A -£238, B -£17): worse on both halves, worse in 19 games, better in 12. Stop held 2 minutes -£174.42: fired 4 times, level. Files: /root/pe-desks/football_desk/fb17/ (fb17.py, out/, out_hold120/, summary.py).
-Line 3 (quiet games), done after the card, not first as the order asks: the 46-60 minute quiet Under was NOT frozen. The trader cannot read the combined quiet reading (it has no input for it), and it is 1 of 32 cuts, inside luck. Last night's lesson (quiet minutes 30-45: goals 10% v 29% priced) has never been traded. The combined reading fired in only 9 of those trades (+5.4 / +7.4 per £100), so that is the next test.
-Where the idea was right: our draw price does move before the market when a goal goes in. Where it was wrong: that move is the goal itself, so as a stop it only gets out earlier at a worse price.
-Loss (paper replay): -£80 against the plan as written, from 40 early exits. Why: they fired as goals came, before the suspension. Changed: the hold version filters those out (level), and the next card try moves the reading to the entry.
-Not checked: golden orders (20 against the tape). The engine is the trader's own and was not changed, but the 20-order check was not run today.
-STEP (g): keep live paper honest against the replay daily, by 2026-12-24.
-CARDS: FB-17 and the loop's lay-draw card (next: lay only where our kick-off draw price is 3+ points under the market) -> due 2026-12-27 / 2026-12-26; FB-SIG877 (next: goal-signal-quiet 30-45 Under, resting, out at half-time) -> due 2026-12-26.
+Football, 24 Dec 2026: nothing live for real money (£0; paper -£1,538 a month at honest fills, per the portfolio page); the "quiet game" reading turned out to be the half-time clock in the minutes tested, and the clock alone made +6.8 per £100 on 43 older games (+5.5 on 53 newer ones, inside luck), so that is the next question, not a plan yet.
+Must-haves: 7 kept (backs only today; laying 0-0 at 5.0+ stays barred); 5 kept (one trade per game per version); 3 (form) not used today; 6 is the nightly loop's job. No locked day read (21 Nov-9 Dec only).
+1. Data to the trade? Not yet. The test entered on the goal signal reading quiet, but after minute 42 it reads quiet in nearly every game (1,942 of 1,962 at minute 44), so the entry was really the clock. Next: let our fair price pick the game.
+2. Honest fills, history we own? Yes: the trader's fills unchanged (bet delay, money on offer, 2% commission), 21 Nov-9 Dec, older days to choose and newer days to check. Not checked: the 20 golden orders.
+3. In and out? Yes: back the Under at the current score, out at half-time, at a goal, or at a 2-tick target.
+4. Other ways tried? 12 versions, each script hashed before it ran: quiet reading at 30-44, clock only at 40-44, quiet only at 30-38. Next: the other side (lay the next Over line) while quiet early on.
+5. Closer to money? A little: one lead we can trade (the half-time drift), and one plan, Lay Correct Score 0-0, shown to be unable to trade as written.
+6. Data v the idea: the quiet lesson (fewer goals than priced) still holds as a fact. Before half-time, though, the reading is just the clock. Where it really picks out a game (minutes 30-38) it lined up with a matchable Under once in 19 days.
+Who is on the other side: Over backers just before half-time. The Under's price does not drift down as fast as the clock, maybe because of the break.
+Done (line 3): quiet at 30-44 to half-time: +1.5 / +5.2 per £100 (21 / 26 trades). Clock only: +6.8 / +5.5 (43 / 53). Quiet only at 30-38: 1 trade. Files: /root/pe-desks/football_desk/q3045/.
+Card FB-27: Lay Correct Score 0-0 never trades: 648 games had a 0-0 price before the off, lowest 6.20, none ever in its 3.0-4.9 band. Live Judgement has no engine on the trader. Back Over 2.5 at 65 when 1-1 does trade: 13 paper trades, -£275.54.
+Where the idea was right: quiet games do score less than priced. Where it was wrong: before half-time the reading is the clock, not the game.
+Loss: Over 2.5 at 65 lost -£275.54 on 13 paper trades, 8 of them held to the whistle and beaten. Next: a new plan that is out at minute 80 or on a goal.
+STEP (g): keep live paper honest against the replay daily, by 2026-12-25.
+CARDS: FB-SIG877 (next: lay the next Over line while quiet, minutes 15-38) -> due 2026-12-29; FB-27 (in-play lay of 0-0 under 5.0; Over 2.5 at 65 with an exit) -> due 2026-12-30; new FB-53, the half-time clock (next: split by our fair price, then golden orders) -> due 2026-12-28.
 What I need from you: nothing.
