@@ -4,29 +4,32 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:19 UK):** Al Sharjah 0 Al Ain 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.17-0.20, the market's 0.56-0.72. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.58. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 73% against the market's 90%).
+**Bottom line (16:20 UK):** Al Sharjah 0 Al Ain 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.17-0.20, the market's 0.63-0.83. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.58. Both ways now: no reading.
 
-### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 73% against the market's 88% (16:18 UK, minute 43)
-**Score:** Al Sharjah 0 Al Ain 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 73% against the market's 88%).
-**Goal signal:** no fresh reading for this game (newest 561 seconds old); the price says 42% for the next 10 minutes.
-**Fair price v market:** Al Sharjah 8% v 8%, draw 19% v 20%, Al Ain 73% v 88%; over 1.5 goals 80% v 89%
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 2 to Al Ain: Al Sharjah 0-2 Al Ain (16:20 UK, minute 44)
+**Score:** Al Sharjah 0 Al Ain 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 260 seconds old); the price says 37% for the next 10 minutes.
+**Fair price v market:** Al Sharjah 2% v 2%, draw 6% v 8%, Al Ain 92% v 90%; over 2.5 goals 91% v 84%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Al Sharjah 0.17, Al Ain 0.20 (score 0-1; the market's prices summed to 0.55 and 0.70 over the same minutes)
+**Our expected goals:** Al Sharjah 0.17, Al Ain 0.20 (score 0-2; the market's prices summed to 0.56 and 0.72 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.08.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.58.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.44 a minute over the last 5 (5 ticks, 7.80 to 6.80); a goal would have cost -£50.00. The goal side lost £0.34 a minute in drift; a goal would have paid +£7.35. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.89 a minute over the last 5 (10 ticks, 2.40 to 2.20); a goal would have cost -£32.35. The goal side lost £0.54 a minute in drift; a goal would have paid +£23.06. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 19 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 22 times in 100; the market says 37%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 39' ? v 37% (0-1); 40' ? v 37%; 41' ? v 37%; 42' ? v 37%
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (561 s old, must be under 180 s) (rule 38).
+- under 2.5 / over 2.5 goals: no goal paid -£6.33 a minute over the last 5 (-72 ticks, 2.42 to 6.60); a goal would have cost ?. The goal side made £3.84 a minute in drift; a goal would have paid +£22.05. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 43%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 43' ? v 43% (0-1) goal pending
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (260 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): no reading (match odds suspended).
-- OTHER MARKETS (910): the price says - for a goal in 5 min; money 1.0x this game's normal over 5 min.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 8%, level with the honest price's 6% (score feed 23 s old, stream 2 s old).
+- OTHER MARKETS (910): goal in 5 min 8% v the price's 6%; Over 4.5 shortened 42 ticks in 2 min; near line Over 2.5 +64 ticks; money 1.0x this game's normal over 5 min; correct score 0-2 +0 ticks. FAR LINE SIGN ON (Over shortened 2+ ticks in 2 min: on 14-19 Nov a goal came in 5 min 18% v 13.5% priced).
 - (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 73% against the market's 88% (16:18 UK, minute 43)
+**Score:** Al Sharjah 0 Al Ain 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 73% against the market's 88%).
+**Goal signal:** no fresh reading for this game (newest 561 seconds old); the price says 42% for the next 10 minutes.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:14 UK, minute 38)
 **Score:** Al Sharjah 0 Al Ain 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
