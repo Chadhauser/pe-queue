@@ -4,12 +4,12 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:54 UK):** Al Ittihad (EGY) 0 ZED FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.45-0.55. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (15:59 UK):** Al Ittihad (EGY) 0 ZED FC 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.00-0.00, the market's 0.45-0.55. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:54 UK, minute 45)
-**Score:** Al Ittihad (EGY) 0 ZED FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 139 seconds old); the price says 21% for the next 10 minutes.
-**Fair price v market:** Al Ittihad (EGY) 22% v 25%, draw 49% v 45%, ZED FC 29% v 31%; over 0.5 goals 60% v 69%
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:59 UK, minute 45)
+**Score:** Al Ittihad (EGY) 0 ZED FC 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal:** no fresh reading for this game (newest 206 seconds old); the price says 22% for the next 10 minutes.
+**Fair price v market:** Al Ittihad (EGY) 22% v 20%, draw 49% v 42%, ZED FC 29% v 37%; over 0.5 goals 60% v 70%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Al Ittihad (EGY) 0.00, ZED FC 0.00 (score 0-0; the market's prices summed to 0.45 and 0.55 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 1.99.
@@ -21,10 +21,15 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 1.5 / over 1.5 goals: no goal paid +£1.55 a minute over the last 5 (24 ticks, 1.76 to 1.52); a goal would have cost -£31.28. The goal side lost £3.12 a minute in drift; a goal would have paid +£27.44. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 53 in 100.
 - the draw (back it / lay it): no goal paid +£0.09 a minute over the last 5 (1 ticks, 2.30 to 2.28); a goal would have cost -£22.65 (reopened price from our fair price). The goal side lost £0.18 a minute in drift; a goal would have paid +£22.43. Break-even: the no-goal side if a goal comes less than 4 in 100 in 10 minutes, the goal side if more than 7 in 100.
 - In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 21%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' ? v 21% (0-0)
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (139 s old, must be under 180 s) (rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (no score feed for this match).
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:54 UK, minute 45)
+**Score:** Al Ittihad (EGY) 0 ZED FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 139 seconds old); the price says 21% for the next 10 minutes.
+**Fair price v market:** Al Ittihad (EGY) 22% v 25%, draw 49% v 45%, ZED FC 29% v 31%; over 0.5 goals 60% v 69%
 
 ### WHAT CHANGED: HALF-TIME Al Ittihad (EGY) 0-0 ZED FC (15:49 UK, minute 45)
 **Score:** Al Ittihad (EGY) 0 ZED FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
