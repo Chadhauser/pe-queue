@@ -4,7 +4,53 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (10:26 UK):** Pusamania Borneo FC 4 Arema Cronus 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.87-0.77, the market's 2.07-1.20. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£15.92. Both ways now: no reading.
+## FULL-TIME REVIEW (written by the program from its own log, 10:33 UK)
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 6 times; the shadows stood aside each time.
+**Final:** Pusamania Borneo FC 4 Arema Cronus 0 (Betfair's Correct Score at the last look: 4-0). Goals at minutes: 63 Pusamania Borneo FC, 66 Pusamania Borneo FC, 74 Pusamania Borneo FC, 88 Pusamania Borneo FC.
+**Our expected goals v the score v the market:** ours 1.87-0.77 (total 2.64), the market's 2.07-1.20 (total 3.26), real goals 4-0 (4). The market was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.15.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Pusamania Borneo FC v Arema Cronus, both ways, shadow: over 0.5 goals, in 1.09, out 1.11, 4.1 min, -£0.90 (not counted)
+- Pusamania Borneo FC v Arema Cronus, both ways, shadow: over 0.5 goals, in 1.14, out 1.15, 1.2 min, -£0.44 (not counted)
+- Pusamania Borneo FC v Arema Cronus, both ways, shadow: over 0.5 goals, in 1.15, out 1.17, 3.2 min, -£0.86 (not counted)
+- Pusamania Borneo FC v Arema Cronus, both ways, shadow: under 0.5 goals, in 5.7, out 5.5, 16.7 min, +£0.13 (not counted)
+- Pusamania Borneo FC v Arema Cronus, both ways, shadow: over 0.5 goals, in 1.25, out 1.34, 7.2 min, -£3.98 (not counted)
+- Pusamania Borneo FC v Arema Cronus, both ways, shadow: over 0.5 goals, in 1.35, out 1.38, 0.9 min, -£1.09 (not counted)
+- Pusamania Borneo FC v Arema Cronus, both ways, shadow: over 3.5 goals, in 2.28, out 2.66, 3.1 min, -£8.78 (not counted)
+- the live trader made no trade on this game.
+**THE STACK, this game:** all plans +£0.00 on paper (0 positions): counted +£0.00 (0), watching +£0.00 (0, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,135, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 67 minutes, a goal followed within 10 minutes in 25; quiet in 5 minutes, it stayed quiet for the next 10 in 5. Average 10-minute chance: ours 26%, the price's 29%.
+**Both ways:** minutes with the no-goal side on 19, the goal side on 24, the price fair 25, no reading 9. Shadow profit: no-goal side +£0.13, goal side -£16.05.
+**Peter's question, this game:** money one way (the no-goal side): the no-goal side +£0.13 in 19 minutes on, the goal side -£16.05 in 24 minutes on. What stood in the way: our reading was not below the no-goal break-even, so it was no better than the price; the gap between back and lay plus commission put the no-goal break-even under the market's own chance.
+**What lost, why, and what would have changed it:**
+- both ways, shadow over 0.5 goals: -£0.90; why: reading turned. The other side would have made about +£0.90 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.44; why: side flipped. The other side would have made about +£0.44 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£0.86; why: side flipped. The other side would have made about +£0.86 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£3.98; why: reading turned. The other side would have made about +£3.98 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 0.5 goals: -£1.09; why: reading turned. The other side would have made about +£1.09 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 3.5 goals: -£8.78; why: reading turned. The other side would have made about +£8.78 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT WATCH: the lost-state guard fired 6 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 2 shadow trade(s) were in and out inside 3 minutes and lost -£1.53: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 2.64, the market 3.26, the game had 4: the market was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 5 of 5 quiet minutes and the high reading was followed by a goal in 25 of 67; quiet is the side to test first, as on the 27 recorded days.
+3. The price was fair (no side on) in 32% of the minutes; the shadows made +£0.00 (readings alone) and -£15.92 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 63': GOAL, Pusamania Borneo FC. Just before it: reading NORMAL, goal in 10 minutes ours 32% v the price 34%.
+- 66': GOAL, Pusamania Borneo FC. Just before it: reading HIGH, goal in 10 minutes ours 29% v the price 30%.
+- 74': GOAL, Pusamania Borneo FC. Just before it: reading HIGH, goal in 10 minutes ours 29% v the price 34%.
+- 88': GOAL, Pusamania Borneo FC. Just before it: reading HIGH, goal in 10 minutes ours 21% v the price 24%.
+- 45': half-time at 0-0 (0-0). reading QUIET, goal in 10 minutes ours 5% v the price 30%. Then: a goal came at 63' (Pusamania Borneo FC). (lesson FB-L01: 46 of 72 games agreed, weaker)
+- 60': minute 60, level (0-0). reading NORMAL, goal in 10 minutes ours 26% v the price 33%. Then: a goal came at 63' (Pusamania Borneo FC).
+- 78': minute 78 (3-0). reading HIGH, goal in 10 minutes ours 29% v the price 33%. Then: a goal came at 88' (Pusamania Borneo FC). (lesson FB-L03: 166 of 269 games agreed, holding)
+- 43'-45': the longest quiet spell (3 minutes). A watcher sees little happening; the readings said QUIET. Then: no goal in the next 10 minutes. (lesson FB-L05: 388 of 510 games agreed, strong)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+
+**Bottom line (10:33 UK):** Pusamania Borneo FC 4 Arema Cronus 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.87-0.77, the market's 2.07-1.20. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£15.92. Both ways now: no reading.
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (10:26 UK, minute 98)
 **Score:** Pusamania Borneo FC 4 Arema Cronus 0 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -12,7 +58,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Pusamania Borneo FC 100% v ?, draw 0% v ?, Arema Cronus 0% v ?; over 4.5 goals 0% v ?
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Pusamania Borneo FC 1.87, Arema Cronus 0.77 (score 4-0; the market's prices summed to 2.07 and 1.20 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.15.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£15.92.

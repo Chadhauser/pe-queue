@@ -4,27 +4,32 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (10:32 UK):** Karvan Evlakh 2 Sabail 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.42-0.39, the market's 0.36-0.36. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.14. Both ways now: no trade: the price is fair.
+**Bottom line (10:33 UK):** Karvan Evlakh 2 Sabail 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.43-0.41, the market's 0.38-0.38. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.14. Both ways now: no-goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on; goal signal 27% crossed below the no-goal side's break-even (30%) (10:33 UK, minute 32)
+**Score:** Karvan Evlakh 2 Sabail 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 27% (the price says 26%); Karvan Evlakh normal 14% (price 13%); Sabail normal 13% (price 13%). Reading 6 seconds old.
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Karvan Evlakh 0.43, Sabail 0.41 (score 2-0; the market's prices summed to 0.38 and 0.38 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of under 2.5 goals: in 9.80, out 10.50, -£1.14 (reading turned); rested an offer to back under 2.5 goals at 8.60, £50.00. Game total -£1.14.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£2.17 a minute over the last 5 (8 ticks, 10.50 to 8.60); a goal would have cost -£50.00. The goal side lost £0.35 a minute in drift; a goal would have paid +£5.39. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 39 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£0.99 a minute over the last 5 (13 ticks, 2.84 to 2.58); a goal would have cost -£33.49. The goal side lost £0.59 a minute in drift; a goal would have paid +£18.75. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 24 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 26%; we say 27%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 29' 27% v 27% (2-0); 30' 27% v 27%; 31' 27% v 27%
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 32 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 6 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 27%, level with the honest price's 25% (score feed 44 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 15% v the price's 15%; Over 4.5 drifted 6 ticks in 2 min; near line Over 2.5 -1 ticks; money 0.6x this game's normal over 5 min; correct score 2-0 -2 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of under 2.5 goals: in 9.80, out 10.50, -£1.14 (reading turned) (10:29 UK, minute 25)
 **Score:** Karvan Evlakh 2 Sabail 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 27% (the price says 27%); Karvan Evlakh normal 14% (price 13%); Sabail normal 13% (price 13%). Reading 49 seconds old.
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Karvan Evlakh 0.39, Sabail 0.36 (score 2-0; the market's prices summed to 0.33 and 0.33 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** matched £16.83 backing under 2.5 goals at 9.80 (resting offer); out of under 2.5 goals: in 9.80, out 10.50, -£1.14 (reading turned). Game total -£1.14.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£0.00 a minute over the last 5 (0 ticks, 10.50 to 10.50); a goal would have cost -£50.00. The goal side made £0.09 a minute in drift; a goal would have paid +£5.88. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 3.5 / over 3.5 goals: no goal paid +£0.68 a minute over the last 5 (7 ticks, 3.10 to 2.90); a goal would have cost -£35.24. The goal side lost £0.57 a minute in drift; a goal would have paid +£17.22. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 27%; we say 28%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 25' 28% v 27% (2-0)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 25 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 49 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 27%, ABOVE the honest price's 23% (score feed 72 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 14% v the price's 13%; Over 4.5 drifted 3 ticks in 2 min; near line Over 2.5 +2 ticks; money 1.7x this game's normal over 5 min; correct score 2-0 +0 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed under 2.5 goals at 9.80; BOTH WAYS no-goal side on -> no trade: the price is fair (10:27 UK, minute 25)
 **Score:** Karvan Evlakh 2 Sabail 0 (confirmed by Betfair's Correct Score and its goal-line markets)
