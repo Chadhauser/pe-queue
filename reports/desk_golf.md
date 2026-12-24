@@ -11,6 +11,6 @@ Did today (speed): our score feed is 0-30 minutes late. ESPN's free scoreboard h
 Did today (golf reading): form rating against the in-play winner price every hour, scored over the next 45 minutes (about three holes). Data: 191 winner markets, 96,445 player-hours, 2020-21 and Jan-Apr 2026 (the rating was fitted on 2022-25), resampling whole tournaments. Move after 45 minutes: +0.01 chance points when form says better, -0.02 when worse.
 Where the idea was right: among long shots priced 30-60, form does rank players (form-better won 1.74%, form-worse 1.19%). Where it was wrong: both still won less than their price, so the price had already taken form in.
 No loss: no bets. The open risk is that score changes may reach the price before any feed reaches us. That is exactly what the January timing measures.
-STEP (c): price round trips at honest fills on our 2-second golf tape by 28 Dec 2026, and feed-against-price timing on the first January round; then step (d) from hole scores.
+STEP (c): price round trips at honest fills on our 2-second golf tape by 28 Dec 2026, and feed-against-price timing on the late-November snapshots by 31 Dec (the new feed's January rounds are readable 10 days after, under the lock); then step (d) from hole scores.
 CARDS: RD-GOLF (form v price: the price already knows; next: hole-by-hole swings from the new feed), GF-02 (feed timed, recorder started) -> next due 28 Dec (GF-01), 31 Dec (RD-GOLF, GF-02).
 What I need from you: nothing.
