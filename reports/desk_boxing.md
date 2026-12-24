@@ -1,17 +1,19 @@
-Boxing and MMA, 21 Dec 2026: nothing live, £0 a month. Today I mapped where one fight market lags another. Betfair's 2024-26 history shows the method-of-victory market trailing the fight-result price. At real prices on 30 fights (1-11 Dec) it crossed only twice usably (£80, likely a stale quote). A new 2-second recorder for all four fight markets starts on the 24 Dec card.
-Who is on the other side and why they might be wrong (a question, not a finding): fight-night money watches the fight-result market and leaves method-of-victory and go-the-distance quotes behind after a knockdown or a big round.
-Must-haves: 3, 6 and 7 have no trade to apply to yet. 7 was applied to the screen: no lay at 5.0 or over was counted, which removed 2 of the 4 crosses. 10 is met on line 1.
-1. Data to trade or rule to data: data. I measured where the books disagree, with no entry rule chosen.
-2. Real prices at the real second: partly. The fight-result price is second by second. The side markets are only snapped every 60 s, so this is a screen, not an honest-fill result.
-3. In and out with target and stop: not yet. A cross is two opposite bets on the same fighter, so the loss is capped by construction once both legs fill.
-4. If it loses: no bet was placed. Both directions were tried (back the method-of-victory book against a fight-result lay, and the reverse), and both history and live quotes were checked.
-5. Closer to money tonight: yes. The missing thing (speed on the side markets) is now being recorded every 2 s, ready for the 24 Dec boxing card.
-6. What the data supports: in history (traded prices only, 427 fights), method-of-victory's first trade after a 10+ point jump in the fight-result price had caught up only a median 24% of the move (173 jumps). What it does not yet support: money waiting at that lag. Live quotes crossed after commission in only 4 of 330 moments on 30 fights.
-Evidence: history script /root/pe-desks/boxing/l2/lag_hist.py; screen /root/pe-desks/boxing/l2/cross_snap.py (extra-markets snapshots, days 1-11 Dec, SEEN, before the lock). The recorder is at /root/pe-desks/boxing/fightrec, writes to slow.ticks as sports boxing and mma, and is on the mechanic's watch list (heartbeat 07:31 UTC). Its calls are proven: 13 boxing events listed, with method, round and go-the-distance markets on 4.
-Where the idea was right: the side markets do trail the fight-result price in traded history. Where it was wrong: at the quotes shown the gap is rarely bigger than the spread plus 2%. The one big cross (lay at 1.04 near a finish, 82%) is most likely a 60-second-old side quote, not money anyone could take.
-Signal and fair price: neither was used. No in-fight feed exists for boxing (rounds, knockdowns), so there is no live signal yet (card RD-BOXINGMMA, due 25 Dec). No fair price exists either. The lag test does not need one: the fight-result book itself is the yardstick the side books are measured against.
-Losses: none, no bet. The weak point is the stale side quote, and the change is the 2-second recorder.
-Season: boxing next card 24 Dec 20:45 UTC; MMA has one fight listed, 30 Jan 2027 (UFC winter break), so MMA readings wait until then.
-STEP (c): the price shape around knockdowns and finishes, plus side-market lag at the real second on the 24 Dec card, by 27 Dec 2026.
-CARDS: BX-01 (new, two routes recorded) -> next due 27 Dec 2026; RD-BOXINGMMA due 25 Dec 2026.
+MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
+
+Boxing and MMA, 24 Dec 2026: nothing live, £0 a month. Today I fixed the exact test for tonight's boxing card in writing before a single price is recorded. It asks whether the method-of-victory book trails the fight-result book with real money waiting, and it gets judged once on 25 Dec.
+Who is on the other side and why they might be wrong (a question, not a finding): fight-night money piles into the fight-result market (Paul v Doumbe £28,421 matched before the day) while the method-of-victory book on the same fight has £1,225. Its few quoters may be slow to move after a knockdown.
+Must-haves: 3, 6 and 7 have no trade yet. 7 is written into the test: no lay at 5.0 or longer is counted. 10 is met on line 1.
+1. Data to trade or rule to data: data. The test only measures gaps at the same second. It names no system.
+2. Real prices at the real second: tonight, for the first time. The recorder takes all four fight markets every 2 seconds, and fills go through the trader's own fill engine with the bet delay.
+3. In and out with target and stop: a cross is two opposite bets on one fighter, so the profit is fixed once both legs fill. If a leg dies, the test closes the filled leg at the next price.
+4. If it loses: nothing has been bet. Both directions are in the test, and so is what happens when a leg fails to fill.
+5. Closer to money tonight: yes. The one missing thing, speed on the side markets, gets recorded on 24 Dec and judged once on 25 Dec.
+6. What the data supports: the 2024-26 history shows the side book trailing (median 24% caught up after 173 jumps). It does not yet show money waiting: 4 crosses in 330 live moments on 1-11 Dec.
+Evidence: the frozen test is /root/pe-desks/boxing/l2/bx01_rule_R1.md (fingerprint 0dfde534..., not yet judged in judged.log). Recorder up: heartbeat 07:21 UTC today and mechanic watch line fightrec. Betfair lists 3 fights tonight: Overeem v Zimmerman 20:15, Cameron v Mayer 20:45 (fight result only) and Paul v Doumbe 21:40 UTC. All side markets on 2 of them turn in play.
+Where the idea was right: the side books are thin and quoted by few, which is the shape a lag needs. Where it was wrong: my 21 Dec plan to "measure the 24 Dec card" missed that the card falls inside the ten-day lock and can only be judged once. That is why the test was frozen today, before the card.
+Goal signal and fair price: neither is used. There is no in-fight "what happens next" reading for boxing yet; the next try is the round-betting book, due 27 Dec. There is no fair price either. The test does not need one, because the fight-result book is the yardstick the side book is measured against.
+Losses: no bet was placed today, so nothing lost. The weak spot was the 21 Dec plan, which could not have been run under the lock. What was tried: reading the card after the fact. What it became: a test frozen in advance and judged once.
+Season: boxing has 3 fights tonight. MMA's next listed fight is 24 Jan 2027, so MMA waits until then.
+STEP (c): the price shape around finishes, and the side-market lag at the real second on the 24 Dec card, by 27 Dec 2026.
+CARDS: BX-01 (test frozen, judged once from 25 Dec 06:00 UTC; if under 30 triggers, next route is go-the-distance against the fight result in the last two rounds) and RD-BOXINGMMA (round-betting book as the "next round" reading) -> next due 27 Dec 2026.
 What I need from you: nothing.
