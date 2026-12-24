@@ -8,9 +8,9 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **Gaziantep FK 3-0 Balikesirspor**, 39'. Expected goals ours 1.71 v market 1.64 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_gaziantep_fk_v_balikesirspor.md)
+- **Gaziantep FK 3-0 Balikesirspor**, 40'. Expected goals ours 1.74 v market 1.69 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_gaziantep_fk_v_balikesirspor.md)
 
-- **Karvan Evlakh 2-0 Sabail**, 37'. Expected goals ours 1.00 v market 0.91 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_karvan_evlakh_v_sabail.md)
+- **Karvan Evlakh 2-0 Sabail**, 38'. Expected goals ours 1.03 v market 0.94 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_karvan_evlakh_v_sabail.md)
 
 ## Starting
 
@@ -28,4 +28,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Venados FC v CF America (only £1,390 matched at kick-off (floor £2,000)); Union Bank v Mumbai Ultras FC (only £209 matched at kick-off (floor £2,000)); Rasi Salai United U21 v Suphanburi FC U21 (only £412 matched at kick-off (floor £2,000)); Garhwal FC v Noida City FC (only £53 matched at kick-off (floor £2,000)); Baku Sporting v Cebrayil FK (only £472 matched at kick-off (floor £2,000)); Kasetsart FC U21 v Prachuap U21 (only £186 matched at kick-off (floor £2,000))
 
-_Rebuilt 10:40:03 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 10:40:37 UK on a change in any game. Plans and readings alone are kept apart and never added._
