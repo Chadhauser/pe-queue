@@ -4,33 +4,39 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (18:57 UK):** Besiktas 2 Eskisehirspor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.89-0.10, the market's 3.00-0.63. The live trader: 2 positions on this game (1 counted, the rest watching only), +£15.90 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£10.78. Both ways now: no-goal side on.
+**Bottom line (18:58 UK):** Besiktas 2 Eskisehirspor 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.94-0.10, the market's 3.06-0.65. The live trader: 3 positions on this game (1 counted, the rest watching only), +£23.03 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£10.78. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow READINGS ALONE (rule 872) IN: backed under 2.5 goals at 4.80 (18:58 UK, minute 69)
+**Score:** Besiktas 2 Eskisehirspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 39% (the price says 48%); Besiktas normal 35% (price 38%); Eskisehirspor quiet 4% (price 10%). Reading 72 seconds old.
+**Fair price v market:** Besiktas 99% v 99%, draw 1% v 1%, Eskisehirspor 0% v 0%; over 2.5 goals 52% v 79%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Besiktas 0.89, Eskisehirspor 0.10 (score 2-0; the market's prices summed to 3.00 and 0.63 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: no sot numbers for this division. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 5.50.
+**What we did (the live trader's frozen plans, paper):** 18:57 Reading Led Hold: entry, Over 2.5 Goals, LAY, asked the best price on offer, got 1.23, stake £2.79, target none, stop {"on": "the reading turns: Z back across; why: watching (watching only: not counted); OPEN: Reading Led Hold on Over 2.5 Goals, in at 1.23; now +£0.07 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: LAY Over 2.5 Goals at 1.23 (Reading Led Hold, card: watch, paper only); the instruction is 43 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 2.5 goals at 4.80, £50.00; matched £50.00 backing under 2.5 goals at 4.80 (resting offer); open now -£1.02 at the real price. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of over 2.5 goals: in 1.17, out 1.22, -£2.05 (side flipped); rested an offer to back under 2.5 goals at 5.70, £50.00; pulled the offer on under 2.5 goals at 5.70 (reading changed), nothing matched; rested an offer to back under 2.5 goals at 5.40, £50.00; pulled the offer on under 2.5 goals at 5.40 (reading changed), nothing matched; rested an offer to back under 2.5 goals at 5.20, £50.00. Game total -£10.78.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£4.15 a minute over the last 5 (15 ticks, 7.40 to 5.20); a goal would have cost -£50.00. The goal side lost £0.72 a minute in drift; a goal would have paid +£7.84. Break-even: the no-goal side if a goal comes less than 45 in 100 in 10 minutes, the goal side if more than 48 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£2.46 a minute over the last 5 (27 ticks, 2.44 to 1.95); a goal would have cost -£26.54. The goal side lost £1.75 a minute in drift; a goal would have paid +£17.64. Break-even: the no-goal side if a goal comes less than 48 in 100 in 10 minutes, the goal side if more than 50 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 45 times in 100; the market says 49%; we say 39%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 68' 37% v 48% (2-0); 69' 39% v 49%
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 69 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 72 s old).
+- **WHY (Staged First Goal, +£0.00):** 0-0 early: back the first goal in three slices, out when it comes (79 of 145 games agreed, unclear). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
+  - Recording: all 34 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 38%, ABOVE the honest price's 29% (score feed 42 s old, stream 2 s old).
+- OTHER MARKETS (910): goal in 5 min 18% v the price's 20%; Over 4.5 drifted 8 ticks in 2 min; near line Over 2.5 -3 ticks; money 2.8x this game's normal over 5 min; correct score 2-0 -4 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+- GOAL SIGNAL v2 (921): goal in the next 10 min 31%, level with the price's 29% (old signal 38%); next 5 min 14% v the price's 20%. Inputs held 135/190, read 3 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 2.5 goals: in 1.17, out 1.22, -£2.05 (side flipped); BOTH WAYS goal side on -> no-goal side on; goal signal 38% crossed below the no-goal side's break-even (53%); goal signal 38% crossed below the goal side's break-even (54%) (18:55 UK, minute 67)
 **Score:** Besiktas 2 Eskisehirspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 38% (the price says 48%); Besiktas normal 34% (price 38%); Eskisehirspor quiet 4% (price 10%). Reading 64 seconds old.
 **Fair price v market:** Besiktas 99% v 99%, draw 1% v 1%, Eskisehirspor 0% v 0%; over 2.5 goals 55% v 82%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Besiktas 0.81, Eskisehirspor 0.09 (score 2-0; the market's prices summed to 2.90 and 0.60 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: no sot numbers for this division. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 5.50.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 2.5 goals: in 1.17, out 1.22, -£2.05 (side flipped); rested an offer to back under 2.5 goals at 5.70, £50.00. Game total -£10.78.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£5.67 a minute over the last 5 (18 ticks, 9.00 to 5.70); a goal would have cost -£50.00. The goal side lost £0.74 a minute in drift; a goal would have paid +£6.37. Break-even: the no-goal side if a goal comes less than 53 in 100 in 10 minutes, the goal side if more than 54 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£2.80 a minute over the last 5 (30 ticks, 2.70 to 2.10); a goal would have cost -£26.32. The goal side lost £1.66 a minute in drift; a goal would have paid +£15.66. Break-even: the no-goal side if a goal comes less than 52 in 100 in 10 minutes, the goal side if more than 51 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 53 times in 100; the market says 49%; we say 38%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 67' 38% v 49% (2-0)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 67 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 64 s old).
-- **WHY (Staged First Goal, +£0.00):** 0-0 early: back the first goal in three slices, out when it comes (79 of 145 games agreed, unclear). Back Over 0.5 goals in three equal slices at minutes 10, 20 and 30 while it is still 0-0; get out (trade out) as soon as the first goal goes in.
-  - Recording: all 34 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - No two-sided price on match odds and the nearest goals line this second: nothing priced.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 38%, ABOVE the honest price's 29% (score feed 28 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 19% v the price's 20%; Over 4.5 drifted 9 ticks in 2 min; near line Over 2.5 -5 ticks; money 1.8x this game's normal over 5 min; correct score 2-0 -8 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 39%, ABOVE the price's 29% (old signal 37%); next 5 min 15% v the price's 20%. Inputs held 126/190, read 9 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: goal signal 39% crossed above the no-goal side's break-even (36%) (18:55 UK, minute 66)
 **Score:** Besiktas 2 Eskisehirspor 0 (confirmed by Betfair's Correct Score and its goal-line markets)
