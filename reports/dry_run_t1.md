@@ -1,5 +1,5 @@
 T1 DRY RUN, no real money (£0 real; the switch is off, nothing can be sent). If the dry orders had been real £2 bets: -£63.85 on 290 settled (2% commission; the paper trial's own £ is in trial_today.md).
-Started 30 Nov 13:40 UK, running 569.6 h of 48 h - 2 DAYS DONE. Compared up to 06:54 UK (the trial writes its orders up to 10 minutes late).
+Started 30 Nov 13:40 UK, running 570.6 h of 48 h - 2 DAYS DONE. Compared up to 07:54 UK (the trial writes its orders up to 10 minutes late).
 
 **Matched 0 of 2336** (same market, same team, back, price within one tick, same moment). Trial order with no dry order: 0. Dry order with no trial order: 2336. Both, but different: 0.
 
@@ -25,4 +25,4 @@ Why the others differ (count, cause):
 The placer's own limits (with the switch imagined on): 291 of 2336 dry orders passed every limit; 2045 were stopped by a limit: 1880 x stopped for #: daily loss limit # reached at row #; 142 x checked # s from the decision moment; 23 x settled loss # # open orders # # this # = # (limit #).
 Would send with the switch as it is: 0 (it must be 0: REAL_MONEY_OFF is present, there is no ON file, the gate is empty, the control row is off).
 
-Written 24 Dec 07:14 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
+Written 24 Dec 08:14 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
