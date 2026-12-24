@@ -1,5 +1,5 @@
 T1 DRY RUN, no real money (£0 real; the switch is off, nothing can be sent). If the dry orders had been real £2 bets: -£62.86 on 298 settled (2% commission; the paper trial's own £ is in trial_today.md).
-Started 30 Nov 13:40 UK, running 577.1 h of 48 h - 2 DAYS DONE. Compared up to 14:26 UK (the trial writes its orders up to 10 minutes late).
+Started 30 Nov 13:40 UK, running 577.9 h of 48 h - 2 DAYS DONE. Compared up to 15:13 UK (the trial writes its orders up to 10 minutes late).
 
 **Matched 0 of 2355** (same market, same team, back, price within one tick, same moment). Trial order with no dry order: 0. Dry order with no trial order: 2355. Both, but different: 0.
 
@@ -11,11 +11,11 @@ Why the others differ (count, cause):
 |---|---|---|---|---|
 | 24 Dec 11:53 | 1.267228982 | - | Al Taraji 2.22 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 24 Dec 11:58 | 1.267227357 | - | Ratchaburi 1.96 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 24 Dec 12:28 | 1.267243276 | - | ZED FC (W) 1.05 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 24 Dec 12:28 | 1.267229418 | - | La Viena FC 2.72 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 24 Dec 12:28 | 1.267243166 | - | Al Mokawloon Al Arab (W) 1.85 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 24 Dec 12:28 | 1.267229688 | - | Kahraba Ismailia 2.08 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 24 Dec 12:28 | 1.267229508 | - | Team FC 2.84 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 24 Dec 12:28 | 1.267229418 | - | La Viena FC 2.72 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 24 Dec 12:28 | 1.267229688 | - | Kahraba Ismailia 2.08 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 24 Dec 12:28 | 1.267243276 | - | ZED FC (W) 1.05 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 24 Dec 12:43 | 1.267240955 | - | Al-Suwaiq 1.87 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 24 Dec 12:48 | 1.267012656 | - | Al Nasr (UAE) 1.70 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 24 Dec 12:58 | 1.267231519 | - | Doqarah U21 1.87 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
@@ -25,4 +25,4 @@ Why the others differ (count, cause):
 The placer's own limits (with the switch imagined on): 306 of 2355 dry orders passed every limit; 2049 were stopped by a limit: 1883 x stopped for #: daily loss limit # reached at row #; 142 x checked # s from the decision moment; 24 x settled loss # # open orders # # this # = # (limit #).
 Would send with the switch as it is: 0 (it must be 0: REAL_MONEY_OFF is present, there is no ON file, the gate is empty, the control row is off).
 
-Written 24 Dec 14:46 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
+Written 24 Dec 15:33 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
