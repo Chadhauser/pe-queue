@@ -2,6 +2,8 @@
 
 **Money: £0 on the book from this job (research, plus a paper plan handed to 919). Who pays, if it works: Over backers and Under layers from minute 60, paying for a goal that doesn't come in the next ten minutes.**
 
+**Pass 2 (rule 45, started 23:30 UTC 24 Dec): the 202,218-game minute record (Dec 2018-Sep 2026) as the big teacher. Best case per game at minute prices (fills not judged); goal-in-N-minutes and price-forecast models trained on 2018-2023, checked on 2024-Sep 2026, then fed into v2 on the tape as 'v2m'. In progress; pass-1 figures below stand.**
+
 **Bottom line.** Best case worked out for 6,715 games (all 43 unlocked days, 2 Nov-14 Dec; one game too big for the memory cap left out, Defensa y Justicia v Barracas Central 21 Nov): **£436 a game available with hindsight at £50 stakes (middle half £274-£689; £105 at rule 39's 1% stakes, £100 inside the 2-positions cap)**. 88% of it is in about 7 big moves a game: goals 45%, stoppages (penalty/VAR/injury) 31%, swings 10%.
 
 **Goal signal v2 v the old v the price on the locked days 15-23 Dec, judged once: v2 beats the price at 1, 3, 5 and 10 minutes (95% ranges clear of zero) and beats the old signal at every horizon (by 0.0006-0.0035; no range computed for that comparison).** It warns of 10.6% of goals against the old signal's 3.5% (84% of alarms false against 86%).
