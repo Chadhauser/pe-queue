@@ -4,27 +4,33 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:31 UK):** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.97-0.90. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (19:31 UK):** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.99-0.92. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 65% against the market's 49%).
 
-### WHAT CHANGED: the state of the game is back: readings and shadows resume (19:31 UK, minute 69)
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 65% against the market's 49% (19:31 UK, minute 69)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 25 seconds old); the price says 30% for the next 10 minutes.
-**Fair price v market:** Raja Casablanca 19% v 26%, draw 64% v 49%, Wydad Casablanca 18% v 24%; over 4.5 goals 40% v 60%
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 65% against the market's 49%).
+**Goal signal:** no fresh reading for this game (newest 38 seconds old); the price says 31% for the next 10 minutes.
+**Fair price v market:** Raja Casablanca 18% v 27%, draw 65% v 49%, Wydad Casablanca 17% v 24%; over 4.5 goals 39% v 60%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Raja Casablanca 0.00, Wydad Casablanca 0.00 (score 2-2; the market's prices summed to 0.97 and 0.90 over the same minutes)
+**Our expected goals:** Raja Casablanca 0.00, Wydad Casablanca 0.00 (score 2-2; the market's prices summed to 0.99 and 0.92 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.03.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 4.5 / over 4.5 goals: no goal paid +£1.60 a minute over the last 5 (21 ticks, 3.00 to 2.58); a goal would have cost -£50.00. The goal side lost £0.73 a minute in drift; a goal would have paid +£25.48. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 22 in 100.
-- the draw (back it / lay it): no goal paid +£0.85 a minute over the last 5 (9 ticks, 2.26 to 2.08); a goal would have cost -£29.80 (reopened price from our fair price). The goal side made £2.14 a minute in drift; a goal would have paid +£34.90. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than 24 times in 100; the market says 31%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 68' ? v 31% (2-2)
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (25 s old, must be under 180 s) (rule 38).
+- under 4.5 / over 4.5 goals: no goal paid +£2.45 a minute over the last 5 (28 ticks, 3.10 to 2.48); a goal would have cost -£50.00. The goal side lost £1.18 a minute in drift; a goal would have paid +£24.01. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 33 in 100.
+- the draw (back it / lay it): no goal paid +£1.15 a minute over the last 5 (12 ticks, 2.28 to 2.04); a goal would have cost -£30.08 (reopened price from our fair price). The goal side lost £1.09 a minute in drift; a goal would have paid +£29.82. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 33 times in 100; the market says 31%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (38 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (no score feed for this match).
 - GOAL SIGNAL v2 (921): no reading (no score feed for this match).
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume (19:31 UK, minute 69)
+**Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 25 seconds old); the price says 30% for the next 10 minutes.
+**Fair price v market:** Raja Casablanca 19% v 26%, draw 64% v 49%, Wydad Casablanca 18% v 24%; over 4.5 goals 40% v 60%
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 64% against the market's 48% (19:30 UK, minute 68)
 **Score:** Raja Casablanca 2 Wydad Casablanca 2 (confirmed by Betfair's Correct Score and its goal-line markets)
