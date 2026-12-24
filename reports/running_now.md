@@ -211,3 +211,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 915 done: 10:06 UTC 24 Dec: LATE902 final NOT YET (432 lays +£120.66, t 0.63 v 3.16, 2nd half down); stand-aside STAND902 frozen + judged once NOT YET (86 stood aside lost £523 at £50, both halves, t -1.32 v 1.96: no new versions); 3 HT plans moved to WATCH on losing long history, nightly check in book39; reading-led Wed: 3 goal-settled Unders, worst £11.53 = 1% cap | REAL_MONEY_OFF present: yes
 916 12:18 UTC 24 Dec: read-only look at /root/trading written to reports/trading_folder_916.md
 917 12:32 UTC 24 Dec: 916's slow search stopped; light read-only look at /root/trading written (reports/trading_folder_916.md)
+918 12:40 UTC 24 Dec: read-only check of /root/bfsp and the old page-link key written (reports/check_918.md)
