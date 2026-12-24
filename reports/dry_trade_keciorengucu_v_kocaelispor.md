@@ -4,48 +4,53 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (12:16 UK):** Keciorengucu 0 Kocaelispor 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.19-0.37, the market's 0.14-0.33. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£7.85. Both ways now: goal side on.
+**Bottom line (12:17 UK):** Keciorengucu 0 Kocaelispor 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.20-0.39, the market's 0.15-0.35. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£7.85. Both ways now: goal side on.
 
-### WHAT CHANGED: less obvious market newly marked: lay Over 3 (Goal Lines) (12:16 UK, minute 16)
+### WHAT CHANGED: less obvious market newly marked: back Over 4.75 (Goal Lines) (12:17 UK, minute 17)
 **Score:** Keciorengucu 0 Kocaelispor 2 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 29% (the price says 27%); Keciorengucu high 10% (price 7%); Kocaelispor normal 19% (price 20%). Reading 34 seconds old.
+**Goal signal, next 10 minutes:** total high 28% (the price says 27%); Keciorengucu normal 9% (price 7%); Kocaelispor normal 19% (price 20%). Reading 55 seconds old.
 **Fair price v market:** Keciorengucu 1% v 2%, draw 3% v 6%, Kocaelispor 96% v 92%; over 2.5 goals 98% v 93%
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** Keciorengucu 0.18, Kocaelispor 0.35 (score 0-2; the market's prices summed to 0.13 and 0.31 over the same minutes)
+**Our expected goals:** Keciorengucu 0.19, Kocaelispor 0.37 (score 0-2; the market's prices summed to 0.14 and 0.33 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.17.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** pulled the offer on over 2.5 goals at 1.08 (reading changed), nothing matched; rested an offer to back over 2.5 goals at 1.08, £50.00. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** pulled the offer on over 2.5 goals at 1.08 (reading changed), nothing matched; rested an offer to back over 2.5 goals at 1.08, £50.00. Game total -£7.85.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid -£0.59 a minute over the last 5 (-2 ticks, 16.00 to 17.00); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£3.43. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 21 in 100.
-- under 3.5 / over 3.5 goals: no goal paid -£1.04 a minute over the last 5 (-5 ticks, 4.30 to 4.80); a goal would have cost -£37.35. The goal side lost £0.29 a minute in drift; a goal would have paid +£10.89. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 21 in 100.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 28%; we say 29%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 16' 29% v 28% (0-2)
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 16 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 34 s old).
+- under 2.5 / over 2.5 goals: no goal paid +£1.26 a minute over the last 5 (4 ticks, 17.50 to 15.50); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£3.43. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 21 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£1.76 a minute over the last 5 (8 ticks, 4.60 to 3.90); a goal would have cost -£35.16. The goal side lost £0.36 a minute in drift; a goal would have paid +£10.89. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 25 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 20 times in 100; the market says 27%; we say 28%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 17' 28% v 27% (0-2)
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 17 (Betfair clock, now); score 0-2 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 55 s old).
   - Recording: all 34 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 29 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 2 (current score): back/lay 13.50/15.00 now, 15.00/16.50 5 minutes ago; one quiet minute +£0.98 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £2 at our resting price, £4 to take; should be 15.22 from the busy markets (behind by 2 steps).
-  - Correct score 1 - 2 (Keciorengucu scores next): back/lay 14.00/15.00 now, 16.00/16.50 5 minutes ago; one quiet minute +£0.98 per £50 backed; a goal now -£33.44; gap 2 steps; money waiting £33 at our resting price, £5 to take; should be 15.28 from the busy markets (behind by 2 steps).
-  - Correct score 0 - 3 (Kocaelispor scores next): back/lay 8.00/8.40 now, 8.60/9.00 5 minutes ago; one quiet minute +£0.70 per £50 backed; a goal now -£31.68; gap 2 steps; money waiting £4 at our resting price, £4 to take; should be 8.82 from the busy markets (behind by 3 steps).
+  - Correct score 0 - 2 (current score): back/lay 13.50/15.00 now, 15.00/16.50 5 minutes ago; one quiet minute +£0.98 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £113 at our resting price, £4 to take; should be 14.24 from the busy markets (behind by 0 steps).
+  - Correct score 1 - 2 (Keciorengucu scores next): back/lay 14.00/14.50 now, 15.00/17.00 5 minutes ago; one quiet minute +£1.69 per £50 backed; a goal now -£33.65; gap 1 steps; money waiting £4 at our resting price, £5 to take; should be 14.63 from the busy markets (behind by 1 steps).
+  - Correct score 0 - 3 (Kocaelispor scores next): back/lay 7.60/8.00 now, 8.60/9.20 5 minutes ago; one quiet minute +£1.47 per £50 backed; a goal now -£30.93; gap 2 steps; money waiting £4 at our resting price, £4 to take; should be 8.46 from the busy markets (behind by 3 steps).
   - Is correct score behind? In quiet play it trails the busy markets by about 90 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 13 s. Offers rested at the true price inside the gap: 1 placed, 0 would have been taken.
   - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Goal Lines: back Over 6.5 at 8.20: +£4.34 on £33 (+13.2p per £1), quiet minute -£1.56, gap 4 steps, money £33, implied 7.12**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 7.80: +£3.42 on £45 (+7.7p per £1), quiet minute -£1.78, gap 6 steps, money £45, implied 7.12**
-    - **Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.36: +£1.44 on £48 (+3.0p per £1), quiet minute -£0.52, gap 2 steps, money £48, implied 1.41**
-    - **Over/Under 8.5 Goals: back Over 8.5 Goals at 55.00: +£1.22 on £8 (+15.4p per £1), quiet minute -£4.50, gap 9 steps, money £8, implied 46.74**
-    - **Match Odds: back Keciorengucu at 55.00: +£0.84 on £6 (+13.1p per £1), quiet minute -£1.33, gap 4 steps, money £6, implied 47.67**
-    - **Half Time Score: back 1 - 2 at 7.80: +£0.81 on £30 (+2.7p per £1), quiet minute -£0.48, gap 3 steps, money £30, implied 7.46**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 2.08: +£0.64 on £12 (+5.4p per £1), quiet minute -£0.80, gap 2 steps, money £12, implied 1.95**
-    - **Both teams to Score?: lay No at 2.64: +£0.63 on £50 (+1.3p per £1), quiet minute -£0.08, gap 6 steps, money £124, implied 2.71**
-    - **Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.05: +£0.52 on £50 (+1.0p per £1), quiet minute -£0.10, gap 1 steps, money £288, implied 1.06**
-    - **Match Odds and Over/Under 2.5 Goals: back Keciorengucu/Over 2.5 Goals at 50.00: +£0.52 on £18 (+2.8p per £1), quiet minute +£2.26, gap 3 steps, money £18, implied 47.67**
-    - **Over/Under 3.5 Goals: lay Under 3.5 Goals at 3.90: +£0.43 on £14 (+3.1p per £1), quiet minute -£0.79, gap 2 steps, money £14, implied 4.09**
-    - **Asian Handicap: back Keciorengucu -0.5 at 50.00: +£0.31 on £11 (+2.8p per £1), quiet minute +£0.00, gap 5 steps, money £11, implied 47.67**
-  - Break-even, lay Over 3 (Goal Lines): pays if a goal comes less than 51 in 100; the market says 29 in 100; we say 29 in 100.
-  - Break-even, lay Under 6.75 (Goal Lines): pays if a goal comes more than 9 in 100; the market says 29 in 100; we say 29 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: lay Over 3 (Goal Lines) at 1.07 for £50, £1912 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 28%, ABOVE the honest price's 23% (score feed 54 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 12% v the price's 12%; Over 4.5 shortened 1 ticks in 2 min; near line Over 2.5 +0 ticks; money 1.6x this game's normal over 5 min; correct score 0-2 +0 ticks.
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 8.60: +£5.17 on £50 (+10.3p per £1), quiet minute -£2.29, gap 5 steps, money £69, implied 7.66**
+    - **First Half Goals 2.5: lay Under 2.5 Goals at 2.58: +£4.23 on £50 (+8.5p per £1), quiet minute -£1.51, gap 3 steps, money £104, implied 2.86**
+    - **Goal Lines: back Over 6.5 at 8.80: +£3.96 on £31 (+12.9p per £1), quiet minute -£1.70, gap 3 steps, money £31, implied 7.66**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 4.00: +£2.52 on £29 (+8.8p per £1), quiet minute -£1.22, gap 1 steps, money £29, implied 3.62**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 2.14: +£1.53 on £31 (+4.9p per £1), quiet minute -£0.96, gap 2 steps, money £31, implied 2.02**
+    - **Half Time Score: lay 0 - 2 at 2.64: +£1.53 on £24 (+6.4p per £1), quiet minute -£0.94, gap 5 steps, money £24, implied 2.86**
+    - **Both teams to Score?: lay No at 2.54: +£1.40 on £50 (+2.8p per £1), quiet minute -£0.49, gap 5 steps, money £127, implied 2.65**
+    - **Over/Under 3.5 Goals: lay Under 3.5 Goals at 3.75: +£1.12 on £50 (+2.2p per £1), quiet minute -£1.23, gap 2 steps, money £139, implied 3.89**
+    - **Match Odds: back Keciorengucu at 55.00: +£0.54 on £5 (+10.1p per £1), quiet minute -£0.71, gap 3 steps, money £5, implied 48.98**
+    - **Half Time: back The Draw at 38.00: +£0.28 on £6 (+5.1p per £1), quiet minute -£1.20, gap 6 steps, money £6, implied 35.45**
+    - **Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.05: +£0.24 on £50 (+0.5p per £1), quiet minute -£0.19, gap 2 steps, money £946, implied 1.06**
+    - **Over/Under 8.5 Goals: back Over 8.5 Goals at 55.00: +£0.20 on £8 (+2.6p per £1), quiet minute -£4.55, gap 10 steps, money £8, implied 52.58**
+  - Break-even, back Over 4.75 (Goal Lines): pays if a goal comes more than 3 in 100; the market says 29 in 100; we say 28 in 100.
+  - Break-even, lay Over 3 (Goal Lines): pays if a goal comes less than 53 in 100; the market says 29 in 100; we say 28 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Over 4.75 (Goal Lines) at 2.7 for £50, £135 queued ahead, £0 matched. Running total +£0.00 on 0 trades.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 28%, ABOVE the honest price's 24% (score feed 46 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 15% v the price's 15%; Over 4.5 drifted 3 ticks in 2 min; near line Over 2.5 +0 ticks; money 1.0x this game's normal over 5 min; correct score 0-2 +0 ticks.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
+
+### WHAT CHANGED: less obvious market newly marked: lay Over 3 (Goal Lines) (12:16 UK, minute 16)
+**Score:** Keciorengucu 0 Kocaelispor 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 29% (the price says 27%); Keciorengucu high 10% (price 7%); Kocaelispor normal 19% (price 20%). Reading 34 seconds old.
+**Fair price v market:** Keciorengucu 1% v 2%, draw 3% v 6%, Kocaelispor 96% v 92%; over 2.5 goals 98% v 93%
 
 ### WHAT CHANGED: less obvious market newly marked: lay Over 3 (Goal Lines); less obvious market newly marked: back Draw (Keciorengucu +2) (12:14 UK, minute 15)
 **Score:** Keciorengucu 0 Kocaelispor 2 (confirmed by Betfair's Correct Score and its goal-line markets)
