@@ -4,12 +4,12 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:46 UK):** Al Hussein U21 0 Shabab Al Ordon U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.04-0.58. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (16:51 UK):** Al Hussein U21 0 Shabab Al Ordon U21 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.04-0.58. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: HALF-TIME Al Hussein U21 0-0 Shabab Al Ordon U21 (16:46 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:51 UK, minute 45)
 **Score:** Al Hussein U21 0 Shabab Al Ordon U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 140 seconds old); the price says 31% for the next 10 minutes.
-**Fair price v market:** Al Hussein U21 45% v 57%, draw 35% v 29%, Shabab Al Ordon U21 20% v 13%; over 0.5 goals 78% v 84%
+**Goal signal:** no fresh reading for this game (newest 248 seconds old); the price says 30% for the next 10 minutes.
+**Fair price v market:** Al Hussein U21 45% v 58%, draw 35% v 29%, Shabab Al Ordon U21 20% v 12%; over 0.5 goals 78% v 83%
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Al Hussein U21 0.00, Shabab Al Ordon U21 0.00 (score 0-0; the market's prices summed to 1.04 and 0.58 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.42.
@@ -21,10 +21,15 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 1.5 / over 1.5 goals: no goal paid +£1.26 a minute over the last 5 (14 ticks, 2.46 to 2.18); a goal would have cost -£31.36. The goal side lost £0.75 a minute in drift; a goal would have paid +£21.64. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 26 in 100.
 - the draw (back it / lay it): no goal paid +£0.71 a minute over the last 5 (5 ticks, 3.70 to 3.45); a goal would have cost -£18.97 (reopened price from our fair price). The goal side lost £0.60 a minute in drift; a goal would have paid +£19.82. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 23 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 31%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 46' ? v 33% (0-0)
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (140 s old, must be under 180 s) (rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' ? v 31% (0-0)
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (248 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (no score feed for this match).
+
+### WHAT CHANGED: HALF-TIME Al Hussein U21 0-0 Shabab Al Ordon U21 (16:46 UK, minute 45)
+**Score:** Al Hussein U21 0 Shabab Al Ordon U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 140 seconds old); the price says 31% for the next 10 minutes.
+**Fair price v market:** Al Hussein U21 45% v 57%, draw 35% v 29%, Shabab Al Ordon U21 20% v 13%; over 0.5 goals 78% v 84%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:44 UK, minute 45)
 **Score:** Al Hussein U21 0 Shabab Al Ordon U21 0 (confirmed by Betfair's Correct Score and its goal-line markets)
