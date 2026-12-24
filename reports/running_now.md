@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-24 12:17 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-24 13:44 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **M765-FB1**: £0 a month at £50 a bet, £0 uncapped; 9 of 100 forward paper orders, too early to read. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -218,3 +218,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 921 13:01 UTC 24 Dec: best case for EVERY game on the tape, used as the teacher to rebuild the goal signal and fair price (old v new v the price on unseen days, then traded); session waiting or alive: 1
 922 13:02 UTC 24 Dec: old data first (rule 45): 921 trains on the 202,218-game minute record + stats as well as the tape; added to 921's brief before it started; sessions running: 3
 921 13:10 UTC 24 Dec: started best case for every game (stage 1 engine), report reports/best_921.md; session alive: 1
+921 13:50 UTC 24 Dec: stage 1 known answer PASS (Lazio £3,052.46 exact); best case running on all 43 unlocked days (7 done), training table building; session alive: 1
