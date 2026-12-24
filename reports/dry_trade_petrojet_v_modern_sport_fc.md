@@ -4,30 +4,38 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:31 UK):** Petrojet 0 Modern Sport FC 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.22-0.19, the market's 0.58-0.71. The live trader: 7 positions on this game (0 counted, the rest watching only), +£22.95 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£5.47, both ways -£2.20. Both ways now: no-goal side on.
+**Bottom line (19:32 UK):** Petrojet 0 Modern Sport FC 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.22-0.19, the market's 0.58-0.71. The live trader: 7 positions on this game (0 counted, the rest watching only), +£26.42 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£5.47, both ways -£2.20. Both ways now: no-goal side on.
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (19:32 UK, minute 65)
+**Score:** Petrojet 0 Modern Sport FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 14% (the price says 24%); Petrojet quiet 8% (price 12%); Modern Sport FC quiet 6% (price 12%). Reading 39 seconds old.
+**Fair price v market:** Petrojet 3% v 5%, draw 18% v 23%, Modern Sport FC 79% v 72%; over 1.5 goals 49% v 54%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** Petrojet 0.22, Modern Sport FC 0.19 (score 0-1; the market's prices summed to 0.58 and 0.71 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.33.
+**What we did (the live trader's frozen plans, paper):** 19:28 Reading Led 872 (goal-line score): entry, Under 1.5 Goals, BACK, asked the best price on offer, got 2.46, stake £5.41, target {'pounds_after_commission': 2.5, 'per_stake': 50}, stop {"on": "the reading turns: Z back across; why: watching (watching only: not counted); OPEN: Reading Led 872 (goal-line score) on Under 1.5 Goals, in at 2.46; now +£0.57 if closed at the real price; 19:28 Reading Led 872: entry, Under 1.5 Goals, BACK, asked the best price on offer, got 2.46, stake £5.41, target {'pounds_after_commission': 2.5, 'per_stake': 50}, stop {"on": "the reading turns: Z back across; why: watching (watching only: not counted); OPEN: Reading Led 872 on Under 1.5 Goals, in at 2.46; now +£0.57 if closed at the real price; 19:28 Reading Led Hold: entry, Under 1.5 Goals, BACK, asked the best price on offer, got 2.46, stake £5.41, target none, stop {"on": "the reading turns: Z back across; why: watching (watching only: not counted); OPEN: Reading Led Hold on Under 1.5 Goals, in at 2.46; now +£0.57 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Under 1.5 Goals at 2.46 (Reading Led 872 (goal-line score), card: watch, paper only); the instruction is 233 seconds old.**
+**If you were trading this by hand, this is the moment and the price: BACK Under 1.5 Goals at 2.46 (Reading Led 872, card: watch, paper only); the instruction is 233 seconds old.**
+**If you were trading this by hand, this is the moment and the price: BACK Under 1.5 Goals at 2.46 (Reading Led Hold, card: watch, paper only); the instruction is 233 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** pulled the offer on under 1.5 goals at 2.54 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 2.40, £50.00; pulled the offer on under 1.5 goals at 2.40 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 2.28, £50.00. Game total -£5.47.
+**BOTH WAYS shadow trader (not counted):** out of over 1.5 goals: in 1.60, out 1.67, -£2.20 (side flipped); rested an offer to back under 1.5 goals at 2.52, £50.00; pulled the offer on under 1.5 goals at 2.52 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 2.40, £50.00; pulled the offer on under 1.5 goals at 2.40 (reading changed), nothing matched; rested an offer to back under 1.5 goals at 2.28, £50.00. Game total -£2.20.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.20 a minute over the last 5 (14 ticks, 2.56 to 2.28); a goal would have cost -£50.00. The goal side lost £1.03 a minute in drift; a goal would have paid +£31.85. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 24 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.47 a minute over the last 5 (6 ticks, 1.30 to 1.24); a goal would have cost -£21.49. The goal side lost £2.11 a minute in drift; a goal would have paid +£70.84. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 19 times in 100; the market says 25%; we say 14%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 63' 15% v 25% (0-1); 65' 14% v 25%
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 65 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 40 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 14%, BELOW the honest price's 22% (score feed 93 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 12% v the price's 12%; Over 4.5 drifted 3 ticks in 2 min; near line Over 1.5 -6 ticks; money 1.1x this game's normal over 5 min; correct score 0-1 -5 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+- GOAL SIGNAL v2 (921): goal in the next 10 min 16%, BELOW the price's 22% (old signal 15%); next 5 min 8% v the price's 12%. Inputs held 168/190, read 12 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.60, out 1.67, -£2.20 (side flipped) (19:27 UK, minute 61)
 **Score:** Petrojet 0 Modern Sport FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 15% (the price says 25%); Petrojet quiet 8% (price 12%); Modern Sport FC quiet 6% (price 13%). Reading 38 seconds old.
 **Fair price v market:** Petrojet 4% v 7%, draw 19% v 25%, Modern Sport FC 77% v 69%; over 1.5 goals 53% v 60%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** Petrojet 0.18, Modern Sport FC 0.17 (score 0-1; the market's prices summed to 0.52 and 0.65 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.33.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 1.5 goals at 2.54, £50.00. Game total -£5.47.
-**BOTH WAYS shadow trader (not counted):** out of over 1.5 goals: in 1.60, out 1.67, -£2.20 (side flipped); rested an offer to back under 1.5 goals at 2.52, £50.00. Game total -£2.20.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.16 a minute over the last 5 (15 ticks, 2.84 to 2.54); a goal would have cost -£50.00. The goal side lost £0.66 a minute in drift; a goal would have paid +£27.44. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 19 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.53 a minute over the last 5 (7 ticks, 1.36 to 1.29); a goal would have cost -£23.23. The goal side lost £1.63 a minute in drift; a goal would have paid +£63.96. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 20 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 19 times in 100; the market says 25%; we say 15%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 61' 15% v 25% (0-1)
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 61 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 38 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 15%, BELOW the honest price's 22% (score feed 40 s old, stream 0 s old).
-- OTHER MARKETS (910): goal in 5 min 13% v the price's 12%; Over 4.5 drifted 4 ticks in 2 min; near line Over 1.5 -3 ticks; money 1.9x this game's normal over 5 min; correct score 0-1 -4 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 17%, BELOW the price's 22% (old signal 15%); next 5 min 8% v the price's 12%. Inputs held 168/190, read 10 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on; goal signal 15% crossed below the no-goal side's break-even (19%); goal signal 15% crossed below the goal side's break-even (19%) (19:26 UK, minute 61)
 **Score:** Petrojet 0 Modern Sport FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
