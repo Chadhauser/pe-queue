@@ -4,11 +4,11 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (11:00 UK):** Karvan Evlakh 2 Sabail 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.56-0.53, the market's 0.53-0.53. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.14. Both ways now: no reading.
+**Bottom line (11:05 UK):** Karvan Evlakh 2 Sabail 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.56-0.53, the market's 0.53-0.53. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.14. Both ways now: no reading.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (11:00 UK, minute 45)
-**Score:** Karvan Evlakh 2 Sabail 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 47 seconds old); the price says 27% for the next 10 minutes.
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (11:05 UK, minute 45)
+**Score:** Karvan Evlakh 2 Sabail 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal:** no fresh reading for this game (newest 52 seconds old); the price says 28% for the next 10 minutes.
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Karvan Evlakh 0.56, Sabail 0.53 (score 2-0; the market's prices summed to 0.53 and 0.53 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock (half-time assumed). The market's before kick-off: this diary did not read the goal lines before the off.
@@ -20,9 +20,14 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 3.5 / over 3.5 goals: no goal paid +£0.79 a minute over the last 5 (14 ticks, 2.02 to 1.87); a goal would have cost -£29.39. The goal side lost £0.71 a minute in drift; a goal would have paid +£32.67. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 18 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 22 times in 100; the market says 28%; we say ?. **NO READING**
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (47 s old, must be under 180 s) (rule 38).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (52 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (half time or finished).
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (11:00 UK, minute 45)
+**Score:** Karvan Evlakh 2 Sabail 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 47 seconds old); the price says 27% for the next 10 minutes.
+**Form:** form book unreadable (AttributeError)
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (10:55 UK, minute 45)
 **Score:** Karvan Evlakh 2 Sabail 0 (confirmed by Betfair's Correct Score and its goal-line markets)
