@@ -1,18 +1,18 @@
 # Dry trades today, 2026-12-24 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 14:26 UK: PLANS -£0.61 counted, -£3.21 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted -£18.30, readings alone +£0.00 (one day: not a monthly rate). Games: 3 live, 1 about to start, 8 finished, 30 still to come.
+**Day's paper total, 14:27 UK: PLANS -£1.49 counted, -£4.70 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted -£44.70, readings alone +£0.00 (one day: not a monthly rate). Games: 3 live, 1 about to start, 8 finished, 30 still to come.
 
 Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,135.41 from £1,000 on 2026-12-16.
 
-**Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: -£0.61 (1 trades, 1 games) | Readings alone: +£0.00 (1 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: -£1.49 (1 trades, 1 games) | Readings alone: +£0.00 (1 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **La Viena FC 0-0 Baladeyet Al-Mahalla**, 94'. Expected goals ours 0.60 v market 2.82 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_la_viena_fc_v_baladeyet_al_mahalla.md)
+- **La Viena FC 0-0 Baladeyet Al-Mahalla**, 95'. Expected goals ours 0.60 v market 3.06 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_la_viena_fc_v_baladeyet_al_mahalla.md)
 
-- **Al Nasr (UAE) 3-1 Al-Khaleej Khor Fakkan**, 81'. Expected goals ours 0.60 v market 2.93 v goals 4. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_nasr_uae_v_al_khaleej_khor_fakkan.md)
+- **Al Nasr (UAE) 3-1 Al-Khaleej Khor Fakkan**, 82'. Expected goals ours 0.60 v market 2.99 v goals 4. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_nasr_uae_v_al_khaleej_khor_fakkan.md)
 
-- **Goztepe 0-0 Corum Belediyespor**, 23'. Expected goals ours 0.00 v market 0.70 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£0.61); Staged Over 2.5 At 10-20-30 (Over 2.5 Goals, -£3.21, watching); readings alone flat. Game: plans -£0.61 counted, -£3.21 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£3.82). Stats xG (ours, 897): 3.47 pre-match, 2.80 still to come. [page](dry_trade_goztepe_v_corum_belediyespor.md)
+- **Goztepe 0-0 Corum Belediyespor**, 25'. Expected goals ours 0.00 v market 0.76 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£1.49); Staged Over 2.5 At 10-20-30 (Over 2.5 Goals, -£4.70, watching); readings alone flat. Game: plans -£1.49 counted, -£4.70 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£6.19). Stats xG (ours, 897): 3.47 pre-match, 2.69 still to come. [page](dry_trade_goztepe_v_corum_belediyespor.md)
 
 ## Starting
 
@@ -42,4 +42,4 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 Skipped at the start: Venados FC v CF America (only £1,390 matched at kick-off (floor £2,000)); Union Bank v Mumbai Ultras FC (only £209 matched at kick-off (floor £2,000)); Rasi Salai United U21 v Suphanburi FC U21 (only £412 matched at kick-off (floor £2,000)); Garhwal FC v Noida City FC (only £53 matched at kick-off (floor £2,000)); Baku Sporting v Cebrayil FK (only £472 matched at kick-off (floor £2,000)); Kasetsart FC U21 v Prachuap U21 (only £186 matched at kick-off (floor £2,000)); Aurrera Ondarroa v Abanto (only £209 matched at kick-off (floor £2,000)); Al Taraji v Al Rayyan Ar Rawdah (only £293 matched at kick-off (floor £2,000)); Ismaily v Team FC (only £1,172 matched at kick-off (floor £2,000)); Tanta v Kahraba Ismailia (only £537 matched at kick-off (floor £2,000)); Haras El Hodood v Maleyeit Kafr El Zayiat (only £527 matched at kick-off (floor £2,000)); Al Mokawloon Al Arab (W) v El Masry (W) (only £549 matched at kick-off (floor £2,000)); El Entag El Harby v FC Masar (only £371 matched at kick-off (floor £2,000)); SAK FC (W) v ZED FC (W) (only £189 matched at kick-off (floor £2,000)); Al-Suwaiq v Al-Mudhaibi (only £469 matched at kick-off (floor £2,000)); Al Salt U21 v Doqarah U21 (only £118 matched at kick-off (floor £2,000)); Khaitan v Al Tadhamon (only £281 matched at kick-off (floor £2,000)); Ironi Ramat HaSharon v Hapoel Eran Hadera (only £726 matched at kick-off (floor £2,000))
 
-_Rebuilt 14:26:12 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 14:27:25 UK on a change in any game. Plans and readings alone are kept apart and never added._
