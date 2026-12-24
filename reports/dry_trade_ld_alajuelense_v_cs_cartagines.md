@@ -4,11 +4,11 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (02:59 UK):** LD Alajuelense 0 CS Cartagines 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.45-0.33, the market's 0.47-0.47. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£2.86. Both ways now: no reading.
+**Bottom line (03:04 UK):** LD Alajuelense 0 CS Cartagines 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.45-0.33, the market's 0.47-0.47. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£2.86. Both ways now: no reading.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (02:59 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (03:04 UK, minute 45)
 **Score:** LD Alajuelense 0 CS Cartagines 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 7 seconds old); the price says 20% for the next 10 minutes.
+**Goal signal:** no fresh reading for this game (newest 12 seconds old); the price says 20% for the next 10 minutes.
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** LD Alajuelense 0.45, CS Cartagines 0.33 (score 0-0; the market's prices summed to 0.47 and 0.47 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock (half-time assumed). The market's before kick-off: this diary did not read the goal lines before the off.
@@ -20,9 +20,14 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 1.5 / over 1.5 goals: no goal paid +£0.13 a minute over the last 5 (2 ticks, 1.48 to 1.46); a goal would have cost -£26.13. The goal side lost £0.30 a minute in drift; a goal would have paid +£55.77. Break-even: the no-goal side if a goal comes less than 5 in 100 in 10 minutes, the goal side if more than 5 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 3 times in 100; the market says 20%; we say ?. **NO READING**
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (7 s old, must be under 180 s) (rule 38).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (12 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (half time or finished).
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (02:59 UK, minute 45)
+**Score:** LD Alajuelense 0 CS Cartagines 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 7 seconds old); the price says 20% for the next 10 minutes.
+**Form:** form book unreadable (AttributeError)
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (02:54 UK, minute 45)
 **Score:** LD Alajuelense 0 CS Cartagines 0 (confirmed by Betfair's Correct Score and its goal-line markets)
