@@ -744,13 +744,10 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-19T03:40 BREAK: memory: research loop over 3 GB on 2026-12-18: run_all.sh 3.2 GB at 09:49Z (faster.py) (order 741 nightly check)
 2026-12-19T03:40 BREAK: shortlist: RAC-IP1 gate numbers met: the auditor has no check of its own for this rule: no email until it has (nightly email, 795)
 2026-12-19T03:43 BREAK: run_all.sh over the 3 GB memory line on 2026-12-18 (3.23 GB): needs running in blocks (nightly email, 795)
-<<<<<<< Updated upstream
 
 - 2026-12-19T10:20 fin standing search: evening-before rules on companies over $29m a day: 23,730 ways, frozen 4 (all short), cleared 2 (one idea: up 20 percent over twenty days but down 15 percent in five, short next open to close; +0.68 searched, +1.40 held-back per-day average after 0.40). Buying side: nothing passed the search. Gauntlet built (fin/league/gauntlet.py, 8 offline tests) and the idea queued through it at official prices and at real quotes. Jobs fin 100-102.
-=======
 2026-12-19T08:51 BREAK: memory: evening.py (pid 1451995) holds 5.1 GB, over the 5 GB line (order 741 memory guard)
 2026-12-19T09:58 BREAK: placer (dry) stopped for the UK day 2026-12-19: the daily loss limit of £20.00 was reached (settled loss + open orders + the next order). No more orders until tomorrow.
->>>>>>> Stashed changes
 2026-12-19T10:20 BREAK: queue cannot pull (fatal: Exiting because of an unresolved conflict.);
 
 - 2026-12-19T10:50 fin standing search: the fallen-runner short FAILED the gauntlet (one day 79 percent of held-back profit; at the real bid and offer -0.68 percent a trade on lendable shares; 87 percent of day reshuffles lose). Nothing reported to Peter. Next ground queued: UK FTSE 350 shares, daily, evening-before rules. Jobs fin 103-105.
@@ -780,13 +777,10 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 - 2026-12-20T09:30 fin: runner fix: a job log could be stranded on the server when its push lost the race with the sports side (now pushing every minute); the runner now pushes whenever it is ahead, with retries. Found because job fin 106 ran but its log never arrived.
 
 - 2026-12-20T10:10 fin: Peter order: finish the independent audit (one table per rule), bounce stays on paper to 200, write data/finish/financial-trading.json, no real money. Audit tables for the five audited rules recorded in fin/trader/rules.json; third independent agent auditing the remaining five (three retired big-share rules, the 09:35 short, the fallen-runner short; jobs 180-199). Finish line built in (fin/trader/finish_line.py, 8 offline tests; the runner rewrites and pushes it daily). Job fin 107.
-<<<<<<< Updated upstream
 
 - 2026-12-20T11:40 fin: third independent audit back: all ten back tests now audited (nine match to tolerance, one first-half mismatch of 0.10 on the 09:35 buy); none survives. New fault to carry into the search: the minute files are one small exchange only and 36% of share-days are dropped, so "yesterday" and "next day" can be stale. Recorded in fin/trader/rules.json; finish file refreshed (job fin 108).
-=======
 2026-12-20T10:03 BREAK: memory: daily_e.py (pid 251207) holds 5.0 GB, over the 5 GB line (order 741 memory guard)
 2026-12-20T10:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
->>>>>>> Stashed changes
 2026-12-20T11:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
 2026-12-20T11:20 BREAK: queue cannot pull (fatal: Exiting because of an unresolved conflict.);
 2026-12-20T12:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1228: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
@@ -854,14 +848,11 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-22T03:40 BREAK: memory: research loop over 3 GB on 2026-12-21: snapshot-bash-1797876383657-fs5dte.sh 4.5 GB at 19:16Z (test_safe_path.py); snapshot-bash-1797842436510-5s4lax.sh 3.6 GB at 08:55Z (test_safe_path.py) (order 741 nightly check)
 2026-12-22T03:43 BREAK: research session over the 3 GB memory line on 2026-12-21 (snapshot-bash-1797842436510-5s4lax.sh, 3.61 GB): research must work in blocks under 2.5 GB (nightly email, 795)
 2026-12-22T04:10 BREAK: ONE-PLACER CHECK FAILED - order-sending call in /root/pe-desks/diary/diary.py (line 1232: order method call); order-sending call in /root/pe-desks/diary/test_884.py (line 65: order method call)
-<<<<<<< Updated upstream
 
 - 2026-12-22T09:40 fin standing search: index and sector funds held for weeks: 19,896 ways, 12 frozen (about 8 expected by luck), 2 cleared the held-back year, 0 survived the gauntlet. Logged in fin/reports/search_log.md. Next ground: results-announcement drift.
-=======
 2026-12-22T07:41 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 5045307449d5 vs 6106b13067ba)
 2026-12-22T07:59 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
 2026-12-22T08:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
->>>>>>> Stashed changes
 2026-12-22T09:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
 2026-12-22T09:20 BREAK: queue cannot pull (fatal: Exiting because of an unresolved conflict.);
 2026-12-22T10:10 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 750de28857f8 vs 6106b13067ba)
@@ -937,3 +928,11 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-24T04:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
 
 - 2026-12-24T09:30 fin standing search: shares after results announcements: 17,760 ways, 7 frozen (about 4 expected by luck), 0 cleared the held-back year. The server slowed mid-run and four jobs hit the 30-minute cap (the shuffles finished 11 of 20); the verdict does not depend on them. Logged in fin/reports/search_log.md. Next ground: large European companies, evening-before.
+2026-12-24T05:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-24T06:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-24T07:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-24T08:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-24T09:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-24T10:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-24T11:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-24T11:20 BREAK: racing silent 6 hours on stream_ticks;
