@@ -1,10 +1,10 @@
 BROKEN NOW: season810 (last output 6 days ago (limit 1800 min))
-As of 24 Dec 22:19 UK. The asker checks 123 things every 5 min, plus 68 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
-MEMORY today (UTC): lowest free seen 0.1 GB at 15:27Z (and none at all 1 times: ran out, last 15:28Z); biggest process 6.0 GB (import) at 21:29Z; kills: 1 server-wide, 19 inside a capped box (last 21:44Z python3 6.0 GB in its box); swap 3.0 GB. Research is capped at 10 GB (order 741).
-LAST 24 H: 30 breakdowns (3 critical, 27 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: pair814_floor 11 h 51 min. Missed target: pair814_floor (fixed after 711.5 min (target 60)); ht_weather (fixed after 290.5 min (target 60)); ht_hub (still broken, 1255 min).
+As of 24 Dec 22:40 UK. The asker checks 123 things every 5 min, plus 68 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+MEMORY today (UTC): lowest free seen 0.1 GB at 15:27Z (and none at all 1 times: ran out, last 15:28Z); biggest process 6.0 GB (import) at 21:29Z; kills: 1 server-wide, 19 inside a capped box (last 21:44Z python3 6.0 GB in its box); swap 3.9 GB. Research is capped at 10 GB (order 741).
+LAST 24 H: 30 breakdowns (3 critical, 27 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: pair814_floor 11 h 51 min. Missed target: pair814_floor (fixed after 711.5 min (target 60)); ht_weather (fixed after 290.5 min (target 60)); ht_hub (still broken, 1275 min).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60.
 Daily (the last line of each day; today updates every pass):
-- Thu 24 Dec: 30 breakdowns (3 critical, 27 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: pair814_floor 11 h 51 min. Missed target: pair814_floor (fixed after 711.5 min (target 60)); ht_weather (fixed after 290.5 min (target 60)); ht_hub (still broken, 1255 min).
+- Thu 24 Dec: 30 breakdowns (3 critical, 27 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: pair814_floor 11 h 51 min. Missed target: pair814_floor (fixed after 711.5 min (target 60)); ht_weather (fixed after 290.5 min (target 60)); ht_hub (still broken, 1275 min).
 - Wed 23 Dec: 30 breakdowns (6 critical, 24 minor; 8 false alarms closed as idle). Minutes of data lost: Betfair stream ?, Betfair in-play tape 0, Smarkets 7, Matchbook 7, order book 0, live events 1, ESPN facts 0. Slowest fix: trader833 2 h 50 min. Missed target: pair814 (fixed after 165.6 min (target 60)); pair814_floor (fixed after 60.8 min (target 60)); judge832 (noticed after 102.1 min (target 30); fixed after 114.8 min (target 60)); grey_cards_py (fixed after 65.8 min (target 60)); greycards (fixed after 69.2 min (target 60)); trader833 (fixed after 170.8 min (target 60)); map765_forward (noticed after 32.0 min (target 30); fixed after 61.2 min (targe.
 - Tue 22 Dec: 10 breakdowns (0 critical, 10 minor; 4 false alarms closed as idle). Minutes of data lost: Betfair stream 0, Betfair in-play tape 0, Smarkets 0, Matchbook 0, order book 1, live events 1, ESPN facts 0. Slowest fix: lineups_out 114 min. Missed target: slow_mb_ticks (fixed after 60.0 min (target 60)); lineups_out (fixed after 115.0 min (target 60)).
 
@@ -26,8 +26,8 @@ FIXED WITHOUT YOU (last 24 h)
   docstrings and tables that do not exist, so one-off tests stop showing up as broken feeds. Tests: test_762.py 12/12, old tests 17/17 and 37/37.
 
 COULD NOT FIX
-- input:9a0dd47846 [first seen 24 Dec 20:29, new]: breaks.md 2026-12-24T20:21: queue cannot pull (fatal: Cannot autostash). Tried: nothing yet. Next: a repair session starts in the next free slot.
-- Warnings, output still flowing (a repair session starts after 2 h): ht_hub repeat "heartbeat 23 h 8 min old"
+- none
+- Warnings, output still flowing (a repair session starts after 2 h): ht_hub repeat "heartbeat 23 h 29 min old"
 - 1 escalated earlier and asked once (not repeated): see watch.failures (python3 /root/pe-watchman/ledger.py show)
 
 NEXT 3 HOURS
@@ -45,5 +45,5 @@ FIRE DRILL 2026-W52 (three things frozen on purpose; targets critical: noticed 5
 - bookrec (critical): frozen 05:09:22, noticed +2.5 min, first fix +2.7 min, fixed +3.5 min: PASS
 - mbvol (minor): frozen 05:09:22, noticed +15.8 min, first fix +16.0 min, fixed +19.8 min: PASS
 
-Checks: database 78/100 connections, up since 22 Dec 05:50; disk 317 GB free; memory 12.7 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 20:19.
-Watchman/breaks lines read this pass: 5; open; ack; ack; open; open
+Checks: database 82/100 connections, up since 22 Dec 05:50; disk 315 GB free; memory 10.3 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 20:19.
+Watchman/breaks lines read this pass: 4; ack; open; open; ack
