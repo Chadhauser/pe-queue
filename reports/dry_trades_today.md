@@ -8,15 +8,15 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 ## Live
 
-- **Pattani FC 0-1 Chonburi**, 86'. Expected goals ours 2.49 v market 3.23 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pattani_fc_v_chonburi.md)
+- **Pattani FC 0-1 Chonburi**, 88'. Expected goals ours 2.54 v market 3.34 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pattani_fc_v_chonburi.md)
 
 - **Lamphun Warrior 1-1 Ratchaburi**, 45'. Expected goals ours 1.35 v market 1.83 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_lamphun_warrior_v_ratchaburi.md)
 
 - **Keciorengucu 1-3 Kocaelispor**, 45'. Expected goals ours 1.33 v market 1.67 v goals 4. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record: +£0.00 counted, +£0.00 watching (1 trades; page shows +£0.00). Kinds: before the game +£0.00, waits for the game +£0.00, readings alone (plans) +£0.00. [page](dry_trade_keciorengucu_v_kocaelispor.md)
 
-- **Al-Jazeera 0-1 Al Arabi (Jor)**, 44'. Expected goals ours 1.17 v market 1.33 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_jazeera_v_al_arabi_jor.md)
+- **Al-Jazeera 0-1 Al Arabi (Jor)**, 45'. Expected goals ours 1.18 v market 1.35 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_jazeera_v_al_arabi_jor.md)
 
-- **La Viena FC 0-0 Baladeyet Al-Mahalla**, 8'. Expected goals ours 0.15 v market 0.11 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_la_viena_fc_v_baladeyet_al_mahalla.md)
+- **La Viena FC 0-0 Baladeyet Al-Mahalla**, 9'. Expected goals ours 0.17 v market 0.12 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_la_viena_fc_v_baladeyet_al_mahalla.md)
 
 ## Starting
 
@@ -40,4 +40,4 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 Skipped at the start: Venados FC v CF America (only £1,390 matched at kick-off (floor £2,000)); Union Bank v Mumbai Ultras FC (only £209 matched at kick-off (floor £2,000)); Rasi Salai United U21 v Suphanburi FC U21 (only £412 matched at kick-off (floor £2,000)); Garhwal FC v Noida City FC (only £53 matched at kick-off (floor £2,000)); Baku Sporting v Cebrayil FK (only £472 matched at kick-off (floor £2,000)); Kasetsart FC U21 v Prachuap U21 (only £186 matched at kick-off (floor £2,000)); Aurrera Ondarroa v Abanto (only £209 matched at kick-off (floor £2,000)); Al Taraji v Al Rayyan Ar Rawdah (only £293 matched at kick-off (floor £2,000)); Ismaily v Team FC (only £1,172 matched at kick-off (floor £2,000)); Tanta v Kahraba Ismailia (only £537 matched at kick-off (floor £2,000)); Haras El Hodood v Maleyeit Kafr El Zayiat (only £527 matched at kick-off (floor £2,000)); Al Mokawloon Al Arab (W) v El Masry (W) (only £549 matched at kick-off (floor £2,000)); El Entag El Harby v FC Masar (only £371 matched at kick-off (floor £2,000)); SAK FC (W) v ZED FC (W) (only £189 matched at kick-off (floor £2,000))
 
-_Rebuilt 12:46:26 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 12:46:57 UK on a change in any game. Plans and readings alone are kept apart and never added._
