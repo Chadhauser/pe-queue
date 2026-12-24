@@ -4,11 +4,11 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:48 UK):** Lamphun Warrior 2 Ratchaburi 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.58-0.84, the market's 1.80-1.80. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.03. Both ways now: no reading.
+**Bottom line (13:50 UK):** Lamphun Warrior 2 Ratchaburi 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.58-0.84, the market's 1.80-1.80. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.03. Both ways now: no reading.
 
-### WHAT CHANGED: GOAL 5 to Lamphun Warrior: Lamphun Warrior 2-3 Ratchaburi (13:45 UK, minute 88)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:50 UK, minute 93)
 **Score:** Lamphun Warrior 2 Ratchaburi 3 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 773 seconds old); the price says ? for the next 10 minutes.
+**Goal signal:** no fresh reading for this game (newest 519 seconds old); the price says ? for the next 10 minutes.
 **Form:** form book unreadable (AttributeError)
 **Our expected goals:** Lamphun Warrior 0.58, Ratchaburi 0.84 (score 2-3; the market's prices summed to 1.80 and 1.80 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
@@ -17,12 +17,15 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.03.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 87' ? v 42% (1-3) goal pending
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 88 (Betfair clock, now); score 2-3 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 773 s old). NO TRADE: missing the goal reading (773 s old, must be under 180 s).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 88' ? v ? (2-3); 89' ? v ?; 90' ? v ?; 91' ? v ?; 92' ? v ?; 93' ? v ?
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 93 (Betfair clock, now); score 2-3 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 520 s old). NO TRADE: missing the goal reading (520 s old, must be under 180 s).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): no reading (no near goals line on the stream).
-- OTHER MARKETS (910): the price says - for a goal in 5 min; money 1.8x this game's normal over 5 min; correct score 2-3 -142 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
+- 910 READINGS: no reading (last one 33 s old, limit 15 s).
+
+### WHAT CHANGED: GOAL 5 to Lamphun Warrior: Lamphun Warrior 2-3 Ratchaburi (13:45 UK, minute 88)
+**Score:** Lamphun Warrior 2 Ratchaburi 3 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 773 seconds old); the price says ? for the next 10 minutes.
+**Form:** form book unreadable (AttributeError)
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:43 UK, minute 86)
 **Score:** Lamphun Warrior 1 Ratchaburi 3 (confirmed by Betfair's Correct Score and its goal-line markets)
