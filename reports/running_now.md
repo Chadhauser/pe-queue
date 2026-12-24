@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-24 20:03 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-24 21:23 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **M765-FB1**: £0 a month at £50 a bet, £0 uncapped; 9 of 100 forward paper orders, too early to read. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -226,3 +226,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 - 921 19:17 UTC: fair price fixed (8% skill at 10 min); check days v2+fair+920 filters +£4.21/trade t 3.06 (filters partly in-sample), clean +£0.86; locked judge running (2nd ticket, 1st died OOM before scoring).
 923 19:38 UTC 24 Dec: no blanket rules (rule 46): a model decides trade, side, hold and exit for each game from its own readings, judged beside 921's filtered line; session waiting or alive: 1
 - 921 20:19 UTC: LOCKED 15-23 Dec judged once: goal signal v2 beats price + old at 1-10 min (calls 10.6% of goals v 3.5%); trading v2+fair+920 filters +£3.35 x216, inside luck (t 2.21); v2 on diary+screen; 'Reading Led Hold v2' handed to 919 as WATCH (handover/HANDOVER_919.md).
+923 done: per-game trade model (no blanket rules) beat 921's filtered line on check days 5-14 Dec, in-out +£5.22/trade x1,161 t 4.69, but half 2 t 2.90 under the 3.02 luck line and 21 big short lays carry most of it, so no locked ticket; live-feed version (+£2.70, t 2.39) on paper tonight as WATCH (pe-each923), judged nightly as 15-23 Dec leave the lock, verdict 2 Jan (reports/each_923.md).
