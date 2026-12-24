@@ -1,14 +1,16 @@
-Golf, 21 Dec 2026: nothing live, £0 a month at honest fills (no plan yet). No goal signal: golf has no live "what happens next" reading yet (card RD-GOLF, due 25 Dec). Six years of Betfair golf history show the winner market makes about 1.1 two-tick round trips an hour per leading player (675 tournaments, Jan 2020-Apr 2026), enough to be worth pricing at honest fills on our own tape when it unlocks on 28 Dec.
-Who is on the other side: people reacting to a leaderboard minutes late. Today's test also showed our own score feed is hours late, so for now the Betfair price is our fastest feed. (Must-have 3, form and what is happening at that second, cannot be met in golf yet: no live hole-by-hole feed.)
-1 Data to trade or rule to data: data. This is step (c), the shape of the price, with no strategy in mind.
-2 Real prices at the real second, honest fills: not yet. The history files hold only one last-traded price a minute, with no back and lay prices and no money waiting. Honest fills need our 2-second tape, which is locked until 28 Dec.
-3 In and out with a target and stop: the next test is written that way: +2 ticks, a 4-tick stop, flat before the closing holes.
-4 Other side, other markets, other exits: other markets were checked. Top-5/10/20 and each-way markets trade in only 1% of in-play minutes, so only the winner market is worth trading.
-5 Closer to money tonight: yes. We now know which market (winner), which players (the leading three, favourite most), how often (1.08 two-tick trips an hour within 15 minutes, 2020-23 1.15 v 2024-26 0.97; 0.66 four-tick) and the bet delay (1 second).
-6 What the data does not support: "golf prices drift for hours". A trade happens in only 17% of in-play minutes, and the price jumps 5+ chance points in one minute 0.48 times an hour.
-Did today: read every in-play golf market in the Betfair history files, Jan 2020 - Apr 2026: 675 winner markets, 73,466 player-hours (/root/pe-desks/golf/gf01_rt.py, out/gf01_rt_*.parquet). Our score feed holds 1-14 snapshots a month (May-Dec 2026).
-Where the idea was right: the winner market does go out and back between shots, more often for the favourite (1.29 an hour). Where it was wrong: the price is mostly still, not drifting, and the other golf markets barely trade in play.
-No loss: no bets were placed. The open risk is that some 2-tick trips are just the price bouncing between back and lay. The 28 Dec honest-fill test settles that.
-STEP (c): price round trips at honest fills on our 2-second golf tape (18 Dec onward) by 28 Dec 2026; then step (d).
-CARDS: GF-01 (one-minute history measured) and new GF-02 (speed: score feed hours late; next, time a free tour live-scoring page against the price) -> next due 25 Dec (RD-GOLF), 28 Dec (GF-01, GF-02).
+Golf, 24 Dec 2026: nothing live, £0 a month at honest fills (no plan yet). Form tells us nothing the in-play price doesn't already know (169 past tournaments). A faster free score feed, hole by hole and refreshed every minute, now records for the first January round. Goal signal not used (golf has none yet and no golf is in play); fair price used: the form rating is golf's fair price and was today's test.
+Must-have 3 (what is happening at that second) can't be met in golf until that feed has a live round: no golf in play since 13 Dec (0 Betfair golf events in the last 24 h).
+Who is on the other side: people reacting to a leaderboard minutes late. Our own leaderboard table was one of them: it refreshes once every 30 minutes and keeps no history.
+1 Data to trade or rule to data: data. Step (d) measured with no strategy in mind.
+2 Real prices at the real second, honest fills: not yet. The history files hold one traded price a minute. Our 2-second tape leaves the lock on 28 Dec.
+3 In and out with a target and stop: written for 28 Dec: +2 ticks, a 4-tick stop, out before the closing holes. Nothing tested at honest fills yet.
+4 Other side, other markets, other exits: both sides of the form reading checked (form better and form worse than the price). Both are flat over the next 45 minutes.
+5 Closer to money tonight: a little. One route is ruled out with numbers, and the score feed we need is now recording.
+6 What the data does not support: "good form beats the in-play price". Players whose form beat their price won 1.89% of the time against 2.57% priced (2020-21) and 1.05% against 2.72% (2026).
+Did today (speed): our score feed is 0-30 minutes late. ESPN's free scoreboard has every hole and answers in 0.8 s. It is now saved once a minute, every change kept, and the server's keep-alive checker restarts it if it stops.
+Did today (golf reading): form rating against the in-play winner price every hour, scored over the next 45 minutes (about three holes). Data: 191 winner markets, 96,445 player-hours, 2020-21 and Jan-Apr 2026 (the rating was fitted on 2022-25), resampling whole tournaments. Move after 45 minutes: +0.01 chance points when form says better, -0.02 when worse.
+Where the idea was right: among long shots priced 30-60, form does rank players (form-better won 1.74%, form-worse 1.19%). Where it was wrong: both still won less than their price, so the price had already taken form in.
+No loss: no bets. The open risk is that score changes may reach the price before any feed reaches us. That is exactly what the January timing measures.
+STEP (c): price round trips at honest fills on our 2-second golf tape by 28 Dec 2026, and feed-against-price timing on the first January round; then step (d) from hole scores.
+CARDS: RD-GOLF (form v price: the price already knows; next: hole-by-hole swings from the new feed), GF-02 (feed timed, recorder started) -> next due 28 Dec (GF-01), 31 Dec (RD-GOLF, GF-02).
 What I need from you: nothing.
