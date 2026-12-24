@@ -1,5 +1,3 @@
-MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down); 1 loser(s) reported bare (what was tried, what it became)
-
 Tennis, 24 Dec 2026: nothing live and £0 a month at honest fills. The waiting tennis plan (back the favourite when they lose serve early in a set) has now been replayed as written: +£1.13 per £100 on 90 bets, which is level and inside luck. It made money where the favourite's price was 2.0 or longer. The short-price slice (1.50 or shorter) is turned over as a lay test, due 29 Dec.
 
 1. Entry and exit from the live reading: yes. In on our live score showing the break, out on the break back or the end of the set; nothing fitted.
