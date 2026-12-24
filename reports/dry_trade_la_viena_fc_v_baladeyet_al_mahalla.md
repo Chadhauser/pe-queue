@@ -4,29 +4,34 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:03 UK):** La Viena FC 0 Baladeyet Al-Mahalla 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.28-0.21, the market's 0.23-0.19. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair.
+**Bottom line (13:05 UK):** La Viena FC 0 Baladeyet Al-Mahalla 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.30-0.23, the market's 0.25-0.21. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on.
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; goal signal 17% crossed above the goal side's break-even (14%) (13:05 UK, minute 28)
+**Score:** La Viena FC 0 Baladeyet Al-Mahalla 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 17% (the price says 16%); La Viena FC normal 10% (price 9%); Baladeyet Al-Mahalla normal 7% (price 7%). Reading 53 seconds old.
+**Fair price v market:** La Viena FC 31% v 36%, draw 44% v 41%, Baladeyet Al-Mahalla 25% v 23%; over 0.5 goals 68% v 72%
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** La Viena FC 0.30, Baladeyet Al-Mahalla 0.23 (score 0-0; the market's prices summed to 0.25 and 0.21 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 1.80.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back over 0.5 goals at 1.40, £50.00. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£0.94 a minute over the last 5 (7 ticks, 4.00 to 3.65); a goal would have cost -£50.00. The goal side lost £0.29 a minute in drift; a goal would have paid +£17.64. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than 14 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.42 a minute over the last 5 (7 ticks, 1.71 to 1.64); a goal would have cost -£26.58. The goal side lost £0.87 a minute in drift; a goal would have paid +£39.20. Break-even: the no-goal side if a goal comes less than 14 in 100 in 10 minutes, the goal side if more than 18 in 100.
+- the draw (back it / lay it): no goal paid +£0.32 a minute over the last 5 (4 ticks, 2.52 to 2.44); a goal would have cost -£23.60 (reopened price from our fair price). The goal side lost £0.33 a minute in drift; a goal would have paid +£23.53. Break-even: the no-goal side if a goal comes less than 12 in 100 in 10 minutes, the goal side if more than 12 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 16 times in 100; the market says 16%; we say 17%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 26' 17% v 16% (0-0)
+- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 79 of 145 games agreed, unclear). Facts: minute 28 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 53 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 17%, level with the honest price's 19% (score feed 39 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 10% v the price's 9%; Over 4.5 drifted 1 ticks in 2 min; near line Over 0.5 -3 ticks; money 0.7x this game's normal over 5 min; correct score 0-0 -4 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: goal signal 17% crossed above the no-goal side's break-even (9%) (13:03 UK, minute 26)
 **Score:** La Viena FC 0 Baladeyet Al-Mahalla 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 17% (the price says 16%); La Viena FC normal 10% (price 9%); Baladeyet Al-Mahalla normal 7% (price 7%). Reading 18 seconds old.
 **Fair price v market:** La Viena FC 32% v 36%, draw 43% v 41%, Baladeyet Al-Mahalla 25% v 24%; over 0.5 goals 68% v 73%
-**Form:** form book unreadable (AttributeError)
-**Our expected goals:** La Viena FC 0.28, Baladeyet Al-Mahalla 0.21 (score 0-0; the market's prices summed to 0.23 and 0.19 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 1.80.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£0.50 a minute over the last 5 (3 ticks, 4.10 to 3.90); a goal would have cost -£50.00. The goal side lost £0.50 a minute in drift; a goal would have paid +£16.17. Break-even: the no-goal side if a goal comes less than 9 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.47 a minute over the last 5 (8 ticks, 1.75 to 1.67); a goal would have cost -£27.56. The goal side lost £2.26 a minute in drift; a goal would have paid +£35.00. Break-even: the no-goal side if a goal comes less than 15 in 100 in 10 minutes, the goal side if more than 39 in 100.
-- the draw (back it / lay it): no goal paid +£0.40 a minute over the last 5 (5 ticks, 2.58 to 2.48); a goal would have cost -£22.86 (reopened price from our fair price). The goal side lost £0.33 a minute in drift; a goal would have paid +£23.02. Break-even: the no-goal side if a goal comes less than 15 in 100 in 10 minutes, the goal side if more than 12 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 9 times in 100; the market says 16%; we say 17%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 25' 16% v 16% (0-0)
-- **WHAT TO WATCH NOW:** 0-0 between 10 and 30 minutes: the first goal is the thing to watch; the staged plan backs it in three slices and comes out when it lands (lesson FB-L02: 79 of 145 games agreed, unclear). Facts: minute 26 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 18 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): no reading (match odds suspended).
-- OTHER MARKETS (910): the price says - for a goal in 5 min; money 0.5x this game's normal over 5 min.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
 
 ### WHAT CHANGED: goal signal 16% crossed below the no-goal side's break-even (17%) (13:02 UK, minute 25)
 **Score:** La Viena FC 0 Baladeyet Al-Mahalla 0 (confirmed by Betfair's Correct Score and its goal-line markets)
