@@ -13,6 +13,7 @@ Standard from 18 Dec 2026: search to 17 Dec 2025, freeze, judge once on the year
 | 19 Dec | US companies over $29m a day, evening-before rules (17 facts in pairs, holds 1 to 20 days), 0.40% | 23,730 | 4 | 2, one idea (fallen runner short, next day open to close) | 0. Gauntlet 19 Dec: one day gives 79% of the held-back profit; sold at the real bid and bought at the real offer it loses 0.68% a trade on lendable shares (bid-offer gap at the open averages 1.40%) |
 | 19 Dec | UK FTSE 350 shares trading £2m+ a day (today's 345 members, so survivors only), evening-before rules, daily from 2016, 0.50% | 22,430 | 0 | 0 | 0 |
 | 22 Dec | US index and sector funds (43), held 5 to 42 days, 15 evening signals alone and in pairs, buy and short, daily from 2006, 0.10% plus financing | 19,896 | 12 (luck alone gives about 8) | 2, one idea (buy a fund that has fallen hard over 63 days, 4 to 8 trading days before month end, hold 10 days: searched +1.44% on 1,190 trades, held-back +1.83% on 49) | 0. One entry day gives 42% of the held-back profit; 43% of all profit from 2008-09 and 2020 |
+| 24 Dec | US shares after results announcements (2,473 companies, 24,779 searched announcements, dates from Yahoo), 7 facts alone and in pairs, buy and short, entry next open, holds 1 to 42 days, 0.30% plus financing | 17,760 | 7 (luck alone gives about 4) | 0 | 0. All seven are buy-after-a-fall rules that lost 1.0% to 3.4% a trade in the held-back year |
 
 ## Weekly line: week of 14 December 2026
 
