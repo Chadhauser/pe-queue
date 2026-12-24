@@ -1,14 +1,14 @@
 # Dry trades today, 2026-12-24 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 14:48 UK: PLANS -£9.93 counted, -£9.67 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted -£297.90, readings alone +£0.00 (one day: not a monthly rate). Games: 1 live, 2 about to start, 10 finished, 29 still to come.
+**Day's paper total, 14:49 UK: PLANS -£11.33 counted, -£9.49 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted -£339.90, readings alone +£0.00 (one day: not a monthly rate). Games: 1 live, 2 about to start, 10 finished, 29 still to come.
 
 Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,135.41 from £1,000 on 2026-12-16.
 
-**Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: -£9.93 (1 trades, 1 games) | Readings alone: +£0.00 (1 games with a trade) (today, settled plus open, counted and watching together; job 885)**
+**Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: -£11.33 (1 trades, 1 games) | Readings alone: +£0.00 (1 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
 ## Live
 
-- **Goztepe 0-0 Corum Belediyespor**, 46'. Expected goals ours 0.00 v market 1.56 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£9.93); Staged Over 2.5 At 10-20-30 (Over 2.5 Goals, -£9.67, watching); readings alone flat. Game: plans -£9.93 counted, -£9.67 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£19.60). Stats xG (ours, 897): 3.47 pre-match, 1.97 still to come. [page](dry_trade_goztepe_v_corum_belediyespor.md)
+- **Goztepe 0-0 Corum Belediyespor (goal pending)**, 45'. Expected goals ours 0.00 v market 1.56 v goals 0. Open: Staged First Goal (Over 1.5 Goals, -£11.33); Staged Over 2.5 At 10-20-30 (Over 2.5 Goals, -£9.49, watching); readings alone flat. Game: plans -£11.33 counted, -£9.49 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£20.82). Stats xG (ours, 897): 3.47 pre-match, 2.02 still to come. [page](dry_trade_goztepe_v_corum_belediyespor.md)
 
 ## Starting
 
@@ -44,4 +44,4 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 Skipped at the start: Venados FC v CF America (only £1,390 matched at kick-off (floor £2,000)); Union Bank v Mumbai Ultras FC (only £209 matched at kick-off (floor £2,000)); Rasi Salai United U21 v Suphanburi FC U21 (only £412 matched at kick-off (floor £2,000)); Garhwal FC v Noida City FC (only £53 matched at kick-off (floor £2,000)); Baku Sporting v Cebrayil FK (only £472 matched at kick-off (floor £2,000)); Kasetsart FC U21 v Prachuap U21 (only £186 matched at kick-off (floor £2,000)); Aurrera Ondarroa v Abanto (only £209 matched at kick-off (floor £2,000)); Al Taraji v Al Rayyan Ar Rawdah (only £293 matched at kick-off (floor £2,000)); Ismaily v Team FC (only £1,172 matched at kick-off (floor £2,000)); Tanta v Kahraba Ismailia (only £537 matched at kick-off (floor £2,000)); Haras El Hodood v Maleyeit Kafr El Zayiat (only £527 matched at kick-off (floor £2,000)); Al Mokawloon Al Arab (W) v El Masry (W) (only £549 matched at kick-off (floor £2,000)); El Entag El Harby v FC Masar (only £371 matched at kick-off (floor £2,000)); SAK FC (W) v ZED FC (W) (only £189 matched at kick-off (floor £2,000)); Al-Suwaiq v Al-Mudhaibi (only £469 matched at kick-off (floor £2,000)); Al Salt U21 v Doqarah U21 (only £118 matched at kick-off (floor £2,000)); Khaitan v Al Tadhamon (only £281 matched at kick-off (floor £2,000)); Ironi Ramat HaSharon v Hapoel Eran Hadera (only £726 matched at kick-off (floor £2,000))
 
-_Rebuilt 14:48:28 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 14:49:45 UK on a change in any game. Plans and readings alone are kept apart and never added._
