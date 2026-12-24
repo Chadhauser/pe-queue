@@ -930,3 +930,8 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-24T00:20 BREAK: racing silent 6 hours on stream_ticks; tennis silent 6 hours on xx_tape;
 2026-12-24T01:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
 2026-12-24T01:20 BREAK: racing silent 6 hours on stream_ticks; tennis silent 6 hours on xx_tape;
+2026-12-24T02:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-24T03:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-24T03:40 BREAK: memory: research loop over 3 GB on 2026-12-23: build_all.sh 3.8 GB at 08:34Z (run_states.py); snapshot-bash-1798013669230-453tz1.sh 3.1 GB at 08:26Z (try1.py) (order 741 nightly check)
+2026-12-24T03:40 BREAK: research session over the 3 GB memory line on 2026-12-23 (snapshot-bash-1798013669230-453tz1.sh, 3.10 GB): research must work in blocks under 2.5 GB (nightly email, 795)
+2026-12-24T04:13 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
