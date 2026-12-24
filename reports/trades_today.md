@@ -16,10 +16,11 @@ Search book: 4 rules on paper, 1 settled today; 0 promoted to the shortlist so f
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | football | 02:01 | Venados FC v CF America | Under 1.5 Goals | back | taken | 7.60 | £38.05 | lost | -£14.79 | 67483 | trade | none \| - \| - |
+| football | 10:54 | Baku Sporting v Cebrayil FK | Under 1.5 Goals | back | taken | 4.70 | £4.44 | open | - | 67483 | trade | none \| - \| - |
 
-Today's total: -£14.79 on 1 settled of 1 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£14.79 on 1 settled of 2 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£11.41, bank now £1,456.35, skipped 2,872.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£14.79 on 1 settled, £38 staked (-38.9 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,000.32 on 5,043 settled, £158,204 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£14.79 on 1 settled, £38 staked (-38.9 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,000.32 on 5,043 settled, £158,204 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): -£14.79 on 1 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-24; 223 since it started, 223 settled.
