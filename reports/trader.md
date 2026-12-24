@@ -1,10 +1,10 @@
-# The trader (paper) - Thu 24 Dec 2026 06:31 UTC
+# The trader (paper) - Thu 24 Dec 2026 07:40 UTC
 
-Paper bank £1,135.41 (from £1,000 on 2026-12-16; today +£0.00; 302 ledger lines, each bet counted once; ledger bank/ledger.csv). Self-check: bank = start + sum of ledger: reconciled to the penny at 06:31 UTC.
+Paper bank £1,135.41 (from £1,000 on 2026-12-16; today +£0.00; 302 ledger lines, each bet counted once; ledger bank/ledger.csv). Self-check: bank = start + sum of ledger: reconciled to the penny at 07:40 UTC.
 
 ## Football, traded on the reading (rule 42: the reading-led book first; clock-and-score plans below it)
 The reading-led plan reads every game every second (goal signal, fair price v the market, the score from Betfair's own goal lines) and gets in and out on what the reading says at that second, both ways: Under when the game is quieter than the price allows, Over when busier. Out at +£2.50 on £50, when the reading turns, at minute 88, or the goal settles the line. Paper, on watch (its own record), rule 38 and 39 bind.
-- **Reading Led 872, score from the goal lines (the traded form)**: 22 settled trades since 23 Dec, -£32.30 at £50 flat (-£1.47 a trade), 55% won. Now: 50 games being read, 0 position(s) open; 40 goal pending or suspended, 9 reading: no trade (the price is fair or no reading), 1 standing aside: more than 4 goals: no line recorde.
+- **Reading Led 872, score from the goal lines (the traded form)**: 22 settled trades since 23 Dec, -£32.30 at £50 flat (-£1.47 a trade), 55% won. Now: 51 games being read, 0 position(s) open; 40 goal pending or suspended, 10 reading: no trade (the price is fair or no reading), 1 standing aside: more than 4 goals: no line recorde.
   Last 24 hours:
   - Hajer Club v Dhamk | back under 1.5 goals at 59' (Z 15% v break-even 31%, fair 58% v market 64%) | in 2.8 | out settled | 5.0 min | -£2.94 at £3 flat | why out: goal: the line settled at the goal (no e; bank money -£11.53 on £11.53
   - OFI v Asteras Tripolis | back under 2.5 goals at 55' (Z 24% v break-even 31%, fair 53% v market 69%) | in 3.3 | out 3.25 | 0.9 min | +£0.68 at £45 flat | why out: the reading turned; bank money +£0.18 on £11.53
@@ -28,7 +28,7 @@ The reading-led plan reads every game every second (goal signal, fair price v th
   - Ayr v Morton | back under 0.5 goals at 62' (Z 27% v break-even 34%, fair 59% v market 68%) | in 3.1 | out 2.94 | 1.9 min | +£2.67 at £50 flat | why out: target: worth +£2.67 after commission (r; bank money +£0.62 on £11.53
   - Ross Co v Montrose | back under 0.5 goals at 77' (Z 29% v break-even 35%, fair 50% v market 52%) | in 2.1 | out 2.06 | 1.2 min | +£0.95 at £50 flat | why out: the reading turned; bank money +£0.22 on £11.53
   - Portmore Utd v Cavalier | back under 1.5 goals at 71' (Z 22% v break-even 31%, fair 45% v market 48%) | in 1.93 | out settled | 1.2 min | -£0.84 at £1 flat | why out: goal: the line settled at the goal (no e; bank money -£11.53 on £11.53
-- **Reading Led 872, Correct Score every second (the strict form)**: 23 settled trades since 23 Dec, -£31.23 at £50 flat (-£1.36 a trade), 57% won. Now: 51 games being read, 0 position(s) open; 41 goal pending or suspended, 10 Correct Score not on the stream.
+- **Reading Led 872, Correct Score every second (the strict form)**: 23 settled trades since 23 Dec, -£31.23 at £50 flat (-£1.36 a trade), 57% won. Now: 52 games being read, 0 position(s) open; 41 goal pending or suspended, 10 Correct Score not on the stream, 1 reading: no trade (the price is fair or no reading).
   Last 24 hours:
   - Hajer Club v Dhamk | back under 1.5 goals at 59' (Z 15% v break-even 31%, fair 58% v market 64%) | in 2.8 | out settled | 5.0 min | -£2.94 at £3 flat | why out: goal: the line settled at the goal (no e; bank money -£11.53 on £11.53
   - OFI v Asteras Tripolis | back under 2.5 goals at 55' (Z 24% v break-even 31%, fair 53% v market 69%) | in 3.3 | out 3.25 | 0.9 min | +£0.68 at £45 flat | why out: the reading turned; bank money +£0.18 on £11.53
@@ -126,39 +126,39 @@ New paper proof gate (849; Peter, 18 Dec 2026 05:26): a plan reaches Peter when 
 Trades a week, date to 30 (new gate) and date to 100 (forward once a plan has 7 days of counted trades; replay before that, never counted):
 | plan | now | trades a week | from | honest past replay | date to 30 on 5 days | date to 100 |
 |---|---|---|---|---|---|---|
-| Half-Time 0-0 Over 0.5 and 1.5 | TRADING (24 counted) | 21.5 | forward, 24 in 8 days | not clear | 26 Dec 2026 (counts only once a replay clears) | 18 Jan 2027 |
-| Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | TRADING (47 counted) | 42.1 | forward, 47 in 8 days | not clear | reached (counts only once a replay clears) | 02 Jan 2027 |
-| Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | TRADING (11 counted) | 10.3 | forward, 11 in 7 days | not clear | 06 Jan 2027 (counts only once a replay clears) | 22 Feb 2027 |
-| Racing In-Running Place Lag | TRADING (178 counted) | 162.1 | forward, 178 in 8 days | clear | reached | reached |
+| Half-Time 0-0 Over 0.5 and 1.5 | TRADING (24 counted) | 21.4 | forward, 24 in 8 days | not clear | 26 Dec 2026 (counts only once a replay clears) | 18 Jan 2027 |
+| Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | TRADING (47 counted) | 41.8 | forward, 47 in 8 days | not clear | reached (counts only once a replay clears) | 02 Jan 2027 |
+| Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | TRADING (11 counted) | 10.2 | forward, 11 in 8 days | not clear | 06 Jan 2027 (counts only once a replay clears) | 23 Feb 2027 |
+| Racing In-Running Place Lag | TRADING (178 counted) | 161.1 | forward, 178 in 8 days | clear | reached | reached |
 | Racing In-Running Place Lag, real speed | TRADING (79 counted) | - | no replay yet | none | no rate yet (counts only once a replay clears) | no rate yet |
-| Staged First Goal | TRADING (69 counted) | 64.9 | forward, 69 in 7 days | not clear | reached (counts only once a replay clears) | 27 Dec 2026 |
-| Under 1.5 Time Decay Scalp | TRADING (9 counted) | 8.5 | forward, 9 in 7 days | not clear | 10 Jan 2027 (counts only once a replay clears) | 09 Mar 2027 |
+| Staged First Goal | TRADING (69 counted) | 64.5 | forward, 69 in 7 days | not clear | reached (counts only once a replay clears) | 27 Dec 2026 |
+| Under 1.5 Time Decay Scalp | TRADING (9 counted) | 8.4 | forward, 9 in 7 days | not clear | 10 Jan 2027 (counts only once a replay clears) | 09 Mar 2027 |
 | Back Favourite Out At 60 | WATCHING | 24.5 | tape replay 147 in 42 days | not clear | never while watching | never while watching |
 | Back Over 2.5 At 30 When 1-0 (waits for the game) | WATCHING | 7.5 | tape replay 45 in 42 days | not clear | never while watching | never while watching |
 | Back Over 2.5 At 65 When 1-1 | WATCHING | 2.3 | tape replay 14 in 42 days | not clear | never while watching | never while watching |
-| Back Over 2.5 Early Trade First Goal | WATCHING (69 counted) | 64.7 | forward, 69 in 7 days | not clear | never while watching | never while watching |
+| Back Over 2.5 Early Trade First Goal | WATCHING (69 counted) | 64.3 | forward, 69 in 8 days | not clear | never while watching | never while watching |
 | Back The Away Outsider At 15 When 0-0 Home Favourite | WATCHING | - | no replay yet | none | never while watching | never while watching |
 | Back The Draw At 80 When 2-2 | WATCHING | 2.7 | tape replay 16 in 42 days | not clear | never while watching | never while watching |
 | Back The Home Favourite When It Leads 1-0 At 30 (waits for the game) | WATCHING | 9.3 | tape replay 56 in 42 days | not clear | never while watching | never while watching |
 | Half-Time 0-2 Home Favourite Over 3.5 | WATCHING (1 counted) | 0.0 | tape replay 0 in 43 days | none | never while watching | never while watching |
 | Half-Time 0-2 Home Favourite Over 3.5 (10k floor) | WATCHING (1 counted) | 0.0 | tape replay 0 in 43 days | none | never while watching | never while watching |
 | Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time) | WATCHING (1 counted) | - | no replay yet | none | never while watching | never while watching |
-| Half-Time 1-1 Home Favourite Over 2.5 | WATCHING (5 counted) | 4.7 | forward, 5 in 7 days | not clear | never while watching | never while watching |
-| Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | WATCHING (5 counted) | 4.7 | forward, 5 in 7 days | none | never while watching | never while watching |
+| Half-Time 1-1 Home Favourite Over 2.5 | WATCHING (5 counted) | 4.7 | forward, 5 in 8 days | not clear | never while watching | never while watching |
+| Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | WATCHING (5 counted) | 4.7 | forward, 5 in 8 days | none | never while watching | never while watching |
 | Home Gains | WATCHING | 12.0 | tape replay 72 in 42 days | not clear | never while watching | never while watching |
 | Late Goal 78 | WATCHING | 27.5 | tape replay 165 in 42 days | not clear | never while watching | never while watching |
 | Late Goal 80 Next Line | WATCHING | 16.5 | tape replay 99 in 42 days | not clear | never while watching | never while watching |
 | Lay Correct Score 0-0 | WATCHING | - | no replay yet | none | never while watching | never while watching |
 | Lay Over 3.5 At 65 When Away Leads 2-1 | WATCHING | 0.7 | tape replay 4 in 42 days | not clear | never while watching | never while watching |
 | Lay The Draw At 25 When 0-0 With A Favourite (waits for the game) | WATCHING | 9.3 | tape replay 56 in 42 days | not clear | never while watching | never while watching |
-| Lay Under 2.5 Out At 60 | WATCHING (11 counted) | 10.4 | forward, 11 in 7 days | not clear | never while watching | never while watching |
+| Lay Under 2.5 Out At 60 | WATCHING (11 counted) | 10.3 | forward, 11 in 7 days | not clear | never while watching | never while watching |
 | Reading Led 872 | WATCHING | - | no replay yet | none | never while watching | never while watching |
 | Reading Led 872 (goal-line score) | WATCHING | - | no replay yet | none | never while watching | never while watching |
 | Second-Half Goal Over 0.5 At 60 | WATCHING | 15.7 | tape replay 94 in 42 days | not clear | never while watching | never while watching |
 | Second-Half Goal Over 0.5 At 60 From 1.48 | WATCHING | 3.0 | tape replay 18 in 42 days | not clear | never while watching | never while watching |
 | Second-Half Goals After 55 | WATCHING | 0.2 | tape replay 1 in 42 days | not clear | never while watching | never while watching |
 | Serie A Home Lay 4.0-4.9 | WATCHING | 0.2 | tape replay 1 in 42 days | not clear | never while watching | never while watching |
-| Staged Over 2.5 At 10-20-30 | WATCHING (24 counted) | 22.6 | forward, 24 in 7 days | not clear | never while watching | never while watching |
+| Staged Over 2.5 At 10-20-30 | WATCHING (24 counted) | 22.5 | forward, 24 in 7 days | not clear | never while watching | never while watching |
 
 Each plan, forward since 13 Dec (each trade once; flat £50 measuring stake; the money book is capped by rule 39):
 - Back The Away Outsider At 15 When 0-0 Home Favourite [COUNTED]: wins 1, losses 4; won £321.59, lost £139.64; needs 10%, running at 20%
