@@ -259,3 +259,4 @@
 - 2026-12-24T19:05Z stale: replay873led - heartbeat_led was 7007 min old (limit 60): stopped [none], restarted [FAILED]
 - 2026-12-24T19:05Z stale: best921fr - heartbeat_fr was 243 min old (limit 120): stopped [none], restarted [FAILED]
 - 2026-12-24T19:25Z stale: best921frb - heartbeat_frb was 65 min old (limit 60): stopped [none], restarted [FAILED]
+- 2026-12-24T20:10Z stale: replay873led - heartbeat_led was 7072 min old (limit 60): stopped [none], restarted [FAILED]
