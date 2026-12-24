@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (5 d), Baseball (5 d), Rugby (union and league) (5 d), Golf (3 d), Boxing and MMA (3 d).** **Idea cards past their date: FB-01 (Football), FB-02 (Football), FB-03 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-12 (Football), FB-14 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-27 (Football), FB-28 (Football), FB-32 (Football), FB-33 (Football), FB-38 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football), RC-05 (Horse racing), RD-GREYHOUNDS (Greyhounds), TN-03 (Tennis), TN-SIG877 (Tennis).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Thu 24 Dec 2026 01:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Thu 24 Dec 2026 02:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,135.41 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -35,7 +35,7 @@ Making money at honest fills (paper): Horse racing +£120 in 7 d (182 bets, each
 
 **Greyhounds** · desk: MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
 - one-second days: 9 (from 2026-12-15)
-- outside data paired: GB/IE 100%, overseas 94%
+- outside data paired: GB/IE 100%, overseas 93%
 - fair price / signal: calibrated: greyhounds beats 0/level 35/worse 54
 - honest tests, last 7 days: 2
 - plans on paper: 0 frozen on the trader; 2 older paper rules
