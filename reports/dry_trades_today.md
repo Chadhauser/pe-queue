@@ -8,7 +8,7 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **LD Alajuelense 0-0 CS Cartagines (goal pending)**, 69'. Expected goals ours 1.34 v market 1.50 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_ld_alajuelense_v_cs_cartagines.md)
+- **LD Alajuelense 1-0 CS Cartagines**, 73'. Expected goals ours 1.34 v market 1.50 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_ld_alajuelense_v_cs_cartagines.md)
 
 ## Starting
 
@@ -20,4 +20,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Venados FC v CF America (only £1,390 matched at kick-off (floor £2,000))
 
-_Rebuilt 03:33:12 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 03:33:40 UK on a change in any game. Plans and readings alone are kept apart and never added._
