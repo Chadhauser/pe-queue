@@ -212,3 +212,9 @@ one real bet session ended 2026-11-30 14:48 exit 0
 916 12:18 UTC 24 Dec: read-only look at /root/trading written to reports/trading_folder_916.md
 917 12:32 UTC 24 Dec: 916's slow search stopped; light read-only look at /root/trading written (reports/trading_folder_916.md)
 918 12:40 UTC 24 Dec: read-only check of /root/bfsp and the old page-link key written (reports/check_918.md)
+919 13:00 UTC 24 Dec: started Reading Led Hold (10-minute hold on the goal signal); report reports/game_919.md
+919 12:58 UTC 24 Dec: goal-signal trader that stays in while the reading holds (own plan, own record), replayed beside 872, on the paper book tonight; football reported game by game; session alive: 1
+920 13:00 UTC 24 Dec: going back over every game the goal-signal trading touched: each loss given a cause, tally in pounds, top fixes checked on unseen games, nightly review from tonight; session waiting or alive: 1
+921 13:01 UTC 24 Dec: best case for EVERY game on the tape, used as the teacher to rebuild the goal signal and fair price (old v new v the price on unseen days, then traded); session waiting or alive: 1
+922 13:02 UTC 24 Dec: old data first (rule 45): 921 trains on the 202,218-game minute record + stats as well as the tape; added to 921's brief before it started; sessions running: 3
+921 13:10 UTC 24 Dec: started best case for every game (stage 1 engine), report reports/best_921.md; session alive: 1
