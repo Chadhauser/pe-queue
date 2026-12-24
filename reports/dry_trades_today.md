@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-24 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 17:45 UK: PLANS +£0.00 counted, -£20.07 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 5 live, 1 about to start, 13 finished, 8 still to come.
+**Day's paper total, 17:46 UK: PLANS +£0.00 counted, -£20.29 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 5 live, 4 about to start, 13 finished, 5 still to come.
 
 Trader's own record today (football, settled, each trade once, 5 games; this is the record that counts, the totals above are this page's games only): counted -£4.14, watching -£156.75. In the paper bank (settled bets only, each once): football -£1.41 on 1 bets; bank £1,134.00 from £1,000 on 2026-12-16.
 
@@ -8,23 +8,29 @@ Trader's own record today (football, settled, each trade once, 5 games; this is 
 
 ## Live
 
-- **Al Hussein U21 0-0 Shabab Al Ordon U21**, 91'. Expected goals ours 0.00 v market 3.78 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_hussein_u21_v_shabab_al_ordon_u21.md)
+- **Al Hussein U21 0-0 Shabab Al Ordon U21**, 92'. Expected goals ours 0.00 v market 3.91 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_al_hussein_u21_v_shabab_al_ordon_u21.md)
 
-- **Trabzonspor 3-0 Sebat Genclik Spor**, 90'. Expected goals ours 0.70 v market 4.97 v goals 3. Open: Late Goal 78 (Over 3.5 Goals, -£20.07, watching); readings alone flat. Game: plans +£0.00 counted, -£20.07 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£20.07). [page](dry_trade_trabzonspor_v_sebat_genclik_spor.md)
+- **Trabzonspor 3-0 Sebat Genclik Spor (goal pending)**, 91'. Expected goals ours 0.70 v market 5.07 v goals 3. Open: Late Goal 78 (Over 3.5 Goals, -£20.29, watching); readings alone flat. Game: plans +£0.00 counted, -£20.29 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£20.29). [page](dry_trade_trabzonspor_v_sebat_genclik_spor.md)
 
 - **Kuwait SC 1-0 Al Fahaheel FC**, 45'. Expected goals ours 0.08 v market 1.57 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_kuwait_sc_v_al_fahaheel_fc.md)
 
-- **Besiktas 0-0 Eskisehirspor**, 14'. Expected goals ours 0.00 v market 0.55 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_besiktas_v_eskisehirspor.md)
+- **Besiktas 0-0 Eskisehirspor**, 15'. Expected goals ours 0.00 v market 0.60 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_besiktas_v_eskisehirspor.md)
 
-- **KS Teuta Durres 0-0 Egnatia Rrogozhine**, 12'. Expected goals ours 0.00 v market 0.23 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_ks_teuta_durres_v_egnatia_rrogozhine.md)
+- **KS Teuta Durres 0-0 Egnatia Rrogozhine**, 13'. Expected goals ours 0.00 v market 0.25 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_ks_teuta_durres_v_egnatia_rrogozhine.md)
 
 ## Starting
 
 - Waterhouse FC v Humble Lions, kick-off 00:00, match odds £3,297 matched. [page](dry_trade_waterhouse_fc_v_humble_lions.md)
 
+- Petrojet v Modern Sport FC, kick-off 18:00, match odds £7,092 matched. [page](dry_trade_petrojet_v_modern_sport_fc.md)
+
+- Ceramica Cleopatra v Al Ahly Cairo, kick-off 18:00, match odds £12,328 matched. [page](dry_trade_ceramica_cleopatra_v_al_ahly_cairo.md)
+
+- Raja Casablanca v Wydad Casablanca, kick-off 18:00, match odds £2,135 matched. [page](dry_trade_raja_casablanca_v_wydad_casablanca.md)
+
 ## Still to come (diary starts 25 minutes before kick-off)
 
-18:00 Petrojet v Modern Sport FC; 18:00 Ceramica Cleopatra v Al Ahly Cairo; 18:00 Raja Casablanca v Wydad Casablanca; 18:00 MK Kfar Saba 1928 v SC Dimona; 20:00 Dunbeholden FC v Arnett Gardens FC; 20:00 Molynes United FC v Chapelton; 20:00 Tru-Juice FC v Montego Bay United; 20:00 Racing United FC v Mount Pleasant FC
+18:00 MK Kfar Saba 1928 v SC Dimona; 20:00 Dunbeholden FC v Arnett Gardens FC; 20:00 Molynes United FC v Chapelton; 20:00 Tru-Juice FC v Montego Bay United; 20:00 Racing United FC v Mount Pleasant FC
 
 ## Finished
 
@@ -56,4 +62,4 @@ Trader's own record today (football, settled, each trade once, 5 games; this is 
 
 Skipped at the start: Venados FC v CF America (only £1,390 matched at kick-off (floor £2,000)); Union Bank v Mumbai Ultras FC (only £209 matched at kick-off (floor £2,000)); Rasi Salai United U21 v Suphanburi FC U21 (only £412 matched at kick-off (floor £2,000)); Garhwal FC v Noida City FC (only £53 matched at kick-off (floor £2,000)); Baku Sporting v Cebrayil FK (only £472 matched at kick-off (floor £2,000)); Kasetsart FC U21 v Prachuap U21 (only £186 matched at kick-off (floor £2,000)); Aurrera Ondarroa v Abanto (only £209 matched at kick-off (floor £2,000)); Al Taraji v Al Rayyan Ar Rawdah (only £293 matched at kick-off (floor £2,000)); Ismaily v Team FC (only £1,172 matched at kick-off (floor £2,000)); Tanta v Kahraba Ismailia (only £537 matched at kick-off (floor £2,000)); Haras El Hodood v Maleyeit Kafr El Zayiat (only £527 matched at kick-off (floor £2,000)); Al Mokawloon Al Arab (W) v El Masry (W) (only £549 matched at kick-off (floor £2,000)); El Entag El Harby v FC Masar (only £371 matched at kick-off (floor £2,000)); SAK FC (W) v ZED FC (W) (only £189 matched at kick-off (floor £2,000)); Al-Suwaiq v Al-Mudhaibi (only £469 matched at kick-off (floor £2,000)); Al Salt U21 v Doqarah U21 (only £118 matched at kick-off (floor £2,000)); Khaitan v Al Tadhamon (only £281 matched at kick-off (floor £2,000)); Ironi Ramat HaSharon v Hapoel Eran Hadera (only £726 matched at kick-off (floor £2,000)); Vitesse FC v Salitas FC (only £510 matched at kick-off (floor £2,000)); US de la Comoe v Rail Club du Kadiogo (only £99 matched at kick-off (floor £2,000)); AS SONABEL v AS Douanes Ouagadougou (only £76 matched at kick-off (floor £2,000)); CFFEB FC v FocuSport (only £12 matched at kick-off (floor £2,000)); Hapoel Raanana (W) v Hapoel Tel Aviv (W) (only £757 matched at kick-off (floor £2,000)); Buri FC v Bahrain SC (only £195 matched at kick-off (floor £2,000)); AS Bakary Djan v Centre Sportif Bamako (only £161 matched at kick-off (floor £2,000)); Maccabi Holon (W) v Maccabi Kishronot (W) (only £59 matched at kick-off (floor £2,000)); FC Kiryat Gat (W) v Hapoel Jerusalem (W) (only £56 matched at kick-off (floor £2,000)); Qalali v Al Budaiya (only £853 matched at kick-off (floor £2,000)); Ironi Nesher v Maccabi Bnei Raina (only £1,441 matched at kick-off (floor £2,000)); Hapoel Azor v FC Maccabi Kiryat Gat Dudu (only £774 matched at kick-off (floor £2,000)); Maccabi Yavne v Maccabi Herzliya (only £340 matched at kick-off (floor £2,000)); Hapoel Akko v Maccabi Ahi Nazareth (only £324 matched at kick-off (floor £2,000)); Dinamo Tirana v KF Tirana (only £1,521 matched at kick-off (floor £2,000))
 
-_Rebuilt 17:45:04 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 17:46:20 UK on a change in any game. Plans and readings alone are kept apart and never added._
