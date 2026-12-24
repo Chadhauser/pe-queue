@@ -4,28 +4,33 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (19:13 UK):** KS Teuta Durres 3 Egnatia Rrogozhine 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.37-0.32, the market's 1.00-1.00. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£2.88. Both ways now: no trade: the price is fair.
+**Bottom line (19:14 UK):** KS Teuta Durres 3 Egnatia Rrogozhine 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.39-0.34, the market's 1.02-1.02. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£2.88. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (19:14 UK, minute 81)
+**Score:** KS Teuta Durres 3 Egnatia Rrogozhine 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 25% (the price says 25%); KS Teuta Durres high 16% (price 13%); Egnatia Rrogozhine quiet 10% (price 13%). Reading 103 seconds old.
+**Form:** form book unreadable (AttributeError)
+**Our expected goals:** KS Teuta Durres 0.37, Egnatia Rrogozhine 0.32 (score 3-0; the market's prices summed to 1.00 and 1.00 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£2.88.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid -£2.79 a minute over the last 5 (-43 ticks, 1.11 to 1.54); a goal would have cost -£50.00. The goal side made £23.39 a minute in drift; a goal would have paid +£465.50. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 26%; we say 25%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 81' 25% v 26% (3-0)
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 166 of 269 games agreed, holding). Facts: minute 81 (Betfair clock, now); score 3-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 104 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 23%, level with the honest price's 22% (score feed 5 s old, stream 3 s old).
+- OTHER MARKETS (910): goal in 5 min 11% v the price's 16%; near line Over 3.5 -23 ticks; money 0.5x this game's normal over 5 min; correct score 3-0 -14 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+- GOAL SIGNAL v2 (921): goal in the next 10 min 13%, BELOW the price's 22% (old signal 25%); next 5 min 8% v the price's 16%. Inputs held 116/190, read 14 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair; BOTH WAYS no trade: the price is fair -> no reading (19:13 UK, minute 86)
 **Score:** KS Teuta Durres 3 Egnatia Rrogozhine 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 187 seconds old); the price says 35% for the next 10 minutes.
 **Form:** form book unreadable (AttributeError)
-**Our expected goals:** KS Teuta Durres 0.37, Egnatia Rrogozhine 0.32 (score 3-0; the market's prices summed to 1.00 and 1.00 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£2.88.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid -£2.87 a minute over the last 5 (-45 ticks, 1.12 to 1.57); a goal would have cost -£50.00. The goal side made £23.76 a minute in drift; a goal would have paid +£441.00. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 35%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 85' ? v 34% (3-0); 78' 25% v 25%; 86' ? v 35%
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 233 of 568 games agreed, weaker). Facts: minute 86 (Betfair clock, now); score 3-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 187 s old). NO TRADE: missing the goal reading (187 s old, must be under 180 s).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 25%, ABOVE the honest price's 22% (score feed 44 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 13% v the price's 16%; near line Over 3.5 -13 ticks; money 0.8x this game's normal over 5 min; correct score 3-0 -7 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 14%, BELOW the price's 23% (old signal 26%); next 5 min 9% v the price's 16%. Inputs held 115/190, read 10 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (19:12 UK, minute 85)
 **Score:** KS Teuta Durres 3 Egnatia Rrogozhine 0 (confirmed by Betfair's Correct Score and its goal-line markets)
