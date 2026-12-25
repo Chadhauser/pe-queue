@@ -1,4 +1,4 @@
-# The judgement, live on paper (rule 832), 25 Dec 2026 09:03 UTC
+# The judgement, live on paper (rule 832), 25 Dec 2026 09:34 UTC
 ## The split (job 838, rule 801): what won and lost, not the total
 
 4216 settled bets over 12 day(s), £10 paper each (lays £10 stake). Per £100 = £ per £100 at risk (lay = liability). Won = share of bets that made money on the live exit. £/month at £50 = the same bets at Peter's £50 cap (back: up to the money shown). Opposite side = the other runner backed (goals) or the other side of the draw, at the same second, held to the result.
@@ -81,14 +81,14 @@
 
 | New book beside v1 (frozen 15 Dec 07:40 UTC, RULES_838.md) | Bets | Settled | Settled £ | Since |
 |---|---|---|---|---|
-| JUDGE-838A: exit only on a reason it entered for; one entry per match per market | 1129 | 1127 | £-647.43 | 15 Dec 08:45 |
-| JUDGE-838B: no entry against the live signal | 2634 | 2632 | £-866.76 | 15 Dec 08:45 |
+| JUDGE-838A: exit only on a reason it entered for; one entry per match per market | 1131 | 1127 | £-647.43 | 15 Dec 08:45 |
+| JUDGE-838B: no entry against the live signal | 2636 | 2632 | £-866.76 | 15 Dec 08:45 |
 
 ---
 
 Must-haves: all apply except 2 and 5 in part (this is a forward book from tonight: it uses no history and has no chooser/judge split; the readings were fixed from 827's years) and 6 (the back-test is 827's, rerunning on v7).
-**Bottom line: 0 ENTER, 0 HOLD and 0 OUT verdicts today on 3 live matches (159 match-minutes read, 123 with a clean gap reading); 4218 paper bets, 4216 settled, £-1,545.27 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
-£ a month if every day ran like the 12 day(s) so far: £-13,657.05 at the £50 cap, £-69,604.79 uncapped (stake = all the money shown). One evening is not a month.
+**Bottom line: 2 ENTER, 11 HOLD and 0 OUT verdicts today on 4 live matches (198 match-minutes read, 144 with a clean gap reading); 4220 paper bets, 4216 settled, £-1,545.27 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
+£ a month if every day ran like the 13 day(s) so far: £-12,606.51 at the £50 cap, £-64,250.57 uncapped (stake = all the money shown). One evening is not a month.
 
 | Entry | Bets | Settled £ | Per £100 | Opposite side, same second |
 |---|---|---|---|---|
