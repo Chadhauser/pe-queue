@@ -8,7 +8,7 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **PWD Sports Club 0-1 Bashundhara Kings**, 68'. Expected goals ours 2.39 v market 3.52 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pwd_sports_club_v_bashundhara_kings.md)
+- **PWD Sports Club 0-1 Bashundhara Kings**, 69'. Expected goals ours 2.42 v market 3.57 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pwd_sports_club_v_bashundhara_kings.md)
 
 - **RC Kouba U20 2-1 MO Bejaia U20**, 45'. Expected goals ours 0.00 v market 1.76 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_rc_kouba_u20_v_mo_bejaia_u20.md)
 
@@ -18,4 +18,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: TT TT II Ninh Bình U19 v PVF CAND U19 (only £383 matched at kick-off (floor £2,000)); Wofoo Tai Po v Eastern AA (only £1,323 matched at kick-off (floor £2,000)); Mohammedan Dhaka v Chattogram City (only £1,125 matched at kick-off (floor £2,000)); TP Ho Chi Minh FC U19 v Dak Lak U19 (only £101 matched at kick-off (floor £2,000)); Dhaka Wanderers Club v Bangladesh Police (only £22 matched at kick-off (floor £2,000)); Hapoel Ramat Gan U19 v Ironi Kiryat Gat U19 (only £17 matched at kick-off (floor £2,000)); Maccabi Kiryat Ata-Bialik v Beitar Nahariya (only £839 matched at kick-off (floor £2,000))
 
-_Rebuilt 10:00:03 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 10:00:53 UK on a change in any game. Plans and readings alone are kept apart and never added._
