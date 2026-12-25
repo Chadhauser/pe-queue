@@ -973,3 +973,8 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-25T02:20 BREAK: stream tape stopped; tennis silent 6 hours on stream_ticks;
 2026-12-25T03:14 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
 2026-12-25T03:20 BREAK: stream tape stopped; tennis silent 6 hours on stream_ticks;
+2026-12-25T03:40 BREAK: memory: research loop over 3 GB on 2026-12-24: snapshot-bash-1798085425425-px62tl.sh 3.2 GB at 04:25Z (fill_adv_d24.py); snapshot-bash-1798117270015-x4kdmv.sh 3.1 GB at 14:29Z (run.py) (order 741 nightly check)
+2026-12-25T03:40 BREAK: the greyhounds recorder wrote prices in the last 6 hours: newest 25 Dec 03:39 UTC (s755stream, 0.0 h ago); the s755 stream lists no greyhound market now (nightly email, 795)
+2026-12-25T03:40 BREAK: research session over the 3 GB memory line on 2026-12-24 (snapshot-bash-1798117270015-x4kdmv.sh, 3.11 GB): research must work in blocks under 2.5 GB (nightly email, 795)
+2026-12-25T04:14 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-25T04:20 BREAK: tennis silent 6 hours on stream_ticks;
