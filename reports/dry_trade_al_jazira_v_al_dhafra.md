@@ -4,29 +4,34 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (14:18 UK):** Al Jazira 2 Al Dhafra 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.47-0.35, the market's 2.12-0.51. The live trader: 2 positions on this game (0 counted, the rest watching only), +£6.45 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£4.18. Both ways now: no reading.
+**Bottom line (14:19 UK):** Al Jazira 2 Al Dhafra 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.47-0.35, the market's 2.12-0.51. The live trader: 2 positions on this game (0 counted, the rest watching only), +£6.79 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£4.18. Both ways now: no-goal side on.
+
+### WHAT CHANGED: BOTH WAYS no reading -> no-goal side on (14:19 UK, minute 69)
+**Score:** Al Jazira 2 Al Dhafra 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 31% (the price says 37%); Al Jazira normal 24% (price 28%); Al Dhafra quiet 7% (price 9%). Reading 142 seconds old.
+**Fair price v market:** Al Jazira 99% v 99%, draw 1% v 1%, Al Dhafra 0% v 0%; over 2.5 goals 45% v 67%
+**Form:** the form book has no row for this game
+**Our expected goals:** Al Jazira 1.47, Al Dhafra 0.35 (score 2-0; the market's prices summed to 2.12 and 0.51 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.66.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** rested an offer to back under 2.5 goals at 3.35, £50.00. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of over 2.5 goals: in 1.43, out 1.47, -£1.36 (reading turned); rested an offer to back under 2.5 goals at 3.35, £50.00. Game total -£4.18.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£10.09 a minute over the last 5 (37 ticks, 6.80 to 3.35); a goal would have cost -£50.00. The goal side lost £0.95 a minute in drift; a goal would have paid +£16.66. Break-even: the no-goal side if a goal comes less than 67 in 100 in 10 minutes, the goal side if more than 36 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£15.21 a minute over the last 5 (120 ticks, 3.65 to 1.43); a goal would have cost +£4.39. The goal side lost £2.17 a minute in drift; a goal would have paid +£40.39. Break-even: the no-goal side if a goal comes less than always in 10 minutes, the goal side if more than 35 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 67 times in 100; the market says 38%; we say 31%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 73' ? v 43% (2-0); 69' 31% v 38%
+- EACH GAME 923 (trade model, paper, on watch): watching.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 69 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 142 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 16 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): goal in the next 10 min 21%, BELOW the price's 29% (old signal 32%); next 5 min 11% v the price's 16%. Inputs held 164/190, read 15 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 2.5 goals: in 1.43, out 1.47, -£1.36 (reading turned) (14:18 UK, minute 73)
 **Score:** Al Jazira 2 Al Dhafra 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 190 seconds old); the price says 43% for the next 10 minutes.
 **Fair price v market:** Al Jazira 100% v 99%, draw 0% v 1%, Al Dhafra 0% v 0%; over 2.5 goals 39% v 68%
-**Form:** the form book has no row for this game
-**Our expected goals:** Al Jazira 1.47, Al Dhafra 0.35 (score 2-0; the market's prices summed to 2.12 and 0.51 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.66.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 2.5 goals: in 1.43, out 1.47, -£1.36 (reading turned). Game total -£4.18.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£20.35 a minute over the last 5 (55 ticks, 10.00 to 3.25); a goal would have cost -£50.00. The goal side lost £1.02 a minute in drift; a goal would have paid +£15.68. Break-even: the no-goal side if a goal comes less than 80 in 100 in 10 minutes, the goal side if more than 39 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£16.93 a minute over the last 5 (125 ticks, 3.90 to 1.43); a goal would have cost +£9.80. The goal side lost £2.18 a minute in drift; a goal would have paid +£38.33. Break-even: the no-goal side if a goal comes less than always in 10 minutes, the goal side if more than 36 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 80 times in 100; the market says 43%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 73' ? v 42% (2-0)
-- EACH GAME 923 (trade model, paper, on watch): watching.
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 73 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 190 s old). NO TRADE: missing the goal reading (190 s old, must be under 180 s).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 18 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): goal in the next 10 min 21%, BELOW the price's 29% (old signal 30%); next 5 min 11% v the price's 16%. Inputs held 166/190, read 16 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no reading (14:17 UK, minute 73)
 **Score:** Al Jazira 2 Al Dhafra 0 (confirmed by Betfair's Correct Score and its goal-line markets)
