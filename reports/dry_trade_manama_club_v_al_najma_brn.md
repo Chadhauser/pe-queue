@@ -4,11 +4,11 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:11 UK):** Manama Club 4 Al Najma (BRN) 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.74-0.69, the market's 1.00-1.00. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£6.31. Both ways now: no trade: the price is fair. Score corrected from Betfair's Correct Score: we showed 3-1, it is 4-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void.
+**Bottom line (16:12 UK):** Manama Club 4 Al Najma (BRN) 0 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read). Our expected goals 0.74-0.69, the market's 1.00-1.00. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£6.31. Both ways now: no trade: the price is fair. Score corrected from Betfair's Correct Score: we showed 3-1, it is 4-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void.
 
-### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Manama Club 4-0 Al Najma (BRN) (we showed 3-1); SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void (16:11 UK, minute 49)
-**Score:** Manama Club 4 Al Najma (BRN) 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 32% (the price says 42%); Manama Club quiet 15% (price 21%); Al Najma (BRN) normal 17% (price 21%). Reading 13 seconds old.
+### WHAT CHANGED: GOAL 5: Manama Club 4-0 Al Najma (BRN) (16:12 UK, minute 49)
+**Score:** Manama Club 4 Al Najma (BRN) 0 (+1 goal, side not yet known) (goal lines only: Betfair's Correct Score not read)
+**Goal signal, next 10 minutes:** total high 32% (the price says ?); Manama Club no reading 15% (price ?); Al Najma (BRN) no reading 17% (price ?). Reading 49 seconds old.
 **Form:** the form book has no row for this game
 **Our expected goals:** Manama Club 0.74, Al Najma (BRN) 0.69 (score 4-0; the market's prices summed to 1.00 and 1.00 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
@@ -17,15 +17,20 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£6.31.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 46' 32% v 32% (3-1); 48' 33% v 34%; 49' 32% v 42%
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
 - EACH GAME 923 (trade model, paper, on watch): watching.
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 49 (Betfair clock, now); score 4-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 13 s old).
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 49 (Betfair clock, now); reading HIGH (goal signal, 49 s old). NO TRADE: missing the score (a goal's side not yet confirmed).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - GOAL SIGNAL EVERY SECOND (910): no reading (no near goals line on the stream).
-- OTHER MARKETS (910): the price says - for a goal in 5 min; correct score 3-1 -187 ticks.
+- OTHER MARKETS (910): the price says - for a goal in 5 min; no other-market fact yet.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 23%, level with the price's - (old signal 30%); next 5 min 12% v the price's -. Inputs held 91/190, read 11 s ago.
+- GOAL SIGNAL v2 (921): goal in the next 10 min 22%, level with the price's - (old signal 38%); next 5 min 11% v the price's -. Inputs held 84/190, read 7 s ago.
 - (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Manama Club 4-0 Al Najma (BRN) (we showed 3-1); SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void (16:11 UK, minute 49)
+**Score:** Manama Club 4 Al Najma (BRN) 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 42%); Manama Club quiet 15% (price 21%); Al Najma (BRN) normal 17% (price 21%). Reading 13 seconds old.
+**Form:** the form book has no row for this game
 
 **SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (16:09 UK, minute 46)
