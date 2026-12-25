@@ -4,30 +4,35 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:20 UK):** Al-Nasr 0 Fanja 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.45-0.27, the market's 0.33-0.33. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.74. Both ways now: goal side on.
+**Bottom line (16:21 UK):** Al-Nasr 0 Fanja 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.48-0.29, the market's 0.35-0.35. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.27. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 0.5 goals: in 1.27, out 1.31, -£1.53 (side flipped); BOTH WAYS goal side on -> no-goal side on; goal signal 20% crossed below the no-goal side's break-even (23%); goal signal 20% crossed below the goal side's break-even (23%) (16:20 UK, minute 34)
+**Score:** Al-Nasr 0 Fanja 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 20% (the price says 20%); Al-Nasr high 13% (price 10%); Fanja quiet 7% (price 10%). Reading 31 seconds old.
+**Form:** the form book has no row for this game
+**Our expected goals:** Al-Nasr 0.47, Fanja 0.28 (score 0-0; the market's prices summed to 0.34 and 0.34 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** matched £50.00 backing over 0.5 goals at 1.27 (resting offer); out of over 0.5 goals: in 1.27, out 1.31, -£1.53 (side flipped); rested an offer to back under 0.5 goals at 4.60, £50.00. Game total -£3.27.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.49 a minute over the last 5 (7 ticks, 5.30 to 4.60); a goal would have cost -£50.00. The goal side lost £0.38 a minute in drift; a goal would have paid +£12.74. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.97 a minute over the last 5 (18 ticks, 2.00 to 1.82); a goal would have cost -£28.26. The goal side lost £1.03 a minute in drift; a goal would have paid +£28.80. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 20%; we say 20%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 34' 20% v 20% (0-0)
+- EACH GAME 923 (trade model, paper, on watch): watching.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 34 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 31 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 19%, level with the honest price's 21% (score feed 56 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 11% v the price's 11%; Over 4.5 drifted 5 ticks in 2 min; near line Over 0.5 -2 ticks; money 0.8x this game's normal over 5 min; correct score 0-0 -5 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+- GOAL SIGNAL v2 (921): goal in the next 10 min 19%, level with the price's 21% (old signal 19%); next 5 min 11% v the price's 11%. Inputs held 161/190, read 8 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 0.5 goals at 1.27 (16:20 UK, minute 33)
 **Score:** Al-Nasr 0 Fanja 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 20% (the price says 20%); Al-Nasr high 13% (price 10%); Fanja quiet 7% (price 10%). Reading 50 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Al-Nasr 0.45, Fanja 0.27 (score 0-0; the market's prices summed to 0.33 and 0.33 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on over 0.5 goals at 1.27 (reading changed), nothing matched; rested an offer to back over 0.5 goals at 1.27, £50.00; matched £50.00 backing over 0.5 goals at 1.27 (resting offer); open now -£1.15 at the real price. Game total -£1.74.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.00 a minute over the last 5 (5 ticks, 5.40 to 4.90); a goal would have cost -£50.00. The goal side lost £0.08 a minute in drift; a goal would have paid +£12.74. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 6 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.57 a minute over the last 5 (11 ticks, 1.99 to 1.88); a goal would have cost -£29.69. The goal side lost £0.71 a minute in drift; a goal would have paid +£31.25. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than 19 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 17 times in 100; the market says 21%; we say 20%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 33' 20% v 21% (0-0)
-- EACH GAME 923 (trade model, paper, on watch): day stop: settled loss today £34.02 >= 3% of the bank (rule 39).
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 33 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 50 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 20%, level with the honest price's 21% (score feed 13 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 12% v the price's 11%; Over 4.5 drifted 4 ticks in 2 min; near line Over 0.5 -1 ticks; money 0.8x this game's normal over 5 min; correct score 0-0 -2 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 20%, level with the price's 21% (old signal 20%); next 5 min 13% v the price's 11%. Inputs held 161/190, read 8 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: goal signal 20% crossed above the no-goal side's break-even (17%) (16:19 UK, minute 33)
 **Score:** Al-Nasr 0 Fanja 0 (confirmed by Betfair's Correct Score and its goal-line markets)
