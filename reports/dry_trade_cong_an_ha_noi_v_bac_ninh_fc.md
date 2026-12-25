@@ -4,7 +4,7 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (12:56 UK):** Cong An Ha Noi 3 Bac Ninh FC 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.10-0.29, the market's 1.03-0.27. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.26. Both ways now: no trade: the price is fair.
+**Bottom line (12:57 UK):** Cong An Ha Noi 3 Bac Ninh FC 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.11-0.29, the market's 1.06-0.28. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.26. Both ways now: no trade: the price is fair.
 
 ### WHAT CHANGED: GOAL 4 to Cong An Ha Noi: Cong An Ha Noi 3-1 Bac Ninh FC (12:53 UK, minute 39)
 **Score:** Cong An Ha Noi 3 Bac Ninh FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
