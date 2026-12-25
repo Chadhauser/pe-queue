@@ -2,7 +2,7 @@
 
 **On paper now: rules worth £4,541 a month at £50 a bet if every test edge holds. 2 of 30 rules DRIFTED: GRY-FP1, GRY-FP2. 18 are getting the odds they were tested at, 8 have too few paper bets to say (20 on 3 days needed).**
 
-_Updated 2026-12-25 06:38 UTC every day by /root/pe-sports/season810/drift.py (job 810); chaser check 11 reads it. DRIFTED = the average odds on paper are outside what the test itself would give for that many bets, 99 times in 100. This report only compares odds, so the goal signal and the fair price are not used in it._
+_Updated 2026-12-25 07:08 UTC every day by /root/pe-sports/season810/drift.py (job 810); chaser check 11 reads it. DRIFTED = the average odds on paper are outside what the test itself would give for that many bets, 99 times in 100. This report only compares odds, so the goal signal and the fair price are not used in it._
 
 | Rule | Where | Test odds (bets) | Paper odds (bets) | Normal range | Verdict | Is it picking different matches? |
 |---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@ _Updated 2026-12-25 06:38 UTC every day by /root/pe-sports/season810/drift.py (j
 | Way 3511 | shortlist | 2.27 (2,551) | 2.26 (681) | 2.25-2.29 | OK | no change seen |
 | BENCH-02 | bench | 1.20 (839) | 1.21 (26) | 1.17-1.22 | OK | no change seen |
 | BENCH-03 | bench | 2.56 (14,490) | 2.65 (61) | 2.44-2.68 | OK | odds 2-3: 96% of its test bets, 84% now |
-| BENCH-04 | bench | 1.85 (7,626) | 1.86 (50) | 1.80-1.90 | OK | odds 2-3: 9% of its test bets, 22% now |
+| BENCH-04 | bench | 1.85 (7,626) | 1.86 (50) | 1.80-1.90 | OK | odds 1.5-2: 91% of its test bets, 78% now |
 | BENCH-05 | bench | 3.71 (16,945) | 3.84 (34) | 3.46-3.98 | OK | no change seen |
 | BENCH-09 | bench | 1.15 (6,009) | 1.16 (52) | 1.13-1.17 | OK | no change seen |
 | BENCH-10 | bench | 1.80 (20,224) | 1.81 (93) | 1.75-1.85 | OK | no change seen |
