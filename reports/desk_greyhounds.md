@@ -1,5 +1,3 @@
-MUST-HAVES MISSED: 2 loser(s) reported bare (what was tried, what it became)
-
 Greyhounds, 25 Dec 2026: nothing live, £0 a month; the dogs' fair-price lay rule loses 3.1 per £100 on its 23 filled bets of 9-15 Dec priced at the real second (the 20 never priced before: -3.4; its +£4.80 record came from one bet it held to the result instead of closing), and the win-to-place lag is set to rest because Australian place books turned out even thinner than British ones.
 Must-haves: "in play" does not apply (dog markets never go in play). No lay at 5.0 or longer (every lay today was 1.5-4.9). Exchanges only. Nightly re-test v forward does not apply: neither rule is a live plan.
 1. Data to trade: the fair-price rule enters on our fair price against the price at that second; the depth count is a measurement, not a trade.
