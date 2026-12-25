@@ -8,7 +8,7 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **PWD Sports Club 0-0 Bashundhara Kings**, 24'. Expected goals ours 0.92 v market 0.90 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pwd_sports_club_v_bashundhara_kings.md)
+- **PWD Sports Club 0-0 Bashundhara Kings**, 25'. Expected goals ours 0.96 v market 0.95 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pwd_sports_club_v_bashundhara_kings.md)
 
 ## Starting
 
@@ -20,4 +20,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: TT TT II Ninh Bình U19 v PVF CAND U19 (only £383 matched at kick-off (floor £2,000)); Wofoo Tai Po v Eastern AA (only £1,323 matched at kick-off (floor £2,000)); Mohammedan Dhaka v Chattogram City (only £1,125 matched at kick-off (floor £2,000)); TP Ho Chi Minh FC U19 v Dak Lak U19 (only £101 matched at kick-off (floor £2,000)); Dhaka Wanderers Club v Bangladesh Police (only £22 matched at kick-off (floor £2,000))
 
-_Rebuilt 08:56:09 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 08:56:46 UK on a change in any game. Plans and readings alone are kept apart and never added._
