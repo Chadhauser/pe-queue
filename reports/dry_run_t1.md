@@ -1,28 +1,28 @@
 T1 DRY RUN, no real money (£0 real; the switch is off, nothing can be sent). If the dry orders had been real £2 bets: -£70.81 on 315 settled (2% commission; the paper trial's own £ is in trial_today.md).
-Started 30 Nov 13:40 UK, running 605.6 h of 48 h - 2 DAYS DONE. Compared up to 18:55 UK (the trial writes its orders up to 10 minutes late).
+Started 30 Nov 13:40 UK, running 606.6 h of 48 h - 2 DAYS DONE. Compared up to 19:55 UK (the trial writes its orders up to 10 minutes late).
 
-**Matched 0 of 2428** (same market, same team, back, price within one tick, same moment). Trial order with no dry order: 0. Dry order with no trial order: 2428. Both, but different: 0.
+**Matched 0 of 2429** (same market, same team, back, price within one tick, same moment). Trial order with no dry order: 0. Dry order with no trial order: 2429. Both, but different: 0.
 
 Why the others differ (count, cause):
-- 2380 x FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (start - 120 s); it used information recorded later
+- 2381 x FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (start - 120 s); it used information recorded later
 - 48 x prices recorded late: some prices stamped before the live moment (start - 120 s) were not yet in the database when the live runner looked; replayed now with the same cut, the trial's pick comes out (how fast the feed reaches the database, not the selection code)
 
 | Decision (UK) | Market | Trial picked | Dry runner picked | Cause |
 |---|---|---|---|---|
-| 25 Dec 13:58 | 1.267269567 | - | JSD Jijel 2.90 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 25 Dec 13:58 | 1.267261788 | - | CA Batna 1.33 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 25 Dec 13:58 | 1.267261678 | - | JSM Skikda 1.52 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 25 Dec 13:58 | 1.267261512 | - | US Chaouia 1.55 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 25 Dec 14:58 | 1.267262755 | - | Al-Ittifaq Maqaba 1.83 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 25 Dec 13:58 | 1.267269237 | - | RC Kouba 2.04 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 25 Dec 13:58 | 1.267261002 | - | Al Wehdat 2.48 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 25 Dec 14:58 | 1.267262645 | - | Manama Club 2.30 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 25 Dec 14:58 | 1.267260275 | - | Northern City 1.98 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 25 Dec 14:58 | 1.267262755 | - | Al-Ittifaq Maqaba 1.83 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 25 Dec 14:58 | 1.267273548 | - | Port City FC 1.82 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 25 Dec 14:58 | 1.267260275 | - | Northern City 1.98 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 25 Dec 15:43 | 1.267262865 | - | Al-Nasr 2.24 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 25 Dec 15:58 | 1.267263127 | - | Al Hala 1.21 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 25 Dec 16:28 | 1.267267547 | - | Al-Shabbab (BRN) 1.29 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 25 Dec 16:58 | 1.267273638 | - | AS Douanes 2.72 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 25 Dec 19:48 | 1.267273914 | - | ASC Gendrim 2.60 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 
-The placer's own limits (with the switch imagined on): 315 of 2428 dry orders passed every limit; 2113 were stopped by a limit: 1946 x stopped for #: daily loss limit # reached at row #; 142 x checked # s from the decision moment; 25 x settled loss # # open orders # # this # = # (limit #).
+The placer's own limits (with the switch imagined on): 315 of 2429 dry orders passed every limit; 2114 were stopped by a limit: 1947 x stopped for #: daily loss limit # reached at row #; 142 x checked # s from the decision moment; 25 x settled loss # # open orders # # this # = # (limit #).
 Would send with the switch as it is: 0 (it must be 0: REAL_MONEY_OFF is present, there is no ON file, the gate is empty, the control row is off).
 
-Written 25 Dec 19:15 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
+Written 25 Dec 20:15 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
