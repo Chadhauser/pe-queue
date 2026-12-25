@@ -1,28 +1,28 @@
 T1 DRY RUN, no real money (£0 real; the switch is off, nothing can be sent). If the dry orders had been real £2 bets: -£70.81 on 315 settled (2% commission; the paper trial's own £ is in trial_today.md).
-Started 30 Nov 13:40 UK, running 600.7 h of 48 h - 2 DAYS DONE. Compared up to 14:02 UK (the trial writes its orders up to 10 minutes late).
+Started 30 Nov 13:40 UK, running 601.7 h of 48 h - 2 DAYS DONE. Compared up to 15:01 UK (the trial writes its orders up to 10 minutes late).
 
-**Matched 0 of 2420** (same market, same team, back, price within one tick, same moment). Trial order with no dry order: 0. Dry order with no trial order: 2420. Both, but different: 0.
+**Matched 0 of 2424** (same market, same team, back, price within one tick, same moment). Trial order with no dry order: 0. Dry order with no trial order: 2424. Both, but different: 0.
 
 Why the others differ (count, cause):
-- 2372 x FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (start - 120 s); it used information recorded later
+- 2376 x FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (start - 120 s); it used information recorded later
 - 48 x prices recorded late: some prices stamped before the live moment (start - 120 s) were not yet in the database when the live runner looked; replayed now with the same cut, the trial's pick comes out (how fast the feed reaches the database, not the selection code)
 
 | Decision (UK) | Market | Trial picked | Dry runner picked | Cause |
 |---|---|---|---|---|
-| 25 Dec 13:28 | 1.267260704 | - | MC Alger U20 1.12 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 25 Dec 13:58 | 1.267261512 | - | US Chaouia 1.55 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 25 Dec 13:58 | 1.267261292 | - | Paradou 1.66 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 25 Dec 13:58 | 1.267261002 | - | Al Wehdat 2.48 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 25 Dec 13:58 | 1.267269567 | - | JSD Jijel 2.90 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 25 Dec 13:58 | 1.267269237 | - | RC Kouba 2.04 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 25 Dec 13:58 | 1.267261788 | - | CA Batna 1.33 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 25 Dec 13:58 | 1.267261402 | - | ESM Kolea 2.06 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 25 Dec 13:58 | 1.267269347 | - | GC Mascara 1.05 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
-| 25 Dec 13:58 | 1.267261898 | - | WA Tlemcen 1.91 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 25 Dec 13:58 | 1.267261678 | - | JSM Skikda 1.52 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 25 Dec 13:58 | 1.267261898 | - | WA Tlemcen 1.91 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 25 Dec 13:58 | 1.267261402 | - | ESM Kolea 2.06 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 | 25 Dec 13:58 | 1.267269457 | - | USM Annaba 2.06 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 25 Dec 13:58 | 1.267261788 | - | CA Batna 1.33 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 25 Dec 13:58 | 1.267269567 | - | JSD Jijel 2.90 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 25 Dec 13:58 | 1.267269347 | - | GC Mascara 1.05 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 25 Dec 14:58 | 1.267273548 | - | Port City FC 1.82 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 25 Dec 14:58 | 1.267260275 | - | Northern City 1.98 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 25 Dec 14:58 | 1.267262755 | - | Al-Ittifaq Maqaba 1.83 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
+| 25 Dec 14:58 | 1.267262645 | - | Manama Club 2.30 | FINDING in how the trial records: its pick cannot be reproduced from prices up to its own decision moment (sta |
 
-The placer's own limits (with the switch imagined on): 315 of 2420 dry orders passed every limit; 2105 were stopped by a limit: 1938 x stopped for #: daily loss limit # reached at row #; 142 x checked # s from the decision moment; 25 x settled loss # # open orders # # this # = # (limit #).
+The placer's own limits (with the switch imagined on): 315 of 2424 dry orders passed every limit; 2109 were stopped by a limit: 1942 x stopped for #: daily loss limit # reached at row #; 142 x checked # s from the decision moment; 25 x settled loss # # open orders # # this # = # (limit #).
 Would send with the switch as it is: 0 (it must be 0: REAL_MONEY_OFF is present, there is no ON file, the gate is empty, the control row is off).
 
-Written 25 Dec 14:22 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
+Written 25 Dec 15:21 UK by /root/pe-real/compare_t1.py (hourly). Detail per market: table real.t1_compare; every dry order: real.intended_orders.
