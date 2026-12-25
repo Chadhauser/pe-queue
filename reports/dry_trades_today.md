@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-25 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 12:34 UK: PLANS +£0.00 counted, +£6.08 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 4 live, 0 about to start, 2 finished, 30 still to come.
+**Day's paper total, 12:35 UK: PLANS +£0.00 counted, +£6.08 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 4 live, 1 about to start, 2 finished, 29 still to come.
 
 Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£6.08. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,134.00 from £1,000 on 2026-12-16.
 
@@ -8,17 +8,21 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 ## Live
 
-- **Maccabi Netanya 1-0 Hapoel Kfar Saba**, 31'. Expected goals ours 1.01 v market 1.12 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_maccabi_netanya_v_hapoel_kfar_saba.md)
+- **Maccabi Netanya 1-0 Hapoel Kfar Saba**, 32'. Expected goals ours 1.05 v market 1.16 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_maccabi_netanya_v_hapoel_kfar_saba.md)
 
-- **Hapoel Jerusalem 0-0 Hapoel Haifa**, 33'. Expected goals ours 0.71 v market 0.63 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_hapoel_jerusalem_v_hapoel_haifa.md)
+- **Hapoel Jerusalem 0-0 Hapoel Haifa**, 34'. Expected goals ours 0.73 v market 0.66 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_hapoel_jerusalem_v_hapoel_haifa.md)
 
 - **Hapoel Kfar Shelem 0-0 Hapoel Afula**, 32'. Expected goals ours 1.07 v market 0.93 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_hapoel_kfar_shelem_v_hapoel_afula.md)
 
-- **Cong An Ha Noi 1-0 Bac Ninh FC**, 19'. Expected goals ours 0.60 v market 0.50 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_cong_an_ha_noi_v_bac_ninh_fc.md)
+- **Cong An Ha Noi 1-0 Bac Ninh FC**, 20'. Expected goals ours 0.64 v market 0.54 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_cong_an_ha_noi_v_bac_ninh_fc.md)
+
+## Starting
+
+- Al Jazira v Al Dhafra, kick-off 12:50, match odds £6,256 matched. [page](dry_trade_al_jazira_v_al_dhafra.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
-12:30 El Seka Elhadeed v Pharco FC; 12:30 Delta United v El Mansurah; 12:30 Proxy Work Club v El Daklyeh; 12:30 Dayrout v Tersana SC; 12:35 Hottain v Al Qwarah; 12:45 Emirates Club v Dibba Al-Hisn; 12:50 Al Jazira v Al Dhafra; 12:50 Al-Arabi Umm Quwain v Gulf Heroes FC; 13:00 CA Bizertin v Progres Sakiet Eddaier; 13:00 Stade Tunisien v JS Omrane; 14:00 ES Mostaganem v RC Arba; 14:00 US Chaouia v JS Azazga; 14:00 WA Tlemcen v WA Mostaganem; 14:00 JSM Skikda v MO Constantine; 14:00 NRB Teleghma v IRB Nezla; 14:00 GC Mascara v Taghit; 14:00 Sidi Benali v RC Kouba; 14:00 AL Ramtha v Al Wehdat; 14:00 CA Batna v CR Beni Thour; 15:00 Al-Ittifaq Maqaba v Aali Club; 15:00 Manama Club v Al Najma (BRN); 15:00 Northern City v Wa Power; 15:00 Attram De Visser v Home Stars; 15:35 Al Ahli (UAE) v Al Wahda (Abu Dhabi); 15:40 Mudhar Club v AFIF; 15:45 Al-Nasr v Fanja; 16:00 Etihad Al Reef v Al Hala; 16:20 Baish v Al Safa; 16:30 Al Tadamun Buri v Al-Shabbab (BRN); 20:00 Kawkab Marrakech v FUS Rabat
+12:30 El Seka Elhadeed v Pharco FC; 12:30 Delta United v El Mansurah; 12:30 Proxy Work Club v El Daklyeh; 12:30 Dayrout v Tersana SC; 12:35 Hottain v Al Qwarah; 12:45 Emirates Club v Dibba Al-Hisn; 12:50 Al-Arabi Umm Quwain v Gulf Heroes FC; 13:00 CA Bizertin v Progres Sakiet Eddaier; 13:00 Stade Tunisien v JS Omrane; 14:00 ES Mostaganem v RC Arba; 14:00 US Chaouia v JS Azazga; 14:00 WA Tlemcen v WA Mostaganem; 14:00 JSM Skikda v MO Constantine; 14:00 NRB Teleghma v IRB Nezla; 14:00 GC Mascara v Taghit; 14:00 Sidi Benali v RC Kouba; 14:00 AL Ramtha v Al Wehdat; 14:00 CA Batna v CR Beni Thour; 15:00 Al-Ittifaq Maqaba v Aali Club; 15:00 Manama Club v Al Najma (BRN); 15:00 Northern City v Wa Power; 15:00 Attram De Visser v Home Stars; 15:35 Al Ahli (UAE) v Al Wahda (Abu Dhabi); 15:40 Mudhar Club v AFIF; 15:45 Al-Nasr v Fanja; 16:00 Etihad Al Reef v Al Hala; 16:20 Baish v Al Safa; 16:30 Al Tadamun Buri v Al-Shabbab (BRN); 20:00 Kawkab Marrakech v FUS Rabat
 
 ## Finished
 
@@ -28,4 +32,4 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 Skipped at the start: TT TT II Ninh Bình U19 v PVF CAND U19 (only £383 matched at kick-off (floor £2,000)); Wofoo Tai Po v Eastern AA (only £1,323 matched at kick-off (floor £2,000)); Mohammedan Dhaka v Chattogram City (only £1,125 matched at kick-off (floor £2,000)); TP Ho Chi Minh FC U19 v Dak Lak U19 (only £101 matched at kick-off (floor £2,000)); Dhaka Wanderers Club v Bangladesh Police (only £22 matched at kick-off (floor £2,000)); Hapoel Ramat Gan U19 v Ironi Kiryat Gat U19 (only £17 matched at kick-off (floor £2,000)); Maccabi Kiryat Ata-Bialik v Beitar Nahariya (only £839 matched at kick-off (floor £2,000)); Zaqatala v FK Sahdag Qusar (only £934 matched at kick-off (floor £2,000)); Hapoel Marmorek v MS Jerusalem (only £702 matched at kick-off (floor £2,000)); AS Nordia Jerusalem v Sderot FC (only £444 matched at kick-off (floor £2,000)); Shimshon Tel Aviv v Hapoel Herzliya (only £216 matched at kick-off (floor £2,000)); FC Holon Yermiyahu v Ironi Beit Shemesh (only £616 matched at kick-off (floor £2,000)); Hapoel Ihud Bnei Jat v Ironi Baka El Garbiya (only £520 matched at kick-off (floor £2,000)); Maccabi Nujeidat Ahmad v Hapoel Ironi Karmiel (only £535 matched at kick-off (floor £2,000)); Bnei Sakhnin U19 v Maccabi Tzur Shalom U19 (only £446 matched at kick-off (floor £2,000)); AL-Sahel v Al Qalah (only £136 matched at kick-off (floor £2,000)); MS Kfar Kasem v Maccabi Petach Tikva (only £851 matched at kick-off (floor £2,000)); SC Kiryat Yam v Hapoel Kiryat Shmona (only £640 matched at kick-off (floor £2,000)); Ironi Modiin v Hapoel Ramat Gan (only £469 matched at kick-off (floor £2,000)); Istanbulspor AS U19 v Bandirmaspor U19 (only £248 matched at kick-off (floor £2,000)); Hapoel Rishon Lezion v Hapoel Petach Tikva (only £245 matched at kick-off (floor £2,000)); Chainat Hornbill v Police Tero (only £124 matched at kick-off (floor £2,000))
 
-_Rebuilt 12:34:09 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 12:35:16 UK on a change in any game. Plans and readings alone are kept apart and never added._
