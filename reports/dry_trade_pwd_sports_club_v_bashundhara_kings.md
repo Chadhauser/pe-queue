@@ -4,32 +4,44 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (09:07 UK):** PWD Sports Club 0 Bashundhara Kings 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.21-1.20, the market's 0.23-1.19. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.47. Both ways now: no-goal side on.
+**Bottom line (09:09 UK):** PWD Sports Club 0 Bashundhara Kings 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.21-1.24, the market's 0.24-1.23. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.47. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Bashundhara Kings: PWD Sports Club 0-1 Bashundhara Kings (09:09 UK, minute 37)
+**Score:** PWD Sports Club 0 Bashundhara Kings 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 43%); PWD Sports Club quiet 3% (price 8%); Bashundhara Kings normal 28% (price 35%). Reading 39 seconds old.
+**Fair price v market:** PWD Sports Club 1% v 3%, draw 6% v 13%, Bashundhara Kings 92% v 96%; over 1.5 goals 89% v 92%
+**Form:** the form book has no row for this game
+**Our expected goals:** PWD Sports Club 0.21, Bashundhara Kings 1.24 (score 0-1; the market's prices summed to 0.24 and 1.23 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.80.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.47.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- EACH GAME 923 (trade model, paper, on watch): watching.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 37 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 39 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 33%, ABOVE the honest price's 29% (score feed 3 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 18% v the price's 19%; Over 4.5 shortened 43 ticks in 2 min; near line Over 1.5 +30 ticks; money 1.6x this game's normal over 5 min; correct score 0-0 +25 ticks. FAR LINE SIGN ON (Over shortened 2+ ticks in 2 min: on 14-19 Nov a goal came in 5 min 18% v 13.5% priced).
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+- GOAL SIGNAL v2 (921): goal in the next 10 min 25%, BELOW the price's 29% (old signal 26%); next 5 min 13% v the price's 19%. Inputs held 138/190, read 10 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 74% against the market's 94% (09:09 UK, minute 37)
+**Score:** PWD Sports Club 0 Bashundhara Kings 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 74% against the market's 94%).
+**Goal signal, next 10 minutes:** total high 32% (the price says 50%); PWD Sports Club quiet 3% (price 8%); Bashundhara Kings quiet 28% (price 42%). Reading 27 seconds old.
+
+### WHAT CHANGED: BOTH WAYS no-goal side on -> no trade: the price is fair (09:08 UK, minute 37)
+**Score:** PWD Sports Club 0 Bashundhara Kings 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total high 32% (the price says 50%); PWD Sports Club quiet 3% (price 8%); Bashundhara Kings quiet 28% (price 42%). Reading 3 seconds old.
+**Fair price v market:** PWD Sports Club 6% v 3%, draw 20% v 13%, Bashundhara Kings 74% v 88%; over 0.5 goals 89% v 96%
 
 ### WHAT CHANGED: goal signal 35% crossed below the goal side's break-even (43%) (09:06 UK, minute 35)
 **Score:** PWD Sports Club 0 Bashundhara Kings 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 35% (the price says 46%); PWD Sports Club quiet 3% (price 8%); Bashundhara Kings normal 31% (price 38%). Reading 8 seconds old.
 **Fair price v market:** PWD Sports Club 6% v 3%, draw 19% v 13%, Bashundhara Kings 75% v 84%; over 0.5 goals 90% v 94%
-**Form:** the form book has no row for this game
-**Our expected goals:** PWD Sports Club 0.21, Bashundhara Kings 1.17 (score 0-0; the market's prices summed to 0.23 and 1.16 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.80.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** pulled the offer on over 0.5 goals at 1.06 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 22.00, £50.00; pulled the offer on under 0.5 goals at 22.00 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 17.50, £50.00. Game total +£0.47.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£3.08 a minute over the last 5 (8 ticks, 23.00 to 17.50); a goal would have cost -£50.00. The goal side lost £0.19 a minute in drift; a goal would have paid +£2.45. Break-even: the no-goal side if a goal comes less than 38 in 100 in 10 minutes, the goal side if more than 43 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£2.85 a minute over the last 5 (12 ticks, 5.10 to 3.95); a goal would have cost -£35.43. The goal side lost £0.80 a minute in drift; a goal would have paid +£8.70. Break-even: the no-goal side if a goal comes less than 45 in 100 in 10 minutes, the goal side if more than 48 in 100.
-- the draw (back it / lay it): no goal paid +£3.06 a minute over the last 5 (11 ticks, 10.50 to 8.00); a goal would have cost -£17.74 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than 63 in 100 in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than 38 times in 100; the market says 46%; we say 35%. **NO-GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 34' 34% v 36% (0-0)
-- EACH GAME 923 (trade model, paper, on watch): watching.
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 35 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 8 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 32%, ABOVE the honest price's 29% (score feed 62 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 15% v the price's 16%; Over 4.5 drifted 6 ticks in 2 min; near line Over 0.5 -1 ticks; money 2.3x this game's normal over 5 min; correct score 0-0 -7 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 35%, ABOVE the price's 29% (old signal 32%); next 5 min 17% v the price's 16%. Inputs held 155/190, read 9 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on; goal signal 34% crossed below the no-goal side's break-even (42%) (09:04 UK, minute 34)
 **Score:** PWD Sports Club 0 Bashundhara Kings 0 (confirmed by Betfair's Correct Score and its goal-line markets)
