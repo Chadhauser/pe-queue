@@ -1004,3 +1004,5 @@ Golden check: UNVERIFIED (rule 799a: a server health log, not a test: it places 
 2026-12-25T21:20 BREAK: tennis silent 6 hours on stream_ticks;
 2026-12-25T22:14 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
 2026-12-25T22:20 BREAK: tennis silent 6 hours on stream_ticks;
+2026-12-25T23:14 BREAK: ONE-PLACER CHECK FAILED - /root/pe-real/placer.py changed since it was approved (sha256 a3b2995ce7c1 vs 6106b13067ba)
+2026-12-25T23:20 BREAK: stream tape stopped; tennis silent 6 hours on stream_ticks;
