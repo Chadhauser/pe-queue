@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (6 d), Baseball (6 d), Rugby (union and league) (6 d).** **Idea cards past their date: FB-01 (Football), FB-03 (Football), FB-04 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-10 (Football), FB-12 (Football), FB-13 (Football), FB-14 (Football), FB-15 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-23 (Football), FB-24 (Football), FB-28 (Football), FB-29 (Football), FB-30 (Football), FB-32 (Football), FB-33 (Football), FB-34 (Football), TD-D013 (Football), FB-37 (Football), FB-38 (Football), FB-39 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football), FB-L874-BackOver25At65When11 (Football), TD-D001 (Horse racing), RC-10 (Horse racing), RC-SIG877 (Horse racing).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Fri 25 Dec 2026 18:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Fri 25 Dec 2026 19:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,134.00 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -138,7 +138,7 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-25
 
 **Snooker** · desk: Snooker (25 Dec 2026): nothing live, worth £0 a month at honest fills. Snooker is on its Christmas break: no match is listed today, only the two outright markets. Today I showed that the frame score can be read back out of the match price (right winner in 15 of 15 matches, exact final score in 8 of 15), which is the first piece of the snooker "what happens next" reading. Must-have 3 (the match state at that second) was tested only through that decoded frame score: no match is live today, and the real score feed for days we can study opens on 28 Dec.
-- one-second days: 0; fixtures only (206 in 30 d), no prices
+- one-second days: 0; fixtures only (202 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
@@ -164,7 +164,7 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-26
 
 **Ice hockey** · desk: Ice hockey: nothing live, worth £0. Today I timed NHL goals to the second on the price for the first time; a shots-and-power-play reading only knows what the price learns within 2 minutes, so it has no edge. The team ahead drifting up held at every delay, and that is tested next (by 29 Dec).
-- one-second days: 0; fixtures only (296 in 30 d), no prices
+- one-second days: 0; fixtures only (294 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
@@ -190,7 +190,7 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-27
 
 **Volleyball** · desk: MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down)
-- one-second days: 0; fixtures only (46 in 30 d), no prices
+- one-second days: 0; fixtures only (45 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
