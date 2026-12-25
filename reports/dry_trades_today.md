@@ -1,14 +1,10 @@
 # Dry trades today, 2026-12-25 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 11:00 UK: PLANS +£0.00 counted, +£6.08 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 1 live, 0 about to start, 1 finished, 44 still to come.
+**Day's paper total, 11:02 UK: PLANS +£0.00 counted, +£6.08 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 0 live, 0 about to start, 2 finished, 44 still to come.
 
 Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£6.08. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,134.00 from £1,000 on 2026-12-16.
 
 **Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: +£0.00 (0 trades, 0 games) | Readings alone: +£0.00 (0 games with a trade) (today, settled plus open, counted and watching together; job 885)**
-
-## Live
-
-- **RC Kouba U20 4-1 MO Bejaia U20 (goal pending)**, 97'. Expected goals ours 0.00 v market 4.95 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_rc_kouba_u20_v_mo_bejaia_u20.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -18,6 +14,8 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 - **PWD Sports Club 0-1 Bashundhara Kings**, FT. Expected goals ours 3.09 v market 4.56 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£6.08 watching; readings alone +£0.00. Trader's own settled record: +£0.00 counted, +£6.08 watching (1 trades; page shows +£6.08). Kinds: before the game +£0.00, waits for the game +£0.00, readings alone (plans) +£0.00. [page](dry_trade_pwd_sports_club_v_bashundhara_kings.md)
 
+- **RC Kouba U20 4-1 MO Bejaia U20**, FT. Expected goals ours 0.00 v market 4.95 v goals 5. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_rc_kouba_u20_v_mo_bejaia_u20.md)
+
 Skipped at the start: TT TT II Ninh Bình U19 v PVF CAND U19 (only £383 matched at kick-off (floor £2,000)); Wofoo Tai Po v Eastern AA (only £1,323 matched at kick-off (floor £2,000)); Mohammedan Dhaka v Chattogram City (only £1,125 matched at kick-off (floor £2,000)); TP Ho Chi Minh FC U19 v Dak Lak U19 (only £101 matched at kick-off (floor £2,000)); Dhaka Wanderers Club v Bangladesh Police (only £22 matched at kick-off (floor £2,000)); Hapoel Ramat Gan U19 v Ironi Kiryat Gat U19 (only £17 matched at kick-off (floor £2,000)); Maccabi Kiryat Ata-Bialik v Beitar Nahariya (only £839 matched at kick-off (floor £2,000)); Zaqatala v FK Sahdag Qusar (only £934 matched at kick-off (floor £2,000)); Hapoel Marmorek v MS Jerusalem (only £702 matched at kick-off (floor £2,000)); AS Nordia Jerusalem v Sderot FC (only £444 matched at kick-off (floor £2,000)); Shimshon Tel Aviv v Hapoel Herzliya (only £216 matched at kick-off (floor £2,000)); FC Holon Yermiyahu v Ironi Beit Shemesh (only £616 matched at kick-off (floor £2,000))
 
-_Rebuilt 11:00:27 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 11:02:04 UK on a change in any game. Plans and readings alone are kept apart and never added._
