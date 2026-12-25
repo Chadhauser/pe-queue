@@ -295,3 +295,4 @@
 - 2026-12-25T08:15Z stale: best921s1 - heartbeat was 278 min old (limit 90): stopped [none], restarted [FAILED]
 - 2026-12-25T08:20Z stale: replay873led - heartbeat_led was 7802 min old (limit 60): stopped [none], restarted [FAILED]
 - 2026-12-25T09:20Z stale: replay873led - heartbeat_led was 7862 min old (limit 60): stopped [none], restarted [FAILED]
+- 2026-12-25T09:45Z stale: best921s1 - heartbeat was 368 min old (limit 90): stopped [none], restarted [FAILED]
