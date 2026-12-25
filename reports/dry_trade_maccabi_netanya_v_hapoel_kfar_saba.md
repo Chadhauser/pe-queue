@@ -4,28 +4,35 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:26 UK):** Maccabi Netanya 2 Hapoel Kfar Saba 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.23-0.38, the market's 1.30-1.30. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.08. Both ways now: goal side on.
+**Bottom line (13:27 UK):** Maccabi Netanya 2 Hapoel Kfar Saba 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.27-0.39, the market's 1.32-1.32. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.08. Both ways now: goal side on.
+
+### WHAT CHANGED: goal signal 36% crossed above the no-goal side's break-even (26%) (13:27 UK, minute 67)
+**Score:** Maccabi Netanya 2 Hapoel Kfar Saba 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 36% (the price says 36%); Maccabi Netanya high 28% (price 18%); Hapoel Kfar Saba quiet 7% (price 18%). Reading 65 seconds old.
+**Form:** the form book has no row for this game
+**Our expected goals:** Maccabi Netanya 1.27, Hapoel Kfar Saba 0.39 (score 2-0; the market's prices summed to 1.32 and 1.32 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry; open now -£0.05 at the real price. Game total -£1.08.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£1.73 a minute over the last 5 (12 ticks, 4.00 to 3.40); a goal would have cost -£50.00. The goal side lost £0.81 a minute in drift; a goal would have paid +£17.64. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£1.18 a minute over the last 5 (18 ticks, 1.67 to 1.49); a goal would have cost -£25.44. The goal side lost £2.00 a minute in drift; a goal would have paid +£37.08. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 36%; we say 36%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 66' 34% v 36% (2-0); 67' 36% v 36%
+- EACH GAME 923 (trade model, paper, on watch): watching.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 67 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 65 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 35%, ABOVE the honest price's 29% (score feed 7 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 16% v the price's 16%; Over 4.5 drifted 5 ticks in 2 min; near line Over 2.5 -1 ticks; money 1.2x this game's normal over 5 min; correct score 2-0 -3 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+- GOAL SIGNAL v2 (921): goal in the next 10 min 28%, level with the price's 29% (old signal 35%); next 5 min 16% v the price's 16%. Inputs held 147/190, read 8 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: goal signal 34% crossed below the no-goal side's break-even (37%) (13:26 UK, minute 66)
 **Score:** Maccabi Netanya 2 Hapoel Kfar Saba 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 34% (the price says 36%); Maccabi Netanya high 27% (price 18%); Hapoel Kfar Saba quiet 7% (price 18%). Reading 69 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Maccabi Netanya 1.23, Hapoel Kfar Saba 0.38 (score 2-0; the market's prices summed to 1.30 and 1.30 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** matched £0.90 backing over 2.5 goals at 1.39 (resting offer); open now -£0.04 at the real price. Game total -£1.08.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£2.88 a minute over the last 5 (16 ticks, 4.40 to 3.40); a goal would have cost -£50.00. The goal side lost £0.76 a minute in drift; a goal would have paid +£16.66. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£1.04 a minute over the last 5 (16 ticks, 1.67 to 1.51); a goal would have cost -£25.44. The goal side lost £1.67 a minute in drift; a goal would have paid +£36.83. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 37 times in 100; the market says 36%; we say 34%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 64' 38% v 35% (2-0)
-- EACH GAME 923 (trade model, paper, on watch): watching.
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 66 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 69 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 15 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): goal in the next 10 min 29%, level with the price's 29% (old signal 33%); next 5 min 15% v the price's 16%. Inputs held 137/190, read 13 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 2.5 goals at 1.39 (13:25 UK, minute 64)
 **Score:** Maccabi Netanya 2 Hapoel Kfar Saba 0 (confirmed by Betfair's Correct Score and its goal-line markets)
