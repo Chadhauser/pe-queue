@@ -4,129 +4,133 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:10 UK):** Manama Club 3 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.72-0.67, the market's 0.97-0.97. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£6.31. Both ways now: no trade: the price is fair.
+**Bottom line (16:11 UK):** Manama Club 4 Al Najma (BRN) 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.74-0.69, the market's 1.00-1.00. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£6.31. Both ways now: no trade: the price is fair. Score corrected from Betfair's Correct Score: we showed 3-1, it is 4-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void.
 
-### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (16:09 UK, minute 46)
-**Score:** Manama Club 3 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal, next 10 minutes:** total high 32% (the price says 32%); Manama Club normal 15% (price 16%); Al Najma (BRN) normal 17% (price 16%). Reading 8 seconds old.
+### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Manama Club 4-0 Al Najma (BRN) (we showed 3-1); SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void (16:11 UK, minute 49)
+**Score:** Manama Club 4 Al Najma (BRN) 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 42%); Manama Club quiet 15% (price 21%); Al Najma (BRN) normal 17% (price 21%). Reading 13 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Manama Club 0.68, Al Najma (BRN) 0.62 (score 3-1; the market's prices summed to 0.93 and 0.93 over the same minutes)
+**Our expected goals:** Manama Club 0.74, Al Najma (BRN) 0.69 (score 4-0; the market's prices summed to 1.00 and 1.00 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£6.31.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 4.5 / over 4.5 goals: no goal paid +£0.32 a minute over the last 5 (1 ticks, 6.40 to 6.20); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£10.29. Break-even: the no-goal side if a goal comes less than 6 in 100 in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than 6 times in 100; the market says 32%; we say 32%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 53' ? v 38% (3-1); 54' ? v 38%
-- EACH GAME 923 (trade model, paper, on watch): day stop: settled loss today £34.02 >= 3% of the bank (rule 39).
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 46 (Betfair clock, now); score 3-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 8 s old).
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 46' 32% v 32% (3-1); 48' 33% v 34%; 49' 32% v 42%
+- EACH GAME 923 (trade model, paper, on watch): watching.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 49 (Betfair clock, now); score 4-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 13 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 32%, ABOVE the honest price's 29% (score feed 6 s old, stream 0 s old).
-- OTHER MARKETS (910): goal in 5 min 11% v the price's 16%; near line Over 4.5 +0 ticks; correct score 3-1 +0 ticks.
+- GOAL SIGNAL EVERY SECOND (910): no reading (no near goals line on the stream).
+- OTHER MARKETS (910): the price says - for a goal in 5 min; correct score 3-1 -187 ticks.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 27%, level with the price's 29% (old signal 32%); next 5 min 13% v the price's 16%. Inputs held 121/190, read 6 s ago.
+- GOAL SIGNAL v2 (921): goal in the next 10 min 23%, level with the price's - (old signal 30%); next 5 min 12% v the price's -. Inputs held 91/190, read 11 s ago.
 - (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
+### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (16:09 UK, minute 46)
+**Score:** Manama Club 3 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 32% (the price says 32%); Manama Club normal 15% (price 16%); Al Najma (BRN) normal 17% (price 16%). Reading 8 seconds old.
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:07 UK, minute 52)
 **Score:** Manama Club 3 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 62 seconds old); the price says 36% for the next 10 minutes.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (16:02 UK, minute 47)
 **Score:** Manama Club 3 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 57 seconds old); the price says 33% for the next 10 minutes.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:00 UK, minute 45)
 **Score:** Manama Club 3 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 81 seconds old); the price says 30% for the next 10 minutes.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:55 UK, minute 45)
 **Score:** Manama Club 3 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 76 seconds old); the price says 30% for the next 10 minutes.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: shadow BOTH WAYS OUT of under 3.5 goals: in 6.80, out lost, -£5.01 (settled by Betfair); GOAL 4 to Manama Club: Manama Club 3-1 Al Najma (BRN) (15:50 UK, minute 45)
 **Score:** Manama Club 3 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 7% (the price says 31%); Manama Club quiet 3% (price 16%); Al Najma (BRN) quiet 4% (price 16%). Reading 73 seconds old.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: HALF-TIME Manama Club 2-1 Al Najma (BRN) (15:48 UK, minute 45)
 **Score:** Manama Club 2 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 6% (the price says 31%); Manama Club quiet 3% (price 15%); Al Najma (BRN) quiet 3% (price 15%). Reading 53 seconds old.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed under 3.5 goals at 6.80 (15:44 UK, minute 44)
 **Score:** Manama Club 2 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 10% (the price says 39%); Manama Club quiet 4% (price 19%); Al Najma (BRN) quiet 5% (price 19%). Reading 62 seconds old.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (15:43 UK, minute 43)
 **Score:** Manama Club 2 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total quiet 12% (the price says 38%); Manama Club quiet 5% (price 19%); Al Najma (BRN) quiet 6% (price 19%). Reading 49 seconds old.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 3 to Manama Club: Manama Club 2-1 Al Najma (BRN) (15:40 UK, minute 38)
 **Score:** Manama Club 2 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 24% (the price says 37%); Manama Club quiet 12% (price 19%); Al Najma (BRN) quiet 12% (price 19%). Reading 124 seconds old.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: Betfair's Correct Score has disagreed with our score for 60 seconds (15:39 UK, minute 38)
 **Score:** Manama Club 1 Al Najma (BRN) 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 60 seconds).
-**Goal signal, next 10 minutes:** total high 24% (the price says 37%); Manama Club quiet 12% (price 19%); Al Najma (BRN) quiet 12% (price 19%). Reading 57 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (15:38 UK, minute 37)
 **Score:** Manama Club 1 Al Najma (BRN) 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **Goal signal, next 10 minutes:** total high 25% (the price says 37%); Manama Club quiet 13% (price 18%); Al Najma (BRN) quiet 12% (price 18%). Reading 63 seconds old.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on; goal signal 27% crossed above the goal side's break-even (20%) (15:37 UK, minute 36)
 **Score:** Manama Club 1 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 27% (the price says 36%); Manama Club quiet 14% (price 18%); Al Najma (BRN) quiet 14% (price 18%). Reading 61 seconds old.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 2.5 goals: in 1.12, out 1.15, -£1.30 (reading turned) (15:34 UK, minute 34)
 **Score:** Manama Club 1 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 27% (the price says 27%); Manama Club normal 14% (price 14%); Al Najma (BRN) normal 13% (price 14%). Reading 36 seconds old.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair; goal signal 27% crossed below the goal side's break-even (31%) (15:34 UK, minute 34)
 **Score:** Manama Club 1 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 27% (the price says 27%); Manama Club normal 14% (price 14%); Al Najma (BRN) normal 13% (price 14%). Reading 29 seconds old.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 2.5 goals at 1.12 (15:31 UK, minute 30)
 **Score:** Manama Club 1 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 29% (the price says 27%); Manama Club normal 14% (price 13%); Al Najma (BRN) normal 15% (price 13%). Reading 86 seconds old.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> goal side on; goal signal 30% crossed above the no-goal side's break-even (27%) (15:26 UK, minute 25)
 **Score:** Manama Club 1 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 30% (the price says 27%); Manama Club normal 15% (price 13%); Al Najma (BRN) normal 15% (price 13%). Reading 116 seconds old.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (15:22 UK, minute 22)
 **Score:** Manama Club 1 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 29% (the price says 27%); Manama Club normal 15% (price 13%); Al Najma (BRN) normal 15% (price 13%). Reading 52 seconds old.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 2 to Manama Club: Manama Club 1-1 Al Najma (BRN) (15:20 UK, minute 19)
 **Score:** Manama Club 1 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 22% (the price says 27%); Manama Club quiet 11% (price 14%); Al Najma (BRN) quiet 11% (price 14%). Reading 47 seconds old.
-**Form:** the form book has no row for this game
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: Betfair's Correct Score has disagreed with our score for 65 seconds (15:18 UK, minute 17)
 **Score:** Manama Club 0 Al Najma (BRN) 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 65 seconds).
-**Goal signal, next 10 minutes:** total normal 25% (the price says 27%); Manama Club normal 12% (price 13%); Al Najma (BRN) normal 12% (price 13%). Reading 67 seconds old.
 
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 15 to 49 are void** (we showed 3-1; Betfair's Correct Score says 4-0)
 ### WHAT CHANGED: GOAL 1 to Al Najma (BRN): Manama Club 0-1 Al Najma (BRN); BOTH WAYS no-goal side on -> no trade: the price is fair (15:16 UK, minute 15)
 **Score:** Manama Club 0 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 29% (the price says 26%); Manama Club normal 16% (price 13%); Al Najma (BRN) normal 13% (price 13%). Reading 101 seconds old.
-**Form:** the form book has no row for this game
 
 ### WHAT CHANGED: BOTH WAYS goal side on -> no-goal side on (15:15 UK, minute 14)
 **Score:** Manama Club 0 Al Najma (BRN) 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
