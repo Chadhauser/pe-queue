@@ -17,10 +17,11 @@ Search book: 4 rules on paper, 2 settled today; 0 promoted to the shortlist so f
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | football | 07:55 | Wofoo Tai Po v Eastern AA | Under 1.5 Goals | back | taken | 5.10 | £11.58 | won | +£4.18 | 67483 | trade | none \| - \| - |
 | football | 08:30 | Wofoo Tai Po v Eastern AA | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | NORMAL 26% (27s) \| +0.1 \| - |
+| football | 09:26 | PWD Sports Club v Bashundhara Kings | Under 1.5 Goals | back | taken | 9.00 | £5.08 | open | - | 67483 | trade | none \| - \| - |
 
-Today's total: +£13.00 on 2 settled of 2 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: +£13.00 on 2 settled of 3 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£4.18, bank now £1,421.60, skipped 2,875.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£13.00 on 2 settled, £62 staked (+21.1 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,113.03 on 5,059 settled, £158,740 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£13.00 on 2 settled, £62 staked (+21.1 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,113.03 on 5,059 settled, £158,740 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
 Search book day figure (body only, order 801): +£13.00 on 2 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-25; 223 since it started, 223 settled.
