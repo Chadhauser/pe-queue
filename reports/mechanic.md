@@ -289,3 +289,4 @@
 - 2026-12-25T05:20Z stale: replay873led - heartbeat_led was 7622 min old (limit 60): stopped [none], restarted [FAILED]
 2026-12-25 06:03 UTC | matchcard | Postgres restarted 06:00:08-06:00:18 UTC and the card crashed connecting while the database was shutting down (OperationalError at app.py:22); database is back and accepting connections | nothing: cause was database down, script not edited, no backup made, no restart by me (systemd had already brought it back, pid 1278509 since 06:00:47) | running now: yes
 - 2026-12-25T06:20Z stale: replay873led - heartbeat_led was 7682 min old (limit 60): stopped [none], restarted [FAILED]
+- 2026-12-25T06:25Z stale: best921fairb - heartbeat_fairb was 725 min old (limit 240): stopped [none], restarted [FAILED]
