@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-25 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 09:12 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 2 live, 0 about to start, 0 finished, 51 still to come.
+**Day's paper total, 09:13 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 2 live, 0 about to start, 0 finished, 51 still to come.
 
 Trader's own record today (football, settled, each trade once, 0 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,134.00 from £1,000 on 2026-12-16.
 
@@ -8,9 +8,9 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **PWD Sports Club 0-1 Bashundhara Kings**, 40'. Expected goals ours 1.51 v market 1.60 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pwd_sports_club_v_bashundhara_kings.md)
+- **PWD Sports Club 0-1 Bashundhara Kings**, 42'. Expected goals ours 1.55 v market 1.69 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pwd_sports_club_v_bashundhara_kings.md)
 
-- **RC Kouba U20 0-0 MO Bejaia U20**, 4'. Expected goals ours 0.00 v market 0.07 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_rc_kouba_u20_v_mo_bejaia_u20.md)
+- **RC Kouba U20 0-0 MO Bejaia U20**, 5'. Expected goals ours 0.00 v market 0.10 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_rc_kouba_u20_v_mo_bejaia_u20.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -18,4 +18,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: TT TT II Ninh Bình U19 v PVF CAND U19 (only £383 matched at kick-off (floor £2,000)); Wofoo Tai Po v Eastern AA (only £1,323 matched at kick-off (floor £2,000)); Mohammedan Dhaka v Chattogram City (only £1,125 matched at kick-off (floor £2,000)); TP Ho Chi Minh FC U19 v Dak Lak U19 (only £101 matched at kick-off (floor £2,000)); Dhaka Wanderers Club v Bangladesh Police (only £22 matched at kick-off (floor £2,000))
 
-_Rebuilt 09:12:34 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 09:13:31 UK on a change in any game. Plans and readings alone are kept apart and never added._
