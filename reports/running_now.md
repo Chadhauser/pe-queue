@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-25 03:51 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-25 05:57 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **M765-FB1**: £0 a month at £50 a bet, £0 uncapped; 9 of 100 forward paper orders, too early to read. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -234,3 +234,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 - 921 pass 2 00:14 UTC 25 Dec: minute models on 7 years beat the price on 2024-26 (goal in 10 min log-loss +0.019; flattered by the minute record's goal-count lag); now testing v2 + minute readings on the tape.
 - 921 done (pass 2, 01:56 UTC 25 Dec): best case for 226,598 minute-record games (£1,180 a game at minute prices, about £800 at honest fills); 7-year models beat the price on 2024-26 only because minute goals lag, and on unseen tape days v2 + minute readings is no better than v2 (trading +£1.34 x 357 v v2 +£4.23 x 286), so v2 stays; no locked ticket spent.
 - 921 01:57 UTC 25 Dec: preflight 807 fix: losses moved out of the headline of best_921.md into 'Losers turned over' (what lost, why, what changed).
+924 06:26 UTC 25 Dec: read-only look at why the tape lock refuses the website keyword files (reports/lock_924.md); nothing changed
