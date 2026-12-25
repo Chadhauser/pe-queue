@@ -4,13 +4,13 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:58 UK):** Hapoel Jerusalem 1 Hapoel Haifa 1 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.77-0.83, the market's 1.27-1.27. The live trader: 3 positions on this game (0 counted, the rest watching only), -£0.21 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£12.36. Both ways now: no trade: the price is fair.
+**Bottom line (13:59 UK):** Hapoel Jerusalem 2 Hapoel Haifa 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.77-0.83, the market's 1.27-1.27. The live trader: 3 positions on this game (0 counted, the rest watching only), -£0.21 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£12.36. Both ways now: no trade: the price is fair. Score corrected from Betfair's Correct Score: we showed 1-1 (+1 side unknown), it is 2-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 90 to 90 are void.
 
-### WHAT CHANGED: GOAL 3: Hapoel Jerusalem 1-1 Hapoel Haifa (pending Betfair settlement) (13:58 UK, minute 90)
-**Score:** Hapoel Jerusalem 1 Hapoel Haifa 1 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**Goal signal, next 10 minutes:** total quiet 2% (the price says 2%); Hapoel Jerusalem high 1% (price 1%); Hapoel Haifa normal 1% (price 1%). Reading 57 seconds old.
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; SCORE CORRECTED from Betfair's Correct Score: Hapoel Jerusalem 2-1 Hapoel Haifa (we showed 1-1 (+1 side unknown)); SCORE WAS WRONG HERE: readings and shadow trades from minute 90 to 90 are void (13:59 UK, minute 90)
+**Score:** Hapoel Jerusalem 2 Hapoel Haifa 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 3% (the price says ?); Hapoel Jerusalem no reading 1% (price ?); Hapoel Haifa no reading 1% (price ?). Reading 81 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Hapoel Jerusalem 0.77, Hapoel Haifa 0.83 (score 1-1; the market's prices summed to 1.27 and 1.27 over the same minutes)
+**Our expected goals:** Hapoel Jerusalem 0.77, Hapoel Haifa 0.83 (score 2-1; the market's prices summed to 1.27 and 1.27 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
@@ -19,17 +19,31 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 2.5 / over 2.5 goals: no goal paid +£1.31 a minute over the last 5 (16 ticks, 1.36 to 1.20); a goal would have cost -£50.00. The goal side lost £5.62 a minute in drift; a goal would have paid +£156.80. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 26 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 21 times in 100; the market says 20%; we say 22%. **NO TRADE: THE PRICE IS FAIR**
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- EACH GAME 923 (trade model, paper, on watch): day stop: settled loss today £34.02 >= 3% of the bank (rule 39).
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and the score is not confirmed: NO TRADE until Betfair settles what happened (rule 38).
+- EACH GAME 923 (trade model, paper, on watch): match odds suspended.
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 170 of 276 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 81 s old).
 - **WHY (Reading Led 872 (goal-line score), -£0.07):** this plan trades its own frozen rule reading; no lesson rests on it yet.
 - **WHY (Reading Led 872, -£0.07):** this plan trades its own frozen rule reading; no lesson rests on it yet.
 - **WHY (Reading Led Hold, -£0.07):** this plan trades its own frozen rule reading; no lesson rests on it yet.
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): no reading (no near goals line on the stream).
-- OTHER MARKETS (910): the price says - for a goal in 5 min; Over 4.5 shortened 133 ticks in 2 min; near line Over 3.5 +133 ticks; money 3.0x this game's normal over 5 min; correct score 1-1 +23 ticks. FAR LINE SIGN ON (Over shortened 2+ ticks in 2 min: on 14-19 Nov a goal came in 5 min 18% v 13.5% priced).
+- GOAL SIGNAL EVERY SECOND (910): no reading (match odds suspended).
+- OTHER MARKETS (910): the price says - for a goal in 5 min; money 2.1x this game's normal over 5 min.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 2%, level with the price's - (old signal 2%); next 5 min 2% v the price's -. Inputs held 90/190, read 8 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+- GOAL SIGNAL v2 (921): no reading (match odds suspended).
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 90 to 90 are void** (we showed 1-1 (+1 side unknown); Betfair's Correct Score says 2-1)
+### WHAT CHANGED: FULL-TIME Hapoel Jerusalem 1-1 Hapoel Haifa (13:59 UK, minute 90)
+**Score:** Hapoel Jerusalem 1 Hapoel Haifa 1 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (a goal's side has been unknown for 69 seconds).
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 90 to 90 are void** (we showed 1-1 (+1 side unknown); Betfair's Correct Score says 2-1)
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: a goal's side has been unknown for 62 seconds (13:59 UK, minute 90)
+**Score:** Hapoel Jerusalem 1 Hapoel Haifa 1 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (a goal's side has been unknown for 62 seconds).
+
+**SCORE WAS WRONG HERE: readings and shadow trades from minute 90 to 90 are void** (we showed 1-1 (+1 side unknown); Betfair's Correct Score says 2-1)
+### WHAT CHANGED: GOAL 3: Hapoel Jerusalem 1-1 Hapoel Haifa (pending Betfair settlement) (13:58 UK, minute 90)
+**Score:** Hapoel Jerusalem 1 Hapoel Haifa 1 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal, next 10 minutes:** total quiet 2% (the price says 2%); Hapoel Jerusalem high 1% (price 1%); Hapoel Haifa normal 1% (price 1%). Reading 57 seconds old.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:56 UK, minute 90)
 **Score:** Hapoel Jerusalem 1 Hapoel Haifa 1 (confirmed by Betfair's Correct Score and its goal-line markets)
