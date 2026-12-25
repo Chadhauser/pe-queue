@@ -4,27 +4,38 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (15:42 UK):** Manama Club 2 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.67-0.61, the market's 0.63-0.63. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.30. Both ways now: no trade: the price is fair.
+**Bottom line (15:44 UK):** Manama Club 2 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.68-0.62, the market's 0.73-0.73. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£1.30. Both ways now: no-goal side on.
+
+### WHAT CHANGED: shadow BOTH WAYS IN: backed under 3.5 goals at 6.80 (15:44 UK, minute 44)
+**Score:** Manama Club 2 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 10% (the price says 39%); Manama Club quiet 4% (price 19%); Al Najma (BRN) quiet 5% (price 19%). Reading 62 seconds old.
+**Form:** the form book has no row for this game
+**Our expected goals:** Manama Club 0.68, Al Najma (BRN) 0.62 (score 2-1; the market's prices summed to 0.73 and 0.73 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back under 3.5 goals at 6.80, £50.00; matched £5.01 backing under 3.5 goals at 6.80 (resting offer); open now -£0.14 at the real price. Game total -£1.30.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid +£7.00 a minute over the last 5 (19 ticks, 12.00 to 7.00); a goal would have cost -£50.00. The goal side made £29.73 a minute in drift; a goal would have paid +£186.20. Break-even: the no-goal side if a goal comes less than 58 in 100 in 10 minutes, the goal side if more than always.
+- under 4.5 / over 4.5 goals: no goal paid +£71.14 a minute over the last 5 (115 ticks, 18.50 to 2.24); a goal would have cost +£80.50. The goal side made £15.22 a minute in drift; a goal would have paid +£148.65. Break-even: the no-goal side if a goal comes less than always in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than 58 times in 100; the market says 39%; we say 10%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 43' 12% v 38% (2-1)
+- EACH GAME 923 (trade model, paper, on watch): watching.
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 414 of 541 games agreed, strong). Facts: minute 44 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 62 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 18 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): goal in the next 10 min 5%, level with the price's 6% (old signal 6%); next 5 min 4% v the price's 5%. Inputs held 131/190, read 10 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no-goal side on (15:43 UK, minute 43)
+**Score:** Manama Club 2 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total quiet 12% (the price says 38%); Manama Club quiet 5% (price 19%); Al Najma (BRN) quiet 6% (price 19%). Reading 49 seconds old.
+**Form:** the form book has no row for this game
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 3 to Manama Club: Manama Club 2-1 Al Najma (BRN) (15:40 UK, minute 38)
 **Score:** Manama Club 2 Al Najma (BRN) 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 24% (the price says 37%); Manama Club quiet 12% (price 19%); Al Najma (BRN) quiet 12% (price 19%). Reading 124 seconds old.
 **Form:** the form book has no row for this game
-**Our expected goals:** Manama Club 0.64, Al Najma (BRN) 0.58 (score 2-1; the market's prices summed to 0.56 and 0.56 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£1.30.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid -£8.22 a minute over the last 5 (-83 ticks, 2.76 to 15.50); a goal would have cost ?. The goal side lost £6.67 a minute in drift; a goal would have paid +£6.21. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 91 in 100.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 37%; we say 24%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- EACH GAME 923 (trade model, paper, on watch): watching.
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 38 (Betfair clock, now); score 2-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 124 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 21 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): goal in the next 10 min 17%, level with the price's - (old signal 15%); next 5 min 10% v the price's -. Inputs held 112/190, read 10 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: Betfair's Correct Score has disagreed with our score for 60 seconds (15:39 UK, minute 38)
 **Score:** Manama Club 1 Al Najma (BRN) 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
