@@ -4,32 +4,37 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (13:19 UK):** Hapoel Kfar Shelem 0 Hapoel Afula 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.77-0.70, the market's 1.40-1.02. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£15.28. Both ways now: no reading.
+**Bottom line (13:19 UK):** Hapoel Kfar Shelem 0 Hapoel Afula 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.77-0.70, the market's 1.40-1.02. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£15.28. Both ways now: no-goal side on.
+
+### WHAT CHANGED: BOTH WAYS no reading -> no-goal side on (13:19 UK, minute 55)
+**Score:** Hapoel Kfar Shelem 0 Hapoel Afula 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 35% (the price says 36%); Hapoel Kfar Shelem normal 21% (price 21%); Hapoel Afula normal 15% (price 15%). Reading 129 seconds old.
+**Fair price v market:** Hapoel Kfar Shelem 36% v 39%, draw 40% v 35%, Hapoel Afula 24% v 25%; over 0.5 goals 73% v 80%
+**Form:** the form book has no row for this game
+**Our expected goals:** Hapoel Kfar Shelem 0.77, Hapoel Afula 0.70 (score 0-0; the market's prices summed to 1.40 and 1.02 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.06.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** pulled the offer on over 0.5 goals at 1.22 (reading changed), nothing matched; rested an offer to back under 0.5 goals at 5.20, £50.00. Game total -£15.28.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£3.02 a minute over the last 5 (12 ticks, 6.80 to 5.20); a goal would have cost -£50.00. The goal side lost £0.56 a minute in drift; a goal would have paid +£8.82. Break-even: the no-goal side if a goal comes less than 38 in 100 in 10 minutes, the goal side if more than 39 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£1.63 a minute over the last 5 (17 ticks, 2.32 to 1.99); a goal would have cost -£27.69. The goal side lost £1.33 a minute in drift; a goal would have paid +£22.34. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 37 in 100.
+- the draw (back it / lay it): no goal paid +£1.07 a minute over the last 5 (11 ticks, 3.15 to 2.84); a goal would have cost -£15.95 (reopened price from our fair price). The goal side lost £0.89 a minute in drift; a goal would have paid +£16.69. Break-even: the no-goal side if a goal comes less than 40 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 38 times in 100; the market says 36%; we say 35%. **NO-GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 61' ? v 41% (0-0); 61' ? v 41%; 62' ? v 41%
+- EACH GAME 923 (trade model, paper, on watch): best back Under 4.5 at 1.01 worth £+1.2 at £50 (trades above £8).
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 55 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 129 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 33%, ABOVE the honest price's 29% (score feed 50 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 15% v the price's 16%; Over 4.5 drifted 4 ticks in 2 min; near line Over 0.5 -4 ticks; money 0.5x this game's normal over 5 min; correct score 0-0 -8 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+- GOAL SIGNAL v2 (921): goal in the next 10 min 33%, ABOVE the price's 29% (old signal 33%); next 5 min 17% v the price's 16%. Inputs held 138/190, read 13 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: BOTH WAYS no reading -> goal side on; BOTH WAYS goal side on -> no reading (13:18 UK, minute 61)
 **Score:** Hapoel Kfar Shelem 0 Hapoel Afula 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal:** no fresh reading for this game (newest 184 seconds old); the price says 41% for the next 10 minutes.
 **Fair price v market:** Hapoel Kfar Shelem 34% v 41%, draw 43% v 34%, Hapoel Afula 23% v 25%; over 0.5 goals 67% v 82%
-**Form:** the form book has no row for this game
-**Our expected goals:** Hapoel Kfar Shelem 0.77, Hapoel Afula 0.70 (score 0-0; the market's prices summed to 1.36 and 1.00 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.06.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** out of over 0.5 goals: in 1.18, out 1.22, -£1.22 (reading turned); rested an offer to back over 0.5 goals at 1.22, £50.00; pulled the offer on over 0.5 goals at 1.22 (reading changed), nothing matched. Game total -£15.28.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£2.45 a minute over the last 5 (9 ticks, 7.00 to 5.60); a goal would have cost -£50.00. The goal side lost £0.33 a minute in drift; a goal would have paid +£8.82. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.71 a minute over the last 5 (18 ticks, 2.42 to 2.06); a goal would have cost -£28.39. The goal side lost £1.27 a minute in drift; a goal would have paid +£22.49. Break-even: the no-goal side if a goal comes less than 38 in 100 in 10 minutes, the goal side if more than 36 in 100.
-- the draw (back it / lay it): no goal paid +£0.72 a minute over the last 5 (5 ticks, 3.20 to 2.98); a goal would have cost -£16.17 (reopened price from our fair price). The goal side lost £0.62 a minute in drift; a goal would have paid +£16.88. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 33 times in 100; the market says 41%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 60' ? v 42% (0-0); 53' 36% v 37%
-- EACH GAME 923 (trade model, paper, on watch): watching.
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 61 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 184 s old). NO TRADE: missing the goal reading (184 s old, must be under 180 s).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 34%, ABOVE the honest price's 29% (score feed -0 s old, stream 2 s old).
-- OTHER MARKETS (910): goal in 5 min 16% v the price's 16%; Over 4.5 drifted 3 ticks in 2 min; near line Over 0.5 -2 ticks; money 0.6x this game's normal over 5 min; correct score 0-0 -5 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 34%, ABOVE the price's 29% (old signal 35%); next 5 min 15% v the price's 16%. Inputs held 137/190, read 18 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of over 0.5 goals: in 1.18, out 1.22, -£1.22 (reading turned) (13:17 UK, minute 60)
 **Score:** Hapoel Kfar Shelem 0 Hapoel Afula 0 (confirmed by Betfair's Correct Score and its goal-line markets)
