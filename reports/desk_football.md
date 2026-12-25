@@ -1,16 +1,17 @@
-Football, 24 Dec 2026: nothing live for real money (£0; paper -£1,538 a month at honest fills, per the portfolio page); the "quiet game" reading turned out to be the half-time clock in the minutes tested, and the clock alone made +6.8 per £100 on 43 older games (+5.5 on 53 newer ones, inside luck), so that is the next question, not a plan yet.
-Must-haves: 7 kept (backs only today; laying 0-0 at 5.0+ stays barred); 5 kept (one trade per game per version); 3 (form) not used today; 6 is the nightly loop's job. No locked day read (21 Nov-9 Dec only).
-1. Data to the trade? Not yet. The test entered on the goal signal reading quiet, but after minute 42 it reads quiet in nearly every game (1,942 of 1,962 at minute 44), so the entry was really the clock. Next: let our fair price pick the game.
-2. Honest fills, history we own? Yes: the trader's fills unchanged (bet delay, money on offer, 2% commission), 21 Nov-9 Dec, older days to choose and newer days to check. Not checked: the 20 golden orders.
-3. In and out? Yes: back the Under at the current score, out at half-time, at a goal, or at a 2-tick target.
-4. Other ways tried? 12 versions, each script hashed before it ran: quiet reading at 30-44, clock only at 40-44, quiet only at 30-38. Next: the other side (lay the next Over line) while quiet early on.
-5. Closer to money? A little: one lead we can trade (the half-time drift), and one plan, Lay Correct Score 0-0, shown to be unable to trade as written.
-6. Data v the idea: the quiet lesson (fewer goals than priced) still holds as a fact. Before half-time, though, the reading is just the clock. Where it really picks out a game (minutes 30-38) it lined up with a matchable Under once in 19 days.
-Who is on the other side: Over backers just before half-time. The Under's price does not drift down as fast as the clock, maybe because of the break.
-Done (line 3): quiet at 30-44 to half-time: +1.5 / +5.2 per £100 (21 / 26 trades). Clock only: +6.8 / +5.5 (43 / 53). Quiet only at 30-38: 1 trade. Files: /root/pe-desks/football_desk/q3045/.
-Card FB-27: Lay Correct Score 0-0 never trades: 648 games had a 0-0 price before the off, lowest 6.20, none ever in its 3.0-4.9 band. Live Judgement has no engine on the trader. Back Over 2.5 at 65 when 1-1 does trade: 13 paper trades, -£275.54.
-Where the idea was right: quiet games do score less than priced. Where it was wrong: before half-time the reading is the clock, not the game.
-Loss: Over 2.5 at 65 lost -£275.54 on 13 paper trades, 8 of them held to the whistle and beaten. Next: a new plan that is out at minute 80 or on a goal.
-STEP (g): keep live paper honest against the replay daily, by 2026-12-25.
-CARDS: FB-SIG877 (next: lay the next Over line while quiet, minutes 15-38) -> due 2026-12-29; FB-27 (in-play lay of 0-0 under 5.0; Over 2.5 at 65 with an exit) -> due 2026-12-30; new FB-53, the half-time clock (next: split by our fair price, then golden orders) -> due 2026-12-28.
+Football, 25 Dec 2026: nothing live for real money (£0; paper -£1,371 a month at honest fills, per the portfolio page); the half-time drift (back the Under at the current score at minute 40-44, out at half-time) made +5.6 per £100 on 52 newer games whatever our fair price said, so the clock is the edge, not the reading, and staking by the readings added nothing.
+Must-haves: 7 kept (backs only); 5 kept (each trade counted once); 3: tried form and fair price, and the data said no to both as a selector; 6 is the nightly loop's job; 10 = this line. No locked day was read: the lock refused 16-17 Dec, so they are left out.
+1. Data to the trade? Not yet. The half-time trade is a clock rule from the shape of the price. Our fair price did not pick the game.
+2. Honest fills, history we own? Yes. The trader's fills on 21 Nov-15 Dec, choosing on older days and checking on newer ones. Golden orders: 17 of 20 passed; all 4 "join" orders passed.
+3. In and out? Yes: out at half-time, at a goal, or at a 2-tick target.
+4. Other ways tried? Sizing: 6 scales, including staking up when the readings point the other way. Half-time: 3 fair-price groups x 4 versions.
+5. Closer to money? Yes. The half-time trade passed its golden orders on the "join" version, the last check before a frozen plan.
+Goal signal: used as one of the three readings in the sizing (67 trades carried it; Back Favourite goes in before kick-off, when there is no signal, so only form counts there).
+6. Data v the idea: "the readings judge the trade" was NO again, this time as a stake size. "Quiet games score less" still holds, but before half-time the clock carries it.
+Who is on the other side: Over backers in the last minutes before the break. They let the Under's price fall more slowly than the clock runs down.
+Done: sizing on 405 replayed trades: flat -0.84 / -3.29 per £100 (older / newer days); the best scale (the other side) -0.36 / -2.79, inside luck (±7). Half-time split: +5.7 (41 trades) / +5.6 (52, inside luck at ±8.4), +£43 in 8 days at a median £7 stake. Files: /root/pe-desks/football_desk/fb02, /fb53.
+Where the idea was right: the half-time drift is real in every fair-price group. Where it was wrong: the fair price and readings do not choose the trade or its size.
+Loss: the -£1,371 a month paper is mostly four frozen plans past their luck line (forward): Back Favourite Trade First Goal -£311 (46 trades, out at a goal against it), Over 2.5 at 65 when 1-1 -£276 (13, held to the whistle), Lay The Draw out on favourite goal -£256 (32), Home Gains -£157 (20). They stay frozen; what changed: each has a card for the other side or a different exit as a new plan. Today Back Favourite's replay lost -£116 on 63 newer trades; tried: 6 stake sizes by the readings (none beat flat), and it became one lead: games where form says fewer goals did better (+1.8 v -2.8 per £100 older days, -1.9 v -4.4 newer), next test on card FB-02.
+Golden misses: 2 one-tick-better ("improve") entries were filled with no trade on the tape, so the engine is generous there; those versions are dropped from the plan. 1 half-time exit was not at the best lay price; explaining it is next.
+STEP (g): keep live paper honest against the replay daily, by 2026-12-26. The half-time plan is being built at step (f), next.
+CARDS: FB-02 (sizing gave no gain; next: Back Favourite only when form says fewer goals) -> due 2026-12-31; FB-53 (the fair price does not pick the game; next: explain the half-time exit miss, then one frozen plan) -> due 2026-12-28.
 What I need from you: nothing.
