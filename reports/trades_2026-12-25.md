@@ -19,7 +19,7 @@ Search book: 4 rules on paper, 4 settled today; 0 promoted to the shortlist so f
 | football | 08:30 | Wofoo Tai Po v Eastern AA | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | NORMAL 26% (27s) \| +0.1 \| - |
 | football | 09:26 | PWD Sports Club v Bashundhara Kings | Under 1.5 Goals | back | taken | 9.00 | £5.08 | won | +£21.91 | 67483 | trade | none \| - \| - |
 | football | 10:56 | AS Nordia Jerusalem v Sderot FC | Under 1.5 Goals | back | taken | 5.90 | £30.18 | lost | -£30.18 | 67483 | trade | none \| - \| - |
-| football | 12:13 | Bnei Sakhnin U19 v Maccabi Tzur Shalom U19 | Under 1.5 Goals | back | taken | 6.80 | £12.39 | open | - | 67483 | trade | not stamped yet |
+| football | 12:13 | Bnei Sakhnin U19 v Maccabi Tzur Shalom U19 | Under 1.5 Goals | back | taken | 6.80 | £12.39 | open | - | 67483 | trade | none \| - \| - |
 
 Today's total: +£4.74 on 4 settled of 5 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£2.77, bank now £1,414.64, skipped 2,875.
