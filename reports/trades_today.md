@@ -11,7 +11,7 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 10 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 11 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -25,11 +25,12 @@ Search book: 4 rules on paper, 10 settled today; 0 promoted to the shortlist so 
 | football | 13:56 | Al Jazeera U21 v Al-Arabi SC U21 | Under 1.5 Goals | back | taken | 5.80 | £2.00 | lost | -£2.00 | 67483 | trade | none \| - \| - |
 | football | 15:31 | ESM Kolea v JSM Tiaret | Under 2.5 Goals | back | taken | 1.14 | £50.00 | won | +£6.86 | 924 | bet | none \| - \| - |
 | football | 15:33 | Sidi Benali v RC Kouba | Under 2.5 Goals | back | taken | 1.16 | £50.00 | won | +£7.84 | 924 | bet | NORMAL 22% (35s) \| - \| - |
-| football | 16:35 | Northern City v Wa Power | Under 2.5 Goals | back | taken | 1.13 | £2.36 | open | - | 924 | bet | not stamped yet |
+| football | 16:35 | Northern City v Wa Power | Under 2.5 Goals | back | taken | 1.13 | £2.36 | won | +£0.30 | 924 | bet | none \| - \| - |
+| football | 17:11 | Mudhar Club v AFIF | Under 2.5 Goals | back | taken | 1.15 | £50.00 | open | - | 924 | bet | not stamped yet |
 
-Today's total: -£73.95 on 10 settled of 11 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Today's total: -£73.65 on 11 settled of 12 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£71.26, bank now £1,346.16, skipped 2,876.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£73.95 on 10 settled, £290 staked (-25.5 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,199.99 on 5,067 settled, £158,968 staked (-7.7 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£73.65 on 11 settled, £293 staked (-25.2 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,199.69 on 5,068 settled, £158,971 staked (-7.7 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): -£73.95 on 10 settled bets, each bet once.
+Search book day figure (body only, order 801): -£73.65 on 11 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-25; 223 since it started, 223 settled.
