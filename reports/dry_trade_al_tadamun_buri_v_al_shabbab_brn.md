@@ -5,29 +5,32 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:54 UK):** Al Tadamun Buri 0 Al-Shabbab (BRN) 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.13-0.51. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£0.00.**
+**Bottom line (16:56 UK):** Al Tadamun Buri 0 Al-Shabbab (BRN) 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.14-0.56. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£0.00.**
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:45 UK, minute 15)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:55 UK, minute 25)
 **Score:** Al Tadamun Buri 0 Al-Shabbab (BRN) 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 61 seconds old); the price says 25% for the next 10 minutes.
-**Fair price v market:** Al Tadamun Buri 9% v 6%, draw 20% v 18%, Al-Shabbab (BRN) 71% v 76%; over 0.5 goals 91% v 91%
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: no score feed for this match; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£0.00.
+**Goal signal:** no fresh reading for this game (newest 62 seconds old); the price says 26% for the next 10 minutes.
+**Fair price v market:** Al Tadamun Buri 9% v 6%, draw 23% v 21%, Al-Shabbab (BRN) 68% v 73%; over 0.5 goals 88% v 89%
 **Form:** the form book has no row for this game
-**Our expected goals:** Al Tadamun Buri 0.00, Al-Shabbab (BRN) 0.00 (score 0-0; the market's prices summed to 0.08 and 0.30 over the same minutes)
+**Our expected goals:** Al Tadamun Buri 0.00, Al-Shabbab (BRN) 0.00 (score 0-0; the market's prices summed to 0.14 and 0.53 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.51 a minute over the last 5 (4 ticks, 15.00 to 13.00); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£3.92. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 19 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.82 a minute over the last 5 (6 ticks, 3.90 to 3.60); a goal would have cost -£35.00. The goal side lost £0.21 a minute in drift; a goal would have paid +£13.04. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 14 in 100.
-- the draw (back it / lay it): no goal paid +£0.18 a minute over the last 5 (1 ticks, 5.70 to 5.60); a goal would have cost +£21.97 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than always in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 26%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 10' ? v 25% (0-0); 11' ? v 25%; 12' ? v 25%; 13' ? v 25%; 14' ? v 26%; 15' ? v 26%
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 16' ? v 25% (0-0); 17' ? v 25%; 18' ? v 25%; 19' ? v 25%; 20' ? v 25%; 21' ? v 26%; 22' ? v 26%; 23' ? v 26%; 24' ? v 26%; 25' ? v 26%
 - EACH GAME 923 (trade model, paper, on watch): no score feed for this match.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (61 s old, must be under 180 s) (rule 38).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (62 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (no score feed for this match).
 - GOAL SIGNAL v2 (921): no reading (no score feed for this match).
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:45 UK, minute 15)
+**Score:** Al Tadamun Buri 0 Al-Shabbab (BRN) 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 61 seconds old); the price says 25% for the next 10 minutes.
+**Fair price v market:** Al Tadamun Buri 9% v 6%, draw 20% v 18%, Al-Shabbab (BRN) 71% v 76%; over 0.5 goals 91% v 91%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:40 UK, minute 10)
 **Score:** Al Tadamun Buri 0 Al-Shabbab (BRN) 0 (confirmed by Betfair's Correct Score and its goal-line markets)
