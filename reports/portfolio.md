@@ -1,13 +1,13 @@
-**No work in 3+ days: American football (6 d), Baseball (6 d), Rugby (union and league) (6 d), Ice hockey (3 d).** **Idea cards past their date: FB-01 (Football), FB-02 (Football), FB-03 (Football), FB-04 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-10 (Football), FB-12 (Football), FB-13 (Football), FB-14 (Football), FB-15 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-23 (Football), FB-24 (Football), FB-28 (Football), FB-29 (Football), FB-30 (Football), FB-32 (Football), FB-33 (Football), FB-34 (Football), TD-D013 (Football), FB-37 (Football), FB-38 (Football), FB-39 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football), FB-L874-BackOver25At65When11 (Football), TD-D001 (Horse racing), RC-10 (Horse racing), RC-SIG877 (Horse racing).**
+**No work in 3+ days: American football (6 d), Baseball (6 d), Rugby (union and league) (6 d).** **Idea cards past their date: FB-01 (Football), FB-03 (Football), FB-04 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-10 (Football), FB-12 (Football), FB-13 (Football), FB-14 (Football), FB-15 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-23 (Football), FB-24 (Football), FB-28 (Football), FB-29 (Football), FB-30 (Football), FB-32 (Football), FB-33 (Football), FB-34 (Football), TD-D013 (Football), FB-37 (Football), FB-38 (Football), FB-39 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football), FB-L874-BackOver25At65When11 (Football), TD-D001 (Horse racing), RC-10 (Horse racing), RC-SIG877 (Horse racing).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Fri 25 Dec 2026 07:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Fri 25 Dec 2026 08:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,134.00 (from £1,000 on 2026-12-16), settled bets only, each once.
 
 Making money at honest fills (paper): Horse racing +£120 in 8 d (182 bets, each once; not a monthly rate: under 20 days). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
-**Football** · desk: Football, 24 Dec 2026: nothing live for real money (£0; paper -£1,538 a month (not a monthly rate: under 20 days of record) at honest fills, per the portfolio page); the "quiet game" reading turned out to be the half-time clock in the minutes tested, and the clock alone made +6.8 per £100 on 43 older games (+5.5 on 53 newer ones, inside luck), so that is the next question, not a plan yet.
+**Football** · desk: Football, 25 Dec 2026: nothing live for real money (£0; paper -£1,371 a month (not a monthly rate: under 20 days of record) at honest fills, per the portfolio page); the half-time drift (back the Under at the current score at minute 40-44, out at half-time) made +5.6 per £100 on 52 newer games whatever our fair price said, so the clock is the edge, not the reading, and staking by the readings added nothing.
 - one-second days: 22 (from 2026-12-04)
 - outside data paired: 86%
 - fair price / signal: calibrated: goal signal beats 53/level 22/worse 1; fair price beats 1/level 58/worse 8
@@ -15,9 +15,9 @@ Making money at honest fills (paper): Horse racing +£120 in 8 d (182 bets, each
 - plans on paper: 35 frozen on the trader (1 waiting: engine not built); 17 older paper rules
 - live honest paper bets: 71 of 30 on 9 days (Staged First Goal)
 - money at honest fills (paper, flat, each bet once): -£399 in 8 d (315 bets, each once; not a monthly rate: under 20 days)
-- days since anyone worked on it: 1 (2026-12-24, desk report)
+- days since anyone worked on it: 0 (2026-12-25, desk report)
 - ideas open: 75 (ideas/football.md)
-- next attempt due: 2026-12-21 (FB-02) **PAST ITS DATE: FB-01, FB-02, FB-03, FB-04, FB-05, FB-06, FB-07, FB-08, FB-10, FB-12, FB-13, FB-14, FB-15, FB-16, FB-18, FB-19, FB-20, FB-21, FB-22, FB-23, FB-24, FB-28, FB-29, FB-30, FB-32, FB-33, FB-34, TD-D013, FB-37, FB-38, FB-39, FB-40, FB-42, FB-L874-BackFavouriteTradeFirstG, FB-L874-HomeGains, FB-49, FB-50, FB-SIG877, FB-L874-BackOver25At65When11**
+- next attempt due: 2026-12-21 (FB-05) **PAST ITS DATE: FB-01, FB-03, FB-04, FB-05, FB-06, FB-07, FB-08, FB-10, FB-12, FB-13, FB-14, FB-15, FB-16, FB-18, FB-19, FB-20, FB-21, FB-22, FB-23, FB-24, FB-28, FB-29, FB-30, FB-32, FB-33, FB-34, TD-D013, FB-37, FB-38, FB-39, FB-40, FB-42, FB-L874-BackFavouriteTradeFirstG, FB-L874-HomeGains, FB-49, FB-50, FB-SIG877, FB-L874-BackOver25At65When11**
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-25
 
 **Horse racing** · desk: Horse racing, 25 Dec 2026: £0 real. The place lag is still THROUGH your gate on paper (178 live bets on 7 days, 16-22 Dec, +£118.86, about £516 a month (not a monthly rate: under 20 days of record), not a true monthly rate on only 7 days); no British or Irish racing on 23, 24 or 25 Dec, so it bets again on 26 Dec (both paper copies checked in at 06:24 UTC). Waiting on your a, b or c on reports/case_place_lag.md. Fair price: used (the place lag's signal). Goal signal: not used (racing has no goals). Form: used today as the entry condition on the place lag, in a test only; the frozen rule is unchanged. No lay at 5.0 or longer.
@@ -48,7 +48,7 @@ Making money at honest fills (paper): Horse racing +£120 in 8 d (182 bets, each
 
 **Tennis** · desk: MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down); 1 loser(s) reported bare (what was tried, what it became)
 - one-second days: 22 (from 2026-12-04)
-- outside data paired: singles 93%, doubles 32%
+- outside data paired: singles 94%, doubles 33%
 - fair price / signal: calibrated: tennis beats 1/level 68/worse 7
 - honest tests, last 7 days: 0
 - plans on paper: 1 frozen on the trader (1 waiting: engine not built)
@@ -163,7 +163,7 @@ Making money at honest fills (paper): Horse racing +£120 in 8 d (182 bets, each
 - next attempt due: 2026-12-25 (RD-RUGBY)
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-26
 
-**Ice hockey** · desk: Ice hockey: nothing live, worth £0; resting our own offer after a hockey price jump was tested at honest fills today and loses (about £20 per £100 on the side that gives back) because a quarter of jumps keep running past the 5-second bet delay, so the next test rests the offer beyond the jump instead (due 26 Dec).
+**Ice hockey** · desk: Ice hockey: nothing live, worth £0. Today I timed NHL goals to the second on the price for the first time; a shots-and-power-play reading only knows what the price learns within 2 minutes, so it has no edge. The team ahead drifting up held at every delay, and that is tested next (by 29 Dec).
 - one-second days: 0; fixtures only (300 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
@@ -171,9 +171,9 @@ Making money at honest fills (paper): Horse racing +£120 in 8 d (182 bets, each
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - money at honest fills (paper, flat, each bet once): none: no counted paper trades
-- days since anyone worked on it: 3 (2026-12-22, desk report) **STALE**
+- days since anyone worked on it: 0 (2026-12-25, desk report)
 - ideas open: 3 (ideas/ice_hockey.md)
-- next attempt due: 2026-12-25 (RD-ICEHOCKEY)
+- next attempt due: 2026-12-26 (IH-01)
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-25
 
 **Boxing and MMA** · desk: Boxing and MMA, 24 Dec 2026: nothing live, £0 a month. Today I fixed the exact test for tonight's boxing card in writing before a single price is recorded. It asks whether the method-of-victory book trails the fight-result book with real money waiting, and it gets judged once on 25 Dec.
@@ -203,7 +203,7 @@ Making money at honest fills (paper): Horse racing +£120 in 8 d (182 bets, each
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-27
 
 **Esports** · desk: Esports: nothing live, £0 a month. No esports match is listed on Betfair, Smarkets or Matchbook today (23 Dec), so nothing can be traded until the January events (about 15 Jan 2027). Best lead is unchanged: after a CS2 map ends, the map winner won 17 of 20 matches when the price said 13.3 (+27 per £100 held, at honest fills, still inside luck). (Must-haves: no goal signal, the map score takes its place; no fair price used, none built for esports yet, so the test is against the market's own price; no lay at 5.0+ and no nightly re-test because nothing is live.)
-- one-second days: 0; fixtures only (87 in 30 d), no prices
+- one-second days: 0; fixtures only (85 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
