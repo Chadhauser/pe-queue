@@ -6,9 +6,9 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 
 **Bottom line (13:37 UK):** Cong An Ha Noi 4 Bac Ninh FC 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 1.24-0.40, the market's 1.64-0.48. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.26. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 3-1, it is 4-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 37 to 53 are void.
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:32 UK, minute 54)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:37 UK, minute 61)
 **Score:** Cong An Ha Noi 4 Bac Ninh FC 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**Goal signal:** no fresh reading for this game (newest 159 seconds old); the price says ? for the next 10 minutes.
+**Goal signal:** no fresh reading for this game (newest 72 seconds old); the price says ? for the next 10 minutes.
 **Fair price v market:** Cong An Ha Noi 100% v 99%, draw 0% v 2%, Bac Ninh FC 0% v 0%
 **Form:** the form book has no row for this game
 **Our expected goals:** Cong An Ha Noi 1.24, Bac Ninh FC 0.40 (score 4-1; the market's prices summed to 1.64 and 0.48 over the same minutes)
@@ -18,15 +18,19 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.26.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 52' 41% v ? (4-1); 53' 41% v ?; 54' ? v ? goal pending
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 56' ? v ? (4-1) goal pending; 57' ? v ? goal pending; 59' ? v ? goal pending; 60' ? v ? goal pending; 61' ? v ? goal pending
 - EACH GAME 923 (trade model, paper, on watch): watching.
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 54 (Betfair clock, now); score 4-1 (Betfair's settled goal lines and Correct Score); reading NAN (goal signal, 159 s old).
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 61 (Betfair clock, now); score 4-1 (Betfair's settled goal lines and Correct Score); reading NAN (goal signal, 72 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): no reading (no near goals line on the stream).
-- OTHER MARKETS (910): the price says - for a goal in 5 min; money 0.0x this game's normal over 5 min.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 17%, level with the price's - (old signal -); next 5 min 9% v the price's -. Inputs held 69/190, read 14 s ago.
+- GOAL SIGNAL EVERY SECOND (910): the one-second stream for this game is 50 s old: no per-second reading (the minute signal still stands).
+- OTHER MARKETS (910): no reading (it needs the one-second stream).
+- GOAL SIGNAL v2 (921): goal in the next 10 min 19%, level with the price's - (old signal -); next 5 min 9% v the price's -. Inputs held 69/190, read 14 s ago.
 - (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:32 UK, minute 54)
+**Score:** Cong An Ha Noi 4 Bac Ninh FC 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**Goal signal:** no fresh reading for this game (newest 159 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Cong An Ha Noi 100% v 99%, draw 0% v 2%, Bac Ninh FC 0% v 0%
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (13:27 UK, minute 51)
 **Score:** Cong An Ha Noi 4 Bac Ninh FC 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
