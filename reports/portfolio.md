@@ -1,11 +1,11 @@
 **No work in 3+ days: American football (6 d), Baseball (6 d), Rugby (union and league) (6 d).** **Idea cards past their date: FB-01 (Football), FB-03 (Football), FB-04 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-10 (Football), FB-12 (Football), FB-13 (Football), FB-14 (Football), FB-15 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-23 (Football), FB-24 (Football), FB-28 (Football), FB-29 (Football), FB-30 (Football), FB-32 (Football), FB-33 (Football), FB-34 (Football), TD-D013 (Football), FB-37 (Football), FB-38 (Football), FB-39 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football), FB-L874-BackOver25At65When11 (Football), TD-D001 (Horse racing), RC-10 (Horse racing), RC-SIG877 (Horse racing).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Fri 25 Dec 2026 13:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Fri 25 Dec 2026 14:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,134.00 (from £1,000 on 2026-12-16), settled bets only, each once.
 
-Making money at honest fills (paper): Horse racing +£120 in 8 d (182 bets, each once; not a monthly rate: under 20 days). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
+Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each once; not a monthly rate: under 20 days). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
 **Football** · desk: Football, 25 Dec 2026: nothing live for real money (£0; paper -£1,371 a month (not a monthly rate: under 20 days of record) at honest fills, per the portfolio page); the half-time drift (back the Under at the current score at minute 40-44, out at half-time) made +5.6 per £100 on 52 newer games whatever our fair price said, so the clock is the edge, not the reading, and staking by the readings added nothing.
 - one-second days: 22 (from 2026-12-04)
@@ -27,7 +27,7 @@ Making money at honest fills (paper): Horse racing +£120 in 8 d (182 bets, each
 - honest tests, last 7 days: 0
 - plans on paper: 4 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 178 of 30 on 7 days (Racing In-Running Place Lag)
-- money at honest fills (paper, flat, each bet once): +£120 in 8 d (182 bets, each once; not a monthly rate: under 20 days)
+- money at honest fills (paper, flat, each bet once): +£120 in 9 d (182 bets, each once; not a monthly rate: under 20 days)
 - days since anyone worked on it: 0 (2026-12-25, desk report)
 - ideas open: 19 (ideas/racing.md)
 - next attempt due: 2026-12-24 (TD-D001) **PAST ITS DATE: TD-D001, RC-10, RC-SIG877**
