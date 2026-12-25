@@ -4,31 +4,41 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:35 UK):** Al-Ittifaq Maqaba 0 Aali Club 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.29-0.55, the market's 1.64-0.74. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£11.85. Both ways now: goal side on.
+**Bottom line (16:37 UK):** Al-Ittifaq Maqaba 0 Aali Club 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.31-0.56, the market's 1.67-0.75. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£18.41. Both ways now: no trade: the price is fair.
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 1.5 goals: in 1.86, out 1.99, -£6.56 (reading turned) (16:37 UK, minute 77)
+**Score:** Al-Ittifaq Maqaba 0 Aali Club 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 26% (the price says 32%); Al-Ittifaq Maqaba normal 21% (price 23%); Aali Club quiet 5% (price 9%). Reading 51 seconds old.
+**Fair price v market:** Al-Ittifaq Maqaba 4% v 7%, draw 21% v 29%, Aali Club 75% v 63%; over 1.5 goals 36% v 48%
+**Form:** the form book has no row for this game
+**Our expected goals:** Al-Ittifaq Maqaba 1.31, Aali Club 0.56 (score 0-1; the market's prices summed to 1.67 and 0.75 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.55.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of over 1.5 goals: in 1.86, out 1.99, -£6.56 (reading turned). Game total -£18.41.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.54 a minute over the last 5 (16 ticks, 2.36 to 2.04); a goal would have cost -£50.00. The goal side lost £1.21 a minute in drift; a goal would have paid +£36.75. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 25 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.59 a minute over the last 5 (7 ticks, 1.23 to 1.16); a goal would have cost -£19.85. The goal side lost £2.69 a minute in drift; a goal would have paid +£91.35. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 24 times in 100; the market says 34%; we say 26%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 77' 26% v 34% (0-1)
+- EACH GAME 923 (trade model, paper, on watch): watching.
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 170 of 276 games agreed, holding). Facts: minute 77 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 51 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 20%, BELOW the honest price's 29% (score feed 2 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 15% v the price's 16%; Over 4.5 drifted 4 ticks in 2 min; near line Over 1.5 -6 ticks; money 1.9x this game's normal over 5 min; correct score 0-1 -9 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+- GOAL SIGNAL v2 (921): goal in the next 10 min 21%, BELOW the price's 29% (old signal 26%); next 5 min 12% v the price's 16%. Inputs held 156/190, read 9 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: BOTH WAYS goal side on -> no trade: the price is fair (16:36 UK, minute 77)
+**Score:** Al-Ittifaq Maqaba 0 Aali Club 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total high 26% (the price says 34%); Al-Ittifaq Maqaba normal 21% (price 24%); Aali Club quiet 5% (price 10%). Reading 10 seconds old.
+**Fair price v market:** Al-Ittifaq Maqaba 4% v 8%, draw 21% v 30%, Aali Club 75% v 61%; over 1.5 goals 36% v 51%
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 1.5 goals at 1.86 (16:33 UK, minute 74)
 **Score:** Al-Ittifaq Maqaba 0 Aali Club 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total normal 28% (the price says 32%); Al-Ittifaq Maqaba normal 22% (price 23%); Aali Club quiet 6% (price 9%). Reading 33 seconds old.
 **Fair price v market:** Al-Ittifaq Maqaba 5% v 9%, draw 23% v 30%, Aali Club 72% v 60%; over 1.5 goals 41% v 52%
-**Form:** the form book has no row for this game
-**Our expected goals:** Al-Ittifaq Maqaba 1.24, Aali Club 0.54 (score 0-1; the market's prices summed to 1.58 and 0.72 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.55.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** rested an offer to back over 1.5 goals at 1.86, £50.00; matched £50.00 backing over 1.5 goals at 1.86 (resting offer); open now -£1.81 at the real price. Game total -£11.85.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.53 a minute over the last 5 (17 ticks, 2.52 to 2.18); a goal would have cost -£50.00. The goal side lost £0.97 a minute in drift; a goal would have paid +£33.32. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 23 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.66 a minute over the last 5 (8 ticks, 1.27 to 1.19); a goal would have cost -£20.87. The goal side lost £2.03 a minute in drift; a goal would have paid +£85.35. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 19 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 33%; we say 28%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 74' 28% v 33% (0-1)
-- EACH GAME 923 (trade model, paper, on watch): watching.
-- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 74 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 33 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 26%, level with the honest price's 29% (score feed 44 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 16% v the price's 16%; money 1.7x this game's normal over 5 min.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 23%, BELOW the price's 29% (old signal 26%); next 5 min 12% v the price's 16%. Inputs held 152/190, read 11 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> goal side on (16:33 UK, minute 74)
 **Score:** Al-Ittifaq Maqaba 0 Aali Club 1 (confirmed by Betfair's Correct Score and its goal-line markets)
