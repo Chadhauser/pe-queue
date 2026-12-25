@@ -1,6 +1,6 @@
 # Dry trades today, 2026-12-25 (PAPER ONLY, nothing placed)
 
-**Day's paper total, 09:02 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 1 live, 1 about to start, 0 finished, 51 still to come.
+**Day's paper total, 09:04 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 1 live, 1 about to start, 0 finished, 51 still to come.
 
 Trader's own record today (football, settled, each trade once, 0 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,134.00 from £1,000 on 2026-12-16.
 
@@ -8,7 +8,7 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **PWD Sports Club 0-0 Bashundhara Kings**, 32'. Expected goals ours 1.25 v market 1.25 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pwd_sports_club_v_bashundhara_kings.md)
+- **PWD Sports Club 0-0 Bashundhara Kings**, 34'. Expected goals ours 1.33 v market 1.34 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pwd_sports_club_v_bashundhara_kings.md)
 
 ## Starting
 
@@ -20,4 +20,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: TT TT II Ninh Bình U19 v PVF CAND U19 (only £383 matched at kick-off (floor £2,000)); Wofoo Tai Po v Eastern AA (only £1,323 matched at kick-off (floor £2,000)); Mohammedan Dhaka v Chattogram City (only £1,125 matched at kick-off (floor £2,000)); TP Ho Chi Minh FC U19 v Dak Lak U19 (only £101 matched at kick-off (floor £2,000)); Dhaka Wanderers Club v Bangladesh Police (only £22 matched at kick-off (floor £2,000))
 
-_Rebuilt 09:02:57 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 09:04:49 UK on a change in any game. Plans and readings alone are kept apart and never added._
