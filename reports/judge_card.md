@@ -1,12 +1,12 @@
-# Judgement card (rule 832, JUDGE v1, PAPER), 25 Dec 2026 16:41 UTC
+# Judgement card (rule 832, JUDGE v1, PAPER), 25 Dec 2026 17:12 UTC
 
-**Judgement today:** 3850 readings, 313 verdicts other than NOTHING; bets 67 placed, 4 open, 63 settled, £-83.77 so far (stake £10 paper).
+**Judgement today:** 3976 readings, 315 verdicts other than NOTHING; bets 68 placed, 3 open, 65 settled, £-82.32 so far (stake £10 paper).
 
 GAP = our fair chance of the next goal line minus the market's (+ = Over too long). SIGNAL = live goal signal v3 (band, chance of a goal above normal). FORM = form book v the price (+ = more goals than priced). Thresholds 0.03 / 0.05 / 0.05 (rule 827). Rules: /root/pe-judge/RULES.md
 
 | Match | Min | Score | Line | Gap | Signal | Form | Draw gap | Goals verdict | Draw verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| Al-Ittifaq Maqaba v Aali Club | 82 | 0-1 | o15 | n/a (goal in the last minute) | HIGH +0.09 | n/a (none) | n/a | **NOTHING** only signal says over | not level |
-| Port City FC v Swedru All Blacks FC | 81 | 1-0 | o15 | n/a (no fresh match odds) | NORMAL -0.01 | n/a (none) | n/a | **NOTHING** no reading points anywhere | not level |
-| Manama Club v Al Najma (BRN) | 79 | 5-2 | - | n/a (no fresh match odds) | NaN n/a | n/a (none) | n/a | **NOTHING** no reading points anywhere | not level |
-| Baish v Al Safa | 12 | 2-1 | o35 | n/a (match odds disagree with score) | NORMAL +0.03 | n/a (none) | n/a | **NOTHING** no reading points anywhere | not level |
+| Al-Nasr v Fanja | 66 | 0-0 | o05 | -0.045 | LOW -0.08 | n/a (none) | +0.027 | **ENTER** JUDGE-2 back Under 0.5 Goals @ 2.0: gap+signal agree, under | **NOTHING** only signal says back draw |
+| Kawkab Marrakech v FUS Rabat | 48 | 0-0 | o05 | n/a (no kick-off prices) | NORMAL -0.07 | n/a (none) | n/a | **NOTHING** no reading points anywhere | **NOTHING** no reading points anywhere |
+| Baish v Al Safa | 32 | 2-2 | o45 | -0.016 | HIGH +0.08 | n/a (none) | -0.004 | **NOTHING** only signal says over | **NOTHING** only signal says lay draw |
+| AS Douanes v ASC Police | 11 | 0-0 | o05 | n/a (no fresh match odds) | NORMAL +0.01 | n/a (none) | n/a | **NOTHING** no reading points anywhere | **NOTHING** no reading points anywhere |
