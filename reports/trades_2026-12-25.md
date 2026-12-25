@@ -11,18 +11,18 @@
 - 784 draw offer: judgement only. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; frozen 7 Dec; judged once at ~180 orders from 7 Dec (about 14 Dec); not on paper
 - Quiet-call trade: -. **New gate (33):** honest past replay: none; live honest paper: 0 of 30, days 0 of 5; no clear honest replay, so it still needs the full 100: 0 of 100; date to 30 on 5 days: no rate yet (counts only once a replay clears) / date to 100: no rate yet; joins when built
 
-Search book: 4 rules on paper, 3 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
+Search book: 4 rules on paper, 4 settled today; 0 promoted to the shortlist so far. Every order is stamped with goal signal, fair price, form and the match now (gate 800).
 
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | football | 07:55 | Wofoo Tai Po v Eastern AA | Under 1.5 Goals | back | taken | 5.10 | £11.58 | won | +£4.18 | 67483 | trade | none \| - \| - |
 | football | 08:30 | Wofoo Tai Po v Eastern AA | Under 2.5 Goals | back | taken | 1.18 | £50.00 | won | +£8.82 | 924 | bet | NORMAL 26% (27s) \| +0.1 \| - |
 | football | 09:26 | PWD Sports Club v Bashundhara Kings | Under 1.5 Goals | back | taken | 9.00 | £5.08 | won | +£21.91 | 67483 | trade | none \| - \| - |
-| football | 10:56 | AS Nordia Jerusalem v Sderot FC | Under 1.5 Goals | back | taken | 5.90 | £30.18 | open | - | 67483 | trade | none \| - \| - |
+| football | 10:56 | AS Nordia Jerusalem v Sderot FC | Under 1.5 Goals | back | taken | 5.90 | £30.18 | lost | -£30.18 | 67483 | trade | none \| - \| - |
 
-Today's total: +£34.92 on 3 settled of 4 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
-Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today +£26.10, bank now £1,443.52, skipped 2,875.
-Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£34.92 on 3 settled, £67 staked (+52.4 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,091.12 on 5,060 settled, £158,745 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
+Today's total: +£4.74 on 4 settled of 4 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
+Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£2.77, bank now £1,414.64, skipped 2,875.
+Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today +£4.74 on 4 settled, £97 staked (+4.9 per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,121.30 on 5,061 settled, £158,775 staked (-7.6 per £100). [790: a total of 156 losing rules, not one rule: 143 have a clinic row (reports/clinic_779.md), 13 clinic pending, due 21 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]
 
-Search book day figure (body only, order 801): +£34.92 on 3 settled bets, each bet once.
+Search book day figure (body only, order 801): +£4.74 on 4 settled bets, each bet once.
 **The machine (WATCH-1 v1): stopped 10 Dec 2026 (job 808): the price already knows what the goal signal knows.** Its records are kept: 0 paper trades on 2026-12-25; 223 since it started, 223 settled.
