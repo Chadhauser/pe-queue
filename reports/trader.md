@@ -1,8 +1,8 @@
-# The trader (paper) - Thu 24 Dec 2026 17:46 UTC
+# The trader (paper) - Fri 25 Dec 2026 04:26 UTC
 
-Paper bank £1,134.00 (from £1,000 on 2026-12-16; today -£1.41; 303 ledger lines, each bet counted once; ledger bank/ledger.csv). Self-check: bank = start + sum of ledger: reconciled to the penny at 17:46 UTC.
+Paper bank £1,134.00 (from £1,000 on 2026-12-16; today +£0.00; 304 ledger lines, each bet counted once; ledger bank/ledger.csv). Self-check: bank = start + sum of ledger: reconciled to the penny at 04:26 UTC.
 
-## Football, game by game (Thu 24 Dec 06:30 to Thu 24 Dec 17:46 UTC)
+## Football, game by game (Thu 24 Dec 06:30 to Fri 25 Dec 04:26 UTC)
 **Keciorengucu v Kocaelispor**: +£0.00 at £50 a trade, bank £0 (paper on watch) (1 trade)
 - Reading: 25' at 0-2: goal in the next 10 minutes 27%, the price needed 17% (busier than priced); our fair chance of another goal 97% v the market's 91%. Did: backed Over 2.5 goals at 1.1, exit due but never matched; settled by the result. Result: +£0.00
 **Al-Jazeera v Al Arabi (JOR)**: +£0.51 at £50 a trade, bank £0 (paper on watch) (1 trade)
@@ -18,9 +18,36 @@ Paper bank £1,134.00 (from £1,000 on 2026-12-16; today -£1.41; 303 ledger lin
 - Reading: 72' at 1-2: goal in the next 10 minutes 28%, the price needed 34% (quieter than priced); our fair chance of another goal 46% v the market's 55%. Did: backed Under 3.5 goals at 2.22, out at 2.14 after 1 min (the reading turned). Result: +£0.06
 **AS SONABEL v AS Douanes Ouagadougou**: -£0.11 at £50 a trade, bank £0 (paper on watch) (1 trade)
 - Reading: 49' at 1-0: goal in the next 10 minutes 20%, the price needed 12% (busier than priced); our fair chance of another goal 56% v the market's 51%. Did: Over 1.5 goals side as a lay of Under 1.5 at 2.02, out at 1.86 after under a minute (the reading turned). Result: -£0.11
-**Total: 5 games, 10 trades (each bet once), -£160.89 at £50 a trade, 2 of 5 games up; the paper bank moved -£1.41** (only counted plans move it).
+**Trabzonspor v Sebat Genclik Spor**: +£101.30 at £50 a trade, bank £0 (paper on watch) (2 trades)
+- Reading: 37' at 2-0: goal in the next 10 minutes 39%, the price needed 33% (busier than priced); our fair chance of another goal 99% v the market's 96%. Did: backed Over 2.5 goals at 1.05, out at 1.06 after under a minute (the reading turned). Result: -£0.13
+- Reading: no reading (a clock-and-score trade). Did: clock rule: back Over next line at 3.07, held to the result. Result: +£101.43
+**Besiktas v Eskisehirspor**: +£14.47 at £50 a trade, bank +£0.00 (6 trades)
+- Reading: no reading (a clock-and-score trade). Did: clock rule: back Over 1.5 Goals at 1.06, out at 1.06 after 4 min (goal pending). Result: +£0.00 (bank +£0.00)
+- Reading: 61' at 2-0: goal in the next 10 minutes 39%, the price needed 48% (quieter than priced); our fair chance of another goal 63% v the market's 88%. Did: Under 2.5 goals side as a lay of Over 2.5 at 1.13, out at 1.13 after under a minute (the reading turned: no fresh reading). Result: +£0.00
+- Reading: 68' at 2-0: goal in the next 10 minutes 37%, the price needed 49% (quieter than priced); our fair chance of another goal 54% v the market's 81%. Did: Under 2.5 goals side as a lay of Over 2.5 at 1.23, the goal settled the line after 3 min. Result: -£0.64
+- Reading: no reading (a clock-and-score trade). Did: clock rule: back Over next line at 1.58, held to the result. Result: +£14.21
+- Reading: 78' at 3-0: goal in the next 10 minutes 38%, the price needed 42% (quieter than priced); our fair chance of another goal 38% v the market's 63%. Did: backed Under 3.5 goals at 2.74, out at 2.72 after under a minute (the reading turned). Result: +£0.36
+- Reading: 78' at 3-0: goal in the next 10 minutes 38%, the price needed 42% (quieter than priced); our fair chance of another goal 38% v the market's 63%. Did: Under 3.5 goals side as a lay of Over 3.5 at 1.57, out at 1.58 after under a minute (the reading turned). Result: +£0.54
+**Petrojet v Modern Sport FC**: +£14.93 at £50 a trade, bank £0 (paper on watch) (6 trades)
+- Reading: 45' at 0-1: goal in the next 10 minutes 3%, the price needed 14% (quieter than priced); our fair chance of another goal 67% v the market's 72%. Did: Under 1.5 goals side as a lay of Over 1.5 at 1.39, out at 1.36 after 9 min (the reading turned: no fresh reading). Result: -£0.35
+- Reading: 55' at 0-1: goal in the next 10 minutes 14%, the price needed 19% (quieter than priced); our fair chance of another goal 61% v the market's 64%. Did: backed Under 1.5 goals at 2.82, out at 2.82 after under a minute (the reading turned). Result: +£0.00
+- Reading: 61' at 0-1: goal in the next 10 minutes 14%, the price needed 20% (quieter than priced); our fair chance of another goal 54% v the market's 59%. Did: backed Under 1.5 goals at 2.46, out at 2.37 after 6 min (the reading turned). Result: +£0.25
+- Reading: 73' at 0-1: goal in the next 10 minutes 14%, the price needed 38% (quieter than priced); our fair chance of another goal 38% v the market's 45%. Did: backed Under 1.5 goals at 1.82, out at 1.72 after 2 min (target: worth +£2.55 after commission). Result: +£2.84
+- Reading: 73' at 0-1: goal in the next 10 minutes 14%, the price needed 38% (quieter than priced); our fair chance of another goal 38% v the market's 45%. Did: Under 1.5 goals side as a back of Under 1.5 at 1.82, out at 1.54 after 8 min (the reading turned: no fresh reading). Result: +£8.91
+- Reading: 76' at 0-1: goal in the next 10 minutes 16%, the price needed 29% (quieter than priced); our fair chance of another goal 34% v the market's 42%. Did: backed Under 1.5 goals at 1.74, out at 1.58 after 3 min (target: worth +£3.28 after commission). Result: +£3.28
+**Ceramica Cleopatra v Al Ahly Cairo**: +£1.94 at £50 a trade, bank £0 (paper on watch) (4 trades)
+- Reading: 62' at 2-1: goal in the next 10 minutes 25%, the price needed 35% (quieter than priced); our fair chance of another goal 57% v the market's 68%. Did: backed Under 3.5 goals at 3.1, out at 3.05 after 1 min (the reading turned). Result: +£0.80
+- Reading: 62' at 2-1: goal in the next 10 minutes 25%, the price needed 35% (quieter than priced); our fair chance of another goal 57% v the market's 68%. Did: Under 3.5 goals side as a lay of Over 3.5 at 1.47, out at 1.48 after 1 min (the reading turned). Result: +£0.25
+- Reading: 67' at 2-1: goal in the next 10 minutes 25%, the price needed 29% (quieter than priced); our fair chance of another goal 51% v the market's 63%. Did: backed Under 3.5 goals at 2.68, out at 2.6 after 1 min (the reading turned). Result: +£0.67
+- Reading: 67' at 2-1: goal in the next 10 minutes 25%, the price needed 29% (quieter than priced); our fair chance of another goal 51% v the market's 63%. Did: Under 3.5 goals side as a lay of Over 3.5 at 1.59, out at 1.62 after under a minute (the reading turned). Result: +£0.22
+**Molynes United FC v Chapelton**: +£9.13 at £50 a trade, bank £0 (paper on watch) (2 trades)
+- Reading: 63' at 2-2: goal in the next 10 minutes 35%, the price needed 54% (quieter than priced); our fair chance of another goal 64% v the market's 78%. Did: Under 4.5 goals side as a lay of Over 4.5 at 1.28, out at 1.33 after 3 min (the reading turned). Result: +£6.58
+- Reading: 63' at 2-2: goal in the next 10 minutes 35%, the price needed 54% (quieter than priced); our fair chance of another goal 64% v the market's 78%. Did: backed Under 4.5 goals at 4.6, out at 4.1 after 2 min (target: worth +£2.55 after commission). Result: +£2.55
+**Racing United FC v Mount Pleasant FC**: +£3.95 at £50 a trade, bank £0 (paper on watch) (1 trade)
+- Reading: 70' at 0-2: goal in the next 10 minutes 22%, the price needed 27% (quieter than priced); our fair chance of another goal 41% v the market's 58%. Did: Under 2.5 goals side as a lay of Over 2.5 at 1.7, out at 1.8 after 3 min (the reading turned). Result: +£3.95
+**Total: 11 games, 31 trades (each bet once), -£15.17 at £50 a trade, 8 of 11 games up; the paper bank moved -£1.41** (only counted plans move it).
 
-Caps (rule 39): worst trade £11.34 (1% of the £1,134.00 bank), game £22.68, day £34.06; day so far -£1.41 of -£34.06. Plans moved to watch last night: Half-Time 0-0 Over 0.5 and 1.5, Half-Time 1-1 Home Favourite Over 2.5 (10k floor), Half-Time 0-0 Over 0.5 and 1.5 (10k floor).
+Caps (rule 39): worst trade £11.34 (1% of the £1,134.00 bank), game £22.68, day £34.02; day so far +£0.00 of -£34.02. Plans moved to watch last night: Half-Time 0-0 Over 0.5 and 1.5, Half-Time 1-1 Home Favourite Over 2.5 (10k floor), Half-Time 0-0 Over 0.5 and 1.5 (10k floor).
 
 moved last night (2026-12-24 07:58 UTC):
 - Half-Time 0-0 Over 0.5 and 1.5: COUNTED -> WATCH (long history loses beyond luck: long history a_HT00_over0.5 back 18,031 games 2019-2026, £-0.92 a game at £50 (luck line ±£0.42), halves £-1.17 / £-0.66: loses beyond luck (the Over 0.5 half of the plan; tier 3 holds no Over 1.5 row at half-time); 24 trades, £+92.76)
@@ -31,57 +58,55 @@ moved last night (2026-12-24 07:58 UTC):
 
 ## Football, traded on the reading (rule 42: the reading-led book first; clock-and-score plans below it)
 The reading-led plan reads every game every second (goal signal, fair price v the market, the score from Betfair's own goal lines) and gets in and out on what the reading says at that second, both ways: Under when the game is quieter than the price allows, Over when busier. Two shapes, same reading, each on watch with its own record: 872 leaves at +£2.50 on £50 or when the reading turns (1-2 minutes); Hold (919, from 24 Dec) stays in while the reading says so and leaves when it turns, when the price reaches our fair price or after 10 match minutes. Rule 38 and 39 bind.
-- **Reading Led 872, score from the goal lines (the traded form)**: 25 settled trades since 23 Dec, -£31.73 at £50 flat (-£1.27 a trade), 56% won. Now: 81 games being read, 0 position(s) open; 60 goal pending or suspended, 20 reading: no trade (the price is fair or no reading), 1 standing aside: more than 4 goals: no line recorde.
+- **Reading Led 872, score from the goal lines (the traded form)**: 34 settled trades since 23 Dec, -£21.11 at £50 flat (-£0.62 a trade), 62% won. Now: 73 games being read, 0 position(s) open; 63 goal pending or suspended, 9 reading: no trade (the price is fair or no reading), 1 standing aside: more than 4 goals: no line recorde.
   Last 24 hours:
-  - Al Ahli v Al Nassr | back under 3.5 goals at 79' (Z 28% v break-even 33%, fair 38% v market 48%) | in 1.93 | out 1.94 | 0.9 min | -£0.26 at £50 flat | why out: the reading turned; bank money -£0.06 on £11.53
-  - RSB Berkane v Widad Temara | back under 2.5 goals at 62' (Z 24% v break-even 32%, fair 53% v market 60%) | in 2.5 | out 2.36 | 1.4 min | +£2.91 at £50 flat | why out: target: worth +£2.91 after commission (r; bank money +£0.67 on £11.53
-  - RSB Berkane v Widad Temara | back under 2.5 goals at 65' (Z 23% v break-even 33%, fair 49% v market 54%) | in 2.18 | out 2.04 | 0.7 min | +£3.35 at £50 flat | why out: target: worth +£2.85 after commission (r; bank money +£0.77 on £11.53
-  - RSB Berkane v Widad Temara | back under 2.5 goals at 67' (Z 22% v break-even 35%, fair 47% v market 51%) | in 2.06 | out 2.1 | 0.6 min | -£0.95 at £50 flat | why out: the reading turned; bank money -£0.22 on £11.53
-  - Portimonense v Lusitania Futebol Clube | back under 0.5 goals at 42' (Z 12% v break-even 19%, fair 71% v market 76%) | in 4.3 | out 4.09 | 4.1 min | +£2.51 at £50 flat | why out: target: worth +£4.34 after commission (r; bank money +£0.31 on £6.14
-  - Smouha v Pyramids | back under 0.5 goals at 43' (Z 9% v break-even 18%, fair 66% v market 74%) | in 3.95 | out 3.7 | 2.9 min | +£0.78 at £8 flat | why out: the reading turned; bank money +£0.70 on £6.76
-  - Olympiakos v AEK Athens | back under 1.5 goals at 59' (Z 26% v break-even 33%, fair 62% v market 68%) | in 3.15 | out 2.96 | 2.2 min | +£3.15 at £50 flat | why out: target: worth +£2.80 after commission (r; bank money +£0.73 on £11.53
-  - Smouha v Pyramids | back under 0.5 goals at 56' (Z 22% v break-even 27%, fair 56% v market 63%) | in 2.7 | out 2.62 | 0.7 min | +£0.35 at £8 flat | why out: the reading turned; bank money +£0.49 on £11.53
-  - Smouha v Pyramids | back under 0.5 goals at 61' (Z 22% v break-even 31%, fair 51% v market 58%) | in 2.36 | out 2.38 | 1.8 min | -£0.25 at £50 flat | why out: the reading turned; bank money -£0.06 on £11.53
-  - Olympiakos v AEK Athens | back under 1.5 goals at 66' (Z 25% v break-even 32%, fair 54% v market 61%) | in 2.58 | out 2.58 | 1.5 min | +£0.00 at £50 flat | why out: the reading turned; bank money +£0.00 on £11.53
-  - Smouha v Pyramids | back under 0.5 goals at 64' (Z 21% v break-even 25%, fair 47% v market 54%) | in 2.2 | out 2.08 | 1.7 min | +£2.83 at £50 flat | why out: target: worth +£2.83 after commission (r; bank money +£0.65 on £11.53
-  - Portimonense v Lusitania Futebol Clube | back under 1.5 goals at 73' (Z 23% v break-even 30%, fair 40% v market 48%) | in 1.94 | out 1.88 | 2.0 min | +£1.56 at £50 flat | why out: the reading turned; bank money +£0.36 on £11.53
-  - Olympiakos v AEK Athens | back under 1.5 goals at 76' (Z 24% v break-even 33%, fair 38% v market 44%) | in 1.78 | out 1.69 | 1.0 min | +£2.61 at £50 flat | why out: target: worth +£2.61 after commission (r; bank money +£0.60 on £11.53
-  - Ayr v Morton | back under 0.5 goals at 62' (Z 27% v break-even 34%, fair 59% v market 68%) | in 3.1 | out 2.94 | 1.9 min | +£2.67 at £50 flat | why out: target: worth +£2.67 after commission (r; bank money +£0.62 on £11.53
-  - Ross Co v Montrose | back under 0.5 goals at 77' (Z 29% v break-even 35%, fair 50% v market 52%) | in 2.1 | out 2.06 | 1.2 min | +£0.95 at £50 flat | why out: the reading turned; bank money +£0.22 on £11.53
-  - Portmore Utd v Cavalier | back under 1.5 goals at 71' (Z 22% v break-even 31%, fair 45% v market 48%) | in 1.93 | out settled | 1.2 min | -£0.84 at £1 flat | why out: goal: the line settled at the goal (no e; bank money -£11.53 on £11.53
   - Keciorengucu v Kocaelispor | back over 2.5 goals at 25' (Z 27% v break-even 17%, fair 97% v market 91%) | in 1.1 | out settled | 0.4 min | +£0.00 at £0 flat | why out: the reading turned; bank money £0 (on watch)
   - Al-Jazeera v Al Arabi (JOR) | back under 1.5 goals at 45' (Z 6% v break-even 22%, fair 70% v market 79%) | in 4.9 | out 4.7 | 1.9 min | +£0.51 at £12 flat | why out: the reading turned; bank money +£0.47 on £11.35
   - Khaitan v Al Tadhamon | back under 3.5 goals at 72' (Z 28% v break-even 34%, fair 46% v market 55%) | in 2.22 | out 2.14 | 1.4 min | +£0.06 at £1 flat | why out: the reading turned; bank money +£0.06 on £1.30
-- **Reading Led Hold (919: the same reading, held up to 10 match minutes, no target; back our side or lay the other, the cheaper)**: 1 settled trades since 24 Dec, -£0.11 at £50 flat (-£0.11 a trade), 0% won. Now: 29 games being read, 0 position(s) open; 18 goal pending or suspended, 11 reading: no trade (the price is fair or no reading).
+  - Trabzonspor v Sebat Genclik Spor | back over 2.5 goals at 37' (Z 39% v break-even 33%, fair 99% v market 96%) | in 1.05 | out 1.06 | 0.1 min | -£0.13 at £14 flat | why out: the reading turned; bank money -£0.11 on £11.35
+  - Besiktas v Eskisehirspor | back under 3.5 goals at 78' (Z 38% v break-even 42%, fair 38% v market 63%) | in 2.74 | out 2.72 | 0.9 min | +£0.36 at £50 flat | why out: the reading turned; bank money +£0.08 on £11.34
+  - Petrojet v Modern Sport FC | back under 1.5 goals at 55' (Z 14% v break-even 19%, fair 61% v market 64%) | in 2.82 | out 2.82 | 0.8 min | +£0.00 at £28 flat | why out: the reading turned; bank money +£0.00 on £11.34
+  - Ceramica Cleopatra v Al Ahly Cairo | back under 3.5 goals at 62' (Z 25% v break-even 35%, fair 57% v market 68%) | in 3.1 | out 3.05 | 1.3 min | +£0.80 at £50 flat | why out: the reading turned; bank money +£0.18 on £11.34
+  - Petrojet v Modern Sport FC | back under 1.5 goals at 61' (Z 14% v break-even 20%, fair 54% v market 59%) | in 2.46 | out 2.37 | 5.9 min | +£0.25 at £5 flat | why out: the reading turned; bank money +£0.25 on £5.41
+  - Ceramica Cleopatra v Al Ahly Cairo | back under 3.5 goals at 67' (Z 25% v break-even 29%, fair 51% v market 63%) | in 2.68 | out 2.6 | 1.2 min | +£0.67 at £22 flat | why out: the reading turned; bank money +£0.34 on £11.34
+  - Petrojet v Modern Sport FC | back under 1.5 goals at 73' (Z 14% v break-even 38%, fair 38% v market 45%) | in 1.82 | out 1.72 | 2.0 min | +£2.84 at £50 flat | why out: target: worth +£2.55 after commission (r; bank money +£0.64 on £11.34
+  - Petrojet v Modern Sport FC | back under 1.5 goals at 76' (Z 16% v break-even 29%, fair 34% v market 42%) | in 1.74 | out 1.58 | 2.9 min | +£3.28 at £33 flat | why out: target: worth +£3.28 after commission (r; bank money +£1.12 on £11.34
+  - Molynes United FC v Chapelton | back under 4.5 goals at 63' (Z 35% v break-even 54%, fair 64% v market 78%) | in 4.6 | out 4.1 | 2.4 min | +£2.55 at £21 flat | why out: target: worth +£2.55 after commission (r; bank money +£1.36 on £11.34
+- **Reading Led Hold (919: the same reading, held up to 10 match minutes, no target; back our side or lay the other, the cheaper)**: 13 settled trades since 24 Dec, +£19.47 at £50 flat (+£1.50 a trade), 54% won. Now: 21 games being read, 0 position(s) open; 21 goal pending or suspended.
   Last 24 hours:
   - AS SONABEL v AS Douanes Ouagadougou | over 1.5 goals (lay Under 1.5) at 49' (Z 20% v break-even 12%, fair 56% v market 51%) | in 2.02 | out 1.86 | 0.6 min | -£0.11 on a £4 lay (worst case £50) | why out: the reading turned (goal signal back und; bank money -£0.11 on £3.53
-- **Reading Led 872, Correct Score every second (the strict form)**: 26 settled trades since 23 Dec, -£30.66 at £50 flat (-£1.18 a trade), 58% won. Now: 84 games being read, 0 position(s) open; 63 goal pending or suspended, 11 reading: no trade (the price is fair or no reading), 10 Correct Score not on the stream.
+  - Trabzonspor v Sebat Genclik Spor | back over 2.5 goals at 37' (Z 39% v break-even 33%, fair 99% v market 96%) | in 1.05 | out 1.06 | 0.1 min | -£0.13 at £14 flat | why out: the reading turned (goal signal back und; bank money -£0.11 on £11.35
+  - Besiktas v Eskisehirspor | under 2.5 goals (lay Over 2.5) at 61' (Z 39% v break-even 48%, fair 63% v market 88%) | in 1.13 | out 1.13 | 0.4 min | +£0.00 on a £200 lay (worst case £50) | why out: the reading turned: no fresh reading; bank money +£0.00 on £50.00
+  - Besiktas v Eskisehirspor | under 2.5 goals (lay Over 2.5) at 68' (Z 37% v break-even 49%, fair 54% v market 81%) | in 1.23 | out settled | 3.0 min | -£0.64 on a £3 lay (worst case £50) | why out: goal: the line settled at the goal (no e; bank money -£0.64 on £2.79
+  - Besiktas v Eskisehirspor | under 3.5 goals (lay Over 3.5) at 78' (Z 38% v break-even 42%, fair 38% v market 63%) | in 1.57 | out 1.58 | 0.8 min | +£0.54 on a £88 lay (worst case £50) | why out: the reading turned (goal signal back ove; bank money +£0.12 on £19.22
+  - Petrojet v Modern Sport FC | under 1.5 goals (lay Over 1.5) at 45' (Z 3% v break-even 14%, fair 67% v market 72%) | in 1.39 | out 1.36 | 9.2 min | -£0.35 on a £12 lay (worst case £50) | why out: the reading turned: no fresh reading; bank money -£0.35 on £11.81
+  - Petrojet v Modern Sport FC | back under 1.5 goals at 55' (Z 14% v break-even 19%, fair 61% v market 64%) | in 2.82 | out 2.82 | 0.8 min | +£0.00 at £28 flat | why out: the reading turned (goal signal back ove; bank money +£0.00 on £11.34
+  - Ceramica Cleopatra v Al Ahly Cairo | under 3.5 goals (lay Over 3.5) at 62' (Z 25% v break-even 35%, fair 57% v market 68%) | in 1.47 | out 1.48 | 1.3 min | +£0.25 on a £38 lay (worst case £50) | why out: the reading turned (goal signal back ove; bank money +£0.15 on £23.62
+  - Petrojet v Modern Sport FC | back under 1.5 goals at 61' (Z 14% v break-even 20%, fair 54% v market 59%) | in 2.46 | out 2.37 | 5.9 min | +£0.25 at £5 flat | why out: the reading turned (goal signal back ove; bank money +£0.25 on £5.41
+  - Ceramica Cleopatra v Al Ahly Cairo | under 3.5 goals (lay Over 3.5) at 67' (Z 25% v break-even 29%, fair 51% v market 63%) | in 1.59 | out 1.62 | 0.7 min | +£0.22 on a £10 lay (worst case £50) | why out: the reading turned (goal signal back ove; bank money +£0.22 on £9.89
+  - Petrojet v Modern Sport FC | back under 1.5 goals at 73' (Z 14% v break-even 38%, fair 38% v market 45%) | in 1.82 | out 1.54 | 7.9 min | +£8.91 at £50 flat | why out: the reading turned: no fresh reading; bank money +£2.02 on £11.34
+  - Molynes United FC v Chapelton | under 4.5 goals (lay Over 4.5) at 63' (Z 35% v break-even 54%, fair 64% v market 78%) | in 1.28 | out 1.33 | 2.8 min | +£6.58 on a £179 lay (worst case £50) | why out: the reading turned (goal signal back ove; bank money +£1.44 on £39.10
+  - Racing United FC v Mount Pleasant FC | under 2.5 goals (lay Over 2.5) at 70' (Z 22% v break-even 27%, fair 41% v market 58%) | in 1.7 | out 1.8 | 2.7 min | +£3.95 on a £71 lay (worst case £50) | why out: the reading turned (goal signal back ove; bank money +£0.86 on £15.53
+- **Reading Led 872, Correct Score every second (the strict form)**: 35 settled trades since 23 Dec, -£20.04 at £50 flat (-£0.57 a trade), 63% won. Now: 77 games being read, 0 position(s) open; 67 goal pending or suspended, 10 Correct Score not on the stream.
   Last 24 hours:
-  - Al Ahli v Al Nassr | back under 3.5 goals at 79' (Z 28% v break-even 33%, fair 38% v market 48%) | in 1.93 | out 1.94 | 0.9 min | -£0.26 at £50 flat | why out: the reading turned; bank money -£0.06 on £11.53
-  - RSB Berkane v Widad Temara | back under 2.5 goals at 62' (Z 24% v break-even 32%, fair 53% v market 60%) | in 2.5 | out 2.36 | 1.4 min | +£2.91 at £50 flat | why out: target: worth +£2.91 after commission (r; bank money +£0.67 on £11.53
-  - RSB Berkane v Widad Temara | back under 2.5 goals at 65' (Z 23% v break-even 33%, fair 49% v market 54%) | in 2.18 | out 2.04 | 0.7 min | +£3.35 at £50 flat | why out: target: worth +£2.85 after commission (r; bank money +£0.77 on £11.53
-  - RSB Berkane v Widad Temara | back under 2.5 goals at 67' (Z 22% v break-even 35%, fair 47% v market 51%) | in 2.06 | out 2.1 | 0.6 min | -£0.95 at £50 flat | why out: the reading turned; bank money -£0.22 on £11.53
-  - Portimonense v Lusitania Futebol Clube | back under 0.5 goals at 42' (Z 12% v break-even 19%, fair 71% v market 76%) | in 4.3 | out 4.09 | 4.1 min | +£2.51 at £50 flat | why out: target: worth +£4.34 after commission (r; bank money +£0.31 on £6.14
-  - Smouha v Pyramids | back under 0.5 goals at 43' (Z 9% v break-even 18%, fair 66% v market 74%) | in 3.95 | out 3.7 | 2.9 min | +£0.78 at £8 flat | why out: the reading turned; bank money +£0.70 on £6.76
-  - Olympiakos v AEK Athens | back under 1.5 goals at 59' (Z 26% v break-even 33%, fair 62% v market 68%) | in 3.15 | out 2.96 | 2.2 min | +£3.15 at £50 flat | why out: target: worth +£2.80 after commission (r; bank money +£0.73 on £11.53
-  - Smouha v Pyramids | back under 0.5 goals at 56' (Z 22% v break-even 27%, fair 56% v market 63%) | in 2.7 | out 2.62 | 0.7 min | +£0.35 at £8 flat | why out: the reading turned; bank money +£0.49 on £11.53
-  - Smouha v Pyramids | back under 0.5 goals at 61' (Z 22% v break-even 31%, fair 51% v market 58%) | in 2.36 | out 2.38 | 1.8 min | -£0.25 at £50 flat | why out: the reading turned; bank money -£0.06 on £11.53
-  - Olympiakos v AEK Athens | back under 1.5 goals at 66' (Z 25% v break-even 32%, fair 54% v market 61%) | in 2.58 | out 2.58 | 1.5 min | +£0.00 at £50 flat | why out: the reading turned; bank money +£0.00 on £11.53
-  - Smouha v Pyramids | back under 0.5 goals at 64' (Z 21% v break-even 25%, fair 47% v market 54%) | in 2.2 | out 2.08 | 1.7 min | +£2.83 at £50 flat | why out: target: worth +£2.83 after commission (r; bank money +£0.65 on £11.53
-  - Portimonense v Lusitania Futebol Clube | back under 1.5 goals at 73' (Z 23% v break-even 30%, fair 40% v market 48%) | in 1.94 | out 1.88 | 2.0 min | +£1.56 at £50 flat | why out: the reading turned; bank money +£0.36 on £11.53
-  - Olympiakos v AEK Athens | back under 1.5 goals at 76' (Z 24% v break-even 33%, fair 38% v market 44%) | in 1.78 | out 1.69 | 1.0 min | +£2.61 at £50 flat | why out: target: worth +£2.61 after commission (r; bank money +£0.60 on £11.53
-  - Ayr v Morton | back under 0.5 goals at 62' (Z 27% v break-even 34%, fair 59% v market 68%) | in 3.1 | out 2.94 | 1.9 min | +£2.67 at £50 flat | why out: target: worth +£2.67 after commission (r; bank money +£0.62 on £11.53
-  - Ross Co v Montrose | back under 0.5 goals at 77' (Z 29% v break-even 35%, fair 50% v market 52%) | in 2.1 | out 2.06 | 1.2 min | +£0.95 at £50 flat | why out: the reading turned; bank money +£0.22 on £11.53
-  - Portmore Utd v Cavalier | back under 1.5 goals at 71' (Z 22% v break-even 31%, fair 45% v market 48%) | in 1.93 | out settled | 1.2 min | -£0.84 at £1 flat | why out: goal: the line settled at the goal (no e; bank money -£11.53 on £11.53
   - Keciorengucu v Kocaelispor | back over 2.5 goals at 25' (Z 27% v break-even 17%, fair 97% v market 91%) | in 1.1 | out settled | 0.4 min | +£0.00 at £0 flat | why out: the reading turned; bank money £0 (on watch)
   - Al-Jazeera v Al Arabi (JOR) | back under 1.5 goals at 45' (Z 6% v break-even 22%, fair 70% v market 79%) | in 4.9 | out 4.7 | 1.9 min | +£0.51 at £12 flat | why out: the reading turned; bank money +£0.47 on £11.35
   - Khaitan v Al Tadhamon | back under 3.5 goals at 72' (Z 28% v break-even 34%, fair 46% v market 55%) | in 2.22 | out 2.14 | 1.4 min | +£0.06 at £1 flat | why out: the reading turned; bank money +£0.06 on £1.30
+  - Trabzonspor v Sebat Genclik Spor | back over 2.5 goals at 37' (Z 39% v break-even 33%, fair 99% v market 96%) | in 1.05 | out 1.06 | 0.1 min | -£0.13 at £14 flat | why out: the reading turned; bank money -£0.11 on £11.35
+  - Besiktas v Eskisehirspor | back under 3.5 goals at 78' (Z 38% v break-even 42%, fair 38% v market 63%) | in 2.74 | out 2.72 | 0.9 min | +£0.36 at £50 flat | why out: the reading turned; bank money +£0.08 on £11.34
+  - Petrojet v Modern Sport FC | back under 1.5 goals at 55' (Z 14% v break-even 19%, fair 61% v market 64%) | in 2.82 | out 2.82 | 0.8 min | +£0.00 at £28 flat | why out: the reading turned; bank money +£0.00 on £11.34
+  - Ceramica Cleopatra v Al Ahly Cairo | back under 3.5 goals at 62' (Z 25% v break-even 35%, fair 57% v market 68%) | in 3.1 | out 3.05 | 1.3 min | +£0.80 at £50 flat | why out: the reading turned; bank money +£0.18 on £11.34
+  - Petrojet v Modern Sport FC | back under 1.5 goals at 61' (Z 14% v break-even 20%, fair 54% v market 59%) | in 2.46 | out 2.37 | 5.9 min | +£0.25 at £5 flat | why out: the reading turned; bank money +£0.25 on £5.41
+  - Ceramica Cleopatra v Al Ahly Cairo | back under 3.5 goals at 67' (Z 25% v break-even 29%, fair 51% v market 63%) | in 2.68 | out 2.6 | 1.2 min | +£0.67 at £22 flat | why out: the reading turned; bank money +£0.34 on £11.34
+  - Petrojet v Modern Sport FC | back under 1.5 goals at 73' (Z 14% v break-even 38%, fair 38% v market 45%) | in 1.82 | out 1.72 | 2.0 min | +£2.84 at £50 flat | why out: target: worth +£2.55 after commission (r; bank money +£0.64 on £11.34
+  - Petrojet v Modern Sport FC | back under 1.5 goals at 76' (Z 16% v break-even 29%, fair 34% v market 42%) | in 1.74 | out 1.58 | 2.9 min | +£3.28 at £33 flat | why out: target: worth +£3.28 after commission (r; bank money +£1.12 on £11.34
+  - Molynes United FC v Chapelton | back under 4.5 goals at 63' (Z 35% v break-even 54%, fair 64% v market 78%) | in 4.6 | out 4.1 | 2.4 min | +£2.55 at £21 flat | why out: target: worth +£2.55 after commission (r; bank money +£1.36 on £11.34
 - Honest replay of 872 (same code on our one-second tape, honest fills, 2% commission): replay on the 1-second tape, honest fills, the 60 busiest games (by money matched before kick-off) of 2026-11-28, 2026-12-11, 2026-12-13: 36 trades in 24 games, -12.53 at £50 offers (luck ±55.76); -125/month at £50 and -276 uncapped, on 20 such games a day
 - Honest replay of Hold on the same games: 59 games (2026-11-28, 2026-12-11, 2026-12-13, SEEN days): 42 trades, -70.34 at £50 worst case (-1.67 a trade, luck ±130.92), 47.6% won; 872 on the same games 35 trades -12.52
 - Honest replay: running (read907_work/replay_summary.json not written yet).
 - Clock-and-score plans are the comparison, not the method: they follow below.
 
-Before the game shows anything: -£6.35 a game over 84 games (luck ±£5.10), 37% up, down and clear of luck | Waits for what the game does: +£1.90 a game over 229 games (luck ±£2.41), 68% up, up inside luck | Readings alone: no counted trades yet (the reading-led plans went on the book on watch on 23 Dec 2026, job 907: see the block above) (counted trades since 13 Dec, each once; job 885)
+Before the game shows anything: -£6.35 a game over 84 games (luck ±£5.10), 37% up, down and clear of luck | Waits for what the game does: +£1.90 a game over 230 games (luck ±£2.40), 68% up, up inside luck | Readings alone: no counted trades yet (the reading-led plans went on the book on watch on 23 Dec 2026, job 907: see the block above) (counted trades since 13 Dec, each once; job 885)
 
 Nightly Trading email: none needed last night (2026-12-24 03:40 UTC, trading not stopped).
 
@@ -92,31 +117,27 @@ At the plans' measuring stakes (not money; both racing copies listed): 1 counted
 - Staged First Goal: 1 today, -£4.14 at its measuring stake
 
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
-- Ross Co v Montrose | Staged First Goal | in 1.18 | out 3.05 | 80 min | -£10.07 | market would have taken £398 | exit retried: +£5.19 against the price just before the suspension | bank: stake £11.53, -£6.97
-- Ross Co v Montrose | Half-Time 0-0 Over 0.5 and 1.5 | in 1.32 | out held to the result (plan rule) | to the final whistle | -£50.00 | market would have taken £137 | bank: stake £11.53, -£11.53
-- Ross Co v Montrose | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.32 | out held to the result (plan rule) | to the final whistle | -£50.00 | market would have taken £137 | bank: not staked (same bet as Half-Time 0-0 Over 0.5 and 1.5 (each bet counted once))
 - Goztepe v Corum Belediyespor | Staged First Goal | in 1.41 | out 1.62 | 27 min | -£4.14 | market would have taken £209 | exit retried: -£8.24 against the price just before the suspension | bank: stake £11.35, -£1.41
+- Besiktas v Eskisehirspor | Staged First Goal | in 1.06 | out 1.06 | 4 min | +£0.00 | market would have taken £507 | bank: stake £11.34, +£0.00
 
 THE STACK, last 24 hours (per game: every plan's total, counted and watching apart; each trade once):
-- THE STACK, this game: Al Ahli v Al Nassr (2026-12-23): all plans -£0.26 (1 position); counted +£0.00 (0); watching -£0.26 (1, not counted)
-- THE STACK, this game: RSB Berkane v Widad Temara (2026-12-23): all plans +£5.31 (3 positions); counted +£0.00 (0); watching +£5.31 (3, not counted)
-- THE STACK, this game: Smouha v Pyramids (2026-12-23): all plans +£3.71 (4 positions); counted +£0.00 (0); watching +£3.71 (4, not counted)
-- THE STACK, this game: Portimonense v Lusitania Futebol Clube (2026-12-23): all plans +£4.07 (2 positions); counted +£0.00 (0); watching +£4.07 (2, not counted)
-- THE STACK, this game: Olympiakos v AEK Athens (2026-12-23): all plans +£12.37 (8 positions); counted +£0.00 (0); watching +£12.37 (8, not counted)
-- THE STACK, this game: Ayr v Morton (2026-12-23): all plans +£2.67 (1 position); counted +£0.00 (0); watching +£2.67 (1, not counted)
-- THE STACK, this game: Ross Co v Montrose (2026-12-23): all plans -£84.12 (4 positions); counted -£60.07 (2); watching -£24.05 (2, not counted)
-- THE STACK, this game: Portmore Utd v Cavalier (2026-12-23): all plans -£0.84 (1 position); counted +£0.00 (0); watching -£0.84 (1, not counted)
 - THE STACK, this game: Keciorengucu v Kocaelispor (2026-12-24): all plans +£0.00 (1 position); counted +£0.00 (0); watching +£0.00 (1, not counted)
 - THE STACK, this game: Al-Jazeera v Al Arabi (JOR) (2026-12-24): all plans +£0.51 (1 position); counted +£0.00 (0); watching +£0.51 (1, not counted)
 - THE STACK, this game: Goztepe v Corum Belediyespor (2026-12-24): all plans -£161.35 (6 positions); counted -£4.14 (1); watching -£157.21 (5, not counted)
 - THE STACK, this game: Khaitan v Al Tadhamon (2026-12-24): all plans +£0.06 (1 position); counted +£0.00 (0); watching +£0.06 (1, not counted)
 - THE STACK, this game: AS SONABEL v AS Douanes Ouagadougou (2026-12-24): all plans -£0.11 (1 position); counted +£0.00 (0); watching -£0.11 (1, not counted)
-THE STACK (frozen book, six legs, record from 20 Dec 2026): 51 games on 5 days of 30 on 5 for the gate; counted +£112.53 over 49 games (+£2.30 a game, 69% up); with watching legs -£22.98 (-£0.45 a game); worst game -£93.65; bank version (0.5% a leg) +£20.51.
+- THE STACK, this game: Trabzonspor v Sebat Genclik Spor (2026-12-24): all plans +£101.30 (2 positions); counted +£0.00 (0); watching +£101.30 (2, not counted)
+- THE STACK, this game: Besiktas v Eskisehirspor (2026-12-24): all plans +£14.47 (6 positions); counted +£0.00 (1); watching +£14.47 (5, not counted)
+- THE STACK, this game: Ceramica Cleopatra v Al Ahly Cairo (2026-12-24): all plans +£1.94 (4 positions); counted +£0.00 (0); watching +£1.94 (4, not counted)
+- THE STACK, this game: Petrojet v Modern Sport FC (2026-12-24): all plans +£14.93 (6 positions); counted +£0.00 (0); watching +£14.93 (6, not counted)
+- THE STACK, this game: Molynes United FC v Chapelton (2026-12-24): all plans +£9.13 (2 positions); counted +£0.00 (0); watching +£9.13 (2, not counted)
+- THE STACK, this game: Racing United FC v Mount Pleasant FC (2026-12-24): all plans +£3.95 (1 position); counted +£0.00 (0); watching +£3.95 (1, not counted)
+THE STACK (frozen book, six legs, record from 20 Dec 2026): 52 games on 5 days of 30 on 5 for the gate; counted +£112.53 over 50 games (+£2.25 a game, 68% up); with watching legs -£22.98 (-£0.44 a game); worst game -£93.65; bank version (0.5% a leg) +£20.49.
 
-LEARNING LOOP (874), Thu 24 Dec 04:45 UTC: 9 lessons, 2837 game-scores in all (33 new tonight); no new plan tonight (none cleared its luck line on unlocked games)
+LEARNING LOOP (874), Fri 25 Dec 00:10 UTC: 9 lessons, 2933 game-scores in all (101 new tonight); no new plan tonight (none cleared its luck line on unlocked games)
 
 Plans (trades of 100 | profit per game | win rate | worst loss):
-- Staged First Goal: 70 of 100 | +£1.44 a game | 56% | worst -£12.11 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 70 of 30, days 9 of 5; no clear honest replay, so it still needs the full 100: 70 of 100
+- Staged First Goal: 71 of 100 | +£1.42 a game | 55% | worst -£12.11 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 71 of 30, days 9 of 5; no clear honest replay, so it still needs the full 100: 71 of 100
 - Half-Time 0-2 Home Favourite Over 3.5: 1 of 100 | -£50.00 a game | 0% | worst -£50.00 | new gate (33): honest past replay: none; live honest paper: 1 of 30, days 1 of 5; no clear honest replay, so it still needs the full 100: 1 of 100
 - Half-Time 1-1 Home Favourite Over 2.5: 5 of 100 | -£1.77 a game | 80% | worst -£50.00 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 5 of 30, days 3 of 5; no clear honest replay, so it still needs the full 100: 5 of 100
 - Half-Time 0-0 Over 0.5 and 1.5: 24 of 100 | +£3.87 a game | 58% | worst -£50.00 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no halves, no golden-order check and no count of versions tried); live honest paper: 24 of 30, days 6 of 5; no clear honest replay, so it still needs the full 100: 24 of 100
@@ -146,40 +167,40 @@ New paper proof gate (849; Peter, 18 Dec 2026 05:26): a plan reaches Peter when 
 Trades a week, date to 30 (new gate) and date to 100 (forward once a plan has 7 days of counted trades; replay before that, never counted):
 | plan | now | trades a week | from | honest past replay | date to 30 on 5 days | date to 100 |
 |---|---|---|---|---|---|---|
-| Racing In-Running Place Lag | TRADING (178 counted) | 152.8 | forward, 178 in 8 days | clear | reached | reached |
+| Racing In-Running Place Lag | TRADING (178 counted) | 144.9 | forward, 178 in 9 days | clear | reached | reached |
 | Racing In-Running Place Lag, real speed | TRADING (79 counted) | - | no replay yet | none | no rate yet (counts only once a replay clears) | no rate yet |
-| Staged First Goal | TRADING (70 counted) | 61.9 | forward, 70 in 8 days | not clear | reached (counts only once a replay clears) | 28 Dec 2026 |
-| Under 1.5 Time Decay Scalp | TRADING (9 counted) | 8.0 | forward, 9 in 8 days | not clear | 12 Jan 2027 (counts only once a replay clears) | 14 Mar 2027 |
-| Back Favourite Out At 60 | WATCHING | 24.5 | tape replay 147 in 42 days | not clear | never while watching | never while watching |
-| Back Over 2.5 At 30 When 1-0 (waits for the game) | WATCHING | 7.5 | tape replay 45 in 42 days | not clear | never while watching | never while watching |
-| Back Over 2.5 At 65 When 1-1 | WATCHING | 2.3 | tape replay 14 in 42 days | not clear | never while watching | never while watching |
-| Back Over 2.5 Early Trade First Goal | WATCHING (69 counted) | 60.9 | forward, 69 in 8 days | not clear | never while watching | never while watching |
+| Staged First Goal | TRADING (71 counted) | 59.5 | forward, 71 in 8 days | not clear | reached (counts only once a replay clears) | 28 Dec 2026 |
+| Under 1.5 Time Decay Scalp | TRADING (9 counted) | 7.6 | forward, 9 in 8 days | not clear | 13 Jan 2027 (counts only once a replay clears) | 19 Mar 2027 |
+| Back Favourite Out At 60 | WATCHING | 24.3 | tape replay 149 in 43 days | not clear | never while watching | never while watching |
+| Back Over 2.5 At 30 When 1-0 (waits for the game) | WATCHING | 7.3 | tape replay 45 in 43 days | not clear | never while watching | never while watching |
+| Back Over 2.5 At 65 When 1-1 | WATCHING | 2.4 | tape replay 15 in 43 days | not clear | never while watching | never while watching |
+| Back Over 2.5 Early Trade First Goal | WATCHING (69 counted) | 57.7 | forward, 69 in 8 days | not clear | never while watching | never while watching |
 | Back The Away Outsider At 15 When 0-0 Home Favourite | WATCHING | - | no replay yet | none | never while watching | never while watching |
-| Back The Draw At 80 When 2-2 | WATCHING | 2.7 | tape replay 16 in 42 days | not clear | never while watching | never while watching |
-| Back The Home Favourite When It Leads 1-0 At 30 (waits for the game) | WATCHING | 9.3 | tape replay 56 in 42 days | not clear | never while watching | never while watching |
-| Half-Time 0-0 Over 0.5 and 1.5 | WATCHING (24 counted) | 20.3 | forward, 24 in 8 days | not clear | never while watching | never while watching |
-| Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | WATCHING (47 counted) | 39.7 | forward, 47 in 8 days | not clear | never while watching | never while watching |
+| Back The Draw At 80 When 2-2 | WATCHING | 2.6 | tape replay 16 in 43 days | not clear | never while watching | never while watching |
+| Back The Home Favourite When It Leads 1-0 At 30 (waits for the game) | WATCHING | 9.3 | tape replay 57 in 43 days | not clear | never while watching | never while watching |
+| Half-Time 0-0 Over 0.5 and 1.5 | WATCHING (24 counted) | 19.2 | forward, 24 in 9 days | not clear | never while watching | never while watching |
+| Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | WATCHING (47 counted) | 37.7 | forward, 47 in 9 days | not clear | never while watching | never while watching |
 | Half-Time 0-2 Home Favourite Over 3.5 | WATCHING (1 counted) | 0.0 | tape replay 0 in 43 days | none | never while watching | never while watching |
 | Half-Time 0-2 Home Favourite Over 3.5 (10k floor) | WATCHING (1 counted) | 0.0 | tape replay 0 in 43 days | none | never while watching | never while watching |
 | Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time) | WATCHING (1 counted) | - | no replay yet | none | never while watching | never while watching |
-| Half-Time 1-1 Home Favourite Over 2.5 | WATCHING (5 counted) | 4.4 | forward, 5 in 8 days | not clear | never while watching | never while watching |
-| Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | WATCHING (11 counted) | 9.7 | forward, 11 in 8 days | not clear | never while watching | never while watching |
-| Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | WATCHING (5 counted) | 4.4 | forward, 5 in 8 days | none | never while watching | never while watching |
-| Home Gains | WATCHING | 12.0 | tape replay 72 in 42 days | not clear | never while watching | never while watching |
-| Late Goal 78 | WATCHING | 27.5 | tape replay 165 in 42 days | not clear | never while watching | never while watching |
-| Late Goal 80 Next Line | WATCHING | 16.5 | tape replay 99 in 42 days | not clear | never while watching | never while watching |
+| Half-Time 1-1 Home Favourite Over 2.5 | WATCHING (5 counted) | 4.2 | forward, 5 in 8 days | not clear | never while watching | never while watching |
+| Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | WATCHING (11 counted) | 9.2 | forward, 11 in 8 days | not clear | never while watching | never while watching |
+| Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | WATCHING (5 counted) | 4.2 | forward, 5 in 8 days | none | never while watching | never while watching |
+| Home Gains | WATCHING | 11.7 | tape replay 72 in 43 days | not clear | never while watching | never while watching |
+| Late Goal 78 | WATCHING | 27.8 | tape replay 171 in 43 days | not clear | never while watching | never while watching |
+| Late Goal 80 Next Line | WATCHING | 16.4 | tape replay 101 in 43 days | not clear | never while watching | never while watching |
 | Lay Correct Score 0-0 | WATCHING | - | no replay yet | none | never while watching | never while watching |
-| Lay Over 3.5 At 65 When Away Leads 2-1 | WATCHING | 0.7 | tape replay 4 in 42 days | not clear | never while watching | never while watching |
-| Lay The Draw At 25 When 0-0 With A Favourite (waits for the game) | WATCHING | 9.3 | tape replay 56 in 42 days | not clear | never while watching | never while watching |
-| Lay Under 2.5 Out At 60 | WATCHING (11 counted) | 9.8 | forward, 11 in 8 days | not clear | never while watching | never while watching |
+| Lay Over 3.5 At 65 When Away Leads 2-1 | WATCHING | 0.7 | tape replay 4 in 43 days | not clear | never while watching | never while watching |
+| Lay The Draw At 25 When 0-0 With A Favourite (waits for the game) | WATCHING | 9.3 | tape replay 57 in 43 days | not clear | never while watching | never while watching |
+| Lay Under 2.5 Out At 60 | WATCHING (11 counted) | 9.2 | forward, 11 in 8 days | not clear | never while watching | never while watching |
 | Reading Led 872 | WATCHING | - | no replay yet | none | never while watching | never while watching |
 | Reading Led 872 (goal-line score) | WATCHING | - | no replay yet | none | never while watching | never while watching |
 | Reading Led Hold | WATCHING | - | no replay yet | none | never while watching | never while watching |
-| Second-Half Goal Over 0.5 At 60 | WATCHING | 15.7 | tape replay 94 in 42 days | not clear | never while watching | never while watching |
-| Second-Half Goal Over 0.5 At 60 From 1.48 | WATCHING | 3.0 | tape replay 18 in 42 days | not clear | never while watching | never while watching |
-| Second-Half Goals After 55 | WATCHING | 0.2 | tape replay 1 in 42 days | not clear | never while watching | never while watching |
-| Serie A Home Lay 4.0-4.9 | WATCHING | 0.2 | tape replay 1 in 42 days | not clear | never while watching | never while watching |
-| Staged Over 2.5 At 10-20-30 | WATCHING (24 counted) | 21.3 | forward, 24 in 8 days | not clear | never while watching | never while watching |
+| Second-Half Goal Over 0.5 At 60 | WATCHING | 15.8 | tape replay 97 in 43 days | not clear | never while watching | never while watching |
+| Second-Half Goal Over 0.5 At 60 From 1.48 | WATCHING | 2.9 | tape replay 18 in 43 days | not clear | never while watching | never while watching |
+| Second-Half Goals After 55 | WATCHING | 0.3 | tape replay 2 in 43 days | not clear | never while watching | never while watching |
+| Serie A Home Lay 4.0-4.9 | WATCHING | 0.2 | tape replay 1 in 43 days | not clear | never while watching | never while watching |
+| Staged Over 2.5 At 10-20-30 | WATCHING (24 counted) | 20.1 | forward, 24 in 8 days | not clear | never while watching | never while watching |
 
 Each plan, forward since 13 Dec (each trade once; flat £50 measuring stake; the money book is capped by rule 39):
 - Back The Away Outsider At 15 When 0-0 Home Favourite [COUNTED]: wins 1, losses 4; won £321.59, lost £139.64; needs 10%, running at 20%
@@ -215,10 +236,10 @@ Each plan, forward since 13 Dec (each trade once; flat £50 measuring stake; the
 - Second-Half Goals After 55 [WATCH]: wins 2, losses 8; won £74.48, lost £245.60; needs 45%, running at 20%
 - Staged Over 2.5 At 10-20-30 [WATCH]: wins 16, losses 13; won £46.40, lost £52.39; needs 58%, running at 55%
 
-BANK 2026-12-24, at the start of the day: £1,135.41 (yesterday -£5.58), high-water £1,155.07, worst drawdown £76.82 (7.6%); trading: Home Gains 1.0%, Staged First Goal 2.0%, Half-Time 0-2 Home Favourite Over 3.5 1.0%, Half-Time 1-1 Home Favourite Over 2.5 1.0%, Serie A Home Lay 4.0-4.9 1.0%, Half-Time 0-0 Over 0.5 and 1.5 1.0%, Back Favourite Out At 60 1.0%, Second-Half Goals After 55 1.0%, Late Goal 78 1.0%, Half-Time 0-2 Home Favourite Over 3.5 (10k floor) 1.0%, Half-Time 1-1 Home Favourite Over 2.5 (10k floor) 1.0%, Half-Time 0-0 Over 0.5 and 1.5 (10k floor) 1.5%, Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) 1.0%, Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time) 1.0%, Back Over 2.5 Early Trade First Goal 1.0%, Under 1.5 Time Decay Scalp 1.0%, Staged Over 2.5 At 10-20-30 1.0%, Lay Under 2.5 Out At 60 1.0%, Racing In-Running Place Lag 2.0%, Racing In-Running Place Lag, real speed 1.0%, Second-Half Goal Over 0.5 At 60 1.0%, Back Over 2.5 At 30 When 1-0 (waits for the game) 1.0%, Late Goal 80 Next Line 1.0%, Lay The Draw At 25 When 0-0 With A Favourite (waits for the game) 1.0%, Back The Home Favourite When It Leads 1-0 At 30 (waits for the game) 1.0%, Back The Draw At 80 When 2-2 1.0%, Back Over 2.5 At 65 When 1-1 1.0%, Lay Over 3.5 At 65 When Away Leads 2-1 1.0%, Second-Half Goal Over 0.5 At 60 From 1.48 1.0%, Reading Led 872 (goal-line score) 1.0%, Reading Led 872 1.0%, Lay Correct Score 0-0 1.0%, Back The Away Outsider At 15 When 0-0 Home Favourite 1.0%; resting: none; stepped up: Staged First Goal x2, Half-Time 0-0 Over 0.5 and 1.5 (10k floor) x1, Racing In-Running Place Lag x2
-TRAINING GROUND (replay, never counts toward the 100): 25 plans replayed, tape 42 days (2026-11-02 to 2026-12-14); history 93 months. Best three waiting plans by replay: Second-Half Goal Over 0.5 At 60 94 trades +£3.44 a trade (one-second tape); Back Over 2.5 At 30 When 1-0 (waits for the game) 45 trades +£1.98 a trade (one-second tape); Late Goal 80 Next Line 99 trades +£0.50 a trade (one-second tape). Table: gym/out/table.md.
-DEBRIEF (2026-12-24): The first forward-v-replay pair in six nights (14 Dec, the one newly free tape day) shows forward beat the replay by +£42.89 on the same 4 games (+£55.64 v +£12.75), and both causes are engine changes, not plans: the old forward engine held Staged First Goal to the result when its exit was not tried, and today's engine sold Home Gains at Guadalajara on a suspension before the goal came. So early forward records flatter the goal-backing plans, and only today's engine and its tape replay should be read until the suspension exit is fixed.
-Proposed: nothing (the one candidate, Late Goal 78 below 2.20, is +£2.37 a trade ±£11 over 53, picked from about 40 slices on SEEN days, well inside luck; 14 Dec alone cannot choose).
+BANK 2026-12-25, at the start of the day: £1,134.00 (yesterday -£1.41), high-water £1,155.07, worst drawdown £76.82 (7.6%); trading: Home Gains 1.0%, Staged First Goal 2.0%, Half-Time 0-2 Home Favourite Over 3.5 1.0%, Half-Time 1-1 Home Favourite Over 2.5 1.0%, Serie A Home Lay 4.0-4.9 1.0%, Half-Time 0-0 Over 0.5 and 1.5 1.0%, Back Favourite Out At 60 1.0%, Second-Half Goals After 55 1.0%, Late Goal 78 1.0%, Half-Time 0-2 Home Favourite Over 3.5 (10k floor) 1.0%, Half-Time 1-1 Home Favourite Over 2.5 (10k floor) 1.0%, Half-Time 0-0 Over 0.5 and 1.5 (10k floor) 1.5%, Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) 1.0%, Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time) 1.0%, Back Over 2.5 Early Trade First Goal 1.0%, Under 1.5 Time Decay Scalp 1.0%, Staged Over 2.5 At 10-20-30 1.0%, Lay Under 2.5 Out At 60 1.0%, Racing In-Running Place Lag 2.0%, Racing In-Running Place Lag, real speed 1.0%, Second-Half Goal Over 0.5 At 60 1.0%, Back Over 2.5 At 30 When 1-0 (waits for the game) 1.0%, Lay The Draw At 25 When 0-0 With A Favourite (waits for the game) 1.0%, Late Goal 80 Next Line 1.0%, Back The Home Favourite When It Leads 1-0 At 30 (waits for the game) 1.0%, Back The Draw At 80 When 2-2 1.0%, Back Over 2.5 At 65 When 1-1 1.0%, Lay Over 3.5 At 65 When Away Leads 2-1 1.0%, Second-Half Goal Over 0.5 At 60 From 1.48 1.0%, Reading Led 872 (goal-line score) 1.0%, Reading Led 872 1.0%, Reading Led Hold 1.0%, Lay Correct Score 0-0 1.0%, Back The Away Outsider At 15 When 0-0 Home Favourite 1.0%; resting: none; stepped up: Staged First Goal x2, Half-Time 0-0 Over 0.5 and 1.5 (10k floor) x1, Racing In-Running Place Lag x2
+TRAINING GROUND (replay, never counts toward the 100): 25 plans replayed, tape 43 days (2026-11-02 to 2026-12-15); history 93 months. Best three waiting plans by replay: Second-Half Goal Over 0.5 At 60 97 trades +£3.09 a trade (one-second tape); Back Over 2.5 At 30 When 1-0 (waits for the game) 45 trades +£1.98 a trade (one-second tape); Lay The Draw At 25 When 0-0 With A Favourite (waits for the game) 57 trades -£0.09 a trade (one-second tape). Table: gym/out/table.md.
+DEBRIEF (2026-12-25): The nightly book list moved both Half-Time 0-0 plans to watch on 24 Dec because the 2019-2026 long history (18,031 games, real goal minutes) shows backing Over 0.5 at a 0-0 half-time losing beyond luck, and I re-checked it tonight: it still loses with no spread charged at all (-£0.57 a game ±£0.42) and in every price band, so the move is right and the Goztepe 0-0 cost the bank nothing extra. The first clean forward-v-replay day (15 Dec) matched within a tick on 6 of 6 Staged First Goal games, so the replay engine can now be trusted on prices; its one gap is money on offer (Barnsley: the replay read £442 where live saw £75).
+Proposed: nothing (the one band split with enough trades, Staged First Goal by price, points opposite ways on forward and tape; the Late Goal 78 cap lost on the unseen day; every goal-backing idea would still be judged through the unfixed no-goal-suspension exit).
 
 ---
 
@@ -290,21 +311,21 @@ Chosen by builder, plans now TRADING (change any of these as a new plan):
 - Racing In-Running Place Lag, real speed, dead heats: settled as Betfair settles; the replay does not apply dead-heat reductions
 - Racing In-Running Place Lag, real speed, more than one horse per race: allowed (research did), one bet per horse
 
-Watching only, not counted (52 in the last 24 hours; 326 in all, -£1,575.64):
-- Portmore Utd v Cavalier | Reading Led 872 | in 1.93 | out held to the result (plan rule) | 1 min | -£0.84 | market would have taken £1
-- Keciorengucu v Kocaelispor | Reading Led 872 (goal-line score) | in 1.10 | out exit due, never matched (market did not reopen before settling) | 0 min | +£0.00 | market would have taken £1
-- Keciorengucu v Kocaelispor | Reading Led 872 | in 1.10 | out exit due, never matched (market did not reopen before settling) | 0 min | +£0.00 | market would have taken £1
-- Al-Jazeera v Al Arabi (JOR) | Reading Led 872 (goal-line score) | in 4.90 | out 4.70 | 2 min | +£0.51 | market would have taken £12
-- Al-Jazeera v Al Arabi (JOR) | Reading Led 872 | in 4.90 | out 4.70 | 2 min | +£0.51 | market would have taken £12
-- Goztepe v Corum Belediyespor | Half-Time 0-0 Over 0.5 and 1.5 | in 1.50 | out held to the result (plan rule) | to the final whistle | -£50.00 | market would have taken £154
-- Goztepe v Corum Belediyespor | Late Goal 78 | in 2.20 | out held to the result (plan rule) | to the final whistle | -£25.00 | market would have taken £259
-- Goztepe v Corum Belediyespor | Second-Half Goal Over 0.5 At 60 | in 1.51 | out 6.88 | 33 min | -£39.51 | market would have taken £2,080 | exit retried: -£1.30 against the price just before the suspension
-- Goztepe v Corum Belediyespor | Late Goal 80 Next Line | in 2.48 | out 6.88 | 13 min | -£32.76 | market would have taken £613 | exit retried: -£2.14 against the price just before the suspension
-- Goztepe v Corum Belediyespor | Staged Over 2.5 At 10-20-30 | in 1.68 | out 4.06 | 37 min | -£9.94 | market would have taken £574 | exit retried: -£6.12 against the price just before the suspension
-- Goztepe v Corum Belediyespor | Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | in 1.50 | out held to the result (plan rule) | to the final whistle | -£50.00 | market would have taken £154
-- Goztepe v Corum Belediyespor | Second-Half Goal Over 0.5 At 60 From 1.48 | in 1.51 | out 6.88 | 33 min | -£39.51 | market would have taken £2,080 | exit retried: -£1.30 against the price just before the suspension
-- Khaitan v Al Tadhamon | Reading Led 872 (goal-line score) | in 2.22 | out 2.14 | 1 min | +£0.06 | market would have taken £32 | exit retried: +£0.03 against the price just before the suspension
-- Khaitan v Al Tadhamon | Reading Led 872 | in 2.22 | out 2.14 | 1 min | +£0.06 | market would have taken £32 | exit retried: +£0.03 against the price just before the suspension
-- AS SONABEL v AS Douanes Ouagadougou | Reading Led Hold | in 2.02 | out 1.86 | 1 min | -£0.11 | market would have taken £6 | exit retried: +£0.04 against the price just before the suspension
+Watching only, not counted (46 in the last 24 hours; 358 in all, -£1,419.18):
+- Petrojet v Modern Sport FC | Reading Led 872 (goal-line score) | in 2.46 | out 2.37 | 6 min | +£0.25 | market would have taken £8 | exit retried: +£0.17 against the price just before the suspension
+- Petrojet v Modern Sport FC | Reading Led 872 | in 2.46 | out 2.37 | 6 min | +£0.25 | market would have taken £8 | exit retried: +£0.17 against the price just before the suspension
+- Petrojet v Modern Sport FC | Reading Led Hold | in 2.46 | out 2.37 | 6 min | +£0.25 | market would have taken £8 | exit retried: +£0.17 against the price just before the suspension
+- Ceramica Cleopatra v Al Ahly Cairo | Reading Led 872 (goal-line score) | in 2.68 | out 2.60 | 1 min | +£0.67 | market would have taken £22 | exit retried: +£0.35 against the price just before the suspension
+- Ceramica Cleopatra v Al Ahly Cairo | Reading Led 872 | in 2.68 | out 2.60 | 1 min | +£0.67 | market would have taken £22 | exit retried: +£0.35 against the price just before the suspension
+- Ceramica Cleopatra v Al Ahly Cairo | Reading Led Hold | in 1.59 | out 1.62 | 1 min | +£0.22 | market would have taken £38 | exit retried: +£0.10 against the price just before the suspension
+- Petrojet v Modern Sport FC | Reading Led 872 (goal-line score) | in 1.82 | out 1.72 | 2 min | +£2.84 | market would have taken £90 | exit retried: +£0.30 against the price just before the suspension
+- Petrojet v Modern Sport FC | Reading Led 872 | in 1.82 | out 1.72 | 2 min | +£2.84 | market would have taken £90 | exit retried: +£0.30 against the price just before the suspension
+- Petrojet v Modern Sport FC | Reading Led Hold | in 1.82 | out 1.54 | 8 min | +£8.91 | market would have taken £90 | exit retried: +£0.39 against the price just before the suspension
+- Petrojet v Modern Sport FC | Reading Led 872 (goal-line score) | in 1.74 | out 1.58 | 3 min | +£3.28 | market would have taken £33
+- Petrojet v Modern Sport FC | Reading Led 872 | in 1.74 | out 1.58 | 3 min | +£3.28 | market would have taken £33
+- Molynes United FC v Chapelton | Reading Led Hold | in 1.28 | out 1.33 | 3 min | +£6.58 | market would have taken £333 | exit retried: +£1.30 against the price just before the suspension
+- Molynes United FC v Chapelton | Reading Led 872 (goal-line score) | in 4.60 | out 4.10 | 2 min | +£2.55 | market would have taken £24
+- Molynes United FC v Chapelton | Reading Led 872 | in 4.60 | out 4.10 | 2 min | +£2.55 | market would have taken £24
+- Racing United FC v Mount Pleasant FC | Reading Led Hold | in 1.70 | out 1.80 | 3 min | +£3.95 | market would have taken £100 | exit retried: -£0.31 against the price just before the suspension
 
 Back-test on the tape 2026-12-03 to 2026-12-13 (never counts toward the 100): Home Gains 20 trades +£7.58 a trade; Late Goal 78 121 trades -£7.95 a trade; Late Goal 80 Next Line 49 trades -£6.15 a trade; Staged Over 2.5 At 10-20-30 55 trades -£0.82 a trade; Back Favourite Out At 60 55 trades -£0.25 a trade; Second-Half Goal Over 0.5 At 60 44 trades -£0.06 a trade; Serie A Home Lay 4.0-4.9 1 trades -£75.74 a trade; Half-Time 1-1 Home Favourite Over 2.5 9 trades -£4.14 a trade; Lay Under 2.5 Out At 60 18 trades -£1.36 a trade; Staged First Goal 68 trades -£1.89 a trade; Under 1.5 Time Decay Scalp 5 trades +£4.82 a trade; Half-Time 0-0 Over 0.5 and 1.5 10 trades -£1.11 a trade.
