@@ -233,3 +233,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 - 921 pass 2 23:19 UTC: stage 1 on the minute record: best case for 226,598 games (2018-2026), £1,180 a game at minute prices (about £800 at honest tape fills); goals 57% of big moves. Models training.
 - 921 pass 2 00:14 UTC 25 Dec: minute models on 7 years beat the price on 2024-26 (goal in 10 min log-loss +0.019; flattered by the minute record's goal-count lag); now testing v2 + minute readings on the tape.
 - 921 done (pass 2, 01:56 UTC 25 Dec): best case for 226,598 minute-record games (£1,180 a game at minute prices, about £800 at honest fills); 7-year models beat the price on 2024-26 only because minute goals lag, and on unseen tape days v2 + minute readings is no better than v2 (trading +£1.34 x 357 v v2 +£4.23 x 286), so v2 stays; no locked ticket spent.
+- 921 01:57 UTC 25 Dec: preflight 807 fix: losses moved out of the headline of best_921.md into 'Losers turned over' (what lost, why, what changed).
