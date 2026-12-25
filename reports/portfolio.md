@@ -1,14 +1,14 @@
 **No work in 3+ days: American football (6 d), Baseball (6 d), Rugby (union and league) (6 d), Ice hockey (3 d), Matchbook (exchange) (3 d), Cross-exchange (Betfair v Smarkets v Matchbook) (3 d).** **Idea cards past their date: FB-01 (Football), FB-02 (Football), FB-03 (Football), FB-04 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-10 (Football), FB-12 (Football), FB-13 (Football), FB-14 (Football), FB-15 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-23 (Football), FB-24 (Football), FB-28 (Football), FB-29 (Football), FB-30 (Football), FB-32 (Football), FB-33 (Football), FB-34 (Football), TD-D003 (Football), TD-D013 (Football), FB-37 (Football), FB-38 (Football), FB-39 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football), FB-L874-BackOver25At65When11 (Football), RC-06 (Horse racing), TD-D001 (Horse racing), TD-D002 (Horse racing), RC-10 (Horse racing), RC-SIG877 (Horse racing), GR-03 (Greyhounds), RD-MATCHBOOK (Matchbook (exchange)).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Fri 25 Dec 2026 03:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Fri 25 Dec 2026 04:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,134.00 (from £1,000 on 2026-12-16), settled bets only, each once.
 
 Making money at honest fills (paper): Horse racing +£120 in 8 d (182 bets, each once; not a monthly rate: under 20 days). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
 **Football** · desk: Football, 24 Dec 2026: nothing live for real money (£0; paper -£1,538 a month (not a monthly rate: under 20 days of record) at honest fills, per the portfolio page); the "quiet game" reading turned out to be the half-time clock in the minutes tested, and the clock alone made +6.8 per £100 on 43 older games (+5.5 on 53 newer ones, inside luck), so that is the next question, not a plan yet.
-- one-second days: 21 (from 2026-12-04)
+- one-second days: 22 (from 2026-12-04)
 - outside data paired: 86%
 - fair price / signal: calibrated: goal signal beats 53/level 22/worse 1; fair price beats 1/level 58/worse 8
 - honest tests, last 7 days: 28
@@ -48,7 +48,7 @@ Making money at honest fills (paper): Horse racing +£120 in 8 d (182 bets, each
 
 **Tennis** · desk: MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down); 1 loser(s) reported bare (what was tried, what it became)
 - one-second days: 21 (from 2026-12-04)
-- outside data paired: singles 94%, doubles 29%
+- outside data paired: singles 94%, doubles 32%
 - fair price / signal: calibrated: tennis beats 1/level 68/worse 7
 - honest tests, last 7 days: 0
 - plans on paper: 1 frozen on the trader (1 waiting: engine not built)
