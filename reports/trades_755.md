@@ -1,4 +1,4 @@
-# Trades on the BEATS splits (rule 755, deliverable 3), 24 Dec 2026 07:21 UTC
+# Trades on the BEATS splits (rule 755, deliverable 3), 25 Dec 2026 04:21 UTC
 
 Paper only, historical replay on recorded prices, no order call. Decisions use only the 1-second book at the moment. Results are Betfair's own. 2% commission on winnings. Stake £10 back, or £10 liability on a lay; no lay at 5.0 or longer. TAKEN = the best price on offer, only if the money shown covers the stake. OFFERED = rest our price just inside fair value for 120 s. It fills only if a later recorded trade goes THROUGH our price and the traded money since posting covers the queue ahead plus our stake (bin/fill755.py, 7 hand-worked checks pass). Declared margin M = 0.03 (fair x price at least 1+M to back, at most 1-M to lay). 0.02 and 0.05 are shown beside it, not chosen after the fact.
 
@@ -200,8 +200,8 @@ GV3-OU25-BACK: football in play, 0-2 goals in, back Over 2.5 at the best price o
 
 | method | days | settled orders (of 100) | profit £ | per £100 | first half £ | second half £ |
 |---|---|---|---|---|---|---|
-| offered | 12 | 256 | -394.25 | -15.4 | -228.14 | -166.11 |
-| taken | 12 | 1469 | -1,546.95 | -10.5 | -1,276.28 | -270.67 |
+| offered | 13 | 276 | -379.61 | -13.8 | -228.14 | -151.47 |
+| taken | 13 | 1557 | -1,617.05 | -10.4 | -1,276.28 | -340.77 |
 
 ## GV32-OU25-BACK (new row 15 Dec): GV3's rule with goal signal v3.2
 
@@ -209,6 +209,8 @@ Same rule, price model and stake as GV3; the signal is v3.2 (weights pinned 14 D
 
 | period | method | days | settled orders | profit £ | per £100 | first half £ | second half £ |
 |---|---|---|---|---|---|---|---|
+| forward from 15 Dec | offered | 1 | 16 | -35.82 | -22.4 | +0.00 | -35.82 |
+| forward from 15 Dec | taken | 1 | 74 | -131.93 | -17.8 | +0.00 | -131.93 |
 | replay 9-14 Dec (v3.2 never saw these days) | offered | 6 | 95 | -218.68 | -23.0 | -209.14 | -9.54 |
 | replay 9-14 Dec (v3.2 never saw these days) | taken | 6 | 646 | -106.93 | -1.7 | -278.05 | +171.12 |
 
@@ -243,5 +245,10 @@ The tables above now cover OPEN days only (to the newest day the lock opens; 22 
 | GV32-OU25-BACK | 23 Dec | taken | 39 | -123.20 | -31.6 | 25 of 25 |
 | GV32-OU25-BACK | 23 Dec | offered | 8 | -15.80 | -19.7 | |
 | RACIP23 (watch, racing in-play place lay 2-3, £10 liability) | 23 Dec | the frozen judge built 0 qualifying in-play moments from 155 markets and stopped on the empty table; nothing judged, file not edited (in the rule's hash) | 0 | 0.00 | | none |
+| GV3-OU25-BACK | 24 Dec | taken | 16 | -27.37 | -17.1 | 16 of 16 |
+| GV3-OU25-BACK | 24 Dec | offered | 4 | +8.23 | +20.6 | |
+| GV32-OU25-BACK | 24 Dec | taken | 20 | +154.01 | +77.0 | 20 of 20 |
+| GV32-OU25-BACK | 24 Dec | offered | 3 | +18.03 | +60.1 | |
+| RACIP23 (watch, racing in-play place lay 2-3, £10 liability) | 24 Dec | the frozen judge read 97 racing markets on the Christmas Eve card, built no qualifying in-play place moment, and stopped on the empty table; nothing judged, file not edited | 0 | 0.00 | | none |
 
-Known days so far (taken): GV3, 3-17 Dec plus 19-23 Dec: 2,285 orders, -£1,938.24, -8.5 per £100. GV32, 15-17 Dec plus 19-23 Dec: 771 orders, -£525.61, -6.8 per £100. GV3 and GV32 on 20 Dec were judged under rule hashes 580cd332 / 0c404d8a. These differ from 19 Dec only by a notes file left out of the frozen set; the rule files are identical (improver/d21/TICKET_NOTES_d21.md). 21 Dec is back under 19 Dec's hashes 058bd6f47c22 / e53d51815bc7 (improver/d22/TICKET_NOTES_d22.md). 22 Dec is under the same 19 Dec hashes (improver/d23/q23.log), and so is 23 Dec (improver/d24/q24.log).
+Known days so far (taken): GV3, 3-17 Dec plus 19-24 Dec: 2,301 orders, -£1,965.61, -8.5 per £100. GV32, 15-17 Dec plus 19-24 Dec: 791 orders, -£371.60, -4.7 per £100. GV3 and GV32 on 20 Dec were judged under rule hashes 580cd332 / 0c404d8a. These differ from 19 Dec only by a notes file left out of the frozen set; the rule files are identical (improver/d21/TICKET_NOTES_d21.md). 21 Dec is back under 19 Dec's hashes 058bd6f47c22 / e53d51815bc7 (improver/d22/TICKET_NOTES_d22.md). 22 Dec is under the same 19 Dec hashes (improver/d23/q23.log), and so are 23 Dec (improver/d24/q24.log) and 24 Dec (improver/d25/q25.log).
