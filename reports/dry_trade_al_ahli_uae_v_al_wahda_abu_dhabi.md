@@ -4,12 +4,13 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (16:43 UK):** Al Ahli (UAE) 0 Al Wahda (Abu Dhabi) 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.05-0.70. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (16:44 UK):** Al Ahli (UAE) 0 Al Wahda (Abu Dhabi) 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.00-0.00, the market's 1.07-0.71. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 40% against the market's 17%; our fair price for the away is 23% against the market's 53%).
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:43 UK, minute 52)
-**Score:** Al Ahli (UAE) 0 Al Wahda (Abu Dhabi) 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 18 seconds old); the price says 32% for the next 10 minutes.
-**Fair price v market:** Al Ahli (UAE) 40% v 43%, draw 37% v 37%, Al Wahda (Abu Dhabi) 23% v 20%; over 0.5 goals 76% v 78%
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 23% against the market's 52% (16:44 UK, minute 53)
+**Score:** Al Ahli (UAE) 0 Al Wahda (Abu Dhabi) 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 23% against the market's 52%).
+**Goal signal:** no fresh reading for this game (newest 50 seconds old); the price says 33% for the next 10 minutes.
+**Fair price v market:** Al Ahli (UAE) 40% v 43%, draw 37% v 36%, Al Wahda (Abu Dhabi) 23% v 52%; over 0.5 goals 76% v 79%
 **Form:** the form book has no row for this game
 **Our expected goals:** Al Ahli (UAE) 0.00, Al Wahda (Abu Dhabi) 0.00 (score 0-0; the market's prices summed to 1.05 and 0.70 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.28.
@@ -21,12 +22,17 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 1.5 / over 1.5 goals: no goal paid +£0.92 a minute over the last 5 (17 ticks, 1.98 to 1.81); a goal would have cost -£28.48. The goal side lost £0.79 a minute in drift; a goal would have paid +£31.39. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 20 in 100.
 - the draw (back it / lay it): no goal paid +£0.50 a minute over the last 5 (7 ticks, 2.90 to 2.76); a goal would have cost -£19.86 (reopened price from our fair price). The goal side lost £0.51 a minute in drift; a goal would have paid +£19.87. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 21 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 32%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 48' ? v 32% (0-0); 49' ? v 32%; 50' ? v 32%; 51' ? v 33%; 52' ? v 32%
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
 - EACH GAME 923 (trade model, paper, on watch): no score feed for this match.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (18 s old, must be under 180 s) (rule 38).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (50 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (no score feed for this match).
 - GOAL SIGNAL v2 (921): no reading (no score feed for this match).
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:43 UK, minute 52)
+**Score:** Al Ahli (UAE) 0 Al Wahda (Abu Dhabi) 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 18 seconds old); the price says 32% for the next 10 minutes.
+**Fair price v market:** Al Ahli (UAE) 40% v 43%, draw 37% v 37%, Al Wahda (Abu Dhabi) 23% v 20%; over 0.5 goals 76% v 78%
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:38 UK, minute 47)
 **Score:** Al Ahli (UAE) 0 Al Wahda (Abu Dhabi) 0 (confirmed by Betfair's Correct Score and its goal-line markets)
