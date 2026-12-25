@@ -1,4 +1,4 @@
-Greyhounds, 25 Dec 2026: nothing live, £0 a month; the dogs' fair-price lay rule loses 3.1 per £100 on its 23 filled bets of 9-15 Dec priced at the real second (the 20 never priced before: -3.4; its +£4.80 record came from one bet it held to the result instead of closing), and the win-to-place lag is set to rest because Australian place books turned out even thinner than British ones.
+Greyhounds, 25 Dec 2026: nothing live, £0 a month; the dogs' fair-price lay rule loses 3.1 per £100 on its 23 filled bets of 9-15 Dec priced at the real second (the 20 never priced before: -3.4; its +£4.80 record came from one bet it held to the result instead of closing; tried offering one tick better and the other side, it became an every-second test due 31 Dec), and the win-to-place lag is set to rest because Australian place books turned out even thinner than British ones.
 Must-haves: "in play" does not apply (dog markets never go in play). No lay at 5.0 or longer (every lay today was 1.5-4.9). Exchanges only. Nightly re-test v forward does not apply: neither rule is a live plan.
 1. Data to trade: the fair-price rule enters on our fair price against the price at that second; the depth count is a measurement, not a trade.
 2. Real prices: yes. One honest fill engine at each bet's own second on the one-second tape, 9-15 Dec, all before the lock. 15 Dec priced on both tapes agrees to the penny (4 of 4).
@@ -15,5 +15,5 @@ The losses, each with what was tried and what it became:
 - The Australian win-to-place lag lost nothing because only 3 of 198 offers got any money (median £3.35-£3.90 at the best place price). Tried: six routes since 19 Dec, British and Australian. It became a resting card that reopens if place books show £50+ 90 s out; the cross-exchange desk owns the next pair (another exchange's dog prices).
 Not judged: the 8 bets on 19-20 Dec (locked days). A rule that is down on its open days is not worth its one judging.
 STEP (c): price shape (round trips, jumps, the bet delay, who is faster) on days before the lock, by 27 Dec 2026.
-CARDS: GR-03 (20 of 20 priced, -3.4 per £100; next: the signal at every second with a resting lay, due 31 Dec); GR-04 set to rest after six routes (reopen if place books show £50+ 90 s out) -> next due 28 Dec (GR-01).
+CARDS: GR-03 (20 of 20 priced, -3.4 per £100; tried 3 versions, it became the next attempt: the signal at every second with a resting lay, due 31 Dec); GR-04 set to rest after six routes (reopen if place books show £50+ 90 s out) -> next due 28 Dec (GR-01).
 What I need from you: nothing.
