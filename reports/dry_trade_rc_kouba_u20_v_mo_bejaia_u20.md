@@ -4,28 +4,32 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (09:20 UK):** RC Kouba U20 1 MO Bejaia U20 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.23-0.08. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
+**Bottom line (09:21 UK):** RC Kouba U20 1 MO Bejaia U20 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.25-0.09. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading.
 
-### WHAT CHANGED: GOAL 1 to RC Kouba U20: RC Kouba U20 1-0 MO Bejaia U20 (09:16 UK, minute 8)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (09:21 UK, minute 13)
 **Score:** RC Kouba U20 1 MO Bejaia U20 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**Goal signal:** no fresh reading for this game (newest 31 seconds old); the price says 24% for the next 10 minutes.
-**Fair price v market:** RC Kouba U20 87% v 84%, draw 9% v 21%, MO Bejaia U20 4% v 12%; over 1.5 goals 93% v 93%
+**Goal signal:** no fresh reading for this game (newest 32 seconds old); the price says 29% for the next 10 minutes.
+**Fair price v market:** RC Kouba U20 87% v 88%, draw 10% v 8%, MO Bejaia U20 3% v 3%; over 1.5 goals 92% v 95%
 **Form:** the form book has no row for this game
-**Our expected goals:** RC Kouba U20 0.00, MO Bejaia U20 0.00 (score 1-0; the market's prices summed to 0.12 and 0.04 over the same minutes)
+**Our expected goals:** RC Kouba U20 0.00, MO Bejaia U20 0.00 (score 1-0; the market's prices summed to 0.23 and 0.08 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.25.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£8.33 a minute over the last 5 (-51 ticks, 7.00 to 42.00); a goal would have cost -£40.28. The goal side made £1.32 a minute in drift; a goal would have paid +£7.64. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- the draw (back it / lay it): no goal paid -£5.71 a minute over the last 5 (-28 ticks, 6.00 to 14.00); a goal would have cost -£21.82 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 26%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- under 1.5 / over 1.5 goals: no goal paid -£8.83 a minute over the last 5 (-40 ticks, 42.00 to 360.00); a goal would have cost -£50.00. The goal side made £0.46 a minute in drift; a goal would have paid +£5.39. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 29%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 8' ? v 22% (1-0); 9' ? v 27%; 10' ? v 28%; 11' ? v 29%; 12' ? v 29%
 - EACH GAME 923 (trade model, paper, on watch): no score feed for this match.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (31 s old, must be under 180 s) (rule 38).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (32 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (no score feed for this match).
 - GOAL SIGNAL v2 (921): no reading (no score feed for this match).
+
+### WHAT CHANGED: GOAL 1 to RC Kouba U20: RC Kouba U20 1-0 MO Bejaia U20 (09:16 UK, minute 8)
+**Score:** RC Kouba U20 1 MO Bejaia U20 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal:** no fresh reading for this game (newest 31 seconds old); the price says 24% for the next 10 minutes.
+**Fair price v market:** RC Kouba U20 87% v 84%, draw 9% v 21%, MO Bejaia U20 4% v 12%; over 1.5 goals 93% v 93%
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (09:15 UK, minute 7)
 **Score:** RC Kouba U20 0 MO Bejaia U20 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
