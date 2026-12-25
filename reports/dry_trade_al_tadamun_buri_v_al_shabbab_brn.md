@@ -5,29 +5,34 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (18:11 UK):** Al Tadamun Buri 0 Al-Shabbab (BRN) 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.77-2.25. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£0.00.**
+**Bottom line (18:12 UK):** Al Tadamun Buri 0 Al-Shabbab (BRN) 3 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.79-2.30. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£0.00.**
 
-### WHAT CHANGED: AS PETER (925) stands aside: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles) (18:07 UK, minute 82)
+### WHAT CHANGED: AS PETER (925) stands aside: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles) (18:11 UK, minute 86)
 **Score:** Al Tadamun Buri 0 Al-Shabbab (BRN) 3 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: no score feed for this match; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£0.00.
-**Goal signal:** no fresh reading for this game (newest 63 seconds old); the price says 38% for the next 10 minutes.
-**Fair price v market:** Al Tadamun Buri 0% v 0%, draw 0% v 2%, Al-Shabbab (BRN) 100% v 99%; over 3.5 goals 21% v 46%
+**Goal signal:** no fresh reading for this game (newest 67 seconds old); the price says 40% for the next 10 minutes.
+**Fair price v market:** Al Tadamun Buri 0% v 0%, draw 0% v 0%, Al-Shabbab (BRN) 100% v 99%; over 3.5 goals 15% v 40%
 **Form:** the form book has no row for this game
-**Our expected goals:** Al Tadamun Buri 0.00, Al-Shabbab (BRN) 0.00 (score 0-3; the market's prices summed to 0.70 and 2.09 over the same minutes)
+**Our expected goals:** Al Tadamun Buri 0.00, Al-Shabbab (BRN) 0.00 (score 0-3; the market's prices summed to 0.77 and 2.25 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid +£1.03 a minute over the last 5 (11 ticks, 2.32 to 2.10); a goal would have cost -£50.00. The goal side lost £2.74 a minute in drift; a goal would have paid +£39.20. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 41 in 100.
-- under 4.5 / over 4.5 goals: no goal paid +£0.68 a minute over the last 5 (8 ticks, 1.23 to 1.15); a goal would have cost -£20.71. The goal side lost £4.29 a minute in drift; a goal would have paid +£69.55. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 38 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 17 times in 100; the market says 38%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 82' ? v 38% (0-3)
+- under 3.5 / over 3.5 goals: no goal paid +£1.58 a minute over the last 5 (27 ticks, 2.02 to 1.74); a goal would have cost -£50.00. The goal side lost £1.84 a minute in drift; a goal would have paid +£50.96. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£0.45 a minute over the last 5 (5 ticks, 1.15 to 1.10); a goal would have cost -£16.95. The goal side lost £2.59 a minute in drift; a goal would have paid +£147.00. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 15 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 24 times in 100; the market says 41%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 83' ? v 40% (0-3); 84' ? v 39%; 85' ? v 41%; 86' ? v 41%
 - EACH GAME 923 (trade model, paper, on watch): no score feed for this match.
 - **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
 - 910 READINGS: no reading (no score feed for this match).
 - GOAL SIGNAL v2 (921): no reading (no score feed for this match).
+
+### WHAT CHANGED: AS PETER (925) stands aside: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles) (18:07 UK, minute 82)
+**Score:** Al Tadamun Buri 0 Al-Shabbab (BRN) 3 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: no score feed for this match; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£0.00.
+**Goal signal:** no fresh reading for this game (newest 63 seconds old); the price says 38% for the next 10 minutes.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (18:06 UK, minute 81)
 **Score:** Al Tadamun Buri 0 Al-Shabbab (BRN) 3 (confirmed by Betfair's Correct Score and its goal-line markets)
