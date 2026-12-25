@@ -18,9 +18,9 @@ Money rows exactly as portfolio.md prints them: Horse racing +£120 in 8 d (182 
 **Faults for owners (I changed no code):** (a) 4th day: portfolio.py shows 0 events for american_football and rugby (slow.af_ticks and slow.rugby_ticks do hold them). (b) Baseball and rugby reach day 7 tomorrow. The cap of 8 cannot clear the 3-day rule. There is no lost money yet, because no baseball is on and Betfair lists no rugby before 26 Dec. (c) The Turkish Cup games traded on 24 Dec are not in API-Football's league list, which is part of why football is joined at only 85%.
 **Paid data:** nothing new. Not bought.
 **What I need from you:** a, b or c on reports/case_place_lag.md (racing's place lag is through your gate on paper). The 12 Dec ask still stands: a £0 order for the Oct-Nov 2026 Betfair history files.
-Started unasked: I checked the API-Football "stale" line against the table itself, so a holiday gap does not get chased as a broken collector.
-Next obvious thing not yet done: ask the trader's owner why the clock-rule Over backs fire with no reading behind them. They lost £161 in one game on a night when the reading-led trades were up £30.54.
-Where I disagree or it is already covered: rule 855 says racing should be promoted (+£120, 182 bets). I did not promote it. There is no GB/IE racing on 25 Dec, and promoting it would push american_football (6 days without work, NFL on today) off the day. Racing's next turn is 26 Dec, when it bets again.
 
 ## The comparison
 Yesterday's commission: "Back The Away Outsider At 15 When 0-0 Home Favourite" made no new trades. It still has 5 counted trades: 1 won (+£321.59), 4 lost (-£139.64). Its status is WATCHING with no replay yet.
+Started unasked: I checked the API-Football "stale" line against the table itself, so a holiday gap does not get chased as a broken collector.
+Next obvious thing not yet done: ask the trader's owner why the clock-rule Over backs fire with no reading behind them. They lost £161 in one game on a night when the reading-led trades were up £30.54.
+Where I disagree or it is already covered: rule 855 says racing should be promoted (+£120, 182 bets). I did not promote it. There is no GB/IE racing on 25 Dec, and promoting it would push american_football (6 days without work, NFL on today) off the day. Racing's next turn is 26 Dec, when it bets again.
