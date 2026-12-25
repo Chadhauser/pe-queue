@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (6 d), Baseball (6 d), Rugby (union and league) (6 d).** **Idea cards past their date: FB-01 (Football), FB-03 (Football), FB-04 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-10 (Football), FB-12 (Football), FB-13 (Football), FB-14 (Football), FB-15 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-23 (Football), FB-24 (Football), FB-28 (Football), FB-29 (Football), FB-30 (Football), FB-32 (Football), FB-33 (Football), FB-34 (Football), TD-D013 (Football), FB-37 (Football), FB-38 (Football), FB-39 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football), FB-L874-BackOver25At65When11 (Football), TD-D001 (Horse racing), RC-10 (Horse racing), RC-SIG877 (Horse racing).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Fri 25 Dec 2026 08:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Fri 25 Dec 2026 09:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,134.00 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -124,7 +124,7 @@ Making money at honest fills (paper): Horse racing +£120 in 8 d (182 bets, each
 - next attempt due: 2026-12-26 (RD-BASEBALL)
 - next step: (a) recorded at the detail needed (one-second back/lay prices with money waiting, in play); if not, start recording today; date: 2026-12-26
 
-**Darts** · desk: Darts, 23 Dec 2026: nothing live and £0 a month; resting our offer in the World Championship break now fills 57% of the time in an 8% gap (it was 14% in a 20% gap on small events), but it still loses 7.4 per £100, so the next try (25 Dec) changes the exit, and the set-market lag rule is frozen to be judged once on 27 Dec. (Must-have 3 only partly applies: no darts score feed is readable yet. Must-have 6 does not apply: no darts plan to re-test.)
+**Darts** · desk: Darts, 25 Dec 2026: nothing live, £0 a month; the World Championship break trade is still below zero but the cost fell from 7.4 to 4.6 per £100 (tried a tight book with resting exits only, both sides), resting exits win and the whole cost is trades still open when the next leg starts, so it became the next try (27 Dec): close by 40 seconds; the set-market lag rule stays frozen to be judged once on 27 Dec. (Must-have 3 partly applies: no darts score is readable yet. Must-have 6 does not apply: no darts plan to re-test.)
 - one-second days: 0; 4 d on 854's recorder
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
@@ -132,12 +132,12 @@ Making money at honest fills (paper): Horse racing +£120 in 8 d (182 bets, each
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - money at honest fills (paper, flat, each bet once): none: no counted paper trades
-- days since anyone worked on it: 2 (2026-12-23, desk report)
+- days since anyone worked on it: 0 (2026-12-25, desk report)
 - ideas open: 3 (ideas/darts.md)
-- next attempt due: 2026-12-25 (DT-01)
+- next attempt due: 2026-12-27 (DT-01)
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-25
 
-**Snooker** · desk: Snooker (23 Dec 2026): nothing live, worth £0 a month at honest fills; snooker is on its Christmas break (no matches listed until about 2 Jan 2027), so today I built the recorder for the second market of the lag pair and for the live frame score, and it is running and on the mechanic's list. Must-have 3 (the match state at that second) could not be tested today because no match is being played.
+**Snooker** · desk: Snooker (25 Dec 2026): nothing live, worth £0 a month at honest fills. Snooker is on its Christmas break: no match is listed today, only the two outright markets. Today I showed that the frame score can be read back out of the match price (right winner in 15 of 15 matches, exact final score in 8 of 15), which is the first piece of the snooker "what happens next" reading. Must-have 3 (the match state at that second) was tested only through that decoded frame score: no match is live today, and the real score feed for days we can study opens on 28 Dec.
 - one-second days: 0; fixtures only (210 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
@@ -145,9 +145,9 @@ Making money at honest fills (paper): Horse racing +£120 in 8 d (182 bets, each
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - money at honest fills (paper, flat, each bet once): none: no counted paper trades
-- days since anyone worked on it: 2 (2026-12-23, desk report)
+- days since anyone worked on it: 0 (2026-12-25, desk report)
 - ideas open: 2 (+1 resting) (ideas/snooker.md)
-- next attempt due: 2026-12-25 (RD-SNOOKER)
+- next attempt due: 2026-12-29 (RD-SNOOKER)
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-25
 
 **Rugby (union and league)** · desk: Rugby: nothing live, worth £0. From today (19 Dec 2026) every rugby match is recorded second by second for the first time (match odds, handicap, total points), and two years of history show the match price gives back about 4 points of chance in the 10 minutes after a big score.
