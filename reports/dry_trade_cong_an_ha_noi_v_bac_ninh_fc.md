@@ -4,31 +4,36 @@ How our expected goals is built (first version): every minute the goal signal gi
 Shadow lines are NOT counted anywhere: they show what the readings alone would have done, on honest fills.
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 
-**Bottom line (12:30 UK):** Cong An Ha Noi 1 Bac Ninh FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.35-0.10, the market's 0.29-0.08. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.26. Both ways now: goal side on.
+**Bottom line (12:32 UK):** Cong An Ha Noi 1 Bac Ninh FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.41-0.11, the market's 0.34-0.09. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.26. Both ways now: goal side on.
+
+### WHAT CHANGED: goal signal 31% crossed above the no-goal side's break-even (22%) (12:31 UK, minute 16)
+**Score:** Cong An Ha Noi 1 Bac Ninh FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**Goal signal, next 10 minutes:** total normal 31% (the price says 28%); Cong An Ha Noi normal 25% (price 22%); Bac Ninh FC normal 6% (price 6%). Reading 48 seconds old.
+**Fair price v market:** Cong An Ha Noi 91% v 92%, draw 7% v 7%, Bac Ninh FC 2% v 2%; over 1.5 goals 93% v 94%
+**Form:** the form book has no row for this game
+**Our expected goals:** Cong An Ha Noi 0.38, Bac Ninh FC 0.11 (score 1-0; the market's prices summed to 0.32 and 0.09 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.42.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of under 1.5 goals: in 17.50, out 18.00, -£0.26 (side flipped); rested an offer to back over 1.5 goals at 1.07, £50.00; pulled the offer on over 1.5 goals at 1.07 (reading changed), nothing matched; rested an offer to back over 1.5 goals at 1.07, £50.00. Game total -£0.26.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.40 a minute over the last 5 (5 ticks, 20.00 to 17.50); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£2.94. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 24 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.83 a minute over the last 5 (4 ticks, 5.10 to 4.70); a goal would have cost -£35.43. The goal side lost £0.08 a minute in drift; a goal would have paid +£9.16. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 8 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 22 times in 100; the market says 28%; we say 31%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- EACH GAME 923 (trade model, paper, on watch): watching.
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 16 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 48 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 31%, level with the honest price's 29% (score feed 13 s old, stream 0 s old).
+- OTHER MARKETS (910): goal in 5 min 14% v the price's 15%; Over 4.5 drifted 1 ticks in 2 min; near line Over 1.5 +0 ticks; money 0.8x this game's normal over 5 min; correct score 1-0 +0 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+- GOAL SIGNAL v2 (921): goal in the next 10 min 24%, BELOW the price's 28% (old signal 31%); next 5 min 12% v the price's 15%. Inputs held 149/190, read 10 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: shadow BOTH WAYS OUT of under 1.5 goals: in 17.50, out 18.00, -£0.26 (side flipped) (12:30 UK, minute 15)
 **Score:** Cong An Ha Noi 1 Bac Ninh FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **Goal signal, next 10 minutes:** total high 30% (the price says 28%); Cong An Ha Noi normal 24% (price 22%); Bac Ninh FC normal 6% (price 6%). Reading 45 seconds old.
 **Fair price v market:** Cong An Ha Noi 91% v 92%, draw 7% v 6%, Bac Ninh FC 2% v 2%; over 1.5 goals 93% v 94%
-**Form:** the form book has no row for this game
-**Our expected goals:** Cong An Ha Noi 0.35, Bac Ninh FC 0.10 (score 1-0; the market's prices summed to 0.29 and 0.08 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.42.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** matched £7.65 backing under 1.5 goals at 17.50 (resting offer); out of under 1.5 goals: in 17.50, out 18.00, -£0.26 (side flipped); rested an offer to back over 1.5 goals at 1.07, £50.00. Game total -£0.26.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.18 a minute over the last 5 (6 ticks, 22.00 to 18.00); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£2.94. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.02 a minute over the last 5 (5 ticks, 5.30 to 4.80); a goal would have cost -£35.28. The goal side lost £0.23 a minute in drift; a goal would have paid +£8.24. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 22 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 28%; we say 30%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 15' 30% v 28% (1-0)
-- EACH GAME 923 (trade model, paper, on watch): watching.
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 253 of 609 games agreed, weaker). Facts: minute 15 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 45 s old).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 30%, level with the honest price's 28% (score feed 21 s old, stream 3 s old).
-- OTHER MARKETS (910): goal in 5 min 14% v the price's 15%; Over 4.5 drifted 4 ticks in 2 min; near line Over 1.5 -1 ticks; money 1.0x this game's normal over 5 min; correct score 1-0 -1 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 23%, BELOW the price's 27% (old signal 31%); next 5 min 12% v the price's 15%. Inputs held 144/190, read 17 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed under 1.5 goals at 17.50; BOTH WAYS no-goal side on -> goal side on; goal signal 30% crossed above the goal side's break-even (24%) (12:30 UK, minute 15)
 **Score:** Cong An Ha Noi 1 Bac Ninh FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
