@@ -1,4 +1,4 @@
-# The judgement, live on paper (rule 832), 25 Dec 2026 10:35 UTC
+# The judgement, live on paper (rule 832), 25 Dec 2026 11:05 UTC
 ## The split (job 838, rule 801): what won and lost, not the total
 
 4218 settled bets over 13 day(s), £10 paper each (lays £10 stake). Per £100 = £ per £100 at risk (lay = liability). Won = share of bets that made money on the live exit. £/month at £50 = the same bets at Peter's £50 cap (back: up to the money shown). Opposite side = the other runner backed (goals) or the other side of the draw, at the same second, held to the result.
@@ -81,13 +81,13 @@
 
 | New book beside v1 (frozen 15 Dec 07:40 UTC, RULES_838.md) | Bets | Settled | Settled £ | Since |
 |---|---|---|---|---|
-| JUDGE-838A: exit only on a reason it entered for; one entry per match per market | 1134 | 1129 | £-648.20 | 15 Dec 08:45 |
-| JUDGE-838B: no entry against the live signal | 2640 | 2634 | £-867.53 | 15 Dec 08:45 |
+| JUDGE-838A: exit only on a reason it entered for; one entry per match per market | 1135 | 1129 | £-648.20 | 15 Dec 08:45 |
+| JUDGE-838B: no entry against the live signal | 2641 | 2634 | £-867.53 | 15 Dec 08:45 |
 
 ---
 
 Must-haves: all apply except 2 and 5 in part (this is a forward book from tonight: it uses no history and has no chooser/judge split; the readings were fixed from 827's years) and 6 (the back-test is 827's, rerunning on v7).
-**Bottom line: 6 ENTER, 30 HOLD and 6 OUT verdicts today on 8 live matches (455 match-minutes read, 296 with a clean gap reading); 4224 paper bets, 4218 settled, £-1,546.04 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
+**Bottom line: 7 ENTER, 41 HOLD and 9 OUT verdicts today on 11 live matches (585 match-minutes read, 407 with a clean gap reading); 4225 paper bets, 4218 settled, £-1,546.04 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
 £ a month if every day ran like the 13 day(s) so far: £-12,608.31 at the £50 cap, £-64,252.38 uncapped (stake = all the money shown). One evening is not a month.
 
 | Entry | Bets | Settled £ | Per £100 | Opposite side, same second |
