@@ -5,51 +5,54 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (13:13 UK):** Sheff Utd 1 Middlesbrough 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.47-0.70. The live trader: 2 positions on this game (1 counted, the rest watching only), -£7.78 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.33.**
+**Bottom line (13:15 UK):** Sheff Utd 1 Middlesbrough 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.55-0.83. The live trader: 2 positions on this game (1 counted, the rest watching only), -£8.45 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.33.**
+
+### WHAT CHANGED: AS PETER (925): the reading says UNDER but no entry: price 5.60 is 5.0 or longer (safety cap) (13:14 UK, minute 45)
+**Score:** Sheff Utd 1 Middlesbrough 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 4% goal in 10 min (28 s old, v2 inputs 162/190); break-even under 36% / over 37%; fair Over 1.5 80% v market 82%; score 1-0 (Betfair's goal lines + Correct Score), 45'. Did: no action since the last entry. Game +£0.00, day (all games) +£1.33.
+**Goal signal:** no fresh reading for this game (newest 756 seconds old); the price says 36% for the next 10 minutes.
+**Fair price v market:** Sheff Utd 58% v 53%, draw 26% v 29%, Middlesbrough 15% v 18%; over 1.5 goals 78% v 82%
+**Form:** Sheff Utd 7 points from last 6, scoring 1.3 and conceding 1.2 a game; Middlesbrough 13 points, 1.5 and 0.8. Rating gap -37 to Sheff Utd. Rest 8 v 7 days.
+**Our expected goals:** Sheff Utd 0.00, Middlesbrough 0.00 (score 1-0; the market's prices summed to 0.55 and 0.82 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Sheff Utd 1.38, Middlesbrough 2.11, total 3.49 (ratings to 2026-12-23, 105+ games each); rest of game from minute 44: 2.07; chances so far 0.57-0.00 (on target 2-0, shots 5-3, Sofascore, 56 s old, its minute 44); running total 2.64. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.89.
+**What we did (the live trader's frozen plans, paper):** OPEN: Staged First Goal on Over 1.5 Goals, in at 1.09; now -£1.78 if closed at the real price
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.80 a minute over the last 5 (10 ticks, 7.20 to 5.60); a goal would have cost -£50.00. The goal side lost £0.49 a minute in drift; a goal would have paid +£8.33. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 37 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.44 a minute over the last 5 (16 ticks, 2.26 to 1.97); a goal would have cost -£29.82. The goal side lost £1.13 a minute in drift; a goal would have paid +£23.11. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 33 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 36 times in 100; the market says 35%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 44' ? v 35% (1-0)
+- EACH GAME 923 (trade model, paper, on watch): no reading (48 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (757 s old, must be under 180 s) (rule 38).
+  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 31 open, 13 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 0 (current score): back/lay 5.40/5.70 now, 6.80/7.00 5 minutes ago; one quiet minute +£2.24 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £242 at our resting price, £23 to take; should be 5.52 from the busy markets (behind by 0 steps).
+  - Correct score 2 - 0 (Sheff Utd scores next): back/lay 8.60/8.80 now, 9.20/9.80 5 minutes ago; one quiet minute +£1.11 per £50 backed; a goal now -£10.18; gap 1 steps; money waiting £7 at our resting price, £2 to take; should be 8.57 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 1 (Middlesbrough scores next): back/lay 4.60/4.80 now, 5.00/5.20 5 minutes ago; one quiet minute +£0.82 per £50 backed; a goal now -£28.28; gap 2 steps; money waiting £4 at our resting price, £290 to take; should be 5.19 from the busy markets (behind by 5 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 6 placed, 2 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Goal Lines: back Over 4.5 at 12.50: +£8.03 on £50 (+16.1p per £1), quiet minute -, gap 3 steps, money £63, implied 10.57**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 12.50: +£8.03 on £50 (+16.1p per £1), quiet minute -£3.04, gap 2 steps, money £162, implied 10.57**
+    - **Correct Score: back Any Other Home Win at 48.00: +£5.95 on £21 (+28.0p per £1), quiet minute -£2.00, gap 2 steps, money £21, implied 36.78**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 4.50: +£4.32 on £50 (+8.6p per £1), quiet minute -£1.96, gap 1 steps, money £77, implied 4.08**
+    - **First Half Goals 2.5: back Over 2.5 Goals at 100.00: +£3.97 on £10 (+40.9p per £1), quiet minute -, gap - steps, money £10, implied 69.58**
+    - **Asian Handicap: back Middlesbrough -1.25 at 18.35: +£2.55 on £28 (+9.0p per £1), quiet minute -£3.04, gap 8 steps, money £28, implied 16.43**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 140.00: +£2.47 on £20 (+12.5p per £1), quiet minute +£0.00, gap 84 steps, money £20, implied 121.93**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 46.00: +£2.17 on £6 (+36.2p per £1), quiet minute -£4.18, gap 3 steps, money £6, implied 33.10**
+    - **Match Odds: lay The Draw at 3.55: +£1.90 on £50 (+3.8p per £1), quiet minute +£0.00, gap 1 steps, money £78, implied 3.75**
+    - **First Half Goals 1.5: back Over 1.5 Goals at 11.50: +£1.72 on £2 (+85.9p per £1), quiet minute -, gap - steps, money £2, implied 6.07**
+    - **Match Odds and Both teams to Score: back Sheff Utd/Yes at 5.10: +£0.98 on £50 (+2.0p per £1), quiet minute -£1.53, gap 8 steps, money £244, implied 4.92**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.02: +£0.95 on £50 (+1.9p per £1), quiet minute -£1.13, gap 1 steps, money £64, implied 1.96**
+  - Break-even, back Over 0.75 (Goal Lines): pays if a goal comes more than -; the market says 29 in 100; we say -.
+  - Break-even, back Over 1 (Goal Lines): pays if a goal comes more than -; the market says 29 in 100; we say -.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay Yes (Both teams to Score?) 1.73 out 1.72 -£0.01 (the side flipped). Running total -£0.01 on 1 trades.
+- 910 READINGS: no reading (last one 40 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (last one 31 s old, limit 30 s).
 
 ### WHAT CHANGED: AS PETER (925): the reading says UNDER but no entry: price 5.80 is 5.0 or longer (safety cap) (13:13 UK, minute 43)
 **Score:** Sheff Utd 1 Middlesbrough 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 4% goal in 10 min (19 s old, v2 inputs 163/190); break-even under 29% / over 33%; fair Over 1.5 81% v market 83%; score 1-0 (Betfair's goal lines + Correct Score), 43'. Did: no action since the last entry. Game +£0.00, day (all games) +£1.33.
 **Goal signal:** no fresh reading for this game (newest 679 seconds old); the price says 36% for the next 10 minutes.
-**Fair price v market:** Sheff Utd 58% v 52%, draw 26% v 29%, Middlesbrough 16% v 19%; over 1.5 goals 78% v 83%
-**Form:** Sheff Utd 7 points from last 6, scoring 1.3 and conceding 1.2 a game; Middlesbrough 13 points, 1.5 and 0.8. Rating gap -37 to Sheff Utd. Rest 8 v 7 days.
-**Our expected goals:** Sheff Utd 0.00, Middlesbrough 0.00 (score 1-0; the market's prices summed to 0.47 and 0.70 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Sheff Utd 1.38, Middlesbrough 2.11, total 3.49 (ratings to 2026-12-23, 105+ games each); rest of game from minute 43: 2.10; chances so far 0.57-0.00 (on target 2-0, shots 5-3, Sofascore, 125 s old, its minute 42); running total 2.68. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.89.
-**What we did (the live trader's frozen plans, paper):** OPEN: Staged First Goal on Over 1.5 Goals, in at 1.09; now -£1.65 if closed at the real price
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.03 a minute over the last 5 (7 ticks, 7.00 to 5.80); a goal would have cost -£50.00. The goal side lost £0.41 a minute in drift; a goal would have paid +£8.33. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 33 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.26 a minute over the last 5 (13 ticks, 2.28 to 2.02); a goal would have cost -£30.34. The goal side lost £0.90 a minute in drift; a goal would have paid +£23.70. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 28 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 29 times in 100; the market says 35%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 39' ? v 35% (1-0); 40' ? v 36%; 41' ? v 34%; 42' ? v 35%; 43' ? v 35%
-- EACH GAME 923 (trade model, paper, on watch): no reading (40 s old).
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (680 s old, must be under 180 s) (rule 38).
-  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 31 open, 13 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 5.70/5.90 now, 7.00/7.40 5 minutes ago; one quiet minute +£2.49 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £261 at our resting price, £33 to take; should be 5.69 from the busy markets (behind by 1 steps).
-  - Correct score 2 - 0 (Sheff Utd scores next): back/lay 8.80/9.20 now, 9.60/10.50 5 minutes ago; one quiet minute +£1.38 per £50 backed; a goal now -£9.55; gap 2 steps; money waiting £34 at our resting price, £36 to take; should be 9.20 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 1 (Middlesbrough scores next): back/lay 4.60/4.80 now, 5.10/5.30 5 minutes ago; one quiet minute +£1.02 per £50 backed; a goal now -£28.89; gap 2 steps; money waiting £306 at our resting price, £49 to take; should be 5.08 from the busy markets (behind by 4 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 5 placed, 2 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 1.5: back Over 1.5 Goals at 10.50: +£22.63 on £24 (+95.2p per £1), quiet minute -£5.91, gap 2 steps, money £24, implied 5.28**
-    - **Half Time Score: back 1 - 1 at 16.00: +£10.41 on £14 (+72.1p per £1), quiet minute -£5.79, gap 6 steps, money £14, implied 9.12**
-    - **First Half Goals 2.5: back Over 2.5 Goals at 100.00: +£8.53 on £10 (+87.9p per £1), quiet minute -, gap - steps, money £10, implied 52.17**
-    - **Correct Score: back Any Other Away Win at 50.00: +£6.28 on £20 (+30.8p per £1), quiet minute -£2.73, gap 1 steps, money £20, implied 37.49**
-    - **Goal Lines: back Over 4.5 at 11.50: +£5.86 on £50 (+11.7p per £1), quiet minute -£3.19, gap 4 steps, money £68, implied 10.11**
-    - **Sheff Utd +2: back Middlesbrough -2 at 75.00: +£3.11 on £14 (+23.0p per £1), quiet minute -£2.27, gap 6 steps, money £14, implied 59.76**
-    - **Half Time: lay Sheff Utd at 1.07: +£2.69 on £50 (+5.4p per £1), quiet minute -£0.95, gap 2 steps, money £52, implied 1.13**
-    - **Match Odds: lay The Draw at 3.45: +£2.10 on £50 (+4.2p per £1), quiet minute -£0.29, gap 1 steps, money £90, implied 3.66**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 40.00: +£1.72 on £7 (+25.9p per £1), quiet minute -£3.70, gap 3 steps, money £7, implied 31.16**
-    - **Asian Handicap: back Middlesbrough -0.75 at 7.28: +£1.58 on £50 (+3.2p per £1), quiet minute -£0.88, gap 5 steps, money £72, implied 6.92**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 4.30: +£1.52 on £22 (+7.0p per £1), quiet minute -£1.82, gap 1 steps, money £22, implied 3.96**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 12.00: +£0.95 on £6 (+16.6p per £1), quiet minute -£2.64, gap 1 steps, money £6, implied 10.11**
-  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  - Break-even, back Over 0.75 (Goal Lines): pays if a goal comes more than -; the market says 28 in 100; we say -.
-  - Break-even, back Over 1 (Goal Lines): pays if a goal comes more than -; the market says 28 in 100; we say -.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: lay Yes (Both teams to Score?) 1.73 out 1.72 -£0.01 (the side flipped). Running total -£0.01 on 1 trades.
-- 910 READINGS: no reading (last one 30 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): goal in the next 10 min 4%, BELOW the price's 9% (old signal 5%); next 5 min 3% v the price's 7%. Inputs held 163/190, read 22 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:08 UK, minute 39)
 **Score:** Sheff Utd 1 Middlesbrough 0 (confirmed by Betfair's Correct Score and its goal-line markets)
