@@ -5,29 +5,34 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (15:47 UK):** Boreham Wood 2 Wealdstone 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.44-0.45. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (15:49 UK):** Boreham Wood 2 Wealdstone 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.48-0.47. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: HALF-TIME Boreham Wood 2-1 Wealdstone (15:48 UK, minute 45)
+**Score:** Boreham Wood 2 Wealdstone 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 33 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 2366 seconds old); the price says 35% for the next 10 minutes.
+**Fair price v market:** Boreham Wood 86% v 87%, draw 11% v 10%, Wealdstone 3% v 3%; over 3.5 goals 82% v 88%
+**Form:** the form book has no row for this game
+**Our expected goals:** Boreham Wood 0.00, Wealdstone 0.00 (score 2-1; the market's prices summed to 1.48 and 0.47 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Boreham Wood 1.46, Wealdstone 0.97, total 2.43 (ratings to 2026-12-23, 16+ games each); rest of game from minute 45: 1.41; chances so far: no live stats feed for this game. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.79.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid -£6.63 a minute over the last 5 (-58 ticks, 2.90 to 8.60); a goal would have cost -£50.00. The goal side made £3.49 a minute in drift; a goal would have paid +£27.44. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- under 4.5 / over 4.5 goals: no goal paid -£3.97 a minute over the last 5 (-72 ticks, 1.64 to 2.72); a goal would have cost -£40.47. The goal side made £6.55 a minute in drift; a goal would have paid +£66.90. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 35%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 46' ? v 36% (2-1); 47' ? v 37%
+- EACH GAME 923 (trade model, paper, on watch): no reading (55 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2368 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (half time or finished).
+- GOAL SIGNAL v2 (921): no reading (last one 40 s old, limit 30 s).
 
 ### WHAT CHANGED: AS PETER (925) stands aside: the goal signal has not yet seen the last goal (its reading is on the old score) (15:46 UK, minute 46)
 **Score:** Boreham Wood 2 Wealdstone 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 38 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 2254 seconds old); the price says 36% for the next 10 minutes.
-**Fair price v market:** Boreham Wood 83% v 87%, draw 13% v 10%, Wealdstone 4% v 3%; over 3.5 goals 83% v 89%
-**Form:** the form book has no row for this game
-**Our expected goals:** Boreham Wood 0.00, Wealdstone 0.00 (score 2-1; the market's prices summed to 1.44 and 0.45 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Boreham Wood 1.46, Wealdstone 0.97, total 2.43 (ratings to 2026-12-23, 16+ games each); rest of game from minute 45: 1.41; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.79.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid -£6.67 a minute over the last 5 (-54 ticks, 3.20 to 9.60); a goal would have cost -£50.00. The goal side made £2.92 a minute in drift; a goal would have paid +£23.52. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 4.5 / over 4.5 goals: no goal paid -£3.86 a minute over the last 5 (-68 ticks, 1.72 to 2.80); a goal would have cost -£41.04. The goal side made £5.61 a minute in drift; a goal would have paid +£58.46. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 36%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 44' ? v 43% (2-1)
-- EACH GAME 923 (trade model, paper, on watch): no reading (54 s old).
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2256 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 25 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 38 s old).
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 3 to Boreham Wood: Boreham Wood 2-1 Wealdstone (15:45 UK, minute 44)
 **Score:** Boreham Wood 2 Wealdstone 1 (confirmed by Betfair's Correct Score and its goal-line markets)

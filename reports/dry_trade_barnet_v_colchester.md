@@ -7,27 +7,32 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 
 **Bottom line (15:48 UK):** Barnet 1 Colchester 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.95-0.43. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-0 (+1 side unknown), it is 1-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 32 to 34 are void. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
 
-### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (15:43 UK, minute 43)
+### WHAT CHANGED: HALF-TIME Barnet 1-0 Colchester (15:48 UK, minute 45)
 **Score:** Barnet 1 Colchester 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 47 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
-**Goal signal:** no fresh reading for this game (newest 2061 seconds old); the price says 33% for the next 10 minutes.
-**Fair price v market:** Barnet 82% v 85%, draw 14% v 12%, Colchester 4% v 3%; over 1.5 goals 79% v 81%
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: no goal-signal input row from 910 this cycle: v2 shows 'no reading'; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 2341 seconds old); the price says 27% for the next 10 minutes.
+**Fair price v market:** Barnet 83% v 85%, draw 14% v 12%, Colchester 3% v 2%; over 1.5 goals 75% v 78%
 **Form:** Barnet 11 points from last 6, scoring 1.3 and conceding 0.7 a game; Colchester 6 points, 1.0 and 1.3. Rating gap +230 to Barnet. Rest 7 v 6 days.
-**Our expected goals:** Barnet 0.00, Colchester 0.00 (score 1-0; the market's prices summed to 0.81 and 0.36 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Barnet 2.16, Colchester 1.03, total 3.19 (ratings to 2026-12-23, 59+ games each); rest of game from minute 45: 1.85; chances so far 0.29-0.00 (on target 1-0, shots 7-1, Sofascore, 33 s old, its minute 45); running total 2.14. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.01.
+**Our expected goals:** Barnet 0.00, Colchester 0.00 (score 1-0; the market's prices summed to 0.95 and 0.43 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Barnet 2.16, Colchester 1.03, total 3.19 (ratings to 2026-12-23, 59+ games each); rest of game from minute 45: 1.85; chances so far 0.29-0.00 (on target 1-0, shots 7-1, Sofascore, 131 s old, its minute 45); running total 2.14. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.01.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.03 a minute over the last 5 (9 ticks, 6.40 to 5.30); a goal would have cost -£50.00. The goal side lost £0.32 a minute in drift; a goal would have paid +£9.80. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.04 a minute over the last 5 (12 ticks, 2.18 to 1.97); a goal would have cost -£29.43. The goal side lost £1.05 a minute in drift; a goal would have paid +£25.29. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 29 times in 100; the market says 33%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 37' ? v 33% (1-0); 38' ? v 33%; 39' ? v 33%; 40' ? v 33%; 41' ? v 33%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 35 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2063 s old, must be under 180 s) (rule 38).
+- under 1.5 / over 1.5 goals: no goal paid +£1.43 a minute over the last 5 (7 ticks, 5.50 to 4.80); a goal would have cost -£50.00. The goal side lost £0.39 a minute in drift; a goal would have paid +£11.76. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 25 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.96 a minute over the last 5 (17 ticks, 2.02 to 1.84); a goal would have cost -£28.96. The goal side lost £0.88 a minute in drift; a goal would have paid +£29.25. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 22 times in 100; the market says 27%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 43' ? v 33% (1-0); 44' ? v 34%; 45' ? v 34%; 46' ? v 27%; 47' ? v 28%
+- EACH GAME 923 (trade model, paper, on watch): 910 reading 39 s old.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2341 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 25 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 47 s old).
+- 910 READINGS: no reading (half time or finished).
+- GOAL SIGNAL v2 (921): no reading (no goal-signal input row from 910 this cycle: v2 shows 'no reading').
+
+### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (15:43 UK, minute 43)
+**Score:** Barnet 1 Colchester 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 47 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 2061 seconds old); the price says 33% for the next 10 minutes.
 
 ### WHAT CHANGED: AS PETER (925) stands aside: the goal signal has not yet seen the last goal (its reading is on the old score) (15:37 UK, minute 37)
 **Score:** Barnet 1 Colchester 0 (confirmed by Betfair's Correct Score and its goal-line markets)

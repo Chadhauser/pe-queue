@@ -7,27 +7,34 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 
 **Bottom line (15:48 UK):** Blackburn 0 Birmingham 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.58-0.71. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:47 UK, minute 46)
+### WHAT CHANGED: HALF-TIME Blackburn 0-1 Birmingham (15:48 UK, minute 45)
 **Score:** Blackburn 0 Birmingham 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 reading 39 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
-**Goal signal:** no fresh reading for this game (newest 2296 seconds old); the price says 28% for the next 10 minutes.
-**Fair price v market:** Blackburn 9% v 11%, draw 22% v 26%, Birmingham 68% v 63%; over 1.5 goals 74% v 78%
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 has no fair price for the next goal line; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 2342 seconds old); the price says 26% for the next 10 minutes.
+**Fair price v market:** Blackburn 7% v 10%, draw 20% v 25%, Birmingham 73% v 63%; over 1.5 goals 72% v 78%
 **Form:** Blackburn 7 points from last 6, scoring 1.2 and conceding 1.5 a game; Birmingham 7 points, 1.5 and 1.8. Rating gap -8 to Blackburn. Rest 7 v 7 days.
 **Our expected goals:** Blackburn 0.00, Birmingham 0.00 (score 0-1; the market's prices summed to 0.58 and 0.71 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Blackburn 1.29, Birmingham 1.25, total 2.54 (ratings to 2026-12-23, 59+ games each); rest of game from minute 45: 1.48; chances so far 0.86-0.86 (on target 3-3, shots 9-4, Sofascore, 45 s old, its minute 45); running total 3.20. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.73.
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Blackburn 1.29, Birmingham 1.25, total 2.54 (ratings to 2026-12-23, 59+ games each); rest of game from minute 45: 1.48; chances so far 0.86-0.86 (on target 3-3, shots 9-4, Sofascore, 144 s old, its minute 45); running total 3.20. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.73.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.07 a minute over the last 5 (5 ticks, 5.10 to 4.60); a goal would have cost -£50.00. The goal side lost £0.31 a minute in drift; a goal would have paid +£12.25. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 20 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.89 a minute over the last 5 (16 ticks, 1.92 to 1.76); a goal would have cost -£29.13. The goal side lost £0.94 a minute in drift; a goal would have paid +£31.53. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 23 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 18 times in 100; the market says 28%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 42' ? v 33% (0-1); 43' ? v 33%; 44' ? v 33%; 45' ? v 27%
-- EACH GAME 923 (trade model, paper, on watch): no reading (64 s old).
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2298 s old, must be under 180 s) (rule 38).
+- under 1.5 / over 1.5 goals: no goal paid +£0.83 a minute over the last 5 (4 ticks, 5.10 to 4.70); a goal would have cost -£50.00. The goal side lost £0.38 a minute in drift; a goal would have paid +£12.25. Break-even: the no-goal side if a goal comes less than 14 in 100 in 10 minutes, the goal side if more than 24 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.83 a minute over the last 5 (15 ticks, 1.92 to 1.77); a goal would have cost -£29.57. The goal side lost £2.74 a minute in drift; a goal would have paid +£30.91. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 47 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 14 times in 100; the market says 26%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 46' ? v 28% (0-1)
+- EACH GAME 923 (trade model, paper, on watch): 910 reading 39 s old.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2342 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 28 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (last one 53 s old, limit 30 s).
+- GOAL SIGNAL EVERY SECOND (910): the one-second stream for this game is 150 s old: no per-second reading (the minute signal still stands).
+- OTHER MARKETS (910): no reading (it needs the one-second stream).
+- GOAL SIGNAL v2 (921): goal in the next 10 min 6%, level with the price's - (old signal 3%); next 5 min 3% v the price's -. Inputs held 106/190, read 22 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:47 UK, minute 46)
+**Score:** Blackburn 0 Birmingham 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 reading 39 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 2296 seconds old); the price says 28% for the next 10 minutes.
 
 ### WHAT CHANGED: AS PETER (925) stands aside: the goal signal has not yet seen the last goal (its reading is on the old score) (15:42 UK, minute 41)
 **Score:** Blackburn 0 Birmingham 1 (confirmed by Betfair's Correct Score and its goal-line markets)

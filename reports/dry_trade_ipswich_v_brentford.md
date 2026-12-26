@@ -5,51 +5,55 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (15:47 UK):** Ipswich 0 Brentford 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.58-1.03. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (15:48 UK):** Ipswich 0 Brentford 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.58-1.03. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: HALF-TIME Ipswich 0-0 Brentford (15:47 UK, minute 45)
+**Score:** Ipswich 0 Brentford 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 35 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 2327 seconds old); the price says 31% for the next 10 minutes.
+**Fair price v market:** Ipswich 20% v 19%, draw 36% v 33%, Brentford 44% v 48%; over 0.5 goals 76% v 84%
+**Form:** Ipswich 1 points from last 6, scoring 0.5 and conceding 2.5 a game; Brentford 11 points, 2.2 and 1.0. Rating gap -119 to Ipswich. Rest 6 v 7 days.
+**Our expected goals:** Ipswich 0.00, Brentford 0.00 (score 0-0; the market's prices summed to 0.58 and 1.03 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Ipswich 1.42, Brentford 1.44, total 2.86 (ratings to 2026-12-23, 9+ games each); rest of game from minute 45: 1.66; chances so far 0.29-0.29 (on target 1-1, shots 5-8, Sofascore, 145 s old, its minute 45); running total 2.24. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.22.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£2.53 a minute over the last 5 (8 ticks, 7.80 to 6.20); a goal would have cost -£50.00. The goal side lost £0.42 a minute in drift; a goal would have paid +£7.35. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 36 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£1.65 a minute over the last 5 (18 ticks, 2.50 to 2.14); a goal would have cost -£29.84. The goal side lost £1.11 a minute in drift; a goal would have paid +£19.60. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 36 in 100.
+- the draw (back it / lay it): no goal paid +£0.63 a minute over the last 5 (4 ticks, 3.30 to 3.10); a goal would have cost -£3.08 (reopened price from our fair price). The goal side lost £0.66 a minute in drift; a goal would have paid +£3.71. Break-even: the no-goal side if a goal comes less than 67 in 100 in 10 minutes, the goal side if more than 64 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 31%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 43' ? v 39% (0-0); 44' ? v 40%; 45' ? v 32%; 46' ? v 33%
+- EACH GAME 923 (trade model, paper, on watch): no reading (65 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2327 s old, must be under 180 s) (rule 38).
+  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 44 open, 16 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 0 (current score): back/lay 6.00/6.40 now, 7.40/7.60 5 minutes ago; one quiet minute +£1.84 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £44 at our resting price, £28 to take; should be 6.03 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 0 (Ipswich scores next): back/lay 9.40/10.00 now, 10.00/10.50 5 minutes ago; one quiet minute +£0.49 per £50 backed; a goal now -£8.52; gap 3 steps; money waiting £42 at our resting price, £17 to take; should be 9.48 from the busy markets (behind by 1 steps).
+  - Correct score 0 - 1 (Brentford scores next): back/lay 4.90/5.00 now, 5.50/5.70 5 minutes ago; one quiet minute +£1.37 per £50 backed; a goal now -£29.26; gap 1 steps; money waiting £47 at our resting price, £87 to take; should be 5.19 from the busy markets (behind by 2 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 2 placed, 1 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Correct Score: back Any Other Away Win at 40.00: +£9.53 on £50 (+19.1p per £1), quiet minute -£0.48, gap 1 steps, money £101, implied 32.94**
+    - **Goal Lines: back Over 4.5 at 32.00: +£6.70 on £50 (+13.4p per £1), quiet minute -£3.16, gap 3 steps, money £54, implied 27.67**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 10.00: +£3.08 on £50 (+6.2p per £1), quiet minute -£2.57, gap 1 steps, money £320, implied 9.25**
+    - **First Half Goals 0.5: back Under 0.5 Goals at 1.06: +£2.94 on £50 (+5.9p per £1), quiet minute +£1.65, gap 1 steps, money £175, implied 1.00**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 3.90: +£1.56 on £50 (+3.1p per £1), quiet minute -£1.90, gap 1 steps, money £60, implied 3.73**
+    - **Match Odds and Over/Under 3.5 Goals: back Ipswich/Over 3.5 Goals at 65.00: +£1.33 on £16 (+8.5p per £1), quiet minute -£4.00, gap 3 steps, money £16, implied 58.74**
+    - **Match Odds: lay The Draw at 3.10: +£0.82 on £50 (+1.6p per £1), quiet minute -£0.33, gap 1 steps, money £505, implied 3.20**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 32.00: +£0.52 on £4 (+13.4p per £1), quiet minute -£3.24, gap 1 steps, money £4, implied 27.67**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 120.00: +£0.42 on £2 (+20.9p per £1), quiet minute -, gap - steps, money £2, implied 97.26**
+    - **Ipswich +1: back Brentford -1 at 4.90: +£0.25 on £10 (+2.4p per £1), quiet minute +£3.51, gap 4 steps, money £10, implied 4.71**
+    - **Asian Handicap: lay Ipswich +1 at 1.40: +£0.10 on £50 (+0.2p per £1), quiet minute +£0.22, gap 4 steps, money £828, implied 1.41**
+    - **Half Time: back The Draw at 1.01: +£0.04 on £4 (+1.0p per £1), quiet minute +£1.66, gap 5 steps, money £4, implied 1.00**
+  - Break-even, back Yes (Both teams to Score?): pays if a goal comes more than 29 in 100; the market says 31 in 100; we say -.
+  - Break-even, lay Yes (Both teams to Score?): pays if a goal comes less than 27 in 100; the market says 31 in 100; we say -.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+- 910 READINGS: no reading (last one 17 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 35 s old).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:43 UK, minute 43)
 **Score:** Ipswich 0 Brentford 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 47 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 2080 seconds old); the price says 39% for the next 10 minutes.
-**Fair price v market:** Ipswich 20% v 21%, draw 34% v 31%, Brentford 46% v 48%; over 0.5 goals 80% v 86%
-**Form:** Ipswich 1 points from last 6, scoring 0.5 and conceding 2.5 a game; Brentford 11 points, 2.2 and 1.0. Rating gap -119 to Ipswich. Rest 6 v 7 days.
-**Our expected goals:** Ipswich 0.00, Brentford 0.00 (score 0-0; the market's prices summed to 0.49 and 0.87 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Ipswich 1.42, Brentford 1.44, total 2.86 (ratings to 2026-12-23, 9+ games each); rest of game from minute 46: 1.62; chances so far 0.29-0.29 (on target 1-1, shots 5-8, Sofascore, 72 s old, its minute 45); running total 2.20. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.22.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£2.18 a minute over the last 5 (8 ticks, 8.80 to 7.20); a goal would have cost -£50.00. The goal side lost £0.34 a minute in drift; a goal would have paid +£6.37. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 35 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.49 a minute over the last 5 (18 ticks, 2.72 to 2.36); a goal would have cost -£31.11. The goal side lost £0.86 a minute in drift; a goal would have paid +£18.01. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 32 in 100.
-- the draw (back it / lay it): no goal paid +£0.60 a minute over the last 5 (4 ticks, 3.45 to 3.25); a goal would have cost -£1.47 (reopened price from our fair price). The goal side lost £0.62 a minute in drift; a goal would have paid +£2.13. Break-even: the no-goal side if a goal comes less than 80 in 100 in 10 minutes, the goal side if more than 75 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 39%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 38' ? v 38% (0-0); 39' ? v 38%; 40' ? v 38%; 41' ? v 38%; 41' ? v 39%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 35 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2082 s old, must be under 180 s) (rule 38).
-  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 44 open, 16 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 0 (current score): back/lay 7.00/7.40 now, 8.40/8.60 5 minutes ago; one quiet minute +£1.59 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £455 at our resting price, £47 to take; should be 7.01 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 0 (Ipswich scores next): back/lay 9.60/10.00 now, 10.50/11.50 5 minutes ago; one quiet minute +£1.47 per £50 backed; a goal now -£14.32; gap 2 steps; money waiting £49 at our resting price, £347 to take; should be 9.76 from the busy markets (behind by 0 steps).
-  - Correct score 0 - 1 (Brentford scores next): back/lay 5.40/5.50 now, 5.90/6.20 5 minutes ago; one quiet minute +£1.25 per £50 backed; a goal now -£30.37; gap 1 steps; money waiting £507 at our resting price, £61 to take; should be 5.70 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 2 placed, 1 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 0.5: back Over 0.5 Goals at 6.00: +£11.32 on £30 (+37.3p per £1), quiet minute -£4.92, gap 2 steps, money £30, implied 4.30**
-    - **Half Time: back Brentford at 9.20: +£7.35 on £27 (+27.2p per £1), quiet minute -£4.60, gap 4 steps, money £27, implied 7.11**
-    - **Goal Lines: back Over 3.5 at 8.00: +£2.43 on £50 (+4.9p per £1), quiet minute -, gap - steps, money £215, implied 7.50**
-    - **First Half Goals 1.5: back Over 1.5 Goals at 70.00: +£2.29 on £2 (+102.1p per £1), quiet minute -, gap - steps, money £2, implied 33.95**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 22.00: +£1.77 on £50 (+3.5p per £1), quiet minute -£2.71, gap 2 steps, money £54, implied 20.84**
-    - **Half Time Score: lay 0 - 0 at 1.20: +£1.16 on £16 (+7.5p per £1), quiet minute -£2.22, gap 3 steps, money £16, implied 1.30**
-    - **Correct Score: back 0 - 3 at 24.00: +£0.88 on £23 (+3.9p per £1), quiet minute -£1.20, gap 1 steps, money £23, implied 22.66**
-    - **Match Odds: lay The Draw at 3.25: +£0.66 on £50 (+1.3p per £1), quiet minute -£0.94, gap 1 steps, money £1,263, implied 3.34**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 3.35: +£0.53 on £26 (+2.0p per £1), quiet minute -£1.59, gap 1 steps, money £26, implied 3.24**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 8.20: +£0.47 on £6 (+7.5p per £1), quiet minute -£2.38, gap 1 steps, money £6, implied 7.50**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 75.00: +£0.43 on £5 (+8.2p per £1), quiet minute -, gap - steps, money £5, implied 67.94**
-    - **Match Odds and Over/Under 3.5 Goals: back Ipswich/Over 3.5 Goals at 44.00: +£0.38 on £23 (+1.6p per £1), quiet minute -£2.62, gap 6 steps, money £23, implied 42.46**
-  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  - Break-even, back Yes (Both teams to Score?): pays if a goal comes more than 34 in 100; the market says 31 in 100; we say -.
-  - Break-even, lay Yes (Both teams to Score?): pays if a goal comes less than 19 in 100; the market says 31 in 100; we say -.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
-- 910 READINGS: no reading (last one 18 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 35 s old).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:38 UK, minute 38)
 **Score:** Ipswich 0 Brentford 0 (confirmed by Betfair's Correct Score and its goal-line markets)

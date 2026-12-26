@@ -5,30 +5,39 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (15:47 UK):** Notts Co 1 Cambridge Utd 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.63-0.48. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (15:53 UK):** Notts Co 1 Cambridge Utd 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.63-0.48. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:52 UK, minute 45)
+**Score:** Notts Co 1 Cambridge Utd 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: no goal-signal input row from 910 this cycle: v2 shows 'no reading'; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 2634 seconds old); the price says 24% for the next 10 minutes.
+**Fair price v market:** Notts Co 76% v 68%, draw 19% v 24%, Cambridge Utd 5% v 8%; over 1.5 goals 65% v 74%
+**Form:** Notts Co 11 points from last 6, scoring 1.2 and conceding 0.5 a game; Cambridge Utd 9 points, 1.2 and 1.8. Rating gap +49 to Notts Co. Rest 7 v 8 days.
+**Our expected goals:** Notts Co 0.00, Cambridge Utd 0.00 (score 1-0; the market's prices summed to 0.63 and 0.48 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Notts Co 1.46, Cambridge Utd 1.26, total 2.72 (ratings to 2026-12-23, 12+ games each); rest of game from minute 45: 1.58; chances so far 0.57-0.29 (on target 2-1, shots 6-7, Sofascore, 91 s old, its minute 45); running total 2.44. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.30.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.51 a minute over the last 5 (7 ticks, 4.50 to 3.90); a goal would have cost -£50.00. The goal side lost £0.51 a minute in drift; a goal would have paid +£14.70. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.86 a minute over the last 5 (14 ticks, 1.73 to 1.59); a goal would have cost -£27.82. The goal side lost £1.30 a minute in drift; a goal would have paid +£36.84. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 24%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' ? v 24% (1-0)
+- EACH GAME 923 (trade model, paper, on watch): no reading (101 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2636 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (half time or finished).
+- GOAL SIGNAL v2 (921): no reading (last one 31 s old, limit 30 s).
+
+### WHAT CHANGED: HALF-TIME Notts Co 1-0 Cambridge Utd (15:47 UK, minute 45)
+**Score:** Notts Co 1 Cambridge Utd 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 35 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 2324 seconds old); the price says 24% for the next 10 minutes.
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (15:45 UK, minute 46)
 **Score:** Notts Co 1 Cambridge Utd 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 46 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 2216 seconds old); the price says 24% for the next 10 minutes.
-**Fair price v market:** Notts Co 72% v 71%, draw 21% v 22%, Cambridge Utd 7% v 7%; over 1.5 goals 67% v 75%
-**Form:** Notts Co 11 points from last 6, scoring 1.2 and conceding 0.5 a game; Cambridge Utd 9 points, 1.2 and 1.8. Rating gap +49 to Notts Co. Rest 7 v 8 days.
-**Our expected goals:** Notts Co 0.00, Cambridge Utd 0.00 (score 1-0; the market's prices summed to 0.62 and 0.47 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Notts Co 1.46, Cambridge Utd 1.26, total 2.72 (ratings to 2026-12-23, 12+ games each); rest of game from minute 45: 1.58; chances so far 0.57-0.29 (on target 2-1, shots 6-7, Sofascore, 15 s old, its minute 45); running total 2.44. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.30.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.67 a minute over the last 5 (7 ticks, 4.80 to 4.10); a goal would have cost -£50.00. The goal side lost £0.52 a minute in drift; a goal would have paid +£13.72. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.58 a minute over the last 5 (10 ticks, 1.78 to 1.68); a goal would have cost -£28.29. The goal side lost £1.09 a minute in drift; a goal would have paid +£34.48. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 24%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 40' ? v 29% (1-0); 41' ? v 30%; 42' ? v 30%; 43' ? v 30%; 43' ? v 30%; 44' ? v 31%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 52 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2218 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 29 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): goal in the next 10 min 3%, level with the price's 5% (old signal 3%); next 5 min 2% v the price's 5%. Inputs held 138/190, read 23 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: AS PETER (925) stands aside: the goal signal has not yet seen the last goal (its reading is on the old score) (15:40 UK, minute 40)
 **Score:** Notts Co 1 Cambridge Utd 0 (confirmed by Betfair's Correct Score and its goal-line markets)
