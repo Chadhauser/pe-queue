@@ -1,11 +1,11 @@
 **No work in 3+ days: Baseball (7 d).** **Idea cards past their date: FB-03 (Football), FB-04 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-10 (Football), FB-11 (Football), FB-12 (Football), FB-13 (Football), FB-14 (Football), FB-15 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-23 (Football), FB-24 (Football), FB-25 (Football), FB-26 (Football), FB-28 (Football), FB-29 (Football), FB-30 (Football), FB-31 (Football), FB-32 (Football), FB-33 (Football), FB-34 (Football), TD-D013 (Football), TD-D016 (Football), FB-37 (Football), FB-38 (Football), FB-39 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football), FB-L874-BackOver25At65When11 (Football), TD-D010 (Horse racing), RC-SIG877 (Horse racing).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Sat 26 Dec 2026 13:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Sat 26 Dec 2026 14:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
-Paper bank: £1,117.92 (from £1,000 on 2026-12-16), settled bets only, each once.
+Paper bank: £1,135.77 (from £1,000 on 2026-12-16), settled bets only, each once.
 
-Making money at honest fills (paper): Horse racing +£114 in 9 d (189 bets, each once; not a monthly rate: under 20 days). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
+Making money at honest fills (paper): Horse racing +£109 in 10 d (213 bets, each once; not a monthly rate: under 20 days). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
 **Football** · desk: Football, 26 Dec 2026: nothing live for real money (£0; paper -£1,232 a month (not a monthly rate: under 20 days of record) at honest fills, per the portfolio page); today's best lead: laying Under 2.5 after an early first goal, while that Under is still 2.4-4.9, made +10.6 per £100 on 245 bets (newer days +9.6), but the full rule lost -3.2 per £100 on 1,052 bets.
 - one-second days: 23 (from 2026-12-04)
@@ -26,8 +26,8 @@ Making money at honest fills (paper): Horse racing +£114 in 9 d (189 bets, each
 - fair price / signal: calibrated: horse racing beats 0/level 55/worse 74
 - honest tests, last 7 days: 0
 - plans on paper: 4 frozen on the trader (2 waiting: engine not built); 4 older paper rules
-- live honest paper bets: 185 of 30 on 8 days (Racing In-Running Place Lag)
-- money at honest fills (paper, flat, each bet once): +£114 in 9 d (189 bets, each once; not a monthly rate: under 20 days)
+- live honest paper bets: 205 of 30 on 8 days (Racing In-Running Place Lag)
+- money at honest fills (paper, flat, each bet once): +£109 in 10 d (213 bets, each once; not a monthly rate: under 20 days)
 - days since anyone worked on it: 0 (2026-12-26, desk report)
 - ideas open: 19 (ideas/racing.md)
 - next attempt due: 2026-12-24 (RC-SIG877) **PAST ITS DATE: TD-D010, RC-SIG877**
@@ -48,7 +48,7 @@ Making money at honest fills (paper): Horse racing +£114 in 9 d (189 bets, each
 
 **Tennis** · desk: MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down); 1 loser(s) reported bare (what was tried, what it became)
 - one-second days: 23 (from 2026-12-04)
-- outside data paired: singles 94%, doubles 38%
+- outside data paired: singles 94%, doubles 46%
 - fair price / signal: calibrated: tennis beats 1/level 68/worse 7
 - honest tests, last 7 days: 0
 - plans on paper: 1 frozen on the trader (1 waiting: engine not built)
@@ -61,7 +61,7 @@ Making money at honest fills (paper): Horse racing +£114 in 9 d (189 bets, each
 
 **Cricket** · desk: Cricket, 26 Dec 2026: nothing live, £0 a month. The rebound trade (back a near-favourite batting side after a bad patch, resting our own prices) was up on all four sets of days, including one judging on unseen 18-22 Dec (+£15.71 on 59 trades), but that is still inside luck, so it is not a plan yet. The between-overs scalp result and its next attempt are below. Must-have 6 (nightly re-test) does not apply because no cricket plan is live.
 - one-second days: 0; 30 d at 2-3 s in play
-- outside data paired: 78%
+- outside data paired: 76%
 - fair price / signal: calibrated: cricket beats 1/level 21/worse 19
 - honest tests, last 7 days: 0
 - plans on paper: 0 frozen on the trader
