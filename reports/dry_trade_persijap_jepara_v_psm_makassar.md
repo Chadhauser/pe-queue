@@ -5,28 +5,33 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (13:50 UK):** Persijap Jepara 1 PSM Makassar 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.00-0.00, the market's 1.44-2.08. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): -£1.14 on 2 trades; day, all games: +£0.53.**
+**Bottom line (13:53 UK):** Persijap Jepara 1 PSM Makassar 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.44-2.16. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£8.66 on 3 trades; day, all games: +£10.74.**
 
-### WHAT CHANGED: AS PETER (925) stands aside: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles) (13:50 UK, minute 95)
-**Score:** Persijap Jepara 1 PSM Makassar 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 2% goal in 10 min (28 s old, v2 inputs 105/190); break-even under ? / over ?; fair Over 3.5 14% v market 6%; score 1-2 (Betfair's goal lines + Correct Score), 95'. Did: no action since the last entry. Game -£1.14, day (all games) +£0.53.
-**Goal signal:** no fresh reading for this game (newest 1033 seconds old); the price says 6% for the next 10 minutes.
-**Fair price v market:** Persijap Jepara 0% v 0%, draw 0% v 4%, PSM Makassar 100% v 96%; over 3.5 goals 0% v 6%
+### WHAT CHANGED: FULL-TIME Persijap Jepara 1-2 PSM Makassar; AS PETER (925) OUT of over 2.5 goals: in 2.00, out won, +£9.80 (settled by Betfair). Game +£8.66, day +£10.74 (13:53 UK, minute 98)
+**Score:** Persijap Jepara 1 PSM Makassar 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 has no fair price for the next goal line; old signal: no fresh reading or no fair price). Did: out of over 2.5 goals: in 2.00, out won, +£9.80 (settled by Betfair). Game +£8.66, day (all games) +£10.74.
+**Goal signal:** no fresh reading for this game (newest 350 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Persijap Jepara 0% v ?, draw 0% v ?, PSM Makassar 100% v ?; over 3.5 goals 0% v ?
 **Form:** the form book has no row for this game
-**Our expected goals:** Persijap Jepara 0.00, PSM Makassar 0.00 (score 1-2; the market's prices summed to 1.44 and 2.08 over the same minutes)
+**Our expected goals:** Persijap Jepara 0.00, PSM Makassar 0.00 (score 1-2; the market's prices summed to 1.44 and 2.16 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.70.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 92' ? v 20% (1-2); 93' ? v 11%; 94' ? v 6%; 95' ? v 6%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 36 s old.
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 96' ? v 6% (1-2) goal pending; 97' ? v 1% goal pending
+- EACH GAME 923 (trade model, paper, on watch): 910 reading 31 s old.
+- **WHAT TO WATCH NOW:** the game has gone QUIET: a goal in the next 10 minutes is less likely than the price says; stay out of goal bets (lesson FB-L05: 438 of 574 games agreed, strong). Facts: minute 98 (Betfair clock, now); score 1-2 (Betfair's settled goal lines and Correct Score); reading QUIET (goal signal, 351 s old). NO TRADE: missing the goal reading (351 s old, must be under 180 s).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 32 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): goal in the next 10 min 2%, BELOW the price's 5% (old signal 2%); next 5 min 2% v the price's 5%. Inputs held 105/190, read 30 s ago.
+- 910 READINGS: no reading (last one 23 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): goal in the next 10 min 1%, BELOW the price's 5% (old signal 2%); next 5 min 1% v the price's 5%. Inputs held 95/190, read 13 s ago.
 - (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: AS PETER (925) stands aside: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles) (13:50 UK, minute 95)
+**Score:** Persijap Jepara 1 PSM Makassar 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 2% goal in 10 min (28 s old, v2 inputs 105/190); break-even under ? / over ?; fair Over 3.5 14% v market 6%; score 1-2 (Betfair's goal lines + Correct Score), 95'. Did: no action since the last entry. Game -£1.14, day (all games) +£0.53.
+**Goal signal:** no fresh reading for this game (newest 1033 seconds old); the price says 6% for the next 10 minutes.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:47 UK, minute 92)
 **Score:** Persijap Jepara 1 PSM Makassar 2 (confirmed by Betfair's Correct Score and its goal-line markets)
