@@ -5,7 +5,58 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (10:30 UK):** Bali Utd Pusam 4 Persebaya Surabaya 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 2.22-0.66, the market's 2.44-1.57. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.12, both ways +£0.44. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 3-0 (+1 side unknown), it is 4-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 90 to 90 are void. **AS PETER (925): +£0.06 on 2 trades; day, all games: +£1.56.**
+## FULL-TIME REVIEW (written by the program from its own log, 10:36 UK)
+**WHAT WAS WRONG:** the score on this page was wrong from minute 90 to minute 90 (10:25 to 10:26 UK, 1 minutes): we showed 3-0 (+1 side unknown), Betfair's Correct Score said 4-0. Readings in that stretch are void (the goal-line shadows read only the goal count and the goal signal's own score, which were right: their trades stand, job 884). Cause: the goal-line markets settle before the match odds move is measured, so the side was taken one goal late or not at all; fixed in job 882.
+**Lost-state guard:** said WE HAVE LOST THE STATE OF THIS GAME 4 times; the shadows stood aside each time.
+**Final:** Bali Utd Pusam 4 Persebaya Surabaya 0 (Betfair's Correct Score at the last look: 4-0). Goals at minutes: 19 Bali Utd Pusam, 45 Bali Utd Pusam, 61 Bali Utd Pusam, 90 Bali Utd Pusam.
+**Our expected goals v the score v the market:** ours 2.22-0.66 (total 2.88), the market's 2.44-1.57 (total 4.01), real goals 4-0 (4). The market was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.16.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Bali Utd Pusam v Persebaya Surabaya, readings alone, shadow: under 3.5 goals, in 2.2, out 2.22, 1.0 min, -£0.12 (not counted)
+- Bali Utd Pusam v Persebaya Surabaya, both ways, shadow: over 0.5 goals, in 1.07, out won, 5.0 min, +£3.43 (not counted)
+- Bali Utd Pusam v Persebaya Surabaya, both ways, shadow: over 1.5 goals, in 1.1, out 1.11, 1.5 min, -£0.39 (not counted)
+- Bali Utd Pusam v Persebaya Surabaya, both ways, shadow: over 2.5 goals, in 1.18, out 1.21, 4.2 min, -£0.01 (not counted)
+- Bali Utd Pusam v Persebaya Surabaya, both ways, shadow: over 2.5 goals, in 1.23, out 1.28, 3.1 min, -£0.03 (not counted)
+- Bali Utd Pusam v Persebaya Surabaya, both ways, shadow: over 3.5 goals, in 1.49, out 1.59, 2.0 min, -£2.33 (not counted)
+- Bali Utd Pusam v Persebaya Surabaya, both ways, shadow: over 3.5 goals, in 1.61, out 1.74, 2.1 min, -£0.11 (not counted)
+- Bali Utd Pusam v Persebaya Surabaya, both ways, shadow: under 3.5 goals, in 2.2, out 2.22, 1.0 min, -£0.12 (not counted)
+- the live trader made no trade on this game.
+**THE STACK, this game:** all plans +£0.00 on paper (0 positions): counted +£0.00 (0), watching +£0.00 (0, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,134, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 47 minutes, a goal followed within 10 minutes in 20; quiet in 0 minutes, it stayed quiet for the next 10 in 0. Average 10-minute chance: ours 30%, the price's 34%.
+**Both ways:** minutes with the no-goal side on 9, the goal side on 22, the price fair 19, no reading 9. Shadow profit: no-goal side -£0.12, goal side +£0.56.
+**Peter's question, this game:** money one way (the goal side): the no-goal side -£0.12 in 9 minutes on, the goal side +£0.56 in 22 minutes on. What stood in the way: our reading was not below the no-goal break-even, so it was no better than the price; the gap between back and lay plus commission put the no-goal break-even under the market's own chance.
+**What lost, why, and what would have changed it:**
+- readings alone, shadow under 3.5 goals: -£0.12; why: reading turned. The other side would have made about +£0.12 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 1.5 goals: -£0.39; why: side flipped. The other side would have made about +£0.39 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 2.5 goals: -£0.01; why: reading turned. The other side would have made about +£0.01 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 2.5 goals: -£0.03; why: reading turned. The other side would have made about +£0.03 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 3.5 goals: -£2.33; why: reading turned. The other side would have made about +£2.33 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow over 3.5 goals: -£0.11; why: side flipped. The other side would have made about +£0.11 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+- both ways, shadow under 3.5 goals: -£0.12; why: reading turned. The other side would have made about +£0.12 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- FAULT (fixed by job 882): the score was wrong from minute 90 to 90 (we showed 3-0 (+1 side unknown), it was 4-0).
+- FAULT WATCH: the lost-state guard fired 4 time(s); the shadows stood aside each time (rule 38).
+- IDEA TO TEST (873, by 22 Dec 2026): 5 shadow trade(s) were in and out inside 3 minutes and lost -£3.07: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 2.88, the market 4.01, the game had 4: the market was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 0 of 0 quiet minutes and the high reading was followed by a goal in 20 of 47; the signal never said quiet in this game.
+3. The price was fair (no side on) in 32% of the minutes; the shadows made -£0.12 (readings alone) and +£0.44 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 19': GOAL, Bali Utd Pusam. Just before it: reading HIGH, goal in 10 minutes ours 29% v the price 28%.
+- 45': GOAL, Bali Utd Pusam. Just before it: reading no band.
+- 61': GOAL, Bali Utd Pusam. Just before it: reading HIGH, goal in 10 minutes ours 33% v the price 36%.
+- 90': GOAL, Bali Utd Pusam. Just before it: reading HIGH, goal in 10 minutes ours 29% v the price 33%.
+- 78': minute 78 (3-0). reading HIGH, goal in 10 minutes ours 30% v the price 38%. Then: no goal in the next 10 minutes. (lesson FB-L03: 170 of 276 games agreed, holding)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+**AS PETER (925), every trade (£10 each; reading source; in, out, minutes, profit, why):**
+- under 3.5 goals: v2, in 2.20 at 78', out 2.06 at 79', 2.3 min, +£0.67 (target (+5% of stake))
+- under 3.5 goals: old, in 1.24 at 90', out 1.32 at 90', 1.1 min, -£0.61 (reading turned)
+**AS PETER (925), this game:** +£0.06 on 2 trades.
+
+**Bottom line (10:36 UK):** Bali Utd Pusam 4 Persebaya Surabaya 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 2.22-0.66, the market's 2.44-1.57. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone -£0.12, both ways +£0.44. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 3-0 (+1 side unknown), it is 4-0; SCORE WAS WRONG HERE: readings and shadow trades from minute 90 to 90 are void. **AS PETER (925): +£0.06 on 2 trades; day, all games: +£1.56.**
 
 ### WHAT CHANGED: BOTH WAYS no-goal side on -> no reading (10:30 UK, minute 98)
 **Score:** Bali Utd Pusam 4 Persebaya Surabaya 0 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -14,7 +65,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Bali Utd Pusam 100% v ?, draw 0% v ?, Persebaya Surabaya 0% v ?; over 4.5 goals 0% v ?
 **Form:** the form book has no row for this game
 **Our expected goals:** Bali Utd Pusam 2.22, Persebaya Surabaya 0.66 (score 4-0; the market's prices summed to 2.44 and 1.57 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.16.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total -£0.12.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.44.
