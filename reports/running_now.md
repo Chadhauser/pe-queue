@@ -251,3 +251,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 930 12:21 UK: first racing hour CLEAN (10 signals, 6 would place, 0 disagreements, 0 stops, 0 orders); paper 2 bets, +£0.98 settled, 1 open; load 57, 1 dry lay refused for speed
 931 done: barometer: football reaction-taking worth £0 a month at any speed (frozen best version -£0.28/game unseen; react-to-all -£51/game fastest), database runs 1-39 s behind Betfair live (median 3-37 s, swings with load), MO twitch fires before 28% of goals = fast-cancel trigger (cancel only), racing place lag the one FAST ENOUGH pounce (~£800/month paper); Pounce 931 watcher live tonight (places nothing), nightly stale:pounce931
 930 12:37 UK: football 12:30 picked up (8 games, all diaries writing), alert switch armed Hull v Liverpool only, 0 sent
+936 13:05 UTC 26 Dec: 933's shadow workers stopped until 17:35 UK; load 53.47 52.42 51.27 -> 54.80 53.02 51.55; nothing live touched
