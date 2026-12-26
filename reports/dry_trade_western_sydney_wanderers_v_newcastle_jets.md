@@ -5,53 +5,68 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (10:17 UK):** Western Sydney Wanderers 2 Newcastle Jets 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.97-1.32, the market's 2.27-1.82. The live trader: 2 positions on this game (0 counted, the rest watching only), -£22.79 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£11.26. Both ways now: goal side on. **AS PETER (925): +£0.31 on 2 trades; day, all games: +£0.98.**
+**Bottom line (10:19 UK):** Western Sydney Wanderers 2 Newcastle Jets 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 1.99-1.33, the market's 2.30-1.84. The live trader: 2 positions on this game (0 counted, the rest watching only), -£28.60 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£16.61. Both ways now: no trade: the price is fair. **AS PETER (925): +£0.31 on 2 trades, open +£0.58; day, all games: +£0.98.**
+
+### WHAT CHANGED: AS PETER (925) GET OUT: lay under 4.5 goals at the next real price (2.04 on offer to lay) after the bet delay. Why: target (+5% of stake); goal signal v2 28% goal in 10 min (6 s old, v2 inputs 152/190); break-even under 34% / over 35%; fair Over 4.5 48% v market 51%; score 2-2 (Betfai… (10:19 UK, minute 81)
+**Score:** Western Sydney Wanderers 2 Newcastle Jets 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 28% goal in 10 min (6 s old, v2 inputs 152/190); break-even under 34% / over 35%; fair Over 4.5 48% v market 51%; score 2-2 (Betfair's goal lines + Correct Score), 81'. Did: matched £10.00 backing under 4.5 goals at 2.16 (resting offer); open now +£0.58 at the real price. Game +£0.31, day (all games) +£0.98.
+**Goal signal, next 10 minutes:** total normal 33% (the price says 41%); Western Sydney Wanderers normal 21% (price 24%); Newcastle Jets quiet 12% (price 17%). Reading 57 seconds old.
+**Fair price v market:** Western Sydney Wanderers 22% v 28%, draw 64% v 55%, Newcastle Jets 14% v 17%; over 4.5 goals 40% v 51%
+**Form:** the form book has no row for this game
+**Our expected goals:** Western Sydney Wanderers 1.99, Newcastle Jets 1.33 (score 2-2; the market's prices summed to 2.30 and 1.84 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.07.
+**What we did (the live trader's frozen plans, paper):** OPEN: Late Goal 80 Next Line on Over 4.5 Goals, in at 1.79; now -£4.80 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Over 4.5 Goals at 1.79 (Late Goal 80 Next Line, card: watch, paper only); the instruction is 87 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** out of over 4.5 goals: in 1.67, out 1.87, -£5.35 (reading turned). Game total -£16.61.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 4.5 / over 4.5 goals: no goal paid +£2.63 a minute over the last 5 (29 ticks, 2.74 to 2.16); a goal would have cost -£50.00. The goal side lost £1.55 a minute in drift; a goal would have paid +£28.42. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- the draw (back it / lay it): no goal paid +£1.61 a minute over the last 5 (21 ticks, 2.20 to 1.89); a goal would have cost -£33.30 (reopened price from our fair price). The goal side lost £1.60 a minute in drift; a goal would have paid +£32.79. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 33 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 43%; we say 33%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- EACH GAME 923 (trade model, paper, on watch): watching.
+- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 170 of 276 games agreed, holding). Facts: minute 81 (Betfair clock, now); score 2-2 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 57 s old).
+  - Recording: all 32 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 17 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 2 - 2 (current score): back/lay 2.00/2.08 now, 2.64/2.72 5 minutes ago; one quiet minute +£3.02 per £50 backed; a goal now -£50.00; gap 4 steps; money waiting £592 at our resting price, £6 to take; should be 2.05 from the busy markets (behind by 0 steps).
+  - Correct score 3 - 2 (Western Sydney Wanderers scores next): back/lay 4.30/4.50 now, 3.85/4.00 5 minutes ago; one quiet minute -£1.11 per £50 backed; a goal now +£18.69; gap 2 steps; money waiting £293 at our resting price, £17 to take; should be 4.70 from the busy markets (behind by 3 steps).
+  - Correct score 2 - 3 (Newcastle Jets scores next): back/lay 6.60/6.80 now, 7.00/7.40 5 minutes ago; one quiet minute +£0.86 per £50 backed; a goal now +£11.32; gap 1 steps; money waiting £6 at our resting price, £186 to take; should be 7.28 from the busy markets (behind by 3 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 21 s, 11 s, 0 s, 0 s. Offers rested at the true price inside the gap: 23 placed, 8 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Correct Score: back Any Other Home Win at 18.00: +£11.28 on £50 (+22.6p per £1), quiet minute -£5.00, gap 4 steps, money £73, implied 14.41**
+    - **Goal Lines: back Over 6.5 at 42.00: +£8.50 on £17 (+49.5p per £1), quiet minute -£6.64, gap 5 steps, money £17, implied 27.55**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 7.20: +£2.26 on £16 (+14.6p per £1), quiet minute -£4.49, gap 3 steps, money £16, implied 6.18**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 44.00: +£1.70 on £3 (+56.6p per £1), quiet minute -£7.17, gap 5 steps, money £3, implied 27.55**
+    - Match Odds: back Newcastle Jets at 5.90: -£0.02 on £1 (-2.5p per £1), quiet minute -£0.50, gap 1 steps, money £1, implied 5.95
+    - Asian Handicap: lay Newcastle Jets +1 at 1.08: -£0.12 on £50 (-0.2p per £1), quiet minute -£0.57, gap 3 steps, money £434, implied 1.08
+    - Total Goals Odd/Even: lay Odd at 2.60: -£0.14 on £50 (-0.3p per £1), quiet minute -£0.09, gap 23 steps, money £262, implied 2.63
+    - Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.01: -£0.19 on £50 (-0.4p per £1), quiet minute -, gap - steps, money £5,077, implied 1.01
+    - Draw no Bet: back Western Sydney Wanderers at 1.56: -£0.26 on £20 (-1.3p per £1), quiet minute -£0.50, gap 5 steps, money £20, implied 1.60
+    - Over/Under 4.5 Goals: lay Over 4.5 Goals at 1.97: -£0.33 on £18 (-1.8p per £1), quiet minute +£1.82, gap 3 steps, money £18, implied 1.95
+    - Over/Under 8.5 Goals: lay Under 8.5 Goals at 1.01: -£0.46 on £50 (-0.9p per £1), quiet minute -, gap - steps, money £2,376, implied 1.00
+    - Western Sydney Wanderers +1: lay Western Sydney Wanderers +1 at 1.23: -£1.33 on £50 (-2.7p per £1), quiet minute +£0.17, gap 8 steps, money £1,000, implied 1.20
+  - Break-even, back Under 4.25 (Goal Lines): pays if a goal comes less than 49 in 100; the market says 40 in 100; we say 33 in 100.
+  - Break-even, back Over 5.25 (Goal Lines): pays if a goal comes more than 21 in 100; the market says 40 in 100; we say 33 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Under 4.25 (Goal Lines) 2.09 out 2.25 -£0.14 (the side flipped). Running total -£0.14 on 1 trades.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 34%, ABOVE the honest price's 29% (score feed 8 s old, stream 3 s old).
+- OTHER MARKETS (910): goal in 5 min 12% v the price's 17%; near line Over 4.5 -24 ticks; money 2.4x this game's normal over 5 min; correct score 2-2 -20 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+- GOAL SIGNAL v2 (921): goal in the next 10 min 28%, level with the price's 29% (old signal 33%); next 5 min 12% v the price's 18%. Inputs held 152/190, read 7 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: shadow BOTH WAYS OUT of over 4.5 goals: in 1.67, out 1.87, -£5.35 (reading turned); AS PETER (925) IN: matched, backed under 4.5 goals at 2.16, £10.00 (10:18 UK, minute 81)
+**Score:** Western Sydney Wanderers 2 Newcastle Jets 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 30% goal in 10 min (4 s old, v2 inputs 152/190); break-even under 34% / over 35%; fair Over 4.5 50% v market 54%; score 2-2 (Betfair's goal lines + Correct Score), 81'. Did: rested an offer to back under 4.5 goals at 2.16, £10.00; matched £10.00 backing under 4.5 goals at 2.16 (resting offer); open now -£0.09 at the real price. Game +£0.31, day (all games) +£0.98.
+**Goal signal, next 10 minutes:** total normal 33% (the price says 44%); Western Sydney Wanderers normal 21% (price 26%); Newcastle Jets quiet 12% (price 18%). Reading 24 seconds old.
+
+### WHAT CHANGED: AS PETER (925) GET IN: rested an offer to BACK under 4.5 goals at 2.16, £10.00 (worst case -£10.00). Why: goal signal v2 26% goal in 10 min (7 s old, v2 inputs 152/190); break-even under 34% / over 35%; fair Over 4.5 51% v market 54%; score 2-2 (Betfair's goal lines + Correct Score), … (10:18 UK, minute 81)
+**Score:** Western Sydney Wanderers 2 Newcastle Jets 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 26% goal in 10 min (7 s old, v2 inputs 152/190); break-even under 34% / over 35%; fair Over 4.5 51% v market 54%; score 2-2 (Betfair's goal lines + Correct Score), 81'. Did: rested an offer to back under 4.5 goals at 2.16, £10.00. Game +£0.31, day (all games) +£0.98.
+**Goal signal, next 10 minutes:** total normal 33% (the price says 43%); Western Sydney Wanderers normal 21% (price 26%); Newcastle Jets quiet 12% (price 18%). Reading 17 seconds old.
 
 ### WHAT CHANGED: Late Goal 80 Next Line IN: BACK Over 4.5 Goals at 1.79 (watching only) (10:17 UK, minute 80)
 **Score:** Western Sydney Wanderers 2 Newcastle Jets 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 30% goal in 10 min (10 s old, v2 inputs 152/190); break-even under 23% / over 23%; fair Over 4.5 53% v market 56%; score 2-2 (Betfair's goal lines + Correct Score), 80'. Did: no action since the last entry. Game +£0.31, day (all games) +£0.98.
 **Goal signal, next 10 minutes:** total normal 35% (the price says 43%); Western Sydney Wanderers normal 23% (price 26%); Newcastle Jets quiet 12% (price 18%). Reading 30 seconds old.
-**Fair price v market:** Western Sydney Wanderers 23% v 30%, draw 62% v 52%, Newcastle Jets 15% v 18%; over 4.5 goals 43% v 56%
-**Form:** the form book has no row for this game
-**Our expected goals:** Western Sydney Wanderers 1.97, Newcastle Jets 1.32 (score 2-2; the market's prices summed to 2.27 and 1.82 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.07.
-**What we did (the live trader's frozen plans, paper):** 10:17 Late Goal 80 Next Line: entry, Over 4.5 Goals, BACK, asked the best price on offer, got 1.79, stake £50.00, target none, stop none; why: filled 50.00 at 1.79 (watching only: not counted); OPEN: Late Goal 80 Next Line on Over 4.5 Goals, in at 1.79; now -£0.55 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 4.5 Goals at 1.79 (Late Goal 80 Next Line, card: watch, paper only); the instruction is -0 seconds old.**
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** matched £50.00 backing over 4.5 goals at 1.67 (resting offer); open now -£3.87 at the real price. Game total -£11.26.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 4.5 / over 4.5 goals: no goal paid +£1.51 a minute over the last 5 (18 ticks, 2.70 to 2.34); a goal would have cost -£50.00. The goal side lost £0.86 a minute in drift; a goal would have paid +£29.40. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 23 in 100.
-- the draw (back it / lay it): no goal paid +£0.38 a minute over the last 5 (4 ticks, 2.12 to 2.04); a goal would have cost -£33.22 (reopened price from our fair price). The goal side lost £0.40 a minute in drift; a goal would have paid +£32.71. Break-even: the no-goal side if a goal comes less than 10 in 100 in 10 minutes, the goal side if more than 11 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 45%; we say 35%. **GOAL SIDE ON**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 80' 35% v 45% (2-2)
-- EACH GAME 923 (trade model, paper, on watch): watching.
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 170 of 276 games agreed, holding). Facts: minute 80 (Betfair clock, now); score 2-2 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 30 s old).
-  - Recording: all 32 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 17 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 2 - 2 (current score): back/lay 2.20/2.26 now, 2.66/2.72 5 minutes ago; one quiet minute +£1.99 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £537 at our resting price, £27 to take; should be 2.25 from the busy markets (behind by 1 steps).
-  - Correct score 3 - 2 (Western Sydney Wanderers scores next): back/lay 4.10/4.30 now, 3.95/4.10 5 minutes ago; one quiet minute -£0.47 per £50 backed; a goal now +£12.01; gap 2 steps; money waiting £316 at our resting price, £15 to take; should be 4.56 from the busy markets (behind by 4 steps).
-  - Correct score 2 - 3 (Newcastle Jets scores next): back/lay 6.60/7.00 now, 7.20/7.60 5 minutes ago; one quiet minute +£0.84 per £50 backed; a goal now +£4.03; gap 2 steps; money waiting £17 at our resting price, £192 to take; should be 7.09 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about 0 seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 21 s, 11 s, 0 s, 0 s. Offers rested at the true price inside the gap: 23 placed, 8 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Goal Lines: back Over 6.5 at 30.00: +£11.11 on £25 (+44.5p per £1), quiet minute -£5.28, gap 3 steps, money £25, implied 20.37**
-    - **Correct Score: back Any Other Home Win at 14.50: +£10.72 on £50 (+21.4p per £1), quiet minute -£3.68, gap 2 steps, money £90, implied 11.72**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 6.00: +£7.64 on £50 (+15.3p per £1), quiet minute -£3.06, gap 1 steps, money £112, implied 5.12**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 30.00: +£2.25 on £5 (+44.5p per £1), quiet minute -£5.39, gap 4 steps, money £5, implied 20.37**
-    - **Newcastle Jets +1: lay Draw at 4.10: +£0.62 on £50 (+1.2p per £1), quiet minute +£1.38, gap 10 steps, money £1,010, implied 4.22**
-    - Over/Under 7.5 Goals: back Over 7.5 Goals at 130.00: +£0.26 on £1 (+21.4p per £1), quiet minute -, gap - steps, money £1, implied 104.92
-    - **Asian Handicap: lay Newcastle Jets +1.5 at 1.07: +£0.05 on £50 (+0.1p per £1), quiet minute -£0.29, gap 2 steps, money £467, implied 1.07**
-    - Match Odds: back Newcastle Jets at 5.60: -£0.02 on £1 (-1.6p per £1), quiet minute +£0.34, gap 1 steps, money £1, implied 5.60
-    - Double Chance: lay Home or Draw at 1.22: -£0.13 on £22 (-0.6p per £1), quiet minute -£0.17, gap 4 steps, money £22, implied 1.22
-    - Draw no Bet: lay Western Sydney Wanderers at 1.59: -£0.24 on £50 (-0.5p per £1), quiet minute +£0.63, gap 3 steps, money £100, implied 1.59
-    - Western Sydney Wanderers +1: lay Western Sydney Wanderers +1 at 1.22: -£0.29 on £50 (-0.6p per £1), quiet minute -£0.09, gap 7 steps, money £691, implied 1.22
-    - Over/Under 8.5 Goals: lay Under 8.5 Goals at 1.01: -£0.43 on £50 (-0.9p per £1), quiet minute -, gap - steps, money £2,376, implied 1.00
-  - Break-even, back Over 5.5 (Goal Lines): pays if a goal comes more than 22 in 100; the market says 42 in 100; we say 35 in 100.
-  - Break-even, back Home or Away (Double Chance): pays if a goal comes more than 24 in 100; the market says 42 in 100; we say 35 in 100.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. offer resting: back Over 5.5 (Goal Lines) at 6.4 for £50, £117 queued ahead, £0 matched; last trade: back Under 4.25 (Goal Lines) 2.09 out 2.25 -£0.14 (the side flipped). Running total -£0.14 on 1 trades.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 34%, ABOVE the honest price's 29% (score feed 56 s old, stream 0 s old).
-- OTHER MARKETS (910): goal in 5 min 15% v the price's 18%; near line Over 4.5 -12 ticks; money 2.4x this game's normal over 5 min; correct score 2-2 -13 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 30%, level with the price's 29% (old signal 35%); next 5 min 12% v the price's 19%. Inputs held 152/190, read 10 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: shadow BOTH WAYS IN: backed over 4.5 goals at 1.67 (10:16 UK, minute 79)
 **Score:** Western Sydney Wanderers 2 Newcastle Jets 2 (confirmed by Betfair's Correct Score and its goal-line markets)
