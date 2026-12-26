@@ -28,7 +28,10 @@ v2 "no reading" in the window was half time (Buriram, Phrae) and match odds susp
 Method note (rule 35): the 10-day tape lock refuses Python reads of today's tape, so the timing used only file write times of the live services and, via psql, timestamps (publish v received, sweep and write times), no prices. Logged as EXEMPT-READ in lock/judged.log. Files: pe-builder/fast933/sample933.py, analyze933.py, out/step1_933.json.
 
 ## 2. Fast version (shadow)
-Built: pe-builder/fast933/live_fast933.py. One process, event-driven: new stream rows every 0.25 s, a game recomputed when its markets move (at most once a second), 910's own code and v2's own model files, inputs from memory not an 11-minute re-read. Known-answer test runs live against every pe-v2-921 cycle. Launch held while load was over 40.
+Built: pe-builder/fast933/live_fast933.py, running as its own unit pe-fast933 (nice 15, 1 core, 1.5 GB), writing only fast933/live/. One process, event-driven: new stream rows every 0.25 s, a game recomputed when its markets move (at most once a second, at least every 10 s), 910's own code and v2's own model files, inputs from memory not an 11-minute re-read. It refuses to run 910's cycle (that would write the file v2 reads).
+- Known-answer test: on every pe-v2-921 cycle it recomputes v2 at pe-v2-921's own instant on the same 910 row and compares all 7 v2 numbers (summary933.json).
+- First profile (11:59 UK, load 50): one game costs 1.3 s of CPU: v3 features 0.35 s, 910's tape rebuild 0.18 s, v3 model 0.2 s, LightGBM 28 ms a call (it grabs all 6 cores and fights the load; now pinned to 1 thread).
+- Load governor (pe-fast933-gov): pauses the shadow above load 40 or under 2 GB free, resumes under 36. Paused since 12:10 UK, when load reached 55-61 (931's back-tests plus form.py).
 
 ## 3. What the speed is worth (old tape)
 (next)
@@ -39,8 +42,12 @@ Built: pe-builder/fast933/live_fast933.py. One process, event-driven: new stream
 ## 5. Switch-over
 (after the last game tonight only)
 
-## 6. Next speed-ups
-(next)
+## 6. Next speed-ups (draft, ranked at the end)
+Found so far, all free (no purchases):
+- **ESPN stats recorder dead 24 days**: running but looping on "SSL connection has been closed unexpectedly". Its reconnect assigns a local variable, so the broken connection is never replaced. Fix and restart tonight after the last game, not today: it feeds 910 and so v2 and the 925 runner.
+- **API-Football stats polled slowly**: 1-3 of 16 live games each 2-minute tick (matched games every 3 min, others 6 min) with 70,230 calls of today's quota left. Polling every live game every 30-60 s would take stats age from 40-135 s to 15-30 s. Tonight.
+- **7 of v2's inputs are always missing live** (x_hg, x_ag, x_p2, x_p2b, x_lam_team, x_shr_team, x_p_old, 100% of 29,600 readings). They are the score and the v3 prior/team outputs. They exist inside 910's computation but are not put in the row it hands v2. A code fix.
+- First-half lines (fh_mv120/ht_mv120) missing 60-75%: those markets are not on our one-second stream.
 
 ## What I need from you
 Nothing yet.
