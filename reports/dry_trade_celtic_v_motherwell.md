@@ -14,7 +14,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Celtic 81% v 84%, draw 13% v 11%, Motherwell 6% v 6%; over 0.5 goals 96% v 99%
 **Form:** Celtic 15 points from last 6, scoring 2.8 and conceding 1.0 a game; Motherwell 7 points, 1.2 and 1.2. Rating gap +316 to Celtic. Rest 6 v 7 days.
 **Our expected goals:** Celtic 0.00, Motherwell 0.00 (score 0-0; the market's prices summed to 0.00 and 0.00 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Celtic 2.64, Motherwell 1.11, total 3.74 (ratings to 2026-12-23, 612+ games each); rest of game from minute 3: 3.68; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.71.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
