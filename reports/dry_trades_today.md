@@ -2,7 +2,7 @@
 
 **AS PETER (925), every game as Peter would trade it, £10 a trade (rule 39, £1,000 paper bank; own record, not counted): +£1.56 settled on 6 trades.** Tonight's page: reports/boxing_day_result.md.
 
-**Day's paper total, 12:22 UK: PLANS +£0.00 counted, +£55.45 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£0.12.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone -£3.60 (one day: not a monthly rate). Games: 4 live, 5 about to start, 4 finished, 50 still to come.
+**Day's paper total, 12:23 UK: PLANS +£0.00 counted, +£55.45 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£0.12.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone -£3.60 (one day: not a monthly rate). Games: 4 live, 6 about to start, 4 finished, 49 still to come.
 
 Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£55.45. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,145.27 from £1,000 on 2026-12-16.
 
@@ -10,19 +10,21 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 ## Live
 
-- **Buriram Utd 3-0 Bangkok Utd**, 66'. Expected goals ours 1.29 v market 2.34 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_buriram_utd_v_bangkok_utd.md)
+- **Buriram Utd 3-0 Bangkok Utd**, 68'. Expected goals ours 1.29 v market 2.45 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_buriram_utd_v_bangkok_utd.md)
 
-- **PSS Sleman 0-0 Persija Jakarta**, 21'. Expected goals ours 0.00 v market 0.67 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pss_sleman_v_persija_jakarta.md)
+- **PSS Sleman 0-0 Persija Jakarta (goal pending)**, 23'. Expected goals ours 0.00 v market 0.73 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pss_sleman_v_persija_jakarta.md)
 
-- **Persijap Jepara 0-0 PSM Makassar**, 21'. Expected goals ours 0.00 v market 0.62 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_persijap_jepara_v_psm_makassar.md)
+- **Persijap Jepara 0-0 PSM Makassar**, 23'. Expected goals ours 0.00 v market 0.67 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_persijap_jepara_v_psm_makassar.md)
 
-- **Port FC 0-0 Uthai Thani**, 21'. Expected goals ours 0.00 v market 0.79 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_port_fc_v_uthai_thani.md)
+- **Port FC 0-0 Uthai Thani**, 23'. Expected goals ours 0.00 v market 0.86 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_port_fc_v_uthai_thani.md)
 
 ## Starting
 
 - Aston Villa v Leeds, kick-off 12:30, match odds £554,796 matched. [page](dry_trade_aston_villa_v_leeds.md)
 
 - Aldershot v Woking, kick-off 12:30, match odds £7,509 matched. [page](dry_trade_aldershot_v_woking.md)
+
+- Hebburn Town v South Shields, kick-off 12:30, match odds £2,369 matched. [page](dry_trade_hebburn_town_v_south_shields.md)
 
 - Bolton v Burnley, kick-off 12:30, match odds £30,175 matched. [page](dry_trade_bolton_v_burnley.md)
 
@@ -32,7 +34,7 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
-12:30 Eastleigh v Worthing; 12:30 Defence Force SC v Hadiah Hosanna FC; 12:30 Hebburn Town v South Shields; 12:30 Chiangrai Utd v Rayong FC; 12:30 Muang Loei United F.C. v Mahasarakham Sam Bai Tao; 15:00 Fulham v Brighton; 15:00 Tottenham v Bournemouth; 15:00 Ipswich v Brentford; 15:00 Everton v Sunderland; 15:00 Celtic v Motherwell; 15:00 West Ham v Norwich; 15:00 Lincoln v West Brom; 15:00 Preston v Derby; 15:00 Cardiff v Millwall; 15:00 Wolves v Swansea; 15:00 Charlton v Southampton; 15:00 QPR v Bristol City; 15:00 Oxford Utd v Plymouth; 15:00 Notts Co v Cambridge Utd; 15:00 Portsmouth v Watford; 15:00 Blackburn v Birmingham; 15:00 Stoke v Wrexham; 15:00 Huddersfield v Blackpool; 15:00 Leicester v AFC Wimbledon; 15:00 MK Dons v Leyton Orient; 15:00 Boreham Wood v Wealdstone; 15:00 Bristol Rovers v Walsall; 15:00 Cheltenham v Port Vale; 15:00 Burton Albion v Sheff Wed; 15:00 Tranmere v Accrington; 15:00 Mansfield v Barnsley; 15:00 Spartans v Edinburgh City; 15:00 St Johnstone v Aberdeen; 15:00 Kidderminster v Forest Green; 15:00 Bradford v Stockport; 15:00 Dundee v St Mirren; 15:00 Barnet v Colchester; 15:00 Exeter v Newport County; 15:00 Dunfermline v Raith; 15:00 Hamilton v Airdrieonians; 15:00 Salford City v Grimsby; 17:15 Oud-Heverlee Leuven v Westerlo; 17:30 Hull v Liverpool; 17:45 Kilmarnock v Rangers; 18:00 Moghreb Tetouan v FAR Rabat; 18:00 Beitar Jerusalem v FC Ashdod; 19:45 Standard v Union St Gilloise; 19:45 RAAL La Louviere v Waasland-Beveren; 20:00 Newcastle v Man City; 20:00 CODM Meknes v MAS Maghrib A Fes
+12:30 Eastleigh v Worthing; 12:30 Defence Force SC v Hadiah Hosanna FC; 12:30 Chiangrai Utd v Rayong FC; 12:30 Muang Loei United F.C. v Mahasarakham Sam Bai Tao; 15:00 Fulham v Brighton; 15:00 Tottenham v Bournemouth; 15:00 Ipswich v Brentford; 15:00 Everton v Sunderland; 15:00 Celtic v Motherwell; 15:00 West Ham v Norwich; 15:00 Lincoln v West Brom; 15:00 Preston v Derby; 15:00 Cardiff v Millwall; 15:00 Wolves v Swansea; 15:00 Charlton v Southampton; 15:00 QPR v Bristol City; 15:00 Oxford Utd v Plymouth; 15:00 Notts Co v Cambridge Utd; 15:00 Portsmouth v Watford; 15:00 Blackburn v Birmingham; 15:00 Stoke v Wrexham; 15:00 Huddersfield v Blackpool; 15:00 Leicester v AFC Wimbledon; 15:00 MK Dons v Leyton Orient; 15:00 Boreham Wood v Wealdstone; 15:00 Bristol Rovers v Walsall; 15:00 Cheltenham v Port Vale; 15:00 Burton Albion v Sheff Wed; 15:00 Tranmere v Accrington; 15:00 Mansfield v Barnsley; 15:00 Spartans v Edinburgh City; 15:00 St Johnstone v Aberdeen; 15:00 Kidderminster v Forest Green; 15:00 Bradford v Stockport; 15:00 Dundee v St Mirren; 15:00 Barnet v Colchester; 15:00 Exeter v Newport County; 15:00 Dunfermline v Raith; 15:00 Hamilton v Airdrieonians; 15:00 Salford City v Grimsby; 17:15 Oud-Heverlee Leuven v Westerlo; 17:30 Hull v Liverpool; 17:45 Kilmarnock v Rangers; 18:00 Moghreb Tetouan v FAR Rabat; 18:00 Beitar Jerusalem v FC Ashdod; 19:45 Standard v Union St Gilloise; 19:45 RAAL La Louviere v Waasland-Beveren; 20:00 Newcastle v Man City; 20:00 CODM Meknes v MAS Maghrib A Fes
 
 ## Finished
 
@@ -46,4 +48,4 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 Skipped at the start: Valkyrie FC (W) v AC Taipei (W) (only £210 matched at kick-off (floor £2,000)); Lee Man Warriors v Kowloon City FC (only £1,045 matched at kick-off (floor £2,000)); Hualian (W) v Kaohsiung Sunny Bank (W) (only £1,519 matched at kick-off (floor £2,000)); New Taipei Hang Yuen (W) v Taichung Blue Whale (W) (only £463 matched at kick-off (floor £2,000)); Rahmatganj MFS v Fortis FC Limited (only £555 matched at kick-off (floor £2,000)); City Club v Dhaka Abahani (only £330 matched at kick-off (floor £2,000)); Kirivong Sok Sen Chey v Dangkor (only £115 matched at kick-off (floor £2,000)); Hapoel Be'er Sheva U19 v Hapoel Raanana U19 (only £285 matched at kick-off (floor £2,000)); Maccabi Tel Aviv U19 v Maccabi Haifa U19 (only £316 matched at kick-off (floor £2,000)); Phrae United v JL Chiangmai United (only £81 matched at kick-off (floor £2,000)); Prachuap v Ayutthaya United (only £1,114 matched at kick-off (floor £2,000)); Dragon Pathumwan Kanchanabu v Nongbua Pitchaya FC (only £66 matched at kick-off (floor £2,000)); Sheger Ketema v Welwalo Adigrat University (only £863 matched at kick-off (floor £2,000)); Garudayaksa FC v Adhyaksa FC (only £765 matched at kick-off (floor £2,000)); Muangthong Utd v Chanthaburi FC (only £319 matched at kick-off (floor £2,000)); Goztepe U19 v Arca Corum FK U19 (only £249 matched at kick-off (floor £2,000))
 
-_Rebuilt 12:22:12 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 12:23:48 UK on a change in any game. Plans and readings alone are kept apart and never added._
