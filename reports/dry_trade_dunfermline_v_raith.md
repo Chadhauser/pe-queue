@@ -5,13 +5,13 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (15:55 UK):** Dunfermline 0 Raith 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.88-0.34. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:01 UK):** Dunfermline 0 Raith 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.88-0.34. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
 
-### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (15:54 UK, minute 45)
+### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:00 UK, minute 45)
 **Score:** Dunfermline 0 Raith 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: no goal-signal input row from 910 this cycle: v2 shows 'no reading'; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
-**Goal signal:** no fresh reading for this game (newest 993 seconds old); the price says 23% for the next 10 minutes.
-**Fair price v market:** Dunfermline 45% v 47%, draw 41% v 40%, Raith 14% v 14%; over 0.5 goals 68% v 72%
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 has no row for this game; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 175 seconds old); the price says 22% for the next 10 minutes.
+**Fair price v market:** Dunfermline 45% v 46%, draw 41% v 40%, Raith 14% v 14%; over 0.5 goals 68% v 71%
 **Form:** the form book has no row for this game
 **Our expected goals:** Dunfermline 0.00, Raith 0.00 (score 0-0; the market's prices summed to 0.88 and 0.34 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Dunfermline 1.26, Raith 0.81, total 2.07 (ratings to 2026-12-23, 220+ games each); rest of game from minute 45: 1.20; chances so far: no live stats feed for this game. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.50.
@@ -23,12 +23,17 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 1.5 / over 1.5 goals: no goal paid +£0.91 a minute over the last 5 (16 ticks, 1.88 to 1.72); a goal would have cost -£27.62. The goal side lost £1.04 a minute in drift; a goal would have paid +£32.91. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 24 in 100.
 - the draw (back it / lay it): no goal paid +£0.72 a minute over the last 5 (10 ticks, 2.92 to 2.72); a goal would have cost -£31.32 (reopened price from our fair price). The goal side lost £0.67 a minute in drift; a goal would have paid +£30.94. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 18 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 25%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' ? v 25% (0-0)
-- EACH GAME 923 (trade model, paper, on watch): no reading (75 s old).
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (995 s old, must be under 180 s) (rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- EACH GAME 923: this game is not in the live list.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (177 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (half time or finished).
-- GOAL SIGNAL v2 (921): no reading (last one 35 s old, limit 30 s).
+- 910 READINGS: no reading (last one 295 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): this game is not in the live list.
+
+### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (15:54 UK, minute 45)
+**Score:** Dunfermline 0 Raith 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: no goal-signal input row from 910 this cycle: v2 shows 'no reading'; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 993 seconds old); the price says 23% for the next 10 minutes.
 
 ### WHAT CHANGED: HALF-TIME Dunfermline 0-0 Raith (15:48 UK, minute 45)
 **Score:** Dunfermline 0 Raith 0 (confirmed by Betfair's Correct Score and its goal-line markets)
