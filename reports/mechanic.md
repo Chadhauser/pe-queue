@@ -372,3 +372,4 @@
 - 2026-12-26T15:51Z stale: best921s1 - heartbeat was 731 min old (limit 90): stopped [none], restarted [FAILED]
 - 2026-12-26T16:01Z stale: papertrader - trades_today.md was 93 min old (limit 90): stopped [1182015 ], restarted [1190167 ]
 - 2026-12-26T16:36Z stale: trader833 - heartbeat was 3 min old (limit 2): stopped [1224584 ], restarted [FAILED]
+- 2026-12-26T16:45Z stale: trader833 - heartbeat was 3 min old (limit 2): stopped [1267026 ], restarted [FAILED]
