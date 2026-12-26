@@ -1,4 +1,4 @@
-# 769 refine: offers and fair value on all the history (25 Dec 2026 02:38 UTC)
+# 769 refine: offers and fair value on all the history (26 Dec 2026 02:43 UTC)
 
 **Bottom line.** No offer pattern survives yet: 1487 hills on the find years, 0 clear of the luck line, 0 held on the confirm year after the fill haircut and 2% commission. No new paper rule from this; the map keeps refining nightly. Same answer elsewhere: football pre-play 2019-2026 274 hills / 0 clear; racing pre-off 2024-2026 10 hills / 0 clear; racing BSP + in-running lay 0 hills / 0 clear; racing BSP lay + in-running back 0 hills / 0 clear; tennis in play 2024-2026 0 hills / 0 clear.
 Fair value in use (in play, football; learns only corrections to the price): on unseen Jul 2025-Jun 2026 history it BEATS the price: +0.32 thousandths of log loss (range +0.13 to +0.48). Inputs kept: subs, league; dropped: ltp_bias, clock, shape, reds, momentum, cross. Where it does not beat the price, the offer map uses the price itself.
