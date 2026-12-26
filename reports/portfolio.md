@@ -1,7 +1,7 @@
 **No work in 3+ days: Baseball (7 d).** **Idea cards past their date: FB-03 (Football), FB-04 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-10 (Football), FB-11 (Football), FB-12 (Football), FB-13 (Football), FB-14 (Football), FB-15 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-23 (Football), FB-24 (Football), FB-25 (Football), FB-26 (Football), FB-28 (Football), FB-29 (Football), FB-30 (Football), FB-31 (Football), FB-32 (Football), FB-33 (Football), FB-34 (Football), TD-D013 (Football), TD-D016 (Football), FB-37 (Football), FB-38 (Football), FB-39 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football), FB-L874-BackOver25At65When11 (Football), TD-D010 (Horse racing), RC-SIG877 (Horse racing).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Sat 26 Dec 2026 09:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Sat 26 Dec 2026 10:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,134.00 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -34,7 +34,7 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-26
 
 **Greyhounds** · desk: Greyhounds, 25 Dec 2026: nothing live, £0 a month; the dogs' fair-price lay rule loses 3.1 per £100 on its 23 filled bets of 9-15 Dec priced at the real second (the 20 never priced before: -3.4; its +£4.80 record came from one bet it held to the result instead of closing; tried offering one tick better and the other side, it became an every-second test due 31 Dec), and the win-to-place lag is set to rest because Australian place books turned out even thinner than British ones.
-- one-second days: 10 (from 2026-12-15)
+- one-second days: 11 (from 2026-12-15)
 - outside data paired: GB/IE 100%, overseas 96%
 - fair price / signal: calibrated: greyhounds beats 0/level 35/worse 54
 - honest tests, last 7 days: 0
@@ -48,7 +48,7 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 
 **Tennis** · desk: MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down); 1 loser(s) reported bare (what was tried, what it became)
 - one-second days: 23 (from 2026-12-04)
-- outside data paired: singles 94%, doubles 43%
+- outside data paired: singles 94%, doubles 46%
 - fair price / signal: calibrated: tennis beats 1/level 68/worse 7
 - honest tests, last 7 days: 0
 - plans on paper: 1 frozen on the trader (1 waiting: engine not built)
@@ -190,7 +190,7 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-27
 
 **Volleyball** · desk: MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down)
-- one-second days: 0; fixtures only (44 in 30 d), no prices
+- one-second days: 0; fixtures only (43 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
@@ -203,7 +203,7 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-27
 
 **Esports** · desk: Esports: nothing live, £0 a month. Betfair still lists no esports at all today (26 Dec, 07:22 UTC), so nothing trades before the January events (about 15 Jan 2027). Today's step: Twitch chat replay gives a clock time on every chat message of the December Major broadcasts (tried on one broadcast), so it can serve as the map-end clock. (Must-haves: no goal signal, so the map score stands in for one; no fair price built yet, so the test is against the market's own price; no lay at 5.0+; no nightly re-test because nothing is live.)
-- one-second days: 0; fixtures only (79 in 30 d), no prices
+- one-second days: 0; fixtures only (78 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
