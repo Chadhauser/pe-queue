@@ -5,30 +5,35 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:08 UK):** MK Dons 1 Leyton Orient 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.06-0.70. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-0 (+1 side unknown), it is 0-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 26 to 27 are void. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:12 UK):** MK Dons 1 Leyton Orient 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.16-0.77. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-0 (+1 side unknown), it is 0-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 26 to 27 are void. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:11 UK, minute 55)
+**Score:** MK Dons 1 Leyton Orient 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 36 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 697 seconds old); the price says 33% for the next 10 minutes.
+**Fair price v market:** MK Dons 36% v 36%, draw 41% v 38%, Leyton Orient 22% v 26%; over 2.5 goals 70% v 77%
+**Form:** MK Dons 7 points from last 6, scoring 1.2 and conceding 1.0 a game; Leyton Orient 10 points, 1.5 and 1.0. Rating gap +107 to MK Dons. Rest 7 v 4 days.
+**Our expected goals:** MK Dons 0.00, Leyton Orient 0.00 (score 1-1; the market's prices summed to 1.16 and 0.77 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off MK Dons 1.66, Leyton Orient 1.55, total 3.21 (ratings to 2026-12-23, 13+ games each); rest of game from minute 55: 1.46; chances so far 0.29-0.86 (on target 1-3, shots 4-7, Sofascore, 116 s old, its minute 47); running total 2.61. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.95.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£0.87 a minute over the last 5 (4 ticks, 4.90 to 4.50); a goal would have cost -£50.00. The goal side lost £0.23 a minute in drift; a goal would have paid +£13.23. Break-even: the no-goal side if a goal comes less than 15 in 100 in 10 minutes, the goal side if more than 15 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£0.55 a minute over the last 5 (10 ticks, 1.87 to 1.77); a goal would have cost -£29.22. The goal side lost £0.60 a minute in drift; a goal would have paid +£33.92. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than 15 in 100.
+- the draw (back it / lay it): no goal paid +£0.44 a minute over the last 5 (6 ticks, 2.78 to 2.66); a goal would have cost -£21.22 (reopened price from our fair price). The goal side lost £0.45 a minute in drift; a goal would have paid +£20.99. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 18 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 15 times in 100; the market says 33%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 50' ? v 31% (1-1); 51' ? v 32%; 52' ? v 33%; 54' ? v 33%
+- EACH GAME 923 (trade model, paper, on watch): no reading (42 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (699 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 40 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 36 s old).
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:05 UK, minute 50)
 **Score:** MK Dons 1 Leyton Orient 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 30 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 360 seconds old); the price says 31% for the next 10 minutes.
-**Fair price v market:** MK Dons 39% v 37%, draw 38% v 36%, Leyton Orient 23% v 26%; over 2.5 goals 75% v 79%
-**Form:** MK Dons 7 points from last 6, scoring 1.2 and conceding 1.0 a game; Leyton Orient 10 points, 1.5 and 1.0. Rating gap +107 to MK Dons. Rest 7 v 4 days.
-**Our expected goals:** MK Dons 0.00, Leyton Orient 0.00 (score 1-1; the market's prices summed to 1.03 and 0.68 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off MK Dons 1.66, Leyton Orient 1.55, total 3.21 (ratings to 2026-12-23, 13+ games each); rest of game from minute 50: 1.65; chances so far 0.29-0.86 (on target 1-3, shots 4-7, Sofascore, 37 s old, its minute 45); running total 2.80. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.95.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£0.00 a minute over the last 5 (0 ticks, 4.90 to 4.90); a goal would have cost -£50.00. The goal side made £0.08 a minute in drift; a goal would have paid +£13.72. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 3.5 / over 3.5 goals: no goal paid +£0.00 a minute over the last 5 (0 ticks, 1.87 to 1.87); a goal would have cost -£30.92. The goal side made £0.00 a minute in drift; a goal would have paid +£35.88. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- the draw (back it / lay it): no goal paid -£0.07 a minute over the last 5 (-1 ticks, 2.76 to 2.78); a goal would have cost -£20.93 (reopened price from our fair price). The goal side made £0.07 a minute in drift; a goal would have paid +£20.71. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 31%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 47' ? v 30% (1-1); 49' ? v 30%
-- EACH GAME 923 (trade model, paper, on watch): no reading (64 s old).
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (362 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 28 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 33 s old).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:59 UK, minute 45)
 **Score:** MK Dons 1 Leyton Orient 1 (confirmed by Betfair's Correct Score and its goal-line markets)
