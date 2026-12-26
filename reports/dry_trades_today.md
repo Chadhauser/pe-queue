@@ -2,7 +2,7 @@
 
 **AS PETER (925), every game as Peter would trade it, £10 a trade (rule 39, £1,000 paper bank; own record, not counted): +£12.84 settled on 18 trades.** Tonight's page: reports/boxing_day_result.md.
 
-**Day's paper total, 14:25 UK: PLANS +£0.00 counted, +£55.45 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£0.12.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone -£3.60 (one day: not a monthly rate). Games: 2 live, 0 about to start, 14 finished, 45 still to come.
+**Day's paper total, 14:26 UK: PLANS +£0.00 counted, +£55.45 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£0.12.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone -£3.60 (one day: not a monthly rate). Games: 1 live, 0 about to start, 15 finished, 45 still to come.
 
 Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£55.45. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,135.77 from £1,000 on 2026-12-16.
 
@@ -11,8 +11,6 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 ## Live
 
 - **Hebburn Town 0-2 South Shields**, 98'. Expected goals ours 0.00 v market 4.27 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_hebburn_town_v_south_shields.md)
-
-- **Club Brugge 2-2 Charleroi (goal pending)**, 98'. Expected goals ours 0.00 v market 5.03 v goals 4. Open: Late Goal 78 (Over 3.5 Goals, +£0.00, watching); readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 3.39 pre-match, 0.02 still to come. [page](dry_trade_club_brugge_v_charleroi.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -48,6 +46,8 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 - **Sheff Utd 1-0 Middlesbrough**, FT. Expected goals ours 0.00 v market 3.33 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 3.49 pre-match, 0.02 still to come. [page](dry_trade_sheff_utd_v_middlesbrough.md)
 
+- **Club Brugge 2-2 Charleroi**, FT. Expected goals ours 0.00 v market 5.03 v goals 4. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 3.39 pre-match, 0.02 still to come. [page](dry_trade_club_brugge_v_charleroi.md)
+
 Skipped at the start: Valkyrie FC (W) v AC Taipei (W) (only £210 matched at kick-off (floor £2,000)); Lee Man Warriors v Kowloon City FC (only £1,045 matched at kick-off (floor £2,000)); Hualian (W) v Kaohsiung Sunny Bank (W) (only £1,519 matched at kick-off (floor £2,000)); New Taipei Hang Yuen (W) v Taichung Blue Whale (W) (only £463 matched at kick-off (floor £2,000)); Rahmatganj MFS v Fortis FC Limited (only £555 matched at kick-off (floor £2,000)); City Club v Dhaka Abahani (only £330 matched at kick-off (floor £2,000)); Kirivong Sok Sen Chey v Dangkor (only £115 matched at kick-off (floor £2,000)); Hapoel Be'er Sheva U19 v Hapoel Raanana U19 (only £285 matched at kick-off (floor £2,000)); Maccabi Tel Aviv U19 v Maccabi Haifa U19 (only £316 matched at kick-off (floor £2,000)); Phrae United v JL Chiangmai United (only £81 matched at kick-off (floor £2,000)); Prachuap v Ayutthaya United (only £1,114 matched at kick-off (floor £2,000)); Dragon Pathumwan Kanchanabu v Nongbua Pitchaya FC (only £66 matched at kick-off (floor £2,000)); Sheger Ketema v Welwalo Adigrat University (only £863 matched at kick-off (floor £2,000)); Garudayaksa FC v Adhyaksa FC (only £765 matched at kick-off (floor £2,000)); Muangthong Utd v Chanthaburi FC (only £319 matched at kick-off (floor £2,000)); Goztepe U19 v Arca Corum FK U19 (only £249 matched at kick-off (floor £2,000)); Defence Force SC v Hadiah Hosanna FC (only £177 matched at kick-off (floor £2,000)); Muang Loei United F.C. v Mahasarakham Sam Bai Tao (only £86 matched at kick-off (floor £2,000))
 
-_Rebuilt 14:25:50 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 14:26:57 UK on a change in any game. Plans and readings alone are kept apart and never added._
