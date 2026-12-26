@@ -5,30 +5,35 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:32 UK):** Cheltenham 1 Port Vale 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.90-1.44. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:35 UK):** Cheltenham 1 Port Vale 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.94-1.51. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:33 UK, minute 78)
+**Score:** Cheltenham 1 Port Vale 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 49 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 1755 seconds old); the price says 29% for the next 10 minutes.
+**Fair price v market:** Cheltenham 11% v 14%, draw 67% v 61%, Port Vale 22% v 26%; over 2.5 goals 36% v 43%
+**Form:** Cheltenham 6 points from last 6, scoring 1.3 and conceding 1.7 a game; Port Vale 13 points, 2.3 and 1.3. Rating gap -21 to Cheltenham. Rest 7 v 7 days.
+**Our expected goals:** Cheltenham 0.00, Port Vale 0.00 (score 1-1; the market's prices summed to 0.92 and 1.48 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Cheltenham 1.01, Port Vale 1.64, total 2.65 (ratings to 2026-12-23, 12+ games each); rest of game from minute 79: 0.49; chances so far 0.86-1.72 (on target 3-6, shots 8-13, Sofascore, 116 s old, its minute 75); running total 3.07. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.85.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£2.20 a minute over the last 5 (31 ticks, 2.18 to 1.78); a goal would have cost -£50.00. The goal side lost £2.27 a minute in drift; a goal would have paid +£42.63. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£0.79 a minute over the last 5 (9 ticks, 1.21 to 1.12); a goal would have cost -£16.01. The goal side lost £6.24 a minute in drift; a goal would have paid +£76.54. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 45 in 100.
+- the draw (back it / lay it): no goal paid +£1.30 a minute over the last 5 (22 ticks, 1.88 to 1.66); a goal would have cost -£30.07 (reopened price from our fair price). The goal side lost £1.40 a minute in drift; a goal would have paid +£29.58. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 32 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 29%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 72' ? v 30% (1-1); 73' ? v 32%; 75' ? v 31%; 76' ? v 31%; 77' ? v 31%; 77' ? v 31%
+- EACH GAME 923 (trade model, paper, on watch): 910 reading 34 s old.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1758 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 38 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 49 s old).
 
 ### WHAT CHANGED: AS PETER (925) stands aside: the goal signal has not yet seen the last goal (its reading is on the old score) (16:27 UK, minute 72)
 **Score:** Cheltenham 1 Port Vale 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 36 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 1389 seconds old); the price says 30% for the next 10 minutes.
-**Fair price v market:** Cheltenham 14% v 14%, draw 59% v 53%, Port Vale 27% v 32%; over 2.5 goals 46% v 54%
-**Form:** Cheltenham 6 points from last 6, scoring 1.3 and conceding 1.7 a game; Port Vale 13 points, 2.3 and 1.3. Rating gap -21 to Cheltenham. Rest 7 v 7 days.
-**Our expected goals:** Cheltenham 0.00, Port Vale 0.00 (score 1-1; the market's prices summed to 0.85 and 1.34 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Cheltenham 1.01, Port Vale 1.64, total 2.65 (ratings to 2026-12-23, 12+ games each); rest of game from minute 75: 0.61; chances so far 0.86-1.72 (on target 3-6, shots 8-12, Sofascore, 61 s old, its minute 72); running total 3.19. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.85.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid +£1.71 a minute over the last 5 (19 ticks, 2.56 to 2.18); a goal would have cost -£50.00. The goal side lost £0.86 a minute in drift; a goal would have paid +£34.79. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 20 in 100.
-- under 3.5 / over 3.5 goals: no goal paid +£0.57 a minute over the last 5 (7 ticks, 1.28 to 1.21); a goal would have cost -£20.64. The goal side lost £2.10 a minute in drift; a goal would have paid +£79.40. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 21 in 100.
-- the draw (back it / lay it): no goal paid +£0.83 a minute over the last 5 (14 ticks, 2.04 to 1.88); a goal would have cost -£24.36 (reopened price from our fair price). The goal side lost £0.80 a minute in drift; a goal would have paid +£24.12. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 30%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 68' ? v 29% (1-1); 69' ? v 30%; 70' ? v 30%; 71' ? v 30%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 32 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1392 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 38 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (last one 37 s old, limit 30 s).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:22 UK, minute 67)
 **Score:** Cheltenham 1 Port Vale 1 (confirmed by Betfair's Correct Score and its goal-line markets)
