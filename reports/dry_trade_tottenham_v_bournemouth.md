@@ -5,30 +5,54 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:12 UK):** Tottenham 1 Bournemouth 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.01-0.93. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:18 UK):** Tottenham 1 Bournemouth 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.16-1.08. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:16 UK, minute 61)
+**Score:** Tottenham 1 Bournemouth 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 50 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 1026 seconds old); the price says 33% for the next 10 minutes.
+**Fair price v market:** Tottenham 71% v 71%, draw 22% v 22%, Bournemouth 7% v 7%; over 1.5 goals 65% v 73%
+**Form:** Tottenham 8 points from last 6, scoring 1.2 and conceding 1.0 a game; Bournemouth 8 points, 1.0 and 1.3. Rating gap -42 to Tottenham. Rest 7 v 7 days.
+**Our expected goals:** Tottenham 0.00, Bournemouth 0.00 (score 1-0; the market's prices summed to 1.13 and 1.06 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Tottenham 1.74, Bournemouth 1.43, total 3.16 (ratings to 2026-12-23, 161+ games each); rest of game from minute 61: 1.23; chances so far 1.15-0.57 (on target 4-2, shots 12-4, Sofascore, 171 s old, its minute 58); running total 2.95. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.00.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.65 a minute over the last 5 (13 ticks, 4.70 to 3.70); a goal would have cost -£50.00. The goal side lost £0.72 a minute in drift; a goal would have paid +£13.72. Break-even: the no-goal side if a goal comes less than 35 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.45 a minute over the last 5 (23 ticks, 1.78 to 1.55); a goal would have cost -£25.95. The goal side lost £1.84 a minute in drift; a goal would have paid +£32.67. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 36 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 35 times in 100; the market says 33%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 55' ? v 34% (1-0); 56' ? v 34%; 57' ? v 35%; 60' ? v 33%
+- EACH GAME 923 (trade model, paper, on watch): 910 reading 42 s old.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1026 s old, must be under 180 s) (rule 38).
+  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 34 open, 16 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 0 (current score): back/lay 3.60/3.70 now, 4.20/4.40 5 minutes ago; one quiet minute +£1.85 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £24 at our resting price, £56 to take; should be 3.67 from the busy markets (behind by 0 steps).
+  - Correct score 2 - 0 (Tottenham scores next): back/lay 5.10/5.30 now, 5.40/5.50 5 minutes ago; one quiet minute +£0.37 per £50 backed; a goal now -£13.87; gap 2 steps; money waiting £9 at our resting price, £574 to take; should be 5.43 from the busy markets (behind by 2 steps).
+  - Correct score 1 - 1 (Bournemouth scores next): back/lay 5.50/5.60 now, 5.80/5.90 5 minutes ago; one quiet minute +£0.53 per £50 backed; a goal now -£11.83; gap 1 steps; money waiting £558 at our resting price, £2 to take; should be 5.87 from the busy markets (behind by 3 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 5 placed, 3 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 30.00: +£13.32 on £50 (+26.6p per £1), quiet minute -£3.91, gap 1 steps, money £53, implied 23.23**
+    - **Goal Lines: back Over 4.5 at 29.00: +£11.22 on £50 (+22.4p per £1), quiet minute -£3.89, gap 4 steps, money £61, implied 23.23**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 120.00: +£10.61 on £42 (+25.2p per £1), quiet minute -, gap - steps, money £42, implied 93.92**
+    - **Correct Score: back Any Other Home Win at 38.00: +£7.85 on £50 (+15.7p per £1), quiet minute -£3.10, gap 2 steps, money £81, implied 32.21**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 8.20: +£7.51 on £50 (+15.0p per £1), quiet minute -£2.86, gap 1 steps, money £75, implied 7.00**
+    - **Match Odds: back Bournemouth at 14.50: +£3.73 on £50 (+7.5p per £1), quiet minute -£1.33, gap 1 steps, money £142, implied 13.24**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 2.78: +£1.18 on £50 (+2.4p per £1), quiet minute -£1.57, gap 1 steps, money £174, implied 2.68**
+    - **Asian Handicap: back Bournemouth -0.5 at 14.68: +£0.32 on £4 (+8.8p per £1), quiet minute -£1.64, gap 2 steps, money £4, implied 13.24**
+    - **Draw no Bet: lay Tottenham at 1.10: +£0.12 on £50 (+0.2p per £1), quiet minute +£0.00, gap 1 steps, money £537, implied 1.11**
+    - **Tottenham +1: lay Tottenham +1 at 1.08: +£0.00 on £50 (+0.0p per £1), quiet minute -£0.10, gap 3 steps, money £1,000, implied 1.08**
+    - Both teams to Score?: back Yes at 2.16: -£0.23 on £32 (-0.7p per £1), quiet minute -£0.73, gap 1 steps, money £32, implied 2.15
+    - Tottenham +2: lay Tottenham +2 at 1.02: -£0.28 on £50 (-0.6p per £1), quiet minute -, gap - steps, money £1,035, implied 1.01
+  - Break-even, back Tottenham/Yes (Match Odds and Both teams to Score): pays if a goal comes more than 20 in 100; the market says 23 in 100; we say -.
+  - Break-even, lay Tottenham/Yes (Match Odds and Both teams to Score): pays if a goal comes less than 7 in 100; the market says 23 in 100; we say -.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+- 910 READINGS: no reading (last one 48 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 50 s old).
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:10 UK, minute 55)
 **Score:** Tottenham 1 Bournemouth 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 40 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 674 seconds old); the price says 34% for the next 10 minutes.
-**Fair price v market:** Tottenham 69% v 71%, draw 22% v 22%, Bournemouth 9% v 8%; over 1.5 goals 72% v 78%
-**Form:** Tottenham 8 points from last 6, scoring 1.2 and conceding 1.0 a game; Bournemouth 8 points, 1.0 and 1.3. Rating gap -42 to Tottenham. Rest 7 v 7 days.
-**Our expected goals:** Tottenham 0.00, Bournemouth 0.00 (score 1-0; the market's prices summed to 1.01 and 0.93 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Tottenham 1.74, Bournemouth 1.43, total 3.16 (ratings to 2026-12-23, 161+ games each); rest of game from minute 54: 1.48; chances so far 1.15-0.57 (on target 4-2, shots 9-4, Sofascore, 116 s old, its minute 53); running total 3.21. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.00.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.67 a minute over the last 5 (8 ticks, 5.50 to 4.70); a goal would have cost -£50.00. The goal side lost £0.39 a minute in drift; a goal would have paid +£11.27. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 26 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.94 a minute over the last 5 (17 ticks, 1.95 to 1.78); a goal would have cost -£29.26. The goal side lost £0.96 a minute in drift; a goal would have paid +£30.62. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 34%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 49' ? v 33% (1-0); 50' ? v 33%; 51' ? v 33%; 52' ? v 34%; 53' ? v 34%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 39 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (677 s old, must be under 180 s) (rule 38).
-- The less obvious markets feed is late (44 s old): not shown, do nothing on it.
-  - Recording: all 60 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 34 open, 16 suspended now). Not recordable in play (16, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-- 910 READINGS: no reading (last one 24 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 41 s old).
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:04 UK, minute 49)
 **Score:** Tottenham 1 Bournemouth 0 (confirmed by Betfair's Correct Score and its goal-line markets)
