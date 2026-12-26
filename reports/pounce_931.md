@@ -4,7 +4,7 @@ Must-haves not applied: 11/12 (form, line-ups): a pounce reacts within seconds a
 
 ## Bottom line
 1. **Barometer: as fast as possible, no foresight, football makes £0.** It is a ceiling for reaction trading, not a promise. Taking the price after anything visible on Betfair loses about the spread at every speed, because the suspension and the 5 s bet delay take the move first. Turned over (opposite side, resting offers, every exit from 30 s to 5 min): nothing is up on both choose and check days. The best version, frozen before the check, made -£0.28 a game on unseen days. So the right move is to stand aside.
-2. **We are slow where it matters.** The recorder is 0.016 s behind Betfair. But the database every live football reading uses ran **8-39 s behind** for in-play match odds today. Fix: the in-memory feed racing already has (868, 0.08 s).
+2. **We are slow where it matters.** The recorder is 0.016 s behind Betfair. But the database every live football reading uses ran **3 s (median) to 37 s behind** for in-play match odds today; it swings with server load. Fix: the in-memory feed racing already has (868, 0.08 s).
 3. **Speed pays in defence.** Match odds twitch in the 3 s before Betfair suspends for a goal. A 1-point move comes before 28% of goals, against 2.2% of ordinary seconds. That is faster money moving first. Pulling our resting offers on it is a cancel, and cancels aren't held by the bet delay.
 
 ## The barometer (football, unlocked 14 Nov-14 Dec: 20 of 31 days run, 12 choose + 8 check, 3,045 games, 152 a day)
@@ -46,19 +46,19 @@ Must-haves not applied: 11/12 (form, line-ups): a pounce reacts within seconds a
 ## Our latency, measured
 - Recorder: 0.009 s after publish (median of 4.3 m rows; 99% inside 0.023 s).
 - Reading loop: 2.36 s a cycle.
-- **Database, live, in-play match odds:** seen 7.9 s (fastest 10%), 36.7 s (median) and 39.2 s (p90) after publish (37 games, 12:04-12:06 UTC; the watcher keeps measuring tonight). Cause: the recorder writes one-second batches and fell behind under today's load (50-58).
+- **Database, live, in-play match odds:** at 12:04-12:06 UTC (37 games, load 50-58), seen 7.9 s (fastest 10%), 36.7 s (median) and 39.2 s (p90) after publish. At 12:30-12:36 UTC (load 43-47), 1.0 s, 3.0 s and 16.6 s. Cause: the recorder writes one-second batches and falls behind when the server is loaded.
 - So the earliest honest action today is human speed or worse.
 
 ## The back pocket (frozen, sha256 bb862a27…; chosen 14 Nov-2 Dec, judged 5-14 Dec), ranked by £ a game-day
 1. **Racing place lag** (already frozen and on paper): SEE win price drifts 20% in 2 s → DO lay the place (under 5.0) at the price showing → OUT at the result → worst £10 (rule 39). About £800 a month on paper (887: 121 live bets over 5 days), about £26 a day.
-2. **Football fast cancel:** SEE any match-odds selection move 1 pt in 3 s → DO pull every resting offer on that game → OUT re-offer 10 s after the reopen → worst £0 (pulls 2% of quiet seconds by mistake). It needs the in-memory feed: through the database it is 8-39 s late, a MISS by construction.
+2. **Football fast cancel:** SEE any match-odds selection move 1 pt in 3 s → DO pull every resting offer on that game → OUT re-offer 10 s after the reopen → worst £0 (pulls 2% of quiet seconds by mistake). It needs the in-memory feed: through the database it is 1-39 s late, a MISS by construction (live: 4 of 4 MISS so far).
 3. Cross-market lag, **not fast enough** (WATCH only, not traded): after a 6-10 pt goal-line move, take the draw; after a draw move, take Over/Under 2.5. Choose days up, t 0.2-0.5; unseen -£0.28 a game.
 
 ## Slow side (item 6, 920's 997 trades)
 Unders filled within 10 s of a goal: 4, -£56.64. Within 60 s: 10, -£165.11, which is 18% of the -£936 from all 402 Unders. Those fills came from people at the ground or on faster pictures; we will never see a goal first from here. **Fast cancel** would have saved about £16-19 of the £56.64. The other 82% of Under losses were goals that came later. That is the 920/921 reading's job, not speed.
 
 ## Live tonight
-"Pounce 931" watcher, WATCH, places nothing; the 925 runner is untouched. It covers every game kicking off 12:30-20:30 UTC, including Newcastle v Man City. It logs every twitch and every suspension as POUNCE (we saw the twitch before Betfair suspended) or MISS, with seconds late. Summary: pounce931/live/summary931.json. Runs daily from 10:30 UTC. Nightly 05:50 UTC: the day leaving the lock joins the map, missing days are caught up, and the frozen list is judged forward → reports/pounce_931_nightly.md (mechanic stale:pounce931).
+"Pounce 931" watcher, WATCH, places nothing; the 925 runner is untouched. It covers every game kicking off 12:30-20:30 UTC, including Newcastle v Man City. It logs every twitch and every suspension as POUNCE (we saw the twitch before Betfair suspended) or MISS, with seconds late. First 6 minutes in play: 28 twitches, 4 suspensions, all 4 MISS, as expected through the database. Summary: pounce931/live/summary931.json. Runs daily from 10:30 UTC. Nightly 05:50 UTC: the day leaving the lock joins the map, missing days are caught up, and the frozen list is judged forward → reports/pounce_931_nightly.md (mechanic stale:pounce931).
 
 ## Checks
 - Golden orders: 28 of 28 re-read from the raw archive match price and money.
