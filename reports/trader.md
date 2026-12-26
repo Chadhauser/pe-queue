@@ -1,8 +1,8 @@
-# The trader (paper) - Sat 26 Dec 2026 04:28 UTC
+# The trader (paper) - Sat 26 Dec 2026 06:31 UTC
 
-Paper bank £1,134.00 (from £1,000 on 2026-12-16; today +£0.00; 304 ledger lines, each bet counted once; ledger bank/ledger.csv). Self-check: bank = start + sum of ledger: reconciled to the penny at 04:28 UTC.
+Paper bank £1,134.00 (from £1,000 on 2026-12-16; today +£0.00; 304 ledger lines, each bet counted once; ledger bank/ledger.csv). Self-check: bank = start + sum of ledger: reconciled to the penny at 06:31 UTC.
 
-## Football, game by game (Fri 25 Dec 06:30 to Sat 26 Dec 04:28 UTC)
+## Football, game by game (Fri 25 Dec 06:30 to Sat 26 Dec 06:31 UTC)
 **PWD Sports Club v Bashundhara Kings**: +£6.08 at £50 a trade, bank £0 (paper on watch) (1 trade)
 - Reading: 76' at 0-1: goal in the next 10 minutes 28%, the price needed 32% (quieter than priced); our fair chance of another goal 48% v the market's 56%. Did: Under 1.5 goals side as a lay of Over 1.5 at 1.78, out at 1.97 after 3 min (the reading turned). Result: +£6.08
 **SC Kiryat Yam v Hapoel Kiryat Shmona**: +£11.07 at £50 a trade, bank £0 (paper on watch) (1 trade)
@@ -37,14 +37,14 @@ Paper bank £1,134.00 (from £1,000 on 2026-12-16; today +£0.00; 304 ledger lin
 
 Caps (rule 39): worst trade £11.34 (1% of the £1,134.00 bank), game £22.68, day £34.02; day so far +£0.00 of -£34.02. Plans moved to watch last night: none.
 
-moved last night (2026-12-25 05:40 UTC):
+moved last night (2026-12-26 05:41 UTC):
 - none
 
 ## The comparison (plan by plan, for the record: below this line plans are named; above it only games)
 
 ## Football, traded on the reading (rule 42: the reading-led book first; clock-and-score plans below it)
 The reading-led plan reads every game every second (goal signal, fair price v the market, the score from Betfair's own goal lines) and gets in and out on what the reading says at that second, both ways: Under when the game is quieter than the price allows, Over when busier. Two shapes, same reading, each on watch with its own record: 872 leaves at +£2.50 on £50 or when the reading turns (1-2 minutes); Hold (919, from 24 Dec) stays in while the reading says so and leaves when it turns, when the price reaches our fair price or after 10 match minutes. Rule 38 and 39 bind.
-- **Reading Led 872, score from the goal lines (the traded form)**: 42 settled trades since 23 Dec, -£22.94 at £50 flat (-£0.55 a trade), 60% won. Now: 96 games being read, 0 position(s) open; 86 goal pending or suspended, 9 reading: no trade (the price is fair or no reading), 1 standing aside: more than 4 goals: no line recorde.
+- **Reading Led 872, score from the goal lines (the traded form)**: 42 settled trades since 23 Dec, -£22.94 at £50 flat (-£0.55 a trade), 60% won. Now: 97 games being read, 0 position(s) open; 87 goal pending or suspended, 9 reading: no trade (the price is fair or no reading), 1 standing aside: more than 4 goals: no line recorde.
   Last 24 hours:
   - Ironi Modiin v Hapoel Ramat Gan | back over 0.5 goals at 61' (Z 27% v break-even 18%, fair 67% v market 64%) | in 1.58 | out 1.62 | 0.4 min | -£0.05 at £2 flat | why out: the reading turned; bank money -£0.05 on £2.00
   - Hapoel Jerusalem v Hapoel Haifa | back over 0.5 goals at 46' (Z 24% v break-even 7%, fair 73% v market 71%) | in 1.43 | out 1.46 | 1.6 min | -£0.07 at £3 flat | why out: the reading turned; bank money -£0.07 on £3.13
@@ -54,7 +54,7 @@ The reading-led plan reads every game every second (goal signal, fair price v th
   - US Chaouia v JS Azazga | back over 0.5 goals at 50' (Z 22% v break-even 14%, fair 67% v market 65%) | in 1.54 | out 1.59 | 3.5 min | -£1.70 at £49 flat | why out: the reading turned; bank money -£0.10 on £3.00
   - Usm Annaba v Msp Batna | back over 0.5 goals at 47' (Z 28% v break-even 13%, fair 63% v market 61%) | in 1.66 | out 2.32 | 17.4 min | -£1.03 at £4 flat | why out: the reading turned; bank money -£1.03 on £3.62
   - ASC Gendrim v Nouakchott Kings | back under 2.5 goals at 67' (Z 22% v break-even 28%, fair 48% v market 51%) | in 2.04 | out 2.0 | 0.3 min | +£0.48 at £25 flat | why out: the reading turned; bank money +£0.22 on £11.34
-- **Reading Led Hold (919: the same reading, held up to 10 match minutes, no target; back our side or lay the other, the cheaper)**: 24 settled trades since 24 Dec, +£38.91 at £50 flat (+£1.62 a trade), 58% won. Now: 44 games being read, 0 position(s) open; 44 goal pending or suspended.
+- **Reading Led Hold (919: the same reading, held up to 10 match minutes, no target; back our side or lay the other, the cheaper)**: 24 settled trades since 24 Dec, +£38.91 at £50 flat (+£1.62 a trade), 58% won. Now: 45 games being read, 0 position(s) open; 45 goal pending or suspended.
   Last 24 hours:
   - PWD Sports Club v Bashundhara Kings | under 1.5 goals (lay Over 1.5) at 76' (Z 28% v break-even 32%, fair 48% v market 56%) | in 1.78 | out 1.97 | 3.4 min | +£6.08 on a £64 lay (worst case £50) | why out: the reading turned (goal signal back ove; bank money +£0.38 on £4.00
   - SC Kiryat Yam v Hapoel Kiryat Shmona | under 0.5 goals (lay Over 0.5) at 41' (Z 17% v break-even 30%, fair 80% v market 84%) | in 1.18 | out 1.23 | 6.6 min | +£11.07 on a £278 lay (worst case £50) | why out: the reading turned: no fresh reading; bank money +£1.99 on £50.00
@@ -67,7 +67,7 @@ The reading-led plan reads every game every second (goal signal, fair price v th
   - WA Tlemcen v WA Mostaganem | under 1.5 goals (lay Over 1.5) at 43' (Z 8% v break-even 27%, fair 66% v market 70%) | in 1.41 | out 1.45 | 2.6 min | +£0.13 on a £5 lay (worst case £50) | why out: the reading turned: no fresh reading; bank money +£0.13 on £4.80
   - Usm Annaba v Msp Batna | back over 0.5 goals at 47' (Z 28% v break-even 13%, fair 63% v market 61%) | in 1.66 | out 2.04 | 10.9 min | -£0.67 at £4 flat | why out: 10 match minutes; bank money -£0.67 on £3.62
   - ASC Gendrim v Nouakchott Kings | back under 2.5 goals at 67' (Z 22% v break-even 28%, fair 48% v market 51%) | in 2.04 | out 1.97 | 3.0 min | +£0.86 at £25 flat | why out: the reading turned (goal signal back ove; bank money +£0.40 on £11.34
-- **Reading Led 872, Correct Score every second (the strict form)**: 43 settled trades since 23 Dec, -£21.87 at £50 flat (-£0.51 a trade), 60% won. Now: 101 games being read, 0 position(s) open; 91 goal pending or suspended, 10 Correct Score not on the stream.
+- **Reading Led 872, Correct Score every second (the strict form)**: 43 settled trades since 23 Dec, -£21.87 at £50 flat (-£0.51 a trade), 60% won. Now: 102 games being read, 0 position(s) open; 92 goal pending or suspended, 10 Correct Score not on the stream.
   Last 24 hours:
   - Ironi Modiin v Hapoel Ramat Gan | back over 0.5 goals at 61' (Z 27% v break-even 18%, fair 67% v market 64%) | in 1.58 | out 1.62 | 0.4 min | -£0.05 at £2 flat | why out: the reading turned; bank money -£0.05 on £2.00
   - Hapoel Jerusalem v Hapoel Haifa | back over 0.5 goals at 46' (Z 24% v break-even 7%, fair 73% v market 71%) | in 1.43 | out 1.46 | 1.6 min | -£0.07 at £3 flat | why out: the reading turned; bank money -£0.07 on £3.13
@@ -84,10 +84,7 @@ The reading-led plan reads every game every second (goal signal, fair price v th
 
 Before the game shows anything: -£6.35 a game over 84 games (luck ±£5.10), 37% up, down and clear of luck | Waits for what the game does: +£1.90 a game over 230 games (luck ±£2.40), 68% up, up inside luck | Readings alone: no counted trades yet (the reading-led plans went on the book on watch on 23 Dec 2026, job 907: see the block above) (counted trades since 13 Dec, each once; job 885)
 
-Nightly Trading email: none needed last night (2026-12-25 03:40 UTC, trading not stopped).
-
-## Evening edition, Fri 25 Dec 17:46 UTC: today's counted trades so far (game | plan | in | out | held | profit at the plan's measuring stake | stake the market would have taken | bank money)
-- none counted yet today
+Nightly Trading email: none needed last night (2026-12-26 03:40 UTC, trading not stopped).
 
 Last night's trades (game | plan | in | out | held | profit | stake the market would have taken):
 - none counted in the last 24 hours (4 plans trading, 30 watching; see below)
@@ -108,7 +105,7 @@ THE STACK, last 24 hours (per game: every plan's total, counted and watching apa
 - THE STACK, this game: ASC Gendrim v Nouakchott Kings (2026-12-25): all plans +£1.34 (2 positions); counted +£0.00 (0); watching +£1.34 (2, not counted)
 THE STACK (frozen book, six legs, record from 20 Dec 2026): 52 games on 5 days of 30 on 5 for the gate; counted +£112.53 over 50 games (+£2.25 a game, 68% up); with watching legs -£22.98 (-£0.44 a game); worst game -£93.65; bank version (0.5% a leg) +£20.49.
 
-LEARNING LOOP (874), Fri 25 Dec 23:20 UTC: 9 lessons, 3098 game-scores in all (117 new tonight); no new plan tonight (none cleared its luck line on unlocked games)
+LEARNING LOOP (874), Sat 26 Dec 04:45 UTC: 9 lessons, 3098 game-scores in all (0 new tonight); no new plan tonight (none cleared its luck line on unlocked games)
 
 Plans (trades of 100 | profit per game | win rate | worst loss):
 - Staged First Goal: 71 of 100 | +£1.42 a game | 55% | worst -£12.11 | new gate (33): honest past replay: not clear (not up after commission; not up in both halves; golden none of 20; tape replay has no golden-order check and no count of versions tried); live honest paper: 71 of 30, days 9 of 5; no clear honest replay, so it still needs the full 100: 71 of 100
@@ -141,24 +138,24 @@ New paper proof gate (849; Peter, 18 Dec 2026 05:26): a plan reaches Peter when 
 Trades a week, date to 30 (new gate) and date to 100 (forward once a plan has 7 days of counted trades; replay before that, never counted):
 | plan | now | trades a week | from | honest past replay | date to 30 on 5 days | date to 100 |
 |---|---|---|---|---|---|---|
-| Racing In-Running Place Lag | TRADING (178 counted) | 129.8 | forward, 178 in 10 days | clear | reached | reached |
+| Racing In-Running Place Lag | TRADING (178 counted) | 128.6 | forward, 178 in 10 days | clear | reached | reached |
 | Racing In-Running Place Lag, real speed | TRADING (79 counted) | - | no replay yet | none | no rate yet (counts only once a replay clears) | no rate yet |
-| Staged First Goal | TRADING (71 counted) | 53.1 | forward, 71 in 9 days | not clear | reached (counts only once a replay clears) | 30 Dec 2026 |
-| Under 1.5 Time Decay Scalp | TRADING (9 counted) | 6.7 | forward, 9 in 9 days | not clear | 16 Jan 2027 (counts only once a replay clears) | 30 Mar 2027 |
+| Staged First Goal | TRADING (71 counted) | 52.6 | forward, 71 in 9 days | not clear | reached (counts only once a replay clears) | 30 Dec 2026 |
+| Under 1.5 Time Decay Scalp | TRADING (9 counted) | 6.7 | forward, 9 in 9 days | not clear | 17 Jan 2027 (counts only once a replay clears) | 31 Mar 2027 |
 | Back Favourite Out At 60 | WATCHING | 23.9 | tape replay 150 in 44 days | not clear | never while watching | never while watching |
 | Back Over 2.5 At 30 When 1-0 (waits for the game) | WATCHING | 7.3 | tape replay 46 in 44 days | not clear | never while watching | never while watching |
 | Back Over 2.5 At 65 When 1-1 | WATCHING | 2.4 | tape replay 15 in 44 days | not clear | never while watching | never while watching |
-| Back Over 2.5 Early Trade First Goal | WATCHING (69 counted) | 51.5 | forward, 69 in 9 days | not clear | never while watching | never while watching |
+| Back Over 2.5 Early Trade First Goal | WATCHING (69 counted) | 51.1 | forward, 69 in 9 days | not clear | never while watching | never while watching |
 | Back The Away Outsider At 15 When 0-0 Home Favourite | WATCHING | - | no replay yet | none | never while watching | never while watching |
 | Back The Draw At 80 When 2-2 | WATCHING | 2.5 | tape replay 16 in 44 days | not clear | never while watching | never while watching |
 | Back The Home Favourite When It Leads 1-0 At 30 (waits for the game) | WATCHING | 9.1 | tape replay 57 in 44 days | not clear | never while watching | never while watching |
-| Half-Time 0-0 Over 0.5 and 1.5 | WATCHING (24 counted) | 17.3 | forward, 24 in 10 days | not clear | never while watching | never while watching |
-| Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | WATCHING (47 counted) | 33.8 | forward, 47 in 10 days | not clear | never while watching | never while watching |
+| Half-Time 0-0 Over 0.5 and 1.5 | WATCHING (24 counted) | 17.1 | forward, 24 in 10 days | not clear | never while watching | never while watching |
+| Half-Time 0-0 Over 0.5 and 1.5 (10k floor) | WATCHING (47 counted) | 33.5 | forward, 47 in 10 days | not clear | never while watching | never while watching |
 | Half-Time 0-2 Home Favourite Over 3.5 | WATCHING (1 counted) | 0.0 | tape replay 0 in 43 days | none | never while watching | never while watching |
 | Half-Time 0-2 Home Favourite Over 3.5 (10k floor) | WATCHING (1 counted) | 0.0 | tape replay 0 in 43 days | none | never while watching | never while watching |
 | Half-Time 0-2 Home Favourite Over 3.5 (one-evidence half-time) | WATCHING (1 counted) | - | no replay yet | none | never while watching | never while watching |
 | Half-Time 1-1 Home Favourite Over 2.5 | WATCHING (5 counted) | 3.7 | forward, 5 in 9 days | not clear | never while watching | never while watching |
-| Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | WATCHING (11 counted) | 8.2 | forward, 11 in 9 days | not clear | never while watching | never while watching |
+| Half-Time 1-1 Home Favourite Over 2.5 (10k floor) | WATCHING (11 counted) | 8.1 | forward, 11 in 9 days | not clear | never while watching | never while watching |
 | Half-Time 1-1 Home Favourite Over 2.5 (one-evidence half-time) | WATCHING (5 counted) | 3.7 | forward, 5 in 9 days | not clear | never while watching | never while watching |
 | Home Gains | WATCHING | 11.9 | tape replay 75 in 44 days | not clear | never while watching | never while watching |
 | Late Goal 78 | WATCHING | 28.5 | tape replay 179 in 44 days | not clear | never while watching | never while watching |
@@ -174,7 +171,7 @@ Trades a week, date to 30 (new gate) and date to 100 (forward once a plan has 7 
 | Second-Half Goal Over 0.5 At 60 From 1.48 | WATCHING | 2.9 | tape replay 18 in 44 days | not clear | never while watching | never while watching |
 | Second-Half Goals After 55 | WATCHING | 0.5 | tape replay 3 in 44 days | not clear | never while watching | never while watching |
 | Serie A Home Lay 4.0-4.9 | WATCHING | 0.2 | tape replay 1 in 44 days | not clear | never while watching | never while watching |
-| Staged Over 2.5 At 10-20-30 | WATCHING (24 counted) | 18.0 | forward, 24 in 9 days | not clear | never while watching | never while watching |
+| Staged Over 2.5 At 10-20-30 | WATCHING (24 counted) | 17.8 | forward, 24 in 9 days | not clear | never while watching | never while watching |
 
 Each plan, forward since 13 Dec (each trade once; flat £50 measuring stake; the money book is capped by rule 39):
 - Back The Away Outsider At 15 When 0-0 Home Favourite [COUNTED]: wins 1, losses 4; won £321.59, lost £139.64; needs 10%, running at 20%
@@ -203,9 +200,9 @@ Each plan, forward since 13 Dec (each trade once; flat £50 measuring stake; the
 - Lay Over 3.5 At 65 When Away Leads 2-1 [WATCH]: wins 1, losses 1; won £49.00, lost £25.50; needs 34%, running at 50%
 - Lay The Draw Out On Favourite Goal [WATCH]: wins 6, losses 26; won £79.32, lost £335.66; needs 49%, running at 19%
 - Lay Under 2.5 Out At 60 [WATCH]: wins 6, losses 7; won £76.80, lost £117.25; needs 57%, running at 46%
-- Reading Led 872 [WATCH]: wins 22, losses 8; won £36.74, lost £56.80; needs 81%, running at 63%
-- Reading Led 872 (goal-line score) [WATCH]: wins 21, losses 8; won £35.70, lost £56.80; needs 81%, running at 62%
-- Reading Led Hold [WATCH]: wins 7, losses 4; won £20.72, lost £1.24; needs 9%, running at 54%
+- Reading Led 872 [WATCH]: wins 26, losses 12; won £37.70, lost £59.64; needs 77%, running at 60%
+- Reading Led 872 (goal-line score) [WATCH]: wins 25, losses 12; won £36.75, lost £59.64; needs 77%, running at 60%
+- Reading Led Hold [WATCH]: wins 14, losses 6; won £40.88, lost £1.98; needs 10%, running at 58%
 - Second-Half Goal Over 0.5 At 60 [WATCH]: wins 10, losses 11; won £210.70, lost £240.57; needs 51%, running at 48%
 - Second-Half Goal Over 0.5 At 60 From 1.48 [WATCH]: wins 0, losses 2; won £0.00, lost £41.76; needs 100%, running at 0%
 - Second-Half Goals After 55 [WATCH]: wins 2, losses 8; won £74.48, lost £245.60; needs 45%, running at 20%
@@ -218,22 +215,22 @@ Proposed: nothing (Christmas Day traded only the Reading Led trio on tiny books;
 
 ---
 
-Goal detector (836: Betfair's own settlements first): the gate counts qualifying games (£20,000+ matched) recorded under the new subscriptions (from 14 Dec): 88 of the 100 needed so far, agreeing 94.3%; the 100 are expected by 2026-12-27 at about 21.5 a day, but the same kind of game on the tape before (lines recorded) agrees 88.4% of 233, so at today's accuracy the gate stays shut. In-play plans that need every goal: WATCHING, NOT TRADING until above 95% (the half-time-only plans have their own gate, see the top).
-Beside it (not the gate): every recorded match 73.0% of 7,822 (2026-11-02 to 2026-12-24; before 836 69.2%); matches with the goals lines' own definitions recorded 85.8% of 2,604; correct score alone 75.5%.
-Where it disagrees (every match): missed goal(s) 1087; goal given to wrong side 634; extra goal(s) 321; settlement inconsistent 60; half-time split wrong 8.
+Goal detector (836: Betfair's own settlements first): the gate counts qualifying games (£20,000+ matched) recorded under the new subscriptions (from 14 Dec): 88 of the 100 needed so far, agreeing 94.3%; the 100 are expected by 2026-12-27 at about 34.2 a day, but the same kind of game on the tape before (lines recorded) agrees 88.4% of 233, so at today's accuracy the gate stays shut. In-play plans that need every goal: WATCHING, NOT TRADING until above 95% (the half-time-only plans have their own gate, see the top).
+Beside it (not the gate): every recorded match 73.2% of 7,888 (2026-11-02 to 2026-12-25; before 836 69.3%); matches with the goals lines' own definitions recorded 86.0% of 2,670; correct score alone 75.7%.
+Where it disagrees (every match): missed goal(s) 1087; goal given to wrong side 638; extra goal(s) 321; settlement inconsistent 60; half-time split wrong 8.
 During play (replayed second by second as the trader sees it, 2026-12-09 to 2026-12-13 (12-12 tape missing)): a goal shown CONFIRMED that was not there in 5 of 40 games; a real goal is shown CONFIRMED a median 26 s after Betfair suspends (PENDING from the first second).
 
-Goal gate by what each plan needs (837, measured 2026-12-25 05:33 UTC, days 2026-12-03 to 2026-12-24; the gate itself is unchanged: no in-play plan trades until (d) is above 95% on 100+ new-subscription qualifying games):
+Goal gate by what each plan needs (837, measured 2026-12-26 05:37 UTC, days 2026-12-03 to 2026-12-25; the gate itself is unchanged: no in-play plan trades until (d) is above 95% on 100+ new-subscription qualifying games):
 
 | reading, against Betfair settlement | all lines | £20k+ | new-sub | new-sub £20k+ |
 |---|---|---|---|---|
-| (a) number of goals | 95.0% of 1740 | 95.3% of 233 | 99.0% of 863 | 98.9% of 88 |
-| (a) number + each goal in the right 15-min band | 91.4% of 1740 | 93.6% of 233 | 97.9% of 863 | 97.7% of 88 |
-| (b) first goal seen (within 2 min of Betfair) | 93.8% of 1617 | 95.5% of 223 | 98.1% of 799 | 98.8% of 84 |
+| (a) number of goals | 95.0% of 1740 | 95.3% of 233 | 99.0% of 929 | 98.9% of 88 |
+| (a) number + each goal in the right 15-min band | 91.4% of 1740 | 93.6% of 233 | 97.8% of 929 | 97.7% of 88 |
+| (b) first goal seen (within 2 min of Betfair) | 93.8% of 1617 | 95.5% of 223 | 98.0% of 857 | 98.8% of 84 |
 | (b) shown as CONFIRMED, seconds after Betfair suspends (median / 90%) | 22.9 / 103.5 | 22.6 / 106.9 | 22.6 / 60.0 | 22.4 / 35.7 |
-| (b) false first goal (shown, not there) | 98 of 1740 | 10 of 233 | 13 of 863 | 1 of 88 |
-| (c) half-time score with sides | 97.9% of 1735 | 99.6% of 231 | 99.9% of 863 | 100.0% of 88 |
-| (d) full score with sides, every goal by half (the gate) | 82.8% of 1740 | 88.4% of 233 | 92.4% of 863 | 94.3% of 88 |
+| (b) false first goal (shown, not there) | 98 of 1740 | 10 of 233 | 15 of 929 | 1 of 88 |
+| (c) half-time score with sides | 97.9% of 1735 | 99.6% of 231 | 99.8% of 928 | 100.0% of 88 |
+| (d) full score with sides, every goal by half (the gate) | 82.8% of 1740 | 88.4% of 233 | 92.5% of 929 | 94.3% of 88 |
 
 | plan | entry needs | exit needs | depends on | that reading, £20k+ games |
 |---|---|---|---|---|
