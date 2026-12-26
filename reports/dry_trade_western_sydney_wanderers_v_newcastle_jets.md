@@ -5,33 +5,36 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (10:27 UK):** Western Sydney Wanderers 4 Newcastle Jets 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 2.12-1.42, the market's 2.49-1.97. The live trader: 2 positions on this game (0 counted, the rest watching only), +£41.24 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£66.61. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 3-2, it is 4-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 74 to 89 are void. **AS PETER (925): +£1.50 on 4 trades; day, all games: +£1.56.**
+**Bottom line (10:32 UK):** Western Sydney Wanderers 4 Newcastle Jets 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 2.12-1.42, the market's 2.49-1.97. The live trader: 2 positions on this game (0 counted, the rest watching only), +£41.24 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£66.61. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 3-2, it is 4-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 74 to 89 are void. **AS PETER (925): +£1.50 on 4 trades; day, all games: +£1.56.**
 
-### WHAT CHANGED: AS PETER (925) stands aside: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles) (10:27 UK, minute 90)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (10:32 UK, minute 90)
 **Score:** Western Sydney Wanderers 4 Newcastle Jets 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 score 4-2 is not Betfair's 4-1; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£1.50, day (all games) +£1.56.
-**Goal signal:** no fresh reading for this game (newest 5 seconds old); the price says ? for the next 10 minutes.
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: match odds suspended; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£1.50, day (all games) +£1.56.
+**Goal signal:** no fresh reading for this game (newest 11 seconds old); the price says ? for the next 10 minutes.
 **Fair price v market:** Western Sydney Wanderers 100% v 99%, draw 0% v 0%, Newcastle Jets 0% v 0%
 **Form:** the form book has no row for this game
 **Our expected goals:** Western Sydney Wanderers 2.12, Newcastle Jets 1.42 (score 4-1; the market's prices summed to 2.49 and 1.97 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 4.07.
 **What we did (the live trader's frozen plans, paper):** OPEN: Late Goal 80 Next Line on Over 4.5 Goals, in at 1.79; now no price if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 4.5 Goals at 1.79 (Late Goal 80 Next Line, card: watch, paper only); the instruction is 575 seconds old.**
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£66.61.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - needs 5 minutes of prices in play first
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- EACH GAME 923 (trade model, paper, on watch): no open goal line with a price under 5.0 on the stream within 120 s.
-- **WHAT TO WATCH NOW:** the last 15 minutes: do not chase a late goal; the price you see is gone after the bet delay (lesson FB-L03: 170 of 276 games agreed, holding). Facts: minute 90 (Betfair clock, now); score 4-1 (Betfair's settled goal lines and Correct Score); reading NAN (goal signal, 5 s old).
-  - Recording: all 32 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 14 open, 2 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 90' ? v ? (4-1) goal pending
+- EACH GAME 923 (trade model, paper, on watch): match odds suspended.
+- **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
+  - Recording: all 32 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 0 open, 15 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
   - No two-sided price on match odds and the nearest goals line this second: nothing priced.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. last trade: back Under 4.25 (Goal Lines) 2.09 out 2.25 -£0.14 (the side flipped). Running total -£0.14 on 1 trades.
-- GOAL SIGNAL EVERY SECOND (910): no reading (no near goals line on the stream).
-- OTHER MARKETS (910): the price says - for a goal in 5 min; money 2.8x this game's normal over 5 min.
+- GOAL SIGNAL EVERY SECOND (910): no reading (match odds suspended).
+- OTHER MARKETS (910): the price says - for a goal in 5 min; money 0.1x this game's normal over 5 min.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 4%, level with the price's - (old signal -); next 5 min 4% v the price's -. Inputs held 90/190, read 5 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+- GOAL SIGNAL v2 (921): no reading (match odds suspended).
+
+### WHAT CHANGED: AS PETER (925) stands aside: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles) (10:27 UK, minute 90)
+**Score:** Western Sydney Wanderers 4 Newcastle Jets 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 score 4-2 is not Betfair's 4-1; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£1.50, day (all games) +£1.56.
+**Goal signal:** no fresh reading for this game (newest 5 seconds old); the price says ? for the next 10 minutes.
 
 ### WHAT CHANGED: SCORE CORRECTED from Betfair's Correct Score: Western Sydney Wanderers 4-1 Newcastle Jets (we showed 3-2); SCORE WAS WRONG HERE: readings and shadow trades from minute 74 to 89 are void (10:26 UK, minute 89)
 **Score:** Western Sydney Wanderers 4 Newcastle Jets 1 (confirmed by Betfair's Correct Score and its goal-line markets; side settled by Betfair's Both Teams To Score (yes))
