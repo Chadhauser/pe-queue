@@ -1,104 +1,95 @@
-# 937 Predicting a goal: you're right, it is where the money is. Knowing each goal 30 s to 2 min early is worth about £67-72 a game at £50 stakes (about £310-330k a month: a CEILING, not a forecast). A warning pays once fewer than 80% of its alarms are false on the next-goal line, or 90% on the line above it. v2's real alarms are 88% false and still lose. Its no-goal reading pays. Sat 26 Dec 2026, tier one, PAPER ONLY
+# 937 Predicting a goal: you're right, it is where the money is. Knowing each goal 30 s to 1 min early is worth about £59 a game at £50 stakes (about £270k a month: a CEILING, not a forecast). A goal warning pays once fewer than 77% of its alarms are false. v2's real alarms are 87% false and lose -£1.92 a trade. Its no-goal reading pays +£1.57. Sat 26 Dec 2026, tier one, PAPER ONLY
 
-Must-haves not applied: 11/12 (form, line-ups): a ceiling and a break-even line don't depend on form, and the readings already carry it. 6 (nightly): this is a one-off yardstick. 923's and 931's nightlies already re-judge the live versions. **UPDATE 14:40 UTC: 9 of 21 days (the check days 5-14 Dec: 1,612 games, 3,431 goals). The 2-day first answer understated the goal side; corrected here. The 12 choose days (14 Nov-2 Dec) are still running at nice 19, pausing while load is over 60.**
+Must-haves not applied: 11/12 (form, line-ups): a ceiling and a break-even line don't depend on form, and the readings already carry it. 6 (nightly): this is a one-off yardstick. 923's and 931's nightlies already re-judge the live versions. **FINAL, 15:30 UTC.** Headline base: 8-14 Dec, the six unlocked days with every goal line on the tape (905 games, 1,954 goals). Wider check: 16 of 931's 21 days (2,426 games, 5,009 goals). 22, 23, 26 and 29 Nov and 2 Dec were not run: load stayed over 60 from 15:00 and the run hit its time limit.
 
-## Bottom line (£50 worst case, taken after the bet delay, only money really on offer, 2% commission; a month = 152 games a day, 931's average)
-1. **The ceiling (perfect foresight, A CEILING).** Knowing each goal 30 s to 2 min ahead and backing the best goal-side bet then on offer: **£33-34 a goal, £67-72 a game, about £310-330k a month at £50**. That's about £89-99k at rule 39's £10, and about £1m uncapped (the book, not the stake, is the limit). Knowing NO goal comes in the next 10 min: £24 a game (£111k a month).
-2. **The break-even line.** A 5-minute goal warning pays when fewer than **80%** of its alarms are false if you back the next-goal line (Over 0.5 at 0-0, about 1.25). It's **90%** if you back the line above it (Over 1.5 or 2.5 at 0-0, about 1.80). A goal turns the higher line from 1.80 into a big price drop, while a quiet 5 minutes costs it only a little more than the short line. **How many goals you catch never moves the line. It only multiplies whichever side you're on.**
-3. **Where we stand.** On paper, v2 (84% false, 10.6% caught) sits at -£0.65 a game on the next-goal table and +£2.79 on the line-above table. But **its real alarms, priced one by one, lose -£1.53 a trade (990 alarms, 88% false, -£1.17 a game)**. Its warned goals pay £11 each, against £31 for an average warned goal on the line above. It fires after the price has already moved. On the no-goal side it pays: **v2 below the price, Under on the next-goal line held 10 min: +£2.10 a trade on 1,425 trades.** That's the side 923 trades (+£5.22 a trade checked, +£1.34 without its top 21): 19% of the no-goal ceiling, 7% of the goal ceiling.
-4. **The lever: fewer false alarms, on the right line.** Next-goal line, 10% caught: 84% → 75% false turns -£0.65 a game into +£0.58 (about +£5.7k a month swing). Catching more at 84% only loses faster. Turned over, the opposite side of the same reading (no goal coming, next-goal line) already pays (point 3). A 20 s fresher reading matters only for goals warned under 30 s ahead.
+## Bottom line (£50 worst case, taken after the bet delay, only money really on offer, 2% commission; a month = 152 games a day, 931's average and what these days averaged)
+1. **The ceiling (perfect foresight, A CEILING).** Knowing each goal 30 s to 1 min ahead and backing the best goal-side bet then on offer: **£28 a goal, £59-60 a game, about £272-276k a month at £50**. That's about £80k at rule 39's £10, and about £850k uncapped (the book, not the stake, is the limit). Knowing NO goal comes in the next 10 min: £28.56 a game (£132k a month).
+2. **The break-even line.** A "goal within 5 minutes" warning pays when **fewer than 77% of its alarms are false** (67% for a 10-minute warning). **How many goals it catches never moves that line. It only multiplies whichever side you're on.**
+3. **Where we stand.** v2 at 84% false and 10.6% caught sits at -£0.98 a game on the table. **Its real alarms, priced one by one: 488 alarms, 87% false, -£1.92 a trade, -£1.25 a game** (about -£5.8k a month at £50 if traded). They fire after part of the move (a warned goal pays £7.07 against £8.45 for an average one). **The no-goal side pays: v2 below the price, next-goal Under held 10 min, +£1.57 a trade on 1,951 trades.** That's 923's side (+£5.22 a trade on its check, +£1.34 without its top 21), worth 16% of the no-goal ceiling and 8% of the goal ceiling.
+4. **The lever: fewer false alarms.** At 10% of goals caught, 84% → 75% false turns -£0.98 a game into +£0.22 (about +£5.5k a month swing). Catching more at 84% only loses faster. Turned over, the opposite side of the same reading (no goal coming) already pays (point 3). A reading 20 s fresher is worth about £0.13 a game.
 
-**Who pays, if we predict:** resting Under backers and Over layers, and the market makers who price goals by clock and score. They're wrong only in the seconds we know more than the price. Today the goal-side reading knows about 1-2 points more than the base rate (a random 5 minutes holds a goal 10.5% of the time, v2's alarms 12%), and its alarms arrive after the move. The no-goal side is different: the next-goal Under is over-priced for goals, and v2 reading low marks the moments it's most over-priced.
+**Who pays, if we predict:** resting Under backers and Over layers, and the market makers who price goals by clock and score. They're wrong only in the seconds we know more than the price. A random 5 minutes holds a goal 10.6% of the time and v2's alarms 13%: that's 2-3 points of knowledge against a cost of £2.47 a false alarm, so not yet enough. On the no-goal side, v2 reading low marks the minutes where the next-goal Under is priced too short for the goals that follow.
 
-## 1. Perfect prediction ladder (CEILING), 5-14 Dec, 1,612 games, 3,431 goals
+## 1. Perfect prediction ladder (CEILING), 8-14 Dec, 905 games, 1,954 goals
 Best goal-side bet = back Over on the line the goal settles (the true next-goal line), or back the side that scores and get out after the reopen, whichever pays more. Correct score is not used: 921 found it on the stream for only 0.5% of goals in play.
 
-| knew it ahead by | clean windows | Over filled | £ a goal at £50 | £ a game: £50 / £10 / uncapped | £ a month at £50 |
-|---|---|---|---|---|---|
-| 10 s | 3,416 | 57% | 24.61 | 52.15 / 17.25 / 115.51 | ~£241k |
-| 30 s | 3,395 | 63% | 34.25 | 72.13 / 21.38 / 203.41 | ~£333k |
-| 60 s | 3,355 | 62% | 34.54 | 71.89 / 20.65 / 215.24 | ~£332k |
-| 2 min | 3,223 | 63% | 33.33 | 66.64 / 19.29 / 206.74 | ~£308k |
-| 5 min | 2,911 | 64% | 32.92 | 59.45 / 16.13 / 195.61 | ~£275k |
-| 10 min | 2,370 | 65% | 32.29 | 47.47 / 12.41 / 168.00 | ~£219k |
-- **The first 30 s of warning is worth £10 a goal.** The bet delay and the thin book just before a goal take it. Beyond 30 s it's flat. Per game it falls at 5-10 min only because an earlier goal leaves no clean window.
-- **By day (2 min, £ a goal):** £25-31 on the weekdays 8-14 Dec, and £42-46 on the weekend of 5-6 Dec, when the books were bigger.
-- **The money is thin:** the median money at the next-goal Over price is £26-83, so 4 in 10 orders at £50 only part-fill. That's why uncapped is 3-4x the £50 figure, not 10x.
-- **The no-goal mirror (CEILING):** knowing no goal comes in the next 5 min: +£1.20 a trade, 14 windows a game, **£16.91 a game (£78k a month)**. For the next 10 min: +£3.91 a trade, **£23.97 a game (£111k a month)**. At £10: £4.54 and £6.41 a game.
+| knew it ahead by | Over filled | £ a goal at £50 | £ a game: £50 / £10 / uncapped | £ a month at £50 |
+|---|---|---|---|---|
+| 10 s | 61% | 19.68 | 42.30 / 14.12 / 101.33 | ~£195k |
+| 30 s | 66% | 27.62 | 58.96 / 17.65 / 177.47 | ~£272k |
+| 60 s | 66% | 28.30 | 59.76 / 17.27 / 185.55 | ~£276k |
+| 2 min | 68% | 27.23 | 55.54 / 16.28 / 181.52 | ~£257k |
+| 5 min | 68% | 28.16 | 51.68 / 13.77 / 184.88 | ~£239k |
+| 10 min | 70% | 27.60 | 41.51 / 10.78 / 147.32 | ~£192k |
+- **The first 30 s of warning is worth £8 a goal.** The bet delay and the thin book just before a goal take it. Beyond 30 s it's flat. Per game it falls at 5-10 min only because an earlier goal leaves no clean window.
+- **Halves, 16 days at 2 min:** choose days (14-20 Nov) £46.09 a goal, £83.40 a game; check days (5-14 Dec) £33.33 / £66.64. Both are well up, as a ceiling should be. November is higher partly because only the 2.5 and 4.5 lines were on the tape then, so its goal bets lean on longer prices.
+- **The money is thin:** the median money at the next-goal Over price is £32-106, so a third of £50 orders only part-fill. That's why uncapped is 3-4x the £50 figure, not 10x.
+- **The no-goal mirror (CEILING):** knowing no goal comes in the next 5 min: +£1.39 a trade, 14 windows a game, **£19.91 a game (£92k a month)**. For the next 10 min: +£4.61 a trade, **£28.56 a game (£132k a month)**. At £10: £5.47 and £7.89 a game.
 
-## 2. Imperfect prediction: £ a game at £50 (alarm = "goal within 5 min"; back Over, out at the goal or at 5 min)
-**A. Backing the next-goal line** (Over 0.5 at 0-0 etc., median 1.25): true alarm +£10.38 (4,271 priced), false -£2.55 (51,759). 2.13 goals a game.
+## 2. Imperfect prediction: £ a game at £50 (alarm = "goal within 5 min"; back Over on the lowest live line, median 1.25, out at the goal or at 5 min)
+True alarm +£8.45 (5,779 priced, 75% won). False alarm -£2.47 (64,690 priced). 2.16 goals a game.
 
 | false alarms \ goals caught | 5% | 10% | 25% | 50% |
 |---|---|---|---|---|
-| 95% | -4.06 | -8.13 | -20.31 | -40.63 |
-| 90% | -1.34 | -2.69 | -6.71 | -13.43 |
-| **84% (v2, locked days)** | -0.32 | **-0.65** | -1.61 | -3.23 |
-| **— BREAK-EVEN 80% —** | 0 | 0 | 0 | 0 |
-| 75% | +0.29 | +0.58 | +1.45 | +2.89 |
-| 60% | +0.70 | +1.39 | +3.49 | +6.97 |
-| 40% | +0.92 | +1.85 | +4.62 | +9.24 |
+| 95% | -4.16 | -8.31 | -20.78 | -41.57 |
+| 90% | -1.49 | -2.98 | -7.44 | -14.89 |
+| **84% (v2, locked days)** | -0.49 | **-0.98** | -2.44 | -4.88 |
+| **— BREAK-EVEN 77% —** | 0 | 0 | 0 | 0 |
+| 75% | +0.11 | +0.22 | +0.56 | +1.12 |
+| 60% | +0.51 | +1.03 | +2.56 | +5.13 |
+| 40% | +0.74 | +1.47 | +3.68 | +7.35 |
+- Times 4,621 games for a month. Example: 60% false and 50% caught is about +£23.7k at £50. At £10 every cell is about a quarter (break-even 78%).
+- **10-min warnings:** true +£7.96, false -£3.86, break-even 67%.
+- **No-goal side (Under on the lowest live line).** For 10 min: true +£4.61, false (a goal came) -£19.42, break-even 19.2% goals-came, against a base of 19.7%. So a random minute is about level (-£0.12 a trade) and a reading is needed. For 5 min the line is 6.7% against a base of 8.6%: under water without a reading.
+- **Dropped after checking: backing the line above the next goal** (Over 2.5 at 0-0). On 16 days it looked like breaking even at 91%. Turned over: without its top 1% of trades it is -£1.30 a trade, and on 8-14 Dec, where every line is held, it lost every day (-£0.95 to -£1.88 a trade). Its winners were late long prices on the pre-8 Dec tape, where our goal counts are wrong (931: they match settlement in 24% of games). It is not offered as a door.
 
-**B. Backing the line above** (Over 2.5 at 0-0 etc., median 1.79): true +£30.75 (6,602), false -£3.37 (61,470).
-
-| false alarms \ goals caught | 5% | 10% | 25% | 50% |
-|---|---|---|---|---|
-| 95% | -3.53 | -7.07 | -17.67 | -35.34 |
-| **— BREAK-EVEN 90% —** | +0.05 | +0.10 | +0.25 | +0.50 |
-| 84% | +1.39 | +2.79 | +6.97 | +13.94 |
-| 75% | +2.20 | +4.40 | +11.00 | +22.00 |
-| 60% | +2.74 | +5.48 | +13.69 | +27.38 |
-| 40% | +3.04 | +6.07 | +15.18 | +30.36 |
-- Times 4,621 games for a month. Example: B at 75% false and 25% caught is about +£51k at £50. At £10 every cell is about a quarter (break-even 89% overall).
-- **Read B carefully:** a random minute on the line above is already at break-even (89.6% of random 5-min windows hold no goal, against the 90.1% line). So only real foresight pays there. v2's real alarms on that line did not, as section 3 shows.
-- **10-min warnings:** break-even 70.5% (next-goal line) and 85% (line above).
-- **No-goal side (Under held 10 min).** Next-goal line: true +£4.83, false (a goal came) -£18.38, break-even 20.8% goals-came, against a base of 19.3%. So **any minute was +£1.19 a trade** on these days. Line above: break-even 11.2%, base 19.3%, so -£2.18 a trade. Turned over: that losing line-above Under is exactly the side that becomes table B's Over. **Whether a no-goal trade pays depends on the line.** The next-goal Unders are where the price is too high for goals.
-
-## 3. Where we sit on it (check days 5-14 Dec)
+## 3. Where we sit on it (8-14 Dec unless stated)
 | who | what | £ a trade | £ a game at £50 |
 |---|---|---|---|
-| v2, locked days (921) | 10.6% caught, 84% false | - | -0.65 (A) / +2.79 (B), table only |
-| **v2's real alarms** (first per 5 min), all lines | 990 alarms, 88% false; warned goal +£11.36, false -£3.29 | **-1.53** | **-1.17** (break-even at its prices 77.5%) |
-| same, next-goal line / line above | 271 (87.5% false) / 609 (88.3% false) | -1.20 / -1.67 | |
-| old signal (921) | 3.5% caught, 86% false | - | about -0.4 (A) |
-| **v2 below price, next-goal Under 10 min** | 1,425 trades, 17.5% goal came | **+2.10** | |
-| same on the line above | 1,608 trades, 19.4% goal came | -0.73 | |
-| 923 per-game model (check) | 88% no-goal side; its goal-side trades -£2.41 | +5.22 x 1,161 | +4.58 (+1.16 without top 21) |
-- **What lost, and turned over:** v2's goal alarms lose on both lines. Turned over: the same reading on the no-goal side, next-goal line, is +£2.10. On the line above, both sides lose. That's where it doesn't work, and it is now known.
-- **Fair price (rule 2), every minute with a reading, next-goal line.** Under 10 min: v2 below price +£2.82, level +£1.65, above +£1.64. Over 5 min: v2 above price -£1.54, level -£1.66, below -£2.73. The fair price is worth about £1.20 a trade on the Under and never lifts the Over above water.
-- **Share of the ceilings:** 923 +£4.58 a game = 19% of the no-goal ceiling (£23.97) and 7% of the goal ceiling (£66.64). Without its top 21 trades: 5% and 2%.
-- **v2 on today's live inputs:** the 925 shadow reports v2 as the source for 8 of its 9 trades. Aston Villa v Leeds showed "no reading this cycle" at half-time (910's input row missing).
+| v2, locked days (921) | 10.6% caught, 84% false | - | -0.98 (table) |
+| **v2's real alarms** (first per 5 min) | 488 alarms, 87% false; warned goal +£7.07, false -£3.30 | **-1.92** | **-1.25** (break-even at its prices 68%) |
+| old signal (921) | 3.5% caught, 86% false | - | about -0.51 (table) |
+| **v2 below price (-2 pts), Under 10 min** | 1,951 trades, 21.7% goal came | **+1.57** | +4.25 |
+| 923 per-game model (5-14 Dec check) | 88% no-goal side; its goal-side trades -£2.41 | +5.22 x 1,161 | +4.58 (+1.16 without top 21) |
+- **The +£1.57 is a measurement, not a plan:** one version (-2 pts, first per 10 min a game) on 6 days, with overlapping 10-min holds. It agrees with 923's check, but it is not clear of a luck test on its own.
+- **What lost, and turned over:** v2's goal alarms lose. Turned over, the same reading on the no-goal side makes +£1.57 a trade. What was changed: nothing live. The goal-side alarm stays a reading on the screen, not a trigger (as 931 left it).
+- **Fair price (rule 2), every minute with a reading.** Under 10 min: v2 below price +£2.16, level +£0.74, above +£0.52. Over 5 min: v2 above price -£1.62, level -£1.65, below -£2.60. The fair price is worth about £1.60 a trade on the Under and never lifts the Over above water.
+- **Share of the ceilings:** 923's +£4.58 a game = 16% of the no-goal ceiling (£28.56) and 8% of the goal ceiling (£55.54 at 2 min). Without its top 21 trades: 4% and 2%.
+- **v2 on today's live inputs:** the 925 shadow reports v2 as the source for 17 of its 18 trades. Aston Villa v Leeds showed "no reading this cycle" at half-time (910's input row missing).
 
 ## 4. Why 931's v2 trigger lost and 923 made money
-- **931 backed the goal on every 5-pt v2 jump.** That's row "88% false" of table A or B. v2's real alarms lose on both (-£1.20 and -£1.67 a trade), so 931's number survives. The market not following was the market being right nearly 9 times in 10, and on the line above, v2's warned goals came when the price had already moved (£11 each, against £31 for a random warned goal).
-- **923 takes the no-goal side and picks its moments** (v2 below price, its own line and exit). On the next-goal line that side breaks even at 20.8% goals-came, and v2-low moments run at 17.5%. That's why it pays. Its goal-side trades lose, as table A says.
-- **What doesn't fully survive:** 923's +£5.22 rests on 21 big short-lay wins. Its plain twin here (v2 below price, next-goal Under, 10 min) makes +£2.10, and 923 without its top 21 makes +£1.34. Treat +£1.3-2.1 a trade as the honest rate until its 2 Jan verdict. On the line above, the same plain trade loses -£0.73. Turned over there, the Over side (table B) is the one that can pay, so 923's line choice matters.
+- **931 backed the goal on every 5-pt v2 jump.** That's the 87% row, 10 points past the 77% line: -£1.92 a trade here, the same sign as 931. So 931's number survives. The market not following was the market being right nearly 9 times in 10.
+- **923 takes the no-goal side and picks its moments:** v2 below price, plus its own line and exit. On that side the plain version already makes +£1.57 a trade, and 923's choices lift it. Its goal-side trades lose, as the table says, and turned over they become its no-goal trades.
+- **What doesn't fully survive:** 923's +£5.22 rests on 21 big short-lay wins. Its plain twin here makes +£1.57, and 923 without its top 21 makes +£1.34. Treat about +£1.3-1.6 a trade as the honest rate until its 2 Jan verdict.
 
 ## 5. The three levers (5-min warning, £50, 10% of goals caught)
 | lever | change | £ a game | £ a month | crosses? |
 |---|---|---|---|---|
-| (a) fewer false alarms, next-goal line | 84% → 75% | -0.65 → +0.58 | +£5.7k swing | **yes** |
-| (a) | 84% → 60% | → +1.39 | +£9.4k swing | yes |
-| (b) more goals caught | 10% → 25% at 84% | → -1.61 | worse | never on its own |
-| (c) fresher reading (20 s) | goals warned under 30 s ahead pay £24.61 instead of £34.25 | small: v2's median warning is 134 s ahead | not priced exactly; small | no |
-| (d) where it fires (line above) | v2's warned goals paying £31 (random) instead of £11 | -1.67 → about +0.60 a trade | about +£5.6k | yes, but it means firing before the move, which is (a) again |
-- **(a) is the lever.** The data that would move it, from what we hold or can record (no purchases):
-  1. The live shots, xG and dangerous-attacks feed. ESPN is dead (933), so record our own from API-Football events, which are already joined for red cards (af_event).
+| (a) fewer false alarms | 84% → 75% | -0.98 → +0.22 | +£5.5k swing | **yes, fastest** |
+| (a) | 84% → 60% | → +1.03 | +£9.3k swing | yes |
+| (b) more goals caught | 10% → 25% at 84% | → -2.44 | worse | never on its own |
+| (c) fresher reading (20 s) | v2's warned goals paying £8.45 instead of £7.07 | about +0.13 | about +£600 | no (line 68% → 72%) |
+- **What would move (a), from data we hold or can record (no purchases):**
+  1. The live shots, xG and dangerous-attacks feed. ESPN is dead (933), so record our own from API-Football events, already joined for red cards (af_event).
   2. Correct score in play on the recorder (921: held for 0.5% of goals; a recorder change).
   3. A goal-side false-alarm filter trained on our own suspension goal times (836's method), not the minute record, which reads goals a minute late (921 pass 2).
-- The money is already on the no-goal side: next-goal Unders when v2 reads low. That is 923's live version, frozen and judged on 2 Jan.
+- (c) pays in defence (931's fast cancel), not here.
+- The money we can reach now is the no-goal side: next-goal Unders when v2 reads low. That is 923's live version, frozen and judged on 2 Jan.
 
-## 6. Paper today (read-only, 06:30-13:50 UTC; nothing new switched on)
-- **AS PETER 925 (v2 first, £10):** 9 trades, **+£1.33** settled. Biggest: Western Sydney v Newcastle Jets 4 trades +£1.50; Persijap Jepara v PSM Makassar 1 trade, -£0.37; Buriram v Bangkok Utd 2 trades, +£0.14.
-- **Each Game 923 live in-out:** 9 settled, **-£188.14 at £50 (-£42.25 at rule 39)**, plus 6 open. Five small wins (+£11.86). Four short lays of Over (1.14-1.30) each lost the full £50 to a goal within 1-4 minutes: Bolton v Burnley, Persijap v PSM, Port FC v Uthai Thani, Club Brugge v Charleroi. **What lost:** the no-goal side's false alarm costs the whole liability, the -£18-25 column above at a short lay's size. **Why:** four goals in 7 minutes (13:34-13:41 UTC). **Turned over:** the opposite side of the same four (back Over at £50) would have won +£6.86 to +£14.70 each, +£41.40 together. Rule 39 held the day to -£42.25 (day stop 3%, £34). Changed: nothing (frozen; judged 2 Jan).
-- **Reading Led Hold (919, WATCH):** no trades today so far (86 games read; 53 waiting on a goal check or suspension, 32 fair or no reading). Record since 24 Dec: 24 settled, +£38.91 at £50.
+## 6. Paper today (read-only, 06:30-15:25 UTC; nothing new switched on)
+- **AS PETER 925 (v2 first, £10):** 18 trades, **+£12.84** settled. Biggest: Persijap Jepara v PSM Makassar 3 trades +£8.66; Aston Villa v Leeds 5 trades +£2.25; Western Sydney v Newcastle Jets 4 trades +£1.50.
+- **Each Game 923 live in-out:** 17 settled, **+£61.63 at £50 (+£14.19 at rule 39)**, 10 won. Biggest: Aston Villa v Leeds +£197.72 (1 trade); Sheff Utd v Middlesbrough +£125.70 (1); Bolton v Burnley -£100.00 (2). **What lost:** four short lays of Over (1.14-1.30) each lost the full £50 to goals in a 7-minute burst, 13:34-13:41 UTC (Bolton, Persijap, Port FC, Club Brugge). That's the no-goal side's -£19 false-alarm column. **Turned over:** the opposite side of those four (back Over at £50) would have won +£41.40 together. The afternoon's Unders more than made it back. Changed: nothing (frozen; judged 2 Jan).
+- **Reading Led Hold (919, WATCH):** no trades today so far (88 games read; 75 waiting on a goal check or suspension, 10 fair or no reading). Record since 24 Dec: 24 settled, +£38.91 at £50.
 
 ## Checks
-- Same engine as 931 and 923: fills.take after each market's own bet delay, dead on suspension, only money shown, exits retried, 2% commission. Golden orders: run after the tape pass (one process at a time), re-read from 931's raw archive pull.
-- Luck line: the ceiling has no fitting. The grid uses 2 horizons x 2 sides x 2 line groups, plus 2 frozen v2 definitions (921's alarm, and v2 below price at -2 pts). All are counted, and none is claimed as a trading result. Everything here is on 921's check days. The choose days, still running, have no next-goal lines on the tape (0.5/1.5 from 8 Dec), so they will judge the line-above and ceiling numbers only.
-- Goals use 931's finder (suspension or 12-pt jump plus a line settling); duplicates within 60 s are counted once. "Next-goal line" = Over (goals found so far + 0.5).
+- **Golden orders: 81 of 82** match-odds fills re-read from 931's raw archive pull (14-15 Nov, 5-8 Dec): the price and the money at the fill second. The one miss (CD Inca v CD Aguila, 15 Nov: tape 2.44, raw 1.91) is on the pre-14 Dec tape, which writes status only on price change.
+- Same engine as 931 and 923: fills.take after each market's own bet delay, dead on suspension, only money shown, exits retried, 2% commission.
+- Luck line: the ceiling has no fitting. Versions counted: 2 horizons x 2 sides x 2 line groups (one dropped above), plus 2 frozen v2 definitions (921's alarm, and v2 below price at -2 pts). None is claimed as a trading result.
+- Goals use 931's finder (suspension or 12-pt jump plus a line settling); duplicates within 60 s are counted once.
+- **Load:** the tape pass ran at nice 19 as one process and paused whenever load was over 60. The two short summary steps after 15:00 (seconds each, under 1 GB) ran at load 90+, because the session ends before load falls. Nothing live was touched.
+- Code: /root/pe-builder/predict937 (predict937.py, agg937.py, golden937.py); results out/agg937_full.json (8-14 Dec) and out/agg937.json (16 days).
 
-Started unasked: v2's real alarms priced trade by trade, the line split, and the fair-price split. Next obvious: a goal-side false-alarm filter trained on our own goal times (lever a), judged once on a day leaving the lock. I'd add to the order: even perfect foresight is capped by the book (median £26-83 at the price), not by our stake.
+Started unasked: v2's real alarms priced trade by trade, the line split (and dropping it), and the fair-price split. Next obvious: a goal-side false-alarm filter on our own goal times (lever a), judged once on a day leaving the lock; and the 5 missing days (not scheduled by this job: predict937.py skips done days, so one run after 22:00 UK finishes them). I'd add to the order: even perfect foresight is capped by the book (median £32-106 at the price), not by our stake.
 
 ## What I need from you
 Nothing.
