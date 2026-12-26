@@ -1,4 +1,4 @@
-# Paper record: trades against bets - Sat 26 Dec 2026 10:02 UK
+# Paper record: trades against bets - Sat 26 Dec 2026 10:12 UK
 
 **Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today -£50.00 on 1 settled, £50 staked (-100.0 per £100), 1 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,242.34 on 5,070 settled, £159,071 staked (-7.7 per £100). [790: a total of 156 losing rules, not one rule: 144 have a clinic row (reports/clinic_779.md), 12 clinic pending, due 19 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
 
@@ -124,6 +124,6 @@ Ten bets that made most:
   - way 69520: On Betfair, in football double chance markets, 1 hour before, offer to lay a selection rated a 70-80% chance one tick inside the best price and hold it to the result if it is matched. BET; 41 orders, £416 staked, +£210; league test +1.0 per £100.
 
 Of the total -£12,242: BETS -£6,826; outsiders (entry price 5.0 or longer, trades and bets) -£3,743; trades whose exit was missed -£7,661. (These overlap: an outsider can be a bet.)
-TRADES: 52% of 2,393 exits filled (652 only in part); a position was open 51 minutes on average (20 when the exit filled, 85 when it was held to the result).
+TRADES: 52% of 2,394 exits filled (653 only in part); a position was open 51 minutes on average (20 when the exit filled, 85 when it was held to the result).
 
 Bank book (£2,000, TRADES only, limits on), by day placed: Mon 07 -£28.22 (41 taken, 0 open, 161 skipped); Tue 08 -£77.48 (94 taken, 0 open, 2481 skipped); Wed 09 -£114.02 (38 taken, 0 open, 131 skipped); Thu 10 -£124.73 (7 taken, 0 open, 0 skipped); Fri 11 +£86.55 (5 taken, 0 open, 0 skipped); Mon 14 -£167.19 (11 taken, 0 open, 7 skipped); Tue 15 -£54.78 (7 taken, 0 open, 11 skipped); Wed 16 -£26.94 (21 taken, 0 open, 23 skipped); Thu 17 +£57.77 (3 taken, 0 open, 9 skipped); Fri 18 -£77.49 (8 taken, 0 open, 6 skipped); Sat 19 +£53.05 (5 taken, 0 open, 26 skipped); Sun 20 -£76.94 (10 taken, 0 open, 17 skipped); Mon 21 +£4.10 (7 taken, 0 open, 0 skipped); Tue 22 +£14.02 (10 taken, 0 open, 0 skipped); Wed 23 +£0.09 (11 taken, 0 open, 0 skipped); Thu 24 -£50.35 (5 taken, 0 open, 3 skipped); Fri 25 -£71.26 (6 taken, 0 open, 1 skipped); Sat 26 -£26.92 (2 taken, 1 open, 0 skipped). Bank now £1,319.24.

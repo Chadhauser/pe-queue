@@ -16,7 +16,7 @@ Search book: 4 rules on paper, 1 settled today; 0 promoted to the shortlist so f
 | Sport | Time (UK) | Event | Selection | Back or lay | Taken or offered | Price | Stake | Result | Profit | Way | Kind | Signal \| fair gap per £100 \| judge |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | football | 09:25 | Malut United v Dewa United FC | Under 1.5 Goals | back | taken | 6.00 | £50.00 | lost | -£50.00 | 67483 | trade | none \| - \| - |
-| football | 09:25 | Kirivong Sok Sen Chey v Dangkor | Under 1.5 Goals | back | taken | 6.40 | £50.00 | open | - | 67483 | trade | none \| - \| - |
+| football | 09:25 | Kirivong Sok Sen Chey v Dangkor | Under 1.5 Goals | back | taken | 6.40 | £50.00 | closed at 2.38, waiting for the result | - | 67483 | trade | none \| - \| - |
 
 Today's total: -£50.00 on 1 settled of 2 trades (rules on paper, counted from the wide book's restart 07 Dec 2026 19:50 UK; order 792).
 Bank book (£2,000 at the wide book's restart 07 Dec 2026 19:50 UK, trades only, limits on): today -£26.92, bank now £1,319.24, skipped 2,876.
