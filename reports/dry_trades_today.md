@@ -26,4 +26,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Valkyrie FC (W) v AC Taipei (W) (only £210 matched at kick-off (floor £2,000)); Lee Man Warriors v Kowloon City FC (only £1,045 matched at kick-off (floor £2,000)); Hualian (W) v Kaohsiung Sunny Bank (W) (only £1,519 matched at kick-off (floor £2,000)); New Taipei Hang Yuen (W) v Taichung Blue Whale (W) (only £463 matched at kick-off (floor £2,000)); Rahmatganj MFS v Fortis FC Limited (only £555 matched at kick-off (floor £2,000)); City Club v Dhaka Abahani (only £330 matched at kick-off (floor £2,000)); Kirivong Sok Sen Chey v Dangkor (only £115 matched at kick-off (floor £2,000)); Hapoel Be'er Sheva U19 v Hapoel Raanana U19 (only £285 matched at kick-off (floor £2,000))
 
-_Rebuilt 09:25:15 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 09:25:39 UK on a change in any game. Plans and readings alone are kept apart and never added._
