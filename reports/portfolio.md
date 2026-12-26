@@ -1,11 +1,11 @@
 **No work in 3+ days: Baseball (7 d).** **Idea cards past their date: FB-03 (Football), FB-04 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-10 (Football), FB-11 (Football), FB-12 (Football), FB-13 (Football), FB-14 (Football), FB-15 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-23 (Football), FB-24 (Football), FB-25 (Football), FB-26 (Football), FB-28 (Football), FB-29 (Football), FB-30 (Football), FB-31 (Football), FB-32 (Football), FB-33 (Football), FB-34 (Football), TD-D013 (Football), TD-D016 (Football), FB-37 (Football), FB-38 (Football), FB-39 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football), FB-L874-BackOver25At65When11 (Football), TD-D010 (Horse racing), RC-SIG877 (Horse racing).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Sat 26 Dec 2026 11:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Sat 26 Dec 2026 12:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
-Paper bank: £1,134.00 (from £1,000 on 2026-12-16), settled bets only, each once.
+Paper bank: £1,134.98 (from £1,000 on 2026-12-16), settled bets only, each once.
 
-Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each once; not a monthly rate: under 20 days). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
+Making money at honest fills (paper): Horse racing +£121 in 9 d (183 bets, each once; not a monthly rate: under 20 days). Trading on paper but not up yet: Football (what lost and why: reports/trader.md and that row's desk report). Plans through the proof gate (must-have 33): see reports/trader.md.
 
 **Football** · desk: Football, 26 Dec 2026: nothing live for real money (£0; paper -£1,232 a month (not a monthly rate: under 20 days of record) at honest fills, per the portfolio page); today's best lead: laying Under 2.5 after an early first goal, while that Under is still 2.4-4.9, made +10.6 per £100 on 245 bets (newer days +9.6), but the full rule lost -3.2 per £100 on 1,052 bets.
 - one-second days: 23 (from 2026-12-04)
@@ -26,8 +26,8 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 - fair price / signal: calibrated: horse racing beats 0/level 55/worse 74
 - honest tests, last 7 days: 0
 - plans on paper: 4 frozen on the trader (2 waiting: engine not built); 4 older paper rules
-- live honest paper bets: 178 of 30 on 7 days (Racing In-Running Place Lag)
-- money at honest fills (paper, flat, each bet once): +£120 in 9 d (182 bets, each once; not a monthly rate: under 20 days)
+- live honest paper bets: 179 of 30 on 8 days (Racing In-Running Place Lag)
+- money at honest fills (paper, flat, each bet once): +£121 in 9 d (183 bets, each once; not a monthly rate: under 20 days)
 - days since anyone worked on it: 0 (2026-12-26, desk report)
 - ideas open: 19 (ideas/racing.md)
 - next attempt due: 2026-12-24 (RC-SIG877) **PAST ITS DATE: TD-D010, RC-SIG877**
@@ -203,7 +203,7 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-27
 
 **Esports** · desk: Esports: nothing live, £0 a month. Betfair still lists no esports at all today (26 Dec, 07:22 UTC), so nothing trades before the January events (about 15 Jan 2027). Today's step: Twitch chat replay gives a clock time on every chat message of the December Major broadcasts (tried on one broadcast), so it can serve as the map-end clock. (Must-haves: no goal signal, so the map score stands in for one; no fair price built yet, so the test is against the market's own price; no lay at 5.0+; no nightly re-test because nothing is live.)
-- one-second days: 0; fixtures only (77 in 30 d), no prices
+- one-second days: 0; fixtures only (76 in 30 d), no prices
 - outside data paired: 0%: no outside source held (fixtures derived from Betfair only)
 - fair price / signal: no
 - honest tests, last 7 days: 0
