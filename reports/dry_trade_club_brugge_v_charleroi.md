@@ -5,53 +5,56 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (12:46 UK):** Club Brugge 0 Charleroi 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.32-0.12. The live trader: 1 positions on this game (0 counted, the rest watching only), -£1.46 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.70.**
+**Bottom line (12:48 UK):** Club Brugge 0 Charleroi 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.34-0.13. The live trader: 1 positions on this game (0 counted, the rest watching only), -£1.81 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.70.**
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (12:47 UK, minute 16)
+**Score:** Club Brugge 0 Charleroi 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 30 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£1.70.
+**Goal signal:** no fresh reading for this game (newest 227 seconds old); the price says 31% for the next 10 minutes.
+**Fair price v market:** Club Brugge 68% v 67%, draw 19% v 19%, Charleroi 12% v 13%; over 0.5 goals 94% v 96%
+**Form:** Club Brugge 11 points from last 6, scoring 2.5 and conceding 1.7 a game; Charleroi 8 points, 2.3 and 1.8. Rating gap +281 to Club Brugge. Rest 6 v 7 days.
+**Our expected goals:** Club Brugge 0.00, Charleroi 0.00 (score 0-0; the market's prices summed to 0.34 and 0.13 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Club Brugge 2.18, Charleroi 1.21, total 3.39 (ratings to 2026-12-23, 316+ games each); rest of game from minute 15: 2.95; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.64.
+**What we did (the live trader's frozen plans, paper):** OPEN: Staged Over 2.5 At 10-20-30 on Over 2.5 Goals, in at 1.56; now -£1.81 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Over 2.5 Goals at 1.56 (Staged Over 2.5 At 10-20-30, card: watch, paper only); the instruction is 322 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£3.53 a minute over the last 5 (7 ticks, 34.00 to 25.00); a goal would have cost -£50.00. The goal side lost £0.10 a minute in drift; a goal would have paid +£1.96. Break-even: the no-goal side if a goal comes less than 41 in 100 in 10 minutes, the goal side if more than 33 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£2.64 a minute over the last 5 (11 ticks, 6.60 to 5.20); a goal would have cost -£36.80. The goal side lost £0.40 a minute in drift; a goal would have paid +£7.00. Break-even: the no-goal side if a goal comes less than 42 in 100 in 10 minutes, the goal side if more than 36 in 100.
+- the draw (back it / lay it): no goal paid +£0.53 a minute over the last 5 (3 ticks, 5.90 to 5.60); a goal would have cost -£20.09 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than never.
+- In plain words: the no-goal side pays if a goal comes less than 41 times in 100; the market says 31%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 11' ? v 29% (0-0); 12' ? v 30%; 13' ? v 30%; 14' ? v 30%; 15' ? v 31%
+- EACH GAME 923 (trade model, paper, on watch): no reading (46 s old).
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 16 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 228 s old). NO TRADE: missing the goal reading (228 s old, must be under 180 s).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 33 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 0 (current score): back/lay 22.00/23.00 now, 28.00/30.00 5 minutes ago; one quiet minute +£2.98 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £158 at our resting price, £38 to take; should be 23.59 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 0 (Club Brugge scores next): back/lay 8.60/8.80 now, 10.00/10.50 5 minutes ago; one quiet minute +£1.89 per £50 backed; a goal now -£36.27; gap 1 steps; money waiting £89 at our resting price, £9 to take; should be 10.48 from the busy markets (behind by 8 steps).
+  - Correct score 0 - 1 (Charleroi scores next): back/lay 25.00/26.00 now, 36.00/40.00 5 minutes ago; one quiet minute +£5.28 per £50 backed; a goal now -£35.44; gap 1 steps; money waiting £10 at our resting price, £42 to take; should be 25.94 from the busy markets (behind by 0 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 5 placed, 1 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **First Half Goals 2.5: back Over 2.5 Goals at 10.00: +£19.55 on £50 (+39.1p per £1), quiet minute -£3.22, gap 3 steps, money £151, implied 7.06**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 13.00: +£14.40 on £50 (+28.8p per £1), quiet minute -£3.10, gap 3 steps, money £105, implied 9.91**
+    - **First Half Goals 1.5: back Over 1.5 Goals at 3.40: +£12.23 on £50 (+24.5p per £1), quiet minute -£2.00, gap 2 steps, money £56, implied 2.69**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 30.00: +£12.14 on £50 (+24.3p per £1), quiet minute -£4.25, gap 5 steps, money £55, implied 23.67**
+    - **Goal Lines: back Over 5.5 at 12.50: +£8.98 on £38 (+23.9p per £1), quiet minute -£2.50, gap 3 steps, money £38, implied 9.91**
+    - **Correct Score: back Any Other Home Win at 6.20: +£7.63 on £50 (+15.3p per £1), quiet minute -£2.19, gap 1 steps, money £141, implied 5.29**
+    - **Half Time Score: back 2 - 1 at 30.00: +£7.18 on £26 (+27.7p per £1), quiet minute -£2.94, gap 2 steps, money £26, implied 23.04**
+    - **First Half Goals 0.5: lay Under 0.5 Goals at 3.10: +£6.80 on £50 (+13.6p per £1), quiet minute -£2.17, gap 2 steps, money £209, implied 3.65**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 5.70: +£5.01 on £26 (+19.1p per £1), quiet minute -£2.42, gap 4 steps, money £26, implied 4.71**
+    - **Over/Under 2.5 Goals: lay Under 2.5 Goals at 2.36: +£3.58 on £50 (+7.2p per £1), quiet minute -£1.55, gap 2 steps, money £135, implied 2.58**
+    - **Match Odds and Over/Under 2.5 Goals: lay Club Brugge/Under 2.5 Goals at 4.50: +£3.55 on £50 (+7.1p per £1), quiet minute -£1.46, gap 4 steps, money £140, implied 4.93**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 2.94: +£3.22 on £25 (+12.8p per £1), quiet minute -£1.48, gap 2 steps, money £25, implied 2.57**
+  - Break-even, back Under 3.25 (Goal Lines): pays if a goal comes less than 59 in 100; the market says 33 in 100; we say 31 in 100.
+  - Break-even, lay No (Both teams to Score?): pays if a goal comes more than 6 in 100; the market says 33 in 100; we say 31 in 100.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+- 910 READINGS: no reading (last one 24 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 30 s old).
 
 ### WHAT CHANGED: Staged Over 2.5 At 10-20-30 IN: BACK Over 2.5 Goals at 1.56 (watching only) (12:42 UK, minute 11)
 **Score:** Club Brugge 0 Charleroi 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 25% goal in 10 min (22 s old, v2 inputs 134/190); break-even under 44% / over 40%; fair Over 0.5 96% v market 97%; score 0-0 (Betfair's goal lines + Correct Score), 11'. Did: no action since the last entry. Game +£0.00, day (all games) +£1.70.
 **Goal signal:** no fresh reading for this game (newest 536 seconds old); the price says 31% for the next 10 minutes.
-**Fair price v market:** Club Brugge 69% v 71%, draw 18% v 17%, Charleroi 12% v 11%; over 0.5 goals 95% v 97%
-**Form:** Club Brugge 11 points from last 6, scoring 2.5 and conceding 1.7 a game; Charleroi 8 points, 2.3 and 1.8. Rating gap +281 to Club Brugge. Rest 6 v 7 days.
-**Our expected goals:** Club Brugge 0.00, Charleroi 0.00 (score 0-0; the market's prices summed to 0.22 and 0.08 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Club Brugge 2.18, Charleroi 1.21, total 3.39 (ratings to 2026-12-23, 316+ games each); rest of game from minute 14: 2.99; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.64.
-**What we did (the live trader's frozen plans, paper):** 12:42 Staged Over 2.5 At 10-20-30: entry, Over 2.5 Goals, BACK, asked 1.5 to 1.9, got 1.56, stake £16.67, target none, stop none; why: filled 16.67 at 1.56 (watching only: not counted); OPEN: Staged Over 2.5 At 10-20-30 on Over 2.5 Goals, in at 1.56; now -£0.42 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 2.5 Goals at 1.56 (Staged Over 2.5 At 10-20-30, card: watch, paper only); the instruction is 21 seconds old.**
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£3.92 a minute over the last 5 (6 ticks, 42.00 to 30.00); a goal would have cost -£50.00. The goal side lost £0.10 a minute in drift; a goal would have paid +£1.47. Break-even: the no-goal side if a goal comes less than 44 in 100 in 10 minutes, the goal side if more than 40 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.48 a minute over the last 5 (5 ticks, 7.60 to 6.60); a goal would have cost -£37.33. The goal side lost £0.33 a minute in drift; a goal would have paid +£5.65. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 37 in 100.
-- the draw (back it / lay it): no goal paid +£0.68 a minute over the last 5 (3 ticks, 6.20 to 5.80); a goal would have cost -£19.47 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than 44 times in 100; the market says 31%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 7' ? v 30% (0-0); 8' ? v 30%; 9' ? v 30%; 10' ? v 31%
-- EACH GAME 923 (trade model, paper, on watch): no reading (37 s old).
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 11 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 536 s old). NO TRADE: missing the goal reading (536 s old, must be under 180 s).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 33 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 0 (current score): back/lay 28.00/30.00 now, 32.00/38.00 5 minutes ago; one quiet minute +£2.61 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £105 at our resting price, £24 to take; should be 27.43 from the busy markets (behind by 2 steps).
-  - Correct score 1 - 0 (Club Brugge scores next): back/lay 10.00/10.50 now, 11.50/12.50 5 minutes ago; one quiet minute +£1.87 per £50 backed; a goal now -£40.43; gap 1 steps; money waiting £9 at our resting price, £31 to take; should be 11.28 from the busy markets (behind by 2 steps).
-  - Correct score 0 - 1 (Charleroi scores next): back/lay 36.00/40.00 now, 36.00/40.00 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£13.54; gap 2 steps; money waiting £19 at our resting price, £3 to take; should be 31.20 from the busy markets (behind by 3 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 4 placed, 1 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 2.5: back Over 2.5 Goals at 7.20: +£14.23 on £50 (+28.5p per £1), quiet minute -£2.56, gap 3 steps, money £114, implied 5.51**
-    - **Half Time Score: back Any Unquoted  at 14.00: +£10.60 on £27 (+38.6p per £1), quiet minute -£3.23, gap 3 steps, money £27, implied 9.91**
-    - **Correct Score: back Any Other Home Win at 4.90: +£4.56 on £50 (+9.1p per £1), quiet minute -£1.40, gap 1 steps, money £147, implied 4.42**
-    - **First Half Goals 1.5: lay Under 1.5 Goals at 1.59: +£4.19 on £50 (+8.4p per £1), quiet minute -£1.15, gap 3 steps, money £285, implied 1.75**
-    - **Goal Lines: back Over 5.5 at 9.40: +£4.12 on £44 (+9.4p per £1), quiet minute -£2.57, gap 4 steps, money £44, implied 8.44**
-    - **Half Time: lay The Draw at 2.76: +£2.05 on £40 (+5.1p per £1), quiet minute -£1.28, gap 5 steps, money £40, implied 2.95**
-    - **First Half Goals 0.5: back Over 0.5 Goals at 1.36: +£1.95 on £50 (+3.9p per £1), quiet minute -£0.58, gap 2 steps, money £63, implied 1.30**
-    - **Asian Handicap: back Club Brugge -2.75 at 4.65: +£1.81 on £50 (+3.6p per £1), quiet minute -£0.98, gap 5 steps, money £59, implied 4.40**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 2.50: +£1.18 on £28 (+4.3p per £1), quiet minute -£1.26, gap 2 steps, money £28, implied 2.37**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 4.50: +£1.18 on £19 (+6.1p per £1), quiet minute -£1.81, gap 2 steps, money £19, implied 4.18**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 9.40: +£1.16 on £12 (+9.4p per £1), quiet minute -£2.00, gap 3 steps, money £12, implied 8.44**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 21.00: +£0.91 on £14 (+6.5p per £1), quiet minute -£1.74, gap 2 steps, money £14, implied 19.35**
-  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  - Break-even, back Under 0.5 Goals (First Half Goals 0.5): pays if a goal comes less than 31 in 100; the market says 33 in 100; we say -.
-  - Break-even, lay Under 0.5 Goals (First Half Goals 0.5): pays if a goal comes more than 27 in 100; the market says 33 in 100; we say -.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
-- 910 READINGS: no reading (last one 28 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): goal in the next 10 min 25%, BELOW the price's 29% (old signal 32%); next 5 min 14% v the price's 16%. Inputs held 134/190, read 24 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: less obvious market newly marked: back 1 - 0 (Half Time Score) (12:38 UK, minute 7)
 **Score:** Club Brugge 0 Charleroi 0 (confirmed by Betfair's Correct Score and its goal-line markets)
