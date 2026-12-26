@@ -5,51 +5,61 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (13:02 UK):** Aston Villa 2 Leeds 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.44-0.35. The live trader: 1 positions on this game (0 counted, the rest watching only), +£29.23 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.70.**
+**Bottom line (13:03 UK):** Aston Villa 2 Leeds 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.50-0.39. The live trader: 1 positions on this game (0 counted, the rest watching only), +£28.55 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.70.**
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (13:03 UK, minute 32)
+**Score:** Aston Villa 2 Leeds 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 14% goal in 10 min (15 s old, v2 inputs 149/190); break-even under ? / over ?; fair Over 2.5 76% v market 87%; score 2-0 (Betfair's goal lines + Correct Score), 32'. Did: no action since the last entry. Game +£0.00, day (all games) +£1.70.
+**Goal signal:** no fresh reading for this game (newest 234 seconds old); the price says 26% for the next 10 minutes.
+**Fair price v market:** Aston Villa 91% v 88%, draw 7% v 9%, Leeds 3% v 3%; over 2.5 goals 94% v 87%
+**Form:** Aston Villa 12 points from last 6, scoring 2.5 and conceding 1.0 a game; Leeds 13 points, 2.0 and 0.7. Rating gap +89 to Aston Villa. Rest 5 v 7 days.
+**Our expected goals:** Aston Villa 0.00, Leeds 0.00 (score 2-0; the market's prices summed to 0.50 and 0.39 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Aston Villa 1.74, Leeds 1.30, total 3.04 (ratings to 2026-12-23, 47+ games each); rest of game from minute 32: 2.16; chances so far 0.29-0.00 (on target 1-0, shots 3-0, Sofascore, 79 s old, its minute 31); running total 2.45. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.86.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid -£6.80 a minute over the last 5 (-70 ticks, 2.62 to 8.20); a goal would have cost -£50.00. The goal side made £4.01 a minute in drift; a goal would have paid +£30.38. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- under 3.5 / over 3.5 goals: no goal paid -£4.09 a minute over the last 5 (-77 ticks, 1.50 to 2.54); a goal would have cost -£40.85. The goal side made £8.21 a minute in drift; a goal would have paid +£80.96. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 26%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 29' 19% v 26% (2-0); 32' ? v 26%; 32' ? v 26%
+- EACH GAME 923 (trade model, paper, on watch): best lay Over 2.5 at 1.15 worth £+4.0 at £50 (trades above £8).
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 32 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 235 s old). NO TRADE: missing the goal reading (235 s old, must be under 180 s).
+  - Recording: all 61 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 36 open, 17 suspended now). Not recordable in play (17, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Match Specials, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 2 - 0 (current score): back/lay 7.80/8.20 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £355 at our resting price, £189 to take; should be 8.06 from the busy markets (behind by 0 steps).
+  - Correct score 3 - 0 (Aston Villa scores next): back/lay 7.00/7.40 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£25.78; gap 2 steps; money waiting £459 at our resting price, £305 to take; should be 7.30 from the busy markets (behind by 0 steps).
+  - Correct score 2 - 1 (Leeds scores next): back/lay 7.40/7.80 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£27.15; gap 2 steps; money waiting £87 at our resting price, £639 to take; should be 8.20 from the busy markets (behind by 3 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s. Offers rested at the true price inside the gap: 2 placed, 1 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **First Half Goals 3.5: back Over 3.5 Goals at 15.00: +£24.08 on £44 (+54.8p per £1), quiet minute -, gap 1 steps, money £44, implied 9.51**
+    - **First Half Goals 2.5: back Over 2.5 Goals at 2.80: +£8.32 on £50 (+16.6p per £1), quiet minute -, gap 2 steps, money £161, implied 2.37**
+    - **Goal Lines: back Over 6.5 at 19.00: +£6.71 on £50 (+13.4p per £1), quiet minute -, gap 4 steps, money £79, implied 16.43**
+    - **Half Time Score: back Any Unquoted  at 4.60: +£6.25 on £42 (+14.8p per £1), quiet minute -, gap 2 steps, money £42, implied 3.94**
+    - **Asian Handicap: back Leeds -0.5 at 34.00: +£4.84 on £50 (+9.7p per £1), quiet minute -, gap 4 steps, money £88, implied 30.39**
+    - **Match Odds and Over/Under 3.5 Goals: back Leeds/Over 3.5 Goals at 34.00: +£4.84 on £50 (+9.7p per £1), quiet minute -, gap 2 steps, money £89, implied 30.39**
+    - **Half Time: back The Draw at 70.00: +£4.12 on £12 (+35.5p per £1), quiet minute -, gap 5 steps, money £12, implied 50.63**
+    - **Match Odds: back Leeds at 36.00: +£3.36 on £21 (+16.1p per £1), quiet minute -, gap 1 steps, money £21, implied 30.39**
+    - **Correct Score: back Any Other Away Win at 95.00: +£3.09 on £13 (+23.5p per £1), quiet minute -, gap 1 steps, money £13, implied 75.41**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 7.00: +£2.82 on £30 (+9.3p per £1), quiet minute -, gap 2 steps, money £30, implied 6.29**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 3.10: +£2.71 on £45 (+6.1p per £1), quiet minute -, gap 1 steps, money £45, implied 2.88**
+    - **Draw no Bet: back Leeds at 30.00: +£1.07 on £20 (+5.3p per £1), quiet minute -, gap 3 steps, money £20, implied 27.82**
+  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 18%, BELOW the honest price's 23% (score feed 24 s old, stream 3 s old).
+- OTHER MARKETS (910): goal in 5 min 14% v the price's 14%; Over 4.5 drifted 2 ticks in 2 min; near line Over 2.5 -1 ticks; money 1.5x this game's normal over 5 min; correct score 2-0 -2 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+- GOAL SIGNAL v2 (921): goal in the next 10 min 14%, BELOW the price's 23% (old signal 18%); next 5 min 9% v the price's 13%. Inputs held 149/190, read 17 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (13:02 UK, minute 29)
+**Score:** Aston Villa 2 Leeds 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 14% goal in 10 min (16 s old, v2 inputs 152/190); break-even under ? / over ?; fair Over 2.5 75% v market 88%; score 2-0 (Betfair's goal lines + Correct Score), 29'. Did: no action since the last entry. Game +£0.00, day (all games) +£1.70.
+**Goal signal, next 10 minutes:** total high 19% (the price says 26%); Aston Villa quiet 10% (price 16%); Leeds normal 9% (price 10%). Reading 169 seconds old.
 
 ### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair; BOTH WAYS no trade: the price is fair -> no reading (13:00 UK, minute 29)
 **Score:** Aston Villa 2 Leeds 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 17% goal in 10 min (26 s old, v2 inputs 159/190); break-even under ? / over ?; fair Over 2.5 88% v market 88%; score 2-0 (Betfair's goal lines + Correct Score), 29'. Did: no action since the last entry. Game +£0.00, day (all games) +£1.70.
 **Goal signal:** no fresh reading for this game (newest 197 seconds old); the price says 26% for the next 10 minutes.
-**Fair price v market:** Aston Villa 90% v 87%, draw 7% v 10%, Leeds 3% v 3%; over 2.5 goals 94% v 88%
-**Form:** Aston Villa 12 points from last 6, scoring 2.5 and conceding 1.0 a game; Leeds 13 points, 2.0 and 0.7. Rating gap +89 to Aston Villa. Rest 5 v 7 days.
-**Our expected goals:** Aston Villa 0.00, Leeds 0.00 (score 2-0; the market's prices summed to 0.41 and 0.33 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Aston Villa 1.74, Leeds 1.30, total 3.04 (ratings to 2026-12-23, 47+ games each); rest of game from minute 31: 2.19; chances so far 0.29-0.00 (on target 1-0, shots 3-0, Sofascore, 140 s old, its minute 29); running total 2.48. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.86.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid -£6.84 a minute over the last 5 (-67 ticks, 2.72 to 8.60); a goal would have cost -£50.00. The goal side made £3.87 a minute in drift; a goal would have paid +£28.91. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 3.5 / over 3.5 goals: no goal paid -£4.17 a minute over the last 5 (-78 ticks, 1.55 to 2.66); a goal would have cost -£40.99. The goal side made £7.61 a minute in drift; a goal would have paid +£73.93. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 26%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 26' 26% v 25% (2-0)
-- EACH GAME 923 (trade model, paper, on watch): no reading (52 s old).
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (197 s old, must be under 180 s) (rule 38).
-  - Recording: all 61 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 36 open, 17 suspended now). Not recordable in play (17, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Match Specials, Penalty Taken?, Player Shots on Target 1 or More, Player Shots on Target 2 or More, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 2 - 0 (current score): back/lay 8.20/8.60 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £305 at our resting price, £28 to take; should be 8.47 from the busy markets (behind by 0 steps).
-  - Correct score 3 - 0 (Aston Villa scores next): back/lay 7.60/7.80 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£25.65; gap 1 steps; money waiting £1,226 at our resting price, £2 to take; should be 7.55 from the busy markets (behind by 1 steps).
-  - Correct score 2 - 1 (Leeds scores next): back/lay 7.60/8.00 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£27.74; gap 2 steps; money waiting £448 at our resting price, £70 to take; should be 8.34 from the busy markets (behind by 3 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s, 0 s. Offers rested at the true price inside the gap: 2 placed, 1 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 3.5: back Over 3.5 Goals at 11.00: +£26.90 on £42 (+63.8p per £1), quiet minute -, gap 2 steps, money £42, implied 6.59**
-    - **Half Time Score: back Any Unquoted  at 4.10: +£10.32 on £44 (+23.7p per £1), quiet minute -, gap 3 steps, money £44, implied 3.26**
-    - **Match Odds: back Leeds at 34.00: +£8.65 on £50 (+17.3p per £1), quiet minute -, gap 2 steps, money £51, implied 28.42**
-    - **First Half Goals 2.5: lay Under 2.5 Goals at 1.68: +£7.29 on £50 (+14.6p per £1), quiet minute -, gap 1 steps, money £232, implied 1.99**
-    - **Goal Lines: back Over 6.5 at 17.50: +£6.47 on £50 (+12.9p per £1), quiet minute -, gap 5 steps, money £93, implied 15.20**
-    - **Asian Handicap: back Leeds -0.5 at 32.00: +£5.21 on £50 (+10.4p per £1), quiet minute -, gap 3 steps, money £101, implied 28.42**
-    - **Match Odds and Over/Under 3.5 Goals: back Leeds/Over 3.5 Goals at 32.00: +£5.21 on £50 (+10.4p per £1), quiet minute -, gap 2 steps, money £67, implied 28.42**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 6.60: +£4.58 on £50 (+9.2p per £1), quiet minute -, gap 1 steps, money £61, implied 5.94**
-    - **Correct Score: back Any Other Home Win at 3.55: +£3.25 on £50 (+6.5p per £1), quiet minute -, gap 1 steps, money £91, implied 3.29**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 2.96: +£2.59 on £50 (+5.2p per £1), quiet minute -, gap 1 steps, money £85, implied 2.78**
-    - **Half Time: back The Draw at 44.00: +£2.40 on £12 (+20.5p per £1), quiet minute -, gap 6 steps, money £12, implied 35.81**
-    - **Draw no Bet: back Leeds at 28.00: +£1.24 on £23 (+5.4p per £1), quiet minute -, gap 4 steps, money £23, implied 25.94**
-  - Caution: 3 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 19%, level with the honest price's 22% (score feed 2 s old, stream 2 s old).
-- OTHER MARKETS (910): goal in 5 min 15% v the price's 12%; Over 4.5 shortened 5 ticks in 2 min; near line Over 2.5 +1 ticks; money 1.4x this game's normal over 5 min; correct score 2-0 +4 ticks. FAR LINE SIGN ON (Over shortened 2+ ticks in 2 min: on 14-19 Nov a goal came in 5 min 18% v 13.5% priced).
-- (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 17%, BELOW the price's 23% (old signal 26%); next 5 min 12% v the price's 12%. Inputs held 159/190, read 27 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: AS PETER (925) stands aside: the goal signal has not yet seen the last goal (its reading is on the old score) (12:59 UK, minute 28)
 **Score:** Aston Villa 2 Leeds 0 (confirmed by Betfair's Correct Score and its goal-line markets)
