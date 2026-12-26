@@ -1,4 +1,4 @@
-# The judgement, live on paper (rule 832), 26 Dec 2026 12:50 UTC
+# The judgement, live on paper (rule 832), 26 Dec 2026 13:21 UTC
 ## The split (job 838, rule 801): what won and lost, not the total
 
 4296 settled bets over 14 day(s), £10 paper each (lays £10 stake). Per £100 = £ per £100 at risk (lay = liability). Won = share of bets that made money on the live exit. £/month at £50 = the same bets at Peter's £50 cap (back: up to the money shown). Opposite side = the other runner backed (goals) or the other side of the draw, at the same second, held to the result.
@@ -87,7 +87,7 @@
 ---
 
 Must-haves: all apply except 2 and 5 in part (this is a forward book from tonight: it uses no history and has no chooser/judge split; the readings were fixed from 827's years) and 6 (the back-test is 827's, rerunning on v7).
-**Bottom line: 14 ENTER, 47 HOLD and 13 OUT verdicts today on 26 live matches (920 match-minutes read, 655 with a clean gap reading); 4302 paper bets, 4296 settled, £-1,624.14 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
+**Bottom line: 14 ENTER, 47 HOLD and 16 OUT verdicts today on 26 live matches (931 match-minutes read, 661 with a clean gap reading); 4302 paper bets, 4296 settled, £-1,624.14 at £10 paper. Nothing proven (rule 778: 100 settled forward bets, both halves up, then Peter).**
 £ a month if every day ran like the 14 day(s) so far: £-12,452.64 at the £50 cap, £-61,126.81 uncapped (stake = all the money shown). One evening is not a month.
 
 | Entry | Bets | Settled £ | Per £100 | Opposite side, same second |
