@@ -1,2 +1,2 @@
-{"met": false, "evidence": "Proof gate not met: 10 back-tested rules independently audited; 0 survive the audit; on paper: five-day bounce with 188 of 200 settled on 21 days, total $3,337.92 after costs (failed its replay; kept on paper by order); real money 0, off.", "date": "2026-12-25"}
+{"met": false, "evidence": "Proof gate not met: 10 back-tested rules independently audited; 0 survive the audit; on paper: five-day bounce with 188 of 200 settled on 21 days, total $3,337.92 after costs (failed its replay; kept on paper by order); real money 0, off.", "date": "2026-12-26"}
 PUSH OK: written and read back identical from origin
