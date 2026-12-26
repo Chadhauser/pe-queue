@@ -1,9 +1,9 @@
-# 929 read-only status 2026-12-26 11:18 UTC
+# 929 read-only status 2026-12-26 11:24 UTC
 REAL_MONEY_OFF present: yes
-load: 4.88 7.59 8.39 | free MB: 11895
-sessions running: 0
+load: 8.06 9.41 8.99 | free MB: 11838
+sessions running: 1
 ## paper day diaries
-diary processes: 5
+diary processes: 7
 diary files changed in last 10 min: 0
 ## alert switch
 ## racing dry run
