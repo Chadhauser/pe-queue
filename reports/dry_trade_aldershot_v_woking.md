@@ -5,30 +5,36 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (12:44 UK):** Aldershot 0 Woking 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.15-0.19. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.70.**
+**Bottom line (12:46 UK):** Aldershot 0 Woking 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.18-0.22. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.70.**
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (12:45 UK, minute 15)
+**Score:** Aldershot 0 Woking 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 reading 34 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£1.70.
+**Goal signal:** no fresh reading for this game (newest 509 seconds old); the price says 28% for the next 10 minutes.
+**Fair price v market:** Aldershot 29% v 24%, draw 28% v 26%, Woking 43% v 49%; over 0.5 goals 90% v 94%
+**Form:** the form book has no row for this game
+**Our expected goals:** Aldershot 0.00, Woking 0.00 (score 0-0; the market's prices summed to 0.16 and 0.20 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Aldershot 1.28, Woking 1.45, total 2.73 (ratings to 2026-12-23, 154+ games each); rest of game from minute 15: 2.38; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.07.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£0.84 a minute over the last 5 (3 ticks, 19.00 to 17.50); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£3.43. Break-even: the no-goal side if a goal comes less than 14 in 100 in 10 minutes, the goal side if more than always.
+- under 1.5 / over 1.5 goals: no goal paid +£1.14 a minute over the last 5 (5 ticks, 4.80 to 4.30); a goal would have cost -£36.29. The goal side lost £0.23 a minute in drift; a goal would have paid +£10.07. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 18 in 100.
+- the draw (back it / lay it): no goal paid +£0.26 a minute over the last 5 (2 ticks, 3.90 to 3.80); a goal would have cost -£3.14 (reopened price from our fair price). The goal side lost £0.13 a minute in drift; a goal would have paid +£4.26. Break-even: the no-goal side if a goal comes less than 45 in 100 in 10 minutes, the goal side if more than 24 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 14 times in 100; the market says 28%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 10' ? v 26% (0-0); 11' ? v 27%; 12' ? v 26%; 13' ? v 27%; 14' ? v 28%; 15' ? v 28%
+- EACH GAME 923 (trade model, paper, on watch): no reading (47 s old).
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 15 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 510 s old). NO TRADE: missing the goal reading (510 s old, must be under 180 s).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 24 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): goal in the next 10 min 23%, level with the price's 24% (old signal 28%); next 5 min 11% v the price's 13%. Inputs held 133/190, read 19 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (12:40 UK, minute 10)
 **Score:** Aldershot 0 Woking 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 22% goal in 10 min (29 s old, v2 inputs 135/190); break-even under 17% / over 24%; fair Over 0.5 94% v market 94%; score 0-0 (Betfair's goal lines + Correct Score), 10'. Did: no action since the last entry. Game +£0.00, day (all games) +£1.70.
 **Goal signal:** no fresh reading for this game (newest 395 seconds old); the price says 26% for the next 10 minutes.
-**Fair price v market:** Aldershot 30% v 26%, draw 27% v 26%, Woking 43% v 47%; over 0.5 goals 91% v 94%
-**Form:** the form book has no row for this game
-**Our expected goals:** Aldershot 0.00, Woking 0.00 (score 0-0; the market's prices summed to 0.09 and 0.12 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Aldershot 1.28, Woking 1.45, total 2.73 (ratings to 2026-12-23, 154+ games each); rest of game from minute 14: 2.40; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.07.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.03 a minute over the last 5 (3 ticks, 21.00 to 19.00); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£2.94. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 24 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.02 a minute over the last 5 (5 ticks, 5.30 to 4.80); a goal would have cost -£36.05. The goal side lost £0.16 a minute in drift; a goal would have paid +£8.70. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 15 in 100.
-- the draw (back it / lay it): no goal paid +£0.00 a minute over the last 5 (0 ticks, 3.85 to 3.85); a goal would have cost -£4.41 (reopened price from our fair price). The goal side lost £0.13 a minute in drift; a goal would have paid +£4.90. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 21 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 17 times in 100; the market says 26%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 5' ? v 25% (0-0); 6' ? v 26%; 7' ? v 25%; 8' ? v 26%; 9' ? v 26%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 34 s old.
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 10 (Betfair clock, now); score 0-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 396 s old). NO TRADE: missing the goal reading (396 s old, must be under 180 s).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 18 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (last one 31 s old, limit 30 s).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (12:35 UK, minute 5)
 **Score:** Aldershot 0 Woking 0 (confirmed by Betfair's Correct Score and its goal-line markets)
