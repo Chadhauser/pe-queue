@@ -1,5 +1,6 @@
 MUST-HAVES MISSED: a loss is in the headline (say what lost, why, what changed, lower down)
 
+
 Smarkets desk, 26 Dec 2026: nothing live, £0 a month. Today's finding: when Smarkets moves first in football, Betfair's follow is all over in under 5 seconds and has given back by 60 seconds, so our 5-second bet delay cannot catch it and nothing goes on the trader. Next: try the other side, betting against the move once the follow is over, by 2 Jan.
 Must-haves: 3 (form) does not apply: this tests which exchange moves first, not a bet on the match. 6 (nightly re-test) does not apply: no plan exists to re-test. 7 kept: lays at 5.0 or longer were skipped. Goal signal and fair price were not used: the moments tested have no goal in them, and 12 that had a Betfair suspension are shown on their own line.
 Who is on the other side: faster traders who see Smarkets move and reach Betfair within 1 to 5 seconds. Then the price drifts back, because the move they chased was often noise.
