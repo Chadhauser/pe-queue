@@ -5,29 +5,34 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (15:15 UK):** Tranmere 1 Accrington 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.18-0.16. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (15:18 UK):** Tranmere 1 Accrington 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.21-0.19. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:16 UK, minute 16)
+**Score:** Tranmere 1 Accrington 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 49 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 988 seconds old); the price says 26% for the next 10 minutes.
+**Fair price v market:** Tranmere 66% v 63%, draw 21% v 22%, Accrington 14% v 15%; over 1.5 goals 89% v 93%
+**Form:** Tranmere 13 points from last 6, scoring 1.8 and conceding 1.0 a game; Accrington 8 points, 1.5 and 1.5. Rating gap +64 to Tranmere. Rest 7 v 7 days.
+**Our expected goals:** Tranmere 0.00, Accrington 0.00 (score 1-0; the market's prices summed to 0.21 and 0.19 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Tranmere 1.58, Accrington 1.32, total 2.89 (ratings to 2026-12-23, 152+ games each); rest of game from minute 15: 2.53; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.84.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£2.45 a minute over the last 5 (7 ticks, 17.50 to 14.00); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£3.43. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£1.44 a minute over the last 5 (8 ticks, 4.30 to 3.75); a goal would have cost -£34.64. The goal side lost £0.36 a minute in drift; a goal would have paid +£11.24. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 24 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 33 times in 100; the market says 26%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 11' ? v 26% (1-0); 12' ? v 26%; 13' ? v 26%; 14' ? v 27%
+- EACH GAME 923 (trade model, paper, on watch): no reading (56 s old).
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 16 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 989 s old). NO TRADE: missing the goal reading (989 s old, must be under 180 s).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 47 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 41 s old).
 
 ### WHAT CHANGED: AS PETER (925) stands aside: the goal signal has not yet seen the last goal (its reading is on the old score) (15:11 UK, minute 11)
 **Score:** Tranmere 1 Accrington 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 50 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 676 seconds old); the price says 26% for the next 10 minutes.
-**Fair price v market:** Tranmere 65% v 68%, draw 20% v 20%, Accrington 14% v 13%; over 1.5 goals 91% v 94%
-**Form:** Tranmere 13 points from last 6, scoring 1.8 and conceding 1.0 a game; Accrington 8 points, 1.5 and 1.5. Rating gap +64 to Tranmere. Rest 7 v 7 days.
-**Our expected goals:** Tranmere 0.00, Accrington 0.00 (score 1-0; the market's prices summed to 0.13 and 0.11 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Tranmere 1.58, Accrington 1.32, total 2.89 (ratings to 2026-12-23, 152+ games each); rest of game from minute 14: 2.55; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.84.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£7.43 a minute over the last 5 (-50 ticks, 4.50 to 17.50); a goal would have cost -£50.00. The goal side made £2.11 a minute in drift; a goal would have paid +£14.70. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 2.5 / over 2.5 goals: no goal paid -£5.07 a minute over the last 5 (-67 ticks, 2.12 to 4.30); a goal would have cost -£43.94. The goal side made £4.31 a minute in drift; a goal would have paid +£39.38. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 26%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 10' ? v 26% (1-0)
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 36 s old.
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 11 (Betfair clock, now); score 1-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 677 s old). NO TRADE: missing the goal reading (677 s old, must be under 180 s).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 33 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 50 s old).
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Tranmere: Tranmere 1-0 Accrington (15:10 UK, minute 10)
 **Score:** Tranmere 1 Accrington 0 (confirmed by Betfair's Correct Score and its goal-line markets)
