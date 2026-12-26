@@ -2,15 +2,11 @@
 
 **AS PETER (925), every game as Peter would trade it, £10 a trade (rule 39, £1,000 paper bank; own record, not counted): +£12.84 settled on 18 trades.** Tonight's page: reports/boxing_day_result.md.
 
-**Day's paper total, 14:36 UK: PLANS +£0.00 counted, +£55.45 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£0.12.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone -£3.60 (one day: not a monthly rate). Games: 1 live, 0 about to start, 15 finished, 45 still to come.
+**Day's paper total, 14:38 UK: PLANS +£0.00 counted, +£55.45 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£0.12.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone -£3.60 (one day: not a monthly rate). Games: 0 live, 0 about to start, 16 finished, 45 still to come.
 
-Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£55.45. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,127.35 from £1,000 on 2026-12-16.
+Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£55.45. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,129.31 from £1,000 on 2026-12-16.
 
 **Before the game shows anything: +£16.74 (1 trades, 1 games) | Waits for what the game does: +£38.71 (1 trades, 1 games) | Readings alone: -£0.12 (1 games with a trade) (today, settled plus open, counted and watching together; job 885)**
-
-## Live
-
-- **Hebburn Town 0-2 South Shields (goal pending)**, 98'. Expected goals ours 0.00 v market 4.27 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_hebburn_town_v_south_shields.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -38,6 +34,8 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 - **Aldershot 1-2 Woking**, FT. Expected goals ours 0.00 v market 4.41 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 2.73 pre-match, 0.02 still to come. [page](dry_trade_aldershot_v_woking.md)
 
+- **Hebburn Town 0-2 South Shields**, FT. Expected goals ours 0.00 v market 4.27 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_hebburn_town_v_south_shields.md)
+
 - **Bolton 2-1 Burnley**, FT. Expected goals ours 0.00 v market 3.55 v goals 3. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 3.33 pre-match, 0.02 still to come. [page](dry_trade_bolton_v_burnley.md)
 
 - **Eastleigh 1-0 Worthing**, FT. Expected goals ours 0.00 v market 4.27 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). Stats xG (ours, 897): 2.44 pre-match, 0.02 still to come. [page](dry_trade_eastleigh_v_worthing.md)
@@ -50,4 +48,4 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 Skipped at the start: Valkyrie FC (W) v AC Taipei (W) (only £210 matched at kick-off (floor £2,000)); Lee Man Warriors v Kowloon City FC (only £1,045 matched at kick-off (floor £2,000)); Hualian (W) v Kaohsiung Sunny Bank (W) (only £1,519 matched at kick-off (floor £2,000)); New Taipei Hang Yuen (W) v Taichung Blue Whale (W) (only £463 matched at kick-off (floor £2,000)); Rahmatganj MFS v Fortis FC Limited (only £555 matched at kick-off (floor £2,000)); City Club v Dhaka Abahani (only £330 matched at kick-off (floor £2,000)); Kirivong Sok Sen Chey v Dangkor (only £115 matched at kick-off (floor £2,000)); Hapoel Be'er Sheva U19 v Hapoel Raanana U19 (only £285 matched at kick-off (floor £2,000)); Maccabi Tel Aviv U19 v Maccabi Haifa U19 (only £316 matched at kick-off (floor £2,000)); Phrae United v JL Chiangmai United (only £81 matched at kick-off (floor £2,000)); Prachuap v Ayutthaya United (only £1,114 matched at kick-off (floor £2,000)); Dragon Pathumwan Kanchanabu v Nongbua Pitchaya FC (only £66 matched at kick-off (floor £2,000)); Sheger Ketema v Welwalo Adigrat University (only £863 matched at kick-off (floor £2,000)); Garudayaksa FC v Adhyaksa FC (only £765 matched at kick-off (floor £2,000)); Muangthong Utd v Chanthaburi FC (only £319 matched at kick-off (floor £2,000)); Goztepe U19 v Arca Corum FK U19 (only £249 matched at kick-off (floor £2,000)); Defence Force SC v Hadiah Hosanna FC (only £177 matched at kick-off (floor £2,000)); Muang Loei United F.C. v Mahasarakham Sam Bai Tao (only £86 matched at kick-off (floor £2,000))
 
-_Rebuilt 14:36:30 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 14:38:36 UK on a change in any game. Plans and readings alone are kept apart and never added._
