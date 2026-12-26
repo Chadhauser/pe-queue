@@ -5,29 +5,35 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (14:10 UK):** Chiangrai Utd 1 Rayong FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.43-1.43. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.14. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.06.**
+**Bottom line (14:12 UK):** Chiangrai Utd 1 Rayong FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.48-1.48. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.14. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.06.**
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:06 UK, minute 81)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:11 UK, minute 86)
 **Score:** Chiangrai Utd 1 Rayong FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
-**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 has no fair price for the next goal line; old signal: no fresh reading or no fair price). Did: pulled the offer on under 1.5 goals at 2.10 (the reading changed or a new minute), nothing matched. Game +£0.00, day (all games) +£12.06.
-**Goal signal:** no fresh reading for this game (newest 487 seconds old); the price says 32% for the next 10 minutes.
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 has no fair price for the next goal line; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.06.
+**Goal signal:** no fresh reading for this game (newest 798 seconds old); the price says 33% for the next 10 minutes.
 **Form:** the form book has no row for this game
-**Our expected goals:** Chiangrai Utd 0.00, Rayong FC 0.00 (score 1-0; the market's prices summed to 1.34 and 1.34 over the same minutes)
+**Our expected goals:** Chiangrai Utd 0.00, Rayong FC 0.00 (score 1-0; the market's prices summed to 1.46 and 1.46 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.14.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.74 a minute over the last 5 (26 ticks, 2.12 to 1.80); a goal would have cost -£50.00. The goal side lost £1.58 a minute in drift; a goal would have paid +£47.53. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 25 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£0.52 a minute over the last 5 (6 ticks, 1.19 to 1.13); a goal would have cost -£16.94. The goal side lost £3.40 a minute in drift; a goal would have paid +£89.21. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 28 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 33%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 76' ? v 32% (1-0); 77' ? v 32%; 78' ? v 32%; 80' ? v 32%; 80' ? v 33%
-- EACH GAME 923 (trade model, paper, on watch): day stop: settled loss today £69.56 >= 3% of the bank (rule 39).
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (488 s old, must be under 180 s) (rule 38).
+- under 1.5 / over 1.5 goals: no goal paid +£1.51 a minute over the last 5 (24 ticks, 1.80 to 1.56); a goal would have cost -£50.00. The goal side lost £2.33 a minute in drift; a goal would have paid +£65.66. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.55 a minute over the last 5 (6 ticks, 1.13 to 1.07); a goal would have cost -£13.78. The goal side lost £5.00 a minute in drift; a goal would have paid +£111.66. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 33%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 81' ? v 33% (1-0); 82' ? v 34%; 83' ? v 34%; 84' ? v 33%; 85' ? v 33%
+- EACH GAME 923 (trade model, paper, on watch): watching.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (799 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 18 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): goal in the next 10 min 8%, level with the price's - (old signal 10%); next 5 min 4% v the price's -. Inputs held 82/190, read 14 s ago.
+- GOAL SIGNAL EVERY SECOND (910): the one-second stream for this game is 158 s old: no per-second reading (the minute signal still stands).
+- OTHER MARKETS (910): no reading (it needs the one-second stream).
+- GOAL SIGNAL v2 (921): goal in the next 10 min 7%, level with the price's - (old signal 9%); next 5 min 5% v the price's -. Inputs held 82/190, read 17 s ago.
 - (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:06 UK, minute 81)
+**Score:** Chiangrai Utd 1 Rayong FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 has no fair price for the next goal line; old signal: no fresh reading or no fair price). Did: pulled the offer on under 1.5 goals at 2.10 (the reading changed or a new minute), nothing matched. Game +£0.00, day (all games) +£12.06.
+**Goal signal:** no fresh reading for this game (newest 487 seconds old); the price says 32% for the next 10 minutes.
 
 ### WHAT CHANGED: AS PETER (925) offer on under 1.5 goals at 2.10 pulled unmatched (new minute or the reading changed). Now: goal signal v2 24% goal in 10 min (13 s old, v2 inputs 139/190); break-even under 26% / over 25%; fair Over 1.5 50% v market 50%; score 1-0 (Betfair's goal lines + Correct Score)… (14:01 UK, minute 76)
 **Score:** Chiangrai Utd 1 Rayong FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
