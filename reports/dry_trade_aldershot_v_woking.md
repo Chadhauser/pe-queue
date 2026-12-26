@@ -5,13 +5,13 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (14:23 UK):** Aldershot 1 Woking 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.00-0.00, the market's 1.87-2.55. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): -£0.03 on 1 trades; day, all games: +£12.84.**
+**Bottom line (14:24 UK):** Aldershot 1 Woking 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.87-2.55. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): -£0.03 on 1 trades; day, all games: +£12.84.**
 
-### WHAT CHANGED: AS PETER (925) stands aside: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles) (14:23 UK, minute 98)
-**Score:** Aldershot 1 Woking 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+### WHAT CHANGED: FULL-TIME Aldershot 1-2 Woking (14:24 UK, minute 98)
+**Score:** Aldershot 1 Woking 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 has no fair price for the next goal line; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game -£0.03, day (all games) +£12.84.
-**Goal signal:** no fresh reading for this game (newest 649 seconds old); the price says 5% for the next 10 minutes.
-**Fair price v market:** Aldershot 0% v 0%, draw 0% v 1%, Woking 100% v 98%; over 3.5 goals 0% v 5%
+**Goal signal:** no fresh reading for this game (newest 724 seconds old); the price says ? for the next 10 minutes.
+**Fair price v market:** Aldershot 0% v ?, draw 0% v ?, Woking 100% v ?; over 3.5 goals 0% v ?
 **Form:** the form book has no row for this game
 **Our expected goals:** Aldershot 0.00, Woking 0.00 (score 1-2; the market's prices summed to 1.87 and 2.55 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Aldershot 1.28, Woking 1.45, total 2.73 (ratings to 2026-12-23, 154+ games each); rest of game from minute 95: 0.02; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.07.
@@ -20,14 +20,19 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
 - no live line
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- EACH GAME 923 (trade model, paper, on watch): watching.
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 98' ? v 5% (1-2) goal pending
+- EACH GAME 923 (trade model, paper, on watch): no open goal line with a price under 5.0 on the stream within 120 s.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (725 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): the one-second stream for this game is 119 s old: no per-second reading (the minute signal still stands).
+- GOAL SIGNAL EVERY SECOND (910): the one-second stream for this game is 90 s old: no per-second reading (the minute signal still stands).
 - OTHER MARKETS (910): no reading (it needs the one-second stream).
-- GOAL SIGNAL v2 (921): goal in the next 10 min 2%, BELOW the price's 5% (old signal 4%); next 5 min 2% v the price's 5%. Inputs held 105/190, read 14 s ago.
+- GOAL SIGNAL v2 (921): goal in the next 10 min 2%, level with the price's - (old signal 2%); next 5 min 2% v the price's -. Inputs held 84/190, read 7 s ago.
 - (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: AS PETER (925) stands aside: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles) (14:23 UK, minute 98)
+**Score:** Aldershot 1 Woking 2 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 has no fair price for the next goal line; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game -£0.03, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 649 seconds old); the price says 5% for the next 10 minutes.
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (14:22 UK, minute 97)
 **Score:** Aldershot 1 Woking 2 (confirmed by Betfair's Correct Score and its goal-line markets)
