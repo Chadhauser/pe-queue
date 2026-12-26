@@ -5,54 +5,49 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:12 UK):** Cardiff 0 Millwall 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.38-0.86. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
-
-### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:11 UK, minute 56)
-**Score:** Cardiff 0 Millwall 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 reading 31 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
-**Goal signal:** no fresh reading for this game (newest 729 seconds old); the price says 38% for the next 10 minutes.
-**Fair price v market:** Cardiff 18% v 18%, draw 28% v 27%, Millwall 54% v 55%; over 1.5 goals 78% v 82%
-**Form:** Cardiff 10 points from last 6, scoring 2.0 and conceding 2.0 a game; Millwall 6 points, 1.2 and 1.3. Rating gap +65 to Cardiff. Rest 7 v 7 days.
-**Our expected goals:** Cardiff 0.00, Millwall 0.00 (score 0-1; the market's prices summed to 1.38 and 0.86 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Cardiff 1.74, Millwall 1.38, total 3.12 (ratings to 2026-12-23, 13+ games each); rest of game from minute 55: 1.42; chances so far 0.86-1.43 (on target 3-5, shots 7-8, Sofascore, 164 s old, its minute 52); running total 3.72. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.60.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.24 a minute over the last 5 (8 ticks, 7.00 to 5.70); a goal would have cost -£50.00. The goal side lost £0.33 a minute in drift; a goal would have paid +£8.82. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.26 a minute over the last 5 (13 ticks, 2.28 to 2.02); a goal would have cost -£30.00. The goal side lost £1.18 a minute in drift; a goal would have paid +£23.30. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 34 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 38%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 50' ? v 37% (0-1); 51' ? v 38%; 53' ? v 38%; 54' ? v 38%; 55' ? v 37%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 34 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (732 s old, must be under 180 s) (rule 38).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 1 (current score): back/lay 5.60/5.70 now, 6.60/7.00 5 minutes ago; one quiet minute +£2.24 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £21 at our resting price, £21 to take; should be 5.59 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 1 (Cardiff scores next): back/lay 5.00/5.20 now, 5.50/5.70 5 minutes ago; one quiet minute +£0.94 per £50 backed; a goal now -£26.73; gap 2 steps; money waiting £271 at our resting price, £32 to take; should be 5.28 from the busy markets (behind by 2 steps).
-  - Correct score 0 - 2 (Millwall scores next): back/lay 8.00/8.40 now, 8.20/8.60 5 minutes ago; one quiet minute +£0.23 per £50 backed; a goal now -£12.40; gap 2 steps; money waiting £16 at our resting price, £182 to take; should be 8.43 from the busy markets (behind by 1 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 25 s. Offers rested at the true price inside the gap: 3 placed, 3 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 12.50: +£9.04 on £50 (+18.1p per £1), quiet minute -£2.89, gap 2 steps, money £61, implied 10.39**
-    - **Goal Lines: back Over 4.5 at 12.00: +£6.68 on £50 (+13.4p per £1), quiet minute -£2.74, gap 3 steps, money £65, implied 10.39**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 44.00: +£2.19 on £7 (+33.4p per £1), quiet minute -£3.82, gap 4 steps, money £7, implied 32.34**
-    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 170.00: +£2.04 on £5 (+40.7p per £1), quiet minute -, gap - steps, money £5, implied 118.41**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 4.40: +£1.64 on £22 (+7.5p per £1), quiet minute -£2.07, gap 2 steps, money £22, implied 4.03**
-    - **Over/Under 2.5 Goals: lay Under 2.5 Goals at 2.00: +£0.79 on £50 (+1.6p per £1), quiet minute -£1.41, gap 2 steps, money £54, implied 2.05**
-    - **Correct Score: back 3 - 1 at 30.00: +£0.70 on £19 (+3.8p per £1), quiet minute -£1.47, gap 2 steps, money £19, implied 28.35**
-    - **Match Odds: lay The Draw at 3.70: +£0.45 on £50 (+0.9p per £1), quiet minute -£0.41, gap 1 steps, money £65, implied 3.79**
-    - **Asian Handicap: lay Millwall +1.25 at 1.06: +£0.06 on £50 (+0.1p per £1), quiet minute -£0.10, gap 2 steps, money £466, implied 1.06**
-    - Both teams to Score?: back Yes at 1.54: -£0.01 on £5 (-0.2p per £1), quiet minute -£0.56, gap 6 steps, money £5, implied 1.53
-    - Draw no Bet: back Cardiff at 4.10: -£0.03 on £6 (-0.6p per £1), quiet minute -£0.23, gap 3 steps, money £6, implied 4.07
-    - Over/Under 1.5 Goals: lay Over 1.5 Goals at 1.22: -£0.26 on £50 (-0.5p per £1), quiet minute +£0.32, gap 1 steps, money £98, implied 1.22
-  - Break-even, back Over 0.75 (Goal Lines): pays if a goal comes more than -; the market says 29 in 100; we say -.
-  - Break-even, back Over 1 (Goal Lines): pays if a goal comes more than -; the market says 29 in 100; we say -.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
-- 910 READINGS: no reading (last one 24 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 32 s old).
+**Bottom line (16:11 UK):** Cardiff 0 Millwall 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.35-0.84. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:05 UK, minute 50)
 **Score:** Cardiff 0 Millwall 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 30 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 358 seconds old); the price says 37% for the next 10 minutes.
+**Fair price v market:** Cardiff 21% v 18%, draw 28% v 26%, Millwall 51% v 56%; over 1.5 goals 83% v 85%
+**Form:** Cardiff 10 points from last 6, scoring 2.0 and conceding 2.0 a game; Millwall 6 points, 1.2 and 1.3. Rating gap +65 to Cardiff. Rest 7 v 7 days.
+**Our expected goals:** Cardiff 0.00, Millwall 0.00 (score 0-1; the market's prices summed to 1.19 and 0.76 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Cardiff 1.74, Millwall 1.38, total 3.12 (ratings to 2026-12-23, 13+ games each); rest of game from minute 54: 1.46; chances so far 0.86-1.43 (on target 3-5, shots 7-8, Sofascore, 70 s old, its minute 52); running total 3.76. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.60.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£0.56 a minute over the last 5 (2 ticks, 7.40 to 7.00); a goal would have cost -£50.00. The goal side lost £0.17 a minute in drift; a goal would have paid +£7.84. Break-even: the no-goal side if a goal comes less than 10 in 100 in 10 minutes, the goal side if more than 18 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.52 a minute over the last 5 (6 ticks, 2.40 to 2.28); a goal would have cost -£32.86. The goal side lost £0.39 a minute in drift; a goal would have paid +£22.84. Break-even: the no-goal side if a goal comes less than 14 in 100 in 10 minutes, the goal side if more than 15 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 10 times in 100; the market says 37%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 48' ? v 36% (0-1); 49' ? v 37%
+- EACH GAME 923 (trade model, paper, on watch): no reading (63 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (362 s old, must be under 180 s) (rule 38).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 1 (current score): back/lay 6.80/7.00 now, 7.40/7.60 5 minutes ago; one quiet minute +£0.84 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £184 at our resting price, £29 to take; should be 6.85 from the busy markets (behind by 0 steps).
+  - Correct score 1 - 1 (Cardiff scores next): back/lay 5.60/5.80 now, 5.70/5.90 5 minutes ago; one quiet minute +£0.17 per £50 backed; a goal now -£28.82; gap 2 steps; money waiting £343 at our resting price, £26 to take; should be 6.03 from the busy markets (behind by 3 steps).
+  - Correct score 0 - 2 (Millwall scores next): back/lay 8.40/8.60 now, 8.60/9.00 5 minutes ago; one quiet minute +£0.46 per £50 backed; a goal now -£18.59; gap 1 steps; money waiting £11 at our resting price, £2 to take; should be 8.68 from the busy markets (behind by 1 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 25 s. Offers rested at the true price inside the gap: 3 placed, 3 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Goal Lines: back Over 4.5 at 9.00: +£7.18 on £50 (+14.4p per £1), quiet minute -£1.22, gap 4 steps, money £81, implied 7.73**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 30.00: +£5.56 on £16 (+35.4p per £1), quiet minute -£1.56, gap 1 steps, money £16, implied 21.73**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 3.55: +£2.95 on £50 (+5.9p per £1), quiet minute -£0.69, gap 1 steps, money £133, implied 3.30**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 9.20: +£2.71 on £16 (+16.9p per £1), quiet minute -£1.06, gap 1 steps, money £16, implied 7.73**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 110.00: +£2.53 on £5 (+50.6p per £1), quiet minute -, gap - steps, money £5, implied 71.62**
+    - **Asian Handicap: back Cardiff -1 at 15.92: +£1.74 on £31 (+5.7p per £1), quiet minute -£1.82, gap 10 steps, money £31, implied 14.67**
+    - **Correct Score: back Any Other Away Win at 26.00: +£1.29 on £9 (+14.0p per £1), quiet minute -£1.11, gap 1 steps, money £9, implied 22.38**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 1.79: +£0.83 on £50 (+1.7p per £1), quiet minute -£0.39, gap 1 steps, money £64, implied 1.75**
+    - **Match Odds: lay The Draw at 3.80: +£0.43 on £15 (+2.8p per £1), quiet minute -£0.13, gap 1 steps, money £15, implied 3.97**
+    - Draw no Bet: back Cardiff at 4.00: -£0.12 on £6 (-1.9p per £1), quiet minute +£0.00, gap 4 steps, money £6, implied 4.04
+    - Both teams to Score?: back Yes at 1.46: -£0.28 on £18 (-1.5p per £1), quiet minute -£0.20, gap 5 steps, money £18, implied 1.47
+    - Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.01: -£0.32 on £50 (-0.6p per £1), quiet minute -, gap - steps, money £1,217, implied 1.00
+  - Break-even, back Over 0.75 (Goal Lines): pays if a goal comes more than -; the market says 32 in 100; we say -.
+  - Break-even, back Over 1 (Goal Lines): pays if a goal comes more than -; the market says 32 in 100; we say -.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+- 910 READINGS: no reading (last one 26 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 33 s old).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:59 UK, minute 45)
 **Score:** Cardiff 0 Millwall 1 (confirmed by Betfair's Correct Score and its goal-line markets)
