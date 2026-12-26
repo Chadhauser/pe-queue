@@ -2,7 +2,7 @@
 
 **AS PETER (925), every game as Peter would trade it, £10 a trade (rule 39, £1,000 paper bank; own record, not counted): +£0.00 settled on 0 trades.** Tonight's page: reports/boxing_day_result.md.
 
-**Day's paper total, 08:53 UK: PLANS +£0.00 counted, -£2.31 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 3 live, 0 about to start, 1 finished, 68 still to come.
+**Day's paper total, 08:54 UK: PLANS +£0.00 counted, -£2.31 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 3 live, 0 about to start, 1 finished, 68 still to come.
 
 Trader's own record today (football, settled, each trade once, 0 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,134.00 from £1,000 on 2026-12-16.
 
@@ -10,11 +10,11 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 ## Live
 
-- **Bali Utd Pusam 1-0 Persebaya Surabaya**, 22'. Expected goals ours 0.73 v market 0.63 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_bali_utd_pusam_v_persebaya_surabaya.md)
+- **Bali Utd Pusam 1-0 Persebaya Surabaya**, 23'. Expected goals ours 0.77 v market 0.67 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_bali_utd_pusam_v_persebaya_surabaya.md)
 
-- **Malut United 0-1 Dewa United FC**, 22'. Expected goals ours 0.73 v market 0.64 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_malut_united_v_dewa_united_fc.md)
+- **Malut United 0-1 Dewa United FC**, 23'. Expected goals ours 0.77 v market 0.68 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_malut_united_v_dewa_united_fc.md)
 
-- **Western Sydney Wanderers 1-1 Newcastle Jets**, 12'. Expected goals ours 0.49 v market 0.38 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, -£2.31 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£2.31). [page](dry_trade_western_sydney_wanderers_v_newcastle_jets.md)
+- **Western Sydney Wanderers 1-1 Newcastle Jets**, 13'. Expected goals ours 0.52 v market 0.42 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, -£2.31 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows -£2.31). [page](dry_trade_western_sydney_wanderers_v_newcastle_jets.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -26,4 +26,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Valkyrie FC (W) v AC Taipei (W) (only £210 matched at kick-off (floor £2,000)); Lee Man Warriors v Kowloon City FC (only £1,045 matched at kick-off (floor £2,000)); Hualian (W) v Kaohsiung Sunny Bank (W) (only £1,519 matched at kick-off (floor £2,000)); New Taipei Hang Yuen (W) v Taichung Blue Whale (W) (only £463 matched at kick-off (floor £2,000)); Rahmatganj MFS v Fortis FC Limited (only £555 matched at kick-off (floor £2,000)); City Club v Dhaka Abahani (only £330 matched at kick-off (floor £2,000)); Kirivong Sok Sen Chey v Dangkor (only £115 matched at kick-off (floor £2,000))
 
-_Rebuilt 08:53:14 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 08:54:10 UK on a change in any game. Plans and readings alone are kept apart and never added._
