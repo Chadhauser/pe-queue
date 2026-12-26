@@ -14,7 +14,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Tranmere 99% v 99%, draw 1% v 1%, Accrington 0% v 0%; over 3.5 goals 53% v 75%
 **Form:** Tranmere 13 points from last 6, scoring 1.8 and conceding 1.0 a game; Accrington 8 points, 1.5 and 1.5. Rating gap +64 to Tranmere. Rest 7 v 7 days.
 **Our expected goals:** Tranmere 0.00, Accrington 0.00 (score 3-0; the market's prices summed to 1.09 and 1.05 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Tranmere 1.58, Accrington 1.32, total 2.89 (ratings to 2026-12-23, 152+ games each); rest of game from minute 59: 1.19; chances so far: feed 1936 s old (stale, not shown). Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.84.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.

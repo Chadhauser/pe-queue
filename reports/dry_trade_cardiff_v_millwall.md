@@ -14,7 +14,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Cardiff 18% v 18%, draw 28% v 27%, Millwall 54% v 55%; over 1.5 goals 78% v 82%
 **Form:** Cardiff 10 points from last 6, scoring 2.0 and conceding 2.0 a game; Millwall 6 points, 1.2 and 1.3. Rating gap +65 to Cardiff. Rest 7 v 7 days.
 **Our expected goals:** Cardiff 0.00, Millwall 0.00 (score 0-1; the market's prices summed to 1.38 and 0.86 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Cardiff 1.74, Millwall 1.38, total 3.12 (ratings to 2026-12-23, 13+ games each); rest of game from minute 59: 1.28; chances so far 0.57-1.43 (on target 2-5, shots 6-8, Sofascore, 173 s old, its minute 55); running total 3.29. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.60.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
