@@ -20,6 +20,8 @@ Goal signal used: v2 (leak-free readings from each923/v2p), with the old signal 
   - Said plainly: we get in front by **not trading** (C) or by trading far fewer (B, our fair price). Those plans lose for the crowd (-1.3 to -2.3 per 100), so skipping them is the gain. That is not yet money of our own.
 - **Crowd in front nowhere clear of luck.** A (timing) was behind on 4 plans, inside luck: Under 2.5 at 25, Under 2.5 at 30 stop, back the draw with the favourite one down at half-time, and the newsletter plan's B version.
 
+**Newest days (added 11:00 UK, after the table): 15-16 Dec, 103 more games, OLD signal only (no v2 readings exist for those days).** On the newsletter plan the crowd made +12.05 points on 23 bets; ours A made -0.57 on 14. Over all 23 days ours' lead falls from +2.2 to **+0.4 per 100 games = no difference**. So on the newest days the crowd was in front. Tried: A timing by the old signal. Became: the lead is gone. Today's Kilmarnock "Ours" line stays as written before kick-off and is judged with its own record. The nightly re-measure now uses all days.
+
 **Who pays:** for ours to beat the crowd, the crowd has to enter at the fixed minute whatever the game says. On the first-half-goal plan they take 2.00 at 25' in games v2 already reads as quiet. We get in earlier, at 1.89, only in the games v2 reads as live. Their entries win 49%, ours 58%.
 
 ## The numbers (14 Nov-14 Dec unlocked tape)
