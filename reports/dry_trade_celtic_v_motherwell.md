@@ -5,32 +5,36 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (15:33 UK):** Celtic 0 Motherwell 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.93-0.21. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (15:36 UK):** Celtic 0 Motherwell 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.03-0.24. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:34 UK, minute 34)
+**Score:** Celtic 0 Motherwell 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 47 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 2055 seconds old); the price says 34% for the next 10 minutes.
+**Fair price v market:** Celtic 72% v 76%, draw 20% v 17%, Motherwell 8% v 7%; over 0.5 goals 89% v 94%
+**Form:** Celtic 15 points from last 6, scoring 2.8 and conceding 1.0 a game; Motherwell 7 points, 1.2 and 1.2. Rating gap +316 to Celtic. Rest 6 v 7 days.
+**Our expected goals:** Celtic 0.00, Motherwell 0.00 (score 0-0; the market's prices summed to 1.00 and 0.23 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Celtic 2.64, Motherwell 1.11, total 3.74 (ratings to 2026-12-23, 612+ games each); rest of game from minute 34: 2.59; chances so far 0.57-0.29 (on target 2-1, shots 7-4, Sofascore, 17 s old, its minute 36); running total 3.45. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.71.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£0.84 a minute over the last 5 (3 ticks, 19.00 to 17.50); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£2.94. Break-even: the no-goal side if a goal comes less than 14 in 100 in 10 minutes, the goal side if more than 24 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.77 a minute over the last 5 (5 ticks, 4.10 to 3.80); a goal would have cost -£38.29. The goal side lost £0.22 a minute in drift; a goal would have paid +£12.36. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 15 in 100.
+- the draw (back it / lay it): no goal paid -£0.17 a minute over the last 5 (-1 ticks, 5.90 to 6.00); a goal would have cost -£28.59 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than never.
+- In plain words: the no-goal side pays if a goal comes less than 14 times in 100; the market says 34%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 28' ? v 34% (0-0); 30' ? v 34%; 31' ? v 34%; 32' ? v 33%; 32' ? v 35%
+- EACH GAME 923 (trade model, paper, on watch): 910 reading 48 s old.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2057 s old, must be under 180 s) (rule 38).
+- The less obvious markets feed is late (37 s old): not shown, do nothing on it.
+  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 34 open, 14 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+- 910 READINGS: no reading (last one 51 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (last one 34 s old, limit 30 s).
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (15:29 UK, minute 28)
 **Score:** Celtic 0 Motherwell 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 40 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 1756 seconds old); the price says 34% for the next 10 minutes.
-**Fair price v market:** Celtic 74% v 75%, draw 19% v 17%, Motherwell 8% v 8%; over 0.5 goals 91% v 95%
-**Form:** Celtic 15 points from last 6, scoring 2.8 and conceding 1.0 a game; Motherwell 7 points, 1.2 and 1.2. Rating gap +316 to Celtic. Rest 6 v 7 days.
-**Our expected goals:** Celtic 0.00, Motherwell 0.00 (score 0-0; the market's prices summed to 0.82 and 0.19 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Celtic 2.64, Motherwell 1.11, total 3.74 (ratings to 2026-12-23, 612+ games each); rest of game from minute 31: 2.70; chances so far: feed 244 s old (stale, not shown). Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.71.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.03 a minute over the last 5 (3 ticks, 21.00 to 19.00); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£2.94. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than always.
-- under 1.5 / over 1.5 goals: no goal paid +£0.72 a minute over the last 5 (3 ticks, 4.40 to 4.10); a goal would have cost -£38.42. The goal side lost £0.22 a minute in drift; a goal would have paid +£11.56. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than 16 in 100.
-- the draw (back it / lay it): no goal paid +£1.49 a minute over the last 5 (5 ticks, 6.80 to 5.90); a goal would have cost -£26.27 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than 17 times in 100; the market says 34%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 23' ? v 31% (0-0); 24' ? v 32%; 25' ? v 32%; 26' ? v 33%; 27' ? v 33%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 30 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1758 s old, must be under 180 s) (rule 38).
-- The less obvious markets feed is late (47 s old): not shown, do nothing on it.
-  - Recording: all 48 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 34 open, 14 suspended now). Not recordable in play (13, Betfair closes them at kick-off): Cards Over/Under 2.5, Cards Over/Under 3.5, Cards Over/Under 4.5, Cards Over/Under 5.5, Cards Sending Off?, Corners Over/Under 10.5, Corners Over/Under 11.5, Corners Over/Under 8.5, Corners Over/Under 9.5, Player Shown a Card, Player To Score, Player To Score 2 Goals or More, Player To Score a Hat-trick?. Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-- 910 READINGS: no reading (last one 20 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): goal in the next 10 min 12%, level with the price's - (old signal 12%); next 5 min 6% v the price's -. Inputs held 70/190, read 14 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (15:23 UK, minute 23)
 **Score:** Celtic 0 Motherwell 0 (confirmed by Betfair's Correct Score and its goal-line markets)

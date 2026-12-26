@@ -5,29 +5,34 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (15:32 UK):** Bradford 0 Stockport 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.35-0.43. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-1 (+1 side unknown), it is 0-2; SCORE WAS WRONG HERE: readings and shadow trades from minute 25 to 27 are void. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (15:35 UK):** Bradford 0 Stockport 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.38-0.48. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-1 (+1 side unknown), it is 0-2; SCORE WAS WRONG HERE: readings and shadow trades from minute 25 to 27 are void. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:33 UK, minute 32)
+**Score:** Bradford 0 Stockport 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 34 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 2028 seconds old); the price says 25% for the next 10 minutes.
+**Fair price v market:** Bradford 3% v 2%, draw 7% v 7%, Stockport 90% v 90%; over 2.5 goals 92% v 85%
+**Form:** Bradford 12 points from last 6, scoring 1.8 and conceding 1.0 a game; Stockport 13 points, 2.0 and 0.7. Rating gap +28 to Bradford. Rest 7 v 7 days.
+**Our expected goals:** Bradford 0.00, Stockport 0.00 (score 0-2; the market's prices summed to 0.37 and 0.46 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Bradford 1.15, Stockport 1.29, total 2.44 (ratings to 2026-12-23, 59+ games each); rest of game from minute 33: 1.71; chances so far 0.00-0.57 (on target 0-2, shots 0-3, Sofascore, 140 s old, its minute 29); running total 2.28. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.73.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£1.03 a minute over the last 5 (4 ticks, 8.40 to 7.60); a goal would have cost -£50.00. The goal side lost £0.34 a minute in drift; a goal would have paid +£6.86. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 33 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£0.65 a minute over the last 5 (8 ticks, 2.56 to 2.40); a goal would have cost -£33.16. The goal side lost £0.98 a minute in drift; a goal would have paid +£19.52. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than 34 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 17 times in 100; the market says 25%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 28' ? v 25% (0-2); 29' ? v 25%; 30' ? v 25%; 31' ? v 25%
+- EACH GAME 923 (trade model, paper, on watch): 910 reading 35 s old.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2029 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 50 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 44 s old).
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; SCORE CORRECTED from Betfair's Correct Score: Bradford 0-2 Stockport (we showed 0-1 (+1 side unknown)); SCORE WAS WRONG HERE: readings and shadow trades from minute 25 to 27 are void (15:28 UK, minute 27)
 **Score:** Bradford 0 Stockport 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 35 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 1713 seconds old); the price says 25% for the next 10 minutes.
-**Fair price v market:** Bradford 3% v 2%, draw 7% v 8%, Stockport 90% v 89%; over 2.5 goals 94% v 88%
-**Form:** Bradford 12 points from last 6, scoring 1.8 and conceding 1.0 a game; Stockport 13 points, 2.0 and 0.7. Rating gap +28 to Bradford. Rest 7 v 7 days.
-**Our expected goals:** Bradford 0.00, Stockport 0.00 (score 0-2; the market's prices summed to 0.30 and 0.35 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Bradford 1.15, Stockport 1.29, total 2.44 (ratings to 2026-12-23, 59+ games each); rest of game from minute 29: 1.80; chances so far: feed 300 s old (stale, not shown). Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.73.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid -£6.77 a minute over the last 5 (-64 ticks, 2.78 to 8.60); a goal would have cost -£50.00. The goal side made £3.78 a minute in drift; a goal would have paid +£28.42. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 3.5 / over 3.5 goals: no goal paid -£3.97 a minute over the last 5 (-73 ticks, 1.58 to 2.62); a goal would have cost -£40.81. The goal side made £7.07 a minute in drift; a goal would have paid +£73.07. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 25%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 25' ? v 25% (0-1) goal pending; 26' ? v 25% goal pending
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 38 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1714 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 26 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 45 s old).
 
 **SCORE WAS WRONG HERE: readings and shadow trades from minute 25 to 27 are void** (we showed 0-1 (+1 side unknown); Betfair's Correct Score says 0-2)
 ### WHAT CHANGED: GOAL 2: Bradford 0-1 Stockport (pending Betfair settlement) (15:25 UK, minute 25)
