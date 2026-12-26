@@ -5,32 +5,35 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (13:07 UK):** Hebburn Town 0 South Shields 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.37-0.78. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.70.**
+**Bottom line (13:09 UK):** Hebburn Town 0 South Shields 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.39-0.82. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.70.**
 
-### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (13:03 UK, minute 33)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:08 UK, minute 38)
 **Score:** Hebburn Town 0 South Shields 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 24% goal in 10 min (17 s old, v2 inputs 143/190); break-even under 22% / over 23%; fair Over 1.5 88% v market 89%; score 0-1 (Betfair's goal lines + Correct Score), 33'. Did: no action since the last entry. Game +£0.00, day (all games) +£1.70.
-**Goal signal:** no fresh reading for this game (newest 224 seconds old); the price says 28% for the next 10 minutes.
-**Fair price v market:** Hebburn Town 5% v 5%, draw 14% v 14%, South Shields 81% v 80%; over 1.5 goals 87% v 89%
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 23% goal in 10 min (24 s old, v2 inputs 142/190); break-even under 22% / over 20%; fair Over 1.5 86% v market 87%; score 0-1 (Betfair's goal lines + Correct Score), 38'. Did: no action since the last entry. Game +£0.00, day (all games) +£1.70.
+**Goal signal:** no fresh reading for this game (newest 386 seconds old); the price says 37% for the next 10 minutes.
+**Fair price v market:** Hebburn Town 5% v 5%, draw 14% v 14%, South Shields 81% v 81%; over 1.5 goals 84% v 87%
 **Form:** the form book has no row for this game
-**Our expected goals:** Hebburn Town 0.00, South Shields 0.00 (score 0-1; the market's prices summed to 0.32 and 0.67 over the same minutes)
+**Our expected goals:** Hebburn Town 0.00, South Shields 0.00 (score 0-1; the market's prices summed to 0.38 and 0.80 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.24.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.43 a minute over the last 5 (4 ticks, 11.00 to 9.60); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£5.88. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 23 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.01 a minute over the last 5 (9 ticks, 3.20 to 2.90); a goal would have cost -£33.33. The goal side lost £0.57 a minute in drift; a goal would have paid +£15.04. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 22 times in 100; the market says 28%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 29' 21% v 27% (0-1); 32' ? v 28%
-- EACH GAME 923 (trade model, paper, on watch): no reading (36 s old).
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (224 s old, must be under 180 s) (rule 38).
+- under 1.5 / over 1.5 goals: no goal paid +£1.40 a minute over the last 5 (6 ticks, 9.60 to 8.40); a goal would have cost -£50.00. The goal side lost £0.17 a minute in drift; a goal would have paid +£6.86. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 20 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.90 a minute over the last 5 (12 ticks, 2.86 to 2.62); a goal would have cost -£32.98. The goal side lost £0.48 a minute in drift; a goal would have paid +£17.74. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 21 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 22 times in 100; the market says 37%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 33' ? v 28% (0-1); 34' ? v 28%; 35' ? v 37%; 36' ? v 37%; 37' ? v 37%
+- EACH GAME 923 (trade model, paper, on watch): no reading (45 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (387 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 19%, BELOW the honest price's 29% (score feed 43 s old, stream 5 s old).
-- OTHER MARKETS (910): goal in 5 min 14% v the price's 15%; Over 4.5 drifted 2 ticks in 2 min; near line Over 1.5 +0 ticks; money 0.1x this game's normal over 5 min; correct score 0-1 -1 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 24%, BELOW the price's 29% (old signal 21%); next 5 min 12% v the price's 15%. Inputs held 143/190, read 19 s ago.
+- 910 READINGS: no reading (last one 16 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): goal in the next 10 min 23%, level with the price's 21% (old signal 15%); next 5 min 11% v the price's 16%. Inputs held 142/190, read 17 s ago.
 - (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (13:03 UK, minute 33)
+**Score:** Hebburn Town 0 South Shields 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 24% goal in 10 min (17 s old, v2 inputs 143/190); break-even under 22% / over 23%; fair Over 1.5 88% v market 89%; score 0-1 (Betfair's goal lines + Correct Score), 33'. Did: no action since the last entry. Game +£0.00, day (all games) +£1.70.
+**Goal signal:** no fresh reading for this game (newest 224 seconds old); the price says 28% for the next 10 minutes.
 
 ### WHAT CHANGED: BOTH WAYS no reading -> no trade: the price is fair (13:02 UK, minute 29)
 **Score:** Hebburn Town 0 South Shields 1 (confirmed by Betfair's Correct Score and its goal-line markets)
