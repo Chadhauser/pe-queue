@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-26 04:28 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-26 07:43 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **M765-FB1**: £0 a month at £50 a bet, £0 uncapped; 9 of 100 forward paper orders, too early to read. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -237,3 +237,5 @@ one real bet session ended 2026-11-30 14:48 exit 0
 924 06:26 UTC 25 Dec: read-only look at why the tape lock refuses the website keyword files (reports/lock_924.md); nothing changed
 925 16:44 UTC 25 Dec: Boxing Day: every game dry-traded on paper as Peter would, Hull v Liverpool is his by hand at £2 with alerts for that game only; card rewritten; session alive: 1 | REAL_MONEY_OFF present: yes
 925 done: Boxing Day: every game with £2k+ (30-40 expected) traded on paper by the machine as Peter (box925, v2/old reading, £10, honest fills, own record), Hull v Liverpool one-game card at £2 with Hull-only alerts (tests 27/27 fake endpoint, none sent), result page writes itself Sat night (2026-12-25 17:06 UTC)
+926 08:18 UTC 26 Dec: can thin (about £2k) games pay: old trades split by money in the market and by division, at the stake the market would take; session alive: 1
+926 done: thin (<£2k) games pay only with the stats feed (+£9.51/+£7.36/+£5.11 a trade on 923 full/live/921, both halves; -£3.75 to -£6.23 without), capacity fits £50 worst case 80% of the time so rule-39 £10 always fits; NOT YET proven (one cell clears the 54-cut luck line), 923b 28 Dec; Boxing Day page gets the band/division split from split926.py at UK 00:00 (2026-12-26 08:29 UTC)
