@@ -14,7 +14,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Leicester 87% v 87%, draw 11% v 11%, AFC Wimbledon 1% v 1%; over 3.5 goals 53% v 62%
 **Form:** Leicester 10 points from last 6, scoring 1.0 and conceding 1.0 a game; AFC Wimbledon 7 points, 1.0 and 1.3. Rating gap +205 to Leicester. Rest 7 v 7 days.
 **Our expected goals:** Leicester 0.00, AFC Wimbledon 0.00 (score 2-1; the market's prices summed to 2.24 and 0.71 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Leicester 1.81, AFC Wimbledon 1.08, total 2.89 (ratings to 2026-12-23, 13+ games each); rest of game from minute 72: 0.76; chances so far: feed 430 s old (stale, not shown). Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.48.
 **What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.16; now no price if closed at the real price
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.

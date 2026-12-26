@@ -14,7 +14,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** West Ham 32% v 40%, draw 51% v 42%, Norwich 17% v 19%; over 2.5 goals 57% v 69%
 **Form:** West Ham 10 points from last 6, scoring 1.0 and conceding 0.7 a game; Norwich 8 points, 1.7 and 1.3. Rating gap +134 to West Ham. Rest 7 v 7 days.
 **Our expected goals:** West Ham 0.00, Norwich 0.00 (score 1-1; the market's prices summed to 1.48 and 0.91 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off West Ham 1.84, Norwich 1.36, total 3.20 (ratings to 2026-12-23, 13+ games each); rest of game from minute 70: 0.91; chances so far 1.43-0.29 (on target 5-1, shots 15-7, Sofascore, 103 s old, its minute 66); running total 2.64. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.93.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
