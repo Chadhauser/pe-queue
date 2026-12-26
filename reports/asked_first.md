@@ -1,5 +1,5 @@
 BROKEN NOW: season810 (last output 7 days ago (limit 1800 min))
-As of 26 Dec 04:02 UK. The asker checks 123 things every 5 min, plus 68 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
+As of 26 Dec 04:12 UK. The asker checks 123 things every 5 min, plus 68 it found itself (watch only). It checks output, not processes, and looks 3 hours ahead every 10 min.
 MEMORY today (UTC): lowest free seen 6.8 GB at 02:40Z; biggest process 2.5 GB (league.py) at 03:43Z; kills: 0 server-wide, 0 inside a capped box; swap 4.0 GB. Research is capped at 10 GB (order 741).
 LAST 24 H: 12 breakdowns (1 critical, 11 minor; 1 false alarms closed as idle). Minutes of data lost: Betfair stream 3, Betfair in-play tape 0, Smarkets 28, Matchbook 0, order book 0, live events 1, ESPN facts 0. Slowest fix: mbvol 2 h 55 min. Missed target: greycards (fixed after 110.3 min (target 60)); s755results (fixed after 77.5 min (target 60)); s755results (fixed after 72.8 min (target 60)); mbvol (fixed after 175.1 min (target 60)); xx_smarkets (first fix after 31.2 min (target 10)).
 TARGETS: critical (Betfair stream and in-play tape, Smarkets, Matchbook, order book, live events, ESPN, trial loop, settling) while events are on: checked every 60 s, noticed inside 5 min, first fix inside 10, two failed tries = a repair session at once in its own slot. Everything else: noticed 30, fixed 60. Idle now (nothing to record, not broken): afevents, brain_stats, espn, gs2, gs2b, gs3, lineups_out, tennisscore, v3_recorder, xgstats.
@@ -33,7 +33,7 @@ COULD NOT FIX
 NEXT 3 HOURS
 - football: 4 events start (first 04:30). Recorded now, of those inside each feed's window: fast stream 1/1; order book 1/1; extra market types 1/1
 - tennis: 7 events start (first 04:30). Recorded now, of those inside each feed's window: tennis prices 7/7
-- cricket: 1 events start (first 06:30). Recorded now, of those inside each feed's window: cricket prices 1/1
+- cricket: 2 events start (first 06:30). Recorded now, of those inside each feed's window: cricket prices 2/2
 - For information (they do not list every match): Smarkets 0/4; Matchbook 0/4; live facts 1/1
 - Next 3 hours all covered on our feeds: yes
 
@@ -48,5 +48,5 @@ FIRE DRILL 2026-W52 (three things frozen on purpose; targets critical: noticed 5
 - bookrec (critical): frozen 05:09:22, noticed +2.5 min, first fix +2.7 min, fixed +3.5 min: PASS
 - mbvol (minor): frozen 05:09:22, noticed +15.8 min, first fix +16.0 min, fixed +19.8 min: PASS
 
-Checks: database 83/100 connections, up since 25 Dec 06:00; disk 310 GB free; memory 9.5 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 03:31.
+Checks: database 84/100 connections, up since 25 Dec 06:00; disk 310 GB free; memory 10.9 GB free; clock synced yes (+0.5 s v Betfair); Betfair login 03:31.
 Watchman/breaks lines read this pass: 7; open; checked; ack; open; ack; checked; checked
