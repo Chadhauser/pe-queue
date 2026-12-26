@@ -333,3 +333,4 @@
 - 2026-12-26T03:40Z stale: replay873led - heartbeat_led was 8962 min old (limit 60): stopped [none], restarted [FAILED]
 - 2026-12-26T04:40Z stale: replay873led - heartbeat_led was 9022 min old (limit 60): stopped [none], restarted [FAILED]
 - 2026-12-26T05:10Z stale: best921s1 - heartbeat was 91 min old (limit 90): stopped [none], restarted [FAILED]
+- 2026-12-26T05:40Z stale: replay873led - heartbeat_led was 9082 min old (limit 60): stopped [none], restarted [FAILED]
