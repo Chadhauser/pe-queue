@@ -5,32 +5,36 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (08:49 UK):** Malut United 0 Dewa United FC 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.26-0.36, the market's 0.23-0.31. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no trade: the price is fair. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£0.00.**
+**Bottom line (08:50 UK):** Malut United 0 Dewa United FC 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.27-0.38, the market's 0.25-0.33. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: goal side on. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£0.00.**
 
-### WHAT CHANGED: the state of the game is back: readings and shadows resume; AS PETER (925) stands aside: the goal signal has not yet seen the last goal (its reading is on the old score); BOTH WAYS goal side on -> no trade: the price is fair (08:45 UK, minute 14)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (08:50 UK, minute 19)
 **Score:** Malut United 0 Dewa United FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 17% goal in 10 min (13 s old, v2 inputs 126/190); break-even under ? / over ?; fair Over 1.5 93% v market 94%; score 0-1 (Betfair's goal lines + Correct Score), 14'. Did: no action since the last entry. Game +£0.00, day (all games) +£0.00.
-**Goal signal, next 10 minutes:** total high 30% (the price says 28%); Malut United normal 12% (price 12%); Dewa United FC normal 18% (price 15%). Reading 56 seconds old.
-**Fair price v market:** Malut United 12% v 10%, draw 18% v 18%, Dewa United FC 70% v 72%; over 1.5 goals 92% v 94%
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 24% goal in 10 min (8 s old, v2 inputs 143/190); break-even under ? / over ?; fair Over 1.5 93% v market 93%; score 0-1 (Betfair's goal lines + Correct Score), 19'. Did: no action since the last entry. Game +£0.00, day (all games) +£0.00.
+**Goal signal, next 10 minutes:** total normal 31% (the price says 28%); Malut United normal 13% (price 12%); Dewa United FC normal 17% (price 16%). Reading 90 seconds old.
+**Fair price v market:** Malut United 11% v 11%, draw 18% v 18%, Dewa United FC 70% v 72%; over 1.5 goals 90% v 93%
 **Form:** the form book has no row for this game
-**Our expected goals:** Malut United 0.19, Dewa United FC 0.27 (score 0-1; the market's prices summed to 0.16 and 0.22 over the same minutes)
+**Our expected goals:** Malut United 0.26, Dewa United FC 0.36 (score 0-1; the market's prices summed to 0.23 and 0.31 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.19.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£7.62 a minute over the last 5 (-51 ticks, 5.00 to 21.00); a goal would have cost -£50.00. The goal side made £1.74 a minute in drift; a goal would have paid +£12.74. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 2.5 / over 2.5 goals: no goal paid -£5.17 a minute over the last 5 (-62 ticks, 2.32 to 4.80); a goal would have cost -£44.48. The goal side made £3.77 a minute in drift; a goal would have paid +£33.43. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 28%; we say 30%. **NO TRADE: THE PRICE IS FAIR**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- EACH GAME 923 (trade model, paper, on watch): watching.
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 14 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 57 s old).
+- under 2.5 / over 2.5 goals: no goal paid +£1.87 a minute over the last 5 (8 ticks, 5.00 to 4.20); a goal would have cost -£33.87. The goal side made £4.79 a minute in drift; a goal would have paid +£40.83. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 28%; we say 31%. **NO TRADE: THE PRICE IS FAIR**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 14' 30% v 28% (0-1); 15' 22% v 28%; 17' 27% v 28%; 18' 30% v 29%; 19' 31% v 28%
+- EACH GAME 923 (trade model, paper, on watch): best lay Over 4.5 at 3.65 worth £+2.4 at £50 (trades above £8).
+- **WHAT TO WATCH NOW:** no lesson applies at this moment; watch the score, the clock and how fast the goals-line price moves. Facts: minute 19 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading NORMAL (goal signal, 90 s old).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 24%, level with the honest price's 23% (score feed 15 s old, stream 1 s old).
-- OTHER MARKETS (910): goal in 5 min 15% v the price's 13%; Over 4.5 shortened 42 ticks in 2 min; near line Over 1.5 +22 ticks; money 1.3x this game's normal over 5 min; correct score 0-1 +6 ticks. FAR LINE SIGN ON (Over shortened 2+ ticks in 2 min: on 14-19 Nov a goal came in 5 min 18% v 13.5% priced).
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 33%, ABOVE the honest price's 29% (score feed 36 s old, stream 0 s old).
+- OTHER MARKETS (910): goal in 5 min 14% v the price's 15%; Over 4.5 drifted 5 ticks in 2 min; near line Over 1.5 -1 ticks; money 1.7x this game's normal over 5 min; correct score 0-1 -4 ticks.
 - (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 17%, BELOW the price's 22% (old signal 23%); next 5 min 11% v the price's 11%. Inputs held 126/190, read 14 s ago.
+- GOAL SIGNAL v2 (921): goal in the next 10 min 24%, BELOW the price's 29% (old signal 31%); next 5 min 11% v the price's 15%. Inputs held 143/190, read 8 s ago.
 - (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; AS PETER (925) stands aside: the goal signal has not yet seen the last goal (its reading is on the old score); BOTH WAYS goal side on -> no trade: the price is fair (08:45 UK, minute 14)
+**Score:** Malut United 0 Dewa United FC 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 17% goal in 10 min (13 s old, v2 inputs 126/190); break-even under ? / over ?; fair Over 1.5 93% v market 94%; score 0-1 (Betfair's goal lines + Correct Score), 14'. Did: no action since the last entry. Game +£0.00, day (all games) +£0.00.
+**Goal signal, next 10 minutes:** total high 30% (the price says 28%); Malut United normal 12% (price 12%); Dewa United FC normal 18% (price 15%). Reading 56 seconds old.
 
 ### WHAT CHANGED: GOAL 1: Malut United 0-0 Dewa United FC (pending Betfair settlement) (08:45 UK, minute 13)
 **Score:** Malut United 0 Dewa United FC 0 (+1 goal, side not yet known) — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
