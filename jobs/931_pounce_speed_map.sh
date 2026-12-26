@@ -1,0 +1,32 @@
+#!/bin/bash
+# 931 (Sat 26 Dec 11:35 UTC): Peter: "We want to follow games but have enough plans in the back pocket that if we see something and can beat the market we pounce ... be faster than 99% of traders"
+B=/root/pe-builder
+cat >> $B/MUST_HAVES.md <<'EOF'
+
+49. FOLLOW THE GAME, POUNCE WHEN WE ARE FASTER (Peter, 26 Dec 2026). The trader follows every game live with a back pocket of ready plans, each tied to something it can SEE happen (a move in one market the others have not followed yet, a goal, a card, a penalty, a stoppage, the reading jumping). When one happens and the price has not caught up, it acts at once; when the price has already caught up, it does nothing. Speed is measured, not assumed: for each kind of event we know from the tape how many seconds the market takes to catch up and whether we get on inside that time after Betfair's bet delay. We pounce only where we are measured to be inside the window. Learning is by doing: every pounce and every miss on the live paper day is written down with how late we were, and the back pocket is re-ranked from that each night.
+EOF
+cat > $B/BRIEF_pounce931.md <<'EOF'
+Sat 26 Dec 2026 (Boxing Day), Peter Edwards' trading server. PAPER ONLY; nothing in /root/pe-real; never an order call. Read /root/pe-builder/MUST_HAVES.md (THE MAIN FUNCTION; rules 38, 39, 45-49), reports/best_921.md (stage 4: where the money is), reports/sig_910.md, reports/lazio_909.md, reports/review_920.md, reports/each_923.md first. Public repo; ten-day lock stands (unlocked tape days only; no ticket). The live paper day (925 runner), alert sender, racing dry run and the 930 session are RUNNING: do not touch them or their files. Stay light (nice -n 15; one day in memory at a time; stop a step if load is over 40 or free memory under 2 GB). First answer inside 60 minutes; whole job under 2.5 hours. Write reports/pounce_931.md FIRST.
+PETER, 11:30 UK: "We want to follow games but have enough plans in the back pocket that if we see something and can beat the market we pounce it's as simple as that you can't test that you just have to learn that and be faster than 99% of traders".
+MY ANSWER TO HIM (build to this): yes to the shape; but speed is the most testable thing we hold, because the tape is every second. Racing place lag is already exactly this (act 0.08 s after the win price moves, the place price lags). In football we have been on the WRONG side of speed (920: 6 of 32 losing Unders were matched within 36 s of a goal by faster money). So measure where we are fast and where we are slow, and pounce only where fast.
+DO, from the one-second tape (unlocked days), football first, then racing in one table for comparison:
+ 1. THE SPEED MAP. For each kind of thing the machine can see: (a) a sharp move in one market (match odds, each goal line, correct score, next goal, half-time lines) not yet followed by the related markets; (b) goal (Betfair suspension + score); (c) red card; (d) penalty/VAR stoppage (suspension with no goal yet); (e) goal signal v2 jumping; (f) kick-off, half-time and full-time re-opens; (g) a market going thin or one-sided. For each: how many seconds until each related market has moved 50% and 90% of the way to where it settles 2 minutes later; how much money was on offer at the stale price at +1 s, +2 s, +5 s (after Betfair's in-play delay for that market), +10 s, +30 s; and what a £50-worst-case trade taken at each of those moments made after 2% commission, both halves of the days. Say for each kind: FAST ENOUGH (we get on with money left), TOO SLOW (gone inside the delay), or NOTHING THERE.
+ 2. OUR OWN LATENCY, measured not assumed: from the recorders' own timestamps, how late our tape is against Betfair's publish time, how long a decision takes, and so the earliest second we could really act. Use that, not zero.
+ 3. THE BACK POCKET. From 1 and 2, the list of ready plans in one line each: SEE this -> DO that at this price or better -> OUT when -> worst case; only the FAST ENOUGH ones; ranked by pounds a game-day. Include the cross-market lag ones even if small. Freeze the list (hash) before any check-day number is read for a plan; choose on 14 Nov-4 Dec, check on 5-14 Dec.
+ 4. LIVE TONIGHT IF IT HOLDS: add the back pocket to paper as its own record ("Pounce 931", WATCH, rule 39 stakes) WITHOUT touching the 925 runner: its own small watcher reading the live recorder files read-only, starting with games still to kick off (20:00 Newcastle v Man City at least). Every pounce and every miss logged with how many seconds late we were (rule 49). If adding a live watcher today is any risk to the running day, do not: settle tonight's games from the tape after midnight instead, and say which.
+ 5. LEARNING LOOP: nightly job that re-measures the map on each day leaving the lock and re-ranks the back pocket; register with the mechanic.
+ 6. Say plainly where we are NOT fast and never will be from this server (things seen first by people at the ground or on faster pictures), so we stop taking the slow side of those: list which current paper trades were on the slow side and what stopping them would have saved (from 920's trades).
+REPORT reports/pounce_931.md, phone length, bottom line first, numbers straight, no loser bare. Commit and push the report yourself (git add, commit, pull --no-rebase --no-edit, push) when the speed map is done and again at the end. Append "931 done: <one line>" to /root/pe-queue/reports/running_now.md and push.
+EOF
+cat > $B/run_pounce931.sh <<'RS'
+#!/bin/bash
+CL=$(cat /root/pe-watchman/claude_path); ts=$(date -u +%F_%H%M); cd /root/pe-trader
+timeout -k 60 14400 "$CL" -p "$(cat /root/pe-builder/BRIEF_pounce931.md)" --allowedTools "Bash,Read,Write,Edit,Glob,Grep" --max-turns 450 --output-format text > /root/pe-builder/runs/${ts}_pounce931.log 2>&1
+echo "pounce931 session ended $(date -u '+%F %H:%M') exit $?" >> /root/pe-builder/sessions.log
+RS
+chmod +x $B/run_pounce931.sh
+nohup setsid $B/run_pounce931.sh >/dev/null 2>&1 </dev/null &
+sleep 100
+[ "$(pgrep -fc 'run_pounce931.sh')" = 0 ] && { nohup setsid $B/run_pounce931.sh >/dev/null 2>&1 </dev/null & }
+sleep 10
+echo "931 $(date -u '+%H:%M UTC %d %b'): speed map (how many seconds the market takes to catch up after each thing we can see, and whether we get on) and the back pocket of ready plans, live on paper tonight if it holds (rule 49); session alive: $(pgrep -fc 'run_pounce931.sh')" >> /root/pe-queue/reports/running_now.md
