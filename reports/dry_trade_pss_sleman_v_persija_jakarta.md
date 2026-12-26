@@ -5,34 +5,41 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (12:23 UK):** PSS Sleman 0 Persija Jakarta 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.00-0.00, the market's 0.20-0.54. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 63% against the market's 84%). **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.56.**
+**Bottom line (12:24 UK):** PSS Sleman 0 Persija Jakarta 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.00-0.00, the market's 0.21-0.57. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 72 seconds). **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.56.**
 
-### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 63% against the market's 84%; AS PETER (925) stands aside: we have lost the state of this game (12:23 UK, minute 23)
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: Betfair's Correct Score has disagreed with our score for 72 seconds; AS PETER (925) stands aside: we have lost the state of this game (12:24 UK, minute 25)
 **Score:** PSS Sleman 0 Persija Jakarta 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
-**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 28% goal in 10 min (14 s old, v2 inputs 139/190); break-even under 30% / over 35%; fair Over 0.5 92% v market 93%; score 0-0 (Betfair's goal lines + Correct Score), 23'. Did: no action since the last entry. Game +£0.00, day (all games) +£1.56.
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 63% against the market's 84%).
-**Goal signal:** no fresh reading for this game (newest 388 seconds old); the price says 30% for the next 10 minutes.
-**Fair price v market:** PSS Sleman 13% v 10%, draw 23% v 20%, Persija Jakarta 63% v 84%; over 0.5 goals 90% v 93%
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 has no fair price for the next goal line; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£1.56.
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (Betfair's Correct Score has disagreed with our score for 72 seconds).
+**Goal signal:** no fresh reading for this game (newest 350 seconds old); the price says 30% for the next 10 minutes.
+**Fair price v market:** PSS Sleman 13% v 11%, draw 24% v 18%, Persija Jakarta 63% v 72%; over 0.5 goals 90% v 93%
 **Form:** the form book has no row for this game
-**Our expected goals:** PSS Sleman 0.00, Persija Jakarta 0.00 (score 0-0; the market's prices summed to 0.20 and 0.54 over the same minutes)
+**Our expected goals:** PSS Sleman 0.00, Persija Jakarta 0.00 (score 0-0; the market's prices summed to 0.21 and 0.57 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.33.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£2.18 a minute over the last 5 (6 ticks, 16.50 to 13.50); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£3.43. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 35 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.79 a minute over the last 5 (11 ticks, 4.20 to 3.55); a goal would have cost -£34.44. The goal side lost £0.56 a minute in drift; a goal would have paid +£11.24. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 33 in 100.
-- the draw (back it / lay it): no goal paid +£0.59 a minute over the last 5 (3 ticks, 5.30 to 5.00); a goal would have cost +£19.90 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than always in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than 30 times in 100; the market says 28%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 20' ? v 28% (0-0); 20' ? v 28%; 21' ? v 28%; 22' ? v 29%; 23' ? v 28%
-- EACH GAME 923 (trade model, paper, on watch): best back Under 4.5 at 1.11 worth £+0.9 at £50 (trades above £8).
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 23 (Betfair clock, now); reading HIGH (goal signal, 388 s old). NO TRADE: missing the score (a goal's side not yet confirmed), the goal reading (388 s old, must be under 180 s).
+- no live line
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 24' ? v 30% (0-0) goal pending
+- EACH GAME 923 (trade model, paper, on watch): watching.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 25 (Betfair clock, now); reading HIGH (goal signal, 350 s old). NO TRADE: missing the score (a goal's side not yet confirmed), the goal reading (350 s old, must be under 180 s).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 28%, level with the honest price's 29% (score feed 26 s old, stream 18 s old).
-- OTHER MARKETS (910): goal in 5 min 14% v the price's 15%; Over 4.5 drifted 3 ticks in 2 min; near line Over 0.5 -1 ticks; money 0.6x this game's normal over 5 min; correct score 0-0 -1 ticks.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 26%, level with the honest price's 29% (score feed 38 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 16% v the price's 16%; Over 4.5 shortened 32 ticks in 2 min; near line Over 1.5 +30 ticks; money 0.6x this game's normal over 5 min; correct score 0-0 +0 ticks. FAR LINE SIGN ON (Over shortened 2+ ticks in 2 min: on 14-19 Nov a goal came in 5 min 18% v 13.5% priced).
 - (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 28%, level with the price's 28% (old signal 28%); next 5 min 12% v the price's 15%. Inputs held 139/190, read 16 s ago.
+- GOAL SIGNAL v2 (921): goal in the next 10 min 26%, level with the price's 29% (old signal 30%); next 5 min 13% v the price's 16%. Inputs held 118/190, read 10 s ago.
 - (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: the state of the game is back: readings and shadows resume; AS PETER (925) stands aside: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles) (12:24 UK, minute 24)
+**Score:** PSS Sleman 0 Persija Jakarta 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 has no fair price for the next goal line; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£1.56.
+**Goal signal:** no fresh reading for this game (newest 307 seconds old); the price says 30% for the next 10 minutes.
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the away is 63% against the market's 84%; AS PETER (925) stands aside: we have lost the state of this game (12:23 UK, minute 23)
+**Score:** PSS Sleman 0 Persija Jakarta 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 28% goal in 10 min (14 s old, v2 inputs 139/190); break-even under 30% / over 35%; fair Over 0.5 92% v market 93%; score 0-0 (Betfair's goal lines + Correct Score), 23'. Did: no action since the last entry. Game +£0.00, day (all games) +£1.56.
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the away is 63% against the market's 84%).
 
 ### WHAT CHANGED: BOTH WAYS no trade: the price is fair -> no reading (12:19 UK, minute 20)
 **Score:** PSS Sleman 0 Persija Jakarta 0 (confirmed by Betfair's Correct Score and its goal-line markets)
