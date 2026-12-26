@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-26 10:02 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-26 11:05 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **M765-FB1**: £0 a month at £50 a bet, £0 uncapped; 9 of 100 forward paper orders, too early to read. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -243,3 +243,5 @@ one real bet session ended 2026-11-30 14:48 exit 0
 928 10:20 UTC 26 Dec: crowd version v ours (rule 48): each known plan run as written and with our reading, price and game choice, side by side on old games and on today's late games; starts when 927's first card is out; waiting or alive: 1
 927 done: Plan Card out 10:27 UK, 30 games 0 plans (none clears luck both periods), newsletter Kilmarnock plan -4.8/100 on ours v their +8.4; result page + daily card on cron (stale:plans927)
 928 done: crowd v ours on 927's 15 plans + the newsletter's, tape 14 Nov-14 Dec (honest fills, golden 20/20): ours ahead clear of luck on 3 losing plans by skipping them; Kilmarnock FH-goal plan ours (timing by v2) +2.2/100 games ahead, inside luck; £0 staked today; Ours lines in plans_today_ours.md; nightly result + tape settle registered (stale:ours928).
+930 11:22 UTC 26 Dec: racing readiness check now, first racing hour and hourly lines to reports/racing_boxing.md, 12:30 football pick-up check; session alive: 1 | REAL_MONEY_OFF present: yes
+930 11:28 UK: READY: 77 UK/IE races 11:15-17:30, recorders/paper traders/DRY intake (a3b2995c, ec0b5e81, dry, tripwire on) alive, Lingfield 11:15 ran through (3 signals, 0 paper bets, 1 would place), 0 order calls, REAL_MONEY_OFF present
