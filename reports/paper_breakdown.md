@@ -1,4 +1,4 @@
-# Paper record: trades against bets - Sat 26 Dec 2026 07:00 UK
+# Paper record: trades against bets - Sat 26 Dec 2026 07:31 UK
 
 **Headline (the only one): Each distinct bet once, no limits (every paper order, trades and bets, the same bet from several ways counted once, no bank limits): today £0.00 on 0 settled, £0 staked (- per £100), 0 open; since the wide book's restart (07 Dec 2026 19:50 UK) -£12,192.34 on 5,069 settled, £159,021 staked (-7.7 per £100). [790: a total of 156 losing rules, not one rule: 144 have a clinic row (reports/clinic_779.md), 12 clinic pending, due 19 Dec 2026 (the nightly clinic takes each at 100 settled or 5 days)]**
 
