@@ -5,30 +5,36 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:28 UK):** QPR 0 Bristol City 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.67-0.81. The live trader: 2 positions on this game (0 counted, the rest watching only), -£17.82 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:31 UK):** QPR 0 Bristol City 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.75-0.85. The live trader: 2 positions on this game (0 counted, the rest watching only), -£21.46 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:29 UK, minute 75)
+**Score:** QPR 0 Bristol City 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 37 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 1536 seconds old); the price says 29% for the next 10 minutes.
+**Fair price v market:** QPR 28% v 28%, draw 60% v 57%, Bristol City 12% v 15%; over 0.5 goals 44% v 49%
+**Form:** QPR 5 points from last 6, scoring 1.0 and conceding 1.3 a game; Bristol City 1 points, 0.7 and 2.5. Rating gap +151 to QPR. Rest 7 v 7 days.
+**Our expected goals:** QPR 0.00, Bristol City 0.00 (score 0-0; the market's prices summed to 1.73 and 0.84 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off QPR 1.76, Bristol City 1.40, total 3.16 (ratings to 2026-12-23, 519+ games each); rest of game from minute 75: 0.73; chances so far 0.57-0.86 (on target 2-3, shots 9-14, Sofascore, 85 s old, its minute 74); running total 2.16. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.89.
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.21; now -£10.17 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.21; now -£10.17 if closed at the real price
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£2.44 a minute over the last 5 (26 ticks, 2.46 to 1.97); a goal would have cost -£50.00. The goal side lost £1.67 a minute in drift; a goal would have paid +£34.30. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 33 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.92 a minute over the last 5 (11 ticks, 1.28 to 1.17); a goal would have cost -£17.51. The goal side lost £3.51 a minute in drift; a goal would have paid +£66.29. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 35 in 100.
+- the draw (back it / lay it): no goal paid +£1.56 a minute over the last 5 (26 ticks, 2.04 to 1.76); a goal would have cost -£36.60 (reopened price from our fair price). The goal side lost £1.54 a minute in drift; a goal would have paid +£36.00. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 33 times in 100; the market says 29%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 70' ? v 31% (0-0); 72' ? v 30%; 73' ? v 30%
+- EACH GAME 923 (trade model, paper, on watch): no reading (58 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1540 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 45 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): goal in the next 10 min 7%, level with the price's - (old signal 10%); next 5 min 5% v the price's -. Inputs held 81/190, read 17 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:24 UK, minute 69)
 **Score:** QPR 0 Bristol City 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 41 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 1459 seconds old); the price says 30% for the next 10 minutes.
-**Fair price v market:** QPR 33% v 35%, draw 53% v 49%, Bristol City 14% v 15%; over 0.5 goals 53% v 59%
-**Form:** QPR 5 points from last 6, scoring 1.0 and conceding 1.3 a game; Bristol City 1 points, 0.7 and 2.5. Rating gap +151 to QPR. Rest 7 v 7 days.
-**Our expected goals:** QPR 0.00, Bristol City 0.00 (score 0-0; the market's prices summed to 1.57 and 0.76 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off QPR 1.76, Bristol City 1.40, total 3.16 (ratings to 2026-12-23, 519+ games each); rest of game from minute 72: 0.83; chances so far 0.57-0.86 (on target 2-3, shots 9-15, Sofascore, 59 s old, its minute 72); running total 2.27. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.89.
-**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.21; now -£7.21 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.21; now -£7.21 if closed at the real price
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£2.26 a minute over the last 5 (26 ticks, 3.10 to 2.52); a goal would have cost -£50.00. The goal side lost £1.13 a minute in drift; a goal would have paid +£24.01. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 32 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.90 a minute over the last 5 (12 ticks, 1.43 to 1.31); a goal would have cost -£21.63. The goal side lost £2.27 a minute in drift; a goal would have paid +£50.17. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 31 in 100.
-- the draw (back it / lay it): no goal paid +£0.92 a minute over the last 5 (10 ticks, 2.32 to 2.12); a goal would have cost -£32.71 (reopened price from our fair price). The goal side lost £0.95 a minute in drift; a goal would have paid +£32.20. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 23 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 31 times in 100; the market says 30%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 63' ? v 30% (0-0); 64' ? v 31%; 66' ? v 30%; 67' ? v 29%; 68' ? v 30%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 44 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1461 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 33 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 41 s old).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:18 UK, minute 63)
 **Score:** QPR 0 Bristol City 0 (confirmed by Betfair's Correct Score and its goal-line markets)

@@ -5,29 +5,34 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:27 UK):** Stoke 1 Wrexham 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.24-0.75. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-2 (+1 side unknown), it is 1-2; SCORE WAS WRONG HERE: readings and shadow trades from minute 63 to 64 are void. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:32 UK):** Stoke 1 Wrexham 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.32-0.80. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-2 (+1 side unknown), it is 1-2; SCORE WAS WRONG HERE: readings and shadow trades from minute 63 to 64 are void. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:30 UK, minute 75)
+**Score:** Stoke 1 Wrexham 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 41 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 1616 seconds old); the price says 29% for the next 10 minutes.
+**Fair price v market:** Stoke 3% v 6%, draw 19% v 25%, Wrexham 77% v 69%; over 3.5 goals 37% v 48%
+**Form:** Stoke 10 points from last 6, scoring 1.2 and conceding 1.2 a game; Wrexham 11 points, 1.2 and 0.7. Rating gap +44 to Stoke. Rest 7 v 7 days.
+**Our expected goals:** Stoke 0.00, Wrexham 0.00 (score 1-2; the market's prices summed to 1.32 and 0.80 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Stoke 1.39, Wrexham 1.01, total 2.40 (ratings to 2026-12-23, 59+ games each); rest of game from minute 74: 0.58; chances so far: feed 952 s old (stale, not shown). Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.22.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid +£1.56 a minute over the last 5 (18 ticks, 2.26 to 1.95); a goal would have cost -£50.00. The goal side lost £1.25 a minute in drift; a goal would have paid +£40.18. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 24 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£0.51 a minute over the last 5 (6 ticks, 1.22 to 1.16); a goal would have cost -£18.72. The goal side lost £2.50 a minute in drift; a goal would have paid +£85.28. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 24 times in 100; the market says 29%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 69' ? v 28% (1-2); 71' ? v 29%; 73' ? v 29%; 74' ? v 29%
+- EACH GAME 923 (trade model, paper, on watch): no reading (47 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1620 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 32 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (last one 49 s old, limit 30 s).
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:25 UK, minute 69)
 **Score:** Stoke 1 Wrexham 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 33 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 1577 seconds old); the price says 28% for the next 10 minutes.
-**Fair price v market:** Stoke 5% v 8%, draw 22% v 26%, Wrexham 73% v 66%; over 3.5 goals 44% v 55%
-**Form:** Stoke 10 points from last 6, scoring 1.2 and conceding 1.2 a game; Wrexham 11 points, 1.2 and 0.7. Rating gap +44 to Stoke. Rest 7 v 7 days.
-**Our expected goals:** Stoke 0.00, Wrexham 0.00 (score 1-2; the market's prices summed to 1.20 and 0.73 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Stoke 1.39, Wrexham 1.01, total 2.40 (ratings to 2026-12-23, 59+ games each); rest of game from minute 69: 0.71; chances so far: feed 657 s old (stale, not shown). Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.22.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid +£2.86 a minute over the last 5 (33 ticks, 2.92 to 2.26); a goal would have cost -£50.00. The goal side lost £1.54 a minute in drift; a goal would have paid +£26.46. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 37 in 100.
-- under 4.5 / over 4.5 goals: no goal paid +£1.12 a minute over the last 5 (14 ticks, 1.36 to 1.22); a goal would have cost -£19.91. The goal side lost £3.16 a minute in drift; a goal would have paid +£56.00. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 36 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 36 times in 100; the market says 28%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 64' ? v 30% (1-2); 65' ? v 29%; 66' ? v 29%; 67' ? v 29%; 68' ? v 28%; 68' ? v 28%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 30 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1580 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 50 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 45 s old).
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; SCORE CORRECTED from Betfair's Correct Score: Stoke 1-2 Wrexham (we showed 0-2 (+1 side unknown)); SCORE WAS WRONG HERE: readings and shadow trades from minute 63 to 64 are void (16:19 UK, minute 64)
 **Score:** Stoke 1 Wrexham 2 (confirmed by Betfair's Correct Score and its goal-line markets)
