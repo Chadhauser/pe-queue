@@ -1,24 +1,27 @@
-**Live: nothing real. On forward paper since 13 Dec 2026: 3 minute-scale football ideas (G1-G3) that cleared on 7.7 years of history and the 40-day tape; years figure £514 a month at £50 (£150 one tick worse). Forward so far: 133 bets settled, £+5.75 at £50 (ledger below, 25 Dec 04:07 UTC).**
+**Live: nothing real. On forward paper since 13 Dec 2026: 3 minute-scale football ideas (G1-G3) that cleared on 7.7 years of history and the 40-day tape; years figure £514 a month at £50 (£150 one tick worse). Forward so far: 173 bets settled, £-5.02 at £50 (ledger below, 26 Dec 04:08 UTC).**
 Must-haves that do not fully apply: the goal signal has no history before Nov 2026, so the 2019-26 test runs each idea as written without it (fair price stand-in: the form book's projected goals). Line-ups are held for 1,453 recent matches only. Golden orders: forward bets are settled by the game-plans simulator; its golden check is 22 of 24 orders right against the raw archive.
 
 <!-- forward ledger 837: start -->
-## Forward ledger (updated 25 Dec 04:07 UTC, every hour; a day settles once its tape is built, about 06:00 UTC next morning)
+## Forward ledger (updated 26 Dec 04:08 UTC, every hour; a day settles once its tape is built, about 06:00 UTC next morning)
 
-Tape days settled: 2026-12-13, 2026-12-14. Matches: 98. Each staged third is its own bet.
+Tape days settled: 2026-12-13, 2026-12-14, 2026-12-15. Matches: 126. Each staged third is its own bet.
 
 | idea | day | bets | £ at £50 | £ at risk | per £100 | years per £100 | years £ a month at £50 |
 |---|---|---|---|---|---|---|---|
 | G2 | 2026-12-13 | 32 | -25.24 | 778 | -3.2 | | |
 | G2 | 2026-12-14 | 13 | +65.48 | 271 | +24.2 | | |
-| **G2 all** | from 13 Dec | **45** of 100 | **+40.23** | 1,048 | **+3.8** | +3.36 | £245 |
+| G2 | 2026-12-15 | 14 | +19.39 | 272 | +7.1 | | |
+| **G2 all** | from 13 Dec | **59** of 100 | **+59.62** | 1,321 | **+4.5** | +3.36 | £245 |
 | G3 | 2026-12-13 | 30 | +83.38 | 663 | +12.6 | | |
 | G3 | 2026-12-14 | 13 | -88.35 | 368 | -24.0 | | |
-| **G3 all** | from 13 Dec | **43** of 100 | **-4.97** | 1,030 | **-0.5** | +1.99 | £146 |
+| G3 | 2026-12-15 | 10 | -25.22 | 97 | -25.9 | | |
+| **G3 all** | from 13 Dec | **53** of 100 | **-30.19** | 1,128 | **-2.7** | +1.99 | £146 |
 | G1 | 2026-12-13 | 29 | -99.93 | 663 | -15.1 | | |
 | G1 | 2026-12-14 | 16 | +70.42 | 284 | +24.8 | | |
-| **G1 all** | from 13 Dec | **45** of 100 | **-29.52** | 946 | **-3.1** | +1.29 | £123 |
+| G1 | 2026-12-15 | 16 | -4.94 | 232 | -2.1 | | |
+| **G1 all** | from 13 Dec | **61** of 100 | **-34.45** | 1,178 | **-2.9** | +1.29 | £123 |
 
-Together: 133 forward bets, +5.75 at £50. One day is far too few to judge any of the three; each is judged alone at 100 settled.
+Together: 173 forward bets, -5.02 at £50. One day is far too few to judge any of the three; each is judged alone at 100 settled.
 <!-- forward ledger 837: end -->
 
 # Form book and the years of in-play history (rule 826), 13 Dec 2026 10:30 UTC

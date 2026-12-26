@@ -1,7 +1,7 @@
-# Standing check of the trial and paper books - 25 Dec 2026 03:02 UTC: CLEAN
+# Standing check of the trial and paper books - 26 Dec 2026 03:02 UTC: CLEAN
 
-Orders written 41,626; settled 41,626; open for a known reason (no Betfair result yet) 0; open with a result under 2 hours old (next settle cycle) 0; open with a result available for over 2 hours 0 (must be 0).
-Sample of 0 trial orders of 2026-12-24 (of 0) re-decided from prices stamped up to their own moment: 0 the same (must be all).
+Orders written 41,638; settled 41,638; open for a known reason (no Betfair result yet) 0; open with a result under 2 hours old (next settle cycle) 0; open with a result available for over 2 hours 0 (must be 0).
+Sample of 0 trial orders of 2026-12-25 (of 0) re-decided from prices stamped up to their own moment: 0 the same (must be all).
 
 - No break.
 
