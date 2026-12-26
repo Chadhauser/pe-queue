@@ -7,27 +7,35 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 
 **Bottom line (09:36 UK):** Bali Utd Pusam 2 Persebaya Surabaya 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.76-0.41, the market's 1.18-0.64. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£3.04. Both ways now: goal side on. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£0.00.**
 
+### WHAT CHANGED: BOTH WAYS no reading -> goal side on (09:36 UK, minute 46)
+**Score:** Bali Utd Pusam 2 Persebaya Surabaya 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 31% goal in 10 min (3 s old, v2 inputs 127/190); break-even under ? / over 10%; fair Over 2.5 86% v market 87%; score 2-0 (Betfair's goal lines + Correct Score), 46'. Did: no action since the last entry. Game +£0.00, day (all games) +£0.00.
+**Goal signal, next 10 minutes:** total high 32% (the price says 35%); Bali Utd Pusam high 27% (price 20%); Persebaya Surabaya quiet 5% (price 15%). Reading 44 seconds old.
+**Fair price v market:** Bali Utd Pusam 95% v 98%, draw 4% v 2%, Persebaya Surabaya 1% v 0%; over 2.5 goals 67% v 87%
+**Form:** the form book has no row for this game
+**Our expected goals:** Bali Utd Pusam 0.76, Persebaya Surabaya 0.41 (score 2-0; the market's prices summed to 1.18 and 0.64 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.16.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** rested an offer to back over 2.5 goals at 1.17, £50.00. Game total +£3.04.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid -£1.16 a minute over the last 5 (-5 ticks, 7.60 to 8.60); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£7.84. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 10 in 100.
+- under 3.5 / over 3.5 goals: no goal paid -£0.16 a minute over the last 5 (-2 ticks, 2.50 to 2.54); a goal would have cost -£35.47. The goal side made £0.06 a minute in drift; a goal would have paid +£21.78. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 36%; we say 32%. **GOAL SIDE ON**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 51' ? v 40% (2-0); 46' 32% v 36%
+- EACH GAME 923 (trade model, paper, on watch): watching.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 46 (Betfair clock, now); score 2-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 44 s old).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 33%, ABOVE the honest price's 29% (score feed 55 s old, stream 1 s old).
+- OTHER MARKETS (910): goal in 5 min 11% v the price's 16%; Over 4.5 still 0 ticks in 2 min; near line Over 2.5 -1 ticks; correct score 2-0 -1 ticks.
+- (910 readings are a display and a test record only: no plan trades on them yet.)
+- GOAL SIGNAL v2 (921): goal in the next 10 min 31%, level with the price's 29% (old signal 35%); next 5 min 14% v the price's 16%. Inputs held 127/190, read 3 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (09:35 UK, minute 51)
 **Score:** Bali Utd Pusam 2 Persebaya Surabaya 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: no goal-signal input row from 910 this cycle: v2 shows 'no reading'; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£0.00.
 **Goal signal:** no fresh reading for this game (newest 38 seconds old); the price says 39% for the next 10 minutes.
-**Fair price v market:** Bali Utd Pusam 96% v 98%, draw 4% v 2%, Persebaya Surabaya 1% v 0%; over 2.5 goals 64% v 87%
-**Form:** the form book has no row for this game
-**Our expected goals:** Bali Utd Pusam 0.76, Persebaya Surabaya 0.41 (score 2-0; the market's prices summed to 1.16 and 0.62 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.16.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£3.04.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid -£0.95 a minute over the last 5 (-4 ticks, 7.60 to 8.40); a goal would have cost -£50.00. The goal side made £0.00 a minute in drift; a goal would have paid +£7.84. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 3.5 / over 3.5 goals: no goal paid +£0.00 a minute over the last 5 (0 ticks, 2.48 to 2.48); a goal would have cost -£35.24. The goal side made £0.06 a minute in drift; a goal would have paid +£22.39. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 39%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 47' ? v 36% (2-0); 48' ? v 37%; 49' ? v 39%; 50' ? v 39%
-- EACH GAME 923 (trade model, paper, on watch): watching.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (38 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (half time or finished).
-- GOAL SIGNAL v2 (921): no reading (no goal-signal input row from 910 this cycle: v2 shows 'no reading').
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (09:30 UK, minute 45)
 **Score:** Bali Utd Pusam 2 Persebaya Surabaya 0 (confirmed by Betfair's Correct Score and its goal-line markets)
