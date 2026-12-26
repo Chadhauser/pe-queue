@@ -5,30 +5,35 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:38 UK):** Preston 0 Derby 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.34-1.12. The live trader: 2 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:41 UK):** Preston 0 Derby 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.41-1.16. The live trader: 2 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:40 UK, minute 83)
+**Score:** Preston 0 Derby 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 41 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 2176 seconds old); the price says 33% for the next 10 minutes.
+**Fair price v market:** Preston 1% v 2%, draw 13% v 18%, Derby 86% v 80%; over 1.5 goals 24% v 38%
+**Form:** Preston 6 points from last 6, scoring 1.3 and conceding 1.2 a game; Derby 9 points, 1.0 and 0.8. Rating gap +16 to Preston. Rest 7 v 7 days.
+**Our expected goals:** Preston 0.00, Derby 0.00 (score 0-1; the market's prices summed to 1.41 and 1.16 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Preston 1.47, Derby 1.52, total 2.99 (ratings to 2026-12-23, 105+ games each); rest of game from minute 83: 0.41; chances so far 0.57-1.72 (on target 2-6, shots 19-13, Sofascore, 136 s old, its minute 78); running total 2.71. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.51.
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.32; now no price if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.32; now no price if closed at the real price
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.44 a minute over the last 5 (24 ticks, 1.87 to 1.63); a goal would have cost -£50.00. The goal side lost £1.65 a minute in drift; a goal would have paid +£59.78. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 22 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.54 a minute over the last 5 (6 ticks, 1.14 to 1.08); a goal would have cost -£15.03. The goal side lost £4.13 a minute in drift; a goal would have paid +£113.11. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 22 times in 100; the market says 33%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 78' ? v 32% (0-1); 79' ? v 33%; 81' ? v 32%; 82' ? v 32%; 82' ? v 33%
+- EACH GAME 923 (trade model, paper, on watch): 910 reading 40 s old.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2178 s old, must be under 180 s) (rule 38).
+- The less obvious markets feed is late (43 s old): not shown, do nothing on it.
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+- 910 READINGS: no reading (last one 22 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 41 s old).
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Derby: Preston 0-1 Derby (16:35 UK, minute 78)
 **Score:** Preston 0 Derby 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 39 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 1873 seconds old); the price says 32% for the next 10 minutes.
-**Fair price v market:** Preston 2% v 3%, draw 17% v 22%, Derby 81% v 75%; over 1.5 goals 33% v 46%
-**Form:** Preston 6 points from last 6, scoring 1.3 and conceding 1.2 a game; Derby 9 points, 1.0 and 0.8. Rating gap +16 to Preston. Rest 7 v 7 days.
-**Our expected goals:** Preston 0.00, Derby 0.00 (score 0-1; the market's prices summed to 1.27 and 1.07 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Preston 1.47, Derby 1.52, total 2.99 (ratings to 2026-12-23, 105+ games each); rest of game from minute 79: 0.55; chances so far 0.57-1.72 (on target 2-6, shots 18-13, Sofascore, 65 s old, its minute 75); running total 2.85. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.51.
-**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.32; now no price if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.32; now no price if closed at the real price
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£3.48 a minute over the last 5 (-65 ticks, 1.22 to 1.87); a goal would have cost -£50.00. The goal side made £15.80 a minute in drift; a goal would have paid +£235.20. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 2.5 / over 2.5 goals: no goal paid -£0.88 a minute over the last 5 (-10 ticks, 1.04 to 1.14); a goal would have cost -£22.19. The goal side made £22.50 a minute in drift; a goal would have paid +£591.09. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 32%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 77' ? v 31% (0-0) goal pending
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 36 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1874 s old, must be under 180 s) (rule 38).
-- The less obvious markets feed is late (40 s old): not shown, do nothing on it.
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-- 910 READINGS: no reading (last one 47 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 39 s old).
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the draw is 67% against the market's 22%; our fair price for the away is 15% against the market's 74%; AS PETER (925) stands aside: we have lost the state of this game (16:33 UK, minute 77)
 **Score:** Preston 0 Derby 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)

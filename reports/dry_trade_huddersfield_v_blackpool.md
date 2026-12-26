@@ -5,31 +5,36 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:38 UK):** Huddersfield 1 Blackpool 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 2.91-0.81. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 23% against the market's 41%; our fair price for the draw is 70% against the market's 53%). **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:41 UK):** Huddersfield 1 Blackpool 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 3.01-0.85. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the draw is 74% against the market's 59%). **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:39 UK, minute 84)
+**Score:** Huddersfield 1 Blackpool 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 44 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 21% against the market's 37%; our fair price for the draw is 72% against the market's 57%).
+**Goal signal:** no fresh reading for this game (newest 2123 seconds old); the price says 39% for the next 10 minutes.
+**Fair price v market:** Huddersfield 21% v 37%, draw 72% v 57%, Blackpool 6% v 6%; over 2.5 goals 29% v 46%
+**Form:** Huddersfield 13 points from last 6, scoring 1.7 and conceding 1.2 a game; Blackpool 2 points, 0.5 and 1.5. Rating gap +244 to Huddersfield. Rest 7 v 7 days.
+**Our expected goals:** Huddersfield 0.00, Blackpool 0.00 (score 1-1; the market's prices summed to 2.98 and 0.84 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Huddersfield 2.23, Blackpool 1.01, total 3.24 (ratings to 2026-12-23, 105+ games each); rest of game from minute 84: 0.41; chances so far 2.58-0.57 (on target 9-2, shots 24-2, Sofascore, 140 s old, its minute 80); running total 3.57. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.23.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 2.5 / over 2.5 goals: no goal paid +£2.02 a minute over the last 5 (27 ticks, 2.22 to 1.84); a goal would have cost -£50.00. The goal side lost £1.64 a minute in drift; a goal would have paid +£41.16. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 28 in 100.
+- under 3.5 / over 3.5 goals: no goal paid +£0.87 a minute over the last 5 (10 ticks, 1.22 to 1.12); a goal would have cost -£16.85. The goal side lost £4.20 a minute in drift; a goal would have paid +£80.18. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 34 in 100.
+- the draw (back it / lay it): no goal paid +£1.49 a minute over the last 5 (25 ticks, 2.04 to 1.77); a goal would have cost -£42.55 (reopened price from our fair price). The goal side lost £1.54 a minute in drift; a goal would have paid +£41.77. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 29 times in 100; the market says 39%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 78' ? v 39% (1-1); 80' ? v 41%; 81' ? v 41%; 82' ? v 43%
+- EACH GAME 923 (trade model, paper, on watch): day stop: settled loss today £121.39 >= 3% of the bank (rule 39).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (2123 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 20 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (last one 33 s old, limit 30 s).
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 29% against the market's 44%; AS PETER (925) stands aside: we have lost the state of this game (16:34 UK, minute 78)
 **Score:** Huddersfield 1 Blackpool 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 31 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 29% against the market's 44%).
-**Goal signal:** no fresh reading for this game (newest 1811 seconds old); the price says 39% for the next 10 minutes.
-**Fair price v market:** Huddersfield 29% v 44%, draw 63% v 49%, Blackpool 8% v 7%; over 2.5 goals 40% v 55%
-**Form:** Huddersfield 13 points from last 6, scoring 1.7 and conceding 1.2 a game; Blackpool 2 points, 0.5 and 1.5. Rating gap +244 to Huddersfield. Rest 7 v 7 days.
-**Our expected goals:** Huddersfield 0.00, Blackpool 0.00 (score 1-1; the market's prices summed to 2.75 and 0.76 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Huddersfield 2.23, Blackpool 1.01, total 3.24 (ratings to 2026-12-23, 105+ games each); rest of game from minute 80: 0.56; chances so far 2.30-0.57 (on target 8-2, shots 23-2, Sofascore, 93 s old, its minute 77); running total 3.43. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.23.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 2.5 / over 2.5 goals: no goal paid -£3.65 a minute over the last 5 (-70 ticks, 1.41 to 2.22); a goal would have cost -£50.00. The goal side made £9.11 a minute in drift; a goal would have paid +£124.95. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 3.5 / over 3.5 goals: no goal paid -£1.07 a minute over the last 5 (-13 ticks, 1.09 to 1.22); a goal would have cost -£25.45. The goal side made £11.32 a minute in drift; a goal would have paid +£283.88. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- the draw (back it / lay it): no goal paid +£4.13 a minute over the last 5 (43 ticks, 2.90 to 2.04); a goal would have cost -£36.39 (reopened price from our fair price). The goal side lost £4.26 a minute in drift; a goal would have paid +£35.75. Break-even: the no-goal side if a goal comes less than 53 in 100 in 10 minutes, the goal side if more than 54 in 100.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 39%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- EACH GAME 923 (trade model, paper, on watch): no reading (30 s old).
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (1814 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 39 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 31 s old).
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 2 to Huddersfield: Huddersfield 1-1 Blackpool (16:33 UK, minute 77)
 **Score:** Huddersfield 1 Blackpool 1 (confirmed by Betfair's Correct Score and its goal-line markets)
