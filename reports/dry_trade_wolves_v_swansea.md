@@ -5,49 +5,35 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:25 UK):** Wolves 1 Swansea 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.41-0.84. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:29 UK):** Wolves 1 Swansea 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.48-0.89. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:27 UK, minute 72)
+**Score:** Wolves 1 Swansea 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 34 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 1430 seconds old); the price says 32% for the next 10 minutes.
+**Fair price v market:** Wolves 83% v 80%, draw 15% v 17%, Swansea 2% v 3%; over 1.5 goals 48% v 56%
+**Form:** Wolves 11 points from last 6, scoring 1.7 and conceding 0.8 a game; Swansea 8 points, 1.8 and 1.3. Rating gap +141 to Wolves. Rest 7 v 7 days.
+**Our expected goals:** Wolves 0.00, Swansea 0.00 (score 1-0; the market's prices summed to 1.48 and 0.89 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Wolves 1.66, Swansea 1.20, total 2.86 (ratings to 2026-12-23, 13+ games each); rest of game from minute 72: 0.75; chances so far 0.86-0.57 (on target 3-2, shots 8-8, Sofascore, 95 s old, its minute 70); running total 2.19. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.12.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.73 a minute over the last 5 (20 ticks, 2.66 to 2.26); a goal would have cost -£50.00. The goal side lost £1.06 a minute in drift; a goal would have paid +£29.89. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.71 a minute over the last 5 (9 ticks, 1.33 to 1.24); a goal would have cost -£20.58. The goal side lost £2.41 a minute in drift; a goal would have paid +£62.61. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 28 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 32%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 67' ? v 31% (1-0); 68' ? v 31%; 69' ? v 31%; 70' ? v 31%; 71' ? v 32%
+- EACH GAME 923 (trade model, paper, on watch): day stop: settled loss today £76.12 >= 3% of the bank (rule 39).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1433 s old, must be under 180 s) (rule 38).
+- The less obvious markets feed is late (41 s old): not shown, do nothing on it.
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+- 910 READINGS: no reading (last one 47 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 43 s old).
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:22 UK, minute 67)
 **Score:** Wolves 1 Swansea 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 39 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 1363 seconds old); the price says 31% for the next 10 minutes.
-**Fair price v market:** Wolves 81% v 80%, draw 16% v 17%, Swansea 3% v 3%; over 1.5 goals 56% v 62%
-**Form:** Wolves 11 points from last 6, scoring 1.7 and conceding 0.8 a game; Swansea 8 points, 1.8 and 1.3. Rating gap +141 to Wolves. Rest 7 v 7 days.
-**Our expected goals:** Wolves 0.00, Swansea 0.00 (score 1-0; the market's prices summed to 1.36 and 0.81 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Wolves 1.66, Swansea 1.20, total 2.86 (ratings to 2026-12-23, 13+ games each); rest of game from minute 69: 0.85; chances so far 0.86-0.57 (on target 3-2, shots 8-6, Sofascore, 56 s old, its minute 67); running total 2.28. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.12.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£2.91 a minute over the last 5 (26 ticks, 3.45 to 2.66); a goal would have cost -£50.00. The goal side lost £1.18 a minute in drift; a goal would have paid +£20.58. Break-even: the no-goal side if a goal comes less than 37 in 100 in 10 minutes, the goal side if more than 36 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.40 a minute over the last 5 (19 ticks, 1.52 to 1.33); a goal would have cost -£21.43. The goal side lost £2.78 a minute in drift; a goal would have paid +£41.09. Break-even: the no-goal side if a goal comes less than 40 in 100 in 10 minutes, the goal side if more than 40 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 37 times in 100; the market says 31%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 61' ? v 32% (1-0); 62' ? v 32%; 63' ? v 31%; 64' ? v 30%; 66' ? v 31%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 35 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1365 s old, must be under 180 s) (rule 38).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 2.62/2.68 now, 3.15/3.20 5 minutes ago; one quiet minute +£1.90 per £50 backed; a goal now -£50.00; gap 3 steps; money waiting £63 at our resting price, £576 to take; should be 2.64 from the busy markets (behind by 0 steps).
-  - Correct score 2 - 0 (Wolves scores next): back/lay 4.30/4.50 now, 4.40/4.60 5 minutes ago; one quiet minute +£0.22 per £50 backed; a goal now -£7.38; gap 2 steps; money waiting £341 at our resting price, £363 to take; should be 4.46 from the busy markets (behind by 1 steps).
-  - Correct score 1 - 1 (Swansea scores next): back/lay 6.40/6.80 now, 6.60/7.00 5 minutes ago; one quiet minute +£0.29 per £50 backed; a goal now +£14.12; gap 2 steps; money waiting £18 at our resting price, £274 to take; should be 6.96 from the busy markets (behind by 2 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 119 s. Offers rested at the true price inside the gap: 11 placed, 4 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Goal Lines: back Over 3.5 at 14.50: +£3.33 on £50 (+6.7p per £1), quiet minute -£4.42, gap 4 steps, money £82, implied 13.34**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 15.00: +£2.25 on £22 (+10.3p per £1), quiet minute -£4.67, gap 3 steps, money £22, implied 13.34**
-    - **Match Odds: back Swansea at 32.00: +£1.87 on £40 (+4.6p per £1), quiet minute -£1.47, gap 1 steps, money £40, implied 29.99**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 65.00: +£0.53 on £5 (+9.8p per £1), quiet minute -, gap - steps, money £5, implied 58.03**
-    - **Correct Score: back 1 - 2 at 38.00: +£0.06 on £4 (+1.5p per £1), quiet minute -£2.80, gap 6 steps, money £4, implied 36.71**
-    - **Draw no Bet: lay Wolves at 1.04: +£0.02 on £50 (+0.0p per £1), quiet minute -£0.10, gap 1 steps, money £394, implied 1.04**
-    - Double Chance: back Home or Draw at 1.03: -£0.00 on £1 (-0.5p per £1), quiet minute +£0.09, gap 1 steps, money £1, implied 1.03
-    - Over/Under 2.5 Goals: back Over 2.5 Goals at 4.00: -£0.08 on £50 (-0.2p per £1), quiet minute -£1.95, gap 1 steps, money £98, implied 3.95
-    - Swansea +1: back Draw at 1.90: -£0.12 on £1 (-11.8p per £1), quiet minute -£0.35, gap 53 steps, money £1, implied 2.13
-    - Over/Under 1.5 Goals: lay Under 1.5 Goals at 2.66: -£0.25 on £12 (-2.0p per £1), quiet minute -£1.83, gap 2 steps, money £12, implied 2.64
-    - Wolves +1: lay Wolves +1 at 1.04: -£0.30 on £50 (-0.6p per £1), quiet minute -, gap - steps, money £1,000, implied 1.03
-    - Over/Under 5.5 Goals: lay Under 5.5 Goals at 1.01: -£0.34 on £50 (-0.7p per £1), quiet minute -, gap - steps, money £1,307, implied 1.00
-  - Break-even, back Over 0.75 (Goal Lines): pays if a goal comes more than -; the market says 18 in 100; we say -.
-  - Break-even, back Over 1 (Goal Lines): pays if a goal comes more than -; the market says 18 in 100; we say -.
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
-- 910 READINGS: no reading (last one 26 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (last one 30 s old, limit 30 s).
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:16 UK, minute 61)
 **Score:** Wolves 1 Swansea 0 (confirmed by Betfair's Correct Score and its goal-line markets)
