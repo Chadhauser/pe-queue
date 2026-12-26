@@ -5,32 +5,36 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (13:16 UK):** Port FC 0 Uthai Thani 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 2.05-0.74. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 47% against the market's 77%; our fair price for the draw is 40% against the market's 19%). **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.33.**
+**Bottom line (13:18 UK):** Port FC 0 Uthai Thani 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 2.16-0.78. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 45% against the market's 73%; our fair price for the draw is 42% against the market's 22%). **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.33.**
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:13 UK, minute 58)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:18 UK, minute 63)
 **Score:** Port FC 0 Uthai Thani 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 reading 31 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£1.33.
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 50% against the market's 82%; our fair price for the draw is 37% against the market's 15%).
-**Goal signal:** no fresh reading for this game (newest 650 seconds old); the price says 49% for the next 10 minutes.
-**Fair price v market:** Port FC 50% v 82%, draw 37% v 15%, Uthai Thani 13% v 3%; over 0.5 goals 73% v 90%
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 46% against the market's 74%; our fair price for the draw is 41% against the market's 21%).
+**Goal signal:** no fresh reading for this game (newest 584 seconds old); the price says 47% for the next 10 minutes.
+**Fair price v market:** Port FC 46% v 74%, draw 41% v 21%, Uthai Thani 13% v 4%; over 0.5 goals 67% v 86%
 **Form:** the form book has no row for this game
-**Our expected goals:** Port FC 0.00, Uthai Thani 0.00 (score 0-0; the market's prices summed to 1.86 and 0.67 over the same minutes)
+**Our expected goals:** Port FC 0.00, Uthai Thani 0.00 (score 0-0; the market's prices summed to 2.11 and 0.76 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.36.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£0.00 a minute over the last 5 (0 ticks, 10.50 to 10.50); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£5.39. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 14 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.29 a minute over the last 5 (4 ticks, 2.82 to 2.74); a goal would have cost -£36.57. The goal side lost £0.25 a minute in drift; a goal would have paid +£20.12. Break-even: the no-goal side if a goal comes less than 7 in 100 in 10 minutes, the goal side if more than 11 in 100.
-- the draw (back it / lay it): no goal paid +£0.00 a minute over the last 5 (0 ticks, 6.40 to 6.40); a goal would have cost -£5.51 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than never.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 48%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 53' ? v 46% (0-0); 54' ? v 47%; 55' ? v 47%; 56' ? v 48%; 57' ? v 48%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 32 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (651 s old, must be under 180 s) (rule 38).
+- under 0.5 / over 0.5 goals: no goal paid +£4.49 a minute over the last 5 (15 ticks, 10.50 to 7.20); a goal would have cost -£50.00. The goal side lost £0.43 a minute in drift; a goal would have paid +£5.88. Break-even: the no-goal side if a goal comes less than 47 in 100 in 10 minutes, the goal side if more than 42 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£2.19 a minute over the last 5 (25 ticks, 2.74 to 2.24); a goal would have cost -£30.97. The goal side lost £1.24 a minute in drift; a goal would have paid +£18.85. Break-even: the no-goal side if a goal comes less than 41 in 100 in 10 minutes, the goal side if more than 40 in 100.
+- the draw (back it / lay it): no goal paid +£3.27 a minute over the last 5 (14 ticks, 6.40 to 4.80); a goal would have cost -£6.50 (reopened price from our fair price). The goal side n/a (no lay at 5.0 or longer) a minute in drift; a goal would have paid n/a. Break-even: the no-goal side if a goal comes less than 83 in 100 in 10 minutes, the goal side if more than never.
+- In plain words: the no-goal side pays if a goal comes less than 47 times in 100; the market says 47%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 58' ? v 48% (0-0); 59' ? v 47%; 60' ? v 47%; 61' ? v 47%; 62' ? v 47%
+- EACH GAME 923 (trade model, paper, on watch): no reading (57 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (585 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 22 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): goal in the next 10 min 24%, BELOW the price's 29% (old signal 25%); next 5 min 12% v the price's 16%. Inputs held 139/190, read 19 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+- 910 READINGS: no reading (last one 24 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (last one 35 s old, limit 30 s).
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:13 UK, minute 58)
+**Score:** Port FC 0 Uthai Thani 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 reading 31 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£1.33.
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 50% against the market's 82%; our fair price for the draw is 37% against the market's 15%).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:07 UK, minute 53)
 **Score:** Port FC 0 Uthai Thani 0 (confirmed by Betfair's Correct Score and its goal-line markets)

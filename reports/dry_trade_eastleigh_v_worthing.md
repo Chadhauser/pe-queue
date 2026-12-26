@@ -5,31 +5,34 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (13:17 UK):** Eastleigh 0 Worthing 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.80-0.80. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.33.**
+**Bottom line (13:18 UK):** Eastleigh 0 Worthing 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.80-0.80. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.33.**
+
+### WHAT CHANGED: HALF-TIME Eastleigh 0-0 Worthing (13:18 UK, minute 45)
+**Score:** Eastleigh 0 Worthing 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 3% goal in 10 min (26 s old, v2 inputs 127/190); break-even under 24% / over 14%; fair Over 0.5 81% v market 82%; score 0-0 (Betfair's goal lines + Correct Score), 45'. Did: no action since the last entry. Game +£0.00, day (all games) +£1.33.
+**Goal signal:** no fresh reading for this game (newest 579 seconds old); the price says 29% for the next 10 minutes.
+**Form:** the form book has no row for this game
+**Our expected goals:** Eastleigh 0.00, Worthing 0.00 (score 0-0; the market's prices summed to 0.80 and 0.80 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Eastleigh 1.33, Worthing 1.10, total 2.44 (ratings to 2026-12-23, 16+ games each); rest of game from minute 45: 1.41; chances so far: no live stats feed for this game. Clock: our clock (half-time assumed). The market's before kick-off: this diary did not read the goal lines before the off.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.60 a minute over the last 5 (7 ticks, 6.40 to 5.50); a goal would have cost -£50.00. The goal side lost £0.16 a minute in drift; a goal would have paid +£10.29. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 14 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£1.07 a minute over the last 5 (11 ticks, 2.24 to 2.02); a goal would have cost -£29.64. The goal side lost £0.75 a minute in drift; a goal would have paid +£24.70. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 24 times in 100; the market says 29%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' ? v 30% (0-0); 46' ? v 30%
+- EACH GAME 923 (trade model, paper, on watch): no reading (52 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (580 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- GOAL SIGNAL EVERY SECOND (910): the one-second stream for this game is 63 s old: no per-second reading (the minute signal still stands).
+- OTHER MARKETS (910): no reading (it needs the one-second stream).
+- GOAL SIGNAL v2 (921): no reading (last one 31 s old, limit 30 s).
 
 ### WHAT CHANGED: AS PETER (925) stands aside: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles) (13:15 UK, minute 45)
 **Score:** Eastleigh 0 Worthing 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 3% goal in 10 min (23 s old, v2 inputs 131/190); break-even under 25% / over 21%; fair Over 0.5 82% v market 82%; score 0-0 (Betfair's goal lines + Correct Score), 45'. Did: no action since the last entry. Game +£0.00, day (all games) +£1.33.
 **Goal signal:** no fresh reading for this game (newest 433 seconds old); the price says 36% for the next 10 minutes.
-**Form:** the form book has no row for this game
-**Our expected goals:** Eastleigh 0.00, Worthing 0.00 (score 0-0; the market's prices summed to 0.77 and 0.77 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Eastleigh 1.33, Worthing 1.10, total 2.44 (ratings to 2026-12-23, 16+ games each); rest of game from minute 45: 1.41; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.63 a minute over the last 5 (5 ticks, 7.00 to 6.00); a goal would have cost -£50.00. The goal side lost £0.25 a minute in drift; a goal would have paid +£9.31. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 21 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.01 a minute over the last 5 (11 ticks, 2.36 to 2.14); a goal would have cost -£30.33. The goal side lost £0.78 a minute in drift; a goal would have paid +£22.49. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 26 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 36%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 43' ? v 36% (0-0); 44' ? v 36%
-- EACH GAME 923 (trade model, paper, on watch): no reading (32 s old).
-- **WHAT TO WATCH NOW:** the market is SUSPENDED and no goal is confirmed: something has happened that we cannot see (a red card, a check, a goal not yet settled): NO TRADE until it reopens and the score is clear (card FB-BARCA-3, rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- GOAL SIGNAL EVERY SECOND (910): goal in the next 10 min 3%, level with the honest price's 5% (score feed 26 s old, stream 28 s old).
-- OTHER MARKETS (910): goal in 5 min 7% v the price's 5%; Over 4.5 drifted 2 ticks in 2 min; near line Over 0.5 -1 ticks; money 0.4x this game's normal over 5 min; correct score 0-0 -2 ticks.
-- (910 readings are a display and a test record only: no plan trades on them yet.)
-- GOAL SIGNAL v2 (921): goal in the next 10 min 3%, level with the price's 5% (old signal 3%); next 5 min 2% v the price's 5%. Inputs held 131/190, read 27 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:13 UK, minute 43)
 **Score:** Eastleigh 0 Worthing 0 (confirmed by Betfair's Correct Score and its goal-line markets)
