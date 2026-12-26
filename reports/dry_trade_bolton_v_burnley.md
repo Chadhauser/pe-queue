@@ -5,19 +5,17 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (13:23 UK):** Bolton 0 Burnley 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.73-0.60. The live trader: 4 positions on this game (1 counted, the rest watching only), -£40.57 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.33.**
+**Bottom line (13:28 UK):** Bolton 0 Burnley 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.73-0.60. The live trader: 4 positions on this game (1 counted, the rest watching only), -£40.17 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£1.33.**
 
-### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:22 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:27 UK, minute 45)
 **Score:** Bolton 0 Burnley 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: no goal-signal input row from 910 this cycle: v2 shows 'no reading'; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£1.33.
-**Goal signal:** no fresh reading for this game (newest 869 seconds old); the price says 28% for the next 10 minutes.
+**Goal signal:** no fresh reading for this game (newest 569 seconds old); the price says 29% for the next 10 minutes.
 **Fair price v market:** Bolton 35% v 36%, draw 39% v 36%, Burnley 26% v 28%; over 0.5 goals 74% v 81%
 **Form:** Bolton 12 points from last 6, scoring 2.2 and conceding 1.7 a game; Burnley 6 points, 1.0 and 1.7. Rating gap +75 to Bolton. Rest 7 v 7 days.
 **Our expected goals:** Bolton 0.00, Burnley 0.00 (score 0-0; the market's prices summed to 0.73 and 0.60 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Bolton 1.88, Burnley 1.45, total 3.33 (ratings to 2026-12-23, 13+ games each); rest of game from minute 45: 1.94; chances so far 0.86-0.00 (on target 3-0, shots 11-3, Sofascore, 94 s old, its minute 45); running total 2.80. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.00.
-**What we did (the live trader's frozen plans, paper):** OPEN: Staged First Goal on Over 1.5 Goals, in at 1.57; now -£8.17 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.23; now -£0.40 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.23; now -£0.40 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 0.5 Goals at 1.23 (Half-Time 0-0 Over 0.5 and 1.5, on the card as trade); the instruction is 348 seconds old.**
-**If you were trading this by hand, this is the moment and the price: BACK Over 0.5 Goals at 1.23 (Half-Time 0-0 Over 0.5 and 1.5 (10k floor), on the card as trade); the instruction is 348 seconds old.**
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Bolton 1.88, Burnley 1.45, total 3.33 (ratings to 2026-12-23, 13+ games each); rest of game from minute 45: 1.94; chances so far 0.86-0.00 (on target 3-0, shots 11-3, Sofascore, 93 s old, its minute 45); running total 2.80. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.00.
+**What we did (the live trader's frozen plans, paper):** OPEN: Staged First Goal on Over 1.5 Goals, in at 1.57; now -£8.17 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.23; now -£0.20 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.23; now -£0.20 if closed at the real price
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
@@ -26,31 +24,36 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - the draw (back it / lay it): no goal paid +£0.56 a minute over the last 5 (8 ticks, 2.96 to 2.80); a goal would have cost -£18.84 (reopened price from our fair price). The goal side lost £0.50 a minute in drift; a goal would have paid +£18.88. Break-even: the no-goal side if a goal comes less than 23 in 100 in 10 minutes, the goal side if more than 21 in 100.
 - In plain words: the no-goal side pays if a goal comes less than 23 times in 100; the market says 28%; we say ?. **NO READING**
 **SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- EACH GAME 923 (trade model, paper, on watch): no reading (37 s old).
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (870 s old, must be under 180 s) (rule 38).
+- EACH GAME 923 (trade model, paper, on watch): no reading (40 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (570 s old, must be under 180 s) (rule 38).
   - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 28 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 0 - 0 (current score): back/lay 5.10/5.20 now, 5.10/5.20 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £12 at our resting price, £16 to take; should be 5.13 from the busy markets (behind by 0 steps).
-  - Correct score 1 - 0 (Bolton scores next): back/lay 5.50/5.80 now, 5.40/5.60 5 minutes ago; one quiet minute -£0.34 per £50 backed; a goal now -£21.73; gap 3 steps; money waiting £38 at our resting price, £39 to take; should be 5.76 from the busy markets (behind by 1 steps).
-  - Correct score 0 - 1 (Burnley scores next): back/lay 6.80/7.00 now, 6.80/7.20 5 minutes ago; one quiet minute +£0.28 per £50 backed; a goal now -£15.89; gap 1 steps; money waiting £9 at our resting price, £5 to take; should be 6.89 from the busy markets (behind by 0 steps).
+  - Correct score 0 - 0 (current score): back/lay 5.10/5.30 now, 5.10/5.30 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £227 at our resting price, £107 to take; should be 5.11 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 0 (Bolton scores next): back/lay 5.50/5.70 now, 5.50/5.70 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£22.12; gap 2 steps; money waiting £8 at our resting price, £49 to take; should be 5.73 from the busy markets (behind by 1 steps).
+  - Correct score 0 - 1 (Burnley scores next): back/lay 6.80/7.00 now, 6.80/7.00 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£15.76; gap 1 steps; money waiting £4 at our resting price, £14 to take; should be 6.91 from the busy markets (behind by 0 steps).
   - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 7 placed, 5 would have been taken.
   - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 13.00: +£3.41 on £50 (+6.8p per £1), quiet minute +£0.00, gap 1 steps, money £94, implied 11.94**
-    - **Correct Score: back Any Other Home Win at 90.00: +£1.57 on £11 (+14.0p per £1), quiet minute +£0.00, gap 3 steps, money £11, implied 77.40**
-    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 4.60: +£1.11 on £50 (+2.2p per £1), quiet minute +£0.21, gap 1 steps, money £122, implied 4.43**
-    - **Match Odds: lay The Draw at 2.78: +£1.08 on £50 (+2.2p per £1), quiet minute -£0.07, gap 1 steps, money £260, implied 2.88**
-    - **Goal Lines: back Over 4.5 at 42.00: +£0.97 on £17 (+5.7p per £1), quiet minute +£0.00, gap 5 steps, money £17, implied 38.96**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 160.00: +£0.54 on £11 (+4.8p per £1), quiet minute +£0.00, gap 81 steps, money £11, implied 149.64**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 44.00: +£0.21 on £2 (+10.7p per £1), quiet minute +£0.00, gap 4 steps, money £2, implied 38.96**
-    - **Asian Handicap: back Bolton -1 at 6.06: +£0.12 on £10 (+1.2p per £1), quiet minute -£0.20, gap 4 steps, money £10, implied 5.87**
-    - Over/Under 1.5 Goals: back Over 1.5 Goals at 2.06: -£0.10 on £12 (-0.8p per £1), quiet minute +£0.09, gap 1 steps, money £12, implied 2.06
-    - Over/Under 0.5 Goals: back Under 0.5 Goals at 5.10: -£0.24 on £11 (-2.2p per £1), quiet minute -£0.19, gap 2 steps, money £11, implied 5.13
-    - Bolton +2: lay Bolton +2 at 1.10: -£0.35 on £50 (-0.7p per £1), quiet minute +£0.09, gap 3 steps, money £1,000, implied 1.09
-    - Double Chance: back Home or Away at 1.53: -£0.41 on £50 (-0.8p per £1), quiet minute +£0.00, gap 8 steps, money £376, implied 1.53
-  - Break-even, back Under 0.5 (Goal Lines): pays if a goal comes less than 1 in 100; the market says 28 in 100; we say -.
+    - **Goal Lines: back Over 3.5 at 13.00: +£3.09 on £50 (+6.2p per £1), quiet minute +£0.00, gap 2 steps, money £56, implied 12.02**
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 13.00: +£3.09 on £50 (+6.2p per £1), quiet minute +£0.00, gap 1 steps, money £118, implied 12.02**
+    - **Correct Score: back Any Other Home Win at 95.00: +£2.18 on £11 (+20.7p per £1), quiet minute +£0.00, gap 2 steps, money £11, implied 77.15**
+    - **Asian Handicap: back Bolton -1.75 at 12.13: +£1.30 on £45 (+2.9p per £1), quiet minute +£0.00, gap 3 steps, money £45, implied 11.55**
+    - **Match Odds: lay The Draw at 2.78: +£1.03 on £50 (+2.1p per £1), quiet minute +£0.00, gap 1 steps, money £229, implied 2.88**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 4.60: +£0.90 on £50 (+1.8p per £1), quiet minute +£0.00, gap 1 steps, money £70, implied 4.45**
+    - **Match Odds and Over/Under 2.5 Goals: back Bolton/Over 2.5 Goals at 8.80: +£0.57 on £50 (+1.1p per £1), quiet minute +£0.00, gap 6 steps, money £239, implied 8.55**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 160.00: +£0.38 on £10 (+3.7p per £1), quiet minute +£0.00, gap 81 steps, money £10, implied 151.18**
+    - Over/Under 4.5 Goals: back Over 4.5 Goals at 44.00: +£0.12 on £1 (+9.8p per £1), quiet minute +£0.00, gap 4 steps, money £1, implied 39.28
+    - Over/Under 0.5 Goals: lay Over 0.5 Goals at 1.24: -£0.01 on £9 (-0.1p per £1), quiet minute +£0.00, gap 1 steps, money £9, implied 1.24
+    - Burnley +2: lay Burnley +2 at 1.15: -£0.13 on £50 (-0.3p per £1), quiet minute +£0.00, gap 5 steps, money £1,000, implied 1.15
+    - Burnley +3: back Bolton -3 at 140.00: -£0.22 on £7 (-3.1p per £1), quiet minute -£0.42, gap 10 steps, money £7, implied 141.65
   - Break-even, back Over 0.5 (Goal Lines): pays if a goal comes more than -; the market says 28 in 100; we say -.
+  - Break-even, lay Under 0.75 (Goal Lines): pays if a goal comes more than -; the market says 28 in 100; we say -.
   Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
-- 910 READINGS: no reading (last one 20 s old, limit 15 s).
+- 910 READINGS: no reading (half time or finished).
 - GOAL SIGNAL v2 (921): no reading (no goal-signal input row from 910 this cycle: v2 shows 'no reading').
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (13:22 UK, minute 45)
+**Score:** Bolton 0 Burnley 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: no goal-signal input row from 910 this cycle: v2 shows 'no reading'; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£1.33.
+**Goal signal:** no fresh reading for this game (newest 869 seconds old); the price says 28% for the next 10 minutes.
 
 ### WHAT CHANGED: Half-Time 0-0 Over 0.5 and 1.5 IN: BACK Over 0.5 Goals at 1.23 (watching only); Half-Time 0-0 Over 0.5 and 1.5 (10k floor) IN: BACK Over 0.5 Goals at 1.23 (watching only) (13:17 UK, minute 45)
 **Score:** Bolton 0 Burnley 0 (confirmed by Betfair's Correct Score and its goal-line markets)
