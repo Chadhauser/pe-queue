@@ -1,7 +1,7 @@
-**No work in 3+ days: American football (7 d), Baseball (7 d), Rugby (union and league) (7 d), Esports (3 d).** **Idea cards past their date: FB-01 (Football), FB-03 (Football), FB-04 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-10 (Football), FB-11 (Football), FB-12 (Football), FB-13 (Football), FB-14 (Football), FB-15 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-23 (Football), FB-24 (Football), FB-25 (Football), FB-26 (Football), FB-28 (Football), FB-29 (Football), FB-30 (Football), FB-31 (Football), FB-32 (Football), FB-33 (Football), FB-34 (Football), TD-D013 (Football), TD-D016 (Football), FB-37 (Football), FB-38 (Football), FB-39 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football), FB-L874-BackOver25At65When11 (Football), TD-D010 (Horse racing), RC-SIG877 (Horse racing), RD-AMERICANFO (American football), RD-RUGBY (Rugby (union and league)).**
+**No work in 3+ days: Baseball (7 d), Esports (3 d).** **Idea cards past their date: FB-01 (Football), FB-03 (Football), FB-04 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-10 (Football), FB-11 (Football), FB-12 (Football), FB-13 (Football), FB-14 (Football), FB-15 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-23 (Football), FB-24 (Football), FB-25 (Football), FB-26 (Football), FB-28 (Football), FB-29 (Football), FB-30 (Football), FB-31 (Football), FB-32 (Football), FB-33 (Football), FB-34 (Football), TD-D013 (Football), TD-D016 (Football), FB-37 (Football), FB-38 (Football), FB-39 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football), FB-L874-BackOver25At65When11 (Football), TD-D010 (Horse racing), RC-SIG877 (Horse racing).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Sat 26 Dec 2026 06:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Sat 26 Dec 2026 07:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,134.00 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -61,7 +61,7 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 
 **Cricket** · desk: Cricket, 26 Dec 2026: nothing live, £0 a month. The rebound trade (back a near-favourite batting side after a bad patch, resting our own prices) was up on all four sets of days, including one judging on unseen 18-22 Dec (+£15.71 on 59 trades), but that is still inside luck, so it is not a plan yet. The between-overs scalp result and its next attempt are below. Must-have 6 (nightly re-test) does not apply because no cricket plan is live.
 - one-second days: 0; 30 d at 2-3 s in play
-- outside data paired: 77%
+- outside data paired: 76%
 - fair price / signal: calibrated: cricket beats 1/level 21/worse 19
 - honest tests, last 7 days: 0
 - plans on paper: 0 frozen on the trader
@@ -85,7 +85,7 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 - next attempt due: 2026-12-28 (GF-01)
 - next step: (c) the shape of the price with no strategy in mind: round trips, jumps, the bet delay, who is faster; date: 2026-12-27
 
-**American football** · desk: American football: nothing live, worth £0 a month; from 19 Dec 2026 05:24 UTC we record every Betfair NFL and college game in play each second (moneyline, handicap, total points, with the money waiting), and the first market-lag test on old minute data could not see a lag either way. Goal signal not used: it is football only and this sport has no next-score reading yet (card RD-AMERICANFO builds one). Fair price not used: none exists for this sport yet. Must-haves 6 and 7 do not apply today: no bet or plan exists to re-test or price.
+**American football** · desk: American football: nothing live, worth £0 a month. On 26 Dec I froze both of this desk's tests and judged them once on the 19-24 Dec one-second tape (23 games). Neither a handicap-line jump nor a moneyline lag paid: all four ways of trading it lost 3.4 to 7.7 per £100 at honest fills. Must-haves 6 and 7 apply only to the test (it refused lays at 5.0 or longer); no plan exists to re-test. Goal signal not used: it exists only for football, and this was the test for building one here. Fair price not used: none exists for American football yet.
 - one-second days: 0; 8 d on 854's recorder
 - outside data paired: 0%: no outside source held
 - fair price / signal: no
@@ -93,9 +93,9 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - money at honest fills (paper, flat, each bet once): none: no counted paper trades
-- days since anyone worked on it: 7 (2026-12-19, desk report) **STALE**
+- days since anyone worked on it: 0 (2026-12-26, desk report)
 - ideas open: 2 (ideas/american_football.md)
-- next attempt due: 2026-12-25 (RD-AMERICANFO) **PAST ITS DATE: RD-AMERICANFO**
+- next attempt due: 2027-01-01 (RD-AMERICANFO)
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-26
 
 **Basketball** · desk: Basketball: nothing live, worth £0 a month at honest fills. Today I measured how late the free score feed reaches us: a median 21.4 s after the play (NBA 17.6 s, college 22.5 s, 9,647 baskets, 22-24 Dec). That misses the 15 s bar, so no rule was frozen. Next I try ESPN's per-game feed on NBA games 25-27 Dec. Must-haves 6 and 7 do not apply: there is no plan and no bet. Goal signal and fair price not used: basketball has no live reading that beats the price yet.
@@ -150,7 +150,7 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 - next attempt due: 2026-12-29 (RD-SNOOKER)
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-28
 
-**Rugby (union and league)** · desk: Rugby: nothing live, worth £0. From today (19 Dec 2026) every rugby match is recorded second by second for the first time (match odds, handicap, total points), and two years of history show the match price gives back about 4 points of chance in the 10 minutes after a big score.
+**Rugby (union and league)** · desk: Rugby: nothing live, worth £0. Today's single test of the 19-24 Dec second-by-second prices found no handicap or total-points line lagging the match price in a way you could trade (1 of 16 cases paid after the spread), and both free score sites refuse this server.
 - one-second days: 0; 2 d on 854's recorder
 - outside data paired: 0%: no outside source held
 - fair price / signal: no
@@ -158,9 +158,9 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 - plans on paper: 0 frozen on the trader
 - live honest paper bets: 0 of 30
 - money at honest fills (paper, flat, each bet once): none: no counted paper trades
-- days since anyone worked on it: 7 (2026-12-19, desk report) **STALE**
+- days since anyone worked on it: 0 (2026-12-26, desk report)
 - ideas open: 3 (ideas/rugby.md)
-- next attempt due: 2026-12-25 (RD-RUGBY) **PAST ITS DATE: RD-RUGBY**
+- next attempt due: 2026-12-26 (RD-RUGBY-3)
 - next step: (b) pair the outside data (the contest facts) to the prices on the event, proved (wrong pairs counted); date: 2026-12-26
 
 **Ice hockey** · desk: Ice hockey: nothing live, worth £0. Today I timed NHL goals to the second on the price for the first time; a shots-and-power-play reading only knows what the price learns within 2 minutes, so it has no edge. The team ahead drifting up held at every delay, and that is tested next (by 29 Dec).
