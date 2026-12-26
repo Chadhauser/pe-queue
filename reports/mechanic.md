@@ -367,3 +367,4 @@
 - 2026-12-26T15:16Z stale: trader833 - heartbeat was 22 min old (limit 2): stopped [1078127 ], restarted [FAILED]
 - 2026-12-26T15:20Z stale: trader833 - heartbeat was 27 min old (limit 2): stopped [1089053 ], restarted [FAILED]
 - 2026-12-26T15:30Z bank896: RED: THE BANK DOES NOT RECONCILE at 15:30 UTC. Paper bank £1,130.69 (from £1,000 on 2026-12-16; today -£3.31; 356 ledger lines, each bet counted once; ledger bank/ledger.csv). the caps line's bank £1,130.98 (trader, 9 min old) is not the bank £1,130.69.
+- 2026-12-26T15:45Z stale: trader833 - heartbeat was 6 min old (limit 2): stopped [1157570 ], restarted [FAILED]
