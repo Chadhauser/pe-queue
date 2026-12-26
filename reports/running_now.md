@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-26 12:27 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-26 13:51 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **M765-FB1**: £0 a month at £50 a bet, £0 uncapped; 9 of 100 forward paper orders, too early to read. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -254,3 +254,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 936 13:05 UTC 26 Dec: 933's shadow workers stopped until 17:35 UK; load 53.47 52.42 51.27 -> 54.80 53.02 51.55; nothing live touched
 937 13:14 UTC 26 Dec: prediction barometer (knowing a goal N seconds ahead, how good a prediction must be to pay, where goal signal v2 sits, which lever moves it); fast goal signal resumes 17:35 UK; session alive: 1
 930 13:21 UK: DRY day NOT CLEAN: intake stopped itself 12:28 (server CPU-saturated, paper engine 2.5-8 s late, safety rule 2.0 s); 0 disagreements, 0 orders; paper racing counted +£2.06/6, real-speed +£10.35/5, 6 open each; stop left in place, Peter to decide
+930 14:21 UK: dry still stopped (since 12:28, load); paper bank racing +£1.77 on 33 bets; 0 disagreements, 0 orders; swap 3.8/4 GB
