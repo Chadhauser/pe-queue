@@ -5,7 +5,39 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (14:24 UK):** Chiangrai Utd 1 Rayong FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.77-1.77. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.14. Both ways now: no reading. **AS PETER (925): +£0.26 on 1 trades; day, all games: +£12.84.**
+## FULL-TIME REVIEW (written by the program from its own log, 14:34 UK)
+**Final:** Chiangrai Utd 1 Rayong FC 0 (Betfair's Correct Score at the last look: 1-0). Goals at minutes: 66 Chiangrai Utd.
+**Our expected goals v the score v the market:** ours 0.00-0.00 (total 0.00), the market's 1.77-1.77 (total 3.53), real goals 1-0 (1). Ours was nearer the real total in this one game.
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
+**Every trade (game, plan, in price, out price, minutes held, profit, stake the market would have taken):**
+- Chiangrai Utd v Rayong FC, both ways, shadow: over 0.5 goals, in 1.16, out 1.17, 1.0 min, -£0.14 (not counted)
+- the live trader made no trade on this game.
+**THE STACK, this game:** all plans +£0.00 on paper (0 positions): counted +£0.00 (0), watching +£0.00 (0, not counted). Stakes as the trader placed them (a staged plan's stake is only the stages that filled).
+**Total on paper (live trader, counted trades only):** +£0.00; in the paper bank: +£0.00 on 0 settled bets (bank £1,127, settled bets only). One game: not a monthly rate (the stack's monthly figure over every game is in reports/stack_871.md).
+**Each reading's hits and misses (minute by minute):** goal signal high in 1 minutes, a goal followed within 10 minutes in 0; quiet in 0 minutes, it stayed quiet for the next 10 in 0. Average 10-minute chance: ours 20%, the price's 26%.
+**Both ways:** minutes with the no-goal side on 2, the goal side on 1, the price fair 0, no reading 98. Shadow profit: no-goal side +£0.00, goal side -£0.14.
+**Peter's question, this game:** no money either way: the no-goal side +£0.00 in 2 minutes on, the goal side -£0.14 in 1 minutes on. What stood in the way: nothing measurable in one game; the bet delay is inside the fills.
+**What lost, why, and what would have changed it:**
+- both ways, shadow over 0.5 goals: -£0.14; why: reading turned. The other side would have made about +£0.14 before costs; the two changes to test over many games: hold to the result, or enter only when the signal is quiet AND the fair price agrees.
+**WHAT WE WOULD DO BETTER (job 884; faults fixed apart from ideas to test, each idea scored by the whole-game replay 873 before it changes anything):**
+- IDEA TO TEST (873, by 22 Dec 2026): 1 shadow trade(s) were in and out inside 3 minutes and lost -£0.14: does a margin before entry plus a 3-minute minimum hold pay over every recorded game?
+**Three things this one game taught (one game: not a result):**
+1. Our expected goals said 0.00, the market 3.53, the game had 1: ours was the closer here. It takes many games before that means anything.
+2. The quiet reading held in 0 of 0 quiet minutes and the high reading was followed by a goal in 0 of 1; the signal never said quiet in this game.
+3. The price was fair (no side on) in 0% of the minutes; the shadows made +£0.00 (readings alone) and -£0.14 (both ways), not counted.
+**WHAT A PERSON WATCHING WOULD HAVE NOTICED, AND WHEN (874), against what the readings said at that minute:**
+- 66': GOAL, Chiangrai Utd. Just before it: reading no band.
+- 45': half-time at 0-0 (0-0). reading no band. Then: a goal came at 66' (Chiangrai Utd). (lesson FB-L01: 46 of 74 games agreed, weaker)
+- 60': minute 60, level (0-0). reading no band. Then: a goal came at 66' (Chiangrai Utd).
+- 78': minute 78 (1-0). reading no band. Then: no goal in the next 10 minutes. (lesson FB-L03: 170 of 276 games agreed, holding)
+- One game is not a result: each line above is one more game for the running score in the lessons file.
+**THE LESS OBVIOUS MARKETS:** the live engine had not written its full-time table when this review was written.
+- The whole-game rebuild from the tape could not be read (FileNotFoundError).
+**AS PETER (925), every trade (£10 each; reading source; in, out, minutes, profit, why):**
+- under 1.5 goals: v2, in 1.13 at 95', out 1.10 at 95', 0.6 min, +£0.26 (reading turned)
+**AS PETER (925), this game:** +£0.26 on 1 trades.
+
+**Bottom line (14:34 UK):** Chiangrai Utd 1 Rayong FC 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.77-1.77. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£0.14. Both ways now: no reading. **AS PETER (925): +£0.26 on 1 trades; day, all games: +£12.84.**
 
 ### WHAT CHANGED: FULL-TIME Chiangrai Utd 1-0 Rayong FC (14:23 UK, minute 98)
 **Score:** Chiangrai Utd 1 Rayong FC 0 (confirmed by Betfair's Correct Score and its goal-line markets)
@@ -13,7 +45,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Goal signal:** no fresh reading for this game (newest 670 seconds old); the price says ? for the next 10 minutes.
 **Form:** the form book has no row for this game
 **Our expected goals:** Chiangrai Utd 0.00, Rayong FC 0.00 (score 1-0; the market's prices summed to 1.77 and 1.77 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off: this diary did not read the goal lines before the off.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£0.14.
