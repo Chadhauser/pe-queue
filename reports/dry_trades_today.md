@@ -2,15 +2,85 @@
 
 **AS PETER (925), every game as Peter would trade it, £10 a trade (rule 39, £1,000 paper bank; own record, not counted): +£12.84 settled on 18 trades.** Tonight's page: reports/boxing_day_result.md.
 
-**Day's paper total, 14:44 UK: PLANS +£0.00 counted, +£55.45 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£0.12.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone -£3.60 (one day: not a monthly rate). Games: 0 live, 0 about to start, 16 finished, 45 still to come.
+**Day's paper total, 14:47 UK: PLANS +£0.00 counted, +£55.45 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£0.12.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone -£3.60 (one day: not a monthly rate). Games: 0 live, 34 about to start, 16 finished, 11 still to come.
 
-Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£55.45. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,130.29 from £1,000 on 2026-12-16.
+Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£55.45. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,118.93 from £1,000 on 2026-12-16.
 
 **Before the game shows anything: +£16.74 (1 trades, 1 games) | Waits for what the game does: +£38.71 (1 trades, 1 games) | Readings alone: -£0.12 (1 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
+## Starting
+
+- Everton v Sunderland, kick-off 15:00, match odds £353,675 matched. [page](dry_trade_everton_v_sunderland.md)
+
+- Exeter v Newport County, kick-off 15:00, match odds £5,480 matched. [page](dry_trade_exeter_v_newport_county.md)
+
+- Fulham v Brighton, kick-off 15:00, match odds £469,038 matched. [page](dry_trade_fulham_v_brighton.md)
+
+- Mansfield v Barnsley, kick-off 15:00, match odds £8,214 matched. [page](dry_trade_mansfield_v_barnsley.md)
+
+- Bristol Rovers v Walsall, kick-off 15:00, match odds £3,785 matched. [page](dry_trade_bristol_rovers_v_walsall.md)
+
+- Burton Albion v Sheff Wed, kick-off 15:00, match odds £11,124 matched. [page](dry_trade_burton_albion_v_sheff_wed.md)
+
+- MK Dons v Leyton Orient, kick-off 15:00, match odds £15,595 matched. [page](dry_trade_mk_dons_v_leyton_orient.md)
+
+- Leicester v AFC Wimbledon, kick-off 15:00, match odds £9,146 matched. [page](dry_trade_leicester_v_afc_wimbledon.md)
+
+- Tottenham v Bournemouth, kick-off 15:00, match odds £348,528 matched. [page](dry_trade_tottenham_v_bournemouth.md)
+
+- Portsmouth v Watford, kick-off 15:00, match odds £21,970 matched. [page](dry_trade_portsmouth_v_watford.md)
+
+- Notts Co v Cambridge Utd, kick-off 15:00, match odds £16,315 matched. [page](dry_trade_notts_co_v_cambridge_utd.md)
+
+- Charlton v Southampton, kick-off 15:00, match odds £43,592 matched. [page](dry_trade_charlton_v_southampton.md)
+
+- Blackburn v Birmingham, kick-off 15:00, match odds £28,962 matched. [page](dry_trade_blackburn_v_birmingham.md)
+
+- Dunfermline v Raith, kick-off 15:00, match odds £4,489 matched. [page](dry_trade_dunfermline_v_raith.md)
+
+- Cardiff v Millwall, kick-off 15:00, match odds £55,880 matched. [page](dry_trade_cardiff_v_millwall.md)
+
+- Oxford Utd v Plymouth, kick-off 15:00, match odds £43,963 matched. [page](dry_trade_oxford_utd_v_plymouth.md)
+
+- St Johnstone v Aberdeen, kick-off 15:00, match odds £6,547 matched. [page](dry_trade_st_johnstone_v_aberdeen.md)
+
+- Boreham Wood v Wealdstone, kick-off 15:00, match odds £9,800 matched. [page](dry_trade_boreham_wood_v_wealdstone.md)
+
+- Ipswich v Brentford, kick-off 15:00, match odds £306,238 matched. [page](dry_trade_ipswich_v_brentford.md)
+
+- West Ham v Norwich, kick-off 15:00, match odds £31,026 matched. [page](dry_trade_west_ham_v_norwich.md)
+
+- Hamilton v Airdrieonians, kick-off 15:00, match odds £2,748 matched. [page](dry_trade_hamilton_v_airdrieonians.md)
+
+- Stoke v Wrexham, kick-off 15:00, match odds £20,907 matched. [page](dry_trade_stoke_v_wrexham.md)
+
+- Dundee v St Mirren, kick-off 15:00, match odds £11,570 matched. [page](dry_trade_dundee_v_st_mirren.md)
+
+- Tranmere v Accrington, kick-off 15:00, match odds £4,952 matched. [page](dry_trade_tranmere_v_accrington.md)
+
+- Kidderminster v Forest Green, kick-off 15:00, match odds £2,975 matched. [page](dry_trade_kidderminster_v_forest_green.md)
+
+- Cheltenham v Port Vale, kick-off 15:00, match odds £11,642 matched. [page](dry_trade_cheltenham_v_port_vale.md)
+
+- Barnet v Colchester, kick-off 15:00, match odds £8,831 matched. [page](dry_trade_barnet_v_colchester.md)
+
+- Celtic v Motherwell, kick-off 15:00, match odds £79,549 matched. [page](dry_trade_celtic_v_motherwell.md)
+
+- Huddersfield v Blackpool, kick-off 15:00, match odds £13,246 matched. [page](dry_trade_huddersfield_v_blackpool.md)
+
+- Wolves v Swansea, kick-off 15:00, match odds £25,969 matched. [page](dry_trade_wolves_v_swansea.md)
+
+- Preston v Derby, kick-off 15:00, match odds £34,710 matched. [page](dry_trade_preston_v_derby.md)
+
+- Bradford v Stockport, kick-off 15:00, match odds £10,291 matched. [page](dry_trade_bradford_v_stockport.md)
+
+- Lincoln v West Brom, kick-off 15:00, match odds £40,417 matched. [page](dry_trade_lincoln_v_west_brom.md)
+
+- QPR v Bristol City, kick-off 15:00, match odds £29,847 matched. [page](dry_trade_qpr_v_bristol_city.md)
+
 ## Still to come (diary starts 25 minutes before kick-off)
 
-15:00 Fulham v Brighton; 15:00 Tottenham v Bournemouth; 15:00 Ipswich v Brentford; 15:00 Everton v Sunderland; 15:00 Celtic v Motherwell; 15:00 West Ham v Norwich; 15:00 Lincoln v West Brom; 15:00 Preston v Derby; 15:00 Cardiff v Millwall; 15:00 Wolves v Swansea; 15:00 Charlton v Southampton; 15:00 QPR v Bristol City; 15:00 Oxford Utd v Plymouth; 15:00 Notts Co v Cambridge Utd; 15:00 Portsmouth v Watford; 15:00 Blackburn v Birmingham; 15:00 Stoke v Wrexham; 15:00 Huddersfield v Blackpool; 15:00 Leicester v AFC Wimbledon; 15:00 MK Dons v Leyton Orient; 15:00 Boreham Wood v Wealdstone; 15:00 Bristol Rovers v Walsall; 15:00 Cheltenham v Port Vale; 15:00 Burton Albion v Sheff Wed; 15:00 Tranmere v Accrington; 15:00 Mansfield v Barnsley; 15:00 Spartans v Edinburgh City; 15:00 St Johnstone v Aberdeen; 15:00 Kidderminster v Forest Green; 15:00 Bradford v Stockport; 15:00 Dundee v St Mirren; 15:00 Barnet v Colchester; 15:00 Exeter v Newport County; 15:00 Dunfermline v Raith; 15:00 Hamilton v Airdrieonians; 15:00 Salford City v Grimsby; 17:15 Oud-Heverlee Leuven v Westerlo; 17:30 Hull v Liverpool; 17:45 Kilmarnock v Rangers; 18:00 Moghreb Tetouan v FAR Rabat; 18:00 Beitar Jerusalem v FC Ashdod; 19:45 Standard v Union St Gilloise; 19:45 RAAL La Louviere v Waasland-Beveren; 20:00 Newcastle v Man City; 20:00 CODM Meknes v MAS Maghrib A Fes
+15:00 Spartans v Edinburgh City; 15:00 Salford City v Grimsby; 17:15 Oud-Heverlee Leuven v Westerlo; 17:30 Hull v Liverpool; 17:45 Kilmarnock v Rangers; 18:00 Moghreb Tetouan v FAR Rabat; 18:00 Beitar Jerusalem v FC Ashdod; 19:45 Standard v Union St Gilloise; 19:45 RAAL La Louviere v Waasland-Beveren; 20:00 Newcastle v Man City; 20:00 CODM Meknes v MAS Maghrib A Fes
 
 ## Finished
 
@@ -48,4 +118,4 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 Skipped at the start: Valkyrie FC (W) v AC Taipei (W) (only £210 matched at kick-off (floor £2,000)); Lee Man Warriors v Kowloon City FC (only £1,045 matched at kick-off (floor £2,000)); Hualian (W) v Kaohsiung Sunny Bank (W) (only £1,519 matched at kick-off (floor £2,000)); New Taipei Hang Yuen (W) v Taichung Blue Whale (W) (only £463 matched at kick-off (floor £2,000)); Rahmatganj MFS v Fortis FC Limited (only £555 matched at kick-off (floor £2,000)); City Club v Dhaka Abahani (only £330 matched at kick-off (floor £2,000)); Kirivong Sok Sen Chey v Dangkor (only £115 matched at kick-off (floor £2,000)); Hapoel Be'er Sheva U19 v Hapoel Raanana U19 (only £285 matched at kick-off (floor £2,000)); Maccabi Tel Aviv U19 v Maccabi Haifa U19 (only £316 matched at kick-off (floor £2,000)); Phrae United v JL Chiangmai United (only £81 matched at kick-off (floor £2,000)); Prachuap v Ayutthaya United (only £1,114 matched at kick-off (floor £2,000)); Dragon Pathumwan Kanchanabu v Nongbua Pitchaya FC (only £66 matched at kick-off (floor £2,000)); Sheger Ketema v Welwalo Adigrat University (only £863 matched at kick-off (floor £2,000)); Garudayaksa FC v Adhyaksa FC (only £765 matched at kick-off (floor £2,000)); Muangthong Utd v Chanthaburi FC (only £319 matched at kick-off (floor £2,000)); Goztepe U19 v Arca Corum FK U19 (only £249 matched at kick-off (floor £2,000)); Defence Force SC v Hadiah Hosanna FC (only £177 matched at kick-off (floor £2,000)); Muang Loei United F.C. v Mahasarakham Sam Bai Tao (only £86 matched at kick-off (floor £2,000))
 
-_Rebuilt 14:45:05 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 14:48:00 UK on a change in any game. Plans and readings alone are kept apart and never added._
