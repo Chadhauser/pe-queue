@@ -1,7 +1,7 @@
 **No work in 3+ days: American football (7 d), Baseball (7 d), Rugby (union and league) (7 d), Cricket (3 d), Esports (3 d).** **Idea cards past their date: FB-01 (Football), FB-03 (Football), FB-04 (Football), FB-05 (Football), FB-06 (Football), FB-07 (Football), FB-08 (Football), FB-10 (Football), FB-11 (Football), FB-12 (Football), FB-13 (Football), FB-14 (Football), FB-15 (Football), FB-16 (Football), FB-18 (Football), FB-19 (Football), FB-20 (Football), FB-21 (Football), FB-22 (Football), FB-23 (Football), FB-24 (Football), FB-25 (Football), FB-26 (Football), FB-28 (Football), FB-29 (Football), FB-30 (Football), FB-31 (Football), FB-32 (Football), FB-33 (Football), FB-34 (Football), TD-D013 (Football), TD-D016 (Football), FB-37 (Football), FB-38 (Football), FB-39 (Football), FB-40 (Football), FB-42 (Football), FB-L874-BackFavouriteTradeFirstG (Football), FB-L874-HomeGains (Football), FB-49 (Football), FB-50 (Football), FB-SIG877 (Football), FB-L874-BackOver25At65When11 (Football), TD-D001 (Horse racing), TD-D010 (Horse racing), RC-10 (Horse racing), RC-SIG877 (Horse racing), RD-AMERICANFO (American football), RD-RUGBY (Rugby (union and league)).**
 
 # The portfolio: every sport and exchange, one row each
-_Rebuilt Sat 26 Dec 2026 03:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
+_Rebuilt Sat 26 Dec 2026 04:20 UTC by /root/pe-desks/portfolio.py (plain program, hourly). Paper only. Every figure is read from a file or table named in the key below; nothing is estimated._
 
 Paper bank: £1,134.00 (from £1,000 on 2026-12-16), settled bets only, each once.
 
@@ -28,7 +28,7 @@ Making money at honest fills (paper): Horse racing +£120 in 9 d (182 bets, each
 - plans on paper: 4 frozen on the trader (2 waiting: engine not built); 4 older paper rules
 - live honest paper bets: 178 of 30 on 7 days (Racing In-Running Place Lag)
 - money at honest fills (paper, flat, each bet once): +£120 in 9 d (182 bets, each once; not a monthly rate: under 20 days)
-- days since anyone worked on it: 1 (2026-12-25, desk report)
+- days since anyone worked on it: 0 (2026-12-26, improver tried it)
 - ideas open: 19 (ideas/racing.md)
 - next attempt due: 2026-12-24 (TD-D001) **PAST ITS DATE: TD-D001, TD-D010, RC-10, RC-SIG877**
 - next step: (g) keep it honest daily: live against replay, why any down day; date: 2026-12-25
