@@ -2,7 +2,7 @@
 
 **AS PETER (925), every game as Peter would trade it, £10 a trade (rule 39, £1,000 paper bank; own record, not counted): +£1.56 settled on 6 trades.** Tonight's page: reports/boxing_day_result.md.
 
-**Day's paper total, 11:44 UK: PLANS +£0.00 counted, +£55.45 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£0.12.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone -£3.60 (one day: not a monthly rate). Games: 1 live, 0 about to start, 4 finished, 62 still to come.
+**Day's paper total, 11:46 UK: PLANS +£0.00 counted, +£55.45 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£0.12.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone -£3.60 (one day: not a monthly rate). Games: 1 live, 0 about to start, 4 finished, 62 still to come.
 
 Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£55.45. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,134.00 from £1,000 on 2026-12-16.
 
@@ -10,7 +10,7 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 ## Live
 
-- **Buriram Utd 0-0 Bangkok Utd**, 44'. Expected goals ours 1.28 v market 1.45 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_buriram_utd_v_bangkok_utd.md)
+- **Buriram Utd 0-0 Bangkok Utd**, 45'. Expected goals ours 1.29 v market 1.47 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_buriram_utd_v_bangkok_utd.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -28,4 +28,4 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 Skipped at the start: Valkyrie FC (W) v AC Taipei (W) (only £210 matched at kick-off (floor £2,000)); Lee Man Warriors v Kowloon City FC (only £1,045 matched at kick-off (floor £2,000)); Hualian (W) v Kaohsiung Sunny Bank (W) (only £1,519 matched at kick-off (floor £2,000)); New Taipei Hang Yuen (W) v Taichung Blue Whale (W) (only £463 matched at kick-off (floor £2,000)); Rahmatganj MFS v Fortis FC Limited (only £555 matched at kick-off (floor £2,000)); City Club v Dhaka Abahani (only £330 matched at kick-off (floor £2,000)); Kirivong Sok Sen Chey v Dangkor (only £115 matched at kick-off (floor £2,000)); Hapoel Be'er Sheva U19 v Hapoel Raanana U19 (only £285 matched at kick-off (floor £2,000)); Maccabi Tel Aviv U19 v Maccabi Haifa U19 (only £316 matched at kick-off (floor £2,000)); Phrae United v JL Chiangmai United (only £81 matched at kick-off (floor £2,000)); Prachuap v Ayutthaya United (only £1,114 matched at kick-off (floor £2,000)); Dragon Pathumwan Kanchanabu v Nongbua Pitchaya FC (only £66 matched at kick-off (floor £2,000))
 
-_Rebuilt 11:44:26 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 11:46:07 UK on a change in any game. Plans and readings alone are kept apart and never added._
