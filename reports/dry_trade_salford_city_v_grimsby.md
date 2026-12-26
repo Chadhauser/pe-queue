@@ -5,30 +5,35 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (15:26 UK):** Salford City 0 Grimsby 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.36-0.34. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (15:30 UK):** Salford City 0 Grimsby 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.42-0.39. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:28 UK, minute 28)
+**Score:** Salford City 0 Grimsby 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 49 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 1751 seconds old); the price says 29% for the next 10 minutes.
+**Fair price v market:** Salford City 37% v 38%, draw 30% v 29%, Grimsby 33% v 33%; over 0.5 goals 87% v 91%
+**Form:** Salford City 6 points from last 6, scoring 1.0 and conceding 1.2 a game; Grimsby 11 points, 1.7 and 1.0. Rating gap +84 to Salford City. Rest 9 v 7 days.
+**Our expected goals:** Salford City 0.00, Grimsby 0.00 (score 0-0; the market's prices summed to 0.42 and 0.39 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Salford City 1.47, Grimsby 1.31, total 2.78 (ratings to 2026-12-23, 198+ games each); rest of game from minute 28: 2.08; chances so far 0.00-0.29 (on target 0-1, shots 8-1, Sofascore, 211 s old, its minute 24); running total 2.37. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.17.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.23 a minute over the last 5 (3 ticks, 13.50 to 12.00); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£4.41. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 17 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.83 a minute over the last 5 (6 ticks, 3.85 to 3.55); a goal would have cost -£33.96. The goal side lost £0.42 a minute in drift; a goal would have paid +£12.03. Break-even: the no-goal side if a goal comes less than 20 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- the draw (back it / lay it): no goal paid +£0.41 a minute over the last 5 (3 ticks, 3.70 to 3.55); a goal would have cost -£9.30 (reopened price from our fair price). The goal side lost £0.43 a minute in drift; a goal would have paid +£10.19. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 20 times in 100; the market says 29%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 23' ? v 28% (0-0); 24' ? v 28%; 25' ? v 28%; 26' ? v 29%; 27' ? v 29%
+- EACH GAME 923 (trade model, paper, on watch): 910 reading 35 s old.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1754 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 43 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 49 s old).
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (15:23 UK, minute 23)
 **Score:** Salford City 0 Grimsby 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 31 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 1420 seconds old); the price says 28% for the next 10 minutes.
-**Fair price v market:** Salford City 37% v 39%, draw 29% v 27%, Grimsby 34% v 34%; over 0.5 goals 89% v 92%
-**Form:** Salford City 6 points from last 6, scoring 1.0 and conceding 1.2 a game; Grimsby 11 points, 1.7 and 1.0. Rating gap +84 to Salford City. Rest 9 v 7 days.
-**Our expected goals:** Salford City 0.00, Grimsby 0.00 (score 0-0; the market's prices summed to 0.32 and 0.30 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Salford City 1.47, Grimsby 1.31, total 2.78 (ratings to 2026-12-23, 198+ games each); rest of game from minute 25: 2.16; chances so far 0.00-0.29 (on target 0-1, shots 8-1, Sofascore, 17 s old, its minute 24); running total 2.45. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.17.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£2.54 a minute over the last 5 (7 ticks, 17.00 to 13.50); a goal would have cost -£50.00. The goal side lost £0.09 a minute in drift; a goal would have paid +£3.92. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 19 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.65 a minute over the last 5 (8 ticks, 4.50 to 3.85); a goal would have cost -£33.33. The goal side lost £0.51 a minute in drift; a goal would have paid +£9.44. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 35 in 100.
-- the draw (back it / lay it): no goal paid +£0.13 a minute over the last 5 (1 ticks, 3.75 to 3.70); a goal would have cost -£9.35 (reopened price from our fair price). The goal side lost £0.14 a minute in drift; a goal would have paid +£10.23. Break-even: the no-goal side if a goal comes less than 12 in 100 in 10 minutes, the goal side if more than 12 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 28%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 17' ? v 27% (0-0); 18' ? v 28%; 21' ? v 28%; 22' ? v 28%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 46 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1422 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 50 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 31 s old).
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (15:17 UK, minute 17)
 **Score:** Salford City 0 Grimsby 0 (confirmed by Betfair's Correct Score and its goal-line markets)
