@@ -2,7 +2,7 @@
 
 **AS PETER (925), every game as Peter would trade it, £10 a trade (rule 39, £1,000 paper bank; own record, not counted): +£1.33 settled on 9 trades.** Tonight's page: reports/boxing_day_result.md.
 
-**Day's paper total, 13:25 UK: PLANS -£6.92 counted, +£40.25 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£0.12.** At the £50 cap, a month of days like this so far: plans counted -£207.60, readings alone -£3.60 (one day: not a monthly rate). Games: 11 live, 0 about to start, 5 finished, 45 still to come.
+**Day's paper total, 13:26 UK: PLANS -£6.92 counted, +£40.25 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) -£0.12.** At the £50 cap, a month of days like this so far: plans counted -£207.60, readings alone -£3.60 (one day: not a monthly rate). Games: 11 live, 0 about to start, 5 finished, 45 still to come.
 
 Trader's own record today (football, settled, each trade once, 1 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£55.45. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,119.76 from £1,000 on 2026-12-16.
 
@@ -10,11 +10,11 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 ## Live
 
-- **PSS Sleman 0-1 Persija Jakarta (goal pending)**, 70'. Expected goals ours 0.00 v market 2.39 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pss_sleman_v_persija_jakarta.md)
+- **PSS Sleman 0-1 Persija Jakarta (goal pending)**, 70'. Expected goals ours 0.00 v market 2.44 v goals 1. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_pss_sleman_v_persija_jakarta.md)
 
-- **Persijap Jepara 1-1 PSM Makassar**, 69'. Expected goals ours 0.00 v market 2.26 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_persijap_jepara_v_psm_makassar.md)
+- **Persijap Jepara 1-1 PSM Makassar**, 70'. Expected goals ours 0.00 v market 2.30 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_persijap_jepara_v_psm_makassar.md)
 
-- **Port FC 0-0 Uthai Thani**, 69'. Expected goals ours 0.00 v market 3.34 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_port_fc_v_uthai_thani.md)
+- **Port FC 0-0 Uthai Thani**, 71'. Expected goals ours 0.00 v market 3.46 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_port_fc_v_uthai_thani.md)
 
 - **Aston Villa 2-0 Leeds**, 45'. Expected goals ours 0.00 v market 1.45 v goals 2. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£22.92 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£22.92). Stats xG (ours, 897): 3.04 pre-match, 1.77 still to come, chances so far 0.58 (stats feed 108 s old). [page](dry_trade_aston_villa_v_leeds.md)
 
@@ -50,4 +50,4 @@ Trader's own record today (football, settled, each trade once, 1 games; this is 
 
 Skipped at the start: Valkyrie FC (W) v AC Taipei (W) (only £210 matched at kick-off (floor £2,000)); Lee Man Warriors v Kowloon City FC (only £1,045 matched at kick-off (floor £2,000)); Hualian (W) v Kaohsiung Sunny Bank (W) (only £1,519 matched at kick-off (floor £2,000)); New Taipei Hang Yuen (W) v Taichung Blue Whale (W) (only £463 matched at kick-off (floor £2,000)); Rahmatganj MFS v Fortis FC Limited (only £555 matched at kick-off (floor £2,000)); City Club v Dhaka Abahani (only £330 matched at kick-off (floor £2,000)); Kirivong Sok Sen Chey v Dangkor (only £115 matched at kick-off (floor £2,000)); Hapoel Be'er Sheva U19 v Hapoel Raanana U19 (only £285 matched at kick-off (floor £2,000)); Maccabi Tel Aviv U19 v Maccabi Haifa U19 (only £316 matched at kick-off (floor £2,000)); Phrae United v JL Chiangmai United (only £81 matched at kick-off (floor £2,000)); Prachuap v Ayutthaya United (only £1,114 matched at kick-off (floor £2,000)); Dragon Pathumwan Kanchanabu v Nongbua Pitchaya FC (only £66 matched at kick-off (floor £2,000)); Sheger Ketema v Welwalo Adigrat University (only £863 matched at kick-off (floor £2,000)); Garudayaksa FC v Adhyaksa FC (only £765 matched at kick-off (floor £2,000)); Muangthong Utd v Chanthaburi FC (only £319 matched at kick-off (floor £2,000)); Goztepe U19 v Arca Corum FK U19 (only £249 matched at kick-off (floor £2,000)); Defence Force SC v Hadiah Hosanna FC (only £177 matched at kick-off (floor £2,000)); Muang Loei United F.C. v Mahasarakham Sam Bai Tao (only £86 matched at kick-off (floor £2,000))
 
-_Rebuilt 13:25:11 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 13:26:47 UK on a change in any game. Plans and readings alone are kept apart and never added._
