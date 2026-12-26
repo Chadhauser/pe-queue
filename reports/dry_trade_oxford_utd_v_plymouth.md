@@ -5,30 +5,54 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:04 UK):** Oxford Utd 0 Plymouth 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.94-0.61. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:07 UK):** Oxford Utd 0 Plymouth 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.01-0.64. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:06 UK, minute 50)
+**Score:** Oxford Utd 0 Plymouth 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 33 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 383 seconds old); the price says 34% for the next 10 minutes.
+**Fair price v market:** Oxford Utd 19% v 22%, draw 28% v 30%, Plymouth 53% v 48%; over 1.5 goals 78% v 82%
+**Form:** Oxford Utd 11 points from last 6, scoring 1.5 and conceding 1.0 a game; Plymouth 3 points, 0.8 and 1.8. Rating gap +155 to Oxford Utd. Rest 7 v 7 days.
+**Our expected goals:** Oxford Utd 0.00, Plymouth 0.00 (score 0-1; the market's prices summed to 1.01 and 0.64 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Oxford Utd 1.72, Plymouth 1.76, total 3.49 (ratings to 2026-12-23, 12+ games each); rest of game from minute 49: 1.83; chances so far 0.57-0.86 (on target 2-3, shots 7-5, Sofascore, 187 s old, its minute 45); running total 3.27. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.07.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.20 a minute over the last 5 (5 ticks, 6.40 to 5.70); a goal would have cost -£50.00. The goal side lost £0.16 a minute in drift; a goal would have paid +£9.80. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 14 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.69 a minute over the last 5 (7 ticks, 2.14 to 2.00); a goal would have cost -£31.23. The goal side lost £0.64 a minute in drift; a goal would have paid +£26.91. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 19 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 19 times in 100; the market says 34%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 47' ? v 33% (0-1); 48' ? v 34%
+- EACH GAME 923 (trade model, paper, on watch): no reading (87 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (386 s old, must be under 180 s) (rule 38).
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 0 - 1 (current score): back/lay 5.60/5.70 now, 6.20/6.40 5 minutes ago; one quiet minute +£1.20 per £50 backed; a goal now -£50.00; gap 1 steps; money waiting £5 at our resting price, £3 to take; should be 5.61 from the busy markets (behind by 0 steps).
+  - Correct score 1 - 1 (Oxford Utd scores next): back/lay 4.50/4.60 now, 4.60/4.80 5 minutes ago; one quiet minute +£0.43 per £50 backed; a goal now -£29.51; gap 1 steps; money waiting £10 at our resting price, £8 to take; should be 4.79 from the busy markets (behind by 2 steps).
+  - Correct score 0 - 2 (Plymouth scores next): back/lay 10.00/11.00 now, 9.80/10.50 5 minutes ago; one quiet minute -£0.45 per £50 backed; a goal now -£1.00; gap 2 steps; money waiting £19 at our resting price, £11 to take; should be 10.14 from the busy markets (behind by 1 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 0 s. Offers rested at the true price inside the gap: 8 placed, 3 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 4.40: +£4.02 on £50 (+8.0p per £1), quiet minute -£0.89, gap 1 steps, money £76, implied 4.01**
+    - **Goal Lines: back Over 4.5 at 11.50: +£3.58 on £38 (+9.5p per £1), quiet minute -, gap - steps, money £38, implied 10.31**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 12.50: +£2.07 on £11 (+19.0p per £1), quiet minute -£1.48, gap 2 steps, money £11, implied 10.31**
+    - **Correct Score: back Any Other Away Win at 65.00: +£1.32 on £8 (+16.4p per £1), quiet minute -, gap - steps, money £8, implied 54.74**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 44.00: +£1.16 on £3 (+34.7p per £1), quiet minute -£2.00, gap 3 steps, money £3, implied 32.02**
+    - **Over/Under 6.5 Goals: back Over 6.5 Goals at 130.00: +£1.09 on £12 (+9.0p per £1), quiet minute -, gap - steps, money £12, implied 116.92**
+    - **Match Odds: lay The Draw at 3.40: +£0.99 on £50 (+2.0p per £1), quiet minute +£0.00, gap 1 steps, money £121, implied 3.52**
+    - **Over/Under 2.5 Goals: back Over 2.5 Goals at 1.99: +£0.68 on £50 (+1.4p per £1), quiet minute -£0.60, gap 1 steps, money £138, implied 1.94**
+    - **Match Odds and Over/Under 2.5 Goals: lay Draw/Under 2.5 Goals at 4.70: +£0.17 on £50 (+0.3p per £1), quiet minute -£0.73, gap 6 steps, money £143, implied 4.79**
+    - **Asian Handicap: back Oxford Utd -1.25 at 12.49: +£0.02 on £2 (+1.1p per £1), quiet minute -£2.18, gap 12 steps, money £2, implied 12.11**
+    - Both teams to Score?: lay Yes at 1.45: -£0.01 on £1 (-0.7p per £1), quiet minute +£0.14, gap 4 steps, money £1, implied 1.45
+    - Double Chance: lay Home or Draw at 1.94: -£0.08 on £50 (-0.2p per £1), quiet minute +£0.11, gap 9 steps, money £51, implied 1.96
+  - Break-even, back Over 0.75 (Goal Lines): pays if a goal comes more than -; the market says 29 in 100; we say -.
+  - Break-even, back Over 1 (Goal Lines): pays if a goal comes more than -; the market says 29 in 100; we say -.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
+- 910 READINGS: no reading (last one 37 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 43 s old).
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:00 UK, minute 45)
 **Score:** Oxford Utd 0 Plymouth 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 has no row for this game; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 187 seconds old); the price says 31% for the next 10 minutes.
-**Fair price v market:** Oxford Utd 16% v 23%, draw 27% v 30%, Plymouth 57% v 47%; over 1.5 goals 77% v 84%
-**Form:** Oxford Utd 11 points from last 6, scoring 1.5 and conceding 1.0 a game; Plymouth 3 points, 0.8 and 1.8. Rating gap +155 to Oxford Utd. Rest 7 v 7 days.
-**Our expected goals:** Oxford Utd 0.00, Plymouth 0.00 (score 0-1; the market's prices summed to 0.89 and 0.58 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Oxford Utd 1.72, Plymouth 1.76, total 3.49 (ratings to 2026-12-23, 12+ games each); rest of game from minute 47: 1.92; chances so far 0.57-0.86 (on target 2-3, shots 7-5, Sofascore, 33 s old, its minute 45); running total 3.36. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.07.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid +£1.84 a minute over the last 5 (6 ticks, 7.60 to 6.40); a goal would have cost -£50.00. The goal side lost £0.33 a minute in drift; a goal would have paid +£7.84. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 30 in 100.
-- under 2.5 / over 2.5 goals: no goal paid +£1.27 a minute over the last 5 (14 ticks, 2.44 to 2.16); a goal would have cost -£30.94. The goal side lost £0.85 a minute in drift; a goal would have paid +£21.23. Break-even: the no-goal side if a goal comes less than 29 in 100 in 10 minutes, the goal side if more than 29 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 27 times in 100; the market says 31%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- EACH GAME 923: this game is not in the live list.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (189 s old, must be under 180 s) (rule 38).
-- The less obvious markets feed is late (49 s old): not shown, do nothing on it.
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 26 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-- 910 READINGS: no reading (last one 307 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): this game is not in the live list.
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (15:54 UK, minute 45)
 **Score:** Oxford Utd 0 Plymouth 1 (confirmed by Betfair's Correct Score and its goal-line markets)

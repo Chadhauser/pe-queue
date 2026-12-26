@@ -5,31 +5,36 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:03 UK):** Leicester 0 AFC Wimbledon 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.35-0.43. The live trader: 1 positions on this game (0 counted, the rest watching only), -£0.43 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:08 UK):** Leicester 0 AFC Wimbledon 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.50-0.48. The live trader: 1 positions on this game (0 counted, the rest watching only), -£1.67 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:07 UK, minute 51)
+**Score:** Leicester 0 AFC Wimbledon 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 has no fair price for the next goal line; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 443 seconds old); the price says 37% for the next 10 minutes.
+**Fair price v market:** Leicester 57% v 63%, draw 31% v 28%, AFC Wimbledon 12% v 10%; over 0.5 goals 80% v 84%
+**Form:** Leicester 10 points from last 6, scoring 1.0 and conceding 1.0 a game; AFC Wimbledon 7 points, 1.0 and 1.3. Rating gap +205 to Leicester. Rest 7 v 7 days.
+**Our expected goals:** Leicester 0.00, AFC Wimbledon 0.00 (score 0-0; the market's prices summed to 1.50 and 0.48 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Leicester 1.81, AFC Wimbledon 1.08, total 2.89 (ratings to 2026-12-23, 13+ games each); rest of game from minute 51: 1.46; chances so far 1.43-0.29 (on target 5-1, shots 12-2, Sofascore, 53 s old, its minute 50); running total 3.18. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.48.
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.16; now -£1.67 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Over 1.5 Goals at 1.77 (Half-Time 0-0 Over 0.5 and 1.5 (10k floor), on the card as trade); the instruction is 467 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.90 a minute over the last 5 (6 ticks, 7.40 to 6.20); a goal would have cost -£50.00. The goal side lost £0.25 a minute in drift; a goal would have paid +£8.33. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 23 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£1.43 a minute over the last 5 (15 ticks, 2.36 to 2.06); a goal would have cost -£30.97. The goal side lost £1.02 a minute in drift; a goal would have paid +£23.28. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- the draw (back it / lay it): no goal paid +£0.54 a minute over the last 5 (4 ticks, 3.80 to 3.60); a goal would have cost -£25.65 (reopened price from our fair price). The goal side lost £0.56 a minute in drift; a goal would have paid +£25.45. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 18 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 28 times in 100; the market says 37%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 47' ? v 35% (0-0); 48' ? v 36%; 50' ? v 37%
+- EACH GAME 923 (trade model, paper, on watch): IN lay Over 0.5 at 1.17 (predicted £+8.2 at £50, exit vturnL).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (445 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 25 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (last one 35 s old, limit 30 s).
 
 ### WHAT CHANGED: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) IN: BACK Over 0.5 Goals at 1.16 (watching only); Half-Time 0-0 Over 0.5 and 1.5 (10k floor) IN (more fill): BACK Over 1.5 Goals at 1.77 (watching only) (16:01 UK, minute 45)
 **Score:** Leicester 0 AFC Wimbledon 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 has no row for this game; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 201 seconds old); the price says 33% for the next 10 minutes.
-**Fair price v market:** Leicester 57% v 63%, draw 31% v 26%, AFC Wimbledon 12% v 10%; over 0.5 goals 79% v 86%
-**Form:** Leicester 10 points from last 6, scoring 1.0 and conceding 1.0 a game; AFC Wimbledon 7 points, 1.0 and 1.3. Rating gap +205 to Leicester. Rest 7 v 7 days.
-**Our expected goals:** Leicester 0.00, AFC Wimbledon 0.00 (score 0-0; the market's prices summed to 1.29 and 0.41 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Leicester 1.81, AFC Wimbledon 1.08, total 2.89 (ratings to 2026-12-23, 13+ games each); rest of game from minute 47: 1.60; chances so far 1.15-0.29 (on target 4-1, shots 9-2, Sofascore, 192 s old, its minute 45); running total 3.03. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.48.
-**What we did (the live trader's frozen plans, paper):** 15:59 Half-Time 0-0 Over 0.5 and 1.5 (10k floor): entry, Over 0.5 Goals, BACK, asked the best price on offer, got 1.16, stake £25.00, target none, stop none; why: filled 25.00 at 1.16 (watching only: not counted); 15:59 Half-Time 0-0 Over 0.5 and 1.5 (10k floor): entry, Over 1.5 Goals, BACK, asked the best price on offer, got 1.77, stake £25.00, target none, stop none; why: filled 25.00 at 1.16 (watching only: not counted); OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.16; now -£0.43 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 1.5 Goals at 1.77 (Half-Time 0-0 Over 0.5 and 1.5 (10k floor), on the card as trade); the instruction is 130 seconds old.**
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.63 a minute over the last 5 (6 ticks, 8.40 to 7.20); a goal would have cost -£50.00. The goal side lost £0.26 a minute in drift; a goal would have paid +£6.86. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 27 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£1.43 a minute over the last 5 (16 ticks, 2.52 to 2.20); a goal would have cost -£32.50. The goal side lost £0.86 a minute in drift; a goal would have paid +£21.78. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 28 in 100.
-- the draw (back it / lay it): no goal paid +£0.87 a minute over the last 5 (4 ticks, 4.30 to 3.95); a goal would have cost -£26.38 (reopened price from our fair price). The goal side lost £0.91 a minute in drift; a goal would have paid +£26.39. Break-even: the no-goal side if a goal comes less than 25 in 100 in 10 minutes, the goal side if more than 26 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 25 times in 100; the market says 33%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- EACH GAME 923: this game is not in the live list.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (204 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 382 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): this game is not in the live list.
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (15:59 UK, minute 45)
 **Score:** Leicester 0 AFC Wimbledon 0 (confirmed by Betfair's Correct Score and its goal-line markets)

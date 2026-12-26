@@ -5,33 +5,37 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:02 UK):** Lincoln 0 West Brom 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.47-0.69. The live trader: 2 positions on this game (0 counted, the rest watching only), -£0.71 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:08 UK):** Lincoln 0 West Brom 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.50-0.72. The live trader: 2 positions on this game (0 counted, the rest watching only), -£2.72 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:07 UK, minute 51)
+**Score:** Lincoln 0 West Brom 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 41 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 449 seconds old); the price says 25% for the next 10 minutes.
+**Fair price v market:** Lincoln 22% v 22%, draw 43% v 44%, West Brom 35% v 35%; over 0.5 goals 68% v 68%
+**Form:** Lincoln 6 points from last 6, scoring 1.2 and conceding 1.7 a game; West Brom 13 points, 1.5 and 0.5. Rating gap -15 to Lincoln. Rest 7 v 8 days.
+**Our expected goals:** Lincoln 0.00, West Brom 0.00 (score 0-0; the market's prices summed to 0.50 and 0.72 over the same minutes)
+**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.39; now -£1.36 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.39; now -£1.36 if closed at the real price
+**If you were trading this by hand, this is the moment and the price: BACK Over 0.5 Goals at 1.39 (Half-Time 0-0 Over 0.5 and 1.5, on the card as trade); the instruction is 456 seconds old.**
+**If you were trading this by hand, this is the moment and the price: BACK Over 0.5 Goals at 1.39 (Half-Time 0-0 Over 0.5 and 1.5 (10k floor), on the card as trade); the instruction is 456 seconds old.**
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 0.5 / over 0.5 goals: no goal paid +£1.07 a minute over the last 5 (7 ticks, 3.55 to 3.20); a goal would have cost -£50.00. The goal side lost £0.41 a minute in drift; a goal would have paid +£20.09. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 17 in 100.
+- under 1.5 / over 1.5 goals: no goal paid +£0.53 a minute over the last 5 (8 ticks, 1.57 to 1.49); a goal would have cost -£25.47. The goal side lost £0.97 a minute in drift; a goal would have paid +£44.33. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 18 in 100.
+- the draw (back it / lay it): no goal paid +£0.34 a minute over the last 5 (4 ticks, 2.38 to 2.30); a goal would have cost -£16.70 (reopened price from our fair price). The goal side lost £0.35 a minute in drift; a goal would have paid +£16.64. Break-even: the no-goal side if a goal comes less than 17 in 100 in 10 minutes, the goal side if more than 17 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 18 times in 100; the market says 25%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 48' ? v 24% (0-0); 49' ? v 25%
+- EACH GAME 923 (trade model, paper, on watch): no reading (32 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (452 s old, must be under 180 s) (rule 38).
+- The less obvious markets feed is late (53 s old): not shown, do nothing on it.
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 28 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+- 910 READINGS: no reading (last one 36 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (last one 41 s old, limit 30 s).
 
 ### WHAT CHANGED: Half-Time 0-0 Over 0.5 and 1.5 IN: BACK Over 0.5 Goals at 1.39 (watching only); Half-Time 0-0 Over 0.5 and 1.5 (10k floor) IN: BACK Over 0.5 Goals at 1.39 (watching only) (16:01 UK, minute 45)
 **Score:** Lincoln 0 West Brom 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: no goal-signal input row from 910 this cycle: v2 shows 'no reading'; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 200 seconds old); the price says 22% for the next 10 minutes.
-**Fair price v market:** Lincoln 22% v 22%, draw 44% v 42%, West Brom 35% v 35%; over 0.5 goals 67% v 71%
-**Form:** Lincoln 6 points from last 6, scoring 1.2 and conceding 1.7 a game; West Brom 13 points, 1.5 and 0.5. Rating gap -15 to Lincoln. Rest 7 v 8 days.
-**Our expected goals:** Lincoln 0.00, West Brom 0.00 (score 0-0; the market's prices summed to 0.47 and 0.69 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Lincoln 1.39, West Brom 1.34, total 2.73 (ratings to 2026-12-23, 13+ games each); rest of game from minute 45: 1.59; chances so far 0.29-0.29 (on target 1-1, shots 9-5, Sofascore, 125 s old, its minute 45); running total 2.16. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.41.
-**What we did (the live trader's frozen plans, paper):** OPEN: Half-Time 0-0 Over 0.5 and 1.5 on Over 0.5 Goals, in at 1.39; now -£0.35 if closed at the real price; OPEN: Half-Time 0-0 Over 0.5 and 1.5 (10k floor) on Over 0.5 Goals, in at 1.39; now -£0.35 if closed at the real price
-**If you were trading this by hand, this is the moment and the price: BACK Over 0.5 Goals at 1.39 (Half-Time 0-0 Over 0.5 and 1.5, on the card as trade); the instruction is 128 seconds old.**
-**If you were trading this by hand, this is the moment and the price: BACK Over 0.5 Goals at 1.39 (Half-Time 0-0 Over 0.5 and 1.5 (10k floor), on the card as trade); the instruction is 128 seconds old.**
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 0.5 / over 0.5 goals: no goal paid +£1.10 a minute over the last 5 (8 ticks, 3.95 to 3.55); a goal would have cost -£50.00. The goal side lost £0.29 a minute in drift; a goal would have paid +£17.64. Break-even: the no-goal side if a goal comes less than 18 in 100 in 10 minutes, the goal side if more than 14 in 100.
-- under 1.5 / over 1.5 goals: no goal paid +£0.50 a minute over the last 5 (8 ticks, 1.66 to 1.58); a goal would have cost -£26.62. The goal side lost £0.86 a minute in drift; a goal would have paid +£39.90. Break-even: the no-goal side if a goal comes less than 16 in 100 in 10 minutes, the goal side if more than 18 in 100.
-- the draw (back it / lay it): no goal paid +£0.41 a minute over the last 5 (5 ticks, 2.48 to 2.38); a goal would have cost -£17.23 (reopened price from our fair price). The goal side lost £0.34 a minute in drift; a goal would have paid +£17.41. Break-even: the no-goal side if a goal comes less than 19 in 100 in 10 minutes, the goal side if more than 16 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 18 times in 100; the market says 23%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
-- EACH GAME 923 (trade model, paper, on watch): no reading (112 s old).
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (203 s old, must be under 180 s) (rule 38).
-- The less obvious markets feed is late (44 s old): not shown, do nothing on it.
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 28 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-- 910 READINGS: no reading (half time or finished).
-- GOAL SIGNAL v2 (921): no reading (no goal-signal input row from 910 this cycle: v2 shows 'no reading').
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:00 UK, minute 45)
 **Score:** Lincoln 0 West Brom 0 (confirmed by Betfair's Correct Score and its goal-line markets)
