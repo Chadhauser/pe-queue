@@ -2,15 +2,15 @@
 
 **AS PETER (925), every game as Peter would trade it, £10 a trade (rule 39, £1,000 paper bank; own record, not counted): +£0.00 settled on 0 trades.** Tonight's page: reports/boxing_day_result.md.
 
-**Day's paper total, 06:58 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 0 live, 1 about to start, 0 finished, 77 still to come.
+**Day's paper total, 07:00 UK: PLANS +£0.00 counted, +£0.00 watching (each trade once; settled plus open at the real price). READINGS ALONE (rule 872 shadow, not counted) +£0.00.** At the £50 cap, a month of days like this so far: plans counted +£0.00, readings alone +£0.00 (one day: not a monthly rate). Games: 1 live, 0 about to start, 0 finished, 77 still to come.
 
 Trader's own record today (football, settled, each trade once, 0 games; this is the record that counts, the totals above are this page's games only): counted +£0.00, watching +£0.00. In the paper bank (settled bets only, each once): football +£0.00 on 0 bets; bank £1,134.00 from £1,000 on 2026-12-16.
 
 **Before the game shows anything: +£0.00 (0 trades, 0 games) | Waits for what the game does: +£0.00 (0 trades, 0 games) | Readings alone: +£0.00 (0 games with a trade) (today, settled plus open, counted and watching together; job 885)**
 
-## Starting
+## Live
 
-- Taichung Sakura (W) v Taipei Bravo (W), kick-off 07:00, match odds £7,542 matched. [page](dry_trade_taichung_sakura_w_v_taipei_bravo_w.md)
+- **Taichung Sakura (W) 0-0 Taipei Bravo (W)**, 1'. Expected goals ours 0.00 v market 0.00 v goals 0. Open: no plan open; readings alone flat. Game: plans +£0.00 counted, +£0.00 watching; readings alone +£0.00. Trader's own settled record for this game: none settled yet (page shows +£0.00). [page](dry_trade_taichung_sakura_w_v_taipei_bravo_w.md)
 
 ## Still to come (diary starts 25 minutes before kick-off)
 
@@ -18,4 +18,4 @@ Trader's own record today (football, settled, each trade once, 0 games; this is 
 
 Skipped at the start: Valkyrie FC (W) v AC Taipei (W) (only £210 matched at kick-off (floor £2,000))
 
-_Rebuilt 06:58:06 UK on a change in any game. Plans and readings alone are kept apart and never added._
+_Rebuilt 07:00:03 UK on a change in any game. Plans and readings alone are kept apart and never added._
