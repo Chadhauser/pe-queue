@@ -19,7 +19,7 @@ Must-haves not fully met, and why: **2:** the 2019-2026 minute record has no goa
 4. **Card:** reports/plans_today.md, pushed before the 12:30 kick-offs, all games on one page.
 5. **Paper record "Plan Card 927":** 0 entries possible today, because nothing is carded. After the games I will also mark each game's nearest plan green, red or no-entry from the match events, labelled as not carded.
 
-**Turned over (rule 4):** the Kilmarnock plan's other side, laying a first-half goal at 0-0 at 25 min, makes about +4 per 100 before 2025 at 1.95. It lost since 2025, so the two periods disagree. That is not a plan either.
+**Turned over (rule 4):** the Kilmarnock plan's other side, laying a first-half goal at 0-0 at 25 min, makes +11.5 per 100 bets before 2025 at 1.95 (55.2% no goal x 0.98, less 44.8% x 0.95), and -35.7 since 2025 (13 games). The two periods disagree. That is not a plan either.
 
 ## Checks
 | # | criterion | result | evidence |
