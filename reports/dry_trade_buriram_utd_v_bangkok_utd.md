@@ -5,30 +5,45 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (12:33 UK):** Buriram Utd 3 Bangkok Utd 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.88-0.41, the market's 1.73-1.03. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.38. Both ways now: no reading. **AS PETER (925): +£0.38 on 1 trades, open -£0.24; day, all games: +£1.94.**
+**Bottom line (12:34 UK):** Buriram Utd 3 Bangkok Utd 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.88-0.41, the market's 1.73-1.03. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways -£3.38. Both ways now: no reading. **AS PETER (925): +£0.14 on 2 trades; day, all games: +£1.70.**
+
+### WHAT CHANGED: AS PETER (925) offer on under 3.5 goals at 2.40 pulled unmatched (new minute or the reading changed). Now: goal signal v2 19% goal in 10 min (12 s old, v2 inputs 138/190); break-even under 26% / over 32%; fair Over 3.5 56% v market 57%; score 3-0 (Betfair's goal lines + Correct Score)… (12:34 UK, minute 79)
+**Score:** Buriram Utd 3 Bangkok Utd 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 19% goal in 10 min (12 s old, v2 inputs 138/190); break-even under 26% / over 32%; fair Over 3.5 56% v market 57%; score 3-0 (Betfair's goal lines + Correct Score), 79'. Did: out of under 3.5 goals: in 2.46, out 2.52, -£0.24 (reading turned); rested an offer to back under 3.5 goals at 2.40, £10.00; pulled the offer on under 3.5 goals at 2.40 (the reading changed or a new minute), nothing matched. Game +£0.14, day (all games) +£1.70.
+**Goal signal:** no fresh reading for this game (newest 188 seconds old); the price says 43% for the next 10 minutes.
+**Fair price v market:** Buriram Utd 100% v 99%, draw 0% v 0%, Bangkok Utd 0% v 0%; over 3.5 goals 23% v 57%
+**Form:** the form book has no row for this game
+**Our expected goals:** Buriram Utd 0.88, Bangkok Utd 0.41 (score 3-0; the market's prices summed to 1.73 and 1.03 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: goal signal clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.68.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£3.38.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid +£1.72 a minute over the last 5 (21 ticks, 2.82 to 2.40); a goal would have cost -£50.00. The goal side lost £1.29 a minute in drift; a goal would have paid +£26.95. Break-even: the no-goal side if a goal comes less than 26 in 100 in 10 minutes, the goal side if more than 32 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£1.05 a minute over the last 5 (13 ticks, 1.34 to 1.21); a goal would have cost -£22.08. The goal side lost £3.00 a minute in drift; a goal would have paid +£66.62. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 31 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 26 times in 100; the market says 43%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- EACH GAME 923 (trade model, paper, on watch): best lay Over 3.5 at 1.73 worth £+4.3 at £50 (trades above £8).
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 79 (Betfair clock, now); score 3-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 188 s old). NO TRADE: missing the goal reading (188 s old, must be under 180 s).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 35 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): goal in the next 10 min 19%, BELOW the price's 29% (old signal 28%); next 5 min 11% v the price's 16%. Inputs held 138/190, read 13 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+
+### WHAT CHANGED: AS PETER (925) GET IN: rested an offer to BACK under 3.5 goals at 2.40, £10.00 (worst case -£10.00). Why: goal signal v2 20% goal in 10 min (13 s old, v2 inputs 132/190); break-even under 26% / over 32%; fair Over 3.5 55% v market 57%; score 3-0 (Betfair's goal lines + Correct Score),… (12:34 UK, minute 72)
+**Score:** Buriram Utd 3 Bangkok Utd 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 20% goal in 10 min (13 s old, v2 inputs 132/190); break-even under 26% / over 32%; fair Over 3.5 55% v market 57%; score 3-0 (Betfair's goal lines + Correct Score), 72'. Did: out of under 3.5 goals: in 2.46, out 2.52, -£0.24 (reading turned); rested an offer to back under 3.5 goals at 2.40, £10.00. Game +£0.14, day (all games) +£1.70.
+**Goal signal, next 10 minutes:** total high 29% (the price says 33%); Buriram Utd high 25% (price 18%); Bangkok Utd quiet 4% (price 14%). Reading 178 seconds old.
+
+### WHAT CHANGED: AS PETER (925) GET OUT: lay under 3.5 goals at the next real price (2.52 on offer to lay) after the bet delay. Why: reading turned; no reading (v2: 910 reading 31 s old; old signal: no fresh reading or no fair price) (12:33 UK, minute 79)
+**Score:** Buriram Utd 3 Bangkok Utd 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 31 s old; old signal: no fresh reading or no fair price). Did: matched £10.00 backing under 3.5 goals at 2.46 (resting offer); open now -£0.24 at the real price. Game +£0.38, day (all games) +£1.94.
+**Goal signal:** no fresh reading for this game (newest 297 seconds old); the price says 42% for the next 10 minutes.
 
 ### WHAT CHANGED: AS PETER (925) IN: matched, backed under 3.5 goals at 2.46, £10.00; BOTH WAYS no trade: the price is fair -> no reading (12:32 UK, minute 77)
 **Score:** Buriram Utd 3 Bangkok Utd 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: goal signal v2 18% goal in 10 min (10 s old, v2 inputs 126/190); break-even under 34% / over 32%; fair Over 3.5 56% v market 60%; score 3-0 (Betfair's goal lines + Correct Score), 77'. Did: rested an offer to back under 3.5 goals at 2.58, £10.00; pulled the offer on under 3.5 goals at 2.58 (the reading changed or a new minute), nothing matched; rested an offer to back under 3.5 goals at 2.50, £10.00; pulled the offer on under 3.5 goals at 2.50 (the reading changed or a new minute), nothing matched; rested an offer to back under 3.5 goals at 2.46, £10.00; matched £10.00 backing under 3.5 goals at 2.46 (resting offer); open now -£0.16 at the real price. Game +£0.38, day (all games) +£1.94.
 **Goal signal:** no fresh reading for this game (newest 220 seconds old); the price says 42% for the next 10 minutes.
-**Fair price v market:** Buriram Utd 100% v 99%, draw 0% v 0%, Bangkok Utd 0% v 0%; over 3.5 goals 26% v 60%
-**Form:** the form book has no row for this game
-**Our expected goals:** Buriram Utd 0.88, Bangkok Utd 0.41 (score 3-0; the market's prices summed to 1.70 and 1.01 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.68.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total -£3.38.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid +£2.55 a minute over the last 5 (29 ticks, 3.10 to 2.46); a goal would have cost -£50.00. The goal side lost £1.18 a minute in drift; a goal would have paid +£24.50. Break-even: the no-goal side if a goal comes less than 34 in 100 in 10 minutes, the goal side if more than 32 in 100.
-- under 4.5 / over 4.5 goals: no goal paid +£1.02 a minute over the last 5 (13 ticks, 1.38 to 1.25); a goal would have cost -£21.95. The goal side lost £2.79 a minute in drift; a goal would have paid +£59.09. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 32 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 34 times in 100; the market says 41%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 70' 27% v 33% (3-0); 77' ? v 40%; 77' ? v 41%
-- EACH GAME 923 (trade model, paper, on watch): no reading (39 s old).
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 77 (Betfair clock, now); score 3-0 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 220 s old). NO TRADE: missing the goal reading (220 s old, must be under 180 s).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 17 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): goal in the next 10 min 18%, BELOW the price's 29% (old signal 28%); next 5 min 11% v the price's 16%. Inputs held 126/190, read 13 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: AS PETER (925) GET IN: rested an offer to BACK under 3.5 goals at 2.58, £10.00 (worst case -£10.00). Why: goal signal v2 17% goal in 10 min (16 s old, v2 inputs 125/190); break-even under 26% / over 25%; fair Over 3.5 57% v market 61%; score 3-0 (Betfair's goal lines + Correct Score),… (12:31 UK, minute 70)
 **Score:** Buriram Utd 3 Bangkok Utd 0 (confirmed by Betfair's Correct Score and its goal-line markets)
