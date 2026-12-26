@@ -5,31 +5,39 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:41 UK):** Spartans 2 Edinburgh City 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.75-1.37. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 89% against the market's 72%). **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:44 UK):** Spartans 2 Edinburgh City 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.88-1.49. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
 
-### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 86% against the market's 70%; AS PETER (925) stands aside: we have lost the state of this game (16:36 UK, minute 80)
+### WHAT CHANGED: the state of the game is back: readings and shadows resume (16:43 UK, minute 88)
 **Score:** Spartans 2 Edinburgh City 1 (confirmed by Betfair's Correct Score and its goal-line markets)
-**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 50 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
-**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 86% against the market's 70%).
-**Goal signal:** no fresh reading for this game (newest 1918 seconds old); the price says 45% for the next 10 minutes.
-**Fair price v market:** Spartans 86% v 70%, draw 13% v 24%, Edinburgh City 1% v 6%; over 3.5 goals 33% v 58%
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 reading 36 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 2382 seconds old); the price says 45% for the next 10 minutes.
+**Fair price v market:** Spartans 92% v 78%, draw 8% v 22%, Edinburgh City 0% v 5%; over 3.5 goals 18% v 45%
 **Form:** the form book has no row for this game
-**Our expected goals:** Spartans 0.00, Edinburgh City 0.00 (score 2-1; the market's prices summed to 1.60 and 1.24 over the same minutes)
+**Our expected goals:** Spartans 0.00, Edinburgh City 0.00 (score 2-1; the market's prices summed to 1.88 and 1.49 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: home side's name not linked to our match stats. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.98.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid +£2.47 a minute over the last 5 (30 ticks, 2.98 to 2.38); a goal would have cost -£50.00. The goal side lost £1.14 a minute in drift; a goal would have paid +£26.95. Break-even: the no-goal side if a goal comes less than 33 in 100 in 10 minutes, the goal side if more than 30 in 100.
-- under 4.5 / over 4.5 goals: no goal paid +£1.32 a minute over the last 5 (17 ticks, 1.43 to 1.26); a goal would have cost -£19.96. The goal side lost £3.11 a minute in drift; a goal would have paid +£53.20. Break-even: the no-goal side if a goal comes less than 40 in 100 in 10 minutes, the goal side if more than 37 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 33 times in 100; the market says 45%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 78' ? v 42% (2-1); 78' ? v 43%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 40 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the score (a goal's side not yet confirmed), the goal reading (1920 s old, must be under 180 s) (rule 38).
+- under 3.5 / over 3.5 goals: no goal paid +£1.56 a minute over the last 5 (21 ticks, 2.18 to 1.88); a goal would have cost -£50.00. The goal side lost £1.54 a minute in drift; a goal would have paid +£45.57. Break-even: the no-goal side if a goal comes less than 24 in 100 in 10 minutes, the goal side if more than 25 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£0.77 a minute over the last 5 (9 ticks, 1.23 to 1.14); a goal would have cost -£17.29. The goal side lost £3.19 a minute in drift; a goal would have paid +£88.54. Break-even: the no-goal side if a goal comes less than 31 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 24 times in 100; the market says 45%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 85' ? v 49% (2-1); 86' ? v 47%
+- EACH GAME 923 (trade model, paper, on watch): no reading (46 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2385 s old, must be under 180 s) (rule 38).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 28 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): goal in the next 10 min 9%, level with the price's - (old signal 11%); next 5 min 5% v the price's -. Inputs held 56/190, read 26 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
+- 910 READINGS: no reading (last one 52 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 49 s old).
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:41 UK, minute 85)
+**Score:** Spartans 2 Edinburgh City 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 reading 41 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 90% against the market's 73%).
+
+### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 86% against the market's 70%; AS PETER (925) stands aside: we have lost the state of this game (16:36 UK, minute 80)
+**Score:** Spartans 2 Edinburgh City 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 50 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back** (our fair price for the home is 86% against the market's 70%).
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume (16:33 UK, minute 78)
 **Score:** Spartans 2 Edinburgh City 1 (confirmed by Betfair's Correct Score and its goal-line markets)

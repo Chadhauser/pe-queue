@@ -5,29 +5,34 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:41 UK):** Bristol Rovers 1 Walsall 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 2.03-1.67. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-2 (+1 side unknown), it is 1-2; SCORE WAS WRONG HERE: readings and shadow trades from minute 51 to 52 are void. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:44 UK):** Bristol Rovers 1 Walsall 2 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 2.15-1.76. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-2 (+1 side unknown), it is 1-2; SCORE WAS WRONG HERE: readings and shadow trades from minute 51 to 52 are void. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:42 UK, minute 86)
+**Score:** Bristol Rovers 1 Walsall 2 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 41 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 2303 seconds old); the price says 43% for the next 10 minutes.
+**Fair price v market:** Bristol Rovers 1% v 2%, draw 11% v 14%, Walsall 88% v 84%; over 3.5 goals 22% v 43%
+**Form:** Bristol Rovers 4 points from last 6, scoring 0.7 and conceding 1.3 a game; Walsall 8 points, 1.3 and 1.0. Rating gap -3 to Bristol Rovers. Rest 7 v 7 days.
+**Our expected goals:** Bristol Rovers 0.00, Walsall 0.00 (score 1-2; the market's prices summed to 2.10 and 1.73 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Bristol Rovers 1.71, Walsall 1.37, total 3.08 (ratings to 2026-12-23, 60+ games each); rest of game from minute 87: 0.29; chances so far: feed 2211 s old (stale, not shown). Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.16.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid +£1.94 a minute over the last 5 (29 ticks, 2.12 to 1.77); a goal would have cost -£50.00. The goal side lost £1.74 a minute in drift; a goal would have paid +£46.55. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 27 in 100.
+- under 4.5 / over 4.5 goals: no goal paid +£0.71 a minute over the last 5 (8 ticks, 1.19 to 1.11); a goal would have cost -£16.38. The goal side lost £3.71 a minute in drift; a goal would have paid +£88.03. Break-even: the no-goal side if a goal comes less than 30 in 100 in 10 minutes, the goal side if more than 30 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 28 times in 100; the market says 43%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 81' ? v 40% (1-2); 82' ? v 40%; 83' ? v 42%; 83' ? v 41%; 84' ? v 41%; 85' ? v 44%
+- EACH GAME 923 (trade model, paper, on watch): no reading (46 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2306 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 41 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (last one 42 s old, limit 30 s).
 
 ### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:37 UK, minute 81)
 **Score:** Bristol Rovers 1 Walsall 2 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 36 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 1986 seconds old); the price says 40% for the next 10 minutes.
-**Fair price v market:** Bristol Rovers 2% v 3%, draw 17% v 17%, Walsall 81% v 81%; over 3.5 goals 35% v 52%
-**Form:** Bristol Rovers 4 points from last 6, scoring 0.7 and conceding 1.3 a game; Walsall 8 points, 1.3 and 1.0. Rating gap -3 to Bristol Rovers. Rest 7 v 7 days.
-**Our expected goals:** Bristol Rovers 0.00, Walsall 0.00 (score 1-2; the market's prices summed to 1.92 and 1.59 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Bristol Rovers 1.71, Walsall 1.37, total 3.08 (ratings to 2026-12-23, 60+ games each); rest of game from minute 84: 0.39; chances so far: feed 2023 s old (stale, not shown). Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.16.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid +£2.31 a minute over the last 5 (25 ticks, 2.62 to 2.12); a goal would have cost -£50.00. The goal side lost £1.59 a minute in drift; a goal would have paid +£31.36. Break-even: the no-goal side if a goal comes less than 32 in 100 in 10 minutes, the goal side if more than 34 in 100.
-- under 4.5 / over 4.5 goals: no goal paid +£1.07 a minute over the last 5 (13 ticks, 1.32 to 1.19); a goal would have cost -£18.87. The goal side lost £3.18 a minute in drift; a goal would have paid +£64.08. Break-even: the no-goal side if a goal comes less than 36 in 100 in 10 minutes, the goal side if more than 33 in 100.
-- In plain words: the no-goal side pays if a goal comes less than 32 times in 100; the market says 40%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 75' ? v 40% (1-2); 76' ? v 40%; 77' ? v 40%; 78' ? v 41%; 80' ? v 40%
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 40 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1986 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 27 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 36 s old).
 
 ### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (16:31 UK, minute 75)
 **Score:** Bristol Rovers 1 Walsall 2 (confirmed by Betfair's Correct Score and its goal-line markets)
