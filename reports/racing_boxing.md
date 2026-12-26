@@ -1,6 +1,6 @@
 # 930 Boxing Day racing: ready, live, DRY (Sat 26 Dec 2026)
 
-**Bottom line (12:20 UK): READY and CLEAN after the first hour (0 disagreements, 0 stops, 0 orders); paper racing +£0.98, 1 open. Box overloaded: 1 dry lay refused for speed. Racing already started at 11:15 UK (Lingfield) and every piece ran on it. Nothing dead, nothing restarted. Real money £0, order calls today 0.**
+**Bottom line (12:37 UK): football 12:30 games all picked up (8 diaries writing), alert switch armed for Hull v Liverpool only, 0 sent. Racing READY and CLEAN after the first hour (0 disagreements, 0 stops, 0 orders); paper racing +£0.98, 1 open. Box overloaded: 1 dry lay refused for speed. Racing already started at 11:15 UK (Lingfield) and every piece ran on it. Nothing dead, nothing restarted. Real money £0, order calls today 0.**
 
 **Pounds a month:** no new figure yet (0 bets settled today); the last racing days, one day each and inside luck: 22 Dec +£129 a month at £2, £0 at the £50 cap (also the uncapped figure); 21 Dec about £450 a month at £2, about £1,550 at the cap (dry_914). **Fair price: used**: the plan only lays when the place price is 5%+ under racing's own fair place price (worked from the win prices); goal signal does not apply to racing.
 
@@ -15,8 +15,10 @@ Must-haves: this is a watch of a frozen, already-judged plan (RAC-IP1, judge_886
 - **Room:** disk 289 GB free (71% used); memory 11.6 GB available, swap 3.0 of 4 GB used; load 8.8 on 6 cores. Diaries cap at 7.5 GB (36 x ~145 MB = 5.2 GB), so racing fits beside 30-40 football diaries. Swap is the tight bit: watching it.
 - Restarts by me: none.
 
-## 2. Football 12:30
-(due 12:35 UK)
+## 2. Football at 12:35 UK (read-only)
+**PICKED UP: 8 games kicking off at 12:30 UK, each with its own diary running and writing (heartbeat 0-31 s old at 12:35).** Aston Villa v Leeds, Bolton v Burnley, Sheff Utd v Middlesbrough, Aldershot v Woking, Club Brugge v Charleroi (diaries started 12:06 UK), Hebburn Town v South Shields (12:22), Eastleigh v Worthing and Chiangrai Utd v Rayong (12:30). Also running: 4 Asian games (Buriram, Port, Persijap, PSS Sleman). 12 diaries in all, inside the 36 cap.
+- AS PETER paper (925) so far: +£1.70 settled on 8 trades (dry_trades_today.md, 12:34).
+- **Alert switch:** armed by its own code at 00:00 UK ("ARMED: 1 subscription(s) copied"), in window, Hull v Liverpool only (card906.json), **0 sent**, heartbeat fresh. Its off-state check reads "not ok" only because the live row is in place while it is armed, which is correct until 23:59.
 
 ## 3. First racing hour (11:15-12:15 UK)
 **CLEAN: 0 placer v intake disagreements (10 of 10 agree), 0 place-lag stops, 0 order calls. Watch: the box is overloaded (load 57 on 6 cores), and one dry lay was refused only because it was too slow.**

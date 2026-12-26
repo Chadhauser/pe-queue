@@ -1,5 +1,5 @@
 <!-- shortlist first: start -->
-**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-26 11:05 UTC).
+**Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-26 12:27 UTC).
 
 - **RAC-IP2**: £379 a month at £50 a bet, £379 uncapped; 225 of 100 forward paper orders, +14.6 honest (record +17.5) per £100. In running, when a horse's win price jumps out 10% in 5 seconds and its place price is still...
 - **M765-FB1**: £0 a month at £50 a bet, £0 uncapped; 9 of 100 forward paper orders, too early to read. Lay first-half over 0.5 goals in play, minutes 35-39 when the score is 0-0, first-half over...
@@ -250,3 +250,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 933 11:46 UTC 26 Dec: goal signal as fast as possible: where its seconds go now, a sub-second version run as a shadow today, what the speed is worth on old games, switch-over after tonight's last game if clean; session alive: 1
 930 12:21 UK: first racing hour CLEAN (10 signals, 6 would place, 0 disagreements, 0 stops, 0 orders); paper 2 bets, +£0.98 settled, 1 open; load 57, 1 dry lay refused for speed
 931 done: barometer: football reaction-taking worth £0 a month at any speed (frozen best version -£0.28/game unseen; react-to-all -£51/game fastest), database runs 8-39 s behind Betfair live, MO twitch fires before 28% of goals = fast-cancel trigger (cancel only), racing place lag the one FAST ENOUGH pounce (~£800/month paper); Pounce 931 watcher live tonight (places nothing), nightly stale:pounce931
+930 12:37 UK: football 12:30 picked up (8 games, all diaries writing), alert switch armed Hull v Liverpool only, 0 sent
