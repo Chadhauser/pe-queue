@@ -340,3 +340,4 @@
 - 2026-12-26T07:45Z stale: replay873led - heartbeat_led was 9207 min old (limit 60): stopped [none], restarted [FAILED]
 - 2026-12-26T08:10Z stale: best921s1 - heartbeat was 271 min old (limit 90): stopped [none], restarted [FAILED]
 - 2026-12-26T08:45Z stale: replay873led - heartbeat_led was 9267 min old (limit 60): stopped [none], restarted [FAILED]
+- 2026-12-26T09:05Z stale: boxing893 - heartbeat was 782 min old (limit 780): stopped [none], restarted [308588 308595 ]
