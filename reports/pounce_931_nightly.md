@@ -1,4 +1,4 @@
-# 931 nightly: football pounce £0 a month staked (frozen list on WATCH: unseen days not above zero; forward 0 trades on 0 new days); racing place lag is the pounce that pays; goal signal v2 measured as a trigger. Sat 26 Dec 2026 12:21 UTC, PAPER ONLY
+# 931 nightly: football pounce £0 a month staked (frozen list on WATCH: unseen days not above zero; forward 0 trades on 0 new days); racing place lag is the pounce that pays; goal signal v2 measured as a trigger. Sat 26 Dec 2026 12:24 UTC, PAPER ONLY
 
 Days measured 2026-11-14..2026-12-14 (20 days, 3045 games, 152.2 a day). Goal signal v2 measured as a trigger on check days (out/v2jump931.json).
 
@@ -21,8 +21,10 @@ Days measured 2026-11-14..2026-12-14 (20 days, 3045 games, 152.2 a day). Goal si
 | STOP_SHIFT | 775 | 29.0 / 51.0 | -3.286 / -1.691 | 0.014 |
 | THIN | 65118 | nan / nan | -0.281 / -0.651 | 0.515 |
 
+Fair price (v2 10-min goal chance v the market, check days, goal-line trades at A): against us £-1.64 a trade (4208); for us £-1.44 a trade (3847); level £-1.58 a trade (4099); no reading £-1.79 a trade (2622).
+
 Frozen back pocket sha256 bb862a27831cd6a3: never re-fitted; judged forward above.
 
-Live watcher (Pounce 931, WATCH, places nothing): 26 games, counts {}; database lag p50 1.993 s, p90 13.559 s; seen after Betfair publish p50 None s; recorder lag p50 None s (updated 2026-12-26 12:21 UTC).
+Live watcher (Pounce 931, WATCH, places nothing): 26 games, counts {}; database lag p50 2.605 s, p90 14.712 s; seen after Betfair publish p50 None s; recorder lag p50 None s (updated 2026-12-26 12:24 UTC).
 
 What I need from you: nothing.

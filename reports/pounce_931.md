@@ -1,11 +1,9 @@
-MUST-HAVES MISSED: 1 loser(s) reported bare (what was tried, what it became)
-
 # 931 Pounce: football reaction trading is worth £0 a month at any speed. The pounce that pays is racing place lag (about £800 a month on paper). Goal signal v2 was tested as a trigger: the market didn't follow it and was right. Sat 26 Dec 2026, 12:30 UTC, tier one, PAPER ONLY
 
 Must-haves not applied: 11/12 (form, line-ups): a pounce reacts within seconds and form doesn't change within a second. Nothing staked: the football back pocket holds no bet that clears.
 
 ## Bottom line
-1. **Barometer: as fast as possible, no foresight, football makes £0.** It is a ceiling for reaction trading, not a promise. Taking the price after anything visible on Betfair loses about the spread at every speed, because the suspension and the 5 s bet delay take the move first. The best version, frozen before the check, made -£0.28 a game on unseen days. So the right move is to stand aside.
+1. **Barometer: as fast as possible, no foresight, football makes £0.** It is a ceiling for reaction trading, not a promise. Taking the price after anything visible on Betfair loses about the spread at every speed, because the suspension and the 5 s bet delay take the move first. Turned over (opposite side, resting offers, every exit from 30 s to 5 min): nothing is up on both choose and check days. The best version, frozen before the check, made -£0.28 a game on unseen days. So the right move is to stand aside.
 2. **We are slow where it matters.** The recorder is 0.016 s behind Betfair. But the database every live football reading uses ran **8-39 s behind** for in-play match odds today. Fix: the in-memory feed racing already has (868, 0.08 s).
 3. **Speed pays in defence.** Match odds twitch in the 3 s before Betfair suspends for a goal. A 1-point move comes before 28% of goals, against 2.2% of ordinary seconds. That is faster money moving first. Pulling our resting offers on it is a cancel, and cancels aren't held by the bet delay.
 
