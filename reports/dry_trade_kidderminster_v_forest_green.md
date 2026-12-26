@@ -5,29 +5,33 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (15:29 UK):** Kidderminster 0 Forest Green 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.35-0.38. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (15:32 UK):** Kidderminster 0 Forest Green 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed). Our expected goals 0.00-0.00, the market's 0.40-0.43. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
 
-### WHAT CHANGED: AS PETER (925) stands aside: the goal signal has not yet seen the last goal (its reading is on the old score) (15:26 UK, minute 26)
-**Score:** Kidderminster 0 Forest Green 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+### WHAT CHANGED: AS PETER (925) stands aside: markets suspended or the score not yet confirmed (a suspension is not a goal until a goal line settles) (15:31 UK, minute 32)
+**Score:** Kidderminster 0 Forest Green 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 42 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
-**Goal signal:** no fresh reading for this game (newest 1601 seconds old); the price says 25% for the next 10 minutes.
-**Fair price v market:** Kidderminster 13% v 12%, draw 22% v 22%, Forest Green 65% v 66%; over 1.5 goals 86% v 88%
+**Goal signal:** no fresh reading for this game (newest 1911 seconds old); the price says 29% for the next 10 minutes.
+**Fair price v market:** Kidderminster 12% v 11%, draw 22% v 22%, Forest Green 66% v 68%; over 1.5 goals 84% v 91%
 **Form:** the form book has no row for this game
-**Our expected goals:** Kidderminster 0.00, Forest Green 0.00 (score 0-1; the market's prices summed to 0.32 and 0.35 over the same minutes)
+**Our expected goals:** Kidderminster 0.00, Forest Green 0.00 (score 0-1; the market's prices summed to 0.40 and 0.43 over the same minutes)
 **Our xG from the stats (not from the price):** Our xG from stats: no stats rating: the two sides are not in the same rated division. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.91.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£6.61 a minute over the last 5 (-54 ticks, 3.05 to 9.00); a goal would have cost -£50.00. The goal side made £3.27 a minute in drift; a goal would have paid +£25.48. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 2.5 / over 2.5 goals: no goal paid -£3.86 a minute over the last 5 (-69 ticks, 1.67 to 2.72); a goal would have cost -£40.72. The goal side made £6.05 a minute in drift; a goal would have paid +£63.61. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 25%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 25' ? v 25% (0-1)
-- EACH GAME 923 (trade model, paper, on watch): watching.
-- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 26 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 1603 s old). NO TRADE: missing the goal reading (1603 s old, must be under 180 s).
+- under 2.5 / over 2.5 goals: no goal paid +£0.95 a minute over the last 5 (12 ticks, 2.72 to 2.48); a goal would have cost ?. The goal side lost £0.64 a minute in drift; a goal would have paid +£19.43. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than 25 in 100.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 29%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 26' ? v 25% (0-1); 28' ? v 25%; 29' ? v 25%; 30' ? v 25%; 31' ? v 25%
+- EACH GAME 923 (trade model, paper, on watch): 910 reading 44 s old.
+- **WHAT TO WATCH NOW:** the reading says HIGH: goals have followed about as often as the price already says; not a reason on its own to back a goal (lesson FB-L06: 265 of 648 games agreed, weaker). Facts: minute 32 (Betfair clock, now); score 0-1 (Betfair's settled goal lines and Correct Score); reading HIGH (goal signal, 1914 s old). NO TRADE: missing the goal reading (1914 s old, must be under 180 s).
 - The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 30 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 38 s old).
+- 910 READINGS: no reading (last one 34 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 42 s old).
+
+### WHAT CHANGED: AS PETER (925) stands aside: the goal signal has not yet seen the last goal (its reading is on the old score) (15:26 UK, minute 26)
+**Score:** Kidderminster 0 Forest Green 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 42 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 1601 seconds old); the price says 25% for the next 10 minutes.
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Forest Green: Kidderminster 0-1 Forest Green (15:25 UK, minute 25)
 **Score:** Kidderminster 0 Forest Green 1 (confirmed by Betfair's Correct Score and its goal-line markets)

@@ -5,48 +5,36 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (15:30 UK):** West Ham 1 Norwich 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.46-0.28. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (15:33 UK):** West Ham 1 Norwich 0 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.52-0.32. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:31 UK, minute 28)
+**Score:** West Ham 1 Norwich 0 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 46 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 1882 seconds old); the price says 27% for the next 10 minutes.
+**Fair price v market:** West Ham 75% v 77%, draw 17% v 16%, Norwich 8% v 7%; over 1.5 goals 86% v 89%
+**Form:** West Ham 10 points from last 6, scoring 1.0 and conceding 0.7 a game; Norwich 8 points, 1.7 and 1.3. Rating gap +134 to West Ham. Rest 7 v 7 days.
+**Our expected goals:** West Ham 0.00, Norwich 0.00 (score 1-0; the market's prices summed to 0.50 and 0.31 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off West Ham 1.84, Norwich 1.36, total 3.20 (ratings to 2026-12-23, 13+ games each); rest of game from minute 29: 2.36; chances so far: feed 257 s old (stale, not shown). Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.93.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.43 a minute over the last 5 (4 ticks, 11.00 to 9.60); a goal would have cost -£50.00. The goal side lost £0.18 a minute in drift; a goal would have paid +£5.39. Break-even: the no-goal side if a goal comes less than 22 in 100 in 10 minutes, the goal side if more than 25 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.87 a minute over the last 5 (7 ticks, 3.20 to 2.94); a goal would have cost -£33.33. The goal side lost £0.39 a minute in drift; a goal would have paid +£14.74. Break-even: the no-goal side if a goal comes less than 21 in 100 in 10 minutes, the goal side if more than 21 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 22 times in 100; the market says 27%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 23' ? v 26% (1-0); 25' ? v 27%; 26' ? v 27%; 27' ? v 26%; 28' ? v 26%
+- EACH GAME 923 (trade model, paper, on watch): no reading (33 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1884 s old, must be under 180 s) (rule 38).
+- The less obvious markets feed is late (54 s old): not shown, do nothing on it.
+  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 30 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+- 910 READINGS: no reading (last one 31 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): goal in the next 10 min 13%, level with the price's - (old signal 19%); next 5 min 8% v the price's -. Inputs held 105/190, read 29 s ago.
+- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to West Ham: West Ham 1-0 Norwich (15:26 UK, minute 23)
 **Score:** West Ham 1 Norwich 0 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 42 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 1588 seconds old); the price says 26% for the next 10 minutes.
-**Fair price v market:** West Ham 75% v 78%, draw 17% v 15%, Norwich 8% v 7%; over 1.5 goals 87% v 90%
-**Form:** West Ham 10 points from last 6, scoring 1.0 and conceding 0.7 a game; Norwich 8 points, 1.7 and 1.3. Rating gap +134 to West Ham. Rest 7 v 7 days.
-**Our expected goals:** West Ham 0.00, Norwich 0.00 (score 1-0; the market's prices summed to 0.40 and 0.24 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off West Ham 1.84, Norwich 1.36, total 3.20 (ratings to 2026-12-23, 13+ games each); rest of game from minute 25: 2.49; chances so far 1.15-0.00 (on target 4-0, shots 8-1, Sofascore, 15 s old, its minute 27); running total 3.64. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.93.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£6.50 a minute over the last 5 (-45 ticks, 3.85 to 11.00); a goal would have cost -£50.00. The goal side made £2.30 a minute in drift; a goal would have paid +£18.13. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 2.5 / over 2.5 goals: no goal paid -£4.06 a minute over the last 5 (-64 ticks, 1.90 to 3.20); a goal would have cost -£41.36. The goal side made £4.47 a minute in drift; a goal would have paid +£45.47. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 26%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 22' ? v 30% (0-0) goal pending
-- EACH GAME 923 (trade model, paper, on watch): no reading (31 s old).
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1590 s old, must be under 180 s) (rule 38).
-  - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 30 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
-  - Correct score 1 - 0 (current score): back/lay 9.80/12.50 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£50.00; gap 6 steps; money waiting £4 at our resting price, £4 to take; should be 10.69 from the busy markets (behind by 1 steps).
-  - Correct score 2 - 0 (West Ham scores next): back/lay 7.00/8.00 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£31.30; gap 5 steps; money waiting £41 at our resting price, £50 to take; should be 7.20 from the busy markets (behind by 2 steps).
-  - Correct score 1 - 1 (Norwich scores next): back/lay 10.50/13.50 now, -/- 5 minutes ago; one quiet minute not measured per £50 backed; a goal now -£18.44; gap 6 steps; money waiting £2 at our resting price, £8 to take; should be 12.10 from the busy markets (behind by 0 steps).
-  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: no goal yet. Offers rested at the true price inside the gap: 3 placed, 0 would have been taken.
-  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
-    - **First Half Goals 2.5: back Over 2.5 Goals at 6.20: +£3.07 on £14 (+22.3p per £1), quiet minute -, gap 3 steps, money £14, implied 4.98**
-    - **First Half Goals 1.5: lay Under 1.5 Goals at 2.08: +£3.00 on £38 (+7.8p per £1), quiet minute -, gap 2 steps, money £38, implied 2.28**
-    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 12.00: +£1.00 on £12 (+8.5p per £1), quiet minute -, gap 2 steps, money £12, implied 10.86**
-    - **Half Time Score: back 2 - 1 at 16.00: +£0.83 on £9 (+9.7p per £1), quiet minute -, gap 3 steps, money £9, implied 14.31**
-    - **Half Time: back Norwich at 48.00: +£0.73 on £5 (+14.4p per £1), quiet minute -, gap 5 steps, money £5, implied 41.13**
-    - **Correct Score: back Any Other Away Win at 100.00: +£0.34 on £9 (+3.7p per £1), quiet minute -, gap 6 steps, money £9, implied 94.53**
-    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 4.80: +£0.30 on £19 (+1.6p per £1), quiet minute -, gap 3 steps, money £19, implied 4.65**
-    - **Over/Under 7.5 Goals: lay Under 7.5 Goals at 1.01: +£0.04 on £50 (+0.1p per £1), quiet minute -, gap - steps, money £71, implied 1.01**
-    - **Over/Under 3.5 Goals: back Over 3.5 Goals at 2.40: +£0.04 on £21 (+0.2p per £1), quiet minute -, gap 2 steps, money £21, implied 2.37**
-    - Asian Handicap: back West Ham -1.5 at 1.95: -£0.02 on £2 (-0.9p per £1), quiet minute -, gap 8 steps, money £2, implied 1.95
-    - Goal Lines: lay Under 3.25 at 2.02: -£0.08 on £2 (-4.1p per £1), quiet minute -, gap 15 steps, money £2, implied 1.95
-    - Both teams to Score?: lay Yes at 1.71: -£0.14 on £12 (-1.2p per £1), quiet minute -, gap 4 steps, money £12, implied 1.70
-  - Caution: 4 of the top 5 are first-half markets, all leaning the same way. That is more likely our model's first-half goal timing than a real lag; it is scored before anything trades on it (card FB-39).
-  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
-- 910 READINGS: no reading (last one 35 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 42 s old).
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 49% against the market's 79%; our fair price for the draw is 29% against the market's 14%; AS PETER (925) stands aside: we have lost the state of this game (15:24 UK, minute 22)
 **Score:** West Ham 0 Norwich 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
