@@ -1,4 +1,4 @@
-# Trades on the BEATS splits (rule 755, deliverable 3), 25 Dec 2026 04:21 UTC
+# Trades on the BEATS splits (rule 755, deliverable 3), 25 Dec 2026 23:31 UTC
 
 Paper only, historical replay on recorded prices, no order call. Decisions use only the 1-second book at the moment. Results are Betfair's own. 2% commission on winnings. Stake £10 back, or £10 liability on a lay; no lay at 5.0 or longer. TAKEN = the best price on offer, only if the money shown covers the stake. OFFERED = rest our price just inside fair value for 120 s. It fills only if a later recorded trade goes THROUGH our price and the traded money since posting covers the queue ahead plus our stake (bin/fill755.py, 7 hand-worked checks pass). Declared margin M = 0.03 (fair x price at least 1+M to back, at most 1-M to lay). 0.02 and 0.05 are shown beside it, not chosen after the fact.
 
@@ -250,5 +250,11 @@ The tables above now cover OPEN days only (to the newest day the lock opens; 22 
 | GV32-OU25-BACK | 24 Dec | taken | 20 | +154.01 | +77.0 | 20 of 20 |
 | GV32-OU25-BACK | 24 Dec | offered | 3 | +18.03 | +60.1 | |
 | RACIP23 (watch, racing in-play place lay 2-3, £10 liability) | 24 Dec | the frozen judge read 97 racing markets on the Christmas Eve card, built no qualifying in-play place moment, and stopped on the empty table; nothing judged, file not edited | 0 | 0.00 | | none |
+| GV3-OU25-BACK | 25 Dec | taken | 24 | -189.03 | -78.8 | 24 of 24 |
+| GV3-OU25-BACK | 25 Dec | offered | 5 | +2.14 | +4.3 | |
+| GV32-OU25-BACK | 25 Dec | taken | 25 | -170.02 | -68.0 | 25 of 25 |
+| GV32-OU25-BACK | 25 Dec | offered | 5 | -50.00 | -100.0 | |
+| RACIP23 (watch, racing in-play place lay 2-3, £10 liability) | 25 Dec | Christmas Day: no British or Irish racing; the frozen judge read 11 markets (abroad), built no qualifying in-play place moment and stopped on the empty table; nothing judged, file not edited (in the rule's hash) | 0 | 0.00 | | none |
+| RACIP2-U3 (candidate, not on paper: RAC-IP2's own orders with lay under 3.0; frozen 25 Dec) | 16 Dec (first look) | RAC-IP2's orders that day: 40, +£8.14 (+2.2 per £100); kept under 3.0: 26, +£40.66 (+17.5); dropped 3.0-5.0: 14, -£32.51 (-24.7) | 26 | +40.66 | +17.5 | RAC-IP2's own rows |
 
-Known days so far (taken): GV3, 3-17 Dec plus 19-24 Dec: 2,301 orders, -£1,965.61, -8.5 per £100. GV32, 15-17 Dec plus 19-24 Dec: 791 orders, -£371.60, -4.7 per £100. GV3 and GV32 on 20 Dec were judged under rule hashes 580cd332 / 0c404d8a. These differ from 19 Dec only by a notes file left out of the frozen set; the rule files are identical (improver/d21/TICKET_NOTES_d21.md). 21 Dec is back under 19 Dec's hashes 058bd6f47c22 / e53d51815bc7 (improver/d22/TICKET_NOTES_d22.md). 22 Dec is under the same 19 Dec hashes (improver/d23/q23.log), and so are 23 Dec (improver/d24/q24.log) and 24 Dec (improver/d25/q25.log).
+Known days so far (taken): GV3, 3-17 Dec plus 19-25 Dec: 2,325 orders, -£2,154.64, -9.3 per £100. GV32, 15-17 Dec plus 19-25 Dec: 816 orders, -£541.62, -6.6 per £100.7 per £100. GV3 and GV32 on 20 Dec were judged under rule hashes 580cd332 / 0c404d8a. These differ from 19 Dec only by a notes file left out of the frozen set; the rule files are identical (improver/d21/TICKET_NOTES_d21.md). 21 Dec is back under 19 Dec's hashes 058bd6f47c22 / e53d51815bc7 (improver/d22/TICKET_NOTES_d22.md). 22 Dec is under the same 19 Dec hashes (improver/d23/q23.log), and so are 23 Dec (improver/d24/q24.log), 24 Dec (improver/d25/q25.log) and 25 Dec (improver/d26/q26.log).
