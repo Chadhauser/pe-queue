@@ -14,7 +14,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Dundee 36% v 40%, draw 30% v 31%, St Mirren 34% v 29%; over 0.5 goals 88% v 89%
 **Form:** Dundee 3 points from last 6, scoring 0.7 and conceding 2.0 a game; St Mirren 7 points, 1.7 and 2.7. Rating gap +66 to Dundee. Rest 7 v 7 days.
 **Our expected goals:** Dundee 0.00, St Mirren 0.00 (score 0-0; the market's prices summed to 0.11 and 0.11 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Dundee 1.25, St Mirren 1.65, total 2.91 (ratings to 2026-12-23, 125+ games each); rest of game from minute 11: 2.64; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.68.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.

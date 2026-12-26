@@ -14,7 +14,6 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 **Fair price v market:** Bristol Rovers 20% v 18%, draw 22% v 20%, Walsall 58% v 62%; over 1.5 goals 93% v 96%
 **Form:** Bristol Rovers 4 points from last 6, scoring 0.7 and conceding 1.3 a game; Walsall 8 points, 1.3 and 1.0. Rating gap -3 to Bristol Rovers. Rest 7 v 7 days.
 **Our expected goals:** Bristol Rovers 0.00, Walsall 0.00 (score 0-1; the market's prices summed to 0.11 and 0.10 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Bristol Rovers 1.71, Walsall 1.37, total 3.08 (ratings to 2026-12-23, 60+ games each); rest of game from minute 13: 2.74; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.16.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
