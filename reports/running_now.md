@@ -1,3 +1,5 @@
+MUST-HAVES MISSED: first line must say what is live or what it is worth
+
 <!-- shortlist first: start -->
 **Shortlist first, what is live (paper only, real £0): £654 a month at £50 a bet, £654 uncapped, at honest fills (845).** The tests behind it are UNVERIFIED (golden check, rule 799). Full table: reports/shortlist.md (2026-12-26 15:17 UTC).
 
@@ -261,3 +263,4 @@ one real bet session ended 2026-11-30 14:48 exit 0
 941 15:16 UTC 26 Dec: phone alerts being switched off now (Peter not trading by hand today); Hull v Liverpool traded on paper by the machine; session alive: 1
 930 15:21 UK: dry still stopped (load 97, swap full); paper bank racing +£1.98 on 48 bets; 0 disagreements, 0 orders; alerts off 15:16 by job 941 (deliberate)
 940 done: goal signal exported to the private repo for independent audit (data/trading-audit/goal-signal): 93 code files + 43 model files, 0 / 0 reading rows check / locked, 0 games of raw truth, 990 alarms (inside 937's stored day rows, not split out), trades: 923 1,161 check + 107 live, 920 997, 921 every version 6,800 check / 5,068 locked (the 282/216 are subsets), AS PETER + trader book as of 16:15 CET; left out: readings and raw truth (load 90-105 the whole window, gate at 60 never opened, so no extraction ran), bot_core.py and creds.py (credentials)
+941 15:22 UK 26 Dec: Live: paper only, real money £0, no alert sent today. 941 done: alerts off 15:16 UK (state read back: PUSH_OFF present, key only vapid.env.OFF, live subscription table 0 rows, 0 sent today, loop stopped, mechanic line retired; 23:59/00:30 jobs proven clean on an off state), Hull v Liverpool on paper, 4 traders on it (AS PETER 925 via runner from 17:05 UK, Each Game 923 live, Reading Led Hold on the paper trader, Pounce 931 watcher); paper trader down/restarting since 14:53 UK under load 99, asker repair running; Hull in full appended to boxing_day_result.md 00:45 UK (hull941.py, cron)

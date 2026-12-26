@@ -1,3 +1,7 @@
+**UPDATE 15:16 UK Sat 26 Dec (job 941): Hull v Liverpool (17:30) is the machine's, on paper. Peter is not trading it by hand; the card below is no longer his to place.**
+**Phone alerts switched OFF at 15:16 UK** (state read back: PUSH_OFF present, key only as .OFF, live table 0 rows, 0 alerts sent all day). No alert will come today.
+**Result tonight in reports/boxing_day_result.md**, with Hull v Liverpool written up in full: what each trader (AS PETER 925, Each Game 923, Reading Led Hold, Pounce 931 watcher) saw, did and made, minute by minute for every entry and exit (added at 00:45 UK).
+
 # Your Boxing Day card, Sat 26 Dec 2026: ONE game, Hull v Liverpool, £2 a trade
 Rewritten Fri 25 Dec 17:00 UK (job 925). **Kick-off 17:30 UK, checked on Betfair's own listing 25 Dec 16:51 UK (event 36435854, Premier League): not moved.** You place every bet yourself on your phone. The machine places nothing. Real money is only what you place.
 
