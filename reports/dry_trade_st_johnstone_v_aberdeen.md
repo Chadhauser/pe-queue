@@ -5,30 +5,34 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (15:38 UK):** St Johnstone 2 Aberdeen 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.55-0.47. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-0 (+1 side unknown), it is 0-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 6 to 8 are void. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (15:41 UK):** St Johnstone 2 Aberdeen 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.58-0.51. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. Score corrected from Betfair's Correct Score: we showed 0-0 (+1 side unknown), it is 0-1; SCORE WAS WRONG HERE: readings and shadow trades from minute 6 to 8 are void. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: AS PETER (925) stands aside: the goal signal has not yet seen the last goal (its reading is on the old score) (15:38 UK, minute 36)
+**Score:** St Johnstone 2 Aberdeen 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 31 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 1786 seconds old); the price says 37% for the next 10 minutes.
+**Fair price v market:** St Johnstone 67% v 61%, draw 22% v 24%, Aberdeen 11% v 15%; over 3.5 goals 83% v 87%
+**Form:** St Johnstone 7 points from last 6, scoring 2.3 and conceding 2.7 a game; Aberdeen 4 points, 1.0 and 2.0. Rating gap +113 to St Johnstone. Rest 7 v 6 days.
+**Our expected goals:** St Johnstone 0.00, Aberdeen 0.00 (score 2-1; the market's prices summed to 0.57 and 0.49 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off St Johnstone 1.65, Aberdeen 1.21, total 2.86 (ratings to 2026-12-23, 12+ games each); rest of game from minute 36: 1.92; chances so far: no live stats feed for this game. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.89.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 3.5 / over 3.5 goals: no goal paid -£6.46 a minute over the last 5 (-56 ticks, 2.90 to 8.20); a goal would have cost -£50.00. The goal side made £3.49 a minute in drift; a goal would have paid +£27.44. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- under 4.5 / over 4.5 goals: no goal paid -£3.72 a minute over the last 5 (-67 ticks, 1.62 to 2.58); a goal would have cost -£40.12. The goal side made £6.16 a minute in drift; a goal would have paid +£66.90. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
+- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 37%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 35' ? v 28% (2-1)
+- EACH GAME 923 (trade model, paper, on watch): 910 reading 36 s old.
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1789 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 22 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 31 s old).
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 3 to St Johnstone: St Johnstone 2-1 Aberdeen (15:37 UK, minute 35)
 **Score:** St Johnstone 2 Aberdeen 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 32 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 1726 seconds old); the price says 28% for the next 10 minutes.
-**Fair price v market:** St Johnstone 67% v 60%, draw 22% v 25%, Aberdeen 11% v 15%; over 3.5 goals 83% v 88%
-**Form:** St Johnstone 7 points from last 6, scoring 2.3 and conceding 2.7 a game; Aberdeen 4 points, 1.0 and 2.0. Rating gap +113 to St Johnstone. Rest 7 v 6 days.
-**Our expected goals:** St Johnstone 0.00, Aberdeen 0.00 (score 2-1; the market's prices summed to 0.55 and 0.47 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off St Johnstone 1.65, Aberdeen 1.21, total 2.86 (ratings to 2026-12-23, 12+ games each); rest of game from minute 34: 1.98; chances so far: feed 315 s old (stale, not shown). Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 2.89.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 3.5 / over 3.5 goals: no goal paid -£6.98 a minute over the last 5 (-61 ticks, 2.96 to 9.80); a goal would have cost -£50.00. The goal side made £3.13 a minute in drift; a goal would have paid +£25.97. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 4.5 / over 4.5 goals: no goal paid -£4.14 a minute over the last 5 (-76 ticks, 1.64 to 2.80); a goal would have cost -£41.63. The goal side made £5.88 a minute in drift; a goal would have paid +£62.52. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 28%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 34' ? v 28% (1-1) goal pending
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 31 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1728 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 23 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): goal in the next 10 min 15%, BELOW the price's 20% (old signal 12%); next 5 min 8% v the price's 11%. Inputs held 118/190, read 12 s ago.
-- (goal signal v2 is a display and its own paper record from 25 Dec; the old signal keeps running beside it.)
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 37% against the market's 60%; AS PETER (925) stands aside: we have lost the state of this game (15:36 UK, minute 34)
 **Score:** St Johnstone 1 Aberdeen 1 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
