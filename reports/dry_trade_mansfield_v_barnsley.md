@@ -5,29 +5,34 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (16:19 UK):** Mansfield 0 Barnsley 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.37-0.89. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (16:21 UK):** Mansfield 0 Barnsley 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 1.46-0.93. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+
+### WHAT CHANGED: nothing changed for 6 minutes (heartbeat: the diary is alive) (16:19 UK, minute 62)
+**Score:** Mansfield 0 Barnsley 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2 has no fair price for the next goal line; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 1157 seconds old); the price says 35% for the next 10 minutes.
+**Fair price v market:** Mansfield 13% v 15%, draw 28% v 29%, Barnsley 59% v 55%; over 1.5 goals 67% v 74%
+**Form:** Mansfield 3 points from last 6, scoring 0.7 and conceding 1.3 a game; Barnsley 3 points, 1.0 and 2.0. Rating gap +171 to Mansfield. Rest 4 v 7 days.
+**Our expected goals:** Mansfield 0.00, Barnsley 0.00 (score 0-1; the market's prices summed to 1.41 and 0.90 over the same minutes)
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Mansfield 1.72, Barnsley 1.56, total 3.28 (ratings to 2026-12-23, 104+ games each); rest of game from minute 64: 1.16; chances so far 0.29-0.29 (on target 1-1, shots 17-6, Sofascore, 158 s old, its minute 61); running total 1.73. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.29.
+**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
+**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
+**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
+- under 1.5 / over 1.5 goals: no goal paid +£1.91 a minute over the last 5 (9 ticks, 4.60 to 3.85); a goal would have cost -£50.00. The goal side lost £0.51 a minute in drift; a goal would have paid +£14.70. Break-even: the no-goal side if a goal comes less than 28 in 100 in 10 minutes, the goal side if more than 26 in 100.
+- under 2.5 / over 2.5 goals: no goal paid +£0.99 a minute over the last 5 (16 ticks, 1.74 to 1.58); a goal would have cost -£27.40. The goal side lost £1.38 a minute in drift; a goal would have paid +£36.12. Break-even: the no-goal side if a goal comes less than 27 in 100 in 10 minutes, the goal side if more than 28 in 100.
+- In plain words: the no-goal side pays if a goal comes less than 28 times in 100; the market says 35%; we say ?. **NO READING**
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 57' ? v 34% (0-1); 58' ? v 35%; 59' ? v 35%; 60' ? v 36%; 61' ? v 36%
+- EACH GAME 923 (trade model, paper, on watch): no reading (43 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1160 s old, must be under 180 s) (rule 38).
+- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
+- 910 READINGS: no reading (last one 33 s old, limit 15 s).
+- GOAL SIGNAL v2 (921): no reading (910 reading 37 s old).
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 1 to Barnsley: Mansfield 0-1 Barnsley (16:13 UK, minute 57)
 **Score:** Mansfield 0 Barnsley 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: 910 reading 44 s old; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
 **Goal signal:** no fresh reading for this game (newest 829 seconds old); the price says 34% for the next 10 minutes.
-**Fair price v market:** Mansfield 16% v 18%, draw 29% v 30%, Barnsley 55% v 53%; over 1.5 goals 73% v 78%
-**Form:** Mansfield 3 points from last 6, scoring 0.7 and conceding 1.3 a game; Barnsley 3 points, 1.0 and 2.0. Rating gap +171 to Mansfield. Rest 4 v 7 days.
-**Our expected goals:** Mansfield 0.00, Barnsley 0.00 (score 0-1; the market's prices summed to 1.24 and 0.82 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Mansfield 1.72, Barnsley 1.56, total 3.28 (ratings to 2026-12-23, 104+ games each); rest of game from minute 61: 1.27; chances so far 0.29-0.29 (on target 1-1, shots 17-6, Sofascore, 159 s old, its minute 58); running total 1.84. Clock: our clock. The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.29.
-**What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
-**WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
-**BOTH WAYS** (per £50, resting offer in, closed at the real price now, after 2% commission):
-- under 1.5 / over 1.5 goals: no goal paid -£5.67 a minute over the last 5 (-77 ticks, 1.99 to 4.60); a goal would have cost -£50.00. The goal side made £5.58 a minute in drift; a goal would have paid +£50.96. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- under 2.5 / over 2.5 goals: no goal paid -£2.64 a minute over the last 5 (-46 ticks, 1.28 to 1.74); a goal would have cost -£36.09. The goal side made £9.55 a minute in drift; a goal would have paid +£128.15. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
-- In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 34%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 56' ? v 41% (0-0) goal pending
-- EACH GAME 923 (trade model, paper, on watch): 910 reading 31 s old.
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (829 s old, must be under 180 s) (rule 38).
-- The less obvious markets engine is not running for this game (lo_engine.py); nothing shown.
-- 910 READINGS: no reading (last one 36 s old, limit 15 s).
-- GOAL SIGNAL v2 (921): no reading (910 reading 44 s old).
 
 ### WHAT CHANGED: WE HAVE LOST THE STATE OF THIS GAME: no reading, no trade until it is back: our fair price for the home is 39% against the market's 17%; our fair price for the away is 22% against the market's 53%; AS PETER (925) stands aside: we have lost the state of this game (16:12 UK, minute 56)
 **Score:** Mansfield 0 Barnsley 0 — GOAL PENDING (markets suspended, or Betfair's Correct Score and goal lines not yet agreed)
