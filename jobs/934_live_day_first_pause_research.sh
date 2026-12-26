@@ -9,7 +9,7 @@ pkill -f 'Write reports/pounce_931.md FIRST' 2>/dev/null
 sleep 3
 # heavy research workers left behind by those two sessions only (their own script names)
 for p in cs931.py turn931.py; do pkill -f "$p" 2>/dev/null; done
-pgrep -af '933' | grep -v -E 'jobs/934|pgrep' | grep -E '\.py' | awk '{print $1}' | xargs -r kill 2>/dev/null
+pgrep -af 'fast933|best933|work933|/933[_/]' | grep -v -E 'jobs/934|pgrep|run_fast933' | grep -E '\.py' | awk '{print $1}' | xargs -r kill 2>/dev/null
 sleep 45
 L1="$(cut -d' ' -f1-3 /proc/loadavg)"; M1=$(free -m | awk '/Mem:/{print $7}')
 cat >> $B/BRIEF_fast933.md <<'EOF'
