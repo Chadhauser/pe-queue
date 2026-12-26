@@ -5,16 +5,16 @@ Shadow lines are NOT counted anywhere: they show what the readings alone would h
 Two things are kept apart on this page: PLANS = the live trader's frozen plans acting at their own moments (paper, counted or watching); READINGS ALONE = a shadow trading only on the minute-by-minute reading of the game, by READINGS ALONE RULE 872 (frozen 19 Dec 2026; full text in reports/multi_872.md): in when the goal signal clears the break-even by 4 points and our fair price agrees by 2 (resting back offers, the current goals line only); out at +£2.50, when the reading turns, on a goal, or at minute 88.
 **AS PETER (925)** = the machine trading this game as Peter would, on paper: the diary's reading-led judgement (923's model is frozen but not judged until 2 Jan, so it is not used), goal signal v2 where it has a fresh reading on the confirmed score, the old signal where not (each line says which). In when the reading clears the break-even by 4 points and our fair price agrees by 2; out when the reading turns, at +5% of stake, or on a goal. No minute window (rule 46). £10 a trade (1% of the £1,000 paper bank), one at a time, stop the game at -£20 and the day at -£30, never a back at 5.0+. Honest fills, Betfair's bet delay, 2% commission. Its own record (dry trades).
 
-**Bottom line (15:50 UK):** Charlton 1 Southampton 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.62-0.98. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
+**Bottom line (15:56 UK):** Charlton 1 Southampton 1 (confirmed by Betfair's Correct Score and its goal-line markets). Our expected goals 0.00-0.00, the market's 0.62-0.98. The live trader: 0 positions on this game (0 counted, the rest watching only), +£0.00 on paper (settled plus open at the real price). Shadows (not counted): readings alone +£0.00, both ways +£0.00. Both ways now: no reading. **AS PETER (925): +£0.00 on 0 trades; day, all games: +£12.84.**
 
-### WHAT CHANGED: HALF-TIME Charlton 1-1 Southampton; AS PETER (925) stands aside: the goal signal has not yet seen the last goal (its reading is on the old score) (15:50 UK, minute 45)
+### WHAT CHANGED: nothing changed for 5 minutes (heartbeat: the diary is alive) (15:55 UK, minute 45)
 **Score:** Charlton 1 Southampton 1 (confirmed by Betfair's Correct Score and its goal-line markets)
 **AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: no goal-signal input row from 910 this cycle: v2 shows 'no reading'; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
-**Goal signal:** no fresh reading for this game (newest 2463 seconds old); the price says 31% for the next 10 minutes.
-**Fair price v market:** Charlton 23% v 22%, draw 37% v 33%, Southampton 40% v 45%; over 2.5 goals 76% v 84%
+**Goal signal:** no fresh reading for this game (newest 1029 seconds old); the price says 31% for the next 10 minutes.
+**Fair price v market:** Charlton 23% v 22%, draw 37% v 33%, Southampton 40% v 46%; over 2.5 goals 76% v 84%
 **Form:** Charlton 8 points from last 6, scoring 1.3 and conceding 1.0 a game; Southampton 8 points, 1.5 and 2.0. Rating gap -100 to Charlton. Rest 7 v 7 days.
 **Our expected goals:** Charlton 0.00, Southampton 0.00 (score 1-1; the market's prices summed to 0.62 and 0.98 over the same minutes)
-**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Charlton 1.45, Southampton 1.76, total 3.21 (ratings to 2026-12-23, 59+ games each); rest of game from minute 45: 1.87; chances so far 0.57-0.57 (on target 2-2, shots 4-7, Sofascore, 41 s old, its minute 45); running total 3.01. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.22.
+**Our xG from the stats (not from the price):** Our xG from stats (897): before kick-off Charlton 1.45, Southampton 1.76, total 3.21 (ratings to 2026-12-23, 59+ games each); rest of game from minute 45: 1.87; chances so far 0.86-0.86 (on target 3-3, shots 5-8, Sofascore, 69 s old, its minute 45); running total 3.59. Clock: our clock (half-time assumed). The market's before kick-off (Poisson total fitted to Betfair's over 0.5-4.5 lines, last read before the off): 3.22.
 **What we did (the live trader's frozen plans, paper):** nothing on this game since the last entry.
 **WHAT THE READINGS ALONE WOULD DO (shadow, not counted):** no action since the last entry. Game total +£0.00.
 **BOTH WAYS shadow trader (not counted):** no action since the last entry. Game total +£0.00.
@@ -23,13 +23,37 @@ Two things are kept apart on this page: PLANS = the live trader's frozen plans a
 - under 3.5 / over 3.5 goals: no goal paid -£3.27 a minute over the last 5 (-62 ticks, 1.48 to 2.20); a goal would have cost -£38.06. The goal side made £6.36 a minute in drift; a goal would have paid +£77.52. Break-even: the no-goal side if a goal comes less than never in 10 minutes, the goal side if more than always.
 - the draw (back it / lay it): no goal paid +£1.77 a minute over the last 5 (11 ticks, 3.60 to 3.05); a goal would have cost -£1.58 (reopened price from our fair price). The goal side lost £1.83 a minute in drift; a goal would have paid +£2.20. Break-even: the no-goal side if a goal comes less than 92 in 100 in 10 minutes, the goal side if more than 89 in 100.
 - In plain words: the no-goal side pays if a goal comes less than never times in 100; the market says 30%; we say ?. **NO READING**
-**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): 45' ? v 30% (1-1)
-- EACH GAME 923 (trade model, paper, on watch): no reading (78 s old).
-- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (2463 s old, must be under 180 s) (rule 38).
-- The less obvious markets feed is late (40 s old): not shown, do nothing on it.
+**SINCE THE LAST ENTRY** (each minute: goal chance next 10 minutes, ours v the price): no new reading since the last entry.
+- EACH GAME 923 (trade model, paper, on watch): no reading (55 s old).
+- **WHAT TO WATCH NOW:** nothing to act on: NO TRADE, missing the goal reading (1031 s old, must be under 180 s) (rule 38).
   - Recording: all 33 Betfair markets on this game read once a second by this engine (its own read-only feed into table diary.ticks; 23 open, 0 suspended now). Not recordable in play (0, Betfair closes them at kick-off): . Smarkets and Matchbook: not shown (their recorders write to the cross-exchange tape, which the ten-day lock keeps from programs outside the live recorders).
+  - Correct score 1 - 1 (current score): back/lay 6.00/6.40 now, 6.00/6.40 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£50.00; gap 2 steps; money waiting £248 at our resting price, £655 to take; should be 6.03 from the busy markets (behind by 1 steps).
+  - Correct score 2 - 1 (Charlton scores next): back/lay 8.60/9.00 now, 8.60/9.00 5 minutes ago; one quiet minute +£0.00 per £50 backed; a goal now -£12.69; gap 2 steps; money waiting £4 at our resting price, £174 to take; should be 8.91 from the busy markets (behind by 1 steps).
+  - Correct score 1 - 2 (Southampton scores next): back/lay 5.20/5.30 now, 5.20/5.40 5 minutes ago; one quiet minute +£0.18 per £50 backed; a goal now -£28.03; gap 1 steps; money waiting £3 at our resting price, £10 to take; should be 5.38 from the busy markets (behind by 1 steps).
+  - Is correct score behind? In quiet play it trails the busy markets by about not yet measured seconds (best match of its moves to theirs over the last 10 minutes). After goals it re-formed in: 67 s, 38 s. Offers rested at the true price inside the gap: 5 placed, 4 would have been taken.
+  - Every other market, best first by pounds at the money really waiting (taking the real price now, after 2% commission, at most £50); quiet-minute pay per £50; gap; money; the price the busy markets imply. Marked ** where the lag is bigger than the gap plus commission. The implied price is our model's reading of the busy markets, not proven: a mark is a question for the data, not a bet:
+    - **Goal Lines: back Over 5.5 at 10.00: +£3.13 on £50 (+6.3p per £1), quiet minute +£0.00, gap 2 steps, money £88, implied 9.24**
+    - **Over/Under 5.5 Goals: back Over 5.5 Goals at 10.00: +£3.13 on £50 (+6.3p per £1), quiet minute +£0.00, gap 1 steps, money £63, implied 9.24**
+    - **Asian Handicap: back Southampton -1.75 at 7.60: +£1.57 on £50 (+3.1p per £1), quiet minute +£0.21, gap 5 steps, money £71, implied 7.22**
+    - **Correct Score: back Any Other Away Win at 11.50: +£1.09 on £8 (+14.2p per £1), quiet minute +£0.00, gap 3 steps, money £8, implied 9.89**
+    - **Match Odds: lay The Draw at 3.05: +£0.62 on £34 (+1.8p per £1), quiet minute +£0.00, gap 1 steps, money £34, implied 3.15**
+    - **Over/Under 6.5 Goals: lay Under 6.5 Goals at 1.03: +£0.33 on £50 (+0.7p per £1), quiet minute +£0.00, gap 1 steps, money £490, implied 1.04**
+    - **Over/Under 4.5 Goals: back Over 4.5 Goals at 3.85: +£0.25 on £13 (+1.9p per £1), quiet minute -£0.12, gap 3 steps, money £13, implied 3.72**
+    - **Charlton +1: back Southampton -1 at 5.20: +£0.06 on £50 (+0.1p per £1), quiet minute +£0.00, gap 9 steps, money £238, implied 5.11**
+    - **Over/Under 7.5 Goals: back Over 7.5 Goals at 100.00: +£0.05 on £5 (+0.9p per £1), quiet minute -, gap - steps, money £5, implied 97.12**
+    - Over/Under 2.5 Goals: lay Over 2.5 Goals at 1.20: -£0.22 on £50 (-0.4p per £1), quiet minute +£0.00, gap 1 steps, money £608, implied 1.20
+    - Over/Under 3.5 Goals: back Over 3.5 Goals at 1.87: -£0.27 on £41 (-0.7p per £1), quiet minute +£0.00, gap 1 steps, money £41, implied 1.86
+    - Over/Under 8.5 Goals: lay Under 8.5 Goals at 1.01: -£0.37 on £50 (-0.7p per £1), quiet minute -, gap - steps, money £1,407, implied 1.00
+  - Break-even, back Over 1.75 (Goal Lines): pays if a goal comes more than -; the market says 30 in 100; we say -.
+  - Break-even, back Over 2 (Goal Lines): pays if a goal comes more than -; the market says 30 in 100; we say -.
+  Shadow trader BOTH WAYS in the less obvious markets (not counted): rule: takes the side whose break-even our goal signal clears by 2 in 100, in the best-ranked less obvious market, resting at the top of the queue; stake no more than the money waiting; no lay at 5.0 or longer; out when it flips or at a goal. nothing yet. Running total +£0.00 on 0 trades.
 - 910 READINGS: no reading (half time or finished).
 - GOAL SIGNAL v2 (921): no reading (no goal-signal input row from 910 this cycle: v2 shows 'no reading').
+
+### WHAT CHANGED: HALF-TIME Charlton 1-1 Southampton; AS PETER (925) stands aside: the goal signal has not yet seen the last goal (its reading is on the old score) (15:50 UK, minute 45)
+**Score:** Charlton 1 Southampton 1 (confirmed by Betfair's Correct Score and its goal-line markets)
+**AS PETER (925), £10 a trade (rule 39 on the £1,000 paper bank; own record, not counted):** reading now: no reading (v2: no goal-signal input row from 910 this cycle: v2 shows 'no reading'; old signal: no fresh reading or no fair price). Did: no action since the last entry. Game +£0.00, day (all games) +£12.84.
+**Goal signal:** no fresh reading for this game (newest 2463 seconds old); the price says 31% for the next 10 minutes.
 
 ### WHAT CHANGED: the state of the game is back: readings and shadows resume; GOAL 2 to Southampton: Charlton 1-1 Southampton (15:48 UK, minute 45)
 **Score:** Charlton 1 Southampton 1 (confirmed by Betfair's Correct Score and its goal-line markets)
