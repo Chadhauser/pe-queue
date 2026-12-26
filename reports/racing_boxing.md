@@ -1,6 +1,6 @@
 # 930 Boxing Day racing: ready, live, DRY (Sat 26 Dec 2026)
 
-**Bottom line (11:27 UK): READY. Racing already started at 11:15 UK (Lingfield) and every piece ran on it. Nothing dead, nothing restarted. Real money £0, order calls today 0.**
+**Bottom line (12:20 UK): READY and CLEAN after the first hour (0 disagreements, 0 stops, 0 orders); paper racing +£0.98, 1 open. Box overloaded: 1 dry lay refused for speed. Racing already started at 11:15 UK (Lingfield) and every piece ran on it. Nothing dead, nothing restarted. Real money £0, order calls today 0.**
 
 **Pounds a month:** no new figure yet (0 bets settled today); the last racing days, one day each and inside luck: 22 Dec +£129 a month at £2, £0 at the £50 cap (also the uncapped figure); 21 Dec about £450 a month at £2, about £1,550 at the cap (dry_914). **Fair price: used**: the plan only lays when the place price is 5%+ under racing's own fair place price (worked from the win prices); goal signal does not apply to racing.
 
@@ -19,10 +19,18 @@ Must-haves: this is a watch of a frozen, already-judged plan (RAC-IP1, judge_886
 (due 12:35 UK)
 
 ## 3. First racing hour (11:15-12:15 UK)
-(due 12:15 UK)
+**CLEAN: 0 placer v intake disagreements (10 of 10 agree), 0 place-lag stops, 0 order calls. Watch: the box is overloaded (load 57 on 6 cores), and one dry lay was refused only because it was too slow.**
+- **Who pays:** place-market backers in running who leave their price up a second or two after the win price has moved. We lay them only when the place price is 5%+ under our fair place price.
+- **Signals:** counted plan 10 on 4 races, real-speed copy 11 on 5 races (Lingfield 11:15, 11:50, Wetherby 11:52, Aintree 12:00, Fontwell 11:57).
+- **Paper bets:** counted 2 (7 no fill, the price moved during the delay; 1 skipped, one per runner). Real-speed copy also 2. Each book: 1 settled, **+£0.98** (Lingfield 11:50, £1.00 lay at 2.54, runner unplaced, after 2% commission), 1 open (Aintree 12:00, lay at 2.08).
+- **DRY:** 10 handed over, 6 would place £2, 4 refused (3 for one lay per runner; 1 only for speed: Wetherby 11:52, ready 0.58 s after the decision, limit 0.5 s). Of the 5 that have settled, the £2 fill-or-kill would have matched none (the most on offer was £1), so £0.00; paper at £2 was +£0.98.
+- **Placer v intake:** replay914 re-run on today's 10 rows through the final placer: **DISAGREEMENTS 0**, replay would place 6 v live 6, sender network calls 0.
+- **Speed (risk):** publish to would-send median 305 ms, 90th 628 ms, worst 732 ms (22 Dec: median 154 ms, worst 365 ms). Why: other sessions' research jobs (job 931: cs931.py 2.6 GB, turn931.py) plus the football live readers; memory available fell from 11.6 GB to 4.9 GB, with 3.1 of 4 GB swap used. On a real day this rule would cost signals. Not mine to stop (step 4: nothing else); flagged in "What I need from you".
+- REAL_MONEY_OFF present; intake still pid 748068, tripwire on, 0 network refusals.
 
 ## Hourly
 (one line an hour to the end of racing)
 
 ## What I need from you
-Nothing. The £2 step stays off unless you start it.
+1. Nothing is needed to keep today running. The £2 step stays off unless you start it.
+2. One decision for another day: research jobs make the racing lay path too slow at busy times (1 of 10 refused for speed in the first hour). Say "racing days quiet" and big research runs would be held while UK/IE races are on.
